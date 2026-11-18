@@ -1,0 +1,402 @@
+/* =============================================================================
+   SIGAA MAIS 0.0.4 — collapsible.css
+   Notícias e Atualizações: MESMO componente expansível (mobile ≤ 768px)
+
+   • Fora do mobile (≥ 769px) os botões ficam ocultos e nenhuma regra de
+     recolhimento é aplicada: o desktop mantém o comportamento anterior.
+   • O estado fica em classes (`sigaa-ux-news-collapsed`, `sigaa-ux-updates-collapsed`)
+     e em `aria-expanded` no botão. A pausa do rotator não é tocada aqui.
+   • Animações discretas; `prefers-reduced-motion` as desativa.
+   ============================================================================= */
+
+/* Botões novos: invisíveis fora do mobile. */
+body.sigaa-ux-discente-active .sigaa-ux-collapse-toggle {
+  display: none !important;
+}
+
+@keyframes sigaa-ux-reveal {
+  from { opacity: 0; transform: translateY(-4px); }
+  to   { opacity: 1; transform: none; }
+}
+
+@media (max-width: 768px) {
+  /* ── Botão base (chevron que gira) ──────────────────────────────────────── */
+  body.sigaa-ux-discente-active .sigaa-ux-collapse-toggle {
+    display: inline-flex !important;
+    align-items: center !important;
+    justify-content: space-between !important;
+    gap: 12px !important;
+    box-sizing: border-box !important;
+    margin: 0 !important;
+    font-family: var(--sigaa-ux-font) !important;
+    color: var(--sigaa-ux-brand-950) !important;
+    cursor: pointer !important;
+    -webkit-tap-highlight-color: transparent;
+    touch-action: manipulation;
+  }
+
+  body.sigaa-ux-discente-active .sigaa-ux-collapse-icon {
+    display: inline-flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    flex: 0 0 auto !important;
+    width: 24px !important;
+    height: 24px !important;
+  }
+
+  body.sigaa-ux-discente-active .sigaa-ux-collapse-icon svg {
+    width: 22px !important;
+    height: 22px !important;
+    stroke: currentColor !important;
+    transition: transform 0.2s ease;
+  }
+
+  /* Recolhido → seta para baixo; aberto → seta para cima. */
+  body.sigaa-ux-discente-active .sigaa-ux-collapse-toggle[aria-expanded="true"] .sigaa-ux-collapse-icon svg {
+    transform: rotate(180deg);
+  }
+
+  /* ── 1. ÚLTIMAS NOTÍCIAS ────────────────────────────────────────────────── */
+  body.sigaa-ux-discente-active .sigaa-ux-news-panel .sigaa-ux-news-header {
+    display: flex !important;
+    flex-direction: column !important;
+    flex-wrap: nowrap !important;
+    align-items: stretch !important;
+    justify-content: flex-start !important;
+    gap: 0 !important;
+    min-height: 0 !important;
+    padding: 0 !important;
+    background: var(--sigaa-ux-surface) !important;
+    border-bottom: 1px solid var(--sigaa-ux-line) !important;
+  }
+
+  /* O título passa a viver dentro do botão; o <span> original fica só para o desktop. */
+  body.sigaa-ux-discente-active .sigaa-ux-news-panel .sigaa-ux-news-header > .sigaa-ux-news-title {
+    display: none !important;
+  }
+
+  /* Cabeçalho padrão (ÚLTIMAS NOTÍCIAS e ÚLTIMAS ATUALIZAÇÕES usam ESTA mesma regra):
+     altura, tipografia, padding, chevron e área de toque idênticos. */
+  body.sigaa-ux-discente-active .sigaa-ux-collapse-toggle.sigaa-ux-collapse-head {
+    display: flex !important;
+    flex: 0 0 auto !important;
+    order: 0 !important;
+    width: 100% !important;
+    min-height: 52px !important;
+    padding: 12px var(--pad-card) !important;
+    background: transparent !important;
+    border: 0 !important;
+    border-radius: 0 !important;
+    box-shadow: none !important;
+    text-align: left !important;
+  }
+
+  body.sigaa-ux-discente-active .sigaa-ux-collapse-head .sigaa-ux-collapse-label {
+    flex: 1 1 auto !important;
+    min-width: 0 !important;
+    font-size: 14px !important;
+    font-weight: 700 !important;
+    letter-spacing: 0.05em !important;
+    line-height: 1.3 !important;
+    text-transform: uppercase !important;
+    color: var(--sigaa-ux-brand-950) !important;
+  }
+
+  /* Linha de controles (‹ Ⅱ › … Todas): só aparece com a seção expandida. */
+  body.sigaa-ux-discente-active .sigaa-ux-news-panel .sigaa-ux-news-controls-wrap {
+    display: flex !important;
+    width: 100% !important;
+    padding: 10px var(--pad-card) !important;
+    box-sizing: border-box !important;
+    background: var(--sigaa-ux-surface-soft) !important;
+    border-top: 1px solid var(--sigaa-ux-line) !important;
+  }
+
+  body.sigaa-ux-discente-active .sigaa-ux-news-panel .sigaa-ux-news-btn-group {
+    display: flex !important;
+    align-items: center !important;
+    gap: 8px !important;
+    width: 100% !important;
+  }
+
+  body.sigaa-ux-discente-active .sigaa-ux-news-panel .sigaa-ux-news-btn-all {
+    margin-left: auto !important;
+  }
+
+  /* O painel recorta o próprio conteúdo para respeitar os cantos arredondados. */
+  body.sigaa-ux-discente-active #noticias-portal.sigaa-ux-news-panel {
+    overflow: hidden !important;
+  }
+
+  /* Recolhida: só o cabeçalho ocupa espaço. */
+  body.sigaa-ux-discente-active #noticias-portal.sigaa-ux-news-collapsed {
+    min-height: 0 !important;
+    height: auto !important;
+  }
+  body.sigaa-ux-discente-active #noticias-portal.sigaa-ux-news-collapsed .sigaa-ux-news-header {
+    border-bottom: 0 !important;
+  }
+  body.sigaa-ux-discente-active #noticias-portal.sigaa-ux-news-collapsed .sigaa-ux-news-controls-wrap,
+  body.sigaa-ux-discente-active #noticias-portal.sigaa-ux-news-collapsed > *:not(.sigaa-ux-news-header) {
+    display: none !important;
+  }
+
+  /* Abertura: o conteúdo entra com um fade curto. */
+  body.sigaa-ux-discente-active #noticias-portal.sigaa-ux-opening > *:not(.sigaa-ux-news-header):not(#controls),
+  body.sigaa-ux-discente-active #noticias-portal.sigaa-ux-opening .sigaa-ux-news-controls-wrap {
+    animation: sigaa-ux-reveal 0.2s ease-out;
+  }
+
+  /* ── 2. ÚLTIMAS ATUALIZAÇÕES ────────────────────────────────────────────── */
+  /* Caixa do componente: mesmos borda, raio, fundo e sombra do painel de notícias. */
+  body.sigaa-ux-discente-active .sigaa-ux-updates-box[data-sigaa-ux-updates] {
+    display: block !important;
+    box-sizing: border-box !important;
+    width: 100% !important;
+    max-width: 100% !important;
+    float: none !important;
+    order: 0 !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    background: var(--sigaa-ux-surface) !important;
+    border: 1px solid var(--sigaa-ux-line) !important;
+    border-radius: var(--sigaa-ux-radius-lg) !important;
+    box-shadow: 0 1px 3px rgba(20, 40, 30, 0.04) !important;
+    overflow: hidden !important;
+  }
+
+  /* Linhas/células da tabela de atualizações viram blocos (sem largura mínima). */
+  body.sigaa-ux-discente-active .sigaa-ux-updates-box[data-sigaa-ux-updates="table"] > thead,
+  body.sigaa-ux-discente-active .sigaa-ux-updates-box[data-sigaa-ux-updates="table"] > tbody,
+  body.sigaa-ux-discente-active .sigaa-ux-updates-box[data-sigaa-ux-updates="table"] tr:not(.sigaa-ux-updates-head) {
+    display: block !important;
+    width: 100% !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    border: 0 !important;
+    background: transparent !important;
+  }
+
+  /* Cabeçalho = [ ÚLTIMAS ATUALIZAÇÕES ........ ⌄ ] e, abaixo, a área de controles. */
+  body.sigaa-ux-discente-active .sigaa-ux-updates-box .sigaa-ux-updates-head {
+    display: flex !important;
+    flex-direction: row !important;
+    flex-wrap: wrap !important;
+    align-items: stretch !important;
+    justify-content: flex-start !important;
+    gap: 0 !important;
+    width: 100% !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    box-sizing: border-box !important;
+    background: var(--sigaa-ux-surface) !important;
+    border: 0 !important;
+  }
+
+  body.sigaa-ux-discente-active .sigaa-ux-updates-head > .sigaa-ux-collapse-head {
+    flex: 1 1 100% !important;
+  }
+
+  /* O título original (th/td) é substituído pelo botão; fica oculto. */
+  body.sigaa-ux-discente-active .sigaa-ux-updates-head > :not(.sigaa-ux-updates-ctrl):not(.sigaa-ux-collapse-toggle) {
+    display: none !important;
+  }
+
+  /* Controles: ‹ Parar › em linha horizontal compacta, abaixo do cabeçalho. */
+  body.sigaa-ux-discente-active #main-docente .sigaa-ux-updates-head > .sigaa-ux-updates-ctrl {
+    display: flex !important;
+    flex: 1 1 100% !important;
+    order: 1 !important;
+    flex-wrap: nowrap !important;
+    align-items: center !important;
+    justify-content: flex-start !important;
+    gap: 8px !important;
+    width: 100% !important;
+    box-sizing: border-box !important;
+    margin: 0 !important;
+    padding: 10px var(--pad-card) !important;
+    background: var(--sigaa-ux-surface-soft) !important;
+    border: 0 !important;
+    border-top: 1px solid var(--sigaa-ux-line) !important;
+    text-align: left !important;
+    white-space: nowrap !important;
+  }
+  body.sigaa-ux-discente-active .sigaa-ux-updates-ctrl a.sigaa-ux-rotator-btn {
+    margin: 0 !important;
+  }
+
+  /* Setas e Parar com área de toque de 44px (as setas herdavam 28px do desktop). */
+  body.sigaa-ux-discente-active #main-docente .sigaa-ux-updates-ctrl a.sigaa-ux-rotator-btn {
+    min-width: 44px !important;
+    min-height: 44px !important;
+    height: 44px !important;
+  }
+  body.sigaa-ux-discente-active #main-docente .sigaa-ux-updates-ctrl a.sigaa-ux-rotator-prev,
+  body.sigaa-ux-discente-active #main-docente .sigaa-ux-updates-ctrl a.sigaa-ux-rotator-next {
+    width: 44px !important;
+  }
+
+  /* Texto da atualização atual: abaixo dos controles, com espaço de sobra e sem recortes. */
+  body.sigaa-ux-discente-active .sigaa-ux-updates-box[data-sigaa-ux-updates="table"] tr:not(.sigaa-ux-updates-head) > td,
+  body.sigaa-ux-discente-active .sigaa-ux-updates-box[data-sigaa-ux-updates="table"] tr:not(.sigaa-ux-updates-head) > th {
+    display: block !important;
+    width: auto !important;
+    height: auto !important;
+    min-height: 0 !important;
+    max-height: none !important;
+    box-sizing: border-box !important;
+    padding: 16px var(--pad-card) 18px !important;
+    font-size: 14px !important;
+    line-height: 1.55 !important;
+    color: var(--sigaa-ux-ink) !important;
+    background: transparent !important;
+    border: 0 !important;
+    border-top: 1px solid var(--sigaa-ux-line) !important;
+    text-align: left !important;
+    white-space: normal !important;
+    overflow: visible !important;
+    overflow-wrap: anywhere !important;
+  }
+  /* Qualquer wrapper interno do SIGAA (altura fixa, faixa cinza, overflow) não pode cortar o texto. */
+  body.sigaa-ux-discente-active .sigaa-ux-updates-box tr:not(.sigaa-ux-updates-head) *,
+  body.sigaa-ux-discente-active .sigaa-ux-updates-box[data-sigaa-ux-updates="children"] > :not(.sigaa-ux-updates-head) * {
+    height: auto !important;
+    min-height: 0 !important;
+    max-height: none !important;
+    overflow: visible !important;
+    background: transparent !important;
+    border: 0 !important;
+    box-shadow: none !important;
+    white-space: normal !important;
+  }
+  /* Itens do rotator: o SIGAA os empilha com position:absolute em altura fixa (textos
+     sobrepostos e cortados). Aqui entram no fluxo normal, um abaixo do outro. */
+  body.sigaa-ux-discente-active .sigaa-ux-updates-box tr:not(.sigaa-ux-updates-head) *,
+  body.sigaa-ux-discente-active .sigaa-ux-updates-box[data-sigaa-ux-updates="children"] > :not(.sigaa-ux-updates-head) * {
+    position: static !important;
+    inset: auto !important;
+    transform: none !important;
+    clip: auto !important;
+    clip-path: none !important;
+    text-indent: 0 !important;
+    max-width: 100% !important;
+  }
+  body.sigaa-ux-discente-active .sigaa-ux-updates-box fieldset {
+    display: block !important;
+    width: auto !important;
+    margin: 0 0 12px !important;
+    padding: 0 !important;
+    min-width: 0 !important;
+    border: 0 !important;
+  }
+  body.sigaa-ux-discente-active .sigaa-ux-updates-box fieldset:last-child { margin-bottom: 0 !important; }
+  /* <legend> vira um bloco comum (título da atualização), sem linha atravessando o texto. */
+  body.sigaa-ux-discente-active .sigaa-ux-updates-box legend {
+    display: block !important;
+    float: left !important;
+    width: 100% !important;
+    margin: 0 0 6px !important;
+    padding: 0 !important;
+    font-size: 14px !important;
+    line-height: 1.45 !important;
+  }
+  body.sigaa-ux-discente-active .sigaa-ux-updates-box legend + * { clear: both !important; }
+  body.sigaa-ux-discente-active .sigaa-ux-updates-box tr:not(.sigaa-ux-updates-head) * {
+    text-transform: none !important;
+    letter-spacing: normal !important;
+    font-weight: 400 !important;
+    font-size: 14px !important;
+    line-height: 1.5 !important;
+  }
+  body.sigaa-ux-discente-active .sigaa-ux-updates-box tr:not(.sigaa-ux-updates-head) legend,
+  body.sigaa-ux-discente-active .sigaa-ux-updates-box tr:not(.sigaa-ux-updates-head) legend *,
+  body.sigaa-ux-discente-active .sigaa-ux-updates-box tr:not(.sigaa-ux-updates-head) b,
+  body.sigaa-ux-discente-active .sigaa-ux-updates-box tr:not(.sigaa-ux-updates-head) strong {
+    font-weight: 600 !important;
+  }
+  body.sigaa-ux-discente-active .sigaa-ux-updates-box tr:not(.sigaa-ux-updates-head) hr { display: none !important; }
+  body.sigaa-ux-discente-active .sigaa-ux-updates-box tr:not(.sigaa-ux-updates-head) :where(div, p, span, td) {
+    opacity: 1;
+    visibility: visible;
+  }
+
+  body.sigaa-ux-discente-active .sigaa-ux-updates-box tr:not(.sigaa-ux-updates-head) a {
+    display: inline !important;
+    padding: 0 !important;
+    color: var(--sigaa-ux-brand-950) !important;
+    text-decoration: underline !important;
+    text-decoration-color: var(--sigaa-ux-brand-200) !important;
+    text-underline-offset: 3px !important;
+  }
+
+  /* Botões do rotator fora de "Turmas": mesmo visual dos botões de notícias. */
+  body.sigaa-ux-discente-active .sigaa-ux-updates-box a.sigaa-ux-rotator-btn {
+    display: inline-flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    box-sizing: border-box !important;
+    padding: 0 12px !important;
+    background: #ffffff !important;
+    border: 1px solid #d1d5db !important;
+    border-radius: 8px !important;
+    box-shadow: 0 1px 2px rgba(0, 0, 0, 0.05) !important;
+    color: #111827 !important;
+    font-family: var(--sigaa-ux-font) !important;
+    font-size: 14px !important;
+    font-weight: 600 !important;
+    text-decoration: none !important;
+    text-transform: none !important;
+    cursor: pointer !important;
+  }
+  body.sigaa-ux-discente-active .sigaa-ux-updates-box a.sigaa-ux-rotator-prev,
+  body.sigaa-ux-discente-active .sigaa-ux-updates-box a.sigaa-ux-rotator-next { padding: 0 !important; }
+  body.sigaa-ux-discente-active .sigaa-ux-updates-box a.sigaa-ux-rotator-prev svg,
+  body.sigaa-ux-discente-active .sigaa-ux-updates-box a.sigaa-ux-rotator-next svg {
+    width: 18px !important;
+    height: 18px !important;
+    stroke: #111827 !important;
+    stroke-width: 2.2 !important;
+    fill: none !important;
+    display: block !important;
+  }
+  body.sigaa-ux-discente-active .sigaa-ux-updates-box a.rotator-pause[style*="none"],
+  body.sigaa-ux-discente-active .sigaa-ux-updates-box a.rotator-continue[style*="none"] {
+    display: none !important;
+  }
+
+  /* Recolhido: somente o cabeçalho (sem controles e sem o texto da atualização). */
+  body.sigaa-ux-discente-active [data-sigaa-ux-updates="table"].sigaa-ux-updates-collapsed tr:not(.sigaa-ux-updates-head),
+  body.sigaa-ux-discente-active [data-sigaa-ux-updates="children"].sigaa-ux-updates-collapsed > :not(.sigaa-ux-updates-head),
+  body.sigaa-ux-discente-active [data-sigaa-ux-updates="self"].sigaa-ux-updates-collapsed,
+  body.sigaa-ux-discente-active #main-docente .sigaa-ux-updates-box.sigaa-ux-updates-collapsed .sigaa-ux-updates-head > .sigaa-ux-updates-ctrl {
+    display: none !important;
+  }
+
+  body.sigaa-ux-discente-active [data-sigaa-ux-updates="table"].sigaa-ux-opening tr:not(.sigaa-ux-updates-head),
+  body.sigaa-ux-discente-active [data-sigaa-ux-updates="children"].sigaa-ux-opening > :not(.sigaa-ux-updates-head),
+  body.sigaa-ux-discente-active [data-sigaa-ux-updates="self"].sigaa-ux-opening,
+  body.sigaa-ux-discente-active .sigaa-ux-updates-box.sigaa-ux-opening .sigaa-ux-updates-ctrl {
+    animation: sigaa-ux-reveal 0.2s ease-out;
+  }
+}
+
+/* ── Movimento reduzido ───────────────────────────────────────────────────── */
+@media (prefers-reduced-motion: reduce) {
+  body.sigaa-ux-discente-active .sigaa-ux-collapse-icon svg {
+    transition: none !important;
+  }
+  body.sigaa-ux-discente-active .sigaa-ux-opening,
+  body.sigaa-ux-discente-active .sigaa-ux-opening * {
+    animation: none !important;
+  }
+}
+
+/* ── Alto contraste ───────────────────────────────────────────────────────── */
+@media (forced-colors: active) {
+  body.sigaa-ux-discente-active .sigaa-ux-collapse-toggle {
+    color: ButtonText !important;
+  }
+  body.sigaa-ux-discente-active .sigaa-ux-updates-box {
+    border: 2px solid ButtonText !important;
+  }
+}

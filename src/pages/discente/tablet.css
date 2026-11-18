@@ -1,0 +1,176 @@
+/* =============================================================================
+   SIGAA UX — tablet.css
+   Adaptação de conteúdo para tablet (769px – 1024px)
+   Escopo: body.sigaa-ux-discente-active
+   ============================================================================= */
+
+/* ── Seção 1: Layout tablet ───────────────────────────────────────────────── */
+@media (min-width: 769px) and (max-width: 1024px) {
+  body.sigaa-ux-discente-active #conteudo {
+    padding: 0 16px 24px !important;
+  }
+
+  /* Layout: coluna única, sem float */
+  body.sigaa-ux-discente-active #portal-docente {
+    display: flex !important;
+    flex-direction: column !important;
+    width: 100% !important;
+    max-width: 100% !important;
+  }
+
+  body.sigaa-ux-discente-active #menu-dropdown {
+    order: 1 !important;
+  }
+
+  body.sigaa-ux-discente-active #main-docente,
+  body.sigaa-ux-discente-active #main-docente.sigaa-ux-main-enriched {
+    order: 2 !important;
+    margin: 0 !important;
+    width: 100% !important;
+    max-width: 100% !important;
+    float: none !important;
+    overflow: visible !important;
+    padding: 16px 0 !important;
+  }
+
+  body.sigaa-ux-discente-active #perfil-docente,
+  body.sigaa-ux-discente-active #perfil-docente.sigaa-ux-profile-region {
+    order: 3 !important;
+    float: none !important;
+    width: 100% !important;
+    max-width: 100% !important;
+    margin: 0 0 24px !important;
+    padding: 0 !important;
+    display: grid !important;
+    grid-template-columns: 1fr 1fr !important;
+    gap: 12px !important;
+    align-items: start !important;
+  }
+}
+
+/* ── Seção 2: Menu de navegação — scroll horizontal suave ─────────────────── */
+@media (min-width: 769px) and (max-width: 1024px) {
+  body.sigaa-ux-discente-active #menu-dropdown.sigaa-ux-academic-nav {
+    overflow-x: auto !important;
+    -webkit-overflow-scrolling: touch !important;
+    scrollbar-width: thin !important;
+    padding: 8px 16px 10px !important;
+    /* Gradient fade nas bordas para indicar scroll */
+    mask-image: linear-gradient(to right, transparent 0px, black 16px, black calc(100% - 16px), transparent 100%) !important;
+    -webkit-mask-image: linear-gradient(to right, transparent 0px, black 16px, black calc(100% - 16px), transparent 100%) !important;
+  }
+
+  body.sigaa-ux-discente-active #menu_form_menu_discente_discente_menu > table {
+    width: max-content !important;
+    min-width: 100% !important;
+  }
+
+  /* Botões de menu um pouco maiores para touch */
+  body.sigaa-ux-discente-active #menu-dropdown td[class*="ThemeOfficeMainItem"] > .sigaa-ux-menu-control,
+  body.sigaa-ux-discente-active #menu-dropdown td[class*="ThemeOfficeMainFolder"] > .sigaa-ux-menu-control {
+    min-height: 42px !important;
+    padding: 6px 14px 6px 10px !important;
+    font-size: 12.5px !important;
+  }
+}
+
+/* ── Seção 3: Perfil lateral em 2 colunas ────────────────────────────────── */
+@media (min-width: 769px) and (max-width: 1024px) {
+  /* Profile card: foto maior */
+  body.sigaa-ux-discente-active .pessoal-docente .foto img {
+    width: 72px !important;
+    height: 90px !important;
+  }
+
+  /* Quicklinks: 4 colunas */
+  body.sigaa-ux-discente-active .sigaa-ux-quicklinks-grid {
+    grid-template-columns: repeat(4, 1fr) !important;
+  }
+
+  /* Info docente em grid 2col */
+  body.sigaa-ux-discente-active .sigaa-ux-institutional-panel > table > tbody > tr > td {
+    font-size: 12px !important;
+  }
+}
+
+/* ── Seção 4: Tabelas em tablet — scroll horizontal controlado ───────────── */
+@media (min-width: 769px) and (max-width: 1024px) {
+  /* Tabelas: scroll horizontal suave sem overflow acidental */
+  body.sigaa-ux-discente-active .sigaa-ux-panel {
+    overflow: hidden !important;
+  }
+
+  /* 0.0.4: a tabela de turmas NÃO rola mais na horizontal (colunas proporcionais em
+     turmas-table.css). Somente Atividades mantém a rolagem controlada. */
+  body.sigaa-ux-discente-active .sigaa-ux-atividades-panel > .sigaa-ux-table {
+    overflow-x: auto !important;
+    -webkit-overflow-scrolling: touch !important;
+    display: block !important;
+    width: 100% !important;
+  }
+
+  body.sigaa-ux-discente-active .sigaa-ux-table th,
+  body.sigaa-ux-discente-active .sigaa-ux-table td {
+    padding: 9px 12px !important;
+    font-size: 12.5px !important;
+  }
+
+  /* Links e botões: touch-friendly */
+  body.sigaa-ux-discente-active .sigaa-ux-table a {
+    min-height: 36px !important;
+    display: inline-flex !important;
+    align-items: center !important;
+  }
+}
+
+/* ── Seção 5: Portrait vs Landscape ──────────────────────────────────────── */
+
+/* Paisagem tablet: 2 colunas de conteúdo */
+@media (min-width: 769px) and (max-width: 1024px) and (orientation: landscape) {
+  body.sigaa-ux-discente-active #main-docente.sigaa-ux-main-enriched {
+    display: grid !important;
+    grid-template-columns: 1fr 1fr !important;
+    gap: 16px !important;
+  }
+
+  /* Notícias e turmas na coluna 1; atividades e fórum na coluna 2 */
+  body.sigaa-ux-discente-active .sigaa-ux-news-panel {
+    grid-column: 1 !important;
+  }
+
+  body.sigaa-ux-discente-active .sigaa-ux-turmas-panel {
+    grid-column: 1 !important;
+  }
+
+  body.sigaa-ux-discente-active .sigaa-ux-atividades-panel {
+    grid-column: 2 !important;
+    grid-row: 1 !important;
+  }
+
+  body.sigaa-ux-discente-active .sigaa-ux-forum-panel {
+    grid-column: 2 !important;
+  }
+
+  body.sigaa-ux-discente-active .sigaa-ux-comunidades-panel {
+    grid-column: 1 / -1 !important;
+  }
+}
+
+/* Retrato tablet: single column */
+@media (min-width: 769px) and (max-width: 1024px) and (orientation: portrait) {
+  body.sigaa-ux-discente-active #main-docente.sigaa-ux-main-enriched {
+    display: flex !important;
+    flex-direction: column !important;
+  }
+}
+
+/* ── Seção 6: 820px (iPad Air / Pro 11) ──────────────────────────────────── */
+@media (min-width: 768px) and (max-width: 1024px) {
+  body.sigaa-ux-discente-active #conteudo {
+    padding: 0 20px 28px !important;
+  }
+
+  body.sigaa-ux-discente-active .sigaa-ux-panel {
+    border-radius: 12px !important;
+  }
+}

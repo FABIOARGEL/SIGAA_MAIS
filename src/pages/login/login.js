@@ -1,0 +1,229 @@
+/* SIGAA UX — Tela de Login
+   Enriquecimento semântico e visual da tela de autenticação.
+   Preserva action, method, campos e comportamento original do formulário. */
+
+(() => {
+  "use strict";
+
+  // A página original não declara meta viewport; sem ela, navegadores móveis
+  // usam um viewport de layout amplo e reduzem toda a página, ignorando breakpoints.
+  let viewportMeta = document.querySelector('meta[name="viewport"]');
+  if (!viewportMeta && document.head) {
+    viewportMeta = document.createElement("meta");
+    viewportMeta.name = "viewport";
+    document.head.appendChild(viewportMeta);
+  }
+  if (viewportMeta) {
+    viewportMeta.content = "width=device-width, initial-scale=1, minimum-scale=1, viewport-fit=cover";
+  }
+
+  // Guarda de execução única
+  if (!document.body || document.body.classList.contains("sigaa-ux-active")) return;
+  document.body.classList.add("sigaa-ux-active");
+
+  const { safeQuery, safeQueryAll, addClass } = SigaaUX.DOM;
+  const { makeIcon } = SigaaUX.Icons;
+
+  const content = safeQuery("#conteudo");
+  if (!content) return;
+
+  // ── 1. Cabeçalho institucional ─────────────────────────────────────────────
+  // Preserva o conteúdo textual original; apenas acrescenta ícone da marca.
+  const systemHeader = safeQuery("#info-sistema");
+  if (systemHeader && !systemHeader.querySelector(".sigaa-ux-brand-mark")) {
+    systemHeader.prepend(makeIcon("brand", "sigaa-ux-brand-mark"));
+    systemHeader.setAttribute(
+      "aria-label",
+      "UFOPA — Sistema Integrado de Gestão de Atividades Acadêmicas"
+    );
+  }
+
+  // ── 2. Aviso de segurança ──────────────────────────────────────────────────
+  // Diferenciação de maiúsculas/minúsculas — apresentado com role="note".
+  const warning = [...content.querySelectorAll("div")].find(
+    (el) =>
+      el.textContent.includes("ATENÇÃO!") &&
+      el.textContent.includes("diferencia letras") &&
+      el.querySelectorAll("p").length >= 2
+  );
+  if (warning) {
+    warning.classList.add("sigaa-ux-warning");
+    warning.setAttribute("role", "note");
+    warning.prepend(makeIcon("info", "sigaa-ux-warning-icon"));
+  }
+
+  // ── 3. Cartões de sistemas institucionais ─────────────────────────────────
+  // Os href originais são mantidos; apenas substitui o conteúdo visual da célula.
+  const systemIconByName = {
+    sigaa:       "sigaa",
+    sipac:       "sipac",
+    sigrh:       "sigrh",
+    siged:       "siged",
+    sigeleição:  "sigeleicao",
+    sigeleicao:  "sigeleicao",
+    sigeventos:  "sigeventos",
+    sigadmin:    "sigadmin",
+    saad:        "saad"
+  };
+
+  const systemCells = content.querySelectorAll("td.painel");
+  if (systemCells.length) {
+    const systemsTable = systemCells[0].closest("table");
+    if (systemsTable) systemsTable.classList.add("sigaa-ux-systems-table");
+
+    systemCells.forEach((cell) => {
+      cell.classList.add("sigaa-ux-system-card");
+      const link = cell.querySelector("a");
+      if (!link || cell.querySelector(".sigaa-ux-system-copy")) return;
+
+      const title    = link.textContent.trim();
+      const subtitle = cell.textContent.replace(title, "").replace(/\s+/g, " ").trim();
+      const name     = title.split(/\s+/)[0].toLowerCase();
+
+      const copy = document.createElement("span");
+      copy.className = "sigaa-ux-system-copy";
+
+      const description = document.createElement("small");
+      description.textContent = subtitle;
+
+      link.classList.add("sigaa-ux-system-link");
+      copy.append(link, description);
+
+      cell.replaceChildren(
+        makeIcon(systemIconByName[name] || "sigaa", "sigaa-ux-system-icon"),
+        copy
+      );
+
+      if (cell.classList.contains("sistemaAtual")) link.setAttribute("aria-current", "page");
+    });
+  }
+
+  // ── 4. Recuperação de acesso ──────────────────────────────────────────────
+  // Links preservados; apresentados como ações independentes.
+  const recovery = [...content.querySelectorAll("div")].find(
+    (el) =>
+      el.textContent.includes("Perdeu o e-mail de confirmação") &&
+      el.querySelectorAll("a").length >= 3
+  );
+  if (recovery) {
+    recovery.classList.add("sigaa-ux-recovery");
+    recovery.setAttribute("aria-label", "Recuperação de acesso");
+  }
+
+  // ── 5. Cartões de cadastro ────────────────────────────────────────────────
+  // Substitui os GIFs/PNGs por SVGs; mantém os href de cadastro originais.
+  const registrationImages = content.querySelectorAll(
+    'img[src*="novo_usuario"], img[src*="user.png"], img[src*="familiares.png"]'
+  );
+  const registrationTable = registrationImages[0]?.closest("table");
+  if (registrationTable) {
+    registrationTable.classList.add("sigaa-ux-registration-table");
+    registrationTable.querySelectorAll("td").forEach((cell) => {
+      cell.classList.add("sigaa-ux-registration-card");
+      if (cell.querySelector(".sigaa-ux-registration-copy")) return;
+
+      const titleElement = cell.querySelector("b");
+      const link         = cell.querySelector("a");
+      if (!titleElement || !link) return;
+
+      const title    = titleElement.textContent.trim();
+      const linkText = link.textContent.replace(/\s+/g, " ").trim();
+      const description = cell.textContent
+        .replace(title, "")
+        .replace(linkText, "")
+        .replace(/\s+/g, " ")
+        .trim();
+
+      let iconName = "student";
+      if (/professor|funcionário/i.test(title)) iconName = "professor";
+      if (/familiares/i.test(title))            iconName = "family";
+
+      const copy    = document.createElement("span");
+      copy.className = "sigaa-ux-registration-copy";
+
+      const heading = document.createElement("strong");
+      heading.textContent = title;
+
+      const paragraph = document.createElement("span");
+      paragraph.className = "sigaa-ux-registration-description";
+      paragraph.textContent = description;
+
+      // Mantém o href de cadastro original; altera apenas o rótulo visual.
+      link.replaceChildren(document.createTextNode("Cadastre-se"));
+      link.classList.add("sigaa-ux-registration-link");
+
+      copy.append(heading, paragraph, link);
+      cell.replaceChildren(makeIcon(iconName, "sigaa-ux-registration-icon"), copy);
+    });
+  }
+
+  // ── 6. Formulário de login ────────────────────────────────────────────────
+  // action, method, nomes e campos ocultos não são modificados.
+  const loginPanel = safeQuery(".logon", content);
+  const loginForm  = safeQuery('form[name="loginForm"]', content);
+  if (loginPanel) loginPanel.classList.add("sigaa-ux-login-panel");
+
+  if (loginForm) {
+    loginForm.classList.add("sigaa-ux-login-form");
+    loginForm.setAttribute("autocomplete", "on");
+
+    const fields = [
+      {
+        selector:     'input[name="user.login"]',
+        id:           "sigaa-ux-user",
+        autocomplete: "username",
+        label:        "Usuário",
+        placeholder:  "Digite seu usuário"
+      },
+      {
+        selector:     'input[name="user.senha"]',
+        id:           "sigaa-ux-password",
+        autocomplete: "current-password",
+        label:        "Senha",
+        placeholder:  "Digite sua senha"
+      }
+    ];
+
+    fields.forEach(({ selector, id, autocomplete, label, placeholder }) => {
+      const input = loginForm.querySelector(selector);
+      if (!input) return;
+
+      input.id = id;
+      input.setAttribute("autocomplete", autocomplete);
+      input.setAttribute("aria-required", "true");
+      input.setAttribute("aria-label", label);
+      input.setAttribute("placeholder", placeholder);
+      if (id === "sigaa-ux-user") input.setAttribute("spellcheck", "false");
+
+      const row     = input.closest("tr");
+      const heading = row && row.querySelector("th");
+      if (heading && !heading.querySelector("label")) {
+        const labelElement   = document.createElement("label");
+        labelElement.htmlFor = id;
+        labelElement.textContent = label;
+        heading.replaceChildren(labelElement);
+        heading.setAttribute("scope", "row");
+      }
+    });
+
+    const submit = loginForm.querySelector('input[type="submit"]');
+    if (submit) {
+      submit.classList.add("sigaa-ux-submit");
+      submit.value = "Entrar no SIGAA";
+    }
+  }
+
+  // ── 7. Reordenação: login logo após o aviso ───────────────────────────────
+  // No fluxo clássico o login é a ação principal; traz o cartão para cima.
+  if (
+    warning && loginPanel &&
+    warning.parentElement === content &&
+    loginPanel.parentElement === content
+  ) {
+    warning.after(loginPanel);
+  }
+
+  // ── 8. Rodapé institucional ───────────────────────────────────────────────
+  const footer = safeQuery("#rodape");
+  if (footer) footer.classList.add("sigaa-ux-footer");
+})();
