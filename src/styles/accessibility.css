@@ -1,0 +1,42 @@
+/* SIGAA UX — Acessibilidade
+   Foco visível, alto contraste e estados ARIA para todos os contextos.
+   Não duplica tokens; usa variáveis de tokens.css. */
+
+/* Foco visível para controles criados pela extensão */
+body.sigaa-ux-discente-active .sigaa-ux-menu-control:focus-visible,
+body.sigaa-ux-active [class*="sigaa-ux-"]:focus-visible {
+  outline: 3px solid var(--sigaa-ux-focus-color) !important;
+  outline-offset: 2px !important;
+  box-shadow: var(--sigaa-ux-focus-ring) !important;
+  position: relative !important;
+  z-index: 3 !important;
+}
+
+/* Remove outline apenas para navegação por mouse */
+body.sigaa-ux-discente-active .sigaa-ux-menu-control:focus:not(:focus-visible),
+body.sigaa-ux-active [class*="sigaa-ux-"]:focus:not(:focus-visible) {
+  outline: none !important;
+  box-shadow: none !important;
+}
+
+/* Foco em links nativos do cabeçalho e painel */
+body.sigaa-ux-discente-active #info-sistema a:focus-visible,
+body.sigaa-ux-discente-active #painel-usuario a:focus-visible,
+body.sigaa-ux-active #info-sistema a:focus-visible {
+  outline: 3px solid var(--sigaa-ux-focus-color) !important;
+  outline-offset: 2px !important;
+  border-radius: var(--sigaa-ux-radius-sm) !important;
+}
+
+/* Alto contraste (Windows/macOS forced-colors) */
+@media (forced-colors: active) {
+  body.sigaa-ux-discente-active .sigaa-ux-menu-control,
+  body.sigaa-ux-active [class*="sigaa-ux-link"],
+  body.sigaa-ux-active [class*="sigaa-ux-btn"] {
+    border: 2px solid ButtonText !important;
+  }
+  body.sigaa-ux-discente-active .sigaa-ux-menu-control:focus-visible,
+  body.sigaa-ux-active [class*="sigaa-ux-"]:focus-visible {
+    outline: 3px solid Highlight !important;
+  }
+}

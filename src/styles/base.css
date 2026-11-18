@@ -1,0 +1,61 @@
+/* SIGAA UX — Base
+   Reset mínimo e estilos de fundação escopados à extensão.
+   Não duplica tokens; usa variáveis de tokens.css. */
+
+html.sigaa-ux-document {
+  width: 100% !important;
+  max-width: 100% !important;
+  min-width: 0 !important;
+  overflow-x: hidden !important;
+  -webkit-text-size-adjust: 100% !important;
+}
+
+body.sigaa-ux-discente-active,
+body.sigaa-ux-active {
+  width: 100% !important;
+  max-width: 100% !important;
+  min-width: 0 !important;
+  overflow-x: hidden !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  color: var(--sigaa-ux-ink) !important;
+  font-family: var(--sigaa-ux-font) !important;
+  font-size: var(--sigaa-ux-size-base) !important;
+  line-height: 1.5 !important;
+}
+
+body.sigaa-ux-discente-active *,
+body.sigaa-ux-discente-active *::before,
+body.sigaa-ux-discente-active *::after,
+body.sigaa-ux-active *,
+body.sigaa-ux-active *::before,
+body.sigaa-ux-active *::after {
+  box-sizing: border-box !important;
+}
+
+/* Prevenção universal de overflow horizontal em imagens e mídias */
+body.sigaa-ux-discente-active img,
+body.sigaa-ux-discente-active svg,
+body.sigaa-ux-discente-active video,
+body.sigaa-ux-discente-active canvas,
+body.sigaa-ux-ava-active img,
+body.sigaa-ux-ava-active svg,
+body.sigaa-ux-ava-active video,
+body.sigaa-ux-ava-active canvas {
+  max-width: 100% !important;
+}
+
+/* Redução de movimento: respeita preferência do sistema */
+@media (prefers-reduced-motion: reduce) {
+  body.sigaa-ux-discente-active *,
+  body.sigaa-ux-discente-active *::before,
+  body.sigaa-ux-discente-active *::after,
+  body.sigaa-ux-active *,
+  body.sigaa-ux-active *::before,
+  body.sigaa-ux-active *::after {
+    scroll-behavior: auto !important;
+    transition-duration: .01ms !important;
+    animation-duration: .01ms !important;
+    animation-iteration-count: 1 !important;
+  }
+}
