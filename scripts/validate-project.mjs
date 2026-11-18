@@ -1,0 +1,145 @@
+#!/usr/bin/env node
+
+/**
+ * Validação estática mínima do SIGAA MAIS.
+ * Não instala dependências e não substitui testes funcionais no navegador.
+ * Uso: node scripts/validate-project.mjs
+ */
+
+import { readFileSync, readdirSync, statSync } from 'node:fs';
+import path from 'node:path';
+import { fileURLToPath } from 'node:url';
+import { spawnSync } from 'node:child_process';
+
+const scriptPath = fileURLToPath(import.meta.url);
+const root = path.resolve(path.dirname(scriptPath), '..');
+const errors = [];
+const warnings = [];
+
+function listFiles(directory) {
+  const result = [];
+  for (const entry of readdirSync(directory, { withFileTypes: true })) {
+    const absolute = path.join(directory, entry.name);
+    if (entry.isDirectory()) result.push(...listFiles(absolute));
+    else if (entry.isFile()) result.push(absolute);
+  }
+  return result;
+}
+
+function relativeToRoot(absolutePath) {
+  return path.relative(root, absolutePath).split(path.sep).join('/');
+}
+
+function checkManifest() {
+  const manifestPath = path.join(root, 'manifest.json');
+  let manifest;
+
+  try {
+    manifest = JSON.parse(readFileSync(manifestPath, 'utf8'));
+  } catch (error) {
+    errors.push(`manifest.json inválido: ${error.message}`);
+    return [];
+  }
+
+  if (manifest.manifest_version !== 3) {
+    warnings.push(`manifest_version esperado como 3; encontrado: ${manifest.manifest_version}`);
+  }
+
+  const references = [];
+  for (const contentScript of manifest.content_scripts ?? []) {
+    for (const kind of ['js', 'css']) {
+      for (const relativePath of contentScript[kind] ?? []) {
+        const absolutePath = path.resolve(root, relativePath);
+        const relative = path.relative(root, absolutePath);
+        if (relative.startsWith('..') || path.isAbsolute(relative)) {
+          errors.push(`Caminho fora da raiz no manifesto: ${relativePath}`);
+          continue;
+        }
+        if (!statSafe(absolutePath)) {
+          errors.push(`Arquivo do manifesto não encontrado: ${relativePath}`);
+          continue;
+        }
+        references.push({ kind, path: absolutePath });
+      }
+    }
+  }
+
+  console.log(`Manifesto: válido; ${references.length} referências JS/CSS verificadas.`);
+  return references;
+}
+
+function statSafe(filePath) {
+  try {
+    return statSync(filePath).isFile();
+  } catch {
+    return false;
+  }
+}
+
+function checkJavaScript(references) {
+  const jsFiles = [...new Set(references.filter((item) => item.kind === 'js').map((item) => item.path))];
+  let failed = 0;
+
+  for (const filePath of jsFiles) {
+    const result = spawnSync(process.execPath, ['--check', filePath], {
+      cwd: root,
+      encoding: 'utf8',
+    });
+    if (result.status !== 0) {
+      failed += 1;
+      errors.push(`Sintaxe JavaScript inválida em ${relativeToRoot(filePath)}: ${(result.stderr || result.stdout).trim()}`);
+    }
+  }
+
+  console.log(`JavaScript: ${jsFiles.length - failed}/${jsFiles.length} arquivos passaram em node --check.`);
+}
+
+function checkMarkdownLinks() {
+  const markdownFiles = listFiles(root).filter((filePath) => filePath.endsWith('.md'));
+  const linkPattern = /!?\[[^\]]*\]\(([^)]+)\)/g;
+  let checked = 0;
+
+  for (const markdownPath of markdownFiles) {
+    const content = readFileSync(markdownPath, 'utf8');
+    for (const match of content.matchAll(linkPattern)) {
+      const rawTarget = match[1].trim().split(/\s+/)[0].replace(/^<|>$/g, '');
+      if (!rawTarget || /^(?:https?:|mailto:|#)/i.test(rawTarget)) continue;
+
+      const targetPath = decodeURIComponent(rawTarget.split('#', 1)[0]);
+      if (!targetPath) continue;
+
+      checked += 1;
+      const resolved = path.resolve(path.dirname(markdownPath), targetPath);
+      const relative = path.relative(root, resolved);
+      if (relative.startsWith('..') || path.isAbsolute(relative)) {
+        errors.push(`Link local sai da raiz: ${relativeToRoot(markdownPath)} -> ${rawTarget}`);
+      } else if (!statSafe(resolved) && !directorySafe(resolved)) {
+        errors.push(`Link local não encontrado: ${relativeToRoot(markdownPath)} -> ${rawTarget}`);
+      }
+    }
+  }
+
+  console.log(`Markdown: ${checked} links locais verificados em ${markdownFiles.length} arquivos.`);
+}
+
+function directorySafe(directoryPath) {
+  try {
+    return statSync(directoryPath).isDirectory();
+  } catch {
+    return false;
+  }
+}
+
+const manifestReferences = checkManifest();
+if (manifestReferences.length > 0) checkJavaScript(manifestReferences);
+checkMarkdownLinks();
+
+for (const warning of warnings) console.warn(`AVISO: ${warning}`);
+for (const error of errors) console.error(`ERRO: ${error}`);
+
+if (errors.length > 0) {
+  console.error(`\nValidação concluída com ${errors.length} erro(s).`);
+  process.exitCode = 1;
+} else {
+  console.log('\nValidação estática concluída sem erros. Testes funcionais no navegador continuam necessários.');
+}

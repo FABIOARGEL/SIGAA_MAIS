@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Fixture anonimizada — Ambiente da Disciplina</title>
+</head>
+<body>
+  <div id="baseLayout" style="width:100%;position:relative">
+    <div class="ui-layout-resizer ui-layout-resizer-west" aria-hidden="true"></div>
+    <div id="cabecalho" class="ui-layout-north">
+      <div id="info-sistema">
+        <h1><span>UFOPA - SIGAA -</span></h1>
+        <h3>Sistema Integrado de Gestão de Atividades Acadêmicas</h3>
+        <div class="dir"><span class="ajuda-link"><a href="#help">Ajuda?</a></span><span class="sair-sistema"><a href="#logout">SAIR</a></span></div>
+      </div>
+      <div style="position:relative">
+        <div class="dados-menu" id="painelDadosUsuario"><p>ESTUDANTE DE TESTE</p><div>UNIDADE ACADÊMICA — Semestre atual: <strong>2026.2</strong></div></div>
+        <div class="dados-menu" id="nomeTurma">
+          <p id="linkCodigoTurma">TESTE001 - </p><p id="linkNomeTurma">DISCIPLINA DE TESTE</p><p id="linkPeriodoTurma">- T01 (2026.2)</p>
+        </div>
+        <div id="painel-usuario" style="display:none"><div id="menu-usuario"><ul><li><a href="#menu">Menu Discente</a></li></ul></div></div>
+        <div id="menuTurmaVirtual" class="naoImprimir">
+          <form id="formAcoesTurma" action="/sigaa/ava/index.jsf" method="post">
+            <button id="formAcoesTurma:botaoTrocarTurma" type="button" title="Trocar de turma" onclick="window.__courseAction=(window.__courseAction||0)+1">Trocar de turma</button>
+            <button id="formAcoesTurma:botaoPortalDiscente" type="button" class="ui-button ui-widget ui-state-default ui-corner-all ui-button-icon-only" aria-label="Menu Discente" onclick="window.__homeIconAction=(window.__homeIconAction||0)+1"><span class="ui-button-icon-primary ui-icon botaoPortalDiscente"></span><span class="ui-button-text">pf-button</span></button>
+            <button id="formAcoesTurma:botaoImprimir" type="button" class="ui-button ui-button-icon-only" aria-label="Imprimir a página"><span class="ui-button-icon-primary ui-icon botaoImprimir"></span><span class="ui-button-text">pf-button</span></button>
+            <button id="formAcoesTurma:visualizarPaginadas" type="button" class="ui-button ui-button-icon-only" aria-label="Visualizar aulas paginadas"><span class="ui-button-icon-primary ui-icon visualizarPaginadas"></span><span class="ui-button-text">pf-button</span></button>
+            <button id="formAcoesTurma:botaoTrocarTurmaIcone" type="button" class="ui-button ui-button-text-icon-primary" aria-label="Trocar de turma"><span class="ui-button-icon-primary ui-icon botaoTrocarTurma"></span><span class="ui-button-text">Trocar de Turma</span></button>
+            <button id="formAcoesTurma:botaoConfiguracoes" type="button" class="ui-button ui-button-icon-only" aria-label="Configurações"><span class="ui-button-icon-primary ui-icon botaoConfiguracoes"></span><span class="ui-button-text">pf-button</span></button>
+          </form>
+        </div>
+      </div>
+    </div>
+
+    <form id="formMenu" action="/sigaa/ava/index.jsf" method="post">
+      <div id="barraEsquerda" class="ui-layout-west">
+        <table><tbody><tr><td>Menu Turma Virtual</td></tr></tbody></table>
+        <div class="rich-panelbar">
+          <div class="rich-panelbar-interior">
+            <div class="rich-panelbar-header" onclick="const c=this.parentElement.querySelector('.rich-panelbar-content-exterior'); c.style.display=c.style.display==='none'?'block':'none';">Turma</div>
+            <div class="rich-panelbar-header-act" style="display:none">Turma</div>
+            <div class="rich-panelbar-content-exterior" style="display:none"><table><tbody><tr><td class="rich-panelbar-content"><a href="#principal" onclick="window.__menuAction=(window.__menuAction||0)+1;return false"><div class="itemMenu">Principal</div></a></td></tr></tbody></table></div>
+          </div>
+          <div class="rich-panelbar-interior">
+            <div class="rich-panelbar-header" onclick="const c=this.parentElement.querySelector('.rich-panelbar-content-exterior'); c.style.display=c.style.display==='none'?'block':'none';">Materiais</div>
+            <div class="rich-panelbar-header-act" style="display:none">Materiais</div>
+            <div class="rich-panelbar-content-exterior" style="display:none"><table><tbody><tr><td class="rich-panelbar-content"><a href="#files"><div class="itemMenu">Arquivos</div></a></td></tr></tbody></table></div>
+          </div>
+        </div>
+      </div>
+    </form>
+
+    <div id="barraDireita" class="ui-layout-east">
+      <table><tbody><tr><td id="toggleDireita" onclick="window.__rightToggleAction=(window.__rightToggleAction||0)+1"><img alt="" src="/sigaa/ava/img/painel_seta_dir.png" /></td></tr></tbody></table>
+      <div class="rich-stglpanel blocoDireita">
+        <form action="/sigaa/ava/index.jsf" method="post">
+          <div class="rich-stglpanel-header" onclick="const c=this.closest('.rich-stglpanel').querySelector('.rich-stglpanel-body'); c.style.display=c.style.display==='none'?'block':'none';"><span class="rich-stglpanel-marker"><img src="/sigaa/ava/img/painel_seta_cima.png" /></span>Andamento das Aulas</div>
+        </form>
+        <div class="rich-stglpanel-body" style="display:none"><div class="progress"><div class="progress-bar" style="width:50%">50%</div></div></div>
+      </div>
+      <div class="rich-stglpanel blocoDireita">
+        <form action="/sigaa/ava/index.jsf" method="post"><div class="rich-stglpanel-header" onclick="const c=this.closest('.rich-stglpanel').querySelector('.rich-stglpanel-body'); c.style.display=c.style.display==='none'?'block':'none';">Notícias</div></form>
+        <div class="rich-stglpanel-body">Nenhuma notícia adicional.</div>
+      </div>
+      <div id="modal-icons-fixture"><img id="close-fixture" class="hidelink" src="/sigaa/img/close.png" onclick="window.__closeAction=(window.__closeAction||0)+1" alt="Fechar"><a href="#email">Enviar mensagem <img src="/sigaa/img/email_go.png" alt="Enviar mensagem"></a><img src="/sigaa/img/mail_write.gif" alt="Escrever mensagem"><span id="ajax-indicator"><img src="/sigaa/img/indicator.gif" alt="Carregando"></span></div>
+    </div>
+
+    <div id="conteudo" class="ui-layout-center">
+      <div id="scroll-wrapper">
+        <form id="formAva" action="/sigaa/ava/index.jsf" method="post">
+          <div id="ultimaNoticia" class="descricaoOperacao"><h4>Última Notícia</h4><span class="conteudoNoticia"><p>Aviso de teste.</p></span></div>
+          <span id="formAva:panelTopicosNaoSelecionados">
+            <span><div class="topico-aula"><div class="titulo">Primeiro tópico (01/08/2026)</div><div class="conteudotopico"><p>Conteúdo de teste.</p><div class="item"><img src="/sigaa/img/porta_arquivos/icones/pdf.png" alt="PDF"><a href="#material">Material PDF</a><div class="descricao-item">Arquivo de teste</div></div><div class="item"><img src="/sigaa/img/porta_arquivos/icones/tarefa.png" alt="Atividade"><a href="#task">Atividade</a></div></div></div></span>
+          </span>
+          <input type="hidden" name="javax.faces.ViewState" value="fixture-only">
+        </form>
+      </div>
+    </div>
+    <div id="rodape" class="ui-layout-south"><p>SIGAA — Rodapé de teste</p></div>
+  </div>
+</body>
+</html>

@@ -1,0 +1,118 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Regressão — Navegação do SIGAA MAIS</title>
+  <style>
+    body { margin: 0; padding: 20px; color: #21312e; font: 14px/1.5 Arial, sans-serif; }
+    #menu-dropdown { display: block; }
+    #menu_form_menu_discente_discente_menu > table { border-collapse: collapse; }
+    #menu_form_menu_discente_discente_menu td { padding: 8px; border: 1px solid #d5dfdb; }
+    #cmSubMenuShared { position: absolute; left: 20px; top: 150px; z-index: 10; }
+    .ThemeOfficeMenu { min-width: 220px; padding: 8px; background: #fff; border: 1px solid #9aaca5; }
+    .ThemeOfficeMenu td { display: block; padding: 8px; }
+    .sigaa-ux-nav-drawer { display: none; }
+    .sigaa-ux-nav-drawer--open { display: block; position: fixed; inset: 0 auto 0 0; z-index: 1000; width: min(360px, 90vw); overflow: auto; background: #fff; }
+    .sigaa-ux-drawer-overlay--visible { display: none; }
+    .sigaa-ux-drawer-submenu:not(.sigaa-ux-drawer-submenu--open),
+    .sigaa-ux-drawer-nested:not(.sigaa-ux-drawer-nested--open) { display: none; }
+    #test-results { margin-top: 24px; padding: 14px; border: 1px solid #d5dfdb; border-radius: 8px; white-space: pre-wrap; }
+  </style>
+</head>
+<body>
+  <h1>Regressão da navegação</h1>
+  <p>Fixture reproduz as dez categorias do SIGAA e uma tabela de submenu reutilizada pelo JSCookMenu.</p>
+
+  <button id="before-menu" type="button">Antes do menu</button>
+  <div id="menu-dropdown">
+    <div id="menu_form_menu_discente_discente_menu">
+      <table id="main-menu"><tbody><tr>
+        <td class="ThemeOfficeMainFolder" data-category="Ensino">Ensino</td>
+        <td class="ThemeOfficeMainFolder" data-category="Pesquisa">Pesquisa</td>
+        <td class="ThemeOfficeMainFolder" data-category="Extensão">Extensão</td>
+        <td class="ThemeOfficeMainFolder" data-category="Monitoria">Monitoria</td>
+        <td class="ThemeOfficeMainFolder" data-category="Ações Associadas">Ações Associadas</td>
+        <td class="ThemeOfficeMainFolder" data-category="Biblioteca">Biblioteca</td>
+        <td class="ThemeOfficeMainFolder" data-category="Bolsas">Bolsas</td>
+        <td class="ThemeOfficeMainFolder" data-category="Estágio">Estágio</td>
+        <td class="ThemeOfficeMainFolder" data-category="Relações Internacionais">Relações Internacionais</td>
+        <td class="ThemeOfficeMainFolder" data-category="Outros">Outros</td>
+      </tr></tbody></table>
+    </div>
+  </div>
+  <button id="after-menu" type="button">Depois do menu</button>
+  <pre id="test-results" data-status="running">Executando testes…</pre>
+
+  <script>
+    window.__sigaaMenuFixtureItems = {
+      "Ensino": "Consultar Minhas Notas",
+      "Pesquisa": "Consultar Projetos",
+      "Extensão": "Consultar Ações",
+      "Monitoria": "Consultar Projetos de Monitoria",
+      "Ações Associadas": "Meus Planos de Trabalho",
+      "Biblioteca": "Cadastrar para Utilizar os Serviços da Biblioteca",
+      "Bolsas": "Cadastro Único",
+      "Estágio": "Mural de Vagas",
+      "Relações Internacionais": "Mobilidade",
+      "Outros": "Ambientes Virtuais"
+    };
+
+    const submenuWrapper = document.createElement("div");
+    submenuWrapper.id = "cmSubMenuShared";
+    submenuWrapper.style.display = "none";
+    submenuWrapper.style.visibility = "hidden";
+    const sharedSubmenu = document.createElement("table");
+    sharedSubmenu.id = "cmSubMenuTableShared";
+    sharedSubmenu.className = "ThemeOfficeMenu";
+    sharedSubmenu.style.display = "none";
+    submenuWrapper.appendChild(sharedSubmenu);
+    document.body.appendChild(submenuWrapper);
+
+    document.querySelectorAll("#main-menu td[data-category]").forEach((cell) => {
+      cell.onmouseover = () => {
+        const label = cell.getAttribute("data-category");
+        const firstLabel = window.__sigaaMenuFixtureItems[label];
+        const rows = [firstLabel, `Mais opções de ${label}`].map((itemLabel) => {
+          const row = document.createElement("tr");
+          const item = document.createElement("td");
+          item.className = "ThemeOfficeMenuItem";
+          item.textContent = itemLabel;
+          row.appendChild(item);
+          return row;
+        });
+        const tbody = document.createElement("tbody");
+        rows.forEach((row) => tbody.appendChild(row));
+        sharedSubmenu.replaceChildren(tbody);
+        submenuWrapper.style.display = "block";
+        submenuWrapper.style.visibility = "visible";
+        sharedSubmenu.style.display = "table";
+        sharedSubmenu.style.visibility = "visible";
+      };
+    });
+
+    // Simula o comportamento legado que oculta o submenu ao perder hover/foco.
+    // A navegação por teclado deve mantê-lo visível enquanto o foco estiver no grupo.
+    window.__simulateLegacySubmenuClose = () => {
+      submenuWrapper.style.display = "none";
+      submenuWrapper.style.visibility = "hidden";
+      sharedSubmenu.style.display = "none";
+      sharedSubmenu.style.visibility = "hidden";
+    };
+    document.addEventListener("focusin", (event) => {
+      const button = event.target.closest && event.target.closest(".sigaa-ux-menu-control");
+      if (!button || button.closest("#main-menu")) return;
+      window.setTimeout(window.__simulateLegacySubmenuClose, 25);
+    });
+  </script>
+
+  <script src="../src/shared/dom.js"></script>
+  <script src="../src/shared/icons.js"></script>
+  <script src="../src/pages/discente/menu/menu-cells.js"></script>
+  <script src="../src/pages/discente/menu/menu-controls.js"></script>
+  <script src="../src/pages/discente/menu/menu-hover.js"></script>
+  <script src="../src/pages/discente/menu/menu-keyboard.js"></script>
+  <script src="../src/pages/discente/mobile-nav.js"></script>
+  <script src="./menu-navigation-regression.js"></script>
+</body>
+</html>
