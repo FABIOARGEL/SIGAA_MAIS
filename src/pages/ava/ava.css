@@ -2751,3 +2751,213 @@ body.sigaa-ux-ava-active .sigaa-ux-ava-action-button .sigaa-ux-ava-ui-icon-svg {
     gap: 7px !important;
   }
 }
+
+
+/* ─────────────────────────────────────────────────────────────────────────────
+   Redesign 0.0.5 — Consistência visual com o portal do discente (mobile-first)
+   ───────────────────────────────────────────────────────────────────────────── */
+
+/* A. Accordions de tópico com chevron animado (mobile) */
+@media (max-width: 980px) {
+  /* Topic toggle: chevron que gira, label uppercase, touch-target de 52px */
+  body.sigaa-ux-ava-active .sigaa-ux-ava-topic-title.sigaa-ux-ava-topic-toggle {
+    display: flex !important;
+    align-items: center !important;
+    justify-content: space-between !important;
+    min-height: 52px !important;
+    padding: 13px 16px !important;
+    cursor: pointer !important;
+    -webkit-tap-highlight-color: transparent !important;
+    touch-action: manipulation !important;
+    user-select: none !important;
+  }
+
+  /* Chevron SVG animado no título do tópico */
+  body.sigaa-ux-ava-active .sigaa-ux-ava-topic-title.sigaa-ux-ava-topic-toggle::after {
+    content: "" !important;
+    display: inline-flex !important;
+    flex: 0 0 20px !important;
+    width: 20px !important;
+    height: 20px !important;
+    margin-left: 8px !important;
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%231f3d35' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpolyline points='6 9 12 15 18 9'/%3E%3C/svg%3E") !important;
+    background-size: 20px 20px !important;
+    background-repeat: no-repeat !important;
+    background-position: center !important;
+    transition: transform 0.2s ease !important;
+    flex-shrink: 0 !important;
+  }
+
+  /* Tópico expandido: chevron rotaciona 180° */
+  body.sigaa-ux-ava-active .sigaa-ux-ava-topic:not(.sigaa-ux-ava-topic-collapsed) .sigaa-ux-ava-topic-title.sigaa-ux-ava-topic-toggle::after {
+    transform: rotate(180deg) !important;
+  }
+
+  /* Conteúdo recolhido */
+  body.sigaa-ux-ava-active .sigaa-ux-ava-topic.sigaa-ux-ava-topic-collapsed .sigaa-ux-ava-topic-content {
+    display: none !important;
+  }
+
+  /* Animação de abertura */
+  @keyframes sigaa-ux-ava-reveal {
+    from { opacity: 0; transform: translateY(-6px); }
+    to   { opacity: 1; transform: none; }
+  }
+
+  body.sigaa-ux-ava-active .sigaa-ux-ava-topic:not(.sigaa-ux-ava-topic-collapsed) .sigaa-ux-ava-topic-content {
+    animation: sigaa-ux-ava-reveal 0.2s ease-out !important;
+  }
+}
+
+/* B. Notícia colapsável (mobile) */
+@media (max-width: 980px) {
+  body.sigaa-ux-ava-active #ultimaNoticia {
+    overflow: hidden !important;
+  }
+
+  body.sigaa-ux-ava-active #ultimaNoticia h4.sigaa-ux-ava-news-toggle {
+    display: flex !important;
+    align-items: center !important;
+    justify-content: space-between !important;
+    min-height: 52px !important;
+    margin: 0 !important;
+    padding: 13px 16px !important;
+    cursor: pointer !important;
+    -webkit-tap-highlight-color: transparent !important;
+    touch-action: manipulation !important;
+    user-select: none !important;
+    font-size: 13px !important;
+    font-weight: 700 !important;
+    letter-spacing: 0.04em !important;
+    text-transform: uppercase !important;
+    color: var(--sigaa-ux-brand-900) !important;
+    border-bottom: 1px solid var(--sigaa-ux-line) !important;
+    background: var(--sigaa-ux-surface) !important;
+  }
+
+  body.sigaa-ux-ava-active #ultimaNoticia h4.sigaa-ux-ava-news-toggle::after {
+    content: "" !important;
+    display: inline-flex !important;
+    flex: 0 0 20px !important;
+    width: 20px !important;
+    height: 20px !important;
+    margin-left: 8px !important;
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%231f3d35' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpolyline points='6 9 12 15 18 9'/%3E%3C/svg%3E") !important;
+    background-size: 20px 20px !important;
+    background-repeat: no-repeat !important;
+    background-position: center !important;
+    transition: transform 0.2s ease !important;
+  }
+
+  body.sigaa-ux-ava-active #ultimaNoticia:not(.sigaa-ux-ava-news-collapsed) h4.sigaa-ux-ava-news-toggle::after {
+    transform: rotate(180deg) !important;
+  }
+
+  /* Conteúdo da notícia recolhido */
+  body.sigaa-ux-ava-active #ultimaNoticia.sigaa-ux-ava-news-collapsed .conteudoNoticia {
+    display: none !important;
+  }
+
+  /* Ajuste de padding quando news tem toggle */
+  body.sigaa-ux-ava-active #ultimaNoticia {
+    padding: 0 !important;
+    border-left: 4px solid var(--sigaa-ux-brand-500) !important;
+  }
+
+  body.sigaa-ux-ava-active #ultimaNoticia .conteudoNoticia {
+    padding: 14px 16px 16px !important;
+  }
+}
+
+/* C. Seção heading melhorada (mobile) */
+@media (max-width: 980px) {
+  body.sigaa-ux-ava-active .sigaa-ux-ava-section-heading {
+    padding: 10px 0 6px !important;
+  }
+
+  body.sigaa-ux-ava-active .sigaa-ux-ava-section-heading h2 {
+    margin: 0 !important;
+    color: var(--sigaa-ux-muted) !important;
+    font-size: 11px !important;
+    font-weight: 700 !important;
+    letter-spacing: 0.08em !important;
+    text-transform: uppercase !important;
+  }
+
+  body.sigaa-ux-ava-active .sigaa-ux-ava-section-heading p {
+    display: none !important;
+  }
+}
+
+/* D. Drawer: cabeçalho e botão fechar melhorado */
+/* Drawer head: alinhamento com o padrão do discente */
+body.sigaa-ux-ava-active .sigaa-ux-ava-drawer-head {
+  display: flex !important;
+  min-height: 62px !important;
+  align-items: center !important;
+  justify-content: space-between !important;
+  gap: 12px !important;
+  padding: 10px 16px !important;
+  margin: 0 0 0 !important;
+  border-bottom: 1px solid var(--sigaa-ux-line) !important;
+  background: var(--sigaa-ux-surface) !important;
+}
+
+body.sigaa-ux-ava-active .sigaa-ux-ava-drawer-head strong {
+  flex: 1 1 auto !important;
+  color: var(--sigaa-ux-ink) !important;
+  font-size: 17px !important;
+  font-weight: 750 !important;
+  line-height: 1.3 !important;
+}
+
+body.sigaa-ux-ava-active .sigaa-ux-ava-drawer-close {
+  display: grid !important;
+  place-items: center !important;
+  width: 42px !important;
+  min-width: 42px !important;
+  height: 42px !important;
+  min-height: 42px !important;
+  padding: 0 !important;
+  gap: 0 !important;
+  border-radius: 10px !important;
+}
+
+body.sigaa-ux-ava-active .sigaa-ux-ava-drawer-close > span:not(.sigaa-ux-ava-close-icon) {
+  display: none !important;
+}
+
+/* E. Disciplina info (header mobile) melhorada */
+@media (max-width: 980px) {
+  /* Nome da disciplina com melhor hierarquia */
+  body.sigaa-ux-ava-active .sigaa-ux-ava-course-title {
+    font-size: 14px !important;
+    font-weight: 750 !important;
+    color: var(--sigaa-ux-brand-900) !important;
+    line-height: 1.35 !important;
+  }
+
+  body.sigaa-ux-ava-active .sigaa-ux-ava-course-detail {
+    font-size: 10px !important;
+    color: var(--sigaa-ux-muted) !important;
+  }
+
+  /* Botões da toolbar: texto visível com ícone */
+  body.sigaa-ux-ava-active .sigaa-ux-ava-toolbar-button {
+    gap: 7px !important;
+    padding: 0 13px !important;
+    font-size: 12px !important;
+    letter-spacing: 0.01em !important;
+  }
+}
+
+/* F. Reduzir movimento */
+@media (prefers-reduced-motion: reduce) {
+  body.sigaa-ux-ava-active .sigaa-ux-ava-topic-title.sigaa-ux-ava-topic-toggle::after,
+  body.sigaa-ux-ava-active #ultimaNoticia h4.sigaa-ux-ava-news-toggle::after {
+    transition: none !important;
+  }
+  body.sigaa-ux-ava-active .sigaa-ux-ava-topic-content {
+    animation: none !important;
+  }
+}
