@@ -1,0 +1,27 @@
+# Sistema operacional
+.DS_Store
+Thumbs.db
+
+# Editor e ambiente local
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Logs e arquivos temporários
+*.log
+*.tmp
+*.bak
+
+# Segredos locais
+.env
+.env.*
+!.env.example
+
+# Relatórios de testes futuros
+playwright-report/
+test-results/
+coverage/
+
+# Pacotes gerados
+*.zip

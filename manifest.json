@@ -1,0 +1,89 @@
+{
+  "manifest_version": 3,
+  "name": "SIGAA MAIS",
+  "version": "0.0.4",
+  "description": "Interface responsiva, acessibilidade e navegação moderna para o SIGAA.",
+  "content_scripts": [
+    {
+      "matches": [
+        "https://sigaa.ufopa.edu.br/sigaa/verTelaLogin.do*",
+        "https://sigaa.ufopa.edu.br/sigaa/portais/discente/discente.jsf*",
+        "https://sigaa.ufopa.edu.br/sigaa/verPortalDiscente.do*",
+        "https://sigaa.ufopa.edu.br/sigaa/ava/index.jsf*"
+      ],
+      "js": [
+        "src/shared/viewport.js"
+      ],
+      "run_at": "document_start"
+    },
+    {
+      "matches": [
+        "https://sigaa.ufopa.edu.br/sigaa/verTelaLogin.do*"
+      ],
+      "css": [
+        "src/styles/tokens.css",
+        "src/styles/base.css",
+        "src/styles/accessibility.css",
+        "src/pages/login/login.css"
+      ],
+      "js": [
+        "src/shared/dom.js",
+        "src/shared/icons.js",
+        "src/pages/login/login.js"
+      ],
+      "run_at": "document_idle"
+    },
+    {
+      "matches": [
+        "https://sigaa.ufopa.edu.br/sigaa/portais/discente/discente.jsf*",
+        "https://sigaa.ufopa.edu.br/sigaa/verPortalDiscente.do*"
+      ],
+      "css": [
+        "src/styles/tokens.css",
+        "src/styles/base.css",
+        "src/styles/accessibility.css",
+        "src/pages/discente/discente.css",
+        "src/pages/discente/tablet.css",
+        "src/pages/discente/mobile-content.css",
+        "src/pages/discente/mobile-nav.css",
+        "src/pages/discente/collapsible.css",
+        "src/pages/discente/turmas-table.css",
+        "src/pages/ava/ava.css"
+      ],
+      "js": [
+        "src/shared/dom.js",
+        "src/shared/icons.js",
+        "src/pages/discente/menu/menu-cells.js",
+        "src/pages/discente/menu/menu-controls.js",
+        "src/pages/discente/menu/menu-hover.js",
+        "src/pages/discente/menu/menu-keyboard.js",
+        "src/pages/discente/menu/menu-observer.js",
+        "src/pages/discente/mobile-width.js",
+        "src/pages/discente/mobile-nav.js",
+        "src/pages/discente/discente.js",
+        "src/pages/discente/collapsible.js",
+        "src/pages/discente/turmas-table.js",
+        "src/pages/ava/ava.js"
+      ],
+      "run_at": "document_idle"
+    },
+    {
+      "matches": [
+        "https://sigaa.ufopa.edu.br/sigaa/ava/index.jsf*"
+      ],
+      "css": [
+        "src/styles/tokens.css",
+        "src/styles/base.css",
+        "src/styles/accessibility.css",
+        "src/pages/ava/ava.css"
+      ],
+      "js": [
+        "src/shared/dom.js",
+        "src/shared/icons.js",
+        "src/pages/ava/ava.js"
+      ],
+      "run_at": "document_idle",
+      "all_frames": true
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+name: Propor uma melhoria
+description: Sugira uma capacidade ou melhoria para o SIGAA MAIS.
+title: "[Feature]: "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Propostas devem descrever uma necessidade real. Não presuma que páginas ou rotas de instituições diferentes sejam iguais.
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problema ou necessidade
+      description: Que tarefa é difícil, confusa ou limitada hoje?
+    validations:
+      required: true
+  - type: textarea
+    id: context
+    attributes:
+      label: Contexto de uso
+      description: Informe perfil, instituição e página se forem conhecidos. Não inclua dados de usuários.
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Solução proposta
+      description: Descreva o resultado esperado, sem prescrever detalhes de implementação desnecessários.
+    validations:
+      required: true
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Alternativas consideradas
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Evidências e impacto
+      description: Anexe apenas materiais anonimizados. Explique frequência e impacto da necessidade.
+  - type: checkboxes
+    id: privacy
+    attributes:
+      label: Privacidade
+      options:
+        - label: Não incluí credenciais, tokens, cookies ou dados pessoais/acadêmicos.
+          required: true
