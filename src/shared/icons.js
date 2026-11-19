@@ -53,7 +53,7 @@ window.SigaaUX.Icons = (() => {
     clipboardCheck:'<rect x="5" y="4" width="14" height="18" rx="2"/><path d="M9 4.5V3h6v1.5M8 11h8m-8 4 2 2 4-4"/>',
     pause:       '<rect x="6" y="4" width="4" height="16" rx="1"/><rect x="14" y="4" width="4" height="16" rx="1"/>',
     play:        '<polygon points="5 3 19 12 5 21 5 3"/>',
-    home:        '<path d="m3 10.5 9-7.5 9 7.5"/><path d="M5 9.5V20h5v-6h4v6h5V9.5"/>',
+    home:        '<path d="M11.25 2.55a1.15 1.15 0 0 1 1.5 0l8.25 6.9V18.8A2.2 2.2 0 0 1 18.8 21h-4.8v-6.2a1.6 1.6 0 0 0-1.6-1.6h-.8a1.6 1.6 0 0 0-1.6 1.6V21H5.2A2.2 2.2 0 0 1 3 18.8V9.45l8.25-6.9Z"/>',
     printer:     '<path d="M6 9V3h12v6"/><path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"/><rect x="6" y="14" width="12" height="8" rx="1"/>',
     refresh:     '<path d="M21 12a9 9 0 0 0-15-6.7L3 8"/><path d="M3 3v5h5"/><path d="M3 12a9 9 0 0 0 15 6.7L21 16"/><path d="M16 16h5v5"/>',
     settings:    '<circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1Z"/>',
@@ -79,6 +79,8 @@ window.SigaaUX.Icons = (() => {
     info:        '<circle cx="12" cy="12" r="9"/><path d="M12 11v5m0-8h.01"/>'
   };
 
+  const filled = new Set(["home"]);
+
   /** Cria elemento <svg> completo com o ícone solicitado. */
   function makeSvg(key, className) {
     const svg = document.createElementNS("http://www.w3.org/2000/svg", "svg");
@@ -91,6 +93,11 @@ window.SigaaUX.Icons = (() => {
     svg.setAttribute("stroke-width", "1.75");
     svg.setAttribute("stroke-linecap", "round");
     svg.setAttribute("stroke-linejoin", "round");
+    if (filled.has(key)) {
+      svg.setAttribute("fill", "currentColor");
+      svg.setAttribute("stroke", "none");
+      svg.classList.add("sigaa-ux-icon-filled");
+    }
     svg.innerHTML = paths[key] || paths.file;
     return svg;
   }

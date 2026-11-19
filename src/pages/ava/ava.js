@@ -18,7 +18,7 @@
   const icons = window.SigaaUX && window.SigaaUX.Icons;
   if (!dom || !icons) return;
 
-  const { safeQuery, safeQueryAll, isVisible } = dom;
+  const { safeQuery, safeQueryAll, isVisible, debounce } = dom;
   const { makeIcon, makeSvg } = icons;
   let generatedId = 0;
 
@@ -107,6 +107,18 @@
         system.prepend(brand);
         system.prepend(makeIcon("brand", "sigaa-ux-ava-brand-mark"));
       }
+      if (!safeQuery(".sigaa-ux-ava-mobile-brand", system)) {
+        const mobileBrand = document.createElement("div");
+        mobileBrand.className = "sigaa-ux-ava-mobile-brand";
+        const mobileTitle = document.createElement("span");
+        mobileTitle.className = "sigaa-ux-ava-mobile-brand-title";
+        mobileTitle.textContent = "UFOPA \u00b7 SIGAA";
+        mobileBrand.append(
+          makeIcon("app", "sigaa-ux-ava-mobile-brand-logo"),
+          mobileTitle
+        );
+        system.prepend(mobileBrand);
+      }
       const tools = safeQuery(".dir", system);
       if (tools) tools.classList.add("sigaa-ux-ava-header-tools");
     }
@@ -193,6 +205,61 @@
     return button;
   }
 
+  function createDrawerSearch() {
+    const wrap = document.createElement("div");
+    wrap.className = "sigaa-ux-ava-drawer-search";
+
+    const icon = document.createElement("span");
+    icon.className = "sigaa-ux-ava-drawer-search-icon";
+    icon.setAttribute("aria-hidden", "true");
+    icon.appendChild(makeIcon("research", "sigaa-ux-ava-drawer-search-svg"));
+
+    const input = document.createElement("input");
+    input.type = "search";
+    input.className = "sigaa-ux-ava-drawer-search-input";
+    input.placeholder = "Buscar categoria ou item...";
+    input.setAttribute("aria-label", "Buscar no menu de navegação");
+    input.setAttribute("autocomplete", "off");
+    input.addEventListener("input", debounce(onDrawerSearch, 120));
+
+    wrap.append(icon, input);
+    return wrap;
+  }
+
+  function onDrawerSearch() {
+    const input = safeQuery(".sigaa-ux-ava-drawer-search-input");
+    if (!input) return;
+    const query = input.value.toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "").trim();
+    const menu = safeQuery("#barraEsquerda");
+    if (!menu) return;
+
+    const panels = menu.querySelectorAll(".rich-panelbar-interior");
+    panels.forEach((panel) => {
+      const header = safeQuery(".rich-panelbar-header, .rich-panelbar-header-act", panel);
+      const categoryLabel = header ? header.textContent.toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "") : "";
+      const categoryMatches = !query || categoryLabel.includes(query);
+      let itemMatches = false;
+
+      const content = safeQuery(".rich-panelbar-content-exterior", panel);
+      const links = panel.querySelectorAll(".rich-panelbar-content a, .rich-panelbar-content-exterior a");
+      links.forEach((link) => {
+        const itemLabel = (link.textContent || "").toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "");
+        const matches = !query || itemLabel.includes(query);
+        link.hidden = !matches;
+        if (matches && query) itemMatches = true;
+      });
+
+      if (query && itemMatches && content) content.style.display = "block";
+      if (!query && content && content.dataset.sigaaUxAvaSearchOpened === "1") {
+        content.style.display = "none";
+        delete content.dataset.sigaaUxAvaSearchOpened;
+      }
+      if (query && itemMatches && content) content.dataset.sigaaUxAvaSearchOpened = "1";
+
+      panel.hidden = Boolean(query) && !categoryMatches && !itemMatches;
+    });
+  }
+
   function createDrawerElements(baseLayout) {
     const menu = safeQuery("#barraEsquerda");
     const aside = safeQuery("#barraDireita");
@@ -200,9 +267,16 @@
       const head = document.createElement("div");
       head.className = "sigaa-ux-ava-drawer-head";
       const title = document.createElement("strong");
-      title.textContent = "Navegação da disciplina";
+      title.className = "sigaa-ux-ava-drawer-title";
+      title.textContent = "Navegação";
       head.append(title, createCloseButton("Fechar menu", "menu"));
       menu.prepend(head);
+    }
+    if (menu && !safeQuery(".sigaa-ux-ava-drawer-search", menu)) {
+      const searchWrap = createDrawerSearch();
+      const head = safeQuery(".sigaa-ux-ava-drawer-head", menu);
+      if (head) head.after(searchWrap);
+      else menu.prepend(searchWrap);
     }
     if (aside && !safeQuery(".sigaa-ux-ava-drawer-head", aside)) {
       const head = document.createElement("div");
@@ -328,6 +402,9 @@
       if (!heading.hasAttribute("tabindex")) heading.setAttribute("tabindex", "0");
       if (!content.id) content.id = createUniqueId("sigaa-ux-ava-topic-content");
       setAttributeIfChanged(heading, "aria-controls", content.id);
+      if (!safeQuery(":scope > .sigaa-ux-ava-collapse-icon", heading)) {
+        heading.appendChild(makeIcon("chevronDown", "sigaa-ux-ava-collapse-icon"));
+      }
       if (!heading.dataset.sigaaUxAvaInitialized) {
         topic.classList.toggle("sigaa-ux-ava-topic-collapsed", mobile);
         heading.dataset.sigaaUxAvaInitialized = "true";
@@ -431,7 +508,8 @@
     if (!element) return null;
     const classes = Array.from(element.classList).join(" ").toLowerCase();
     const label = `${element.getAttribute("aria-label") || ""} ${element.getAttribute("title") || ""}`.toLowerCase();
-    const haystack = `${classes} ${label}`;
+    const identity = `${element.id || ""} ${element.getAttribute("name") || ""}`.toLowerCase();
+    const haystack = `${classes} ${label} ${identity}`;
     if (/(portaldiscente|p[aá]gina inicial|\binicio\b|\bin[ií]cio\b|\bhome\b)/.test(haystack)) return "home";
     if (/(imprimir|print)/.test(haystack)) return "printer";
     if (/(paginad|\blista\b|\blist\b)/.test(haystack)) return "list";
@@ -468,8 +546,6 @@
   function replaceLegacyIcons(root) {
     const scope = root || document;
     queryIncludingRoot('#toggleDireita img[src*="painel_seta_dir.png"]', scope).forEach((img) => replaceLegacyIcon(img, "chevronLeft", "sigaa-ux-ava-svg-icon"));
-    queryIncludingRoot('.rich-stglpanel-marker img[src*="painel_seta_cima.png"]', scope).forEach((img) => replaceLegacyIcon(img, "chevronUp", "sigaa-ux-ava-svg-icon"));
-    queryIncludingRoot('.rich-stglpanel-marker img[src*="painel_seta_baixo.png"]', scope).forEach((img) => replaceLegacyIcon(img, "chevronDown", "sigaa-ux-ava-svg-icon"));
     queryIncludingRoot('img[src*="/porta_arquivos/icones/pdf.png"]', scope).forEach((img) => replaceLegacyIcon(img, "filePdf", "sigaa-ux-ava-file-icon"));
     queryIncludingRoot('img[src*="/porta_arquivos/icones/tarefa.png"]', scope).forEach((img) => replaceLegacyIcon(img, "clipboardCheck", "sigaa-ux-ava-file-icon"));
     queryIncludingRoot('img[src*="/sigaa/img/email_go.png"], img[src*="/sigaa/img/mail_write.gif"]', scope).forEach((img) => replaceLegacyIcon(img, "mail", "sigaa-ux-ava-file-icon"));
@@ -498,6 +574,24 @@
     });
   }
 
+  function decorateSidePanelToggle(heading) {
+    if (!heading) return;
+    let marker = safeQuery(":scope > .rich-stglpanel-marker", heading)
+      || safeQuery(".rich-stglpanel-marker", heading);
+    if (!marker) {
+      marker = document.createElement("span");
+      marker.className = "rich-stglpanel-marker";
+    }
+    marker.classList.add("sigaa-ux-ava-collapse-icon");
+    marker.setAttribute("aria-hidden", "true");
+    const current = safeQuery("svg.sigaa-ux-ava-collapse-svg", marker);
+    if (!current) {
+      marker.textContent = "";
+      marker.appendChild(makeSvg("chevronDown", "sigaa-ux-ava-collapse-svg"));
+    }
+    if (heading.lastChild !== marker) heading.appendChild(marker);
+  }
+
   function decorateDisclosureHeaders() {
     const menuIconMap = [
       ["itemMenuHeaderTurma", "graduation"],
@@ -514,9 +608,17 @@
       if (!content.id) content.id = createUniqueId("sigaa-ux-ava-menu-content");
       const expanded = content.style.display !== "none";
       headers.forEach((header) => {
+        if (header.classList.contains("rich-panelbar-header-act")) return;
         const iconRule = menuIconMap.find(([className]) => header.classList.contains(className));
-        if (iconRule && !safeQuery(":scope > .sigaa-ux-ava-nav-icon", header)) {
-          header.prepend(makeIcon(iconRule[1], "sigaa-ux-ava-nav-icon"));
+        if (!safeQuery(":scope > .sigaa-ux-ava-nav-icon", header)) {
+          header.prepend(makeIcon(iconRule ? iconRule[1] : "more", "sigaa-ux-ava-nav-icon"));
+        }
+        if (!safeQuery(":scope > .sigaa-ux-ava-nav-caret", header)) {
+          const caret = document.createElement("span");
+          caret.className = "sigaa-ux-ava-nav-caret";
+          caret.setAttribute("aria-hidden", "true");
+          caret.appendChild(makeIcon("chevron", "sigaa-ux-ava-nav-caret-svg"));
+          header.appendChild(caret);
         }
         setAttributeIfChanged(header, "role", "button");
         if (!header.hasAttribute("tabindex")) header.setAttribute("tabindex", "0");
@@ -547,6 +649,7 @@
     if (rightToggle) setAttributeIfChanged(rightToggle, "aria-expanded", isRegionExpanded(safeQuery("#barraDireita")));
 
     safeQueryAll("#barraDireita .rich-stglpanel-header").forEach((header) => {
+      decorateSidePanelToggle(header);
       setAttributeIfChanged(header, "role", "button");
       if (!header.hasAttribute("tabindex")) header.setAttribute("tabindex", "0");
       const panel = header.closest(".rich-stglpanel");
@@ -558,6 +661,22 @@
       }
       const label = header.textContent.trim();
       if (label && !header.hasAttribute("aria-label")) header.setAttribute("aria-label", label);
+    });
+  }
+
+  function expandSideSections() {
+    if (isMobileViewport()) return;
+    safeQueryAll("#barraEsquerda .rich-panelbar-interior").forEach((panel) => {
+      if (panel.dataset.sigaaUxAvaAutoExpanded === "true") return;
+      panel.dataset.sigaaUxAvaAutoExpanded = "true";
+      const content = safeQuery(".rich-panelbar-content-exterior", panel);
+      if (content && getComputedStyle(content).display === "none") content.style.display = "block";
+    });
+    safeQueryAll("#barraDireita .rich-stglpanel").forEach((panel) => {
+      if (panel.dataset.sigaaUxAvaAutoExpanded === "true") return;
+      panel.dataset.sigaaUxAvaAutoExpanded = "true";
+      const body = safeQuery(".rich-stglpanel-body", panel);
+      if (body && getComputedStyle(body).display === "none") body.style.display = "block";
     });
   }
 
@@ -702,7 +821,11 @@
     window.addEventListener("resize", () => {
       if (!isMobileViewport()) {
         closeMobileRegions(false);
-        window.requestAnimationFrame(adjustCollapsedDesktopCenter);
+        window.requestAnimationFrame(() => {
+          adjustCollapsedDesktopCenter();
+          expandSideSections();
+          decorateDisclosureHeaders();
+        });
       } else {
         window.requestAnimationFrame(() => {
           decorateMobileAccordions();
@@ -724,6 +847,7 @@
         ensureContentLandmarks();
         addContentSectionHeading();
         decorateCourseActions(baseLayout);
+        expandSideSections();
         decorateDisclosureHeaders();
         decorateMobileAccordions();
         collapseSidePanelsOnMobile();
@@ -732,7 +856,7 @@
         }));
       });
     });
-    observer.observe(baseLayout, { childList: true, subtree: true, attributes: true, attributeFilter: ["style", "src"] });
+    observer.observe(baseLayout, { childList: true, subtree: true, attributes: true, attributeFilter: ["style", "src", "class"] });
     baseLayout.__sigaaUxAvaObserver = observer;
     window.addEventListener("pagehide", () => observer.disconnect(), { once: true });
   }
@@ -744,7 +868,7 @@
 
     const baseLayout = safeQuery("#baseLayout");
     document.body.classList.add(BODY_ACTIVE, "sigaa-ux-active");
-    document.documentElement.classList.add("sigaa-ux-document");
+    document.documentElement.classList.add("sigaa-ux-document", "sigaa-ux-ava-document");
     ensureViewport();
     decorateHeader();
     decorateRegions();
@@ -753,6 +877,7 @@
     ensureContentLandmarks();
     addContentSectionHeading();
     decorateCourseActions(baseLayout);
+    expandSideSections();
     decorateDisclosureHeaders();
     decorateMobileAccordions();
     collapseSidePanelsOnMobile();

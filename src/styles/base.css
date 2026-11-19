@@ -11,6 +11,7 @@ html.sigaa-ux-document {
 }
 
 body.sigaa-ux-discente-active,
+body.sigaa-ux-ava-active,
 body.sigaa-ux-active {
   width: 100% !important;
   max-width: 100% !important;
@@ -27,6 +28,9 @@ body.sigaa-ux-active {
 body.sigaa-ux-discente-active *,
 body.sigaa-ux-discente-active *::before,
 body.sigaa-ux-discente-active *::after,
+body.sigaa-ux-ava-active *,
+body.sigaa-ux-ava-active *::before,
+body.sigaa-ux-ava-active *::after,
 body.sigaa-ux-active *,
 body.sigaa-ux-active *::before,
 body.sigaa-ux-active *::after {
