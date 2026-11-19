@@ -632,19 +632,53 @@ window.SigaaUX.MobileNav = (() => {
   function onSearchInput() {
     if (!drawerEl || !searchInput) return;
     const query = normalize(searchInput.value);
+    const lowerQuery = query.toLowerCase();
 
     drawerEl.querySelectorAll(".sigaa-ux-drawer-category-wrapper").forEach((wrapper) => {
-      const categoryMatches = normalize(wrapper.dataset.categoryLabel).includes(query);
+      const categoryLabel = wrapper.dataset.categoryLabel ? wrapper.dataset.categoryLabel.toLowerCase() : "";
       const submenuItems = Array.from(wrapper.querySelectorAll(".sigaa-ux-drawer-submenu-item"));
       let itemMatches = false;
+      let categoryHasMatch = false;
 
+      // 1. Verifica se a label da categoria corresponde ao termo pesquisado
+      if (categoryLabel && categoryLabel.includes(lowerQuery)) {
+        categoryHasMatch = true;
+      }
+
+      // 2. Verifica se algum item de submenu corresponde ao termo pesquisado
       submenuItems.forEach((item) => {
-        const matches = !query || normalize(item.dataset.itemLabel || item.textContent).includes(query);
+        const itemLabel = item.dataset.itemLabel
+          ? item.dataset.itemLabel.toLowerCase()
+          : (item.textContent || "").trim().toLowerCase();
+        const matches = !query || itemLabel.includes(lowerQuery);
         item.hidden = !matches;
-        if (matches && query) itemMatches = true;
-      });
+        if (matches) itemMatches = true;
+      })
 
-      wrapper.hidden = Boolean(query) && !categoryMatches && !itemMatches;
+      // Logic: hide wrapper only if there's a query AND no category match AND no item match
+      const shouldHide = query && !categoryHasMatch && !itemMatches;
+      wrapper.hidden = shouldHide;
+
+      // 3. Expansão automática: sempre que houver match em categoria OU em itens,
+      // expande o submenu para que o usuário veja as opções disponíveis
+      if (categoryHasMatch || itemMatches) {
+        const submenu = wrapper.querySelector(".sigaa-ux-drawer-submenu");
+        if (submenu) {
+          // Remove display none se estiver aplicado e garante visibilidade
+          submenu.style.display = "block";
+          submenu.classList.add("sigaa-ux-drawer-submenu--open");
+          // Atualiza o estado do botão da categoria
+          const categoryButton = wrapper.querySelector(".sigaa-ux-drawer-category");
+          if (categoryButton) {
+            categoryButton.setAttribute("aria-expanded", "true");
+            // Remove classe de collapse caso esteja aplicada dinamicamente
+            categoryButton.classList.remove("sigaa-ux-ava-news-collapsed");
+          }
+        }
+      }
+
+      // 4. Esconde a wrapper se houver query mas não houver match em categoria nem em itens
+      wrapper.hidden = query && !categoryHasMatch && !itemMatches;
     });
   }
 
