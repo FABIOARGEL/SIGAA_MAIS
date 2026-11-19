@@ -223,6 +223,7 @@ window.SigaaUX.MobileNav = (() => {
     drawerEl = document.createElement("aside");
     drawerEl.className = "sigaa-ux-nav-drawer";
     drawerEl.id = DRAWER_ID;
+    drawerEl.setAttribute("popover", "manual");
     drawerEl.setAttribute("role", "dialog");
     drawerEl.setAttribute("aria-modal", "true");
     drawerEl.setAttribute("aria-hidden", "true");
@@ -559,6 +560,14 @@ window.SigaaUX.MobileNav = (() => {
     previousBodyOverflow = document.body.style.overflow;
     drawerOpen = true;
 
+    if (typeof drawerEl.showPopover === "function") {
+      try {
+        if (!drawerEl.matches(":popover-open")) drawerEl.showPopover();
+      } catch (_) {
+        // Mantém o fallback visual por classes/aria.
+      }
+    }
+
     overlayEl.classList.add("sigaa-ux-drawer-overlay--visible");
     overlayEl.setAttribute("aria-hidden", "false");
     drawerEl.classList.add("sigaa-ux-nav-drawer--open");
@@ -581,6 +590,14 @@ window.SigaaUX.MobileNav = (() => {
   function closeDrawer() {
     if (!drawerEl || !overlayEl || !drawerOpen) return;
     drawerOpen = false;
+
+    if (typeof drawerEl.hidePopover === "function") {
+      try {
+        if (drawerEl.matches(":popover-open")) drawerEl.hidePopover();
+      } catch (_) {
+        // Mantém o fallback visual por classes/aria.
+      }
+    }
 
     overlayEl.classList.remove("sigaa-ux-drawer-overlay--visible");
     overlayEl.setAttribute("aria-hidden", "true");

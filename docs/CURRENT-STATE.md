@@ -14,7 +14,7 @@ A configuração de host e rotas é específica da instalação `sigaa.ufopa.edu
 |---|---|---|---|
 | Login | `src/pages/login/login.js` e `login.css`; rota no manifesto | Implementado no código; validação pendente | Testar campos, envio, links e mensagens em sessão real |
 | Portal inicial do Discente | `src/pages/discente/` e rotas no manifesto | Implementado no código; validação pendente | Testar com sessão discente real |
-| Ambiente da Disciplina | `src/pages/ava/` e `/sigaa/ava/index.jsf*` | Redesign 0.0.4 implementado; fixture Chromium e prévia local com HTML observado aprovadas; sessão autenticada pendente | Validar jQuery UI Layout, JSF/AJAX, modais, impressão e interações autenticadas |
+| Ambiente da Disciplina | `src/pages/ava/` e `/sigaa/ava/index.jsf*` / `/sigaa/ava/PerfilUsuarioAva/form.jsf*` | Redesign 0.0.4 implementado; fixture Chromium e prévia local com HTML observado aprovadas; sessão autenticada pendente | Validar jQuery UI Layout, JSF/AJAX, modais, impressão e interações autenticadas |
 | Menu acadêmico | `src/pages/discente/menu/` | Implementado no código; validação pendente | Conferir menu real, submenus, teclado e destinos |
 | Navegação mobile | `mobile-nav.js`, `mobile-nav.css` e `mobile-content.css` | Implementado no código; validação pendente | Conferir drawer, overlay, foco, Escape e larguras |
 | Ajustes de largura | `mobile-width.js` e `tablet.css` | Implementado no código; validação pendente | Medir overflow e verificar diferentes dispositivos |

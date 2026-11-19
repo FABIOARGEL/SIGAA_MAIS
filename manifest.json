@@ -9,7 +9,8 @@
         "https://sigaa.ufopa.edu.br/sigaa/verTelaLogin.do*",
         "https://sigaa.ufopa.edu.br/sigaa/portais/discente/discente.jsf*",
         "https://sigaa.ufopa.edu.br/sigaa/verPortalDiscente.do*",
-        "https://sigaa.ufopa.edu.br/sigaa/ava/index.jsf*"
+        "https://sigaa.ufopa.edu.br/sigaa/ava/index.jsf*",
+        "https://sigaa.ufopa.edu.br/sigaa/ava/PerfilUsuarioAva/form.jsf*"
       ],
       "js": [
         "src/shared/viewport.js"
@@ -69,7 +70,8 @@
     },
     {
       "matches": [
-        "https://sigaa.ufopa.edu.br/sigaa/ava/index.jsf*"
+        "https://sigaa.ufopa.edu.br/sigaa/ava/index.jsf*",
+        "https://sigaa.ufopa.edu.br/sigaa/ava/PerfilUsuarioAva/form.jsf*"
       ],
       "css": [
         "src/styles/tokens.css",

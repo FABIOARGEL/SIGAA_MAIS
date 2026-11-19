@@ -81,7 +81,7 @@ body.sigaa-ux-discente-active .sigaa-ux-nav-drawer {
     margin: 0 !important;
     overflow: hidden !important;
     color: #fff !important;
-    font-family: var(--sigaa-ux-font, system-ui, sans-serif) !important;
+    font-family: var(--sigaa-ux-font, 'Poppins', system-ui, sans-serif) !important;
     font-size: 14px !important;
     font-weight: 700 !important;
     line-height: 1.25 !important;
@@ -219,7 +219,7 @@ body.sigaa-ux-discente-active .sigaa-ux-nav-drawer {
     flex: 1 1 auto !important;
     margin: 0 !important;
     color: var(--sigaa-ux-ink, #17221d) !important;
-    font-family: var(--sigaa-ux-font, system-ui, sans-serif) !important;
+    font-family: var(--sigaa-ux-font, 'Poppins', system-ui, sans-serif) !important;
     font-size: 17px !important;
     font-weight: 750 !important;
     line-height: 1.3 !important;
@@ -286,7 +286,7 @@ body.sigaa-ux-discente-active .sigaa-ux-nav-drawer {
     box-sizing: border-box !important;
     background: var(--sigaa-ux-canvas, #f6f8f6) !important;
     color: var(--sigaa-ux-ink, #17221d) !important;
-    font-family: var(--sigaa-ux-font, system-ui, sans-serif) !important;
+    font-family: var(--sigaa-ux-font, 'Poppins', system-ui, sans-serif) !important;
     font-size: 14px !important;
   }
 
@@ -342,7 +342,7 @@ body.sigaa-ux-discente-active .sigaa-ux-nav-drawer {
     border-radius: 9px !important;
     background: transparent !important;
     color: var(--sigaa-ux-ink, #17221d) !important;
-    font-family: var(--sigaa-ux-font, system-ui, sans-serif) !important;
+    font-family: var(--sigaa-ux-font, 'Poppins', system-ui, sans-serif) !important;
     font-size: 14px !important;
     font-weight: 650 !important;
     line-height: 1.35 !important;
@@ -431,7 +431,7 @@ body.sigaa-ux-discente-active .sigaa-ux-nav-drawer {
     border-radius: 8px !important;
     background: transparent !important;
     color: var(--sigaa-ux-ink, #27332c) !important;
-    font-family: var(--sigaa-ux-font, system-ui, sans-serif) !important;
+    font-family: var(--sigaa-ux-font, 'Poppins', system-ui, sans-serif) !important;
     font-size: 13.5px !important;
     font-weight: 500 !important;
     line-height: 1.4 !important;
@@ -506,6 +506,26 @@ body.sigaa-ux-discente-active .sigaa-ux-nav-drawer {
   }
 }
 
+/* O menu mobile deve ser uma camada modal independente da página.
+   Ele precisa ficar acima de cards, tabelas e componentes nativos com z-index. */
+@media (max-width: 768px) {
+  body.sigaa-ux-discente-active .sigaa-ux-drawer-overlay {
+    z-index: 2147483646 !important;
+  }
+
+  body.sigaa-ux-discente-active .sigaa-ux-nav-drawer {
+    z-index: 2147483647 !important;
+  }
+
+  body.sigaa-ux-discente-active .sigaa-ux-nav-drawer[popover],
+  body.sigaa-ux-discente-active .sigaa-ux-nav-drawer:popover-open {
+    position: fixed !important;
+    inset: 0 0 0 auto !important;
+    margin: 0 !important;
+    border: 0 !important;
+  }
+}
+
 @media (prefers-reduced-motion: reduce) {
   body.sigaa-ux-discente-active .sigaa-ux-drawer-overlay,
   body.sigaa-ux-discente-active .sigaa-ux-nav-drawer,
@@ -527,6 +547,12 @@ body.sigaa-ux-discente-active .sigaa-ux-nav-drawer {
 
 /* L. Padrão de navegação mobile consistente com o projeto. */
 @media (max-width: 768px) {
+  body.sigaa-ux-discente-active .sigaa-ux-nav-drawer {
+    border: 0 !important;
+    border-left: 0 !important;
+    border-right: 0 !important;
+  }
+
   body.sigaa-ux-discente-active .sigaa-ux-drawer-title {
     display: flex !important;
     flex: 1 1 auto !important;
@@ -606,7 +632,7 @@ body.sigaa-ux-discente-active .sigaa-ux-nav-drawer {
     box-sizing: border-box !important;
     background: var(--sigaa-ux-canvas, #f6f8f6) !important;
     color: var(--sigaa-ux-ink, #17221d) !important;
-    font-family: var(--sigaa-ux-font, system-ui, sans-serif) !important;
+    font-family: var(--sigaa-ux-font, 'Poppins', system-ui, sans-serif) !important;
     font-size: 14px !important;
   }
 
@@ -649,7 +675,7 @@ body.sigaa-ux-discente-active .sigaa-ux-nav-drawer {
     border-radius: 9px !important;
     background: transparent !important;
     color: var(--sigaa-ux-ink, #17221d) !important;
-    font-family: var(--sigaa-ux-font, system-ui, sans-serif) !important;
+    font-family: var(--sigaa-ux-font, 'Poppins', system-ui, sans-serif) !important;
     font-size: 14px !important;
     font-weight: 650 !important;
     line-height: 1.35 !important;
@@ -720,7 +746,7 @@ body.sigaa-ux-discente-active .sigaa-ux-nav-drawer {
     border-radius: 8px !important;
     background: transparent !important;
     color: var(--sigaa-ux-ink, #27332c) !important;
-    font-family: var(--sigaa-ux-font, system-ui, sans-serif) !important;
+    font-family: var(--sigaa-ux-font, 'Poppins', system-ui, sans-serif) !important;
     font-size: 13.5px !important;
     font-weight: 500 !important;
     line-height: 1.4 !important;

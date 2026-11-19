@@ -41,8 +41,14 @@
       safeQuery("#formMenu #barraEsquerda") &&
       safeQuery("#barraDireita") &&
       safeQuery("#conteudo #formAva") &&
-      safeQuery("#menuTurmaVirtual")
+      (safeQuery("#menuTurmaVirtual") ||
+        safeQuery("#formAcoesTurma") ||
+        safeQuery("#painelDadosUsuario"))
     );
+  }
+
+  function isAvaContext() {
+    return window.location.pathname.includes("/ava/") || hasAvaStructure();
   }
 
   function isRegionExpanded(element) {
@@ -244,12 +250,12 @@
       const links = panel.querySelectorAll(".rich-panelbar-content a, .rich-panelbar-content-exterior a");
       links.forEach((link) => {
         const itemLabel = (link.textContent || "").toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "");
-        const matches = !query || itemLabel.includes(query);
+        const matches = !query || categoryMatches || itemLabel.includes(query);
         link.hidden = !matches;
-        if (matches && query) itemMatches = true;
+        if (query && itemLabel.includes(query)) itemMatches = true;
       });
 
-      if (query && itemMatches && content) content.style.display = "block";
+      if (query && (categoryMatches || itemMatches) && content) content.style.display = "block";
       if (!query && content && content.dataset.sigaaUxAvaSearchOpened === "1") {
         content.style.display = "none";
         delete content.dataset.sigaaUxAvaSearchOpened;
@@ -263,6 +269,9 @@
   function createDrawerElements(baseLayout) {
     const menu = safeQuery("#barraEsquerda");
     const aside = safeQuery("#barraDireita");
+    const menuForm = safeQuery("#formMenu");
+    if (menuForm && !menuForm.hasAttribute("popover")) menuForm.setAttribute("popover", "manual");
+    if (aside && !aside.hasAttribute("popover")) aside.setAttribute("popover", "manual");
     if (menu && !safeQuery(".sigaa-ux-ava-drawer-head", menu)) {
       const head = document.createElement("div");
       head.className = "sigaa-ux-ava-drawer-head";
@@ -287,7 +296,7 @@
       aside.prepend(head);
     }
 
-    let backdrop = safeQuery("#sigaa-ux-ava-backdrop", baseLayout);
+    let backdrop = safeQuery("#sigaa-ux-ava-backdrop");
     if (!backdrop) {
       backdrop = document.createElement("button");
       backdrop.type = "button";
@@ -295,8 +304,10 @@
       backdrop.className = "sigaa-ux-ava-backdrop";
       backdrop.setAttribute("aria-label", "Fechar navegação lateral");
       backdrop.setAttribute("tabindex", "-1");
-      baseLayout.appendChild(backdrop);
+      document.body.appendChild(backdrop);
     }
+    if (backdrop.parentNode !== document.body) document.body.appendChild(backdrop);
+    if (!backdrop.hasAttribute("popover")) backdrop.setAttribute("popover", "manual");
   }
 
   function decorateRegions() {
@@ -369,6 +380,176 @@
     safeQueryAll("#formAva input[title], #formAva textarea[title], #formAva select[title], #formAva button[title]").forEach((control) => {
       if (!control.hasAttribute("aria-label")) control.setAttribute("aria-label", control.getAttribute("title"));
     });
+  }
+
+  function decorateFormControls() {
+    const profileTitle = safeQueryAll("#conteudo *").find((element) => {
+      const text = (element.textContent || "").replace(/\s+/g, " ").trim().toLowerCase();
+      return /gerenciar seu perfil para esta turma/.test(text) &&
+        !Array.from(element.children || []).some((child) =>
+          /gerenciar seu perfil para esta turma/.test((child.textContent || "").replace(/\s+/g, " ").trim().toLowerCase())
+        );
+    });
+    const page = safeQuery("#conteudo");
+    const profileRoot = profileTitle && (profileTitle.closest("form") || profileTitle.parentElement);
+    const profileForm = safeQuery("#conteudo form[action*='PerfilUsuarioAva/']") ||
+      safeQuery("#conteudo form:has(legend)");
+    const form = profileForm || safeQuery("#formAva") || profileRoot || page;
+    if (!form) return;
+    form.classList.add("sigaa-ux-ava-form-surface");
+    if (profileForm || profileTitle) form.classList.add("sigaa-ux-ava-profile-form");
+    if (profileTitle) {
+      profileTitle.classList.add("sigaa-ux-ava-profile-title");
+      if (!safeQuery(":scope > .sigaa-ux-ava-profile-icon", profileTitle)) {
+        profileTitle.prepend(makeIcon("fileText", "sigaa-ux-ava-profile-icon"));
+      }
+      if (page) page.classList.add("sigaa-ux-ava-profile-page");
+    }
+
+    safeQueryAll("input, textarea, select", form).forEach((control) => {
+      control.classList.add("sigaa-ux-ava-control");
+      if (!control.hasAttribute("aria-label")) {
+        const label = control.id && safeQuery(`label[for="${CSS.escape(control.id)}"]`, form);
+        if (label) control.setAttribute("aria-label", label.textContent.trim());
+      }
+    });
+
+    safeQueryAll("input[type='submit'], input[type='button'], button, .rich-button, a.button", form).forEach((control) => {
+      control.classList.add("sigaa-ux-ava-form-action");
+      if (!control.hasAttribute("aria-label")) {
+        const label = control.value || control.textContent || control.title;
+        if (label.trim()) control.setAttribute("aria-label", label.trim());
+      }
+    });
+
+    safeQueryAll("iframe, .rich-textarea, .rich-editor, [contenteditable='true']", form).forEach((editor) => {
+      editor.classList.add("sigaa-ux-ava-editor");
+      if (!editor.hasAttribute("title") && !editor.hasAttribute("aria-label")) {
+        editor.setAttribute("aria-label", "Editor de perfil da turma");
+      }
+    });
+
+    safeQueryAll("textarea", form).forEach((textarea) => {
+      textarea.classList.add("sigaa-ux-ava-profile-textarea");
+      if (!textarea.hasAttribute("aria-label")) textarea.setAttribute("aria-label", "Perfil da turma");
+    });
+
+    safeQueryAll(".botoes", form).forEach((actions) => actions.classList.add("sigaa-ux-ava-form-actions"));
+    decorateProfileEditor(form);
+  }
+
+  function resolveEditorIcon(element) {
+    if (typeof element === "string") {
+      const label = element.toLowerCase();
+      return resolveEditorIcon({ getAttribute: (name) => name === "title" ? label : "" });
+    }
+    const label = [
+      element.getAttribute("title"),
+      element.getAttribute("alt"),
+      element.className,
+      element.id,
+      element.getAttribute("src"),
+      element.parentElement && element.parentElement.getAttribute("title")
+    ].filter(Boolean).join(" ").toLowerCase();
+    if (/mce_bold|bold|negrito/.test(label)) return "bold";
+    if (/mce_italic|italic|itálico|italico/.test(label)) return "italic";
+    if (/mce_underline|underline|sublinhado/.test(label)) return "underline";
+    if (/cut|recortar|cortar|scissors/.test(label)) return "cut";
+    if (/copy|copiar/.test(label)) return "copy";
+    if (/paste|colar/.test(label)) return "paste";
+    if (/undo|desfazer/.test(label)) return "undo";
+    if (/redo|refazer/.test(label)) return "redo";
+    if (/justify.?left|esquerda/.test(label)) return "alignLeft";
+    if (/justify.?center|central/.test(label)) return "alignCenter";
+    if (/justify.?right|direita/.test(label)) return "alignRight";
+    if (/justify.?full|justificar/.test(label)) return "alignJustify";
+    if (/bullist|bullet|marcadores|list-bulleted/.test(label)) return "listBulleted";
+    if (/numlist|number|numerada|list-numbered/.test(label)) return "listNumbered";
+    if (/link/.test(label)) return "link";
+    if (/forecolor|cor do texto|cor/.test(label)) return "textColor";
+    if (/search|buscar|find|localizar/.test(label)) return "find";
+    if (/replace|substituir/.test(label)) return "replace";
+    if (/strikethrough|strike|tachado/.test(label)) return "strikethrough";
+    if (/subscript|subscrito/.test(label)) return "subscript";
+    if (/superscript|sobrescrito/.test(label)) return "superscript";
+    if (/charmap|caracter|special-character/.test(label)) return "specialCharacter";
+    if (/highlight|marca-texto|marcador/.test(label)) return "highlight";
+    if (/chevron|arrow|dropdown/.test(label)) return "chevronDown";
+    return null;
+  }
+
+  function decorateProfileEditor(form) {
+    safeQueryAll(".mceLayout, .mceEditor, .mceToolbar", form).forEach((editor) => {
+      editor.classList.add("sigaa-ux-ava-profile-editor");
+    });
+
+    safeQueryAll(".mceButton, .mceButtonEnabled, .mceButtonDisabled", form).forEach((button) => {
+      const label = button.getAttribute("title") ||
+        button.getAttribute("aria-label") ||
+        safeQuery("[title]", button)?.getAttribute("title") ||
+        button.textContent.trim();
+      if (label && !button.hasAttribute("aria-label")) button.setAttribute("aria-label", label);
+      if (label && !button.hasAttribute("title")) button.setAttribute("title", label);
+      button.classList.add("sigaa-ux-ava-editor-button");
+      const legacyIcon = safeQuery(".mceIcon", button);
+      if (legacyIcon) {
+        if (!safeQuery(":scope > .sigaa-ux-ava-editor-icon", legacyIcon)) {
+          const key = resolveEditorIcon(`${button.className} ${legacyIcon.className} ${label}`);
+          if (key) {
+            const svg = makeSvg(key, "sigaa-ux-ava-editor-icon");
+            svg.setAttribute("aria-hidden", "true");
+            legacyIcon.appendChild(svg);
+            legacyIcon.classList.add("sigaa-ux-ava-editor-icon-host");
+            setEditorButtonState(button, key);
+          }
+        }
+        safeQueryAll("img", button).forEach((image) => {
+          image.setAttribute("aria-hidden", "true");
+          image.dataset.sigaaUxAvaLegacy = "true";
+        });
+        return;
+      }
+      if (safeQuery(":scope > .sigaa-ux-ava-editor-icon", button)) return;
+      const key = resolveEditorIcon(`${button.className} ${label}`);
+      if (!key) return;
+      const svg = makeSvg(key, "sigaa-ux-ava-editor-icon");
+      svg.setAttribute("aria-hidden", "true");
+      button.appendChild(svg);
+      setEditorButtonState(button, key);
+      safeQueryAll("img", button).forEach((image) => {
+        image.setAttribute("aria-hidden", "true");
+        image.dataset.sigaaUxAvaLegacy = "true";
+      });
+    });
+
+    safeQueryAll(".mceIcon", form).forEach((icon) => {
+      const button = icon.closest(".mceButton, .mceButtonEnabled, .mceButtonDisabled");
+      if (!button || safeQuery(":scope > .sigaa-ux-ava-editor-icon", icon)) return;
+      const key = resolveEditorIcon(`${button.className} ${icon.className} ${button.getAttribute("title") || ""}`);
+      if (!key) return;
+      const svg = makeSvg(key, "sigaa-ux-ava-editor-icon");
+      svg.setAttribute("aria-hidden", "true");
+      icon.appendChild(svg);
+      icon.classList.add("sigaa-ux-ava-editor-icon-host");
+    });
+
+    safeQueryAll(".mceIframeContainer iframe", form).forEach((iframe) => {
+      iframe.classList.add("sigaa-ux-ava-editor-frame");
+      if (!iframe.hasAttribute("title")) iframe.setAttribute("title", "Área de edição do perfil da turma");
+    });
+  }
+
+  function setEditorButtonState(button, key) {
+    if (/bold|italic|underline|strikethrough/.test(key)) {
+      button.setAttribute("aria-pressed", String(
+        button.classList.contains("mceButtonActive") ||
+        button.classList.contains("mceActive") ||
+        button.getAttribute("aria-pressed") === "true"
+      ));
+    }
+    if (button.classList.contains("mceButtonDisabled") || button.hasAttribute("disabled")) {
+      button.setAttribute("aria-disabled", "true");
+    }
   }
 
   function decorateMobileAccordions() {
@@ -546,9 +727,10 @@
   function replaceLegacyIcons(root) {
     const scope = root || document;
     queryIncludingRoot('#toggleDireita img[src*="painel_seta_dir.png"]', scope).forEach((img) => replaceLegacyIcon(img, "chevronLeft", "sigaa-ux-ava-svg-icon"));
-    queryIncludingRoot('img[src*="/porta_arquivos/icones/pdf.png"]', scope).forEach((img) => replaceLegacyIcon(img, "filePdf", "sigaa-ux-ava-file-icon"));
-    queryIncludingRoot('img[src*="/porta_arquivos/icones/tarefa.png"]', scope).forEach((img) => replaceLegacyIcon(img, "clipboardCheck", "sigaa-ux-ava-file-icon"));
-    queryIncludingRoot('img[src*="/sigaa/img/email_go.png"], img[src*="/sigaa/img/mail_write.gif"]', scope).forEach((img) => replaceLegacyIcon(img, "mail", "sigaa-ux-ava-file-icon"));
+    const contentScope = scope === document ? (safeQuery("#formAva") || document) : scope;
+    queryIncludingRoot('img[src*="/porta_arquivos/icones/pdf.png"]', contentScope).forEach((img) => replaceLegacyIcon(img, "filePdf", "sigaa-ux-ava-file-icon"));
+    queryIncludingRoot('img[src*="/porta_arquivos/icones/tarefa.png"]', contentScope).forEach((img) => replaceLegacyIcon(img, "clipboardCheck", "sigaa-ux-ava-file-icon"));
+    queryIncludingRoot('img[src*="/sigaa/img/email_go.png"], img[src*="/sigaa/img/mail_write.gif"]', contentScope).forEach((img) => replaceLegacyIcon(img, "mail", "sigaa-ux-ava-file-icon"));
     queryIncludingRoot('img.hidelink[src*="/sigaa/img/close.png"]', scope).forEach(decorateFunctionalCloseImage);
 
     const actionIcons = [
@@ -703,12 +885,38 @@
     document.body.classList.toggle(DRAWER_ACTIVE, locked);
   }
 
+  function setTopLayerPopover(element, open) {
+    if (!element) return;
+    const canControlPopover = typeof element.showPopover === "function" &&
+      typeof element.hidePopover === "function";
+    if (!canControlPopover) return;
+
+    try {
+      const isOpen = element.matches(":popover-open");
+      if (open && !isOpen) element.showPopover();
+      if (!open && isOpen) element.hidePopover();
+    } catch (_) {
+      // CSS classes continuam como fallback nos navegadores sem suporte completo.
+    }
+  }
+
   function toggleMobileRegion(button) {
     const stateClass = button.dataset.avaToggle;
     if (!stateClass) return;
     const opening = !document.body.classList.contains(stateClass);
+    setTopLayerPopover(safeQuery("#formMenu"), false);
+    setTopLayerPopover(safeQuery("#barraDireita"), false);
+    setTopLayerPopover(safeQuery("#sigaa-ux-ava-backdrop"), false);
     document.body.classList.remove(MENU_OPEN, ASIDE_OPEN);
     if (opening) document.body.classList.add(stateClass);
+    if (opening) {
+      const backdrop = safeQuery("#sigaa-ux-ava-backdrop");
+      setTopLayerPopover(backdrop, true);
+      const target = stateClass === MENU_OPEN
+        ? safeQuery("#formMenu")
+        : safeQuery("#barraDireita");
+      setTopLayerPopover(target, true);
+    }
     lockDrawerScroll(opening);
     syncToolbarState();
 
@@ -724,6 +932,9 @@
     const hadMenu = document.body.classList.contains(MENU_OPEN);
     const hadAside = document.body.classList.contains(ASIDE_OPEN);
     document.body.classList.remove(MENU_OPEN, ASIDE_OPEN);
+    setTopLayerPopover(safeQuery("#formMenu"), false);
+    setTopLayerPopover(safeQuery("#barraDireita"), false);
+    setTopLayerPopover(safeQuery("#sigaa-ux-ava-backdrop"), false);
     lockDrawerScroll(false);
     syncToolbarState();
     if (!restoreFocus) return;
@@ -763,6 +974,12 @@
   function bindInteractions(baseLayout) {
     if (baseLayout.dataset.sigaaUxAvaEvents === "bound") return;
     baseLayout.dataset.sigaaUxAvaEvents = "bound";
+
+    document.addEventListener("click", (event) => {
+      if (event.target.closest("#sigaa-ux-ava-backdrop")) {
+        closeMobileRegions(true);
+      }
+    });
 
     baseLayout.addEventListener("click", (event) => {
       const toggle = event.target.closest("[data-ava-toggle]");
@@ -839,21 +1056,20 @@
   function observeDynamicContent(baseLayout) {
     if (baseLayout.__sigaaUxAvaObserver) return;
     let scheduled = false;
-    const observer = new MutationObserver((records) => {
+    const observer = new MutationObserver(() => {
       if (scheduled) return;
       scheduled = true;
       window.requestAnimationFrame(() => {
         scheduled = false;
         ensureContentLandmarks();
+        decorateFormControls();
         addContentSectionHeading();
         decorateCourseActions(baseLayout);
         expandSideSections();
         decorateDisclosureHeaders();
         decorateMobileAccordions();
         collapseSidePanelsOnMobile();
-        records.forEach((record) => record.addedNodes && record.addedNodes.forEach((node) => {
-          if (node.nodeType === 1) replaceLegacyIcons(node);
-        }));
+        replaceLegacyIcons(baseLayout);
       });
     });
     observer.observe(baseLayout, { childList: true, subtree: true, attributes: true, attributeFilter: ["style", "src", "class"] });
@@ -862,11 +1078,11 @@
   }
 
   function init() {
-    if (!document.body || !hasAvaStructure()) return false;
+    const baseLayout = safeQuery("#baseLayout");
+    if (!document.body || !baseLayout || !isAvaContext()) return false;
     if (document.body.classList.contains(BODY_ACTIVE)) return true;
     deactivatePortalDecorators();
 
-    const baseLayout = safeQuery("#baseLayout");
     document.body.classList.add(BODY_ACTIVE, "sigaa-ux-active");
     document.documentElement.classList.add("sigaa-ux-document", "sigaa-ux-ava-document");
     ensureViewport();
@@ -875,6 +1091,7 @@
     createToolbar(baseLayout);
     createDrawerElements(baseLayout);
     ensureContentLandmarks();
+    decorateFormControls();
     addContentSectionHeading();
     decorateCourseActions(baseLayout);
     expandSideSections();

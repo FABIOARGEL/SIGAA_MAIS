@@ -30,11 +30,13 @@ def main() -> int:
     manifest = __import__("json").loads((ROOT / "manifest.json").read_text(encoding="utf-8"))
     ava_blocks = [block for block in manifest["content_scripts"] if "src/pages/ava/ava.js" in block.get("js", [])]
     assert ava_blocks, "Módulo AVA não está declarado no Manifest V3"
+    ava_matches = set().union(*(set(block.get("matches", [])) for block in ava_blocks))
+    assert "https://sigaa.ufopa.edu.br/sigaa/ava/PerfilUsuarioAva/form.jsf*" in ava_matches, "PerfilUsuarioAva deve carregar o módulo AVA"
     assert any(block.get("all_frames") is True for block in ava_blocks), "Rota AVA deve alcançar frames correspondentes"
     portal_blocks = [block for block in manifest["content_scripts"] if "src/pages/discente/discente.js" in block.get("js", [])]
     assert any("src/pages/ava/ava.js" in block.get("js", []) and "src/pages/ava/ava.css" in block.get("css", []) for block in portal_blocks), "Portal não carrega suporte estrutural ao AVA"
-    assert "hasAvaStructure()" in ava_source and "isAvaRoute" not in ava_source, "AVA deve ser identificado pela estrutura DOM"
-    assert "!hasAvaStructure" in discente_source, "Portal deve evitar ativação sobre a Turma Virtual"
+    assert "isAvaContext()" in ava_source and '"/ava/"' in ava_source, "AVA deve reconhecer a rota específica e a estrutura DOM"
+    assert "isAvaRoute" in discente_source and "!isAvaRoute" in discente_source, "Portal deve evitar ativação sobre a rota AVA"
 
     errors: list[str] = []
     chromium_path = os.environ.get("CHROMIUM_PATH") or shutil.which("chromium") or shutil.which("chromium-browser")
@@ -171,6 +173,26 @@ def main() -> int:
         assert page.locator("#sigaa-ux-ava-backdrop").is_visible()
         assert page.locator("#formMenu").evaluate("e => getComputedStyle(e).position === 'fixed'")
 
+        # A busca deve localizar tanto itens quanto suas categorias.
+        search = page.locator("#barraEsquerda .sigaa-ux-ava-drawer-search-input")
+        search.fill("Arquivos")
+        page.wait_for_function(
+            "document.querySelector('#barraEsquerda .rich-panelbar-interior').hidden === true && "
+            "document.querySelector('#barraEsquerda .rich-panelbar-interior:nth-of-type(2)')"
+            ".querySelector('.rich-panelbar-content a').hidden === false"
+        )
+        assert page.locator("#barraEsquerda .rich-panelbar-interior").first.is_hidden()
+        assert not page.locator("#barraEsquerda .rich-panelbar-interior").nth(1).is_hidden()
+        search.fill("Materiais")
+        page.wait_for_function(
+            "document.querySelector('#barraEsquerda .rich-panelbar-interior:nth-of-type(2)')"
+            ".querySelector('.rich-panelbar-content a').hidden === false"
+        )
+        search.fill("")
+        page.wait_for_function(
+            "document.querySelector('#barraEsquerda .rich-panelbar-interior').hidden === false"
+        )
+
         # Enter dispara o click legado do cabeçalho RichFaces (fixture simula o widget).
         page.locator("#barraEsquerda .rich-panelbar-header").first.focus()
         page.keyboard.press("Enter")
@@ -252,19 +274,19 @@ def main() -> int:
         assert page.locator("#cabecalho > div:not(#info-sistema)").evaluate("e => e.getBoundingClientRect().height") >= 80
         assert page.locator("#menuTurmaVirtual .sigaa-ux-ava-action-button").first.evaluate("e => e.getBoundingClientRect().height") >= 34
 
-        # O acionador legado de recolher o painel permanece acessível por teclado.
-        legacy_toggle = page.locator("#toggleDireita")
-        assert legacy_toggle.get_attribute("role") == "button"
-        assert legacy_toggle.get_attribute("aria-controls") == "barraDireita"
-        legacy_toggle.focus()
-        page.keyboard.press("Enter")
-        page.wait_for_timeout(40)
-        assert page.evaluate("window.__rightToggleAction") == 1
-        assert legacy_toggle.get_attribute("aria-expanded") == "true"
-        page.keyboard.press("Space")
-        page.wait_for_timeout(40)
-        assert page.evaluate("window.__rightToggleAction") == 2
-        assert legacy_toggle.get_attribute("aria-expanded") == "true"
+        # A faixa legada com a seta foi removida, incluindo o espaço da tabela.
+        assert page.locator("#toggleDireita").evaluate("e => getComputedStyle(e).display === 'none'")
+        assert page.locator("#barraDireita > table:first-of-type").evaluate("e => getComputedStyle(e).display === 'none'")
+
+        # O contorno externo do menu foi removido sem apagar as bordas internas.
+        assert page.locator("#formMenu").evaluate(
+            "e => getComputedStyle(e).borderTopWidth === '0px' && "
+            "getComputedStyle(e).outlineWidth === '0px' && "
+            "getComputedStyle(e).boxShadow === 'none'"
+        )
+        assert page.locator("#barraEsquerda .rich-panelbar-interior").first.evaluate(
+            "e => getComputedStyle(e).borderTopWidth === '1px'"
+        )
 
         browser.close()
 

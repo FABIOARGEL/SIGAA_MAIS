@@ -4,7 +4,7 @@
 body.sigaa-ux-ava-active {
   --sigaa-ux-ava-sidebar-width: 218px;
   --sigaa-ux-ava-aside-width: 270px;
-  background: var(--sigaa-ux-canvas) !important;
+  background: #ffffff !important;
   color: var(--sigaa-ux-ink) !important;
 }
 
@@ -251,6 +251,23 @@ body.sigaa-ux-ava-active #conteudo {
   font-size: var(--sigaa-ux-size-base) !important;
 }
 
+/* O contorno externo legado do formulÃ¡rio de navegaÃ§Ã£o nÃ£o pertence ao card.
+   As bordas internas de cada grupo do menu continuam intactas. */
+body.sigaa-ux-ava-active #formMenu,
+body.sigaa-ux-ava-active #formMenu.sigaa-ux-ava-menu-form {
+  border: 0 !important;
+  outline: 0 !important;
+  box-shadow: none !important;
+}
+
+body.sigaa-ux-ava-active #formMenu::before,
+body.sigaa-ux-ava-active #formMenu::after {
+  content: none !important;
+  border: 0 !important;
+  outline: 0 !important;
+  box-shadow: none !important;
+}
+
 body.sigaa-ux-ava-active #barraEsquerda {
   /* A largura desktop pertence ao jQuery UI Layout legado. */
   padding: 10px !important;
@@ -388,7 +405,6 @@ body.sigaa-ux-ava-active #ultimaNoticia {
   padding: 16px 18px !important;
   color: var(--sigaa-ux-ink) !important;
   border: 1px solid var(--sigaa-ux-brand-200) !important;
-  border-left: 4px solid var(--sigaa-ux-brand-500) !important;
   border-radius: var(--sigaa-ux-radius-lg) !important;
   background: var(--sigaa-ux-brand-50) !important;
   box-shadow: var(--sigaa-ux-shadow-sm) !important;
@@ -503,14 +519,11 @@ body.sigaa-ux-ava-active #barraDireita {
   box-shadow: var(--sigaa-ux-shadow-sm) !important;
 }
 
-body.sigaa-ux-ava-active #toggleDireita {
-  height: 34px !important;
-  padding: 5px 8px !important;
-  color: var(--sigaa-ux-brand-900) !important;
-  border: 0 !important;
-  border-radius: var(--sigaa-ux-radius-sm) !important;
-  background: var(--sigaa-ux-brand-50) !important;
-  cursor: pointer !important;
+/* A faixa legada com a seta foi substituída pelo título do painel.
+   Ocultar o acionador e sua tabela elimina também o espaço reservado. */
+body.sigaa-ux-ava-active #toggleDireita,
+body.sigaa-ux-ava-active #barraDireita > table:first-of-type {
+  display: none !important;
 }
 
 body.sigaa-ux-ava-active .sigaa-ux-ava-side-panel {
@@ -864,6 +877,575 @@ body.sigaa-ux-ava-active [role="button"]:focus-visible {
   body.sigaa-ux-ava-active #baseLayout > .rich-mpnl-mask-div,
   body.sigaa-ux-ava-active #baseLayout > .rich-mpnl-panel {
     position: absolute !important;
+  }
+}
+
+/* L. Formulários acadêmicos e editor RichFaces. Os nós JSF permanecem intactos. */
+body.sigaa-ux-ava-active #formAva.sigaa-ux-ava-form-surface {
+  position: relative !important;
+  max-width: 1040px !important;
+  margin: 0 auto !important;
+  padding: clamp(18px, 3vw, 34px) !important;
+  border: 1px solid var(--sigaa-ux-line, #dce7e1) !important;
+  border-radius: 20px !important;
+  background: var(--sigaa-ux-surface, #fff) !important;
+  box-shadow: 0 12px 30px rgba(20, 52, 40, .08) !important;
+}
+
+body.sigaa-ux-ava-active form.sigaa-ux-ava-form-surface {
+  display: block !important;
+  width: min(100%, 980px) !important;
+  max-width: 980px !important;
+  margin: 0 auto !important;
+  padding: clamp(20px, 4vw, 40px) !important;
+  border: 1px solid var(--sigaa-ux-line, #dce7e1) !important;
+  border-radius: 20px !important;
+  background: var(--sigaa-ux-surface, #fff) !important;
+  box-shadow: 0 14px 34px rgba(20, 52, 40, .1) !important;
+  box-sizing: border-box !important;
+}
+
+body.sigaa-ux-ava-active form.sigaa-ux-ava-form-surface fieldset {
+  min-width: 0 !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  border: 0 !important;
+}
+
+body.sigaa-ux-ava-active form.sigaa-ux-ava-form-surface legend,
+body.sigaa-ux-ava-active .sigaa-ux-ava-profile-title {
+  display: flex !important;
+  align-items: center !important;
+  gap: 12px !important;
+  width: 100% !important;
+  margin: 0 0 28px !important;
+  padding: 0 0 16px !important;
+  color: var(--sigaa-ux-brand-900, #173b32) !important;
+  border-bottom: 2px solid var(--sigaa-ux-brand-200, #b9d8c8) !important;
+  font-size: clamp(19px, 2.4vw, 28px) !important;
+  font-weight: 800 !important;
+  line-height: 1.25 !important;
+  box-sizing: border-box !important;
+}
+
+body.sigaa-ux-ava-active form.sigaa-ux-ava-form-surface legend .sigaa-ux-ava-profile-icon,
+body.sigaa-ux-ava-active .sigaa-ux-ava-profile-title .sigaa-ux-ava-profile-icon {
+  flex: 0 0 28px !important;
+  width: 28px !important;
+  height: 28px !important;
+  padding: 6px !important;
+  color: #fff !important;
+  border-radius: 8px !important;
+  background: var(--sigaa-ux-brand-600, #34785f) !important;
+  box-sizing: border-box !important;
+}
+
+body.sigaa-ux-ava-active form.sigaa-ux-ava-form-surface ul.form {
+  display: block !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  list-style: none !important;
+}
+
+body.sigaa-ux-ava-active form.sigaa-ux-ava-form-surface ul.form > li {
+  display: grid !important;
+  grid-template-columns: minmax(100px, 150px) minmax(0, 1fr) !important;
+  gap: 14px !important;
+  align-items: start !important;
+  margin: 0 !important;
+  padding: 0 !important;
+}
+
+body.sigaa-ux-ava-active form.sigaa-ux-ava-form-surface ul.form label {
+  padding-top: 12px !important;
+  color: var(--sigaa-ux-ink, #17221d) !important;
+  font-size: 14px !important;
+  font-weight: 700 !important;
+}
+
+body.sigaa-ux-ava-active form.sigaa-ux-ava-form-surface textarea.sigaa-ux-ava-profile-textarea {
+  display: block !important;
+  width: 100% !important;
+  min-height: 220px !important;
+  resize: vertical !important;
+  padding: 14px 16px !important;
+  color: var(--sigaa-ux-ink, #17221d) !important;
+  border: 1px solid var(--sigaa-ux-line, #cbd9d1) !important;
+  border-radius: 12px !important;
+  background: #fff !important;
+  font: inherit !important;
+  line-height: 1.6 !important;
+  box-shadow: inset 0 1px 2px rgba(20, 52, 40, .04) !important;
+  box-sizing: border-box !important;
+}
+
+body.sigaa-ux-ava-active form.sigaa-ux-ava-form-surface textarea.sigaa-ux-ava-profile-textarea:focus {
+  border-color: var(--sigaa-ux-brand-500, #4a9a78) !important;
+  outline: 3px solid rgba(74, 154, 120, .25) !important;
+  outline-offset: 2px !important;
+}
+
+body.sigaa-ux-ava-active form.sigaa-ux-ava-form-surface .mceEditor,
+body.sigaa-ux-ava-active form.sigaa-ux-ava-form-surface .mceLayout,
+body.sigaa-ux-ava-active form.sigaa-ux-ava-form-surface table.mceLayout {
+  width: 100% !important;
+  max-width: 100% !important;
+  border: 1px solid var(--sigaa-ux-line, #cbd9d1) !important;
+  border-radius: 12px !important;
+  overflow: hidden !important;
+  background: #fff !important;
+  box-sizing: border-box !important;
+}
+
+body.sigaa-ux-ava-active form.sigaa-ux-ava-form-surface .mceToolbar,
+body.sigaa-ux-ava-active form.sigaa-ux-ava-form-surface .mceToolbar td {
+  min-height: 42px !important;
+  background: var(--sigaa-ux-surface-soft, #f4f8f6) !important;
+  border-color: var(--sigaa-ux-line, #dce7e1) !important;
+}
+
+body.sigaa-ux-ava-active form.sigaa-ux-ava-form-surface .mceIframeContainer iframe {
+  display: block !important;
+  width: 100% !important;
+  min-height: 240px !important;
+  border: 0 !important;
+}
+
+body.sigaa-ux-ava-active form.sigaa-ux-ava-form-surface .botoes.sigaa-ux-ava-form-actions {
+  margin-top: 28px !important;
+  padding-top: 20px !important;
+  border-top: 1px solid var(--sigaa-ux-line, #dce7e1) !important;
+  text-align: center !important;
+}
+
+body.sigaa-ux-ava-active form.sigaa-ux-ava-form-surface .botoes input[type="submit"] {
+  min-width: 112px !important;
+  min-height: 44px !important;
+  margin: 0 4px !important;
+  padding: 10px 18px !important;
+  border: 1px solid var(--sigaa-ux-brand-700, #276246) !important;
+  border-radius: 10px !important;
+  color: #fff !important;
+  background: var(--sigaa-ux-brand-700, #276246) !important;
+  font: inherit !important;
+  font-weight: 700 !important;
+  cursor: pointer !important;
+}
+
+body.sigaa-ux-ava-active form.sigaa-ux-ava-form-surface .botoes input[type="submit"][value="Cancelar"] {
+  color: var(--sigaa-ux-brand-900, #173b32) !important;
+  background: var(--sigaa-ux-surface, #fff) !important;
+}
+
+body.sigaa-ux-ava-active form.sigaa-ux-ava-form-surface .botoes input[type="submit"]:hover {
+  filter: brightness(.94) !important;
+  transform: translateY(-1px) !important;
+}
+
+body.sigaa-ux-ava-active form.sigaa-ux-ava-form-surface .required-items {
+  margin-top: 14px !important;
+  color: var(--sigaa-ux-muted, #66736c) !important;
+  font-size: 13px !important;
+}
+
+@media (max-width: 600px) {
+  body.sigaa-ux-ava-active form.sigaa-ux-ava-form-surface ul.form > li {
+    grid-template-columns: 1fr !important;
+    gap: 6px !important;
+  }
+
+  body.sigaa-ux-ava-active form.sigaa-ux-ava-form-surface ul.form label {
+    padding-top: 0 !important;
+  }
+
+  body.sigaa-ux-ava-active form.sigaa-ux-ava-form-surface .botoes input[type="submit"] {
+    display: block !important;
+    width: 100% !important;
+    margin: 8px 0 !important;
+  }
+}
+
+/* Editor de perfil: um único campo visual, mantendo o textarea JSF como origem. */
+body.sigaa-ux-ava-active form.sigaa-ux-ava-profile-form {
+  width: min(100%, 980px) !important;
+  max-width: 980px !important;
+  margin: 0 auto !important;
+  padding: clamp(22px, 4vw, 42px) !important;
+  border: 1px solid var(--sigaa-ux-line, #dce7e1) !important;
+  border-radius: 22px !important;
+  background: var(--sigaa-ux-surface, #fff) !important;
+  box-shadow: 0 16px 38px rgba(20, 52, 40, .1) !important;
+  box-sizing: border-box !important;
+}
+
+body.sigaa-ux-ava-active form.sigaa-ux-ava-profile-form fieldset {
+  display: block !important;
+  min-width: 0 !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  border: 0 !important;
+}
+
+body.sigaa-ux-ava-active form.sigaa-ux-ava-profile-form legend {
+  display: flex !important;
+  width: 100% !important;
+  align-items: center !important;
+  gap: 12px !important;
+  margin: 0 0 32px !important;
+  padding: 0 0 16px !important;
+  color: var(--sigaa-ux-brand-900, #173b32) !important;
+  border-bottom: 2px solid var(--sigaa-ux-brand-200, #b9d8c8) !important;
+  font-size: clamp(20px, 2.5vw, 29px) !important;
+  font-weight: 800 !important;
+  line-height: 1.25 !important;
+}
+
+body.sigaa-ux-ava-active form.sigaa-ux-ava-profile-form ul.form > li {
+  display: grid !important;
+  grid-template-columns: minmax(100px, 140px) minmax(0, 1fr) !important;
+  gap: 18px !important;
+  align-items: start !important;
+}
+
+body.sigaa-ux-ava-active form.sigaa-ux-ava-profile-form ul.form > li > label {
+  padding-top: 13px !important;
+  color: var(--sigaa-ux-ink, #17221d) !important;
+  font-size: 15px !important;
+  font-weight: 750 !important;
+}
+
+body.sigaa-ux-ava-active form.sigaa-ux-ava-profile-form textarea.sigaa-ux-ava-profile-textarea {
+  min-height: 250px !important;
+  padding: 14px 16px !important;
+  resize: vertical !important;
+}
+
+body.sigaa-ux-ava-active form.sigaa-ux-ava-profile-form:has(.mceLayout) textarea.sigaa-ux-ava-profile-textarea {
+  display: none !important;
+}
+
+body.sigaa-ux-ava-active form.sigaa-ux-ava-profile-form .mceEditor,
+body.sigaa-ux-ava-active form.sigaa-ux-ava-profile-form .mceLayout,
+body.sigaa-ux-ava-active form.sigaa-ux-ava-profile-form table.mceLayout {
+  display: table !important;
+  width: 100% !important;
+  max-width: 100% !important;
+  table-layout: fixed !important;
+  border: 1px solid var(--sigaa-ux-line, #cbd9d1) !important;
+  border-radius: 14px !important;
+  overflow: hidden !important;
+  background: #fff !important;
+  box-shadow: 0 4px 14px rgba(20, 52, 40, .06) !important;
+  box-sizing: border-box !important;
+}
+
+body.sigaa-ux-ava-active form.sigaa-ux-ava-profile-form .mceToolbar,
+body.sigaa-ux-ava-active form.sigaa-ux-ava-profile-form .mceToolbar > tbody > tr > td {
+  height: 48px !important;
+  padding: 5px 8px !important;
+  border: 0 !important;
+  border-bottom: 1px solid var(--sigaa-ux-line, #e1ebe5) !important;
+  background: var(--sigaa-ux-surface-soft, #f4f8f6) !important;
+  vertical-align: middle !important;
+  box-sizing: border-box !important;
+}
+
+body.sigaa-ux-ava-active form.sigaa-ux-ava-profile-form .mceButton,
+body.sigaa-ux-ava-active form.sigaa-ux-ava-profile-form .mceButtonEnabled,
+body.sigaa-ux-ava-active form.sigaa-ux-ava-profile-form .mceButtonDisabled {
+  display: inline-flex !important;
+  width: 34px !important;
+  height: 34px !important;
+  align-items: center !important;
+  justify-content: center !important;
+  margin: 0 2px !important;
+  padding: 0 !important;
+  border: 1px solid transparent !important;
+  border-radius: 8px !important;
+  background: transparent !important;
+  color: var(--sigaa-ux-ink, #27332c) !important;
+  cursor: pointer !important;
+  vertical-align: middle !important;
+  font-size: 0 !important;
+}
+
+body.sigaa-ux-ava-active form.sigaa-ux-ava-profile-form .mceIcon,
+body.sigaa-ux-ava-active form.sigaa-ux-ava-profile-form .mceIconDisabled {
+  display: inline-flex !important;
+  width: 20px !important;
+  height: 20px !important;
+  align-items: center !important;
+  justify-content: center !important;
+  background: none !important;
+  background-image: none !important;
+  font-size: 0 !important;
+}
+
+body.sigaa-ux-ava-active form.sigaa-ux-ava-profile-form .sigaa-ux-ava-editor-icon-host {
+  background: none !important;
+  background-image: none !important;
+}
+
+body.sigaa-ux-ava-active form.sigaa-ux-ava-profile-form .mceButton:hover,
+body.sigaa-ux-ava-active form.sigaa-ux-ava-profile-form .mceButtonEnabled:hover {
+  border-color: var(--sigaa-ux-brand-200, #b9d8c8) !important;
+  background: var(--sigaa-ux-brand-50, #edf5f0) !important;
+  color: var(--sigaa-ux-brand-900, #173b32) !important;
+}
+
+body.sigaa-ux-ava-active form.sigaa-ux-ava-profile-form .mceButton img,
+body.sigaa-ux-ava-active form.sigaa-ux-ava-profile-form .mceButtonEnabled img,
+body.sigaa-ux-ava-active form.sigaa-ux-ava-profile-form .mceButtonDisabled img,
+body.sigaa-ux-ava-active form.sigaa-ux-ava-profile-form .mceButton[style*="background-image"],
+body.sigaa-ux-ava-active form.sigaa-ux-ava-profile-form .mceButtonEnabled[style*="background-image"],
+body.sigaa-ux-ava-active form.sigaa-ux-ava-profile-form .mceButtonDisabled[style*="background-image"] {
+  display: none !important;
+  background-image: none !important;
+}
+
+body.sigaa-ux-ava-active form.sigaa-ux-ava-profile-form .mceButton,
+body.sigaa-ux-ava-active form.sigaa-ux-ava-profile-form .mceButtonEnabled,
+body.sigaa-ux-ava-active form.sigaa-ux-ava-profile-form .mceButtonDisabled {
+  background-image: none !important;
+}
+
+body.sigaa-ux-ava-active form.sigaa-ux-ava-profile-form .sigaa-ux-ava-editor-icon {
+  display: block !important;
+  width: 17px !important;
+  height: 17px !important;
+  fill: none !important;
+  stroke: currentColor !important;
+  stroke-width: 1.7 !important;
+  stroke-linecap: round !important;
+  stroke-linejoin: round !important;
+  pointer-events: none !important;
+}
+
+body.sigaa-ux-ava-active form.sigaa-ux-ava-profile-form .mceIframeContainer,
+body.sigaa-ux-ava-active form.sigaa-ux-ava-profile-form .mceIframeContainer iframe,
+body.sigaa-ux-ava-active form.sigaa-ux-ava-profile-form iframe.sigaa-ux-ava-editor-frame {
+  display: block !important;
+  width: 100% !important;
+  min-height: 280px !important;
+  height: 280px !important;
+  border: 0 !important;
+  background: #fff !important;
+  box-sizing: border-box !important;
+}
+
+body.sigaa-ux-ava-active form.sigaa-ux-ava-profile-form .botoes.sigaa-ux-ava-form-actions {
+  margin-top: 30px !important;
+  padding-top: 22px !important;
+  border-top: 1px solid var(--sigaa-ux-line, #dce7e1) !important;
+}
+
+body.sigaa-ux-ava-active form.sigaa-ux-ava-profile-form .botoes input[type="submit"] {
+  min-width: 116px !important;
+  min-height: 44px !important;
+  margin: 0 4px !important;
+  padding: 10px 18px !important;
+  border: 1px solid var(--sigaa-ux-brand-700, #276246) !important;
+  border-radius: 10px !important;
+  color: #fff !important;
+  background: var(--sigaa-ux-brand-700, #276246) !important;
+  font: inherit !important;
+  font-weight: 700 !important;
+  cursor: pointer !important;
+}
+
+body.sigaa-ux-ava-active form.sigaa-ux-ava-profile-form .botoes input[type="submit"][value="Cancelar"] {
+  color: var(--sigaa-ux-brand-900, #173b32) !important;
+  background: var(--sigaa-ux-surface, #fff) !important;
+}
+
+body.sigaa-ux-ava-active form.sigaa-ux-ava-profile-form .botoes input[type="submit"]:focus-visible,
+body.sigaa-ux-ava-active form.sigaa-ux-ava-profile-form .mceButton:focus-visible {
+  outline: 3px solid var(--sigaa-ux-focus-color, #8bd5b2) !important;
+  outline-offset: 3px !important;
+}
+
+@media (max-width: 640px) {
+  body.sigaa-ux-ava-active form.sigaa-ux-ava-profile-form {
+    padding: 20px 14px !important;
+    border-radius: 16px !important;
+  }
+
+  body.sigaa-ux-ava-active form.sigaa-ux-ava-profile-form ul.form > li {
+    grid-template-columns: 1fr !important;
+    gap: 7px !important;
+  }
+
+  body.sigaa-ux-ava-active form.sigaa-ux-ava-profile-form ul.form > li > label {
+    padding-top: 0 !important;
+  }
+
+  body.sigaa-ux-ava-active form.sigaa-ux-ava-profile-form .mceToolbar {
+    height: auto !important;
+    min-height: 48px !important;
+  }
+
+  body.sigaa-ux-ava-active form.sigaa-ux-ava-profile-form .mceIframeContainer iframe,
+  body.sigaa-ux-ava-active form.sigaa-ux-ava-profile-form iframe.sigaa-ux-ava-editor-frame {
+    min-height: 240px !important;
+    height: 240px !important;
+  }
+
+  body.sigaa-ux-ava-active form.sigaa-ux-ava-profile-form .botoes input[type="submit"] {
+    display: block !important;
+    width: 100% !important;
+    margin: 8px 0 !important;
+  }
+}
+
+body.sigaa-ux-ava-active #conteudo.sigaa-ux-ava-profile-page {
+  padding: clamp(16px, 3vw, 36px) !important;
+  background: linear-gradient(135deg, var(--sigaa-ux-canvas, #f4f8f6), #fff) !important;
+}
+
+body.sigaa-ux-ava-active .sigaa-ux-ava-profile-title {
+  display: flex !important;
+  align-items: center !important;
+  gap: 12px !important;
+  margin: 0 0 24px !important;
+  padding: 0 0 14px !important;
+  color: var(--sigaa-ux-brand-900, #173b32) !important;
+  border-bottom: 2px solid var(--sigaa-ux-brand-200, #b9d8c8) !important;
+  font-size: clamp(18px, 2vw, 24px) !important;
+  font-weight: 800 !important;
+  line-height: 1.3 !important;
+}
+
+body.sigaa-ux-ava-active .sigaa-ux-ava-profile-title::before {
+  content: "" !important;
+  flex: 0 0 8px !important;
+  width: 8px !important;
+  height: 28px !important;
+  border-radius: 999px !important;
+  background: var(--sigaa-ux-brand-600, #34785f) !important;
+}
+
+body.sigaa-ux-ava-active .sigaa-ux-ava-profile-title ~ form,
+body.sigaa-ux-ava-active .sigaa-ux-ava-profile-title ~ table,
+body.sigaa-ux-ava-active .sigaa-ux-ava-profile-title ~ .rich-panel {
+  max-width: 100% !important;
+  box-sizing: border-box !important;
+}
+
+body.sigaa-ux-ava-active .sigaa-ux-ava-form-surface {
+  color: var(--sigaa-ux-ink, #17221d) !important;
+  font-family: var(--sigaa-ux-font, 'Poppins', system-ui, sans-serif) !important;
+}
+
+body.sigaa-ux-ava-active .sigaa-ux-ava-form-surface hr {
+  border: 0 !important;
+  border-top: 1px solid var(--sigaa-ux-line, #dce7e1) !important;
+}
+
+body.sigaa-ux-ava-active #formAva.sigaa-ux-ava-form-surface > h1,
+body.sigaa-ux-ava-active #formAva.sigaa-ux-ava-form-surface > h2,
+body.sigaa-ux-ava-active #formAva.sigaa-ux-ava-form-surface > h3,
+body.sigaa-ux-ava-active #formAva.sigaa-ux-ava-form-surface > h4,
+body.sigaa-ux-ava-active #formAva.sigaa-ux-ava-form-surface .tituloOperacao {
+  display: flex !important;
+  align-items: center !important;
+  gap: 12px !important;
+  min-height: 38px !important;
+  margin: 0 0 24px !important;
+  padding: 0 0 14px !important;
+  color: var(--sigaa-ux-brand-900, #173b32) !important;
+  border-bottom: 2px solid var(--sigaa-ux-brand-200, #b9d8c8) !important;
+  font-size: clamp(18px, 2vw, 24px) !important;
+  font-weight: 800 !important;
+  letter-spacing: -.02em !important;
+  line-height: 1.25 !important;
+}
+
+body.sigaa-ux-ava-active #formAva.sigaa-ux-ava-form-surface > h1::before,
+body.sigaa-ux-ava-active #formAva.sigaa-ux-ava-form-surface > h2::before,
+body.sigaa-ux-ava-active #formAva.sigaa-ux-ava-form-surface > h3::before,
+body.sigaa-ux-ava-active #formAva.sigaa-ux-ava-form-surface > h4::before,
+body.sigaa-ux-ava-active #formAva.sigaa-ux-ava-form-surface .tituloOperacao::before {
+  content: "" !important;
+  display: block !important;
+  flex: 0 0 8px !important;
+  width: 8px !important;
+  height: 28px !important;
+  border-radius: 999px !important;
+  background: var(--sigaa-ux-brand-600, #34785f) !important;
+}
+
+body.sigaa-ux-ava-active #formAva.sigaa-ux-ava-form-surface > table,
+body.sigaa-ux-ava-active #formAva.sigaa-ux-ava-form-surface > fieldset,
+body.sigaa-ux-ava-active #formAva.sigaa-ux-ava-form-surface .formulario,
+body.sigaa-ux-ava-active #formAva.sigaa-ux-ava-form-surface .rich-panel {
+  width: 100% !important;
+  max-width: 100% !important;
+  border-color: var(--sigaa-ux-line, #dce7e1) !important;
+  border-radius: 14px !important;
+  box-sizing: border-box !important;
+}
+
+body.sigaa-ux-ava-active #formAva .sigaa-ux-ava-control {
+  min-height: 42px !important;
+  max-width: 100% !important;
+  padding: 9px 12px !important;
+  color: var(--sigaa-ux-ink, #17221d) !important;
+  border: 1px solid var(--sigaa-ux-line, #cbd9d1) !important;
+  border-radius: 10px !important;
+  background: var(--sigaa-ux-surface, #fff) !important;
+  font: inherit !important;
+  box-sizing: border-box !important;
+}
+
+body.sigaa-ux-ava-active #formAva .sigaa-ux-ava-control:focus {
+  border-color: var(--sigaa-ux-brand-500, #4a9a78) !important;
+  outline: 3px solid color-mix(in srgb, var(--sigaa-ux-focus-color, #8bd5b2) 45%, transparent) !important;
+  outline-offset: 1px !important;
+}
+
+body.sigaa-ux-ava-active #formAva .sigaa-ux-ava-form-action {
+  min-height: 42px !important;
+  padding: 9px 16px !important;
+  border: 1px solid var(--sigaa-ux-brand-700, #276246) !important;
+  border-radius: 10px !important;
+  color: #fff !important;
+  background: var(--sigaa-ux-brand-700, #276246) !important;
+  box-shadow: 0 4px 10px rgba(39, 98, 70, .16) !important;
+  cursor: pointer !important;
+  font: inherit !important;
+  font-weight: 700 !important;
+  transition: transform 160ms ease, background 160ms ease, box-shadow 160ms ease !important;
+}
+
+body.sigaa-ux-ava-active #formAva .sigaa-ux-ava-form-action:hover {
+  background: var(--sigaa-ux-brand-900, #173b32) !important;
+  box-shadow: 0 6px 14px rgba(39, 98, 70, .22) !important;
+  transform: translateY(-1px) !important;
+}
+
+body.sigaa-ux-ava-active #formAva .sigaa-ux-ava-form-action:focus-visible {
+  outline: 3px solid var(--sigaa-ux-focus-color, #8bd5b2) !important;
+  outline-offset: 3px !important;
+}
+
+body.sigaa-ux-ava-active #formAva .sigaa-ux-ava-editor {
+  display: block !important;
+  width: 100% !important;
+  max-width: 100% !important;
+  min-height: 180px !important;
+  border: 1px solid var(--sigaa-ux-line, #cbd9d1) !important;
+  border-radius: 12px !important;
+  box-sizing: border-box !important;
+}
+
+@media (max-width: 600px) {
+  body.sigaa-ux-ava-active #formAva.sigaa-ux-ava-form-surface {
+    padding: 18px 14px !important;
+    border-radius: 14px !important;
+  }
+
+  body.sigaa-ux-ava-active #formAva .sigaa-ux-ava-form-action {
+    width: 100% !important;
   }
 }
 
@@ -2318,7 +2900,6 @@ body.sigaa-ux-ava-active .sigaa-ux-ava-drawer-head {
     margin: 0 0 12px !important;
     padding: 0 !important;
     border: 1px solid var(--sigaa-ux-line) !important;
-    border-left: 3px solid var(--sigaa-ux-brand-500) !important;
     border-radius: 13px !important;
     background: #fff !important;
     box-shadow: 0 2px 7px rgba(16, 52, 43, .045) !important;
@@ -2544,7 +3125,7 @@ body.sigaa-ux-ava-active .sigaa-ux-ava-drawer-search-input {
   box-sizing: border-box !important;
   background: var(--sigaa-ux-canvas, #f6f8f6) !important;
   color: var(--sigaa-ux-ink, #17221d) !important;
-  font-family: var(--sigaa-ux-font, system-ui, sans-serif) !important;
+  font-family: var(--sigaa-ux-font, 'Poppins', system-ui, sans-serif) !important;
   font-size: 14px !important;
 }
 
@@ -3067,7 +3648,6 @@ body.sigaa-ux-ava-active .sigaa-ux-ava-svg-icon.sigaa-ux-icon-filled {
   /* Ajuste de padding quando news tem toggle */
   body.sigaa-ux-ava-active #ultimaNoticia {
     padding: 0 !important;
-    border-left: 4px solid var(--sigaa-ux-brand-500) !important;
   }
 
   body.sigaa-ux-ava-active #ultimaNoticia .conteudoNoticia {
@@ -3260,9 +3840,7 @@ body.sigaa-ux-ava-active #conteudo #scroll-wrapper::-webkit-scrollbar-thumb:hove
     overflow: visible !important;
   }
 
-  body.sigaa-ux-ava-active .sigaa-ux-ava-drawer-close,
-  body.sigaa-ux-ava-active #toggleDireita,
-  body.sigaa-ux-ava-active #barraDireita > table:first-of-type {
+  body.sigaa-ux-ava-active .sigaa-ux-ava-drawer-close {
     display: none !important;
   }
 }
@@ -3412,6 +3990,14 @@ body.sigaa-ux-ava-active .sigaa-ux-ava-mobile-brand {
 
 /* K. Gaveta da disciplina no padrão da navegação mobile do Portal do Discente. */
 @media (max-width: 980px) {
+  body.sigaa-ux-ava-active #baseLayout > #formMenu,
+  body.sigaa-ux-ava-active #barraEsquerda,
+  body.sigaa-ux-ava-active #baseLayout > #barraDireita {
+    border: 0 !important;
+    border-left: 0 !important;
+    border-right: 0 !important;
+  }
+
   body.sigaa-ux-ava-active #barraEsquerda {
     display: flex !important;
     flex-direction: column !important;
@@ -3656,5 +4242,34 @@ body.sigaa-ux-ava-active .sigaa-ux-ava-mobile-brand {
     clip: rect(0, 0, 0, 0) !important;
     white-space: nowrap !important;
     border: 0 !important;
+  }
+}
+
+/* K.1 — Modal/camada superior no celular.
+   Os z-index antigos de 100xx podem ficar abaixo de elementos nativos do
+   SIGAA. Esta regra garante que gavetas e backdrop cubram toda a página. */
+@media (max-width: 980px) {
+  body.sigaa-ux-ava-active #baseLayout > #formMenu,
+  body.sigaa-ux-ava-active #baseLayout > #barraDireita {
+    z-index: 2147483647 !important;
+  }
+
+  body.sigaa-ux-ava-active > .sigaa-ux-ava-backdrop,
+  body.sigaa-ux-ava-active .sigaa-ux-ava-backdrop {
+    z-index: 2147483646 !important;
+  }
+
+  body.sigaa-ux-ava-active #baseLayout > #formMenu[popover],
+  body.sigaa-ux-ava-active #baseLayout > #barraDireita[popover],
+  body.sigaa-ux-ava-active #baseLayout > #formMenu:popover-open,
+  body.sigaa-ux-ava-active #baseLayout > #barraDireita:popover-open {
+    inset: 0 0 0 auto !important;
+    margin: 0 !important;
+  }
+
+  body.sigaa-ux-ava-active > .sigaa-ux-ava-backdrop[popover],
+  body.sigaa-ux-ava-active > .sigaa-ux-ava-backdrop:popover-open {
+    inset: 0 !important;
+    margin: 0 !important;
   }
 }

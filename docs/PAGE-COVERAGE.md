@@ -44,7 +44,7 @@ Este inventário registra o que foi identificado na cópia auditada. Ele não re
 
 | Página/função | Rota | Evidência | Cobertura nesta cópia |
 |---|---|---|---|
-| Ambiente da Disciplina / Turma Virtual | `/sigaa/ava/index.jsf*` e DOM de Turma Virtual no Portal | REAL (HTML fornecido em 15/11/2026) | Redesign 0.0.4; três áreas desktop, menu off-canvas e accordions em coluna única mobile; detecção por DOM/frame; fixture e prévia HTML Chromium aprovadas; sessão real pendente |
+| Ambiente da Disciplina / Turma Virtual | `/sigaa/ava/index.jsf*`, `/sigaa/ava/PerfilUsuarioAva/form.jsf*` e DOM de Turma Virtual no Portal | REAL (HTML fornecido em 15/11/2026) | Redesign 0.0.4; três áreas desktop, menu off-canvas e accordions em coluna única mobile; detecção por DOM/frame; fixture e prévia HTML Chromium aprovadas; sessão real pendente |
 | Cabeçalho e identificação da turma | Ambiente da Disciplina | REAL (HTML fornecido) | Classes e hierarquia visual aplicadas; professor não identificado no cabeçalho da amostra |
 | Menu Turma Virtual | Ambiente da Disciplina | REAL (HTML fornecido) | Grupos RichFaces preservados; hambúrguer, drawer mobile, overlay, teclado/ARIA, categorias e ícones SVG aplicados |
 | Tópicos, conteúdos e materiais | Ambiente da Disciplina | REAL (HTML fornecido) | Estilização de conteúdo existente; links e ações originais preservados |

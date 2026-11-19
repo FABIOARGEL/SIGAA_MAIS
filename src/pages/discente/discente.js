@@ -14,9 +14,12 @@
     document.querySelector("#formMenu #barraEsquerda") &&
     document.querySelector("#barraDireita") &&
     document.querySelector("#conteudo #formAva") &&
-    document.querySelector("#menuTurmaVirtual")
+    (document.querySelector("#menuTurmaVirtual") ||
+      document.querySelector("#formAcoesTurma") ||
+      document.querySelector("#painelDadosUsuario"))
   );
-  const isDiscentePortal = !hasAvaStructure && (
+  const isAvaRoute = window.location.pathname.includes("/ava/");
+  const isDiscentePortal = !isAvaRoute && !hasAvaStructure && (
     window.location.pathname.includes("/portais/discente/") ||
     window.location.pathname.includes("/verPortalDiscente.do") ||
     document.querySelector("#portal-docente") !== null
