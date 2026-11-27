@@ -2,7 +2,7 @@
   "manifest_version": 3,
   "name": "SIGAA MAIS",
   "version": "0.0.4",
-  "description": "Interface responsiva, acessibilidade e navegação moderna para o SIGAA.",
+  "description": "Interface responsiva, acessibilidade e navegação moderna para o SIGAA da UFOPA.",
   "content_scripts": [
     {
       "matches": [
@@ -86,6 +86,16 @@
       ],
       "run_at": "document_idle",
       "all_frames": true
+    }
+  ],
+  "web_accessible_resources": [
+    {
+      "resources": [
+        "src/assets/ufopa-brasao.png"
+      ],
+      "matches": [
+        "https://sigaa.ufopa.edu.br/*"
+      ]
     }
   ]
 }

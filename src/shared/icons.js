@@ -10,6 +10,12 @@ window.SigaaUX.Icons = (() => {
   const paths = {
     // ── Ícones do portal do discente (menuIcons) ──────────────────────────────
     book:        '<path d="M4 5.5A2.5 2.5 0 0 1 6.5 3H20v16H6.5A2.5 2.5 0 0 0 4 21.5v-16Z"/><path d="M4 18.5A2.5 2.5 0 0 1 6.5 16H20M8 7h8M8 11h8"/>',
+    bookOpen:    '<path d="M2 5a2 2 0 0 1 2-2h6a2 2 0 0 1 2 2v15a2 2 0 0 0-2-2H4a2 2 0 0 0-2 2V5Z"/><path d="M22 5a2 2 0 0 0-2-2h-6a2 2 0 0 0-2 2v15a2 2 0 0 1 2-2h6a2 2 0 0 1 2 2V5Z"/>',
+    books:       '<path d="M4 19V5a1 1 0 0 1 1-1h3a1 1 0 0 1 1 1v14H4Z"/><path d="M9 19V7a1 1 0 0 1 1-1h3a1 1 0 0 1 1 1v12H9Z"/><path d="m14 6 3.5-1 3 13-3.5 1-3-13Z"/><path d="M3 19h18"/>',
+    flask:       '<path d="M9 3h6M10 3v5l-5 9a2 2 0 0 0 1.7 3h10.6A2 2 0 0 0 19 17l-5-9V3M7.5 14h9"/>',
+    users:       '<circle cx="9" cy="7" r="3"/><path d="M3 20a6 6 0 0 1 12 0"/><circle cx="17" cy="9" r="2.5"/><path d="M16 20h5a4 4 0 0 0-4-4"/>',
+    layers:      '<path d="m12 2 9 5-9 5-9-5 9-5Z"/><path d="m3 12 9 5 9-5"/><path d="m3 17 9 5 9-5"/>',
+    award:       '<circle cx="12" cy="8.5" r="5.5"/><path d="M8.5 13.5 7 21l5-2.5L17 21l-1.5-7.5"/>',
     research:    '<circle cx="10.8" cy="10.8" r="6.8"/><path d="m16 16 5 5"/>',
     sparkles:    '<path d="m12 3 1.7 5.3L19 10l-5.3 1.7L12 17l-1.7-5.3L5 10l5.3-1.7L12 3Z"/><path d="m19 15 .8 2.2L22 18l-2.2.8L19 21l-.8-2.2L16 18l2.2-.8L19 15ZM5 2l.7 2.3L8 5l-2.3.7L5 8l-.7-2.3L2 5l2.3-.7L5 2Z"/>',
     monitor:     '<rect x="3" y="4" width="18" height="13" rx="2"/><path d="M8 21h8m-4-4v4M7 9h10m-10 4h6"/>',
@@ -53,7 +59,7 @@ window.SigaaUX.Icons = (() => {
     clipboardCheck:'<rect x="5" y="4" width="14" height="18" rx="2"/><path d="M9 4.5V3h6v1.5M8 11h8m-8 4 2 2 4-4"/>',
     pause:       '<rect x="6" y="4" width="4" height="16" rx="1"/><rect x="14" y="4" width="4" height="16" rx="1"/>',
     play:        '<polygon points="5 3 19 12 5 21 5 3"/>',
-    home:        '<path d="M11.25 2.55a1.15 1.15 0 0 1 1.5 0l8.25 6.9V18.8A2.2 2.2 0 0 1 18.8 21h-4.8v-6.2a1.6 1.6 0 0 0-1.6-1.6h-.8a1.6 1.6 0 0 0-1.6 1.6V21H5.2A2.2 2.2 0 0 1 3 18.8V9.45l8.25-6.9Z"/>',
+    home:        '<path d="M3 10.5 12 3l9 7.5V20a1 1 0 0 1-1 1h-5.5v-6h-5v6H4a1 1 0 0 1-1-1v-9.5Z"/>',
     printer:     '<path d="M6 9V3h12v6"/><path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"/><rect x="6" y="14" width="12" height="8" rx="1"/>',
     refresh:     '<path d="M21 12a9 9 0 0 0-15-6.7L3 8"/><path d="M3 3v5h5"/><path d="M3 12a9 9 0 0 0 15 6.7L21 16"/><path d="M16 16h5v5"/>',
     settings:    '<circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1Z"/>',
@@ -111,7 +117,7 @@ window.SigaaUX.Icons = (() => {
     info:        '<circle cx="12" cy="12" r="9"/><path d="M12 11v5m0-8h.01"/>'
   };
 
-  const filled = new Set(["home"]);
+  const filled = new Set();
 
   /** Cria elemento <svg> completo com o ícone solicitado. */
   function makeSvg(key, className) {
@@ -134,11 +140,27 @@ window.SigaaUX.Icons = (() => {
     return svg;
   }
 
-  /** Cria <span> wrapper com o SVG dentro (para ícones inline). */
+  /** Cria <span> wrapper com o SVG (ou brasão da UFOPA para 'brand') dentro. */
   function makeIcon(key, className) {
     const span = document.createElement("span");
     span.className = className || "sigaa-ux-icon";
     span.setAttribute("aria-hidden", "true");
+    if (
+      key === "brand" &&
+      typeof chrome !== "undefined" &&
+      chrome.runtime &&
+      typeof chrome.runtime.getURL === "function"
+    ) {
+      const img = document.createElement("img");
+      img.className = "sigaa-ux-brand-logo";
+      img.alt = "";
+      img.src = chrome.runtime.getURL("src/assets/ufopa-brasao.png");
+      img.addEventListener("error", () => {
+        span.replaceChildren(makeSvg("brand"));
+      });
+      span.appendChild(img);
+      return span;
+    }
     span.appendChild(makeSvg(key));
     return span;
   }
