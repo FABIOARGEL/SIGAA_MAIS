@@ -151,10 +151,16 @@ window.SigaaUX.MobileNav = (() => {
     const brand = document.createElement("div");
     brand.className = "sigaa-ux-mobile-header-brand";
 
-    const logo = document.createElement("span");
-    logo.className = "sigaa-ux-mobile-header-logo";
-    logo.setAttribute("aria-hidden", "true");
-    logo.appendChild(makeIcon("app", "sigaa-ux-mobile-header-logo-svg"));
+    const icons = window.SigaaUX && window.SigaaUX.Icons;
+    const logo = icons && typeof icons.makeIcon === "function"
+      ? icons.makeIcon("brand", "sigaa-ux-mobile-header-logo")
+      : (() => {
+          const span = document.createElement("span");
+          span.className = "sigaa-ux-mobile-header-logo";
+          span.setAttribute("aria-hidden", "true");
+          span.appendChild(makeIcon("app", "sigaa-ux-mobile-header-logo-svg"));
+          return span;
+        })();
 
     const title = document.createElement("span");
     title.className = "sigaa-ux-mobile-header-title";

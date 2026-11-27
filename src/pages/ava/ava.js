@@ -120,7 +120,7 @@
         mobileTitle.className = "sigaa-ux-ava-mobile-brand-title";
         mobileTitle.textContent = "UFOPA \u00b7 SIGAA";
         mobileBrand.append(
-          makeIcon("app", "sigaa-ux-ava-mobile-brand-logo"),
+          makeIcon("brand", "sigaa-ux-ava-mobile-brand-logo"),
           mobileTitle
         );
         system.prepend(mobileBrand);

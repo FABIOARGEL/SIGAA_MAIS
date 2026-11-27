@@ -12,20 +12,20 @@
 
 /* ── Tabela (todas as larguras): zebra e linha de semestre ──────────────────── */
 body.sigaa-ux-discente-active table.sigaa-ux-classes-table tbody tr td {
-  background: #ffffff !important;
+  background: var(--sigaa-ux-surface) !important;
 }
 body.sigaa-ux-discente-active table.sigaa-ux-classes-table tbody tr.sigaa-ux-row-alt td {
-  background: #f6f8f7 !important;
+  background: var(--sigaa-ux-surface-soft) !important;
 }
 @media (hover: hover) {
   body.sigaa-ux-discente-active table.sigaa-ux-classes-table tbody tr:not(.sigaa-ux-row-group):hover td {
-    background: #edf3f0 !important;
+    background: var(--sigaa-ux-brand-100) !important;
   }
 }
 
-/* Linha de semestre: separador neutro (nada de faixa verde) */
+/* Linha de semestre: separador neutro */
 body.sigaa-ux-discente-active table.sigaa-ux-classes-table tbody tr.sigaa-ux-row-group td {
-  background: #eef2f0 !important;
+  background: var(--sigaa-ux-brand-50) !important;
   color: var(--sigaa-ux-brand-700) !important;
   font-size: 12px !important;
   font-weight: 700 !important;
@@ -105,7 +105,7 @@ body.sigaa-ux-discente-active table.sigaa-ux-classes-table tbody tr.sigaa-ux-row
   /* Cabeçalho */
   body.sigaa-ux-discente-active .sigaa-ux-turmas-panel table.sigaa-ux-classes-table thead tr,
   body.sigaa-ux-discente-active .sigaa-ux-turmas-panel table.sigaa-ux-classes-table th {
-    background: #f1f4f2 !important;
+    background: var(--sigaa-ux-surface-soft) !important;
   }
   body.sigaa-ux-discente-active .sigaa-ux-turmas-panel table.sigaa-ux-classes-table th {
     padding: 11px 8px !important;
@@ -116,7 +116,7 @@ body.sigaa-ux-discente-active table.sigaa-ux-classes-table tbody tr.sigaa-ux-row
     text-transform: uppercase !important;
     color: var(--sigaa-ux-ink) !important;
     border-top: 0 !important;
-    border-bottom: 1px solid #d9e1dd !important;
+    border-bottom: 1px solid var(--sigaa-ux-line) !important;
   }
 
   /* Dados */

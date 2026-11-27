@@ -43,9 +43,9 @@ body.sigaa-ux-active #container {
   padding: 0 !important;
   overflow: hidden !important;
   background: var(--sigaa-ux-surface) !important;
-  border: 1px solid rgba(213, 222, 235, .9) !important;
+  border: 1px solid var(--sigaa-ux-line) !important;
   border-radius: var(--sigaa-ux-radius-xl) !important;
-  box-shadow: 0 24px 70px rgba(26, 48, 83, .10) !important;
+  box-shadow: var(--sigaa-ux-shadow-lg) !important;
   box-sizing: border-box !important;
   min-width: 0 !important;
   max-width: 100% !important;
@@ -102,6 +102,13 @@ body.sigaa-ux-active .sigaa-ux-brand-mark svg {
   stroke-width: 1.7 !important;
   stroke-linecap: round !important;
   stroke-linejoin: round !important;
+}
+
+body.sigaa-ux-active .sigaa-ux-brand-mark img {
+  display: block !important;
+  width: 32px !important;
+  height: 32px !important;
+  object-fit: contain !important;
 }
 
 body.sigaa-ux-active #info-sistema h1 {
@@ -240,26 +247,26 @@ body.sigaa-ux-active .sigaa-ux-system-card {
 
 body.sigaa-ux-active .sigaa-ux-system-card:hover {
   background: var(--sigaa-ux-surface) !important;
-  border-color: var(--sigaa-ux-brand-200) !important;
-  box-shadow: 0 8px 20px rgba(31, 75, 145, .08) !important;
+  border-color: var(--sigaa-ux-brand-700) !important;
+  box-shadow: var(--sigaa-ux-shadow-md) !important;
   transform: translateY(-2px) !important;
 }
 
 body.sigaa-ux-active .sigaa-ux-system-card.sistemaAtual {
   background: var(--sigaa-ux-brand-100) !important;
-  border-color: var(--sigaa-ux-brand-200) !important;
-  box-shadow: inset 0 0 0 1px rgba(31, 75, 145, .04) !important;
+  border-color: var(--sigaa-ux-brand-700) !important;
+  box-shadow: inset 0 0 0 1px rgba(15, 100, 96, .12) !important;
 }
 
 body.sigaa-ux-active .sigaa-ux-system-icon {
   display: grid !important;
   place-items: center !important;
-  flex: 0 0 42px !important;
-  width: 42px !important;
-  height: 42px !important;
+  flex: 0 0 32px !important;
+  width: 32px !important;
+  height: 32px !important;
   color: var(--sigaa-ux-brand-700) !important;
-  background: var(--sigaa-ux-brand-100) !important;
-  border-radius: var(--sigaa-ux-radius-md) !important;
+  background: transparent !important;
+  border-radius: 0 !important;
 }
 
 body.sigaa-ux-active .sigaa-ux-system-icon svg {
@@ -340,7 +347,7 @@ body.sigaa-ux-active .sigaa-ux-login-panel {
   background: var(--sigaa-ux-surface) !important;
   border: 1px solid var(--sigaa-ux-line) !important;
   border-radius: var(--sigaa-ux-radius-lg) !important;
-  box-shadow: 0 15px 38px rgba(25, 43, 76, .09) !important;
+  box-shadow: var(--sigaa-ux-shadow-md) !important;
   overflow: hidden !important;
 }
 
@@ -425,14 +432,14 @@ body.sigaa-ux-active .sigaa-ux-submit {
   font-size: 14px !important;
   font-weight: 750 !important;
   cursor: pointer !important;
-  box-shadow: 0 5px 12px rgba(31, 75, 145, .16) !important;
+  box-shadow: var(--sigaa-ux-shadow-sm) !important;
   transition: background var(--sigaa-ux-transition), transform var(--sigaa-ux-transition), box-shadow var(--sigaa-ux-transition) !important;
 }
 
 body.sigaa-ux-active .sigaa-ux-submit:hover {
   background: var(--sigaa-ux-brand-900) !important;
   transform: translateY(-1px) !important;
-  box-shadow: 0 7px 15px rgba(36, 95, 82, .18) !important;
+  box-shadow: var(--sigaa-ux-shadow-md) !important;
 }
 
 /* ═══════════════════════════════════════════════════════════════
@@ -488,12 +495,12 @@ body.sigaa-ux-active .sigaa-ux-registration-card {
 body.sigaa-ux-active .sigaa-ux-registration-icon {
   display: grid !important;
   place-items: center !important;
-  flex: 0 0 40px !important;
-  width: 40px !important;
-  height: 40px !important;
-  padding: 9px !important;
-  background: var(--sigaa-ux-brand-100) !important;
-  border-radius: var(--sigaa-ux-radius-md) !important;
+  flex: 0 0 32px !important;
+  width: 32px !important;
+  height: 32px !important;
+  padding: 2px !important;
+  background: transparent !important;
+  border-radius: 0 !important;
   color: var(--sigaa-ux-brand-700) !important;
 }
 
@@ -657,6 +664,10 @@ body.sigaa-ux-active .sigaa-ux-footer a { color: #fff !important; }
     width: 38px !important;
     height: 38px !important;
   }
+  body.sigaa-ux-active .sigaa-ux-brand-mark img {
+    width: 26px !important;
+    height: 26px !important;
+  }
   body.sigaa-ux-active #info-sistema h1 { font-size: 14px !important; }
   body.sigaa-ux-active #info-sistema h3 { font-size: 10px !important; }
   body.sigaa-ux-active #conteudo {
@@ -765,6 +776,10 @@ body.sigaa-ux-active .sigaa-ux-footer a { color: #fff !important; }
     flex-basis: 34px !important;
     width: 34px !important;
     height: 34px !important;
+  }
+  body.sigaa-ux-active .sigaa-ux-brand-mark img {
+    width: 24px !important;
+    height: 24px !important;
   }
   body.sigaa-ux-active #info-sistema h1 { font-size: 13px !important; }
   body.sigaa-ux-active #info-sistema h3 { font-size: 9px !important; }

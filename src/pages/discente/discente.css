@@ -81,6 +81,13 @@ body.sigaa-ux-discente-active .sigaa-ux-brand-mark svg {
   stroke-linejoin: round !important;
 }
 
+body.sigaa-ux-discente-active .sigaa-ux-brand-mark img {
+  display: block !important;
+  width: 28px !important;
+  height: 28px !important;
+  object-fit: contain !important;
+}
+
 body.sigaa-ux-discente-active .sigaa-ux-brand-copy {
   display: flex !important;
   flex: 1 1 300px !important;
@@ -244,7 +251,7 @@ body.sigaa-ux-discente-active .sigaa-ux-semester {
   white-space: nowrap !important;
 }
 
-body.sigaa-ux-discente-active .sigaa-ux-semester strong { color: #111827 !important; }
+body.sigaa-ux-discente-active .sigaa-ux-semester strong { color: var(--sigaa-ux-ink) !important; }
 
 body.sigaa-ux-discente-active #menu-usuario.sigaa-ux-user-actions {
   grid-area: actions !important;
@@ -531,8 +538,8 @@ body.sigaa-ux-discente-active #menu-dropdown td[class*="ThemeOfficeMainItem"] > 
 body.sigaa-ux-discente-active #menu-dropdown td[class*="ThemeOfficeMainFolder"] > .sigaa-ux-menu-control:hover .sigaa-ux-menu-icon-wrap,
 body.sigaa-ux-discente-active td[class*="ThemeOfficeMainItem"] > .sigaa-ux-menu-control:hover .sigaa-ux-menu-icon-wrap,
 body.sigaa-ux-discente-active td[class*="ThemeOfficeMainFolder"] > .sigaa-ux-menu-control:hover .sigaa-ux-menu-icon-wrap {
-  background: var(--sigaa-ux-brand-200) !important;
-  color: var(--sigaa-ux-brand-700) !important;
+  background: transparent !important;
+  color: var(--sigaa-ux-brand-900) !important;
 }
 
 /* Estado expandido (aria-expanded="true") — botões de pasta */
@@ -548,7 +555,7 @@ body.sigaa-ux-discente-active td[class*="ThemeOfficeMainFolder"] > .sigaa-ux-men
 body.sigaa-ux-discente-active #menu_form_menu_discente_discente_menu td > .sigaa-ux-menu-control[aria-expanded="true"] .sigaa-ux-menu-icon-wrap,
 body.sigaa-ux-discente-active #menu-dropdown td[class*="ThemeOfficeMainFolder"] > .sigaa-ux-menu-control[aria-expanded="true"] .sigaa-ux-menu-icon-wrap,
 body.sigaa-ux-discente-active td[class*="ThemeOfficeMainFolder"] > .sigaa-ux-menu-control[aria-expanded="true"] .sigaa-ux-menu-icon-wrap {
-  background: var(--sigaa-ux-brand-200) !important;
+  background: transparent !important;
   color: var(--sigaa-ux-brand-900) !important;
 }
 
@@ -612,12 +619,12 @@ body.sigaa-ux-discente-active .sigaa-ux-menu-icon-wrap,
 body.sigaa-ux-discente-active #menu-dropdown .sigaa-ux-menu-icon-wrap {
   display: grid !important;
   place-items: center !important;
-  flex: 0 0 29px !important;
-  width: 29px !important;
-  height: 29px !important;
-  border-radius: var(--sigaa-ux-radius-md) !important;
-  background: var(--sigaa-ux-brand-50) !important;
-  color: var(--sigaa-ux-brand-500) !important;
+  flex: 0 0 22px !important;
+  width: 22px !important;
+  height: 22px !important;
+  border-radius: 0 !important;
+  background: transparent !important;
+  color: var(--sigaa-ux-brand-700) !important;
 }
 
 /* Contêiner do ícone — barra principal (ligeiramente menor) */
@@ -626,12 +633,12 @@ body.sigaa-ux-discente-active td[class*="ThemeOfficeMainItem"] .sigaa-ux-menu-ic
 body.sigaa-ux-discente-active td[class*="ThemeOfficeMainFolder"] .sigaa-ux-menu-icon-wrap,
 body.sigaa-ux-discente-active #menu-dropdown td[class*="ThemeOfficeMainItem"] .sigaa-ux-menu-icon-wrap,
 body.sigaa-ux-discente-active #menu-dropdown td[class*="ThemeOfficeMainFolder"] .sigaa-ux-menu-icon-wrap {
-  flex: 0 0 26px !important;
-  width: 26px !important;
-  height: 26px !important;
-  border-radius: var(--sigaa-ux-radius-sm) !important;
-  background: var(--sigaa-ux-brand-50) !important;
-  color: var(--sigaa-ux-brand-500) !important;
+  flex: 0 0 20px !important;
+  width: 20px !important;
+  height: 20px !important;
+  border-radius: 0 !important;
+  background: transparent !important;
+  color: var(--sigaa-ux-brand-700) !important;
 }
 
 /* SVG do ícone */
@@ -1810,11 +1817,11 @@ body.sigaa-ux-discente-active #perfil-docente > #agenda-docente:last-of-type > t
   padding: 6px 10px 6px 16px !important;
   font-size: 0.725rem !important;
   font-weight: 600 !important;
-  color: #4b5563 !important;
+  color: var(--sigaa-ux-muted) !important;
   text-transform: uppercase !important;
   white-space: nowrap !important;
   vertical-align: top !important;
-  border-bottom: 1px solid #f1f5f9 !important;
+  border-bottom: 1px solid var(--sigaa-ux-line) !important;
 }
 
 body.sigaa-ux-discente-active .sigaa-ux-institutional-panel > table > tbody > tr > td:last-child:not([colspan]),
@@ -1822,9 +1829,9 @@ body.sigaa-ux-discente-active #perfil-docente > #agenda-docente:last-of-type > t
   padding: 6px 16px 6px 6px !important;
   font-size: 0.8rem !important;
   font-weight: 600 !important;
-  color: #111827 !important;
+  color: var(--sigaa-ux-ink) !important;
   vertical-align: top !important;
-  border-bottom: 1px solid #f1f5f9 !important;
+  border-bottom: 1px solid var(--sigaa-ux-line) !important;
   word-break: break-word !important;
 }
 
@@ -1840,9 +1847,9 @@ body.sigaa-ux-discente-active .sigaa-ux-status-badge {
 }
 
 body.sigaa-ux-discente-active .sigaa-ux-status-active {
-  background: #dcfce7 !important;
-  color: #15803d !important;
-  border: 1px solid #bbf7d0 !important;
+  background: var(--sigaa-ux-brand-700) !important;
+  color: var(--sigaa-ux-surface) !important;
+  border: 1px solid var(--sigaa-ux-brand-700) !important;
 }
 
 /* Divisores de seção interna: Índices Acadêmicos e Integralizações */
@@ -1852,16 +1859,16 @@ body.sigaa-ux-discente-active .sigaa-ux-institutional-panel center,
 body.sigaa-ux-discente-active #perfil-docente i center {
   display: block !important;
   padding: 8px 16px !important;
-  background: #f1f5f9 !important;
+  background: var(--sigaa-ux-surface-soft) !important;
   font-weight: 700 !important;
   font-size: 0.75rem !important;
   text-transform: uppercase !important;
   letter-spacing: 0.05em !important;
-  color: #111827 !important;
+  color: var(--sigaa-ux-ink) !important;
   font-style: normal !important;
   text-align: left !important;
-  border-top: 1px solid #e2e8f0 !important;
-  border-bottom: 1px solid #e2e8f0 !important;
+  border-top: 1px solid var(--sigaa-ux-line) !important;
+  border-bottom: 1px solid var(--sigaa-ux-line) !important;
   margin: 6px 0 !important;
 }
 
@@ -1875,21 +1882,21 @@ body.sigaa-ux-discente-active .sigaa-ux-institutional-panel table table {
 body.sigaa-ux-discente-active .sigaa-ux-institutional-panel table table td {
   padding: 4px 12px !important;
   font-size: 0.75rem !important;
-  color: #111827 !important;
+  color: var(--sigaa-ux-ink) !important;
   border: none !important;
 }
 
 body.sigaa-ux-discente-active .sigaa-ux-institutional-panel acronym {
   text-decoration: none !important;
-  border-bottom: 1px dotted #94a3b8 !important;
+  border-bottom: 1px dotted var(--sigaa-ux-muted) !important;
   cursor: help !important;
   font-weight: 600 !important;
-  color: #4b5563 !important;
+  color: var(--sigaa-ux-muted) !important;
 }
 
 body.sigaa-ux-discente-active .sigaa-ux-institutional-panel div[style*="margin-right:15px;"] {
   font-weight: 700 !important;
-  color: #111827 !important;
+  color: var(--sigaa-ux-ink) !important;
   margin: 0 !important;
 }
 
@@ -1902,23 +1909,23 @@ body.sigaa-ux-discente-active a.sigaa-ux-btn-detalhar {
   gap: 6px !important;
   padding: 5px 14px !important;
   margin: 8px auto !important;
-  background: #ffffff !important;
-  border: 1px solid #d1d5db !important;
+  background: var(--sigaa-ux-surface) !important;
+  border: 1px solid var(--sigaa-ux-line) !important;
   border-radius: 6px !important;
-  color: #111827 !important;
+  color: var(--sigaa-ux-ink) !important;
   font-size: 0.75rem !important;
   font-weight: 600 !important;
   text-decoration: none !important;
-  box-shadow: 0 1px 2px rgba(0, 0, 0, 0.05) !important;
+  box-shadow: var(--sigaa-ux-shadow-sm) !important;
   cursor: pointer !important;
   transition: all 0.15s ease !important;
 }
 
 body.sigaa-ux-discente-active a[id*="detalharIndiceAcademico"]:hover,
 body.sigaa-ux-discente-active a.sigaa-ux-btn-detalhar:hover {
-  background: #f1f5f9 !important;
-  border-color: #94a3b8 !important;
-  color: #000000 !important;
+  background: var(--sigaa-ux-surface-soft) !important;
+  border-color: var(--sigaa-ux-brand-700) !important;
+  color: var(--sigaa-ux-brand-700) !important;
 }
 
 /* Barra de Integralização */
@@ -1926,7 +1933,7 @@ body.sigaa-ux-discente-active td[style*="border-color: black"],
 body.sigaa-ux-discente-active td.sigaa-ux-progress-track {
   display: block !important;
   height: 12px !important;
-  background: #e2e8f0 !important;
+  background: var(--sigaa-ux-line) !important;
   border-radius: 9999px !important;
   overflow: hidden !important;
   border: none !important;
@@ -1938,7 +1945,7 @@ body.sigaa-ux-discente-active td.sigaa-ux-progress-track {
 body.sigaa-ux-discente-active td[style*="border-color: black"] > div,
 body.sigaa-ux-discente-active div.sigaa-ux-progress-fill {
   height: 100% !important;
-  background: #15803d !important; /* Verde com alto contraste WCAG AAA */
+  background: var(--sigaa-ux-brand-700) !important;
   border: none !important;
   border-radius: 9999px !important;
   transition: width 0.4s ease !important;
@@ -1948,7 +1955,7 @@ body.sigaa-ux-discente-active div.sigaa-ux-progress-fill {
 body.sigaa-ux-discente-active .sigaa-ux-institutional-panel tr:last-child > td[align="center"] {
   font-size: 0.8125rem !important;
   font-weight: 700 !important;
-  color: #111827 !important;
+  color: var(--sigaa-ux-ink) !important;
   padding: 4px 16px 14px 16px !important;
 }
 
@@ -2300,7 +2307,7 @@ body.sigaa-ux-discente-active button:focus-visible,
 body.sigaa-ux-discente-active [tabindex]:focus-visible,
 body.sigaa-ux-discente-active input:focus-visible,
 body.sigaa-ux-discente-active select:focus-visible {
-  outline: 3px solid #2563eb !important;
+  outline: 3px solid var(--sigaa-ux-focus-color) !important;
   outline-offset: 2px !important;
   border-radius: 3px !important;
 }
