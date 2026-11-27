@@ -23,5 +23,5 @@ A fixture não reproduz toda a página do SIGAA nem substitui a validação em u
 1. Use HTML observado, reduzido ao necessário e anonimizado.
 2. Não inclua contas, nomes, matrículas, notas, mensagens, cookies, tokens ou dados de sessão.
 3. Registre os cenários e a instalação de origem sem preservar identificadores pessoais.
-4. Atualize `docs/TESTING.md` e as instruções locais.
+4. Atualize este arquivo caso adicione novos cenários.
 5. Não use mocks para afirmar compatibilidade com uma página real sem validação no ambiente correspondente.
