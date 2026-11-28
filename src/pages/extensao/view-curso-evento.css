@@ -1,0 +1,513 @@
+/* SIGAA MAIS — Extensão · Visualização da Ação de Extensão
+   Escopo: body.sigaa-ux-extensao-view-curso-active
+   Layout responsivo para desktop e mobile, preservando JSF/MyFaces. */
+
+html.sigaa-ux-document,
+body.sigaa-ux-extensao-view-curso-active {
+  min-height: 100vh !important;
+  background: var(--sigaa-ux-canvas) !important;
+  background-image: none !important;
+  color: var(--sigaa-ux-ink) !important;
+}
+
+body.sigaa-ux-extensao-view-curso-active #container,
+body.sigaa-ux-extensao-view-curso-active #container-inner {
+  display: flex !important;
+  flex-direction: column !important;
+  min-height: 100vh !important;
+  overflow-x: clip !important;
+}
+
+body.sigaa-ux-extensao-view-curso-active #container,
+body.sigaa-ux-extensao-view-curso-active #container-inner,
+body.sigaa-ux-extensao-view-curso-active #cabecalho,
+body.sigaa-ux-extensao-view-curso-active #corpo,
+body.sigaa-ux-extensao-view-curso-active #rodape {
+  width: 100% !important;
+  max-width: 100% !important;
+  min-width: 0 !important;
+  margin: 0 !important;
+  border: 0 !important;
+  border-radius: 0 !important;
+  box-shadow: none !important;
+  background: transparent !important;
+  box-sizing: border-box !important;
+}
+
+/* ── 1. Cabeçalho público institucional ─────────────────────────────────────── */
+body.sigaa-ux-extensao-view-curso-active #cabecalho.sigaa-ux-public-header {
+  position: relative !important;
+  display: flex !important;
+  align-items: center !important;
+  justify-content: space-between !important;
+  gap: 16px !important;
+  flex-wrap: wrap !important;
+  width: 100% !important;
+  min-height: 72px !important;
+  height: auto !important;
+  padding: 12px clamp(18px, 2.4vw, 38px) !important;
+  border-bottom: 3px solid var(--sigaa-ux-brand-200) !important;
+  background: var(--sigaa-ux-brand-950) !important;
+  color: #f8fbf9 !important;
+}
+
+body.sigaa-ux-extensao-view-curso-active #cabecalho.sigaa-ux-public-header br[clear="all"],
+body.sigaa-ux-extensao-view-curso-active #cabecalho.sigaa-ux-public-header #logo {
+  display: none !important;
+}
+
+body.sigaa-ux-extensao-view-curso-active #identificacao.sigaa-ux-public-ident {
+  position: static !important;
+  display: flex !important;
+  align-items: center !important;
+  flex-wrap: wrap !important;
+  gap: 12px 18px !important;
+  width: 100% !important;
+  height: auto !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  background: transparent !important;
+}
+
+body.sigaa-ux-extensao-view-curso-active .sigaa-ux-brand-mark {
+  display: grid !important;
+  flex: 0 0 42px !important;
+  place-items: center !important;
+  width: 42px !important;
+  height: 42px !important;
+  border: 1px solid rgba(255, 255, 255, .16) !important;
+  border-radius: var(--sigaa-ux-radius-lg) !important;
+  background: rgba(255, 255, 255, .08) !important;
+  color: #e1f1e9 !important;
+}
+
+body.sigaa-ux-extensao-view-curso-active .sigaa-ux-brand-mark img {
+  display: block !important;
+  width: 28px !important;
+  height: 28px !important;
+  object-fit: contain !important;
+}
+
+body.sigaa-ux-extensao-view-curso-active #identificacao .ufrn {
+  position: static !important;
+  display: block !important;
+  color: #fbfdfc !important;
+  font-family: var(--sigaa-ux-font) !important;
+  font-size: var(--sigaa-ux-size-lg) !important;
+  font-weight: 800 !important;
+  line-height: 1.25 !important;
+}
+
+body.sigaa-ux-extensao-view-curso-active #identificacao .data {
+  position: static !important;
+  display: block !important;
+  color: rgba(245, 250, 247, .78) !important;
+  font-family: var(--sigaa-ux-font) !important;
+  font-size: 12px !important;
+  font-weight: 500 !important;
+}
+
+body.sigaa-ux-extensao-view-curso-active #identificacao #home {
+  display: none !important;
+}
+
+body.sigaa-ux-extensao-view-curso-active #menu_info.sigaa-ux-public-tools {
+  position: static !important;
+  margin-left: auto !important;
+  width: auto !important;
+  height: auto !important;
+}
+
+body.sigaa-ux-extensao-view-curso-active #menu_info ul {
+  display: flex !important;
+  align-items: center !important;
+  flex-wrap: wrap !important;
+  gap: 8px !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  list-style: none !important;
+}
+
+body.sigaa-ux-extensao-view-curso-active #menu_info li {
+  display: inline-flex !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  background: none !important;
+}
+
+body.sigaa-ux-extensao-view-curso-active .sigaa-ux-public-tool-link {
+  display: inline-flex !important;
+  align-items: center !important;
+  gap: 6px !important;
+  min-height: 34px !important;
+  padding: 6px 12px !important;
+  border: 1px solid rgba(255, 255, 255, .2) !important;
+  border-radius: var(--sigaa-ux-radius-md) !important;
+  background: rgba(255, 255, 255, .1) !important;
+  color: #ffffff !important;
+  font-family: var(--sigaa-ux-font) !important;
+  font-size: 12px !important;
+  font-weight: 650 !important;
+  text-decoration: none !important;
+}
+
+body.sigaa-ux-extensao-view-curso-active .sigaa-ux-public-tool-link:hover,
+body.sigaa-ux-extensao-view-curso-active .sigaa-ux-public-tool-link:focus-visible {
+  background: rgba(255, 255, 255, .18) !important;
+}
+
+/* ── 2. Área principal e Título ─────────────────────────────────────────────── */
+body.sigaa-ux-extensao-view-curso-active #corpo.sigaa-ux-view-body {
+  width: calc(100% - 2 * clamp(18px, 2.4vw, 38px)) !important;
+  max-width: 1360px !important;
+  margin: 22px auto 0 !important;
+  padding: 0 0 24px !important;
+}
+
+body.sigaa-ux-extensao-view-curso-active #corpo,
+body.sigaa-ux-extensao-view-curso-active #corpo h2,
+body.sigaa-ux-extensao-view-curso-active #corpo h3,
+body.sigaa-ux-extensao-view-curso-active #corpo h4,
+body.sigaa-ux-extensao-view-curso-active #corpo caption,
+body.sigaa-ux-extensao-view-curso-active #corpo th,
+body.sigaa-ux-extensao-view-curso-active #corpo td,
+body.sigaa-ux-extensao-view-curso-active #corpo p,
+body.sigaa-ux-extensao-view-curso-active #corpo a,
+body.sigaa-ux-extensao-view-curso-active #corpo span {
+  font-family: var(--sigaa-ux-font) !important;
+}
+
+body.sigaa-ux-extensao-view-curso-active #corpo > br,
+body.sigaa-ux-extensao-view-curso-active #corpo > form > br {
+  display: none !important;
+}
+
+body.sigaa-ux-extensao-view-curso-active #corpo > h2 {
+  margin: 0 0 18px !important;
+  padding: 12px 16px !important;
+  border: 1px solid var(--sigaa-ux-line) !important;
+  border-radius: var(--sigaa-ux-radius-md) !important;
+  background: var(--sigaa-ux-surface) !important;
+  color: var(--sigaa-ux-ink) !important;
+  font-size: clamp(15px, 1.8vw, 19px) !important;
+  font-weight: 750 !important;
+  line-height: 1.35 !important;
+  box-shadow: var(--sigaa-ux-shadow-sm) !important;
+}
+
+/* ── 3. Ficha da Ação (table.visualizacao) ──────────────────────────────────── */
+body.sigaa-ux-extensao-view-curso-active .sigaa-ux-table-scroll {
+  width: 100% !important;
+  max-width: 100% !important;
+  margin-bottom: 20px !important;
+  border-radius: var(--sigaa-ux-radius-lg) !important;
+  box-shadow: var(--sigaa-ux-shadow-sm) !important;
+}
+
+body.sigaa-ux-extensao-view-curso-active table.visualizacao {
+  width: 100% !important;
+  max-width: 100% !important;
+  margin: 0 !important;
+  border: 1px solid var(--sigaa-ux-line) !important;
+  border-radius: var(--sigaa-ux-radius-lg) !important;
+  background: var(--sigaa-ux-surface) !important;
+  border-collapse: collapse !important;
+  overflow: hidden !important;
+}
+
+body.sigaa-ux-extensao-view-curso-active table.visualizacao > caption {
+  padding: 12px 16px !important;
+  background: var(--sigaa-ux-brand-950) !important;
+  background-image: none !important;
+  color: #f8fbf9 !important;
+  font-size: 13px !important;
+  font-weight: 700 !important;
+  letter-spacing: 0.03em !important;
+  text-transform: uppercase !important;
+  text-align: left !important;
+  border-bottom: 2px solid var(--sigaa-ux-brand-200) !important;
+}
+
+body.sigaa-ux-extensao-view-curso-active table.visualizacao th {
+  padding: 10px 12px !important;
+  background: var(--sigaa-ux-surface-soft) !important;
+  color: var(--sigaa-ux-ink) !important;
+  font-size: 12.5px !important;
+  font-weight: 700 !important;
+  text-align: left !important;
+  vertical-align: top !important;
+  border-bottom: 1px solid var(--sigaa-ux-line) !important;
+  border-right: 1px solid var(--sigaa-ux-line) !important;
+}
+
+body.sigaa-ux-extensao-view-curso-active table.visualizacao td {
+  padding: 10px 12px !important;
+  background: var(--sigaa-ux-surface) !important;
+  color: var(--sigaa-ux-ink) !important;
+  font-size: 13px !important;
+  line-height: 1.5 !important;
+  vertical-align: top !important;
+  border-bottom: 1px solid var(--sigaa-ux-line) !important;
+  overflow-wrap: anywhere !important;
+}
+
+body.sigaa-ux-extensao-view-curso-active table.visualizacao td .label {
+  font-weight: 700 !important;
+  color: var(--sigaa-ux-brand-950) !important;
+}
+
+/* ── 4. Seções de Texto (Resumo, Programação, Públicos Alvo) ────────────────── */
+body.sigaa-ux-extensao-view-curso-active #corpo form > h4 {
+  margin: 20px 0 10px !important;
+  padding: 10px 14px !important;
+  border: 1px solid var(--sigaa-ux-brand-200) !important;
+  border-left: 4px solid var(--sigaa-ux-brand-950) !important;
+  border-radius: var(--sigaa-ux-radius-md) !important;
+  background: var(--sigaa-ux-brand-50) !important;
+  color: var(--sigaa-ux-brand-950) !important;
+  font-size: 14px !important;
+  font-weight: 750 !important;
+  text-transform: uppercase !important;
+  letter-spacing: 0.02em !important;
+}
+
+body.sigaa-ux-extensao-view-curso-active #corpo form > h3 {
+  margin: 12px 0 6px !important;
+  color: var(--sigaa-ux-brand-900) !important;
+  font-size: 13px !important;
+  font-weight: 750 !important;
+}
+
+body.sigaa-ux-extensao-view-curso-active #corpo form > p {
+  margin: 0 0 10px !important;
+  padding: 12px 16px !important;
+  border: 1px solid var(--sigaa-ux-line) !important;
+  border-radius: var(--sigaa-ux-radius-md) !important;
+  background: var(--sigaa-ux-surface) !important;
+  color: var(--sigaa-ux-ink) !important;
+  font-size: 13.5px !important;
+  line-height: 1.6 !important;
+  box-shadow: var(--sigaa-ux-shadow-sm) !important;
+}
+
+body.sigaa-ux-extensao-view-curso-active #corpo form > p:empty {
+  display: none !important;
+}
+
+/* ── 5. Membros da Equipe e Lista de Fotos ──────────────────────────────────── */
+body.sigaa-ux-extensao-view-curso-active .sigaa-ux-team-grid {
+  display: grid !important;
+  grid-template-columns: repeat(auto-fill, minmax(290px, 1fr)) !important;
+  gap: 12px !important;
+  width: 100% !important;
+  margin-bottom: 18px !important;
+}
+
+body.sigaa-ux-extensao-view-curso-active table.equipeProjeto {
+  float: none !important;
+  width: 100% !important;
+  margin: 0 !important;
+  border: 1px solid var(--sigaa-ux-line) !important;
+  border-radius: var(--sigaa-ux-radius-md) !important;
+  background: var(--sigaa-ux-surface) !important;
+  box-shadow: var(--sigaa-ux-shadow-sm) !important;
+  border-collapse: separate !important;
+  border-spacing: 0 !important;
+}
+
+body.sigaa-ux-extensao-view-curso-active table.equipeProjeto td.foto {
+  width: 78px !important;
+  padding: 12px 0 12px 12px !important;
+  vertical-align: top !important;
+}
+
+body.sigaa-ux-extensao-view-curso-active table.equipeProjeto td.foto img {
+  display: block !important;
+  width: 68px !important;
+  height: 82px !important;
+  object-fit: cover !important;
+  border-radius: var(--sigaa-ux-radius-md) !important;
+  border: 1px solid var(--sigaa-ux-line) !important;
+}
+
+body.sigaa-ux-extensao-view-curso-active table.equipeProjeto td.descricao {
+  padding: 12px !important;
+  font-size: 12.5px !important;
+  line-height: 1.5 !important;
+  color: var(--sigaa-ux-muted) !important;
+  vertical-align: top !important;
+}
+
+body.sigaa-ux-extensao-view-curso-active table.equipeProjeto td.descricao .nome,
+body.sigaa-ux-extensao-view-curso-active table.equipeProjeto td.descricao .nome a {
+  color: var(--sigaa-ux-brand-950) !important;
+  font-weight: 700 !important;
+  text-decoration: none !important;
+}
+
+body.sigaa-ux-extensao-view-curso-active table.equipeProjeto td.descricao .nome a:hover {
+  text-decoration: underline !important;
+}
+
+body.sigaa-ux-extensao-view-curso-active table[id="form:dtFotos"] {
+  width: 100% !important;
+  border: 1px solid var(--sigaa-ux-line) !important;
+  border-radius: var(--sigaa-ux-radius-md) !important;
+  background: var(--sigaa-ux-surface) !important;
+  box-shadow: var(--sigaa-ux-shadow-sm) !important;
+  border-collapse: collapse !important;
+}
+
+body.sigaa-ux-extensao-view-curso-active table[id="form:dtFotos"] td {
+  padding: 12px !important;
+  vertical-align: middle !important;
+  border-bottom: 1px solid var(--sigaa-ux-line) !important;
+}
+
+body.sigaa-ux-extensao-view-curso-active table[id="form:dtFotos"] img {
+  border-radius: var(--sigaa-ux-radius-md) !important;
+  border: 1px solid var(--sigaa-ux-line) !important;
+  object-fit: cover !important;
+}
+
+/* ── 6. Barra de retorno e rodapé ───────────────────────────────────────────── */
+body.sigaa-ux-extensao-view-curso-active .sigaa-ux-back-bar {
+  width: 100% !important;
+  margin: 22px auto 0 !important;
+  text-align: center !important;
+}
+
+body.sigaa-ux-extensao-view-curso-active .sigaa-ux-back-link {
+  display: inline-flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  gap: 8px !important;
+  min-height: 40px !important;
+  padding: 8px 20px !important;
+  border: 1px solid var(--sigaa-ux-line) !important;
+  border-radius: var(--sigaa-ux-radius-md) !important;
+  background: var(--sigaa-ux-surface) !important;
+  color: var(--sigaa-ux-brand-700) !important;
+  font-size: 13px !important;
+  font-weight: 700 !important;
+  text-decoration: none !important;
+  box-shadow: var(--sigaa-ux-shadow-sm) !important;
+}
+
+body.sigaa-ux-extensao-view-curso-active .sigaa-ux-back-link:hover,
+body.sigaa-ux-extensao-view-curso-active .sigaa-ux-back-link:focus-visible {
+  background: var(--sigaa-ux-brand-100) !important;
+  border-color: var(--sigaa-ux-brand-200) !important;
+}
+
+body.sigaa-ux-extensao-view-curso-active .sigaa-ux-back-icon {
+  display: inline-flex !important;
+  color: var(--sigaa-ux-brand-700) !important;
+}
+
+body.sigaa-ux-extensao-view-curso-active .sigaa-ux-back-icon svg {
+  width: 18px !important;
+  height: 18px !important;
+  fill: none !important;
+  stroke: currentColor !important;
+  stroke-width: 1.9 !important;
+  stroke-linecap: round !important;
+  stroke-linejoin: round !important;
+}
+
+body.sigaa-ux-extensao-view-curso-active #rodape.sigaa-ux-extensao-footer {
+  margin-top: auto !important;
+  padding: 16px clamp(18px, 2.4vw, 38px) !important;
+  border-top: 1px solid var(--sigaa-ux-line) !important;
+  background: var(--sigaa-ux-surface) !important;
+  color: var(--sigaa-ux-muted) !important;
+  font-family: var(--sigaa-ux-font) !important;
+  font-size: 12px !important;
+  text-align: center !important;
+}
+
+body.sigaa-ux-extensao-view-curso-active #rodape.sigaa-ux-extensao-footer p {
+  margin: 0 !important;
+  color: var(--sigaa-ux-muted) !important;
+  font-size: 12px !important;
+  line-height: 1.5 !important;
+}
+
+body.sigaa-ux-extensao-view-curso-active #rodape.sigaa-ux-extensao-footer a {
+  color: var(--sigaa-ux-brand-700) !important;
+  font-weight: 650 !important;
+  text-decoration: none !important;
+}
+
+/* ── 7. Responsivo Mobile ───────────────────────────────────────────────────── */
+@media (max-width: 768px) {
+  body.sigaa-ux-extensao-view-curso-active #cabecalho.sigaa-ux-public-header {
+    padding: 0 !important;
+    border-bottom: 0 !important;
+    min-height: 0 !important;
+  }
+
+  body.sigaa-ux-extensao-view-curso-active #identificacao.sigaa-ux-public-ident {
+    display: none !important;
+  }
+
+  body.sigaa-ux-extensao-view-curso-active #corpo.sigaa-ux-view-body {
+    width: calc(100% - 24px) !important;
+    margin-top: 14px !important;
+  }
+
+  body.sigaa-ux-extensao-view-curso-active #corpo > h2 {
+    padding: 12px 14px !important;
+    font-size: 15px !important;
+  }
+
+  /* Ficha da ação empilhada no mobile (zero overflow) */
+  body.sigaa-ux-extensao-view-curso-active table.visualizacao,
+  body.sigaa-ux-extensao-view-curso-active table.visualizacao tbody {
+    display: block !important;
+    width: 100% !important;
+  }
+
+  body.sigaa-ux-extensao-view-curso-active table.visualizacao > caption {
+    display: block !important;
+    width: 100% !important;
+    box-sizing: border-box !important;
+  }
+
+  body.sigaa-ux-extensao-view-curso-active table.visualizacao tr {
+    display: flex !important;
+    flex-direction: column !important;
+    width: 100% !important;
+    border-bottom: 1px solid var(--sigaa-ux-line) !important;
+  }
+
+  body.sigaa-ux-extensao-view-curso-active table.visualizacao th,
+  body.sigaa-ux-extensao-view-curso-active table.visualizacao td {
+    display: block !important;
+    width: 100% !important;
+    border-right: 0 !important;
+    border-bottom: 0 !important;
+    box-sizing: border-box !important;
+  }
+
+  body.sigaa-ux-extensao-view-curso-active table.visualizacao th {
+    padding: 8px 12px 4px !important;
+    font-size: 11px !important;
+    text-transform: uppercase !important;
+    letter-spacing: 0.03em !important;
+    color: var(--sigaa-ux-muted) !important;
+  }
+
+  body.sigaa-ux-extensao-view-curso-active table.visualizacao td {
+    padding: 4px 12px 10px !important;
+  }
+
+  body.sigaa-ux-extensao-view-curso-active .sigaa-ux-team-grid {
+    grid-template-columns: minmax(0, 1fr) !important;
+  }
+
+  body.sigaa-ux-extensao-view-curso-active .sigaa-ux-back-link {
+    width: 100% !important;
+    min-height: 44px !important;
+  }
+}

@@ -1,0 +1,392 @@
+/* SIGAA MAIS — Extensão · Visualização da Ação de Extensão
+   Escopo: body.sigaa-ux-extensao-view-active
+   Padrão institucional verde UFOPA, responsivo para desktop e mobile. */
+
+body.sigaa-ux-extensao-view-active #conteudo form[action*="/extensao/Atividade/view.jsf"] {
+  display: block !important;
+  width: 100% !important;
+  margin: 0 !important;
+}
+
+body.sigaa-ux-extensao-view-active #conteudo table.visualizacao {
+  width: 100% !important;
+  max-width: 100% !important;
+  margin: 0 !important;
+  border: 1px solid var(--sigaa-ux-line) !important;
+  border-radius: var(--sigaa-ux-radius-lg) !important;
+  background: var(--sigaa-ux-surface) !important;
+  box-shadow: var(--sigaa-ux-shadow-md) !important;
+  border-collapse: collapse !important;
+  overflow: hidden !important;
+}
+
+body.sigaa-ux-extensao-view-active #conteudo table.visualizacao > caption {
+  padding: 13px 18px !important;
+  border-bottom: 2px solid var(--sigaa-ux-brand-200) !important;
+  background: var(--sigaa-ux-brand-950) !important;
+  background-image: none !important;
+  color: #f8fbf9 !important;
+  font-family: var(--sigaa-ux-font) !important;
+  font-size: 14px !important;
+  font-weight: 700 !important;
+  letter-spacing: 0.04em !important;
+  text-transform: uppercase !important;
+  text-align: left !important;
+}
+
+body.sigaa-ux-extensao-view-active #conteudo table.visualizacao > tbody > tr.sigaa-ux-empty-row {
+  display: none !important;
+}
+
+body.sigaa-ux-extensao-view-active #conteudo table.visualizacao > tbody > tr > th {
+  width: 190px !important;
+  padding: 10px 14px !important;
+  background: var(--sigaa-ux-surface-soft) !important;
+  color: var(--sigaa-ux-ink) !important;
+  font-size: 12.5px !important;
+  font-weight: 700 !important;
+  text-align: left !important;
+  vertical-align: top !important;
+  border-bottom: 1px solid var(--sigaa-ux-line) !important;
+  border-right: 1px solid var(--sigaa-ux-line) !important;
+}
+
+body.sigaa-ux-extensao-view-active #conteudo table.visualizacao > tbody > tr > td {
+  padding: 10px 14px !important;
+  background: var(--sigaa-ux-surface) !important;
+  color: var(--sigaa-ux-ink) !important;
+  font-size: 13px !important;
+  line-height: 1.5 !important;
+  vertical-align: top !important;
+  border-bottom: 1px solid var(--sigaa-ux-line) !important;
+  border-right: 1px solid var(--sigaa-ux-line) !important;
+  overflow-wrap: break-word !important;
+}
+
+body.sigaa-ux-extensao-view-active #conteudo table.visualizacao > tbody > tr > td:last-child {
+  border-right: 0 !important;
+}
+
+body.sigaa-ux-extensao-view-active #conteudo table.visualizacao > tbody > tr > td.subFormulario {
+  padding: 11px 16px !important;
+  background: var(--sigaa-ux-brand-50) !important;
+  background-image: none !important;
+  color: var(--sigaa-ux-brand-700) !important;
+  font-size: 12px !important;
+  font-weight: 700 !important;
+  letter-spacing: 0.05em !important;
+  text-transform: uppercase !important;
+  text-align: left !important;
+  border-top: 1px solid var(--sigaa-ux-line) !important;
+  border-bottom: 1px solid var(--sigaa-ux-line) !important;
+  border-right: 0 !important;
+}
+
+body.sigaa-ux-extensao-view-active #conteudo table.visualizacao > tbody > tr > td.sigaa-ux-nested-table-cell {
+  padding: 0 !important;
+  background: var(--sigaa-ux-surface) !important;
+}
+
+/* Normalização de texto rico colado nos campos descritivos */
+body.sigaa-ux-extensao-view-active #conteudo table.visualizacao td[style*="text-align: center"] {
+  text-align: left !important;
+}
+
+body.sigaa-ux-extensao-view-active #conteudo table.visualizacao td b:first-child {
+  display: inline-block !important;
+  margin-bottom: 6px !important;
+  color: var(--sigaa-ux-brand-950) !important;
+  font-size: 12.5px !important;
+}
+
+body.sigaa-ux-extensao-view-active #conteudo table.visualizacao td h2 {
+  margin: 0 0 6px !important;
+  padding: 0 !important;
+  border: 0 !important;
+  background: transparent !important;
+  box-shadow: none !important;
+  color: var(--sigaa-ux-ink) !important;
+  font-size: 13.5px !important;
+  font-weight: 400 !important;
+  line-height: 1.55 !important;
+  text-align: left !important;
+}
+
+body.sigaa-ux-extensao-view-active #conteudo table.visualizacao td h2 span[style*="font-size: small"],
+body.sigaa-ux-extensao-view-active #conteudo table.visualizacao td span[style*="font-size: small"] {
+  font-size: 13px !important;
+}
+
+body.sigaa-ux-extensao-view-active #conteudo table.visualizacao td p {
+  margin: 0 0 6px !important;
+  line-height: 1.6 !important;
+  overflow-wrap: anywhere !important;
+}
+
+body.sigaa-ux-extensao-view-active #conteudo table.visualizacao td ul {
+  margin: 6px 0 !important;
+  padding-left: 20px !important;
+  text-align: left !important;
+}
+
+body.sigaa-ux-extensao-view-active #conteudo table.visualizacao td li {
+  margin-bottom: 4px !important;
+  line-height: 1.5 !important;
+}
+
+body.sigaa-ux-extensao-view-active #conteudo table.visualizacao td a {
+  color: var(--sigaa-ux-brand-700) !important;
+  font-weight: 600 !important;
+  text-decoration: underline !important;
+  text-underline-offset: 2px !important;
+}
+
+/* Tabela interna de Programação (sem classe .listagem) */
+body.sigaa-ux-extensao-view-active #conteudo table.visualizacao td table:not(.listagem):not(#tbAtividades) {
+  width: 100% !important;
+  max-width: 100% !important;
+  margin: 8px 0 !important;
+  border: 1px solid var(--sigaa-ux-line) !important;
+  border-radius: var(--sigaa-ux-radius-md) !important;
+  border-collapse: collapse !important;
+  overflow: hidden !important;
+}
+
+body.sigaa-ux-extensao-view-active #conteudo table.visualizacao td table:not(.listagem):not(#tbAtividades) th {
+  padding: 8px 12px !important;
+  background: var(--sigaa-ux-surface-soft) !important;
+  color: var(--sigaa-ux-ink) !important;
+  font-size: 12px !important;
+  font-weight: 700 !important;
+  text-align: left !important;
+  border-bottom: 1px solid var(--sigaa-ux-line) !important;
+}
+
+body.sigaa-ux-extensao-view-active #conteudo table.visualizacao td table:not(.listagem):not(#tbAtividades) td {
+  padding: 8px 12px !important;
+  border-bottom: 1px solid var(--sigaa-ux-line) !important;
+  font-size: 12.5px !important;
+}
+
+body.sigaa-ux-extensao-view-active #conteudo table.visualizacao td table:not(.listagem):not(#tbAtividades) tr:last-child td {
+  border-bottom: 0 !important;
+}
+
+/* Grid de ODS */
+body.sigaa-ux-extensao-view-active #conteudo table.visualizacao td.sigaa-ux-ods-cell {
+  display: flex !important;
+  flex-wrap: wrap !important;
+  align-items: center !important;
+  gap: 8px !important;
+  padding: 14px 16px !important;
+}
+
+body.sigaa-ux-extensao-view-active #conteudo table.visualizacao td.sigaa-ux-ods-cell br {
+  display: none !important;
+}
+
+body.sigaa-ux-extensao-view-active #conteudo table.visualizacao td.sigaa-ux-ods-cell img {
+  width: 48px !important;
+  height: 48px !important;
+  object-fit: contain !important;
+  border-radius: 6px !important;
+}
+
+body.sigaa-ux-extensao-view-active #conteudo table.visualizacao td.sigaa-ux-ods-cell img[src*="ods_.png"] {
+  width: auto !important;
+  max-width: 120px !important;
+  height: 48px !important;
+  padding: 0 !important;
+}
+
+/* Subtabelas internas (Locais, Equipe, Atividades, Orçamento, Fotos, Autorizações, Histórico) */
+body.sigaa-ux-extensao-view-active #conteudo table.visualizacao .sigaa-ux-table-scroll {
+  width: 100% !important;
+  max-width: 100% !important;
+  margin: 0 !important;
+  overflow-x: auto !important;
+  -webkit-overflow-scrolling: touch !important;
+}
+
+body.sigaa-ux-extensao-view-active #conteudo table.visualizacao table.listagem,
+body.sigaa-ux-extensao-view-active #conteudo table.visualizacao #tbAtividades {
+  width: 100% !important;
+  max-width: 100% !important;
+  margin: 0 !important;
+  border: 0 !important;
+  border-radius: 0 !important;
+  box-shadow: none !important;
+  border-collapse: collapse !important;
+}
+
+body.sigaa-ux-extensao-view-active #conteudo table.visualizacao table.listagem thead th {
+  padding: 9px 12px !important;
+  background: var(--sigaa-ux-surface-soft) !important;
+  color: var(--sigaa-ux-ink) !important;
+  font-size: 11.5px !important;
+  font-weight: 700 !important;
+  text-transform: uppercase !important;
+  letter-spacing: 0.02em !important;
+  border-bottom: 1px solid var(--sigaa-ux-line) !important;
+}
+
+body.sigaa-ux-extensao-view-active #conteudo table.visualizacao table.listagem tbody td,
+body.sigaa-ux-extensao-view-active #conteudo table.visualizacao #tbAtividades tbody td {
+  padding: 9px 12px !important;
+  border-bottom: 1px solid var(--sigaa-ux-line) !important;
+  font-size: 12.5px !important;
+  vertical-align: middle !important;
+}
+
+body.sigaa-ux-extensao-view-active #conteudo table.visualizacao table.listagem tbody tr:last-child td,
+body.sigaa-ux-extensao-view-active #conteudo table.visualizacao #tbAtividades tbody tr:last-child td {
+  border-bottom: 0 !important;
+}
+
+body.sigaa-ux-extensao-view-active #conteudo table.visualizacao table.listagem td font[color="red"],
+body.sigaa-ux-extensao-view-active #conteudo table.visualizacao center font[color="red"] {
+  display: inline-block !important;
+  padding: 2px 8px !important;
+  border-radius: 999px !important;
+  background: var(--sigaa-ux-brand-50) !important;
+  color: var(--sigaa-ux-brand-700) !important;
+  font-size: 11.5px !important;
+  font-weight: 700 !important;
+}
+
+/* Popups de ajuda e fotos */
+body.sigaa-ux-extensao-view-active #conteudo table.visualizacao .popUp {
+  z-index: 20 !important;
+  padding: 8px 12px !important;
+  border: 1px solid var(--sigaa-ux-line) !important;
+  border-radius: var(--sigaa-ux-radius-md) !important;
+  background: var(--sigaa-ux-surface) !important;
+  color: var(--sigaa-ux-ink) !important;
+  font-size: 12px !important;
+  box-shadow: var(--sigaa-ux-shadow-md) !important;
+}
+
+body.sigaa-ux-extensao-view-active #conteudo table.visualizacao #dtFotos img {
+  border-radius: var(--sigaa-ux-radius-md) !important;
+  border: 1px solid var(--sigaa-ux-line) !important;
+  object-fit: cover !important;
+}
+
+/* Rodapé da tabela (Botão Voltar) */
+body.sigaa-ux-extensao-view-active #conteudo table.visualizacao > tfoot td {
+  padding: 14px 16px !important;
+  background: var(--sigaa-ux-surface-soft) !important;
+  border-top: 1px solid var(--sigaa-ux-line) !important;
+  text-align: center !important;
+}
+
+body.sigaa-ux-extensao-view-active #conteudo table.visualizacao > tfoot input[type="button"] {
+  display: inline-flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  min-width: 130px !important;
+  min-height: 40px !important;
+  padding: 8px 18px !important;
+  border: 1px solid var(--sigaa-ux-line) !important;
+  border-radius: var(--sigaa-ux-radius-md) !important;
+  background: var(--sigaa-ux-surface) !important;
+  color: var(--sigaa-ux-brand-700) !important;
+  font-family: var(--sigaa-ux-font) !important;
+  font-size: 13px !important;
+  font-weight: 700 !important;
+  cursor: pointer !important;
+  box-shadow: var(--sigaa-ux-shadow-sm) !important;
+  transition: background var(--sigaa-ux-transition), border-color var(--sigaa-ux-transition) !important;
+}
+
+body.sigaa-ux-extensao-view-active #conteudo table.visualizacao > tfoot input[type="button"]:hover,
+body.sigaa-ux-extensao-view-active #conteudo table.visualizacao > tfoot input[type="button"]:focus-visible {
+  background: var(--sigaa-ux-brand-100) !important;
+  border-color: var(--sigaa-ux-brand-200) !important;
+}
+
+/* ── Mobile (<= 768px) ─────────────────────────────────────────────────────── */
+@media (max-width: 768px) {
+  body.sigaa-ux-extensao-view-active #conteudo table.visualizacao,
+  body.sigaa-ux-extensao-view-active #conteudo table.visualizacao > tbody,
+  body.sigaa-ux-extensao-view-active #conteudo table.visualizacao > tbody > tr,
+  body.sigaa-ux-extensao-view-active #conteudo table.visualizacao > tfoot,
+  body.sigaa-ux-extensao-view-active #conteudo table.visualizacao > tfoot > tr,
+  body.sigaa-ux-extensao-view-active #conteudo table.visualizacao > tfoot > tr > td {
+    display: block !important;
+    width: 100% !important;
+  }
+
+  body.sigaa-ux-extensao-view-active #conteudo table.visualizacao > caption {
+    display: block !important;
+    padding: 12px 14px !important;
+    font-size: 13px !important;
+  }
+
+  body.sigaa-ux-extensao-view-active #conteudo table.visualizacao > tbody > tr > th,
+  body.sigaa-ux-extensao-view-active #conteudo table.visualizacao > tbody > tr > td {
+    display: block !important;
+    width: 100% !important;
+    min-width: 0 !important;
+    border-right: 0 !important;
+  }
+
+  body.sigaa-ux-extensao-view-active #conteudo table.visualizacao > tbody > tr > th {
+    padding: 10px 14px 4px !important;
+    font-size: 11px !important;
+    text-transform: uppercase !important;
+    letter-spacing: 0.03em !important;
+    color: var(--sigaa-ux-muted) !important;
+    border-bottom: 0 !important;
+  }
+
+  body.sigaa-ux-extensao-view-active #conteudo table.visualizacao > tbody > tr > td {
+    padding: 4px 14px 12px !important;
+    font-size: 13px !important;
+  }
+
+  body.sigaa-ux-extensao-view-active #conteudo table.visualizacao > tbody > tr > td.subFormulario {
+    padding: 11px 14px !important;
+  }
+
+  body.sigaa-ux-extensao-view-active #conteudo table.visualizacao > tbody > tr > td.sigaa-ux-nested-table-cell {
+    padding: 0 !important;
+  }
+
+  /* Preserva todas as colunas das subtabelas dentro de .visualizacao no mobile (com scroll horizontal quando necessário) */
+  body.sigaa-ux-extensao-view-active #conteudo table.visualizacao table.listagem,
+  body.sigaa-ux-extensao-view-active #conteudo table.visualizacao #tbAtividades {
+    display: table !important;
+    width: 100% !important;
+    min-width: 0 !important;
+    table-layout: auto !important;
+  }
+
+  body.sigaa-ux-extensao-view-active #conteudo table.visualizacao #tbEquipe,
+  body.sigaa-ux-extensao-view-active #conteudo table.visualizacao #tbAutorizacao,
+  body.sigaa-ux-extensao-view-active #conteudo table.visualizacao #tbDis,
+  body.sigaa-ux-extensao-view-active #conteudo table.visualizacao #dt {
+    min-width: 520px !important;
+  }
+
+  body.sigaa-ux-extensao-view-active #conteudo table.visualizacao table.listagem th,
+  body.sigaa-ux-extensao-view-active #conteudo table.visualizacao table.listagem td,
+  body.sigaa-ux-extensao-view-active #conteudo table.visualizacao #tbAtividades th,
+  body.sigaa-ux-extensao-view-active #conteudo table.visualizacao #tbAtividades td {
+    display: table-cell !important;
+    width: auto !important;
+    padding: 8px 10px !important;
+    font-size: 12px !important;
+    white-space: normal !important;
+    text-align: left !important;
+  }
+
+  body.sigaa-ux-extensao-view-active #conteudo table.visualizacao table.listagem thead th {
+    font-size: 10.5px !important;
+  }
+
+  body.sigaa-ux-extensao-view-active #conteudo table.visualizacao > tfoot input[type="button"] {
+    width: 100% !important;
+    min-height: 44px !important;
+  }
+}
