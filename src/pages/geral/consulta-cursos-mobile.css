@@ -1,0 +1,133 @@
+/* SIGAA MAIS — Geral · Consulta Geral de Cursos (Tablet e Mobile)
+   Escopo: body.sigaa-ux-geral-cursos-active */
+
+@media (max-width: 1080px) {
+  body.sigaa-ux-geral-cursos-active #painel-usuario.sigaa-ux-user-panel {
+    grid-template-columns: minmax(0, 1fr) !important;
+    grid-template-areas: "identity" "actions" !important;
+    gap: 12px !important;
+  }
+
+  body.sigaa-ux-geral-cursos-active .sigaa-ux-user-actions ul {
+    justify-content: flex-start !important;
+  }
+}
+
+@media (max-width: 768px) {
+  body.sigaa-ux-geral-cursos-active #conteudo > h2.sigaa-ux-breadcrumb,
+  body.sigaa-ux-geral-cursos-active form.sigaa-ux-search-form,
+  body.sigaa-ux-geral-cursos-active .sigaa-ux-table-scroll,
+  body.sigaa-ux-geral-cursos-active .sigaa-ux-back-bar {
+    width: calc(100% - 24px) !important;
+  }
+
+  body.sigaa-ux-geral-cursos-active #conteudo > h2.sigaa-ux-breadcrumb {
+    margin: 14px auto !important;
+    padding: 12px 14px !important;
+    font-size: 15px !important;
+  }
+
+  body.sigaa-ux-geral-cursos-active form.sigaa-ux-search-form table.formulario,
+  body.sigaa-ux-geral-cursos-active form.sigaa-ux-search-form table.formulario tbody,
+  body.sigaa-ux-geral-cursos-active form.sigaa-ux-search-form table.formulario tfoot {
+    display: block !important;
+    width: 100% !important;
+  }
+
+  body.sigaa-ux-geral-cursos-active form.sigaa-ux-search-form table.formulario > caption {
+    display: block !important;
+    width: 100% !important;
+    box-sizing: border-box !important;
+  }
+
+  body.sigaa-ux-geral-cursos-active form.sigaa-ux-search-form table.formulario tbody tr.sigaa-ux-select-row {
+    display: flex !important;
+    flex-direction: column !important;
+    gap: 6px !important;
+    padding: 12px 14px !important;
+    border-bottom: 1px solid var(--sigaa-ux-line) !important;
+  }
+
+  body.sigaa-ux-geral-cursos-active form.sigaa-ux-search-form table.formulario tbody tr.sigaa-ux-select-row td:first-child:empty {
+    display: none !important;
+  }
+
+  body.sigaa-ux-geral-cursos-active form.sigaa-ux-search-form table.formulario tbody tr.sigaa-ux-filter-row {
+    display: grid !important;
+    grid-template-columns: 28px minmax(0, 1fr) !important;
+    gap: 6px 8px !important;
+    align-items: center !important;
+    padding: 12px 14px !important;
+    border-bottom: 1px solid var(--sigaa-ux-line) !important;
+  }
+
+  body.sigaa-ux-geral-cursos-active form.sigaa-ux-search-form table.formulario tbody tr.sigaa-ux-filter-row td:nth-child(3) {
+    grid-column: 1 / -1 !important;
+  }
+
+  body.sigaa-ux-geral-cursos-active form.sigaa-ux-search-form table.formulario tbody td {
+    width: auto !important;
+    padding: 0 !important;
+    border: 0 !important;
+  }
+
+  body.sigaa-ux-geral-cursos-active form.sigaa-ux-search-form select,
+  body.sigaa-ux-geral-cursos-active form.sigaa-ux-search-form input[type="text"] {
+    min-height: 42px !important;
+  }
+
+  body.sigaa-ux-geral-cursos-active form.sigaa-ux-search-form table.formulario tfoot tr,
+  body.sigaa-ux-geral-cursos-active form.sigaa-ux-search-form table.formulario tfoot td {
+    display: flex !important;
+    flex-direction: column !important;
+    gap: 8px !important;
+    width: 100% !important;
+    box-sizing: border-box !important;
+  }
+
+  body.sigaa-ux-geral-cursos-active .sigaa-ux-btn,
+  body.sigaa-ux-geral-cursos-active .sigaa-ux-back-link {
+    width: 100% !important;
+    min-height: 44px !important;
+    margin: 0 !important;
+    box-sizing: border-box !important;
+  }
+
+  /* Listagem responsiva */
+  body.sigaa-ux-geral-cursos-active table.listagem thead {
+    display: none !important;
+  }
+
+  body.sigaa-ux-geral-cursos-active table.listagem,
+  body.sigaa-ux-geral-cursos-active table.listagem tbody {
+    display: block !important;
+    width: 100% !important;
+  }
+
+  body.sigaa-ux-geral-cursos-active table.listagem tbody tr {
+    display: flex !important;
+    flex-direction: column !important;
+    padding: 10px 14px !important;
+    border-bottom: 1px solid var(--sigaa-ux-line) !important;
+  }
+
+  body.sigaa-ux-geral-cursos-active table.listagem tbody td[data-label] {
+    display: flex !important;
+    justify-content: space-between !important;
+    gap: 10px !important;
+    padding: 4px 0 !important;
+    border: 0 !important;
+    text-align: right !important;
+  }
+
+  body.sigaa-ux-geral-cursos-active table.listagem tbody td.sigaa-ux-empty-action-cell {
+    display: none !important;
+  }
+
+  body.sigaa-ux-geral-cursos-active table.listagem tbody td[data-label]::before {
+    content: attr(data-label) !important;
+    font-weight: 700 !important;
+    color: var(--sigaa-ux-muted) !important;
+    text-align: left !important;
+  }
+}
