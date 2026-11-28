@@ -1,0 +1,344 @@
+/* SIGAA MAIS — Pesquisa · Visualização de Projeto de Pesquisa
+   Escopo: body.sigaa-ux-pesquisa-view-active
+   Padrão institucional verde UFOPA, responsivo para desktop e mobile. */
+
+body.sigaa-ux-pesquisa-view-active #conteudo h3.tituloTabela {
+  margin: 0 !important;
+  padding: 13px 18px !important;
+  border: 1px solid var(--sigaa-ux-brand-950) !important;
+  border-bottom: 2px solid var(--sigaa-ux-brand-200) !important;
+  border-radius: var(--sigaa-ux-radius-lg) var(--sigaa-ux-radius-lg) 0 0 !important;
+  background: var(--sigaa-ux-brand-950) !important;
+  background-image: none !important;
+  color: #f8fbf9 !important;
+  font-family: var(--sigaa-ux-font) !important;
+  font-size: 14px !important;
+  font-weight: 700 !important;
+  font-variant: normal !important;
+  letter-spacing: 0.04em !important;
+  text-transform: uppercase !important;
+  text-align: left !important;
+}
+
+body.sigaa-ux-pesquisa-view-active form#projetoPesquisaForm,
+body.sigaa-ux-pesquisa-view-active form#formPlanoTrabalho {
+  display: block !important;
+  width: 100% !important;
+  margin: 0 !important;
+}
+
+body.sigaa-ux-pesquisa-view-active table.visualizacao,
+body.sigaa-ux-pesquisa-view-active form#formPlanoTrabalho > table.formulario {
+  width: 100% !important;
+  max-width: 100% !important;
+  margin: 0 !important;
+  border: 1px solid var(--sigaa-ux-line) !important;
+  border-top: 0 !important;
+  border-radius: 0 0 var(--sigaa-ux-radius-lg) var(--sigaa-ux-radius-lg) !important;
+  background: var(--sigaa-ux-surface) !important;
+  box-shadow: var(--sigaa-ux-shadow-md) !important;
+  border-collapse: collapse !important;
+  table-layout: fixed !important;
+  overflow: hidden !important;
+}
+
+body.sigaa-ux-pesquisa-view-active table.visualizacao > tbody > tr > th,
+body.sigaa-ux-pesquisa-view-active form#formPlanoTrabalho > table.formulario > tbody > tr > th {
+  width: 240px !important;
+  padding: 10px 14px !important;
+  background: var(--sigaa-ux-surface-soft) !important;
+  color: var(--sigaa-ux-ink) !important;
+  font-size: 13px !important;
+  font-weight: 700 !important;
+  text-align: left !important;
+  vertical-align: top !important;
+  border-bottom: 1px solid var(--sigaa-ux-line) !important;
+  border-right: 1px solid var(--sigaa-ux-line) !important;
+}
+
+body.sigaa-ux-pesquisa-view-active table.visualizacao > tbody > tr > th[colspan="2"],
+body.sigaa-ux-pesquisa-view-active form#formPlanoTrabalho > table.formulario > tbody > tr > th[colspan="2"] {
+  width: 100% !important;
+  border-right: 0 !important;
+  background: var(--sigaa-ux-surface-soft) !important;
+  color: var(--sigaa-ux-brand-950) !important;
+  font-size: 13.5px !important;
+  padding: 12px 16px !important;
+}
+
+body.sigaa-ux-pesquisa-view-active table.visualizacao > tbody > tr > td,
+body.sigaa-ux-pesquisa-view-active form#formPlanoTrabalho > table.formulario > tbody > tr > td {
+  padding: 10px 14px !important;
+  background: var(--sigaa-ux-surface) !important;
+  color: var(--sigaa-ux-ink) !important;
+  font-size: 13px !important;
+  line-height: 1.5 !important;
+  vertical-align: top !important;
+  border-bottom: 1px solid var(--sigaa-ux-line) !important;
+  overflow-wrap: break-word !important;
+}
+
+body.sigaa-ux-pesquisa-view-active table.visualizacao > tbody > tr > td.subFormulario,
+body.sigaa-ux-pesquisa-view-active form#formPlanoTrabalho > table.formulario > tbody > tr > td.subFormulario {
+  padding: 10px 16px !important;
+  background: var(--sigaa-ux-brand-50) !important;
+  background-image: none !important;
+  color: var(--sigaa-ux-brand-700) !important;
+  font-size: 12px !important;
+  font-weight: 700 !important;
+  letter-spacing: 0.05em !important;
+  text-transform: uppercase !important;
+  border-top: 1px solid var(--sigaa-ux-line) !important;
+  border-bottom: 1px solid var(--sigaa-ux-line) !important;
+}
+
+body.sigaa-ux-pesquisa-view-active table.visualizacao p.corpo,
+body.sigaa-ux-pesquisa-view-active form#formPlanoTrabalho > table.formulario p {
+  margin: 0 !important;
+  padding: 4px 2px !important;
+  line-height: 1.6 !important;
+  font-size: 13.5px !important;
+  color: var(--sigaa-ux-ink) !important;
+  overflow-wrap: anywhere !important;
+}
+
+body.sigaa-ux-pesquisa-view-active table.visualizacao p.corpo span {
+  overflow-wrap: anywhere !important;
+  word-break: break-word !important;
+}
+
+/* Grid de ODS */
+body.sigaa-ux-pesquisa-view-active td.sigaa-ux-ods-cell {
+  display: flex !important;
+  flex-wrap: wrap !important;
+  align-items: center !important;
+  gap: 8px !important;
+  padding: 14px 16px !important;
+}
+
+body.sigaa-ux-pesquisa-view-active td.sigaa-ux-ods-cell br {
+  display: none !important;
+}
+
+body.sigaa-ux-pesquisa-view-active td.sigaa-ux-ods-cell img {
+  width: 48px !important;
+  height: 48px !important;
+  object-fit: contain !important;
+  border-radius: 6px !important;
+}
+
+body.sigaa-ux-pesquisa-view-active td.sigaa-ux-ods-cell img[src*="ods_.png"] {
+  width: auto !important;
+  max-width: 120px !important;
+  height: 48px !important;
+  padding: 0 !important;
+}
+
+/* Subtabelas internas (Histórico, Membros, Planos de Trabalho) */
+body.sigaa-ux-pesquisa-view-active table.visualizacao table.subFormulario,
+body.sigaa-ux-pesquisa-view-active table.visualizacao table.listagem {
+  width: 100% !important;
+  max-width: 100% !important;
+  margin: 0 !important;
+  border: 0 !important;
+  border-radius: 0 !important;
+  box-shadow: none !important;
+  border-collapse: collapse !important;
+}
+
+body.sigaa-ux-pesquisa-view-active table.visualizacao table.subFormulario > caption {
+  padding: 10px 16px !important;
+  background: var(--sigaa-ux-brand-50) !important;
+  background-image: none !important;
+  color: var(--sigaa-ux-brand-700) !important;
+  font-size: 12px !important;
+  font-weight: 700 !important;
+  letter-spacing: 0.05em !important;
+  text-transform: uppercase !important;
+  text-align: left !important;
+  border-top: 1px solid var(--sigaa-ux-line) !important;
+  border-bottom: 1px solid var(--sigaa-ux-line) !important;
+}
+
+body.sigaa-ux-pesquisa-view-active table.visualizacao table.subFormulario thead td,
+body.sigaa-ux-pesquisa-view-active table.visualizacao table.subFormulario thead th {
+  padding: 10px 12px !important;
+  background: var(--sigaa-ux-surface-soft) !important;
+  color: var(--sigaa-ux-ink) !important;
+  font-size: 12px !important;
+  font-weight: 700 !important;
+  text-transform: uppercase !important;
+  letter-spacing: 0.02em !important;
+  border-bottom: 1px solid var(--sigaa-ux-line) !important;
+}
+
+body.sigaa-ux-pesquisa-view-active table.visualizacao table.subFormulario tbody td,
+body.sigaa-ux-pesquisa-view-active table.visualizacao table.subFormulario tbody th {
+  padding: 10px 12px !important;
+  border-bottom: 1px solid var(--sigaa-ux-line) !important;
+  font-size: 13px !important;
+}
+
+/* Cronograma: remove width: 984px inline e mantém scroll horizontal contido */
+body.sigaa-ux-pesquisa-view-active .sigaa-ux-cronograma-scroll {
+  width: 100% !important;
+  max-width: 100% !important;
+  overflow-x: auto !important;
+  -webkit-overflow-scrolling: touch !important;
+}
+
+body.sigaa-ux-pesquisa-view-active #cronograma {
+  min-width: 680px !important;
+}
+
+body.sigaa-ux-pesquisa-view-active #cronograma tbody th {
+  text-align: left !important;
+  font-size: 11.5px !important;
+  font-weight: 600 !important;
+  background: var(--sigaa-ux-surface) !important;
+}
+
+body.sigaa-ux-pesquisa-view-active #cronograma tbody td.selecionado {
+  background: var(--sigaa-ux-brand-700) !important;
+}
+
+/* Botão Voltar */
+body.sigaa-ux-pesquisa-view-active .voltar {
+  margin: 18px 0 4px !important;
+  text-align: center !important;
+}
+
+body.sigaa-ux-pesquisa-view-active .voltar table.listagem,
+body.sigaa-ux-pesquisa-view-active .voltar table.listagem tfoot,
+body.sigaa-ux-pesquisa-view-active .voltar table.listagem tr,
+body.sigaa-ux-pesquisa-view-active .voltar table.listagem td {
+  display: block !important;
+  width: 100% !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  border: 0 !important;
+  background: transparent !important;
+  box-shadow: none !important;
+}
+
+body.sigaa-ux-pesquisa-view-active .voltar a,
+body.sigaa-ux-pesquisa-view-active .voltar input[type="button"] {
+  display: inline-flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  min-width: 130px !important;
+  min-height: 40px !important;
+  padding: 8px 18px !important;
+  border: 1px solid var(--sigaa-ux-line) !important;
+  border-radius: var(--sigaa-ux-radius-md) !important;
+  background: var(--sigaa-ux-surface) !important;
+  color: var(--sigaa-ux-brand-700) !important;
+  font-size: 13px !important;
+  font-weight: 700 !important;
+  text-decoration: none !important;
+  box-shadow: var(--sigaa-ux-shadow-sm) !important;
+  cursor: pointer !important;
+}
+
+body.sigaa-ux-pesquisa-view-active .voltar a:hover,
+body.sigaa-ux-pesquisa-view-active .voltar input[type="button"]:hover {
+  background: var(--sigaa-ux-brand-100) !important;
+  border-color: var(--sigaa-ux-brand-200) !important;
+}
+
+/* ── Mobile (<= 768px) ─────────────────────────────────────────────────────── */
+@media (max-width: 768px) {
+  body.sigaa-ux-pesquisa-view-active #conteudo h3.tituloTabela {
+    padding: 12px 14px !important;
+    font-size: 13px !important;
+  }
+
+  body.sigaa-ux-pesquisa-view-active table.visualizacao,
+  body.sigaa-ux-pesquisa-view-active table.visualizacao > tbody,
+  body.sigaa-ux-pesquisa-view-active table.visualizacao > tbody > tr,
+  body.sigaa-ux-pesquisa-view-active form#formPlanoTrabalho > table.formulario,
+  body.sigaa-ux-pesquisa-view-active form#formPlanoTrabalho > table.formulario > tbody,
+  body.sigaa-ux-pesquisa-view-active form#formPlanoTrabalho > table.formulario > tbody > tr {
+    display: block !important;
+    width: 100% !important;
+  }
+
+  body.sigaa-ux-pesquisa-view-active table.visualizacao > tbody > tr > th,
+  body.sigaa-ux-pesquisa-view-active table.visualizacao > tbody > tr > td,
+  body.sigaa-ux-pesquisa-view-active form#formPlanoTrabalho > table.formulario > tbody > tr > th,
+  body.sigaa-ux-pesquisa-view-active form#formPlanoTrabalho > table.formulario > tbody > tr > td {
+    display: block !important;
+    width: 100% !important;
+    min-width: 0 !important;
+    border-right: 0 !important;
+    box-sizing: border-box !important;
+  }
+
+  body.sigaa-ux-pesquisa-view-active table.visualizacao > tbody > tr > th,
+  body.sigaa-ux-pesquisa-view-active form#formPlanoTrabalho > table.formulario > tbody > tr > th {
+    padding: 10px 14px 4px !important;
+    font-size: 11.5px !important;
+    text-transform: uppercase !important;
+    letter-spacing: 0.03em !important;
+    color: var(--sigaa-ux-muted) !important;
+    border-bottom: 0 !important;
+  }
+
+  body.sigaa-ux-pesquisa-view-active table.visualizacao > tbody > tr > th[colspan="2"],
+  body.sigaa-ux-pesquisa-view-active form#formPlanoTrabalho > table.formulario > tbody > tr > th[colspan="2"] {
+    padding: 12px 14px 6px !important;
+    color: var(--sigaa-ux-brand-950) !important;
+    font-size: 13px !important;
+    text-transform: none !important;
+  }
+
+  body.sigaa-ux-pesquisa-view-active table.visualizacao > tbody > tr > td,
+  body.sigaa-ux-pesquisa-view-active form#formPlanoTrabalho > table.formulario > tbody > tr > td {
+    padding: 4px 14px 12px !important;
+    font-size: 13px !important;
+  }
+
+  body.sigaa-ux-pesquisa-view-active table.visualizacao > tbody > tr > td[colspan="2"],
+  body.sigaa-ux-pesquisa-view-active form#formPlanoTrabalho > table.formulario > tbody > tr > td[colspan="2"] {
+    padding: 10px 14px !important;
+  }
+
+  body.sigaa-ux-pesquisa-view-active table.visualizacao > tbody > tr > td[style*="padding: 0"],
+  body.sigaa-ux-pesquisa-view-active form#formPlanoTrabalho > table.formulario > tbody > tr > td[style*="padding: 0"] {
+    padding: 0 !important;
+  }
+
+  /* Subtabelas no mobile: tabela acadêmica fixa sem overflow */
+  body.sigaa-ux-pesquisa-view-active table.visualizacao table.subFormulario:not(#cronograma),
+  body.sigaa-ux-pesquisa-view-active table.visualizacao table.listagem {
+    display: table !important;
+    width: 100% !important;
+    table-layout: fixed !important;
+  }
+
+  body.sigaa-ux-pesquisa-view-active table.visualizacao table.subFormulario:not(#cronograma) th,
+  body.sigaa-ux-pesquisa-view-active table.visualizacao table.subFormulario:not(#cronograma) td,
+  body.sigaa-ux-pesquisa-view-active table.visualizacao table.listagem th,
+  body.sigaa-ux-pesquisa-view-active table.visualizacao table.listagem td {
+    display: table-cell !important;
+    padding: 8px 6px !important;
+    font-size: 11.5px !important;
+    overflow-wrap: break-word !important;
+  }
+
+  body.sigaa-ux-pesquisa-view-active table.visualizacao table.subFormulario:not(#cronograma) thead td,
+  body.sigaa-ux-pesquisa-view-active table.visualizacao table.listagem thead th {
+    font-size: 10px !important;
+  }
+
+  body.sigaa-ux-pesquisa-view-active .sigaa-ux-planos-table td:last-child {
+    width: 40px !important;
+    text-align: center !important;
+  }
+
+  body.sigaa-ux-pesquisa-view-active .voltar a,
+  body.sigaa-ux-pesquisa-view-active .voltar input[type="button"] {
+    width: 100% !important;
+    min-height: 44px !important;
+  }
+}
