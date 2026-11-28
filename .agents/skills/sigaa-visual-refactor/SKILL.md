@@ -29,22 +29,28 @@ Para templates prontos de JS/CSS e checklist detalhado, consulte
    mantenha a guarda `if (document.querySelector("#portal-docente")) return;` quando
    a página puder coexistir com o portal docente.
 
-## 2. Registro no `manifest.json` e estrutura de arquivos
+## 2. Registro no `manifest.json` e modularização de arquivos
 
 1. Crie os arquivos da página em `src/pages/<modulo>/<pagina>.css` e, se houver
    enriquecimento de DOM/eventos, `src/pages/<modulo>/<pagina>.js`.
-2. Atualize [manifest.json](../../../manifest.json):
+2. **Modularize sem acumular muitas linhas em um único arquivo**: se a página
+   tiver muitas seções, formulários complexos, abas ou regras extensas, divida
+   em módulos menores por responsabilidade (ex.: `<pagina>-base.css`,
+   `<pagina>-forms.css`, `<pagina>-mobile.css` ou `<pagina>-core.js`,
+   `<pagina>-widgets.js`), mantendo funções curtas e coesas.
+3. Atualize [manifest.json](../../../manifest.json):
    - Inclua a URL na lista `matches` do bloco `document_start` que injeta
      `src/shared/viewport.js`.
    - Adicione (ou reutilize) um bloco `document_idle` carregando na ordem:
      1. CSS compartilhado: `src/styles/tokens.css`, `src/styles/base.css`,
         `src/styles/accessibility.css`
-     2. CSS da página: `src/pages/<modulo>/<pagina>.css`
+     2. CSS da página (ou seus submódulos)
      3. JS compartilhado: `src/shared/dom.js`, `src/shared/icons.js`
-     4. JS da página: `src/pages/<modulo>/<pagina>.js`
-   - Se a página também puder ser aberta dentro do fluxo do Portal do Discente ou
-     em `all_frames`, garanta que os scripts/estilos necessários estejam incluídos
-     nos blocos correspondentes.
+     4. JS da página (ou seus submódulos)
+   - Se a página puder ser aberta via forward no Portal do Discente
+     (`/portais/discente/discente.jsf`), inclua os arquivos também no bloco do
+     Portal do Discente em `manifest.json` e adicione a detecção em
+     `isInternalSubpage` de `src/pages/discente/discente.js`.
 
 ## 3. Guardas, escopo e utilitários compartilhados
 
@@ -79,10 +85,19 @@ raios ou espaçamentos soltos:
 - **Tipografia, raios e sombras**: `--sigaa-ux-font`, `--sigaa-ux-size-*`,
   `--sigaa-ux-space-*`, `--sigaa-ux-radius-*`, `--sigaa-ux-shadow-*`.
 
-Siga o padrão visual das páginas já refatoradas (ex.: `src/pages/pesquisa/buscar-projetos.css`
-e `src/pages/extensao/consultar-acoes.css`): cabeçalho institucional `#info-sistema`,
-faixa de usuário `#painel-usuario`, cards limpos com borda `--sigaa-ux-line` e
-botões com contraste claro.
+Siga o padrão visual das páginas já refatoradas (ex.: `src/pages/pesquisa/buscar-projetos.css`,
+`src/pages/extensao/consultar-acoes.css` e `src/pages/projetos/planos-discente.js`):
+cabeçalho institucional `#info-sistema`, faixa de usuário `#painel-usuario`, cards
+limpos com borda `--sigaa-ux-line`, espaçamento consistente com `--sigaa-ux-space-*`
+e botões com contraste claro.
+
+- **Ícones SVG no lugar de GIFs legados**: substitua ícones `.gif`/`.png` em
+  `.infoAltRem`, ações de tabela (`view.gif`, `delete_old.gif`, `report`,
+  `businessman_view`, etc.) e estados vazios por SVGs de `SigaaUX.Icons.makeIcon(...)`,
+  preservando o clique e a semântica (`aria-label`/`title`) dos links originais.
+- **Listas em cards (`.descricaoOperacao`)**: ao estilizar `<li>` como cards,
+  defina `display: block !important; list-style: none !important;` para evitar
+  marcadores (`•`) fora das caixas.
 
 ## 5. Responsividade Mobile (Obrigatório em toda refatoração)
 

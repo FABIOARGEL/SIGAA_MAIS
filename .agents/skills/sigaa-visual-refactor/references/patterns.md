@@ -151,11 +151,13 @@ if (titleCell && viewLink && !titleCell.querySelector("a")) {
 
 ## Checklist rápido de revisão
 
-- [ ] `manifest.json` inclui a rota em `viewport.js` (`document_start`) e no bloco `document_idle` com `tokens.css`, `base.css`, `accessibility.css`, `dom.js` e `icons.js`.
+- [ ] `manifest.json` inclui a rota em `viewport.js` (`document_start`) e no bloco `document_idle` (inclusive no bloco de `discente.jsf` quando houver forward JSF) com `tokens.css`, `base.css`, `accessibility.css`, `dom.js` e `icons.js`.
+- [ ] Arquivos divididos por responsabilidade quando a página/módulo for extenso (evitar arquivos monolíticos).
 - [ ] Todos os seletores CSS estão escopados sob `body.sigaa-ux-<pagina>-active`.
-- [ ] Tokens de `src/styles/tokens.css` usados para cores, fontes, raios, espaçamentos e sombras.
+- [ ] Tokens de `src/styles/tokens.css` usados para cores, fontes (`--sigaa-ux-font`), raios, espaçamentos e sombras.
+- [ ] Ícones GIF/PNG legados (`.infoAltRem`, ações de tabela e estado vazio) substituídos por SVGs de `SigaaUX.Icons.makeIcon(...)`.
 - [ ] Nenhum `id`, `name` ou handler (`onclick`/`onsubmit`) legado do SIGAA foi quebrado.
 - [ ] Em listagens com ação de visualização, o título também é clicável (`.sigaa-ux-title-link`).
-- [ ] Sem overflow horizontal em `360px` / `390px` (mobile) e `1280px+` (desktop), com `min-height: 38px`–`44px` em alvos de toque.
+- [ ] Sem overflow horizontal em `360px` / `390px` (mobile) e `1280px+` (desktop); cabeçalho e faixa do usuário empilham limpos e alvos de toque têm `min-height: 38px`–`44px` (`44px × 44px` em botões de ícone).
 - [ ] Foco visível (`:focus-visible`), `aria-label` nos controles principais e contraste AA preservados.
 - [ ] `node scripts/validate-project.mjs` executado sem erros.
