@@ -18,6 +18,10 @@ A execução verifica:
 
 A fixture não reproduz toda a página do SIGAA nem substitui a validação em uma sessão real. Ela isola e cobre a regressão de associação/foco sem dados pessoais ou dependências externas.
 
+## Fixture de regressão da busca de projetos de pesquisa
+
+A regressão desktop e mobile da rota `buscarProjetos.do` é executada por `run-pesquisa-regression.py` sobre a fixture anonimizada `pesquisa-buscar-projetos-regression.html`, verificando ausência de overflow horizontal (320 a 1440 px), responsividade de selects/inputs largos, botões full-width no mobile e auto-marcação acessível de filtros.
+
 ## Regras para novas fixtures
 
 1. Use HTML observado, reduzido ao necessário e anonimizado.

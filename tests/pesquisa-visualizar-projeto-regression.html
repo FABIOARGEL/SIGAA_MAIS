@@ -1,0 +1,148 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN" "http://www.w3.org/TR/html4/loose.dtd">
+<html class="background">
+<head>
+  <title>SIGAA - Sistema Integrado de Gestão de Atividades Acadêmicas</title>
+</head>
+<body>
+<div id="container">
+  <div id="cabecalho">
+    <div id="info-sistema">
+      <h1><span>UFOPA - SIGAA -</span></h1>
+      <h3>Sistema Integrado de Gestão de Atividades Acadêmicas</h3>
+      <div class="dir">
+        <span class="acessibilidade">
+          <a class="fonteMaior" href="#"><strong>A</strong>+</a>
+          <a class="fonteMenor" href="#"><strong>A</strong>-</a>
+        </span>
+        <span class="acessibilidade"><a href="#">Ajuda?</a></span>
+        <span class="sair-sistema"><a href="/sigaa/logar.do?dispatch=logOff">SAIR</a></span>
+      </div>
+    </div>
+    <div id="painel-usuario">
+      <div id="menu-usuario">
+        <ul>
+          <li class="modulos"><span id="modulos"><a href="#">Módulos</a></span></li>
+          <li class="caixa-postal"><a href="#">Cx. Postal <font color="red">(4)</font></a></li>
+          <li class="chamado"><a href="#">Abrir Chamado</a></li>
+          <li class="menus"><a href="/sigaa/verPortalDiscente.do">Menu Discente</a></li>
+          <li class="dados-pessoais"><a href="#">Alterar senha</a></li>
+        </ul>
+      </div>
+      <div id="info-usuario">
+        <p class="periodo-atual">Semestre atual: <strong>2026.2</strong></p>
+        <p class="usuario"><span title="DISCENTE EXEMPLO">DISCENTE EXEMPLO</span></p>
+        <p class="unidade">INSTITUTO EXEMPLO (11.01.00)</p>
+      </div>
+      <div id="menu-principal"></div>
+    </div>
+  </div>
+
+  <div id="conteudo">
+    <h2><a href="/sigaa/verPortalDiscente.do">Portal do Discente</a> &gt; Projeto de Pesquisa</h2>
+    <h3 class="tituloTabela">Dados do Projeto de Pesquisa</h3>
+    <form name="projetoPesquisaForm" method="post" action="/sigaa/pesquisa/projetoPesquisa/criarProjetoPesquisa.do" id="projetoPesquisaForm">
+      <table class="visualizacao" align="center" style="width: 100%">
+        <tbody>
+          <tr><th width="25%"><b>Código:</b></th><td>PVCS0001-2026</td></tr>
+          <tr><th><b>Título:</b></th><td>PROJETO DE PESQUISA EXEMPLO EM SAÚDE E EDUCAÇÃO</td></tr>
+          <tr><th><b>Situação:</b></th><td>EM ANDAMENTO</td></tr>
+          <tr><th><b>E-mail:</b></th><td>docente.exemplo@ufopa.edu.br</td></tr>
+          <tr>
+            <td colspan="2" class="subFormulario">Histórico de Editais/Cotas</td>
+          </tr>
+          <tr>
+            <td colspan="2">
+              <table class="listagem" width="100%">
+                <thead>
+                  <tr>
+                    <th style="text-align:left; width:40%">Edital</th>
+                    <th style="text-align:left; width:20%">Cota</th>
+                    <th style="text-align:left; width:20%">Período da Cota</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr class="linhaPar">
+                    <td>Edital 02/2026 - Projetos de Pesquisa</td>
+                    <td>Bolsas IC 2026</td>
+                    <td>01/09/2026 a 31/08/2027</td>
+                  </tr>
+                </tbody>
+              </table>
+            </td>
+          </tr>
+          <tr><td colspan="2" class="subFormulario">Objetivos de Desenvolvimento Sustentável</td></tr>
+          <tr>
+            <td colspan="2" style="padding-left: 12.5%">
+              <img src="/sigaa/img/ODS/1_light.png" alt="ODS 1"/>
+              <img src="/sigaa/img/ODS/3.png" alt="ODS 3"/>
+              <br/>
+              <img src="/sigaa/img/ODS/ods_.png" width="13%" title="Objetivos de Desenvolvimento Sustentável"/>
+            </td>
+          </tr>
+          <tr><td colspan="2" class="subFormulario">Corpo do Projeto</td></tr>
+          <tr><th colspan="2" style="text-align: left;"><b>Referências</b></th></tr>
+          <tr>
+            <td colspan="2">
+              <p class="corpo">
+                <span style="white-space:pre-line">EXEMPLO, Autor. Artigo de exemplo. Disponível em: https://exemplo.ufopa.edu.br/publicacoes/caminho/muito/longo/sem/espacos/para/testar/quebra/de/linha/no/mobile/artigo-123456.</span>
+              </p>
+            </td>
+          </tr>
+          <tr>
+            <td colspan="2" style="margin:0; padding: 0;">
+              <table class="subFormulario" width="100%">
+                <caption>Membros do Projeto</caption>
+                <thead>
+                  <tr><td>Nome</td><td>Categoria</td><td style="text-align: right;">CH Dedicada</td><td>Função</td></tr>
+                </thead>
+                <tbody>
+                  <tr class="linhaPar">
+                    <td>DOCENTE EXEMPLO UM</td><td>DOCENTE</td><td style="text-align: right;">10</td><td><font color="red">COORDENADOR</font></td>
+                  </tr>
+                </tbody>
+              </table>
+            </td>
+          </tr>
+          <tr>
+            <td colspan="2" style="margin:0; padding: 0;">
+              <div style="overflow-x: auto; width: 984px">
+                <table id="cronograma" class="subFormulario" width="100%">
+                  <caption>Cronograma de Atividades</caption>
+                  <thead>
+                    <tr><th rowspan="2">Atividade</th><th colspan="5">2026</th></tr>
+                    <tr><th>Ago</th><th>Set</th><th>Out</th><th>Nov</th><th>Dez</th></tr>
+                  </thead>
+                  <tbody>
+                    <tr><th>PESQUISA BIBLIOGRÁFICA</th><td class="selecionado">&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td></tr>
+                  </tbody>
+                </table>
+              </div>
+            </td>
+          </tr>
+          <tr>
+            <td colspan="2" style="margin: 0; padding: 0;">
+              <table class="subFormulario" width="100%">
+                <caption>Planos de Trabalho</caption>
+                <thead>
+                  <tr><td>Título</td><td>Tipo da Bolsa</td><td>Situação</td><td></td></tr>
+                </thead>
+                <tbody>
+                  <tr class="linhaPar">
+                    <td>Plano de Trabalho Exemplo</td>
+                    <td>Voluntário IC (IC)</td>
+                    <td>EM ANDAMENTO</td>
+                    <td><a href="/sigaa/pesquisa/planoTrabalho/wizard.do?dispatch=view&obj.id=2090">Ver</a></td>
+                  </tr>
+                </tbody>
+              </table>
+            </td>
+          </tr>
+        </tbody>
+      </table>
+      <div class="voltar" style="text-align: center;"><a href="javascript: history.go(-1);">Voltar</a></div>
+    </form>
+  </div>
+  <div id="rodape"><p>SIGAA | UFRN</p></div>
+</div>
+</body>
+</html>

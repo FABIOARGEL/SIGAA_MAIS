@@ -1,0 +1,221 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN" "http://www.w3.org/TR/html4/loose.dtd">
+<html class="background">
+<head>
+  <title>SIGAA - Sistema Integrado de Gestão de Atividades Acadêmicas</title>
+</head>
+<body>
+<div id="container">
+  <div id="cabecalho">
+    <div id="info-sistema">
+      <h1><span>UFOPA - SIGAA -</span></h1>
+      <h3>Sistema Integrado de Gestão de Atividades Acadêmicas</h3>
+      <div class="dir">
+        <span class="acessibilidade">
+          <a class="fonteMaior" title="Aumentar a texto" href="#"><strong>A</strong>+</a>
+          <a class="fonteMenor" title="Diminuir o texto" href="#"><strong>A</strong>-</a>
+        </span>
+        <span class="acessibilidade">
+          <a title="Ajuda" href="#">Ajuda?</a>
+        </span>
+        <span id="tempoSessao"></span>
+        <span class="sair-sistema"><a href="/sigaa/logar.do?dispatch=logOff">SAIR</a></span>
+      </div>
+    </div>
+    <div id="painel-usuario">
+      <div id="menu-usuario">
+        <ul>
+          <li class="modulos"><span id="modulos"><a href="#" id="show-modulos"> Módulos </a></span></li>
+          <li class="caixa-postal"><a href="/sigaa/abrirCaixaPostal.jsf?sistema=2">Cx. Postal <font color="red">(4)</font></a></li>
+          <li class="chamado"><a href="#">Abrir Chamado</a></li>
+          <li class="menus"><a href="/sigaa/verPortalDiscente.do">Menu Discente</a></li>
+          <li class="dados-pessoais"><a href="#">Alterar senha</a></li>
+        </ul>
+      </div>
+      <div id="info-usuario">
+        <p class="periodo-atual">Semestre atual: <strong>2026.2</strong></p>
+        <p class="usuario"><span title="DISCENTE EXEMPLO">DISCENTE EXEMPLO</span></p>
+        <p class="unidade">INSTITUTO DE ENGENHARIA E GEOCIÊNCIAS (11.01.09)</p>
+      </div>
+      <div id="menu-principal"></div>
+    </div>
+  </div>
+
+  <div id="conteudo">
+    <h2>
+      <a href="/sigaa/verPortalDiscente.do">Portal do Discente</a> &gt;
+      Lista de Projeto de Pesquisa
+    </h2>
+    <form name="projetoPesquisaForm" method="post" action="/sigaa/pesquisa/projetoPesquisa/buscarProjetos.do">
+      <input type="hidden" name="dispatch" id="dispatch">
+      <table class="formulario" align="center" style="width: 99%">
+        <caption class="listagem">Critérios de Busca dos Projetos</caption>
+        <tbody>
+          <tr>
+            <td width="3%"><input type="checkbox" name="filtros" value="2" class="noborder" id="tipoProjeto"></td>
+            <td width="22%"><label for="tipoProjeto"> Tipo: </label></td>
+            <td>
+              <input type="radio" name="obj.interno" value="true" checked="checked" class="noborder" id="tipoInterno"> <label for="tipoInterno">Interno</label>
+              <input type="radio" name="obj.interno" value="false" class="noborder" id="tipoExterno"> <label for="tipoExterno">Externo</label>
+            </td>
+          </tr>
+          <tr>
+            <td><input type="checkbox" name="filtros" value="22" class="noborder" id="codigoProjeto"></td>
+            <td><label for="codigoProjeto">Código:</label></td>
+            <td>
+              <input type="text" name="codigo" maxlength="14" size="13" value="">
+              <span class="info">(Formato: PPPNNNN-AAAA, onde PPP = prefixo, NNNN = número e AAAA = ano)</span>
+            </td>
+          </tr>
+          <tr>
+            <td><input type="checkbox" name="filtros" value="10" class="noborder" id="anoProjeto"></td>
+            <td><label for="anoProjeto">Ano:</label></td>
+            <td><input type="text" name="obj.codigo.ano" maxlength="5" size="6" value="0"></td>
+          </tr>
+          <tr>
+            <td><input type="checkbox" name="filtros" value="11" class="noborder" id="pesquisador"></td>
+            <td><label for="pesquisador">Pesquisador:</label></td>
+            <td>
+              <table class="buscaAjax">
+                <tr>
+                  <td colspan="6">
+                    <input type="radio" name="tipoAjaxDocente" value="ufrn" id="buscaAjaxDocenteUFRN" class="noborder">
+                    <label for="buscaAjaxDocenteUFRN">Todos da UFOPA</label>
+                    <input type="radio" name="tipoAjaxDocente" value="unidade" id="buscaAjaxDocenteUnidade" class="noborder">
+                    <label for="buscaAjaxDocenteUnidade">Somente da minha unidade</label>
+                  </td>
+                </tr>
+                <tr>
+                  <td colspan="6" style="height: 25px">
+                    <input type="text" name="membroProjeto.servidor.pessoa.nome" size="70" value="" id="paramAjaxDocente">
+                  </td>
+                </tr>
+              </table>
+            </td>
+          </tr>
+          <tr>
+            <td><input type="checkbox" name="filtros" value="13" class="noborder" id="centro"></td>
+            <td><label for="centro">Centro/Unidade:</label></td>
+            <td>
+              <select name="centro.id" style="width:90%">
+                <option value="-1">-- SELECIONE --</option>
+                <option value="25">INSTITUTO DE ENGENHARIA E GEOCIÊNCIAS (11.01.09)</option>
+              </select>
+            </td>
+          </tr>
+          <tr>
+            <td><input type="checkbox" name="filtros" value="20" class="noborder" id="titulo"></td>
+            <td><label for="titulo"> Título: </label></td>
+            <td><input type="text" name="titulo" value="" style="width:90%"></td>
+          </tr>
+          <tr>
+            <td><input type="checkbox" name="filtros" value="16" class="noborder" id="grupoPesquisa"></td>
+            <td><label for="grupoPesquisa">Grupo de Pesquisa:</label></td>
+            <td>
+              <select name="obj.linhaPesquisa.grupoPesquisa.id" style="width:90%">
+                <option value="-1">-- SELECIONE UM GRUPO DE PESQUISA --</option>
+                <option value="304148553">Grupo de Pesquisa em Economia do Desenvolvimento (GEPED): Estado, Sociedade, Políticas Públicas, Meio Ambiente, Criminalidade e Geotecnologias</option>
+              </select>
+            </td>
+          </tr>
+          <tr>
+            <td><input type="checkbox" name="filtros" value="25" class="noborder" id="editalPesquisa"></td>
+            <td><label for="editalPesquisa"> Edital: </label></td>
+            <td>
+              <select name="obj.edital.id" style="width:90%">
+                <option value="-1">-- SELECIONE UM EDITAL --</option>
+                <option value="309109929">Edital 06/2026 - Cadastro e renovação de projetos de pesquisa e de desenvolvimento tecnológico e inovação</option>
+              </select>
+            </td>
+          </tr>
+          <tr>
+            <td><input type="checkbox" name="filtros" value="99" class="noborder" id="formatoRelatorio"></td>
+            <td colspan="2"><label for="formatoRelatorio"><b>Gerar relatório</b></label></td>
+          </tr>
+        </tbody>
+        <tfoot>
+          <tr>
+            <td colspan="3">
+              <input type="button" value="Buscar">
+              <input type="button" value="Cancelar">
+            </td>
+          </tr>
+        </tfoot>
+      </table>
+    </form>
+
+    <div class="infoAltRem">
+      Visualizar Projeto
+    </div>
+    <table class="listagem">
+      <caption>Projetos de Pesquisa encontrados ( 3 )</caption>
+      <thead>
+        <tr>
+          <th>Código</th>
+          <th>Centro</th>
+          <th width="40%">Título/Coordenador</th>
+          <th>Tipo</th>
+          <th>Situação</th>
+          <th style="text-align:center">Data de Cadastro</th>
+          <th></th>
+          <th></th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr class="ano">
+          <td colspan="9">2026</td>
+        </tr>
+        <tr class="linhaPar">
+          <td>PVCE0001-2026</td>
+          <td>ICED</td>
+          <td>
+            Projeto de Pesquisa Exemplo sobre Educação Digital na Amazônia <br/>
+            <i>DOCENTE EXEMPLO UM</i>
+          </td>
+          <td>INT</td>
+          <td>EM ANDAMENTO</td>
+          <td style="text-align:center">24/06/2026</td>
+          <td style="text-align: right; width: 5%">
+            <a href="/sigaa/pesquisa/projetoPesquisa/criarProjetoPesquisa.do?dispatch=view&id=1">Visualizar</a>
+          </td>
+        </tr>
+        <tr class="linhaImpar">
+          <td>PVCE0002-2025</td>
+          <td>ICED</td>
+          <td>
+            Estudo Comparativo de Metodologias de Ensino em Escolas Públicas <br/>
+            <i>DOCENTE EXEMPLO DOIS</i>
+          </td>
+          <td>EXT</td>
+          <td>FINALIZADO</td>
+          <td style="text-align:center">29/05/2025</td>
+          <td style="text-align: right; width: 5%">
+            <a href="/sigaa/pesquisa/projetoPesquisa/criarProjetoPesquisa.do?dispatch=view&id=2">Visualizar</a>
+          </td>
+        </tr>
+        <tr class="linhaPar">
+          <td>PVCE0003-2024</td>
+          <td>ICED</td>
+          <td>
+            Rede de Cooperação em Pesquisa e Sustentabilidade Regional <br/>
+            <i>DOCENTE EXEMPLO TRÊS</i>
+          </td>
+          <td>INT</td>
+          <td>RENOVADO</td>
+          <td style="text-align:center">09/06/2024</td>
+          <td style="text-align: right; width: 5%">
+            <a href="/sigaa/pesquisa/projetoPesquisa/criarProjetoPesquisa.do?dispatch=view&id=3">Visualizar</a>
+          </td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+
+  <div style="width: 80%; text-align: center; margin: 0 auto;">
+    <a href="/sigaa/verPortalDiscente.do">Portal do Discente</a>
+  </div>
+  <div id="rodape">
+    <p>SIGAA | SUPERINTENDÊNCIA DE TECNOLOGIA DA INFORMAÇÃO - Copyright &copy; 2006-2026 - UFRN</p>
+  </div>
+</div>
+</body>
+</html>

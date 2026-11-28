@@ -1,0 +1,165 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN" "http://www.w3.org/TR/html4/loose.dtd">
+<html class="background" xmlns="http://www.w3.org/1999/xhtml">
+<head>
+<title>SIGAA - Sistema Integrado de Gestão de Atividades Acadêmicas</title>
+</head>
+<body>
+<div id="container">
+  <div id="cabecalho">
+    <div id="info-sistema">
+      <h1><span>UFOPA - SIGAA -</span></h1>
+      <h3>Sistema Integrado de Gestão de Atividades Acadêmicas</h3>
+      <div class="dir">
+        <span class="acessibilidade"><a class="fonteMaior" href="#"><strong>A</strong>+</a><a class="fonteMenor" href="#"><strong>A</strong>-</a></span>
+        <span class="acessibilidade"><a href="#">Ajuda?</a></span>
+        <span id="tempoSessao"></span>
+        <span class="sair-sistema"><a href="/sigaa/logar.do?dispatch=logOff">SAIR</a></span>
+      </div>
+    </div>
+    <div id="painel-usuario">
+      <div id="menu-usuario">
+        <ul>
+          <li class="modulos"><span id="modulos"><a href="#" id="show-modulos">Módulos</a></span></li>
+          <li class="caixa-postal"><a href="/sigaa/abrirCaixaPostal.jsf?sistema=2">Cx. Postal <font color="red">(41)</font></a></li>
+          <li class="chamado"><a href="#">Abrir Chamado</a></li>
+          <li class="menus"><a href="/sigaa/verPortalDiscente.do">Menu Discente</a></li>
+          <li class="dados-pessoais"><a href="#">Alterar senha</a></li>
+        </ul>
+      </div>
+      <div id="info-usuario">
+        <p class="periodo-atual">Semestre atual: <strong>2026.2</strong></p>
+        <p class="usuario"><span>DISCENTE EXEMPLO</span></p>
+        <p class="unidade">INSTITUTO DE ENGENHARIA E GEOCIÊNCIAS (11.01.09)</p>
+      </div>
+      <div id="menu-principal"></div>
+    </div>
+  </div>
+  <div id="conteudo">
+    <h2><a href="/sigaa/verPortalDiscente.do">Portal do Discente</a> &gt; Consultar Ações de Extensão</h2>
+    <div class="descricaoOperacao">
+      Senhor(a) Usuário(a),
+      <p>Esta é uma funcionalidade do sistema que permite a busca de Ações de Extensão de acordo com diversas combinações de critérios.</p>
+    </div>
+    <form id="formBuscaAtividade" name="formBuscaAtividade" method="post" action="/sigaa/extensao/Atividade/lista.jsf">
+      <table class="formulario" width="90%">
+        <caption>Busca por Ações de Extensão</caption>
+        <tbody>
+          <tr>
+            <td><input id="formBuscaAtividade:selectBuscaTitulo" type="checkbox" name="formBuscaAtividade:selectBuscaTitulo" class="noborder" /></td>
+            <td><label for="titulo">Título da Ação:</label></td>
+            <td><input id="formBuscaAtividade:buscaTitulo" type="text" name="formBuscaAtividade:buscaTitulo" style="width:90%" /></td>
+          </tr>
+          <tr>
+            <td><input id="formBuscaAtividade:selectBuscaAno" type="checkbox" name="formBuscaAtividade:selectBuscaAno" class="noborder" /></td>
+            <td><label for="ano">Ano:</label></td>
+            <td><input id="formBuscaAtividade:buscaAno" type="text" name="formBuscaAtividade:buscaAno" value="2026" maxlength="4" size="4" /></td>
+          </tr>
+          <tr>
+            <td><input id="formBuscaAtividade:selectBuscaCodigo" type="checkbox" name="formBuscaAtividade:selectBuscaCodigo" class="noborder" /></td>
+            <td><label for="codigo">Código:</label></td>
+            <td>
+              <input id="formBuscaAtividade:buscaCodigo" type="text" name="formBuscaAtividade:buscaCodigo" size="10" />
+              <img src="/sigaa/img/ajuda.gif" border="0" />
+              <span style="position: absolute;"><div class="popUp" style="visibility: hidden;">Ajuda do código</div></span>
+            </td>
+          </tr>
+          <tr>
+            <td><input id="formBuscaAtividade:selectBuscaPeriodo" type="checkbox" name="formBuscaAtividade:selectBuscaPeriodo" class="noborder" /></td>
+            <td><label for="periodo">Período de execução:</label></td>
+            <td>
+              <input id="formBuscaAtividade:dataInicio" name="formBuscaAtividade:dataInicio" type="text" maxlength="10" size="10" /><span id="formBuscaAtividade:dataInicioSpan"></span><img src="/sigaa/faces/calendar.gif" />
+              a
+              <input id="formBuscaAtividade:dataFim" name="formBuscaAtividade:dataFim" type="text" maxlength="10" size="10" /><span id="formBuscaAtividade:dataFimSpan"></span><img src="/sigaa/faces/calendar.gif" />
+            </td>
+          </tr>
+          <tr>
+            <td><input id="formBuscaAtividade:selectBuscaEdital" type="checkbox" name="formBuscaAtividade:selectBuscaEdital" class="noborder" /></td>
+            <td><label for="edital">Edital:</label></td>
+            <td>
+              <select id="formBuscaAtividade:buscaEdital" name="formBuscaAtividade:buscaEdital" size="1" style="width:95%;">
+                <option value="0" selected="selected">-- SELECIONE --</option>
+                <option value="12">SEM APOIO FINANCEIRO DA PROCCE - 2027-1</option>
+              </select>
+            </td>
+          </tr>
+          <tr>
+            <td><input id="formBuscaAtividade:selectBuscaTipoAtividade" type="checkbox" name="formBuscaAtividade:selectBuscaTipoAtividade" class="noborder" /></td>
+            <td><label for="tipoAcao">Tipo da Ação:</label></td>
+            <td>
+              <select id="formBuscaAtividade:buscaTipoAcao" name="formBuscaAtividade:buscaTipoAcao" multiple="multiple" size="4">
+                <option value="3">CURSO</option>
+                <option value="4">EVENTO</option>
+                <option value="1">PROGRAMA</option>
+                <option value="2">PROJETO</option>
+              </select>
+              <img src="/sigaa/img/ajuda.gif" border="0" />
+            </td>
+          </tr>
+          <tr>
+            <td><input id="formBuscaAtividade:selectBuscaCoordenador" type="checkbox" name="formBuscaAtividade:selectBuscaCoordenador" class="noborder" /></td>
+            <td colspan="2"><label>Buscar apenas ações em que o servidor coordene</label></td>
+          </tr>
+        </tbody>
+        <tfoot>
+          <tr>
+            <td colspan="3">
+              <input id="formBuscaAtividade:btBuscar" type="submit" name="formBuscaAtividade:btBuscar" value="Buscar" />
+              <input id="formBuscaAtividade:btCancelar" type="submit" name="formBuscaAtividade:btCancelar" value="Cancelar" />
+            </td>
+          </tr>
+        </tfoot>
+      </table>
+    </form>
+    <div class="infoAltRem">
+      <img src="/sigaa/img/view.gif" style="overflow: visible;" />: Visualizar Ação de Extensão
+      <img src="/sigaa/img/extensao/printer.png" style="overflow: visible;" />: Versão para Impressão
+    </div>
+    <form id="form" name="form" method="post" action="/sigaa/extensao/Atividade/lista.jsf">
+      <table class="listagem" id="listagem">
+        <caption>Ações de extensão localizadas (2)</caption>
+        <thead>
+          <tr>
+            <th>Código</th>
+            <th width="50%">Título</th>
+            <th width="8%">Unidade</th>
+            <th>Situação</th>
+            <th>Dimensão Acadêmica</th>
+            <th>&nbsp;</th>
+            <th>&nbsp;</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr class="linhaPar">
+            <td>CR0001-2026</td>
+            <td>Ação de Extensão Exemplo Um<br /><i>Coordenador(a): DOCENTE EXEMPLO UM</i></td>
+            <td>IFII</td>
+            <td>EM EXECUÇÃO</td>
+            <td>EXTENSÃO</td>
+            <td><a id="form:lista:0:visualizar" href="#" title="Visualizar Ação"><img src="/sigaa/img/view.gif" /></a></td>
+            <td><a id="form:lista:0:imprimir" href="#" title="Visualizar Ação"><img src="/sigaa/img/extensao/printer.png" /></a></td>
+            <td></td>
+          </tr>
+          <tr class="linhaImpar em_andamento">
+            <td>CR0002-2026</td>
+            <td>Ação de Extensão Exemplo Dois<br /><i>Coordenador(a): DOCENTE EXEMPLO DOIS</i></td>
+            <td>IEG</td>
+            <td>EM EXECUÇÃO</td>
+            <td>EXTENSÃO</td>
+            <td><a id="form:lista:1:visualizar" href="#" title="Visualizar Ação"><img src="/sigaa/img/view.gif" /></a></td>
+            <td><a id="form:lista:1:imprimir" href="#" title="Visualizar Ação"><img src="/sigaa/img/extensao/printer.png" /></a></td>
+            <td></td>
+          </tr>
+        </tbody>
+      </table>
+    </form>
+  </div>
+  <br />
+  <div style="width: 80%; text-align: center; margin: 0 auto;">
+    <a href="/sigaa/verPortalDiscente.do">Portal do Discente</a>
+  </div>
+  <div id="rodape">
+    <p>SIGAA | SUPERINTENDÊNCIA DE TECNOLOGIA DA INFORMAÇÃO - v4.19.6</p>
+  </div>
+</div>
+</body>
+</html>

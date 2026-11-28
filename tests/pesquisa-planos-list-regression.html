@@ -1,0 +1,84 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN" "http://www.w3.org/TR/html4/loose.dtd">
+<html class="background">
+<head>
+  <title>SIGAA - Sistema Integrado de Gestão de Atividades Acadêmicas</title>
+</head>
+<body>
+<div id="container">
+  <div id="cabecalho">
+    <div id="info-sistema">
+      <h1><span>UFOPA - SIGAA -</span></h1>
+      <h3>Sistema Integrado de Gestão de Atividades Acadêmicas</h3>
+      <div class="dir">
+        <span class="acessibilidade">
+          <a class="fonteMaior" href="#"><strong>A</strong>+</a>
+          <a class="fonteMenor" href="#"><strong>A</strong>-</a>
+        </span>
+        <span class="acessibilidade"><a href="#">Ajuda?</a></span>
+        <span class="sair-sistema"><a href="/sigaa/logar.do?dispatch=logOff">SAIR</a></span>
+      </div>
+    </div>
+    <div id="painel-usuario">
+      <div id="menu-usuario">
+        <ul>
+          <li class="modulos"><span id="modulos"><a href="#">Módulos</a></span></li>
+          <li class="caixa-postal"><a href="#">Cx. Postal <font color="red">(4)</font></a></li>
+          <li class="chamado"><a href="#">Abrir Chamado</a></li>
+          <li class="menus"><a href="/sigaa/verPortalDiscente.do">Menu Discente</a></li>
+          <li class="dados-pessoais"><a href="#">Alterar senha</a></li>
+        </ul>
+      </div>
+      <div id="info-usuario">
+        <p class="periodo-atual">Semestre atual: <strong>2026.2</strong></p>
+        <p class="usuario"><span title="DISCENTE EXEMPLO">DISCENTE EXEMPLO</span></p>
+        <p class="unidade">INSTITUTO EXEMPLO (11.01.00)</p>
+      </div>
+      <div id="menu-principal"></div>
+    </div>
+  </div>
+
+  <div id="conteudo">
+    <h2 class="tituloPagina">
+      <a href="/sigaa/verPortalDiscente.do">Portal do Discente</a> &gt;
+      Meus Planos de Trabalho
+    </h2>
+    <div class="infoAltRem">
+      <img src="/sigaa/img/pesquisa/view.gif" style="overflow: visible;">
+      : Visualizar Plano de Trabalho
+    </div>
+    <table class="listagem">
+      <caption>Planos de Trabalho</caption>
+      <thead>
+        <tr>
+          <th>Projeto de Pesquisa</th>
+          <th>Discente Ativo</th>
+          <th>Modalidade da Bolsa</th>
+          <th>Status</th>
+          <th></th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr class="orientador">
+          <td colspan="5">Orientador: DOCENTE EXEMPLO</td>
+        </tr>
+        <tr class="linhaPar">
+          <td>Plano de Trabalho Exemplo em Educação Digital</td>
+          <td>DISCENTE EXEMPLO</td>
+          <td>Voluntário IC</td>
+          <td>EM ANDAMENTO</td>
+          <td><a href="/sigaa/pesquisa/planoTrabalho/wizard.do?dispatch=view&obj.id=2090">Ver</a></td>
+        </tr>
+      </tbody>
+      <tfoot>
+        <tr>
+          <td colspan="5" style="text-align: center; font-weight: bold;">
+            1 plano de trabalho encontrado
+          </td>
+        </tr>
+      </tfoot>
+    </table>
+  </div>
+  <div id="rodape"><p>SIGAA | UFRN</p></div>
+</div>
+</body>
+</html>
