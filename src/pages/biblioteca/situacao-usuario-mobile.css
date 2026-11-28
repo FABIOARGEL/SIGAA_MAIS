@@ -1,0 +1,115 @@
+/* SIGAA MAIS — Biblioteca · Verificar a Situação do Usuário (Tablet e Mobile)
+   Escopo: body.sigaa-ux-biblioteca-situacao-active */
+
+@media (max-width: 1120px) {
+  body.sigaa-ux-biblioteca-situacao-active #painel-usuario.sigaa-ux-user-panel {
+    grid-template-columns: minmax(0, 1fr) !important;
+    grid-template-areas: "identity" "actions" !important;
+    gap: 12px !important;
+  }
+
+  body.sigaa-ux-biblioteca-situacao-active .sigaa-ux-user-actions ul {
+    justify-content: flex-start !important;
+  }
+}
+
+@media (max-width: 768px) {
+  body.sigaa-ux-biblioteca-situacao-active #info-sistema.sigaa-ux-system-header {
+    padding: 12px !important;
+    gap: 10px !important;
+  }
+
+  body.sigaa-ux-biblioteca-situacao-active .sigaa-ux-brand-copy {
+    flex: 1 1 180px !important;
+    min-width: 0 !important;
+  }
+
+  body.sigaa-ux-biblioteca-situacao-active #info-sistema .dir.sigaa-ux-header-tools {
+    width: 100% !important;
+    justify-content: space-between !important;
+    margin-left: 0 !important;
+  }
+
+  body.sigaa-ux-biblioteca-situacao-active #painel-usuario.sigaa-ux-user-panel {
+    padding: 12px !important;
+  }
+
+  body.sigaa-ux-biblioteca-situacao-active #info-usuario.sigaa-ux-user-info {
+    grid-template-columns: minmax(0, 1fr) !important;
+    grid-template-areas: "name" "unit" "semester" !important;
+    gap: 6px !important;
+  }
+
+  body.sigaa-ux-biblioteca-situacao-active .sigaa-ux-semester {
+    justify-self: start !important;
+  }
+
+  body.sigaa-ux-biblioteca-situacao-active .sigaa-ux-user-action-link {
+    min-height: 38px !important;
+  }
+
+  body.sigaa-ux-biblioteca-situacao-active #conteudo {
+    padding: 14px 0 20px !important;
+  }
+
+  body.sigaa-ux-biblioteca-situacao-active #conteudo > h2,
+  body.sigaa-ux-biblioteca-situacao-active #conteudo > .descricaoOperacao.sigaa-ux-operation-notice,
+  body.sigaa-ux-biblioteca-situacao-active .sigaa-ux-situacao-form,
+  body.sigaa-ux-biblioteca-situacao-active .sigaa-ux-back-bar {
+    width: calc(100% - 24px) !important;
+  }
+
+  body.sigaa-ux-biblioteca-situacao-active #conteudo > h2 {
+    padding: 12px 14px !important;
+    font-size: 15px !important;
+    margin-bottom: 14px !important;
+  }
+
+  body.sigaa-ux-biblioteca-situacao-active .sigaa-ux-operation-notice {
+    padding: 14px !important;
+    margin-bottom: 14px !important;
+  }
+
+  body.sigaa-ux-biblioteca-situacao-active #conteudo table.visualizacao > tbody > tr > td {
+    padding: 12px !important;
+  }
+
+  body.sigaa-ux-biblioteca-situacao-active table.sigaa-ux-profile-card > tbody > tr,
+  body.sigaa-ux-biblioteca-situacao-active table.sigaa-ux-profile-card > tbody > tr > td {
+    display: block !important;
+    width: 100% !important;
+    padding: 0 !important;
+    text-align: left !important;
+  }
+
+  body.sigaa-ux-biblioteca-situacao-active table.sigaa-ux-profile-card > tbody > tr > td:first-child {
+    text-align: center !important;
+    margin-bottom: 14px !important;
+  }
+
+  body.sigaa-ux-biblioteca-situacao-active table.sigaa-ux-profile-details tr,
+  body.sigaa-ux-biblioteca-situacao-active table.sigaa-ux-profile-details th,
+  body.sigaa-ux-biblioteca-situacao-active table.sigaa-ux-profile-details td {
+    display: block !important;
+    width: 100% !important;
+    padding: 2px 0 !important;
+  }
+
+  body.sigaa-ux-biblioteca-situacao-active table.sigaa-ux-profile-details td {
+    margin-bottom: 8px !important;
+  }
+
+  body.sigaa-ux-biblioteca-situacao-active table.sigaa-ux-vinculo-table tr,
+  body.sigaa-ux-biblioteca-situacao-active table.sigaa-ux-vinculo-table td {
+    display: block !important;
+    width: 100% !important;
+    text-align: left !important;
+    box-sizing: border-box !important;
+  }
+
+  body.sigaa-ux-biblioteca-situacao-active .sigaa-ux-btn,
+  body.sigaa-ux-biblioteca-situacao-active .sigaa-ux-back-link {
+    width: 100% !important;
+    min-height: 44px !important;
+  }
+}
