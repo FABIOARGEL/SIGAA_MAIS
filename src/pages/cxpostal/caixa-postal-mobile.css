@@ -1,0 +1,159 @@
+/* SIGAA MAIS — Caixa Postal (Tablet e Mobile)
+   Escopo: body.sigaa-ux-cxpostal-active */
+
+@media (max-width: 900px) {
+  body.sigaa-ux-cxpostal-active #pastas.sigaa-ux-toolbar li.buscarMsg {
+    margin-left: 0 !important;
+  }
+}
+
+@media (max-width: 768px) {
+  body.sigaa-ux-cxpostal-active #info-sistema.sigaa-ux-system-header {
+    padding: 12px !important;
+    gap: 10px !important;
+  }
+
+  body.sigaa-ux-cxpostal-active .sigaa-ux-brand-copy {
+    flex: 1 1 calc(100% - 56px) !important;
+    min-width: 0 !important;
+  }
+
+  body.sigaa-ux-cxpostal-active #info-sistema .sigaa-ux-header-tools {
+    width: 100% !important;
+    justify-content: space-between !important;
+    margin-left: 0 !important;
+  }
+
+  body.sigaa-ux-cxpostal-active #painel-usuario.sigaa-ux-user-panel {
+    padding: 12px !important;
+    gap: 10px !important;
+  }
+
+  body.sigaa-ux-cxpostal-active .sigaa-ux-user-action-link {
+    min-height: 40px !important;
+  }
+
+  body.sigaa-ux-cxpostal-active form.sigaa-ux-cxpostal-form,
+  body.sigaa-ux-cxpostal-active .sigaa-ux-back-bar {
+    width: calc(100% - 24px) !important;
+    margin-top: 14px !important;
+  }
+
+  body.sigaa-ux-cxpostal-active form.sigaa-ux-cxpostal-form h2.title {
+    padding: 12px 14px !important;
+    font-size: 16px !important;
+    margin-bottom: 12px !important;
+  }
+
+  body.sigaa-ux-cxpostal-active #pastas.sigaa-ux-toolbar {
+    padding: 12px !important;
+  }
+
+  body.sigaa-ux-cxpostal-active #pastas.sigaa-ux-toolbar ul {
+    display: grid !important;
+    grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+    gap: 8px !important;
+  }
+
+  body.sigaa-ux-cxpostal-active #pastas.sigaa-ux-toolbar li.enviar,
+  body.sigaa-ux-cxpostal-active #pastas.sigaa-ux-toolbar li.marcarMsg {
+    grid-column: 1 / -1 !important;
+  }
+
+  body.sigaa-ux-cxpostal-active .sigaa-ux-toolbar-btn,
+  body.sigaa-ux-cxpostal-active .sigaa-ux-toolbar-select {
+    width: 100% !important;
+    min-height: 42px !important;
+    box-sizing: border-box !important;
+  }
+
+  /* Converte a tabela de mensagens em cards empilhados */
+  body.sigaa-ux-cxpostal-active table[id="form:itens"] colgroup,
+  body.sigaa-ux-cxpostal-active table[id="form:itens"] thead {
+    display: none !important;
+  }
+
+  body.sigaa-ux-cxpostal-active table[id="form:itens"],
+  body.sigaa-ux-cxpostal-active table[id="form:itens"] tbody {
+    display: block !important;
+    width: 100% !important;
+  }
+
+  body.sigaa-ux-cxpostal-active table[id="form:itens"] tbody tr.rich-table-row {
+    display: grid !important;
+    grid-template-columns: 36px minmax(0, 1fr) !important;
+    gap: 4px 8px !important;
+    width: 100% !important;
+    padding: 12px !important;
+    border-bottom: 1px solid var(--sigaa-ux-line) !important;
+    box-sizing: border-box !important;
+  }
+
+  body.sigaa-ux-cxpostal-active table[id="form:itens"] tbody td.rich-table-cell {
+    display: block !important;
+    width: auto !important;
+    padding: 2px 0 !important;
+    border: 0 !important;
+    text-align: left !important;
+  }
+
+  body.sigaa-ux-cxpostal-active table[id="form:itens"] tbody td:nth-child(1) {
+    grid-column: 1 !important;
+    grid-row: 1 / span 4 !important;
+    display: flex !important;
+    align-items: flex-start !important;
+    justify-content: center !important;
+    padding-top: 2px !important;
+  }
+
+  body.sigaa-ux-cxpostal-active table[id="form:itens"] tbody td:nth-child(2),
+  body.sigaa-ux-cxpostal-active table[id="form:itens"] tbody td:nth-child(3),
+  body.sigaa-ux-cxpostal-active table[id="form:itens"] tbody td:nth-child(4),
+  body.sigaa-ux-cxpostal-active table[id="form:itens"] tbody td:nth-child(5) {
+    grid-column: 2 !important;
+  }
+
+  body.sigaa-ux-cxpostal-active table[id="form:itens"] tbody td:nth-child(2) {
+    font-size: 14px !important;
+    line-height: 1.4 !important;
+  }
+
+  body.sigaa-ux-cxpostal-active table[id="form:itens"] tbody td:nth-child(3),
+  body.sigaa-ux-cxpostal-active table[id="form:itens"] tbody td:nth-child(5) {
+    font-size: 12px !important;
+    color: var(--sigaa-ux-muted) !important;
+  }
+
+  body.sigaa-ux-cxpostal-active table[id="form:itens"] tbody td:nth-child(3) a,
+  body.sigaa-ux-cxpostal-active table[id="form:itens"] tbody td:nth-child(5) a {
+    color: var(--sigaa-ux-muted) !important;
+  }
+
+  body.sigaa-ux-cxpostal-active table[id="form:itens"] tbody td center {
+    text-align: left !important;
+  }
+
+  body.sigaa-ux-cxpostal-active table[id="form:itens"] tbody td.sigaa-ux-no-attachment {
+    display: none !important;
+  }
+
+  body.sigaa-ux-cxpostal-active .sigaa-ux-msg-checkbox {
+    width: 20px !important;
+    height: 20px !important;
+  }
+
+  body.sigaa-ux-cxpostal-active .sigaa-ux-page-select {
+    min-height: 42px !important;
+  }
+
+  body.sigaa-ux-cxpostal-active .sigaa-ux-page-btn {
+    width: 44px !important;
+    height: 44px !important;
+  }
+
+  body.sigaa-ux-cxpostal-active .sigaa-ux-back-link {
+    width: 100% !important;
+    min-height: 44px !important;
+    box-sizing: border-box !important;
+  }
+}
