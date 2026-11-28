@@ -1,0 +1,87 @@
+/* SIGAA MAIS — Menu Principal (Tablet e Mobile)
+   Escopo: body.sigaa-ux-menu-principal-active */
+
+@media (max-width: 1080px) {
+  body.sigaa-ux-menu-principal-active #painel-usuario.sigaa-ux-user-panel {
+    grid-template-columns: minmax(0, 1fr) !important;
+    grid-template-areas: "identity" "actions" !important;
+    gap: 12px !important;
+  }
+
+  body.sigaa-ux-menu-principal-active .sigaa-ux-user-actions ul {
+    justify-content: flex-start !important;
+  }
+
+  body.sigaa-ux-menu-principal-active #menu_principal {
+    grid-template-columns: minmax(0, 1fr) !important;
+  }
+}
+
+@media (max-width: 768px) {
+  body.sigaa-ux-menu-principal-active #info-sistema.sigaa-ux-system-header {
+    padding: 12px !important;
+    gap: 10px !important;
+  }
+
+  body.sigaa-ux-menu-principal-active .sigaa-ux-brand-copy {
+    flex: 1 1 calc(100% - 56px) !important;
+    min-width: 0 !important;
+  }
+
+  body.sigaa-ux-menu-principal-active #info-sistema .sigaa-ux-header-tools {
+    width: 100% !important;
+    max-width: 100% !important;
+    min-width: 0 !important;
+    justify-content: flex-start !important;
+    margin-left: 0 !important;
+    gap: 6px !important;
+  }
+
+  body.sigaa-ux-menu-principal-active .sigaa-ux-exit-link {
+    margin-left: auto !important;
+  }
+
+  body.sigaa-ux-menu-principal-active #painel-usuario.sigaa-ux-user-panel {
+    padding: 12px !important;
+  }
+
+  body.sigaa-ux-menu-principal-active #info-usuario.sigaa-ux-user-info {
+    grid-template-columns: minmax(0, 1fr) !important;
+    grid-template-areas: "name" "unit" "period" !important;
+    gap: 4px !important;
+  }
+
+  body.sigaa-ux-menu-principal-active .sigaa-ux-user-period {
+    justify-self: start !important;
+    margin-top: 4px !important;
+  }
+
+  body.sigaa-ux-menu-principal-active .sigaa-ux-user-action-link {
+    min-height: 40px !important;
+  }
+
+  body.sigaa-ux-menu-principal-active #conteudo {
+    padding: 14px 12px 20px !important;
+  }
+
+  body.sigaa-ux-menu-principal-active #menu_principal #modulos,
+  body.sigaa-ux-menu-principal-active #menu_principal #portais {
+    padding: 14px !important;
+  }
+
+  body.sigaa-ux-menu-principal-active #menu_principal ul {
+    grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)) !important;
+    gap: 8px !important;
+  }
+
+  body.sigaa-ux-menu-principal-active .sigaa-ux-filter-btn {
+    width: 100% !important;
+    min-height: 40px !important;
+  }
+}
+
+@media (max-width: 440px) {
+  body.sigaa-ux-menu-principal-active #menu_principal ul {
+    grid-template-columns: minmax(0, 1fr) !important;
+  }
+}
