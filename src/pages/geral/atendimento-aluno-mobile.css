@@ -1,0 +1,81 @@
+/* SIGAA MAIS — Geral · Atendimento ao Aluno (Tablet e Mobile)
+   Escopo: body.sigaa-ux-geral-atendimento-active */
+
+@media (max-width: 1120px) {
+  body.sigaa-ux-geral-atendimento-active #painel-usuario.sigaa-ux-user-panel {
+    grid-template-columns: minmax(0, 1fr) !important;
+    grid-template-areas: "identity" "actions" !important;
+    gap: 12px !important;
+  }
+
+  body.sigaa-ux-geral-atendimento-active .sigaa-ux-user-actions ul {
+    justify-content: flex-start !important;
+  }
+}
+
+@media (max-width: 768px) {
+  body.sigaa-ux-geral-atendimento-active #conteudo {
+    padding: 14px 0 20px !important;
+  }
+
+  body.sigaa-ux-geral-atendimento-active #conteudo > h2,
+  body.sigaa-ux-geral-atendimento-active #conteudo > .descricaoOperacao.sigaa-ux-operation-notice,
+  body.sigaa-ux-geral-atendimento-active .sigaa-ux-atendimento-form,
+  body.sigaa-ux-geral-atendimento-active .sigaa-ux-required-legend,
+  body.sigaa-ux-geral-atendimento-active .sigaa-ux-empty-card,
+  body.sigaa-ux-geral-atendimento-active .sigaa-ux-table-scroll,
+  body.sigaa-ux-geral-atendimento-active .sigaa-ux-back-bar {
+    width: calc(100% - 24px) !important;
+  }
+
+  body.sigaa-ux-geral-atendimento-active #conteudo > h2 {
+    padding: 12px 14px !important;
+    font-size: 15px !important;
+    margin-bottom: 14px !important;
+  }
+
+  body.sigaa-ux-geral-atendimento-active .sigaa-ux-operation-notice {
+    padding: 14px !important;
+    margin-bottom: 14px !important;
+  }
+
+  body.sigaa-ux-geral-atendimento-active .sigaa-ux-recipient-banner {
+    padding: 10px 12px !important;
+    font-size: 12.5px !important;
+  }
+
+  body.sigaa-ux-geral-atendimento-active #conteudo table.formulario,
+  body.sigaa-ux-geral-atendimento-active #conteudo table.formulario > tbody,
+  body.sigaa-ux-geral-atendimento-active #conteudo table.formulario > tbody > tr,
+  body.sigaa-ux-geral-atendimento-active #conteudo table.formulario > tbody > tr > td,
+  body.sigaa-ux-geral-atendimento-active #conteudo table.formulario > tfoot {
+    display: block !important;
+    width: 100% !important;
+    box-sizing: border-box !important;
+  }
+
+  body.sigaa-ux-geral-atendimento-active #conteudo table.formulario > tbody > tr > td {
+    padding: 14px 12px !important;
+  }
+
+  body.sigaa-ux-geral-atendimento-active #conteudo table.formulario > tfoot > tr,
+  body.sigaa-ux-geral-atendimento-active #conteudo table.formulario > tfoot > tr > td {
+    display: flex !important;
+    flex-direction: column !important;
+    gap: 8px !important;
+    width: 100% !important;
+    box-sizing: border-box !important;
+  }
+
+  body.sigaa-ux-geral-atendimento-active #conteudo table.formulario tfoot td > * + * {
+    margin-left: 0 !important;
+  }
+
+  body.sigaa-ux-geral-atendimento-active .sigaa-ux-btn-primary,
+  body.sigaa-ux-geral-atendimento-active .sigaa-ux-btn-secondary,
+  body.sigaa-ux-geral-atendimento-active .sigaa-ux-back-link {
+    width: 100% !important;
+    min-height: 44px !important;
+    box-sizing: border-box !important;
+  }
+}

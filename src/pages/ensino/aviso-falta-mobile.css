@@ -1,0 +1,98 @@
+/* SIGAA MAIS — Ensino · Avisar Ausência do Professor (Tablet e Mobile)
+   Escopo: body.sigaa-ux-ensino-aviso-falta-active */
+
+@media (max-width: 1120px) {
+  body.sigaa-ux-ensino-aviso-falta-active #painel-usuario.sigaa-ux-user-panel {
+    grid-template-columns: minmax(0, 1fr) !important;
+    grid-template-areas: "identity" "actions" !important;
+    gap: 12px !important;
+  }
+
+  body.sigaa-ux-ensino-aviso-falta-active .sigaa-ux-user-actions ul {
+    justify-content: flex-start !important;
+  }
+}
+
+@media (max-width: 768px) {
+  body.sigaa-ux-ensino-aviso-falta-active #conteudo {
+    padding: 14px 0 20px !important;
+  }
+
+  body.sigaa-ux-ensino-aviso-falta-active #conteudo > h2,
+  body.sigaa-ux-ensino-aviso-falta-active #conteudo > .descricaoOperacao.sigaa-ux-operation-notice,
+  body.sigaa-ux-ensino-aviso-falta-active .sigaa-ux-aviso-falta-form,
+  body.sigaa-ux-ensino-aviso-falta-active .sigaa-ux-required-legend,
+  body.sigaa-ux-ensino-aviso-falta-active .sigaa-ux-back-bar {
+    width: calc(100% - 24px) !important;
+  }
+
+  body.sigaa-ux-ensino-aviso-falta-active #conteudo > h2 {
+    padding: 12px 14px !important;
+    font-size: 15px !important;
+    margin-bottom: 14px !important;
+  }
+
+  body.sigaa-ux-ensino-aviso-falta-active .sigaa-ux-operation-notice {
+    padding: 14px !important;
+    margin-bottom: 14px !important;
+  }
+
+  /* ── Formulário empilhado no mobile ──────────────────────────────────────── */
+  body.sigaa-ux-ensino-aviso-falta-active #conteudo table.formulario,
+  body.sigaa-ux-ensino-aviso-falta-active #conteudo table.formulario > caption,
+  body.sigaa-ux-ensino-aviso-falta-active #conteudo table.formulario > tbody,
+  body.sigaa-ux-ensino-aviso-falta-active #conteudo table.formulario > tfoot {
+    display: block !important;
+    width: 100% !important;
+    box-sizing: border-box !important;
+  }
+
+  body.sigaa-ux-ensino-aviso-falta-active #conteudo table.formulario > tbody > tr {
+    display: flex !important;
+    flex-direction: column !important;
+    align-items: stretch !important;
+    gap: 6px !important;
+    padding: 12px !important;
+    border-bottom: 1px solid var(--sigaa-ux-line) !important;
+    box-sizing: border-box !important;
+  }
+
+  body.sigaa-ux-ensino-aviso-falta-active #conteudo table.formulario > tbody > tr > th,
+  body.sigaa-ux-ensino-aviso-falta-active #conteudo table.formulario > tbody > tr > td {
+    width: 100% !important;
+    min-width: 0 !important;
+    padding: 0 !important;
+    border-bottom: 0 !important;
+    background: transparent !important;
+  }
+
+  body.sigaa-ux-ensino-aviso-falta-active #conteudo table.formulario select,
+  body.sigaa-ux-ensino-aviso-falta-active #conteudo table.formulario textarea {
+    max-width: 100% !important;
+  }
+
+  body.sigaa-ux-ensino-aviso-falta-active #conteudo table.formulario select {
+    min-height: 44px !important;
+  }
+
+  body.sigaa-ux-ensino-aviso-falta-active #conteudo table.formulario > tfoot > tr,
+  body.sigaa-ux-ensino-aviso-falta-active #conteudo table.formulario > tfoot > tr > td {
+    display: flex !important;
+    flex-direction: column !important;
+    gap: 8px !important;
+    width: 100% !important;
+    box-sizing: border-box !important;
+  }
+
+  body.sigaa-ux-ensino-aviso-falta-active #conteudo table.formulario tfoot td > * + * {
+    margin-left: 0 !important;
+  }
+
+  body.sigaa-ux-ensino-aviso-falta-active .sigaa-ux-btn-primary,
+  body.sigaa-ux-ensino-aviso-falta-active .sigaa-ux-btn-secondary,
+  body.sigaa-ux-ensino-aviso-falta-active .sigaa-ux-back-link {
+    width: 100% !important;
+    min-height: 44px !important;
+    box-sizing: border-box !important;
+  }
+}

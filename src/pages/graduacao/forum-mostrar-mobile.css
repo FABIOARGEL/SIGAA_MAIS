@@ -1,0 +1,149 @@
+/* SIGAA MAIS — Graduação · Fórum do Curso · Discussão (Tablet e Mobile)
+   Escopo: body.sigaa-ux-graduacao-forum-mostrar-active */
+
+@media (max-width: 1120px) {
+  body.sigaa-ux-graduacao-forum-mostrar-active #painel-usuario.sigaa-ux-user-panel {
+    grid-template-columns: minmax(0, 1fr) !important;
+    grid-template-areas: "identity" "actions" !important;
+    gap: 12px !important;
+  }
+
+  body.sigaa-ux-graduacao-forum-mostrar-active .sigaa-ux-user-actions ul {
+    justify-content: flex-start !important;
+  }
+}
+
+@media (max-width: 768px) {
+  body.sigaa-ux-graduacao-forum-mostrar-active #conteudo {
+    padding: 14px 0 20px !important;
+  }
+
+  body.sigaa-ux-graduacao-forum-mostrar-active .sigaa-ux-forum-mostrar-form,
+  body.sigaa-ux-graduacao-forum-mostrar-active .sigaa-ux-back-bar {
+    width: calc(100% - 24px) !important;
+  }
+
+  body.sigaa-ux-graduacao-forum-mostrar-active .sigaa-ux-forum-mostrar-form > h2 {
+    padding: 12px 14px !important;
+    font-size: 15px !important;
+    margin-bottom: 14px !important;
+  }
+
+  body.sigaa-ux-graduacao-forum-mostrar-active .sigaa-ux-action-legend {
+    padding: 10px 12px !important;
+  }
+
+  body.sigaa-ux-graduacao-forum-mostrar-active .sigaa-ux-action-pill {
+    width: 100% !important;
+    min-height: 44px !important;
+  }
+
+  body.sigaa-ux-graduacao-forum-mostrar-active .sigaa-ux-legend-item:first-of-type {
+    margin-left: 0 !important;
+  }
+
+  /* ── Postagens empilhadas no mobile ──────────────────────────────────────── */
+  body.sigaa-ux-graduacao-forum-mostrar-active table.sigaa-ux-post-card,
+  body.sigaa-ux-graduacao-forum-mostrar-active table.sigaa-ux-post-card > tbody {
+    display: block !important;
+    width: 100% !important;
+    box-sizing: border-box !important;
+  }
+
+  body.sigaa-ux-graduacao-forum-mostrar-active table.sigaa-ux-post-card tr.bg-claro {
+    display: flex !important;
+    flex-wrap: wrap !important;
+    align-items: center !important;
+    gap: 6px 10px !important;
+    padding: 10px 12px !important;
+    background: var(--sigaa-ux-brand-50) !important;
+    border-bottom: 1px solid var(--sigaa-ux-line) !important;
+  }
+
+  body.sigaa-ux-graduacao-forum-mostrar-active table.sigaa-ux-post-card tr.bg-claro > td {
+    padding: 0 !important;
+    border: 0 !important;
+    background: transparent !important;
+    width: auto !important;
+    text-align: left !important;
+  }
+
+  body.sigaa-ux-graduacao-forum-mostrar-active table.sigaa-ux-post-card td.sigaa-ux-post-author {
+    flex: 1 1 100% !important;
+    order: 1 !important;
+  }
+
+  body.sigaa-ux-graduacao-forum-mostrar-active table.sigaa-ux-post-card td.sigaa-ux-post-date {
+    flex: 1 1 auto !important;
+    order: 2 !important;
+  }
+
+  body.sigaa-ux-graduacao-forum-mostrar-active table.sigaa-ux-post-card td.sigaa-ux-post-actions {
+    flex: 0 0 auto !important;
+    order: 3 !important;
+  }
+
+  body.sigaa-ux-graduacao-forum-mostrar-active table.sigaa-ux-post-card tr.sigaa-ux-post-body-row {
+    display: flex !important;
+    flex-direction: column !important;
+  }
+
+  body.sigaa-ux-graduacao-forum-mostrar-active table.sigaa-ux-post-card td.sigaa-ux-post-avatar-cell {
+    width: 100% !important;
+    padding: 10px 12px !important;
+    border-right: 0 !important;
+    border-bottom: 1px solid var(--sigaa-ux-line) !important;
+    box-sizing: border-box !important;
+  }
+
+  body.sigaa-ux-graduacao-forum-mostrar-active img.sigaa-ux-post-avatar {
+    margin: 0 !important;
+    width: 48px !important;
+    height: 60px !important;
+  }
+
+  body.sigaa-ux-graduacao-forum-mostrar-active table.sigaa-ux-post-card td.sigaa-ux-post-content {
+    width: 100% !important;
+    padding: 12px !important;
+    box-sizing: border-box !important;
+  }
+
+  body.sigaa-ux-graduacao-forum-mostrar-active .sigaa-ux-view-action,
+  body.sigaa-ux-graduacao-forum-mostrar-active .sigaa-ux-page-btn {
+    width: 44px !important;
+    height: 44px !important;
+  }
+
+  /* ── Formulário de resposta no mobile ────────────────────────────────────── */
+  body.sigaa-ux-graduacao-forum-mostrar-active table.sigaa-ux-reply-box,
+  body.sigaa-ux-graduacao-forum-mostrar-active table.sigaa-ux-reply-box > caption,
+  body.sigaa-ux-graduacao-forum-mostrar-active table.sigaa-ux-reply-box > tbody,
+  body.sigaa-ux-graduacao-forum-mostrar-active table.sigaa-ux-reply-box > tbody > tr,
+  body.sigaa-ux-graduacao-forum-mostrar-active table.sigaa-ux-reply-box > tbody > tr > td,
+  body.sigaa-ux-graduacao-forum-mostrar-active table.sigaa-ux-reply-box > tfoot {
+    display: block !important;
+    width: 100% !important;
+    box-sizing: border-box !important;
+  }
+
+  body.sigaa-ux-graduacao-forum-mostrar-active table.sigaa-ux-reply-box > tfoot > tr,
+  body.sigaa-ux-graduacao-forum-mostrar-active table.sigaa-ux-reply-box > tfoot > tr > td {
+    display: flex !important;
+    flex-direction: column !important;
+    gap: 8px !important;
+    width: 100% !important;
+    box-sizing: border-box !important;
+  }
+
+  body.sigaa-ux-graduacao-forum-mostrar-active table.sigaa-ux-reply-box tfoot td > * + * {
+    margin-left: 0 !important;
+  }
+
+  body.sigaa-ux-graduacao-forum-mostrar-active .sigaa-ux-btn-primary,
+  body.sigaa-ux-graduacao-forum-mostrar-active .sigaa-ux-btn-secondary,
+  body.sigaa-ux-graduacao-forum-mostrar-active .sigaa-ux-back-link {
+    width: 100% !important;
+    min-height: 44px !important;
+    box-sizing: border-box !important;
+  }
+}

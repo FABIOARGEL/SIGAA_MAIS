@@ -1,0 +1,198 @@
+/* SIGAA MAIS — Prodocente · Acervo Digital de Produções (Tablet e Mobile)
+   Escopo: body.sigaa-ux-prodocente-acervo-active */
+
+@media (max-width: 1120px) {
+  body.sigaa-ux-prodocente-acervo-active #painel-usuario.sigaa-ux-user-panel {
+    grid-template-columns: minmax(0, 1fr) !important;
+    grid-template-areas: "identity" "actions" !important;
+    gap: 12px !important;
+  }
+
+  body.sigaa-ux-prodocente-acervo-active .sigaa-ux-user-actions ul {
+    justify-content: flex-start !important;
+  }
+}
+
+@media (max-width: 768px) {
+  body.sigaa-ux-prodocente-acervo-active #conteudo {
+    padding: 14px 0 20px !important;
+  }
+
+  body.sigaa-ux-prodocente-acervo-active #conteudo > h2,
+  body.sigaa-ux-prodocente-acervo-active .sigaa-ux-acervo-form,
+  body.sigaa-ux-prodocente-acervo-active .sigaa-ux-empty-card,
+  body.sigaa-ux-prodocente-acervo-active .sigaa-ux-table-scroll,
+  body.sigaa-ux-prodocente-acervo-active .sigaa-ux-back-bar {
+    width: calc(100% - 24px) !important;
+  }
+
+  body.sigaa-ux-prodocente-acervo-active #conteudo > h2 {
+    padding: 12px 14px !important;
+    font-size: 15px !important;
+    margin-bottom: 14px !important;
+  }
+
+  body.sigaa-ux-prodocente-acervo-active tr.sigaa-ux-intro-row.sigaa-ux-operation-notice {
+    flex-direction: column !important;
+    align-items: flex-start !important;
+    gap: 10px !important;
+    padding: 14px !important;
+    margin-bottom: 14px !important;
+  }
+
+  /* ── Formulário empilhado no mobile ──────────────────────────────────────── */
+  body.sigaa-ux-prodocente-acervo-active #conteudo table.formulario,
+  body.sigaa-ux-prodocente-acervo-active #conteudo table.formulario > caption,
+  body.sigaa-ux-prodocente-acervo-active #conteudo table.formulario > tbody,
+  body.sigaa-ux-prodocente-acervo-active #conteudo table.formulario > tfoot {
+    display: block !important;
+    width: 100% !important;
+    box-sizing: border-box !important;
+  }
+
+  body.sigaa-ux-prodocente-acervo-active #conteudo table.formulario > tbody > tr {
+    display: flex !important;
+    flex-wrap: wrap !important;
+    align-items: center !important;
+    gap: 6px 10px !important;
+    padding: 12px !important;
+    border-bottom: 1px solid var(--sigaa-ux-line) !important;
+    box-sizing: border-box !important;
+  }
+
+  body.sigaa-ux-prodocente-acervo-active #conteudo table.formulario > tbody > tr > td {
+    padding: 0 !important;
+    border-bottom: 0 !important;
+    background: transparent !important;
+  }
+
+  body.sigaa-ux-prodocente-acervo-active #conteudo table.formulario > tbody > tr > td:first-child {
+    flex: 0 0 auto !important;
+    width: auto !important;
+  }
+
+  body.sigaa-ux-prodocente-acervo-active #conteudo table.formulario > tbody > tr > td:nth-child(2) {
+    flex: 1 1 calc(100% - 36px) !important;
+    width: auto !important;
+    min-width: 0 !important;
+  }
+
+  body.sigaa-ux-prodocente-acervo-active #conteudo table.formulario > tbody > tr > td:nth-child(3) {
+    flex: 1 1 100% !important;
+    width: 100% !important;
+    max-width: 100% !important;
+  }
+
+  body.sigaa-ux-prodocente-acervo-active #conteudo table.formulario input[type="text"],
+  body.sigaa-ux-prodocente-acervo-active #conteudo table.formulario select,
+  body.sigaa-ux-prodocente-acervo-active #conteudo table.formulario input[id*="ano"] {
+    max-width: 100% !important;
+    min-height: 40px !important;
+  }
+
+  body.sigaa-ux-prodocente-acervo-active #conteudo table.formulario > tfoot > tr,
+  body.sigaa-ux-prodocente-acervo-active #conteudo table.formulario > tfoot > tr > td {
+    display: flex !important;
+    flex-direction: column !important;
+    gap: 8px !important;
+    width: 100% !important;
+    box-sizing: border-box !important;
+  }
+
+  body.sigaa-ux-prodocente-acervo-active #conteudo table.formulario tfoot td > * + * {
+    margin-left: 0 !important;
+  }
+
+  body.sigaa-ux-prodocente-acervo-active .sigaa-ux-btn-primary,
+  body.sigaa-ux-prodocente-acervo-active .sigaa-ux-btn-secondary,
+  body.sigaa-ux-prodocente-acervo-active .sigaa-ux-back-link {
+    width: 100% !important;
+    min-height: 44px !important;
+    box-sizing: border-box !important;
+  }
+
+  /* Listagem de produções em cards no mobile */
+  body.sigaa-ux-prodocente-acervo-active .sigaa-ux-table-scroll {
+    overflow-x: visible !important;
+    border: none !important;
+    box-shadow: none !important;
+    background: transparent !important;
+  }
+
+  body.sigaa-ux-prodocente-acervo-active #conteudo table.listagem,
+  body.sigaa-ux-prodocente-acervo-active #conteudo table.listagem tbody {
+    display: block !important;
+    width: 100% !important;
+    background: transparent !important;
+  }
+
+  body.sigaa-ux-prodocente-acervo-active #conteudo table.listagem > caption {
+    display: block !important;
+    width: 100% !important;
+    box-sizing: border-box !important;
+    border: 1px solid var(--sigaa-ux-line) !important;
+    border-radius: var(--sigaa-ux-radius-lg) !important;
+    margin-bottom: var(--sigaa-ux-space-3) !important;
+  }
+
+  body.sigaa-ux-prodocente-acervo-active #conteudo table.listagem thead {
+    display: none !important;
+  }
+
+  body.sigaa-ux-prodocente-acervo-active #conteudo table.listagem tbody > tr.sigaa-ux-group-row {
+    display: block !important;
+    width: 100% !important;
+    margin: var(--sigaa-ux-space-4) 0 var(--sigaa-ux-space-2) !important;
+  }
+
+  body.sigaa-ux-prodocente-acervo-active #conteudo table.listagem tbody > tr.sigaa-ux-group-row > td.subFormulario {
+    display: block !important;
+    width: 100% !important;
+    box-sizing: border-box !important;
+    border-radius: var(--sigaa-ux-radius-md) !important;
+    border: 1px solid var(--sigaa-ux-brand-200) !important;
+  }
+
+  body.sigaa-ux-prodocente-acervo-active #conteudo table.listagem tbody > tr:not(.sigaa-ux-group-row) {
+    display: flex !important;
+    flex-direction: column !important;
+    gap: var(--sigaa-ux-space-2) !important;
+    padding: var(--sigaa-ux-space-3) !important;
+    margin-bottom: var(--sigaa-ux-space-3) !important;
+    background: var(--sigaa-ux-surface) !important;
+    border: 1px solid var(--sigaa-ux-line) !important;
+    border-radius: var(--sigaa-ux-radius-lg) !important;
+    box-shadow: var(--sigaa-ux-shadow-sm) !important;
+  }
+
+  body.sigaa-ux-prodocente-acervo-active #conteudo table.listagem tbody > tr:not(.sigaa-ux-group-row) > td {
+    display: flex !important;
+    flex-direction: column !important;
+    align-items: flex-start !important;
+    gap: 2px !important;
+    width: 100% !important;
+    padding: 0 !important;
+    border: none !important;
+    background: transparent !important;
+    text-align: left !important;
+    word-break: break-word !important;
+  }
+
+  body.sigaa-ux-prodocente-acervo-active #conteudo table.listagem tbody > tr:not(.sigaa-ux-group-row) > td:empty {
+    display: none !important;
+  }
+
+  body.sigaa-ux-prodocente-acervo-active #conteudo table.listagem tbody > tr:not(.sigaa-ux-group-row) > td[data-label]::before {
+    content: attr(data-label) !important;
+    font-size: var(--sigaa-ux-size-xs) !important;
+    font-weight: 700 !important;
+    text-transform: uppercase !important;
+    letter-spacing: 0.03em !important;
+    color: var(--sigaa-ux-muted) !important;
+  }
+
+  body.sigaa-ux-prodocente-acervo-active .sigaa-ux-view-action {
+    width: 44px !important;
+    height: 44px !important;
+  }
+}

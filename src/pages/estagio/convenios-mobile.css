@@ -1,0 +1,240 @@
+/* SIGAA MAIS — Estágio · Consulta de Convênio de Estágio (Tablet e Mobile)
+   Escopo: body.sigaa-ux-estagio-convenios-active */
+
+@media (max-width: 1120px) {
+  body.sigaa-ux-estagio-convenios-active #painel-usuario.sigaa-ux-user-panel {
+    grid-template-columns: minmax(0, 1fr) !important;
+    grid-template-areas: "identity" "actions" !important;
+    gap: 12px !important;
+  }
+
+  body.sigaa-ux-estagio-convenios-active .sigaa-ux-user-actions ul {
+    justify-content: flex-start !important;
+  }
+}
+
+@media (max-width: 768px) {
+  body.sigaa-ux-estagio-convenios-active #conteudo {
+    padding: 14px 0 20px !important;
+  }
+
+  body.sigaa-ux-estagio-convenios-active #conteudo table.formulario td.sigaa-ux-date-range-cell .sigaa-ux-calendar-wrap {
+    width: 44px !important;
+    height: 44px !important;
+    margin: 0 !important;
+  }
+
+  body.sigaa-ux-estagio-convenios-active #conteudo > h2,
+  body.sigaa-ux-estagio-convenios-active .sigaa-ux-convenios-form,
+  body.sigaa-ux-estagio-convenios-active .sigaa-ux-back-bar {
+    width: calc(100% - 24px) !important;
+  }
+
+  body.sigaa-ux-estagio-convenios-active #conteudo > h2 {
+    padding: 12px 14px !important;
+    font-size: 15px !important;
+    margin-bottom: 14px !important;
+  }
+
+  /* ── Formulário de busca empilhado no mobile ─────────────────────────────── */
+  body.sigaa-ux-estagio-convenios-active #conteudo table.formulario,
+  body.sigaa-ux-estagio-convenios-active #conteudo table.formulario > caption,
+  body.sigaa-ux-estagio-convenios-active #conteudo table.formulario > tbody,
+  body.sigaa-ux-estagio-convenios-active #conteudo table.formulario > tfoot {
+    display: block !important;
+    width: 100% !important;
+    box-sizing: border-box !important;
+  }
+
+  body.sigaa-ux-estagio-convenios-active #conteudo table.formulario > tbody > tr {
+    display: flex !important;
+    flex-wrap: wrap !important;
+    align-items: center !important;
+    gap: 6px 10px !important;
+    padding: 12px !important;
+    border-bottom: 1px solid var(--sigaa-ux-line) !important;
+    box-sizing: border-box !important;
+  }
+
+  body.sigaa-ux-estagio-convenios-active #conteudo table.formulario > tbody > tr > td,
+  body.sigaa-ux-estagio-convenios-active #conteudo table.formulario > tbody > tr > th {
+    padding: 0 !important;
+    border-bottom: 0 !important;
+    background: transparent !important;
+  }
+
+  body.sigaa-ux-estagio-convenios-active #conteudo table.formulario > tbody > tr > td:first-child:empty {
+    display: none !important;
+  }
+
+  body.sigaa-ux-estagio-convenios-active #conteudo table.formulario > tbody > tr > td:first-child {
+    flex: 0 0 auto !important;
+    width: auto !important;
+  }
+
+  body.sigaa-ux-estagio-convenios-active #conteudo table.formulario > tbody > tr > td:nth-child(2),
+  body.sigaa-ux-estagio-convenios-active #conteudo table.formulario > tbody > tr > th.rotulo {
+    flex: 1 1 calc(100% - 36px) !important;
+    width: auto !important;
+    min-width: 0 !important;
+  }
+
+  body.sigaa-ux-estagio-convenios-active #conteudo table.formulario > tbody > tr > td:nth-child(3) {
+    flex: 1 1 100% !important;
+    width: 100% !important;
+    max-width: 100% !important;
+  }
+
+  body.sigaa-ux-estagio-convenios-active #conteudo table.formulario > tbody > tr > td:nth-child(4):empty {
+    display: none !important;
+  }
+
+  body.sigaa-ux-estagio-convenios-active #conteudo table.formulario input[type="text"],
+  body.sigaa-ux-estagio-convenios-active #conteudo table.formulario select {
+    max-width: 100% !important;
+    min-height: 40px !important;
+  }
+
+  body.sigaa-ux-estagio-convenios-active #conteudo table.formulario td.sigaa-ux-date-range-cell {
+    display: flex !important;
+    flex-wrap: wrap !important;
+    align-items: center !important;
+    gap: 8px !important;
+  }
+
+  body.sigaa-ux-estagio-convenios-active #conteudo table.formulario td.sigaa-ux-date-range-cell input[type="text"] {
+    flex: 1 1 110px !important;
+    width: auto !important;
+    max-width: none !important;
+  }
+
+  body.sigaa-ux-estagio-convenios-active #conteudo table.formulario > tfoot > tr,
+  body.sigaa-ux-estagio-convenios-active #conteudo table.formulario > tfoot > tr > td {
+    display: flex !important;
+    flex-direction: column !important;
+    gap: 8px !important;
+    width: 100% !important;
+    box-sizing: border-box !important;
+  }
+
+  body.sigaa-ux-estagio-convenios-active #conteudo table.formulario tfoot td > * + * {
+    margin-left: 0 !important;
+  }
+
+  body.sigaa-ux-estagio-convenios-active .sigaa-ux-btn-primary,
+  body.sigaa-ux-estagio-convenios-active .sigaa-ux-btn-secondary {
+    width: 100% !important;
+    min-height: 44px !important;
+  }
+
+  /* ── Listagem em cards no mobile ─────────────────────────────────────────── */
+  body.sigaa-ux-estagio-convenios-active .sigaa-ux-table-scroll {
+    overflow: visible !important;
+    box-shadow: none !important;
+  }
+
+  body.sigaa-ux-estagio-convenios-active #conteudo table.listagem {
+    display: block !important;
+    width: 100% !important;
+    border: 0 !important;
+    background: transparent !important;
+  }
+
+  body.sigaa-ux-estagio-convenios-active #conteudo table.listagem > caption {
+    display: block !important;
+    width: 100% !important;
+    padding: 12px 14px !important;
+    border-radius: var(--sigaa-ux-radius-md) !important;
+    font-size: 12px !important;
+    box-sizing: border-box !important;
+    margin-bottom: 10px !important;
+  }
+
+  body.sigaa-ux-estagio-convenios-active #conteudo table.listagem thead {
+    display: none !important;
+  }
+
+  body.sigaa-ux-estagio-convenios-active #conteudo table.listagem > tbody {
+    display: flex !important;
+    flex-direction: column !important;
+    gap: 10px !important;
+    width: 100% !important;
+  }
+
+  body.sigaa-ux-estagio-convenios-active #conteudo table.listagem > tbody > tr {
+    display: flex !important;
+    flex-wrap: wrap !important;
+    width: 100% !important;
+    padding: 12px 14px !important;
+    border: 1px solid var(--sigaa-ux-line) !important;
+    border-radius: var(--sigaa-ux-radius-md) !important;
+    background: var(--sigaa-ux-surface) !important;
+    box-shadow: var(--sigaa-ux-shadow-sm) !important;
+    box-sizing: border-box !important;
+    gap: 8px !important;
+  }
+
+  body.sigaa-ux-estagio-convenios-active #conteudo table.listagem > tbody > tr > td {
+    display: flex !important;
+    flex-direction: column !important;
+    flex: 1 1 100% !important;
+    width: 100% !important;
+    max-width: none !important;
+    padding: 4px 0 !important;
+    border-bottom: 0 !important;
+    background: transparent !important;
+    text-align: left !important;
+  }
+
+  body.sigaa-ux-estagio-convenios-active #conteudo table.listagem > tbody > tr > td:empty {
+    display: none !important;
+  }
+
+  body.sigaa-ux-estagio-convenios-active #conteudo table.listagem > tbody > tr > td[data-label]::before {
+    content: attr(data-label) !important;
+    font-size: 11px !important;
+    font-weight: 700 !important;
+    text-transform: uppercase !important;
+    letter-spacing: 0.03em !important;
+    color: var(--sigaa-ux-muted) !important;
+    margin-bottom: 2px !important;
+  }
+
+  body.sigaa-ux-estagio-convenios-active #conteudo table.listagem > tbody > tr > td.sigaa-ux-cell-actions {
+    flex-direction: row !important;
+    align-items: center !important;
+    gap: 8px !important;
+    padding-top: 8px !important;
+    margin-top: 4px !important;
+    border-top: 1px solid var(--sigaa-ux-line) !important;
+  }
+
+  body.sigaa-ux-estagio-convenios-active #conteudo table.listagem > tbody > tr > td.sigaa-ux-cell-actions::before {
+    display: none !important;
+  }
+
+  body.sigaa-ux-estagio-convenios-active .sigaa-ux-view-action {
+    width: 44px !important;
+    height: 44px !important;
+  }
+
+  body.sigaa-ux-estagio-convenios-active .sigaa-ux-title-link {
+    min-height: 38px !important;
+    display: inline-flex !important;
+    align-items: center !important;
+  }
+
+  body.sigaa-ux-estagio-convenios-active .sigaa-ux-back-link {
+    width: 100% !important;
+    min-height: 44px !important;
+    box-sizing: border-box !important;
+  }
+
+  body.sigaa-ux-estagio-convenios-active .jscalendar-DB-div-style {
+    position: fixed !important;
+    top: 50% !important;
+    left: 50% !important;
+    transform: translate(-50%, -50%) !important;
+    width: min(320px, calc(100vw - 24px)) !important;
+  }
+}
