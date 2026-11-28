@@ -131,6 +131,37 @@ window.SigaaUX.MobileNav = (() => {
     );
     if (hasAvaStructure) return;
 
+    const isDocumentosAutenticados =
+      window.location.pathname.includes("/extensao/DocumentosAutenticados/lista.jsf") ||
+      Boolean(document.querySelector('form[action*="/extensao/DocumentosAutenticados/lista.jsf"]'));
+
+    const isAreaInternaExtensao =
+      window.location.pathname.includes("/extensao/areaInternaCursosEventosExtensao.jsf") ||
+      window.location.pathname.includes("/extensao/viewDadosCursoEvento.jsf") ||
+      window.location.pathname.includes("/extensao/visualizacaoAcaoExtensao/") ||
+      Boolean(document.querySelector('form[action*="/extensao/areaInternaCursosEventosExtensao.jsf"], form[action*="/extensao/viewDadosCursoEvento.jsf"], #formListaCursosEventosExtensao'));
+
+    const isMonitoriaRelatorios =
+      window.location.pathname.includes("/monitoria/RelatorioMonitor/lista.jsf") ||
+      Boolean(document.querySelector('form[action*="/monitoria/RelatorioMonitor/lista.jsf"]'));
+
+    const isAgregadorBolsas =
+      window.location.pathname.includes("/graduacao/agregador_bolsa/busca.jsf") ||
+      Boolean(document.querySelector('form[action*="/graduacao/agregador_bolsa/busca.jsf"]'));
+
+    const isInternalSubpage =
+      !isDocumentosAutenticados &&
+      !isAreaInternaExtensao &&
+      !isMonitoriaRelatorios &&
+      !isAgregadorBolsas &&
+      !document.querySelector("#portal-docente") &&
+      Boolean(
+        document.querySelector(
+          "#conteudo h2.tituloPagina, #conteudo .descricaoOperacao, #formBuscaAtividade"
+        )
+      );
+    if (isInternalSubpage) return;
+
     initialized = true;
     document.body.dataset.sigaaUxMobileNavReady = "1";
 
@@ -283,6 +314,33 @@ window.SigaaUX.MobileNav = (() => {
     const mainTable = getMainMenuTable();
 
     if (!MenuCells || !MenuControls || !mainTable) {
+      const quickLinks = Array.from(
+        document.querySelectorAll(
+          "#menu-usuario a, #info-sistema .sair-sistema a, #menu_info a, #cabecalhoInternoCursosEventosExtensao a"
+        )
+      );
+      if (quickLinks.length > 0) {
+        const list = document.createElement("div");
+        list.className = "sigaa-ux-drawer-submenu sigaa-ux-drawer-submenu--open";
+        list.style.display = "block";
+        quickLinks.forEach((origLink) => {
+          const text = (origLink.textContent || "").replace(/\s+/g, " ").trim();
+          if (!text) return;
+          const btn = document.createElement("button");
+          btn.type = "button";
+          btn.className = "sigaa-ux-drawer-submenu-item";
+          btn.dataset.itemLabel = normalize(text);
+          btn.textContent = text;
+          btn.addEventListener("click", () => {
+            closeDrawer();
+            origLink.click();
+          });
+          list.appendChild(btn);
+        });
+        nav.appendChild(list);
+        return;
+      }
+
       const message = document.createElement("p");
       message.className = "sigaa-ux-drawer-empty";
       message.textContent = "Não foi possível localizar o menu acadêmico original do SIGAA.";

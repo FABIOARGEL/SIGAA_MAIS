@@ -1,0 +1,392 @@
+/* ══════════════════════════════════════════════════════════════════════════
+   6. Navegação académica — #menu-dropdown (JSCookMenu/JSF preservado)
+   ══════════════════════════════════════════════════════════════════════════ */
+
+body.sigaa-ux-discente-active #menu-dropdown.sigaa-ux-academic-nav {
+  position: relative !important;
+  z-index: 40 !important;
+  width: 100% !important;
+  margin: 0 0 18px !important;
+  padding: 10px clamp(18px, 2.4vw, 38px) 11px !important;
+  border: 0 !important;
+  border-bottom: 1px solid var(--sigaa-ux-line) !important;
+  border-radius: 0 !important;
+  background: var(--sigaa-ux-surface) !important;
+  box-shadow: 0 2px 10px rgba(28, 53, 41, .045) !important;
+  text-align: left !important;
+  overflow: visible !important;
+}
+
+body.sigaa-ux-discente-active #menu-dropdown .wrapper {
+  width: 100% !important;
+  max-width: none !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  overflow: visible !important;
+}
+
+body.sigaa-ux-discente-active #menu-dropdown,
+body.sigaa-ux-discente-active #menu-dropdown * {
+  box-sizing: border-box !important;
+  font-family: var(--sigaa-ux-font) !important;
+  text-shadow: none !important;
+}
+
+/* JSCookMenu usa tabelas para posicionar painéis — neutraliza apresentação */
+body.sigaa-ux-discente-active #menu_form_menu_discente_discente_menu > table[class~="ThemeOfficeMenu"] {
+  border: 0 !important;
+  border-collapse: separate !important;
+  border-spacing: 4px 0 !important;
+  background: transparent !important;
+  box-shadow: none !important;
+  width: 100% !important;
+}
+
+body.sigaa-ux-discente-active #menu_form_menu_discente_discente_menu td,
+body.sigaa-ux-discente-active #menu-dropdown td,
+body.sigaa-ux-discente-active table[class*="ThemeOffice"] td,
+body.sigaa-ux-discente-active div[id^="cmSubMenu"] td,
+body.sigaa-ux-discente-active td[class*="ThemeOfficeMainItem"],
+body.sigaa-ux-discente-active td[class*="ThemeOfficeMainFolder"],
+body.sigaa-ux-discente-active td[class*="ThemeOfficeMenuItemText"],
+body.sigaa-ux-discente-active td[class*="ThemeOfficeMenuFolderText"] {
+  padding: 2px 3px !important;
+  border: 0 !important;
+  background: transparent !important;
+  background-image: none !important;
+  color: var(--sigaa-ux-ink) !important;
+  vertical-align: middle !important;
+  white-space: normal !important;
+}
+
+/* Células de ícone/seta — colapsadas; conteúdo vive dentro do botão SVG */
+body.sigaa-ux-discente-active td[class*="ThemeOfficeMainItemLeft"],
+body.sigaa-ux-discente-active td[class*="ThemeOfficeMainFolderLeft"],
+body.sigaa-ux-discente-active td[class*="ThemeOfficeMainItemRight"],
+body.sigaa-ux-discente-active td[class*="ThemeOfficeMainFolderRight"],
+body.sigaa-ux-discente-active td[class*="ThemeOfficeMenuItemLeft"],
+body.sigaa-ux-discente-active td[class*="ThemeOfficeMenuFolderLeft"],
+body.sigaa-ux-discente-active td[class*="ThemeOfficeMenuItemRight"],
+body.sigaa-ux-discente-active td[class*="ThemeOfficeMenuFolderRight"],
+body.sigaa-ux-discente-active td[class*="ThemeOfficeMenuItemArrow"],
+body.sigaa-ux-discente-active #menu-dropdown td[class*="Left"],
+body.sigaa-ux-discente-active #menu-dropdown td[class*="Right"] {
+  width: 0 !important;
+  min-width: 0 !important;
+  max-width: 0 !important;
+  padding: 0 !important;
+  border: 0 !important;
+  background: transparent !important;
+  background-image: none !important;
+  font-size: 0 !important;
+  overflow: hidden !important;
+}
+
+/* Botões da barra principal */
+body.sigaa-ux-discente-active #menu_form_menu_discente_discente_menu td > .sigaa-ux-menu-control,
+body.sigaa-ux-discente-active #menu-dropdown td[class*="ThemeOfficeMainItem"] > .sigaa-ux-menu-control,
+body.sigaa-ux-discente-active #menu-dropdown td[class*="ThemeOfficeMainFolder"] > .sigaa-ux-menu-control,
+body.sigaa-ux-discente-active td[class*="ThemeOfficeMainItem"] > .sigaa-ux-menu-control,
+body.sigaa-ux-discente-active td[class*="ThemeOfficeMainFolder"] > .sigaa-ux-menu-control {
+  min-width: 0 !important;
+  width: auto !important;
+  min-height: 38px !important;
+  padding: 5px 12px 5px 8px !important;
+  gap: 8px !important;
+  border: 1px solid var(--sigaa-ux-line) !important;
+  border-radius: var(--sigaa-ux-radius-md) !important;
+  background: var(--sigaa-ux-surface) !important;
+  color: var(--sigaa-ux-ink) !important;
+  box-shadow: var(--sigaa-ux-shadow-sm) !important;
+  font-size: var(--sigaa-ux-size-sm) !important;
+  font-weight: 650 !important;
+  letter-spacing: -.01em !important;
+  line-height: 1.2 !important;
+  white-space: nowrap !important;
+  cursor: pointer !important;
+  transition: background-color var(--sigaa-ux-transition), border-color var(--sigaa-ux-transition), color var(--sigaa-ux-transition), box-shadow var(--sigaa-ux-transition) !important;
+}
+
+body.sigaa-ux-discente-active #menu_form_menu_discente_discente_menu td > .sigaa-ux-menu-control:hover,
+body.sigaa-ux-discente-active #menu-dropdown td[class*="ThemeOfficeMainItem"] > .sigaa-ux-menu-control:hover,
+body.sigaa-ux-discente-active #menu-dropdown td[class*="ThemeOfficeMainFolder"] > .sigaa-ux-menu-control:hover,
+body.sigaa-ux-discente-active td[class*="ThemeOfficeMainItem"] > .sigaa-ux-menu-control:hover,
+body.sigaa-ux-discente-active td[class*="ThemeOfficeMainFolder"] > .sigaa-ux-menu-control:hover {
+  border-color: var(--sigaa-ux-brand-200) !important;
+  background: var(--sigaa-ux-brand-100) !important;
+  color: var(--sigaa-ux-brand-900) !important;
+  box-shadow: var(--sigaa-ux-shadow-sm) !important;
+}
+
+body.sigaa-ux-discente-active #menu_form_menu_discente_discente_menu td > .sigaa-ux-menu-control:hover .sigaa-ux-menu-icon-wrap,
+body.sigaa-ux-discente-active #menu-dropdown td[class*="ThemeOfficeMainItem"] > .sigaa-ux-menu-control:hover .sigaa-ux-menu-icon-wrap,
+body.sigaa-ux-discente-active #menu-dropdown td[class*="ThemeOfficeMainFolder"] > .sigaa-ux-menu-control:hover .sigaa-ux-menu-icon-wrap,
+body.sigaa-ux-discente-active td[class*="ThemeOfficeMainItem"] > .sigaa-ux-menu-control:hover .sigaa-ux-menu-icon-wrap,
+body.sigaa-ux-discente-active td[class*="ThemeOfficeMainFolder"] > .sigaa-ux-menu-control:hover .sigaa-ux-menu-icon-wrap {
+  background: transparent !important;
+  color: var(--sigaa-ux-brand-900) !important;
+}
+
+/* Estado expandido (aria-expanded="true") — botões de pasta */
+body.sigaa-ux-discente-active #menu_form_menu_discente_discente_menu td > .sigaa-ux-menu-control[aria-expanded="true"],
+body.sigaa-ux-discente-active #menu-dropdown td[class*="ThemeOfficeMainFolder"] > .sigaa-ux-menu-control[aria-expanded="true"],
+body.sigaa-ux-discente-active td[class*="ThemeOfficeMainFolder"] > .sigaa-ux-menu-control[aria-expanded="true"] {
+  border-color: var(--sigaa-ux-brand-700) !important;
+  background: var(--sigaa-ux-brand-100) !important;
+  color: var(--sigaa-ux-brand-900) !important;
+  box-shadow: 0 0 0 3px rgba(44, 121, 88, .12) !important;
+}
+
+body.sigaa-ux-discente-active #menu_form_menu_discente_discente_menu td > .sigaa-ux-menu-control[aria-expanded="true"] .sigaa-ux-menu-icon-wrap,
+body.sigaa-ux-discente-active #menu-dropdown td[class*="ThemeOfficeMainFolder"] > .sigaa-ux-menu-control[aria-expanded="true"] .sigaa-ux-menu-icon-wrap,
+body.sigaa-ux-discente-active td[class*="ThemeOfficeMainFolder"] > .sigaa-ux-menu-control[aria-expanded="true"] .sigaa-ux-menu-icon-wrap {
+  background: transparent !important;
+  color: var(--sigaa-ux-brand-900) !important;
+}
+
+/* Botões dos itens de submenu */
+body.sigaa-ux-discente-active td[class*="ThemeOfficeMenuItemText"] > .sigaa-ux-menu-control,
+body.sigaa-ux-discente-active td[class*="ThemeOfficeMenuFolderText"] > .sigaa-ux-menu-control,
+body.sigaa-ux-discente-active div[id^="cmSubMenu"] td > .sigaa-ux-menu-control,
+body.sigaa-ux-discente-active table[class*="SubMenu"] td > .sigaa-ux-menu-control,
+body.sigaa-ux-discente-active #menu-dropdown td[class*="ThemeOfficeMenuItemText"] > .sigaa-ux-menu-control,
+body.sigaa-ux-discente-active #menu-dropdown td[class*="ThemeOfficeMenuFolderText"] > .sigaa-ux-menu-control {
+  display: flex !important;
+  align-items: center !important;
+  width: 100% !important;
+  min-width: 255px !important;
+  max-width: 390px !important;
+  min-height: 41px !important;
+  padding: 5px 9px !important;
+  gap: 10px !important;
+  border: 1px solid transparent !important;
+  border-radius: var(--sigaa-ux-radius-md) !important;
+  background: transparent !important;
+  color: var(--sigaa-ux-ink) !important;
+  box-shadow: none !important;
+  font-size: var(--sigaa-ux-size-base) !important;
+  font-weight: 500 !important;
+  line-height: 1.35 !important;
+  text-align: left !important;
+  white-space: normal !important;
+  cursor: pointer !important;
+  transition: background-color var(--sigaa-ux-transition), border-color var(--sigaa-ux-transition), color var(--sigaa-ux-transition) !important;
+}
+
+body.sigaa-ux-discente-active td[class*="ThemeOfficeMenuItemText"] > .sigaa-ux-menu-control:hover,
+body.sigaa-ux-discente-active td[class*="ThemeOfficeMenuFolderText"] > .sigaa-ux-menu-control:hover,
+body.sigaa-ux-discente-active div[id^="cmSubMenu"] td > .sigaa-ux-menu-control:hover,
+body.sigaa-ux-discente-active table[class*="SubMenu"] td > .sigaa-ux-menu-control:hover,
+body.sigaa-ux-discente-active #menu-dropdown td[class*="ThemeOfficeMenuItemText"] > .sigaa-ux-menu-control:hover,
+body.sigaa-ux-discente-active #menu-dropdown td[class*="ThemeOfficeMenuFolderText"] > .sigaa-ux-menu-control:hover {
+  border-color: var(--sigaa-ux-line) !important;
+  background: var(--sigaa-ux-brand-50) !important;
+  color: var(--sigaa-ux-brand-900) !important;
+}
+
+/* Aparência base de todos os controles de menu */
+body.sigaa-ux-discente-active .sigaa-ux-menu-control,
+body.sigaa-ux-discente-active #menu-dropdown .sigaa-ux-menu-control {
+  appearance: none !important;
+  -webkit-appearance: none !important;
+  display: inline-flex !important;
+  align-items: center !important;
+  justify-content: flex-start !important;
+  box-sizing: border-box !important;
+  margin: 0 !important;
+  text-align: left !important;
+  text-decoration: none !important;
+  outline: none !important;
+}
+
+/* Contêiner do ícone — submenu */
+body.sigaa-ux-discente-active .sigaa-ux-menu-icon-wrap,
+body.sigaa-ux-discente-active #menu-dropdown .sigaa-ux-menu-icon-wrap {
+  display: grid !important;
+  place-items: center !important;
+  flex: 0 0 22px !important;
+  width: 22px !important;
+  height: 22px !important;
+  border-radius: 0 !important;
+  background: transparent !important;
+  color: var(--sigaa-ux-brand-700) !important;
+}
+
+/* Contêiner do ícone — barra principal (ligeiramente menor) */
+body.sigaa-ux-discente-active #menu_form_menu_discente_discente_menu .sigaa-ux-menu-icon-wrap,
+body.sigaa-ux-discente-active td[class*="ThemeOfficeMainItem"] .sigaa-ux-menu-icon-wrap,
+body.sigaa-ux-discente-active td[class*="ThemeOfficeMainFolder"] .sigaa-ux-menu-icon-wrap,
+body.sigaa-ux-discente-active #menu-dropdown td[class*="ThemeOfficeMainItem"] .sigaa-ux-menu-icon-wrap,
+body.sigaa-ux-discente-active #menu-dropdown td[class*="ThemeOfficeMainFolder"] .sigaa-ux-menu-icon-wrap {
+  flex: 0 0 20px !important;
+  width: 20px !important;
+  height: 20px !important;
+  border-radius: 0 !important;
+  background: transparent !important;
+  color: var(--sigaa-ux-brand-700) !important;
+}
+
+/* SVG do ícone */
+body.sigaa-ux-discente-active .sigaa-ux-menu-svg-icon,
+body.sigaa-ux-discente-active #menu-dropdown .sigaa-ux-menu-svg-icon {
+  display: block !important;
+  width: 18px !important;
+  height: 18px !important;
+  margin: 0 !important;
+  color: inherit !important;
+  flex: none !important;
+}
+
+/* SVG nos botões da barra principal — ligeiramente menor */
+body.sigaa-ux-discente-active #menu_form_menu_discente_discente_menu .sigaa-ux-menu-svg-icon,
+body.sigaa-ux-discente-active td[class*="ThemeOfficeMainItem"] .sigaa-ux-menu-svg-icon,
+body.sigaa-ux-discente-active td[class*="ThemeOfficeMainFolder"] .sigaa-ux-menu-svg-icon,
+body.sigaa-ux-discente-active #menu-dropdown td[class*="ThemeOfficeMainItem"] .sigaa-ux-menu-svg-icon,
+body.sigaa-ux-discente-active #menu-dropdown td[class*="ThemeOfficeMainFolder"] .sigaa-ux-menu-svg-icon {
+  width: 16px !important;
+  height: 16px !important;
+}
+
+/* Rótulo de texto */
+body.sigaa-ux-discente-active .sigaa-ux-menu-label,
+body.sigaa-ux-discente-active #menu-dropdown .sigaa-ux-menu-label {
+  display: block !important;
+  flex: 1 1 auto !important;
+  min-width: 0 !important;
+  color: inherit !important;
+  font: inherit !important;
+  line-height: inherit !important;
+  overflow-wrap: anywhere !important;
+}
+
+/* Seta de expansão (caret) */
+body.sigaa-ux-discente-active .sigaa-ux-menu-caret,
+body.sigaa-ux-discente-active #menu-dropdown .sigaa-ux-menu-caret {
+  display: block !important;
+  flex: 0 0 16px !important;
+  width: 16px !important;
+  height: 16px !important;
+  margin-left: auto !important;
+  color: var(--sigaa-ux-muted) !important;
+  transition: transform var(--sigaa-ux-transition) !important;
+}
+
+body.sigaa-ux-discente-active .sigaa-ux-menu-control[aria-expanded="true"] .sigaa-ux-menu-caret,
+body.sigaa-ux-discente-active #menu-dropdown .sigaa-ux-menu-control[aria-expanded="true"] .sigaa-ux-menu-caret {
+  transform: rotate(90deg) !important;
+}
+
+/* Opções folha (sem submenu) nunca exibem o chevron */
+body.sigaa-ux-discente-active td[class*="MenuItem"] .sigaa-ux-menu-caret,
+body.sigaa-ux-discente-active td.sigaa-ux-menu-cell-item .sigaa-ux-menu-caret,
+body.sigaa-ux-discente-active .sigaa-ux-menu-cell-item .sigaa-ux-menu-caret,
+body.sigaa-ux-discente-active .sigaa-ux-menu-control:not([aria-haspopup="true"]) .sigaa-ux-menu-caret,
+body.sigaa-ux-discente-active td:not(.sigaa-ux-menu-cell-folder) .sigaa-ux-menu-caret {
+  display: none !important;
+}
+
+/* Invólucro externo do submenu (JSCookMenu) — remove borda/fundo legados */
+body.sigaa-ux-discente-active div[id*="SubMenu"],
+body.sigaa-ux-discente-active div[class*="ThemeOfficeSubMenu"],
+body.sigaa-ux-discente-active #menu-dropdown div[id*="SubMenu"],
+body.sigaa-ux-discente-active #menu-dropdown div[class*="ThemeOfficeSubMenu"] {
+  border: 0 !important;
+  padding: 0 !important;
+  background: transparent !important;
+  background-image: none !important;
+  box-shadow: none !important;
+  outline: none !important;
+}
+
+/* Painel de submenu */
+body.sigaa-ux-discente-active table[class*="ThemeOfficeSubMenu"],
+body.sigaa-ux-discente-active div[id*="SubMenu"] table,
+body.sigaa-ux-discente-active #menu-dropdown table[class~="ThemeOfficeSubMenu"],
+body.sigaa-ux-discente-active #menu-dropdown table[class~="ThemeOfficeMenu"]:not(#menu_form_menu_discente_discente_menu > table) {
+  border: 1px solid var(--sigaa-ux-line) !important;
+  border-collapse: separate !important;
+  border-spacing: 0 !important;
+  border-radius: var(--sigaa-ux-radius-lg) !important;
+  padding: 7px !important;
+  background: var(--sigaa-ux-surface) !important;
+  background-image: none !important;
+  color: var(--sigaa-ux-ink) !important;
+  box-shadow: var(--sigaa-ux-shadow-lg) !important;
+  font-size: var(--sigaa-ux-size-base) !important;
+  line-height: 1.35 !important;
+  overflow: visible !important;
+}
+
+/* Separador entre grupos de itens */
+body.sigaa-ux-discente-active td[class*="ThemeOfficeMenuSplit"],
+body.sigaa-ux-discente-active #menu-dropdown td[class*="ThemeOfficeMenuSplit"] {
+  height: 8px !important;
+  padding: 0 !important;
+  border: 0 !important;
+  background: transparent !important;
+  background-image: linear-gradient(to bottom, transparent 3px, var(--sigaa-ux-line) 3px, var(--sigaa-ux-line) 4px, transparent 4px) !important;
+}
+
+/* ══════════════════════════════════════════════════════════════════════════
+   7. Foco — controle de menu (anel específico com z-index relativo ao menu)
+   ══════════════════════════════════════════════════════════════════════════ */
+
+body.sigaa-ux-discente-active .sigaa-ux-menu-control:focus-visible,
+body.sigaa-ux-discente-active #menu-dropdown .sigaa-ux-menu-control:focus-visible {
+  position: relative !important;
+  z-index: 3 !important;
+  outline: 3px solid var(--sigaa-ux-focus-color) !important;
+  outline-offset: 2px !important;
+  border-color: var(--sigaa-ux-brand-700) !important;
+  box-shadow: var(--sigaa-ux-focus-ring) !important;
+}
+
+body.sigaa-ux-discente-active .sigaa-ux-menu-control:active,
+body.sigaa-ux-discente-active #menu-dropdown .sigaa-ux-menu-control:active {
+  transform: translateY(0) !important;
+}
+
+/* ══════════════════════════════════════════════════════════════════════════
+   8. Responsividade — menu de navegação
+   ══════════════════════════════════════════════════════════════════════════ */
+
+@media (max-width: 1100px) {
+  body.sigaa-ux-discente-active #menu-dropdown #menu_form_menu_discente_discente_menu > table {
+    border-spacing: 4px 0 !important;
+  }
+  body.sigaa-ux-discente-active #menu-dropdown td[class*="ThemeOfficeMainItem"] > .sigaa-ux-menu-control,
+  body.sigaa-ux-discente-active #menu-dropdown td[class*="ThemeOfficeMainFolder"] > .sigaa-ux-menu-control {
+    min-width: 0 !important;
+    padding: 4px 8px 4px 6px !important;
+    font-size: 11.5px !important;
+  }
+}
+
+@media (max-width: 700px) {
+  body.sigaa-ux-discente-active #menu-dropdown.sigaa-ux-academic-nav {
+    padding: 10px 12px 12px !important;
+    overflow-x: auto !important;
+  }
+  body.sigaa-ux-discente-active #menu_form_menu_discente_discente_menu > table[class~="ThemeOfficeMenu"] {
+    border-spacing: 4px 0 !important;
+    width: max-content !important;
+  }
+  body.sigaa-ux-discente-active #menu-dropdown td[class*="ThemeOfficeMainItem"] > .sigaa-ux-menu-control,
+  body.sigaa-ux-discente-active #menu-dropdown td[class*="ThemeOfficeMainFolder"] > .sigaa-ux-menu-control {
+    min-height: 36px !important;
+    padding: 4px 8px 4px 6px !important;
+  }
+  body.sigaa-ux-discente-active #menu-dropdown td[class*="ThemeOfficeMenuItemText"] > .sigaa-ux-menu-control,
+  body.sigaa-ux-discente-active #menu-dropdown td[class*="ThemeOfficeMenuFolderText"] > .sigaa-ux-menu-control {
+    min-width: 230px !important;
+  }
+}
+
+/* Redução de movimento específica ao menu (complementa a regra global em base.css) */
+@media (prefers-reduced-motion: reduce) {
+  body.sigaa-ux-discente-active #menu-dropdown .sigaa-ux-menu-control,
+  body.sigaa-ux-discente-active #menu-dropdown .sigaa-ux-menu-caret {
+    transition: none !important;
+  }
+}
+
