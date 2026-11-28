@@ -1,0 +1,151 @@
+---
+name: sigaa-visual-refactor
+description: >-
+  Padroniza a refatoração visual de páginas do SIGAA (UFOPA) no projeto SIGAA MAIS.
+  Use esta skill quando o usuário pedir para refatorar, estilizar, modernizar ou
+  criar suporte visual, responsivo (mobile) e acessível para uma página ou módulo
+  do SIGAA em src/pages/ e manifest.json.
+---
+
+# Refatoração Visual Padrão — SIGAA MAIS
+
+Guia operacional para refatorar páginas legadas do SIGAA (Struts, JSF/RichFaces,
+Prototype) mantendo compatibilidade funcional, identidade visual UFOPA,
+responsividade mobile e acessibilidade.
+
+Para templates prontos de JS/CSS e checklist detalhado, consulte
+[patterns.md](./references/patterns.md).
+
+## 1. Diagnóstico antes de editar
+
+1. **Identifique a rota e o contexto**: verifique a URL (`.do` ou `.jsf`), se a
+   página roda em frame principal ou `iframe`, e se pode ser acessada a partir do
+   Portal do Discente.
+2. **Preserve o comportamento legado**: nunca remova nem altere `id`, `name`,
+   `onclick`, `onsubmit` ou campos ocultos usados por Struts/JSF/Prototype.
+   Enriqueça o DOM adicionando classes `sigaa-ux-*`, atributos ARIA e wrappers
+   não destrutivos.
+3. **Respeite o escopo**: o projeto atende o SIGAA da UFOPA (discente/público);
+   mantenha a guarda `if (document.querySelector("#portal-docente")) return;` quando
+   a página puder coexistir com o portal docente.
+
+## 2. Registro no `manifest.json` e estrutura de arquivos
+
+1. Crie os arquivos da página em `src/pages/<modulo>/<pagina>.css` e, se houver
+   enriquecimento de DOM/eventos, `src/pages/<modulo>/<pagina>.js`.
+2. Atualize [manifest.json](../../../manifest.json):
+   - Inclua a URL na lista `matches` do bloco `document_start` que injeta
+     `src/shared/viewport.js`.
+   - Adicione (ou reutilize) um bloco `document_idle` carregando na ordem:
+     1. CSS compartilhado: `src/styles/tokens.css`, `src/styles/base.css`,
+        `src/styles/accessibility.css`
+     2. CSS da página: `src/pages/<modulo>/<pagina>.css`
+     3. JS compartilhado: `src/shared/dom.js`, `src/shared/icons.js`
+     4. JS da página: `src/pages/<modulo>/<pagina>.js`
+   - Se a página também puder ser aberta dentro do fluxo do Portal do Discente ou
+     em `all_frames`, garanta que os scripts/estilos necessários estejam incluídos
+     nos blocos correspondentes.
+
+## 3. Guardas, escopo e utilitários compartilhados
+
+1. **JS em IIFE estrita** (`(() => { "use strict"; ... })();`):
+   - Valide a rota/seletores da página antes de agir.
+   - Evite dupla execução checando uma classe específica no `body` (ex.:
+     `sigaa-ux-<pagina>-active`).
+   - Aplique `sigaa-ux-document` no `<html>` e `sigaa-ux-active` +
+     `sigaa-ux-<pagina>-active` no `<body>` (necessário para ativar os tokens de
+     [tokens.css](../../../src/styles/tokens.css)).
+   - Reutilize `SigaaUX.DOM` (`safeQuery`, `safeQueryAll`, `isVisible`, `addClass`,
+     `debounce`) de [dom.js](../../../src/shared/dom.js) e `SigaaUX.Icons.makeIcon`
+     de [icons.js](../../../src/shared/icons.js).
+2. **CSS estritamente escopado**:
+   - Prefixar **todos** os seletores com `body.sigaa-ux-<pagina>-active ...` para
+     não vazar estilos para outras páginas.
+   - Use `!important` apenas onde necessário para sobrescrever estilos inline ou
+     folhas legadas do SIGAA com alta especificidade.
+
+## 4. Padrão visual e Design Tokens
+
+Use as variáveis de [tokens.css](../../../src/styles/tokens.css) em vez de cores,
+raios ou espaçamentos soltos:
+
+- **Superfícies e texto**: `--sigaa-ux-canvas`, `--sigaa-ux-surface`,
+  `--sigaa-ux-surface-soft`, `--sigaa-ux-ink`, `--sigaa-ux-muted`, `--sigaa-ux-line`.
+- **Marca institucional (UFOPA)**: `--sigaa-ux-brand-950` (`#0f6460`),
+  `--sigaa-ux-brand-900` (`#0b4c49`), `--sigaa-ux-brand-200`, `--sigaa-ux-brand-100`,
+  `--sigaa-ux-brand-50`.
+- **Estados semânticos**: `--sigaa-ux-success`, `--sigaa-ux-warning-text`,
+  `--sigaa-ux-warning-bg`, `--sigaa-ux-warning-line`, `--sigaa-ux-error`.
+- **Tipografia, raios e sombras**: `--sigaa-ux-font`, `--sigaa-ux-size-*`,
+  `--sigaa-ux-space-*`, `--sigaa-ux-radius-*`, `--sigaa-ux-shadow-*`.
+
+Siga o padrão visual das páginas já refatoradas (ex.: `src/pages/pesquisa/buscar-projetos.css`
+e `src/pages/extensao/consultar-acoes.css`): cabeçalho institucional `#info-sistema`,
+faixa de usuário `#painel-usuario`, cards limpos com borda `--sigaa-ux-line` e
+botões com contraste claro.
+
+## 5. Responsividade Mobile (Obrigatório em toda refatoração)
+
+1. **Zero overflow horizontal**: aplique `min-width: 0`, `max-width: 100%`,
+   `box-sizing: border-box` e `overflow-x: clip` nos contêineres principais
+   (`#container`, `#conteudo`, wrappers de formulário/tabela) e garanta a meta
+   `viewport` via `viewport.js` + fallback no JS.
+2. **Tabelas legadas (`table.formulario`, `table.listagem`, `table.visualizacao`)**:
+   - Em viewports estreitas (`@media (max-width: 768px)` ou `640px`), transforme
+     linhas de formulário em pilha vertical (rótulo acima do campo) e listagens
+     em cards legíveis com `data-label` (ou contêineres com rolagem horizontal
+     contida quando houver muitas colunas).
+   - Nunca deixe larguras fixas em `px` ou atributos `width="..."` (`width="600"`,
+     `width="10%"`, `style="width: 800px"`) estourarem a tela ou comprimirem cards.
+3. **Link no título e alvos de toque**:
+   - Em tabelas de listagem que possuam ação principal de visualização (`view.gif`
+     ou similar), transforme também o texto da coluna de **Título** em link
+     acessível (`.sigaa-ux-title-link`) delegando o clique ao botão/link legado
+     original (`viewLink.click()`), preservando o JSF/Struts e facilitando o
+     toque no mobile.
+   - Garanta `min-height: 38px`–`44px` para botões, links de título/ação e
+     controles no mobile.
+   - Campos `input`, `select` e `textarea` devem ocupar até `100%` da largura
+     disponível no mobile, com espaçamento confortável entre ações.
+4. **Header mobile com menu hambúrguer (`---`) obrigatório**:
+   - Em toda página que possuir o cabeçalho institucional (`#cabecalho` /
+     `#info-sistema`) e menu acadêmico (`#menu-dropdown`), **sempre** garanta a
+     exibição do `.sigaa-ux-mobile-header` com o botão de menu (`---`) e drawer
+     lateral (`mobile-nav.js` + `mobile-nav.css`).
+   - Adicione a classe `body.sigaa-ux-<pagina>-active` nos seletores `:is(...)` de
+     `src/pages/discente/mobile-nav.css`, não bloqueie a página em `isInternalSubpage`
+     de `mobile-nav.js` e não sobrescreva `#info-sistema` / `#painel-usuario` com
+     `display: flex/grid` dentro de `@media (max-width: 768px)`.
+
+## 6. Acessibilidade
+
+1. **Foco visível e teclado**: não remova `:focus-visible`. Controles novos
+   devem usar `--sigaa-ux-focus-color` / `--sigaa-ux-focus-ring` (em conjunto com
+   [accessibility.css](../../../src/styles/accessibility.css)) e ser operáveis por
+   teclado (`Tab`, `Enter`, `Space`, `Escape` em drawers/modais).
+2. **Semântica e ARIA**:
+   - Adicione `aria-label` em regiões principais (`#info-sistema`, barras de
+     ferramentas, botões apenas com ícone) e `aria-hidden="true"` em SVGs
+     decorativos.
+   - Garanta associação acessível de rótulos (`<label for>` ou `aria-label`) em
+     campos criados ou reorganizados.
+   - Em componentes expansíveis, mantenha `aria-expanded` e `aria-controls`
+     sincronizados com o estado real.
+3. **Contraste e preferências do usuário**:
+   - Mantenha contraste mínimo WCAG AA (4.5:1 para texto normal, 3:1 para texto
+     grande/componentes UI).
+   - Não anule as regras globais de `prefers-reduced-motion: reduce` e
+     `forced-colors: active` definidas em [base.css](../../../src/styles/base.css)
+     e [accessibility.css](../../../src/styles/accessibility.css).
+
+## 7. Validação obrigatória
+
+Ao finalizar as alterações:
+
+1. Execute a validação estática do projeto:
+   ```bash
+   node scripts/validate-project.mjs
+   ```
+   Confirme 0 erros no `manifest.json`, sintaxe JS e links Markdown.
+2. Se houver testes de regressão aplicáveis em `tests/` (ou novos testes
+   Playwright), execute-os e verifique tanto viewport desktop quanto mobile.
