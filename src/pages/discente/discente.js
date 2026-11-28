@@ -36,6 +36,40 @@
       Boolean(document.querySelector('form[action*="/monitoria/ResumoSid/lista_participacoes.jsf"]')) ||
       Boolean(document.querySelector('form[action*="/graduacao/agregador_bolsa/busca.jsf"]')) ||
       Boolean(document.querySelector('form[action*="/projetos/ProjetoBase/tipos_projeto/view_acoes_associadas.jsf"]')) ||
+      Boolean(document.querySelector('form[action*="/projetos/PlanoTrabalho/planos_discente.jsf"]')) ||
+      window.location.pathname.includes("/projetos/PlanoTrabalho/planos_discente.jsf") ||
+      Boolean(document.querySelector('form[action*="/projetos/DeclaracaoCertificado/certificados_declaracoes_discente.jsf"]')) ||
+      window.location.pathname.includes("/projetos/DeclaracaoCertificado/certificados_declaracoes_discente.jsf") ||
+      Boolean(document.querySelector('form[action*="/biblioteca/circulacao/criarSenhaUsuarioBiblioteca.jsf"]')) ||
+      window.location.pathname.includes("/biblioteca/circulacao/criarSenhaUsuarioBiblioteca.jsf") ||
+      Boolean(document.querySelector('form[action*="/biblioteca/circulacao/visualizaMeusEmprestimos.jsf"]')) ||
+      window.location.pathname.includes("/biblioteca/circulacao/visualizaMeusEmprestimos.jsf") ||
+      Boolean(document.querySelector('#formularioRenovamaMeusEmprestimos, form[action*="/biblioteca/circulacao/renovaMeusEmprestimos.jsf"]')) ||
+      window.location.pathname.includes("/biblioteca/circulacao/renovaMeusEmprestimos.jsf") ||
+      Boolean(document.querySelector('form[action*="/biblioteca/circulacao/emiteHistoricoEmprestimos.jsf"]')) ||
+      window.location.pathname.includes("/biblioteca/circulacao/emiteHistoricoEmprestimos.jsf") ||
+      Boolean(document.querySelector('form[action*="/biblioteca/processos_tecnicos/pesquisas_acervo/pesquisa_interna/buscaInternaAcervo.jsf"]')) ||
+      window.location.pathname.includes("/biblioteca/processos_tecnicos/pesquisas_acervo/pesquisa_interna/buscaInternaAcervo.jsf") ||
+      Boolean(document.querySelector('#formBuscaInternaArtigos, form[action*="/biblioteca/processos_tecnicos/pesquisas_acervo/pesquisa_interna/buscaInternaAcervoArtigos.jsf"]')) ||
+      window.location.pathname.includes("/biblioteca/processos_tecnicos/pesquisas_acervo/pesquisa_interna/buscaInternaAcervoArtigos.jsf") ||
+      Boolean(document.querySelector('#formDetalhesMateriaisInterno, form[action*="/biblioteca/processos_tecnicos/pesquisas_acervo/pesquisa_interna/paginaDetalhesMateriaisInterna.jsf"]')) ||
+      window.location.pathname.includes("/biblioteca/processos_tecnicos/pesquisas_acervo/pesquisa_interna/paginaDetalhesMateriaisInterna.jsf") ||
+      Boolean(document.querySelector('form[action*="/biblioteca/informacao_referencia/solicitacao_emprestimo/minhasSolicitacoes.jsf"]')) ||
+      window.location.pathname.includes("/biblioteca/informacao_referencia/solicitacao_emprestimo/minhasSolicitacoes.jsf") ||
+      Boolean(document.querySelector('#formMeuPerfilDeInteresse, form[action*="/biblioteca/disseminacao_seletiva_informacao/listaMeuPerfilDeInteresse.jsf"]')) ||
+      window.location.pathname.includes("/biblioteca/disseminacao_seletiva_informacao/listaMeuPerfilDeInteresse.jsf") ||
+      Boolean(document.querySelector('#formVerificaSituacaoUsario, form[action*="/biblioteca/circulacao/verificaSituacaoUsuarioBiblioteca.jsf"]')) ||
+      window.location.pathname.includes("/biblioteca/circulacao/verificaSituacaoUsuarioBiblioteca.jsf") ||
+      Boolean(document.querySelector('form[action*="/biblioteca/circulacao/paginaMostraInforamacoesVinculosUsuario.jsf"]')) ||
+      window.location.pathname.includes("/biblioteca/circulacao/paginaMostraInforamacoesVinculosUsuario.jsf") ||
+      Boolean(document.querySelector('#formVisualizarPoliticaPolitica, form[action*="/biblioteca/circulacao/paginaMostraInformacoesPoliticasEmprestimos.jsf"]')) ||
+      window.location.pathname.includes("/biblioteca/circulacao/paginaMostraInformacoesPoliticasEmprestimos.jsf") ||
+      Boolean(document.querySelector('form[action*="/biblioteca/informacao_referencia/normalizacao_catalogacao/minhasSolicitacoes.jsf"]')) ||
+      window.location.pathname.includes("/biblioteca/informacao_referencia/normalizacao_catalogacao/minhasSolicitacoes.jsf") ||
+      Boolean(document.querySelector('#formPesquisaMaterialMovimentacao, form[action*="/biblioteca/informacao_referencia/outras_operacoes/paginaListaMinhasSolicitacoesEmprestimosEntreBibliotecas.jsf"]')) ||
+      window.location.pathname.includes("/biblioteca/informacao_referencia/outras_operacoes/paginaListaMinhasSolicitacoesEmprestimosEntreBibliotecas.jsf") ||
+      Boolean(document.querySelector('form[action*="/biblioteca/informacao_referencia/normalizacao_catalogacao/minhasSolicitacoesOrientacao.jsf"]')) ||
+      window.location.pathname.includes("/biblioteca/informacao_referencia/normalizacao_catalogacao/minhasSolicitacoesOrientacao.jsf") ||
       window.location.pathname.includes("/extensao/PlanoTrabalho/planos_discente.jsf") ||
       window.location.pathname.includes("/extensao/DiscenteExtensao/atividades_discente.jsf") ||
       window.location.pathname.includes("/extensao/RelatorioBolsistaExtensao/lista.jsf") ||
