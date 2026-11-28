@@ -1,0 +1,713 @@
+/* â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€
+   Redesign 0.0.3 â€” navegaÃ§Ã£o desktop e gavetas mobile.
+   Esta camada prevalece sobre os estilos gerados pelo jQuery UI Layout.
+   â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€ */
+
+body.sigaa-ux-ava-active {
+  --sigaa-ux-ava-drawer-width: min(88vw, 360px);
+  --sigaa-ux-ava-aside-width: min(90vw, 390px);
+  overflow-x: hidden !important;
+  background: #f3f7f6 !important;
+}
+
+body.sigaa-ux-ava-active #baseLayout {
+  min-width: 0 !important;
+  max-width: 100% !important;
+}
+
+/* O hambÃºrguer fica no cabeÃ§alho e permite recolher a coluna esquerda no desktop. */
+body.sigaa-ux-ava-active #info-sistema {
+  display: flex !important;
+  min-width: 0 !important;
+  align-items: center !important;
+}
+
+body.sigaa-ux-ava-active #info-sistema > .sigaa-ux-ava-toolbar {
+  position: relative !important;
+  z-index: 25 !important;
+  display: inline-flex !important;
+  flex: 0 0 auto !important;
+  align-items: center !important;
+  gap: 5px !important;
+  margin: 0 8px 0 0 !important;
+}
+
+body.sigaa-ux-ava-active .sigaa-ux-ava-toolbar-button {
+  display: inline-flex !important;
+  width: 34px !important;
+  height: 34px !important;
+  min-width: 34px !important;
+  min-height: 34px !important;
+  align-items: center !important;
+  justify-content: center !important;
+  padding: 0 !important;
+  color: #fff !important;
+  border: 1px solid rgba(255,255,255,.22) !important;
+  border-radius: 9px !important;
+  background: rgba(255,255,255,.09) !important;
+  box-shadow: none !important;
+  cursor: pointer !important;
+  transition: background .16s ease, border-color .16s ease, transform .16s ease !important;
+}
+
+body.sigaa-ux-ava-active .sigaa-ux-ava-toolbar-button:hover,
+body.sigaa-ux-ava-active .sigaa-ux-ava-toolbar-button:focus-visible {
+  color: #fff !important;
+  border-color: rgba(255,255,255,.52) !important;
+  background: rgba(255,255,255,.19) !important;
+}
+
+body.sigaa-ux-ava-active .sigaa-ux-ava-toolbar-button:active {
+  transform: scale(.96) !important;
+}
+
+body.sigaa-ux-ava-active .sigaa-ux-ava-toolbar-button > span:not(.sigaa-ux-ava-toolbar-icon) {
+  position: absolute !important;
+  width: 1px !important;
+  height: 1px !important;
+  padding: 0 !important;
+  margin: -1px !important;
+  overflow: hidden !important;
+  clip: rect(0,0,0,0) !important;
+  white-space: nowrap !important;
+}
+
+body.sigaa-ux-ava-active .sigaa-ux-ava-toolbar-icon,
+body.sigaa-ux-ava-active .sigaa-ux-ava-close-icon {
+  display: inline-flex !important;
+  width: 19px !important;
+  height: 19px !important;
+  align-items: center !important;
+  justify-content: center !important;
+}
+
+body.sigaa-ux-ava-active .sigaa-ux-ava-toolbar-icon svg,
+body.sigaa-ux-ava-active .sigaa-ux-ava-close-icon svg,
+body.sigaa-ux-ava-active .sigaa-ux-ava-svg-icon {
+  display: block !important;
+  width: 18px !important;
+  height: 18px !important;
+  fill: none !important;
+  stroke: currentColor !important;
+  stroke-width: 1.8 !important;
+  stroke-linecap: round !important;
+  stroke-linejoin: round !important;
+}
+
+body.sigaa-ux-ava-active .sigaa-ux-ava-file-icon {
+  display: inline-block !important;
+  width: 22px !important;
+  height: 22px !important;
+  vertical-align: middle !important;
+  fill: none !important;
+  stroke: var(--sigaa-ux-brand-700) !important;
+  stroke-width: 1.65 !important;
+  stroke-linecap: round !important;
+  stroke-linejoin: round !important;
+}
+
+body.sigaa-ux-ava-active .sigaa-ux-ava-brand-mark {
+  flex: 0 0 30px !important;
+  width: 30px !important;
+  height: 30px !important;
+}
+
+body.sigaa-ux-ava-active .sigaa-ux-ava-side-panel {
+  box-shadow: 0 1px 3px rgba(17, 48, 42, .04) !important;
+}
+
+body.sigaa-ux-ava-active .sigaa-ux-ava-topic {
+  box-shadow: 0 2px 7px rgba(17, 48, 42, .055) !important;
+}
+
+body.sigaa-ux-ava-active .sigaa-ux-ava-topic-title {
+  letter-spacing: .01em !important;
+}
+
+body.sigaa-ux-ava-active .sigaa-ux-ava-drawer-head {
+  display: flex !important;
+  min-height: 48px !important;
+  align-items: center !important;
+  justify-content: space-between !important;
+  gap: 12px !important;
+  padding: 8px 10px !important;
+  margin: 0 0 9px !important;
+  color: var(--sigaa-ux-brand-900) !important;
+  border-bottom: 1px solid var(--sigaa-ux-line) !important;
+  background: var(--sigaa-ux-surface) !important;
+  font-size: 13px !important;
+  font-weight: 750 !important;
+}
+
+body.sigaa-ux-ava-active .sigaa-ux-ava-drawer-close {
+  display: inline-flex !important;
+  min-width: 38px !important;
+  min-height: 38px !important;
+  align-items: center !important;
+  justify-content: center !important;
+  gap: 7px !important;
+  padding: 6px 9px !important;
+  color: var(--sigaa-ux-brand-900) !important;
+  border: 1px solid var(--sigaa-ux-line) !important;
+  border-radius: 9px !important;
+  background: var(--sigaa-ux-surface-soft) !important;
+  cursor: pointer !important;
+}
+
+body.sigaa-ux-ava-active .sigaa-ux-ava-drawer-close > span:not(.sigaa-ux-ava-close-icon) {
+  font: 650 11px/1.2 var(--sigaa-ux-font) !important;
+}
+
+body.sigaa-ux-ava-active .sigaa-ux-ava-backdrop {
+  display: none !important;
+}
+
+/* Desktop: o jQuery UI continua gerindo as trÃªs regiÃµes; o botÃ£o controla west/east. */
+@media (min-width: 981px) {
+  body.sigaa-ux-ava-active .sigaa-ux-ava-drawer-head,
+  body.sigaa-ux-ava-active .sigaa-ux-ava-drawer-close {
+    display: none !important;
+  }
+
+  body.sigaa-ux-ava-active.sigaa-ux-ava-menu-collapsed #barraEsquerda {
+    display: none !important;
+  }
+
+  body.sigaa-ux-ava-active #baseLayout > #conteudo {
+    border-left: 1px solid rgba(205, 219, 215, .65) !important;
+    border-right: 1px solid rgba(205, 219, 215, .65) !important;
+  }
+}
+
+@media (max-width: 980px) {
+  html.sigaa-ux-document,
+  body.sigaa-ux-ava-active {
+    width: 100% !important;
+    min-width: 0 !important;
+    max-width: 100% !important;
+    overflow-x: clip !important;
+  }
+
+  body.sigaa-ux-ava-active.sigaa-ux-ava-drawer-open {
+    overflow: hidden !important;
+    touch-action: none !important;
+  }
+
+  body.sigaa-ux-ava-active #baseLayout {
+    display: grid !important;
+    grid-template-columns: minmax(0, 1fr) !important;
+    grid-template-areas: "header" "main" "footer" !important;
+    grid-auto-rows: auto !important;
+    align-content: start !important;
+    gap: 8px !important;
+    width: 100% !important;
+    min-width: 0 !important;
+    max-width: 100% !important;
+    min-height: 100vh !important;
+    min-height: 100dvh !important;
+    height: auto !important;
+    padding: 0 0 8px !important;
+    margin: 0 !important;
+    overflow: visible !important;
+  }
+
+  /* O jQuery UI cria separadores/togglers absolutos que nÃ£o fazem sentido no touch. */
+  body.sigaa-ux-ava-active .ui-layout-resizer,
+  body.sigaa-ux-ava-active .ui-layout-toggler,
+  body.sigaa-ux-ava-active .ui-layout-resizer-north,
+  body.sigaa-ux-ava-active .ui-layout-resizer-south,
+  body.sigaa-ux-ava-active .ui-layout-resizer-west,
+  body.sigaa-ux-ava-active .ui-layout-resizer-east,
+  body.sigaa-ux-ava-active .ui-layout-toggler-west,
+  body.sigaa-ux-ava-active .ui-layout-toggler-east {
+    display: none !important;
+    visibility: hidden !important;
+    width: 0 !important;
+    height: 0 !important;
+    min-width: 0 !important;
+    min-height: 0 !important;
+    pointer-events: none !important;
+  }
+
+  body.sigaa-ux-ava-active #baseLayout > #cabecalho,
+  body.sigaa-ux-ava-active #baseLayout > #conteudo,
+  body.sigaa-ux-ava-active #baseLayout > #rodape {
+    position: relative !important;
+    inset: auto !important;
+    float: none !important;
+    grid-area: auto !important;
+    width: 100% !important;
+    min-width: 0 !important;
+    max-width: 100% !important;
+    height: auto !important;
+    min-height: 0 !important;
+    margin: 0 !important;
+    overflow: visible !important;
+    box-sizing: border-box !important;
+  }
+
+  body.sigaa-ux-ava-active #baseLayout > #cabecalho { grid-area: header !important; }
+  body.sigaa-ux-ava-active #baseLayout > #conteudo { grid-area: main !important; }
+  body.sigaa-ux-ava-active #baseLayout > #rodape { grid-area: footer !important; }
+
+  body.sigaa-ux-ava-active #cabecalho {
+    display: flex !important;
+    flex-direction: column !important;
+    gap: 0 !important;
+    z-index: 20 !important;
+    width: 100% !important;
+    max-width: 100% !important;
+    overflow: visible !important;
+    border-radius: 0 !important;
+  }
+
+  body.sigaa-ux-ava-active #info-sistema {
+    display: flex !important;
+    min-height: 64px !important;
+    flex-wrap: wrap !important;
+    align-content: center !important;
+    gap: 7px 9px !important;
+    padding: 9px 11px 8px !important;
+  }
+
+  body.sigaa-ux-ava-active #info-sistema h1 {
+    margin: 0 !important;
+    font-size: 13px !important;
+  }
+
+  body.sigaa-ux-ava-active #info-sistema h3 {
+    display: block !important;
+    color: rgba(255,255,255,.68) !important;
+    font-size: 9px !important;
+  }
+
+  body.sigaa-ux-ava-active .sigaa-ux-ava-brand-mark {
+    flex: 0 0 28px !important;
+    width: 28px !important;
+    height: 28px !important;
+  }
+
+  body.sigaa-ux-ava-active .sigaa-ux-ava-brand-copy {
+    flex: 1 1 100px !important;
+    min-width: 0 !important;
+  }
+
+  body.sigaa-ux-ava-active .sigaa-ux-ava-header-tools {
+    display: flex !important;
+    width: auto !important;
+    flex: 0 0 auto !important;
+    gap: 5px !important;
+    margin-left: auto !important;
+    font-size: 10px !important;
+  }
+
+  body.sigaa-ux-ava-active #info-sistema .ajuda-link {
+    display: none !important;
+  }
+
+  body.sigaa-ux-ava-active #info-sistema .sair-sistema a {
+    min-height: 27px !important;
+    padding: 0 8px !important;
+  }
+
+  body.sigaa-ux-ava-active #info-sistema > .sigaa-ux-ava-toolbar {
+    order: 4 !important;
+    flex: 1 0 100% !important;
+    justify-content: flex-start !important;
+    gap: 7px !important;
+    margin: 2px 0 0 !important;
+  }
+
+  body.sigaa-ux-ava-active .sigaa-ux-ava-toolbar-button {
+    width: auto !important;
+    min-width: 0 !important;
+    min-height: 37px !important;
+    height: 37px !important;
+    flex: 0 1 auto !important;
+    justify-content: flex-start !important;
+    gap: 8px !important;
+    padding: 0 11px !important;
+    border-color: rgba(255,255,255,.22) !important;
+    border-radius: 9px !important;
+    background: rgba(255,255,255,.1) !important;
+  }
+
+  body.sigaa-ux-ava-active .sigaa-ux-ava-toolbar-button > span:not(.sigaa-ux-ava-toolbar-icon) {
+    position: static !important;
+    width: auto !important;
+    height: auto !important;
+    padding: 0 !important;
+    margin: 0 !important;
+    overflow: visible !important;
+    clip: auto !important;
+    color: inherit !important;
+    font: 650 11px/1.2 var(--sigaa-ux-font) !important;
+    white-space: nowrap !important;
+  }
+
+  body.sigaa-ux-ava-active #cabecalho > div:not(#info-sistema) {
+    display: flex !important;
+    flex-wrap: wrap !important;
+    align-items: flex-start !important;
+    gap: 7px !important;
+    padding: 9px 12px 11px !important;
+    background: var(--sigaa-ux-surface) !important;
+  }
+
+  body.sigaa-ux-ava-active .sigaa-ux-ava-user-meta {
+    flex: 1 1 100% !important;
+    min-width: 0 !important;
+    padding: 0 0 7px !important;
+    margin: 0 !important;
+    border: 0 !important;
+    border-bottom: 1px solid var(--sigaa-ux-line) !important;
+  }
+
+  body.sigaa-ux-ava-active .sigaa-ux-ava-user-name {
+    font-size: 10px !important;
+  }
+
+  body.sigaa-ux-ava-active .sigaa-ux-ava-user-meta p,
+  body.sigaa-ux-ava-active .sigaa-ux-ava-user-meta div {
+    font-size: 9px !important;
+    line-height: 1.35 !important;
+  }
+
+  body.sigaa-ux-ava-active .sigaa-ux-ava-course {
+    flex: 1 1 100% !important;
+    width: 100% !important;
+    min-width: 0 !important;
+    gap: 2px 5px !important;
+    font-size: 12px !important;
+    overflow-wrap: anywhere !important;
+  }
+
+  body.sigaa-ux-ava-active .sigaa-ux-ava-course-title {
+    font-size: 13px !important;
+  }
+
+  body.sigaa-ux-ava-active .sigaa-ux-ava-course-actions {
+    display: flex !important;
+    position: static !important;
+    flex: 1 1 100% !important;
+    flex-wrap: wrap !important;
+    gap: 5px !important;
+    margin: 2px 0 0 !important;
+  }
+
+  body.sigaa-ux-ava-active #menuTurmaVirtual button {
+    min-height: 32px !important;
+  }
+
+  /* Gaveta esquerda: o form JSF permanece intacto e apenas muda de apresentaÃ§Ã£o. */
+  body.sigaa-ux-ava-active #baseLayout > #formMenu {
+    display: block !important;
+    position: fixed !important;
+    z-index: 10002 !important;
+    top: 0 !important;
+    right: 0 !important;
+    bottom: 0 !important;
+    left: auto !important;
+    width: var(--sigaa-ux-ava-drawer-width) !important;
+    max-width: calc(100vw - 38px) !important;
+    height: 100vh !important;
+    height: 100dvh !important;
+    max-height: 100vh !important;
+    max-height: 100dvh !important;
+    padding: 0 !important;
+    margin: 0 !important;
+    overflow: visible !important;
+    background: transparent !important;
+    box-shadow: none !important;
+    transform: translateX(110%) !important;
+    visibility: hidden !important;
+    pointer-events: none !important;
+    transition: transform .22s ease !important;
+    box-sizing: border-box !important;
+  }
+
+  body.sigaa-ux-ava-active #barraEsquerda {
+    position: relative !important;
+    inset: auto !important;
+    display: block !important;
+    width: 100% !important;
+    min-width: 0 !important;
+    max-width: 100% !important;
+    height: 100% !important;
+    max-height: 100% !important;
+    padding: 12px !important;
+    margin: 0 !important;
+    overflow: auto !important;
+    border: 0 !important;
+    border-radius: 16px 0 0 16px !important;
+    background: var(--sigaa-ux-surface) !important;
+    box-shadow: -10px 0 35px rgba(9, 28, 24, .2) !important;
+    box-sizing: border-box !important;
+  }
+
+  body.sigaa-ux-ava-active.sigaa-ux-ava-menu-open #baseLayout > #formMenu {
+    transform: translateX(0) !important;
+    visibility: visible !important;
+    pointer-events: auto !important;
+  }
+
+  /* Gaveta direita para notÃ­cias, andamento, enquetes e avaliaÃ§Ãµes. */
+  body.sigaa-ux-ava-active #baseLayout > #barraDireita {
+    display: block !important;
+    position: fixed !important;
+    z-index: 10002 !important;
+    top: 0 !important;
+    right: 0 !important;
+    bottom: 0 !important;
+    left: auto !important;
+    width: var(--sigaa-ux-ava-aside-width) !important;
+    max-width: calc(100vw - 38px) !important;
+    height: 100vh !important;
+    height: 100dvh !important;
+    max-height: 100vh !important;
+    max-height: 100dvh !important;
+    padding: 12px !important;
+    margin: 0 !important;
+    overflow: auto !important;
+    border: 0 !important;
+    border-radius: 16px 0 0 16px !important;
+    background: var(--sigaa-ux-surface) !important;
+    box-shadow: -10px 0 35px rgba(9, 28, 24, .2) !important;
+    transform: translateX(110%) !important;
+    visibility: hidden !important;
+    pointer-events: none !important;
+    transition: transform .22s ease !important;
+    box-sizing: border-box !important;
+  }
+
+  body.sigaa-ux-ava-active.sigaa-ux-ava-aside-open #baseLayout > #barraDireita {
+    transform: translateX(0) !important;
+    visibility: visible !important;
+    pointer-events: auto !important;
+  }
+
+  body.sigaa-ux-ava-active .sigaa-ux-ava-backdrop {
+    display: block !important;
+    position: fixed !important;
+    z-index: 10001 !important;
+    inset: 0 !important;
+    width: 100vw !important;
+    height: 100vh !important;
+    height: 100dvh !important;
+    padding: 0 !important;
+    margin: 0 !important;
+    border: 0 !important;
+    border-radius: 0 !important;
+    background: rgba(8, 23, 20, .52) !important;
+    opacity: 0 !important;
+    visibility: hidden !important;
+    pointer-events: none !important;
+    transition: opacity .22s ease !important;
+    cursor: default !important;
+  }
+
+  body.sigaa-ux-ava-active.sigaa-ux-ava-menu-open .sigaa-ux-ava-backdrop,
+  body.sigaa-ux-ava-active.sigaa-ux-ava-aside-open .sigaa-ux-ava-backdrop {
+    opacity: 1 !important;
+    visibility: visible !important;
+    pointer-events: auto !important;
+  }
+
+  body.sigaa-ux-ava-active .sigaa-ux-ava-drawer-head {
+    margin: 0 0 10px !important;
+    padding: 4px 0 10px !important;
+  }
+
+  body.sigaa-ux-ava-active .sigaa-ux-ava-drawer-close {
+    min-height: 38px !important;
+    color: var(--sigaa-ux-brand-900) !important;
+    background: var(--sigaa-ux-brand-50) !important;
+  }
+
+  body.sigaa-ux-ava-active #barraDireita > table:first-of-type {
+    display: none !important;
+  }
+
+  body.sigaa-ux-ava-active #barraDireita .sigaa-ux-ava-side-panel {
+    margin: 8px 0 !important;
+  }
+
+  body.sigaa-ux-ava-active #conteudo {
+    position: relative !important;
+    inset: auto !important;
+    width: 100% !important;
+    min-width: 0 !important;
+    max-width: 100% !important;
+    height: auto !important;
+    min-height: 50vh !important;
+    padding: 8px 10px !important;
+    margin: 0 !important;
+    overflow: visible !important;
+    border: 0 !important;
+    background: transparent !important;
+    box-sizing: border-box !important;
+  }
+
+  body.sigaa-ux-ava-active #scroll-wrapper,
+  body.sigaa-ux-ava-active #formAva {
+    position: relative !important;
+    width: 100% !important;
+    min-width: 0 !important;
+    max-width: 100% !important;
+    height: auto !important;
+    max-height: none !important;
+    overflow: visible !important;
+    box-sizing: border-box !important;
+  }
+
+  body.sigaa-ux-ava-active #ultimaNoticia {
+    width: 100% !important;
+    max-width: 100% !important;
+    margin: 0 0 12px !important;
+    padding: 14px !important;
+    box-sizing: border-box !important;
+    overflow-wrap: anywhere !important;
+  }
+
+  body.sigaa-ux-ava-active .sigaa-ux-ava-topic {
+    width: 100% !important;
+    max-width: 100% !important;
+    margin: 10px 0 !important;
+    box-sizing: border-box !important;
+  }
+
+  body.sigaa-ux-ava-active .sigaa-ux-ava-topic-title {
+    padding: 12px 13px !important;
+    font-size: 13px !important;
+    overflow-wrap: anywhere !important;
+  }
+
+  body.sigaa-ux-ava-active .sigaa-ux-ava-topic-content {
+    padding: 12px 13px 14px !important;
+    font-size: 13px !important;
+    overflow-wrap: anywhere !important;
+  }
+
+  body.sigaa-ux-ava-active #formAva table {
+    max-width: 100% !important;
+  }
+
+  body.sigaa-ux-ava-active #formAva img,
+  body.sigaa-ux-ava-active #barraDireita img {
+    max-width: 100% !important;
+  }
+
+  body.sigaa-ux-ava-active #baseLayout > #rodape {
+    position: relative !important;
+    inset: auto !important;
+    width: calc(100% - 16px) !important;
+    min-width: 0 !important;
+    max-width: none !important;
+    min-height: 34px !important;
+    height: auto !important;
+    margin: 0 8px !important;
+    padding: 8px 10px !important;
+    border-radius: 8px !important;
+    box-sizing: border-box !important;
+  }
+
+  body.sigaa-ux-ava-active #baseLayout > #dialog,
+  body.sigaa-ux-ava-active #baseLayout > #mascara,
+  body.sigaa-ux-ava-active #baseLayout > .ui-dialog,
+  body.sigaa-ux-ava-active #baseLayout > .rich-mpnl-mask-div,
+  body.sigaa-ux-ava-active #baseLayout > .rich-mpnl-panel {
+    position: absolute !important;
+  }
+}
+
+@media (max-width: 560px) {
+  body.sigaa-ux-ava-active #info-sistema {
+    gap: 6px !important;
+    padding: 8px 9px !important;
+  }
+
+  body.sigaa-ux-ava-active .sigaa-ux-ava-header-tools {
+    gap: 4px !important;
+    font-size: 9px !important;
+  }
+
+  body.sigaa-ux-ava-active .sigaa-ux-ava-toolbar-button {
+    min-height: 36px !important;
+    height: 36px !important;
+    padding: 0 9px !important;
+  }
+
+  body.sigaa-ux-ava-active #cabecalho > div:not(#info-sistema) {
+    padding: 8px 10px 10px !important;
+  }
+
+  body.sigaa-ux-ava-active .sigaa-ux-ava-course {
+    font-size: 11px !important;
+  }
+
+  body.sigaa-ux-ava-active .sigaa-ux-ava-course-title {
+    font-size: 12px !important;
+  }
+
+  body.sigaa-ux-ava-active #conteudo {
+    padding: 5px 8px !important;
+  }
+
+  body.sigaa-ux-ava-active #formAva input:not([type="hidden"]),
+  body.sigaa-ux-ava-active #formAva select,
+  body.sigaa-ux-ava-active #formAva textarea {
+    width: 100% !important;
+    max-width: 100% !important;
+    box-sizing: border-box !important;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  body.sigaa-ux-ava-active #formMenu,
+  body.sigaa-ux-ava-active #barraDireita,
+  body.sigaa-ux-ava-active .sigaa-ux-ava-backdrop {
+    transition: none !important;
+  }
+}
+
+body.sigaa-ux-ava-active .sigaa-ux-ava-close-svg-wrap {
+  position: relative !important;
+  display: inline-block !important;
+  width: 17px !important;
+  height: 17px !important;
+  vertical-align: middle !important;
+  cursor: pointer !important;
+}
+
+body.sigaa-ux-ava-active .sigaa-ux-ava-close-svg-wrap > svg {
+  position: absolute !important;
+  z-index: 0 !important;
+  inset: 0 !important;
+  width: 17px !important;
+  height: 17px !important;
+  pointer-events: none !important;
+  color: var(--sigaa-ux-brand-800) !important;
+}
+
+/* Remove a caixa clara legada que antes envolvia a navegaÃ§Ã£o mobile. */
+body.sigaa-ux-ava-active #info-sistema > .sigaa-ux-ava-toolbar {
+  order: 0 !important;
+  padding: 0 !important;
+  border: 0 !important;
+  border-radius: 0 !important;
+  background: transparent !important;
+  box-shadow: none !important;
+}
+
+body.sigaa-ux-ava-active #info-sistema > .sigaa-ux-ava-brand-mark { order: 1 !important; }
+body.sigaa-ux-ava-active #info-sistema > .sigaa-ux-ava-brand-copy { order: 2 !important; }
+body.sigaa-ux-ava-active #info-sistema > .sigaa-ux-ava-header-tools { order: 3 !important; }
+
+@media (max-width: 980px) {
+  body.sigaa-ux-ava-active #info-sistema > .sigaa-ux-ava-toolbar {
+    order: 4 !important;
+    background: transparent !important;
+    box-shadow: none !important;
+  }
+}
+
