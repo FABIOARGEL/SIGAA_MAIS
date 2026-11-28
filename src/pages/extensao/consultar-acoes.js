@@ -17,6 +17,12 @@
 
   if (!isExtensaoBusca) return;
   if (document.querySelector("#portal-docente")) return;
+  if (
+    window.location.pathname.includes("/biblioteca/") ||
+    document.querySelector("#formBuscaInternaArtigos, #formBuscaInternaAcervoBiblioteca")
+  ) {
+    return;
+  }
   if (!document.body || document.body.classList.contains("sigaa-ux-extensao-active")) return;
 
   document.body.classList.add("sigaa-ux-active", "sigaa-ux-extensao-active");
