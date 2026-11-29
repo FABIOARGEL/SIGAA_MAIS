@@ -10,6 +10,7 @@
         "https://sigaa.ufopa.edu.br/sigaa/verMenuPrincipal.do*",
         "https://sigaa.ufopa.edu.br/sigaa/portais/discente/discente.jsf*",
         "https://sigaa.ufopa.edu.br/sigaa/portais/discente/perfil.jsf*",
+        "https://sigaa.ufopa.edu.br/sigaa/portais/discente/turmas.jsf*",
         "https://sigaa.ufopa.edu.br/sigaa/verPortalDiscente.do*",
         "https://sigaa.ufopa.edu.br/sigaa/ava/index.jsf*",
         "https://sigaa.ufopa.edu.br/sigaa/ava/PerfilUsuarioAva/form.jsf*",
@@ -32,6 +33,12 @@
         "https://sigaa.ufopa.edu.br/sigaa/monitoria/DocumentosAutenticados/lista_discentes.jsf*",
         "https://sigaa.ufopa.edu.br/sigaa/monitoria/ResumoSid/lista_participacoes.jsf*",
         "https://sigaa.ufopa.edu.br/sigaa/graduacao/agregador_bolsa/busca.jsf*",
+        "https://sigaa.ufopa.edu.br/sigaa/graduacao/solicitacao_reposicao_prova/lista_turmas.jsf*",
+        "https://sigaa.ufopa.edu.br/sigaa/graduacao/solicitacao_reposicao_prova/lista.jsf*",
+        "https://sigaa.ufopa.edu.br/sigaa/graduacao/registro_atividade_autonoma/lista.jsf*",
+        "https://sigaa.ufopa.edu.br/sigaa/graduacao/matricula/plano_matricula/plano.jsf*",
+        "https://sigaa.ufopa.edu.br/sigaa/graduacao/matricula/turmas_analisadas.jsf*",
+        "https://sigaa.ufopa.edu.br/sigaa/graduacao/discente/dados_discente.jsf*",
         "https://sigaa.ufopa.edu.br/sigaa/projetos/ProjetoBase/tipos_projeto/view_acoes_associadas.jsf*",
         "https://sigaa.ufopa.edu.br/sigaa/projetos/PlanoTrabalho/planos_discente.jsf*",
         "https://sigaa.ufopa.edu.br/sigaa/projetos/DeclaracaoCertificado/certificados_declaracoes_discente.jsf*",
@@ -50,6 +57,7 @@
         "https://sigaa.ufopa.edu.br/sigaa/biblioteca/informacao_referencia/normalizacao_catalogacao/minhasSolicitacoes.jsf*",
         "https://sigaa.ufopa.edu.br/sigaa/biblioteca/informacao_referencia/outras_operacoes/paginaListaMinhasSolicitacoesEmprestimosEntreBibliotecas.jsf*",
         "https://sigaa.ufopa.edu.br/sigaa/biblioteca/informacao_referencia/normalizacao_catalogacao/minhasSolicitacoesOrientacao.jsf*",
+        "https://sigaa.ufopa.edu.br/sigaa/biblioteca/publicacoes_academicas/listaPublicacoesAcademicasDiscente.jsf*",
         "https://sigaa.ufopa.edu.br/sigaa/estagio/oferta_estagio/lista.jsf*",
         "https://sigaa.ufopa.edu.br/sigaa/estagio/convenio_estagio/lista.jsf*",
         "https://sigaa.ufopa.edu.br/sigaa/relacoes_internacionais/edital_mobilidade/lista.jsf*",
@@ -148,6 +156,8 @@
         "src/pages/discente/discente-base.css",
         "src/pages/discente/discente-menu.css",
         "src/pages/discente/discente-content.css",
+        "src/pages/discente/discente-updates.css",
+        "src/pages/discente/discente-activities.css",
         "src/pages/discente/discente-profile.css",
         "src/pages/discente/discente-responsive.css",
         "src/pages/discente/tablet.css",
@@ -200,6 +210,8 @@
         "src/pages/biblioteca/entre-bibliotecas-mobile.css",
         "src/pages/biblioteca/agendamentos-orientacao.css",
         "src/pages/biblioteca/agendamentos-orientacao-mobile.css",
+        "src/pages/biblioteca/termos-autorizacao.css",
+        "src/pages/biblioteca/termos-autorizacao-mobile.css",
         "src/pages/estagio/mural-vagas.css",
         "src/pages/estagio/mural-vagas-mobile.css",
         "src/pages/estagio/convenios.css",
@@ -260,8 +272,22 @@
         "src/pages/graduacao/buscar-componentes-mobile.css",
         "src/pages/graduacao/resumo-componente.css",
         "src/pages/graduacao/resumo-componente-mobile.css",
+        "src/pages/graduacao/reposicao-avaliacao.css",
+        "src/pages/graduacao/reposicao-avaliacao-mobile.css",
+        "src/pages/graduacao/reposicao-lista.css",
+        "src/pages/graduacao/reposicao-lista-mobile.css",
+        "src/pages/graduacao/atividade-autonoma.css",
+        "src/pages/graduacao/atividade-autonoma-mobile.css",
+        "src/pages/graduacao/plano-matricula.css",
+        "src/pages/graduacao/plano-matricula-mobile.css",
+        "src/pages/graduacao/turmas-analisadas.css",
+        "src/pages/graduacao/turmas-analisadas-mobile.css",
+        "src/pages/graduacao/dados-discente.css",
+        "src/pages/graduacao/dados-discente-mobile.css",
         "src/pages/discente/perfil.css",
-        "src/pages/discente/perfil-mobile.css"
+        "src/pages/discente/perfil-mobile.css",
+        "src/pages/discente/todas-turmas.css",
+        "src/pages/discente/todas-turmas-mobile.css"
       ],
       "js": [
         "src/shared/dom.js",
@@ -271,6 +297,7 @@
         "src/pages/discente/menu/menu-hover.js",
         "src/pages/discente/menu/menu-keyboard.js",
         "src/pages/discente/menu/menu-observer.js",
+        "src/pages/discente/menu/menu-search.js",
         "src/pages/discente/mobile-width.js",
         "src/pages/discente/mobile-nav.js",
         "src/pages/discente/discente-sections.js",
@@ -315,6 +342,7 @@
         "src/pages/biblioteca/normalizacao-catalogacao.js",
         "src/pages/biblioteca/entre-bibliotecas.js",
         "src/pages/biblioteca/agendamentos-orientacao.js",
+        "src/pages/biblioteca/termos-autorizacao.js",
         "src/pages/estagio/mural-vagas.js",
         "src/pages/estagio/convenios.js",
         "src/pages/relacoes_internacionais/editais-mobilidade.js",
@@ -344,7 +372,14 @@
         "src/pages/geral/resumo-estrutura.js",
         "src/pages/graduacao/buscar-componentes.js",
         "src/pages/graduacao/resumo-componente.js",
-        "src/pages/discente/perfil.js"
+        "src/pages/graduacao/reposicao-avaliacao.js",
+        "src/pages/graduacao/reposicao-lista.js",
+        "src/pages/graduacao/atividade-autonoma.js",
+        "src/pages/graduacao/plano-matricula.js",
+        "src/pages/graduacao/turmas-analisadas.js",
+        "src/pages/graduacao/dados-discente.js",
+        "src/pages/discente/perfil.js",
+        "src/pages/discente/todas-turmas.js"
       ],
       "run_at": "document_idle"
     },
@@ -357,17 +392,21 @@
         "src/styles/base.css",
         "src/styles/accessibility.css",
         "src/pages/discente/perfil.css",
-        "src/pages/discente/perfil-mobile.css"
+        "src/pages/discente/perfil-mobile.css",
+        "src/pages/discente/todas-turmas.css",
+        "src/pages/discente/todas-turmas-mobile.css"
       ],
       "js": [
         "src/shared/dom.js",
         "src/shared/icons.js",
-        "src/pages/discente/perfil.js"
+        "src/pages/discente/perfil.js",
+        "src/pages/discente/todas-turmas.js"
       ],
       "run_at": "document_idle"
     },
     {
       "matches": [
+        "https://sigaa.ufopa.edu.br/sigaa/portais/discente/turmas.jsf*",
         "https://sigaa.ufopa.edu.br/sigaa/ava/index.jsf*",
         "https://sigaa.ufopa.edu.br/sigaa/ava/PerfilUsuarioAva/form.jsf*",
         "https://sigaa.ufopa.edu.br/sigaa/ava/FrequenciaAluno/mapa.jsf*",
@@ -437,6 +476,12 @@
         "https://sigaa.ufopa.edu.br/sigaa/monitoria/DocumentosAutenticados/lista_discentes.jsf*",
         "https://sigaa.ufopa.edu.br/sigaa/monitoria/ResumoSid/lista_participacoes.jsf*",
         "https://sigaa.ufopa.edu.br/sigaa/graduacao/agregador_bolsa/busca.jsf*",
+        "https://sigaa.ufopa.edu.br/sigaa/graduacao/solicitacao_reposicao_prova/lista_turmas.jsf*",
+        "https://sigaa.ufopa.edu.br/sigaa/graduacao/solicitacao_reposicao_prova/lista.jsf*",
+        "https://sigaa.ufopa.edu.br/sigaa/graduacao/registro_atividade_autonoma/lista.jsf*",
+        "https://sigaa.ufopa.edu.br/sigaa/graduacao/matricula/plano_matricula/plano.jsf*",
+        "https://sigaa.ufopa.edu.br/sigaa/graduacao/matricula/turmas_analisadas.jsf*",
+        "https://sigaa.ufopa.edu.br/sigaa/graduacao/discente/dados_discente.jsf*",
         "https://sigaa.ufopa.edu.br/sigaa/projetos/ProjetoBase/tipos_projeto/view_acoes_associadas.jsf*",
         "https://sigaa.ufopa.edu.br/sigaa/projetos/PlanoTrabalho/planos_discente.jsf*",
         "https://sigaa.ufopa.edu.br/sigaa/projetos/DeclaracaoCertificado/certificados_declaracoes_discente.jsf*",
@@ -455,6 +500,7 @@
         "https://sigaa.ufopa.edu.br/sigaa/biblioteca/informacao_referencia/normalizacao_catalogacao/minhasSolicitacoes.jsf*",
         "https://sigaa.ufopa.edu.br/sigaa/biblioteca/informacao_referencia/outras_operacoes/paginaListaMinhasSolicitacoesEmprestimosEntreBibliotecas.jsf*",
         "https://sigaa.ufopa.edu.br/sigaa/biblioteca/informacao_referencia/normalizacao_catalogacao/minhasSolicitacoesOrientacao.jsf*",
+        "https://sigaa.ufopa.edu.br/sigaa/biblioteca/publicacoes_academicas/listaPublicacoesAcademicasDiscente.jsf*",
         "https://sigaa.ufopa.edu.br/sigaa/estagio/oferta_estagio/lista.jsf*",
         "https://sigaa.ufopa.edu.br/sigaa/estagio/convenio_estagio/lista.jsf*",
         "https://sigaa.ufopa.edu.br/sigaa/relacoes_internacionais/edital_mobilidade/lista.jsf*",
@@ -502,6 +548,7 @@
         "src/pages/discente/menu/menu-hover.js",
         "src/pages/discente/menu/menu-keyboard.js",
         "src/pages/discente/menu/menu-observer.js",
+        "src/pages/discente/menu/menu-search.js",
         "src/pages/discente/mobile-nav.js",
         "src/pages/extensao/consultar-acoes.js",
         "src/pages/extensao/planos-discente.js",
@@ -521,6 +568,12 @@
         "https://sigaa.ufopa.edu.br/sigaa/monitoria/DocumentosAutenticados/lista_discentes.jsf*",
         "https://sigaa.ufopa.edu.br/sigaa/monitoria/ResumoSid/lista_participacoes.jsf*",
         "https://sigaa.ufopa.edu.br/sigaa/graduacao/agregador_bolsa/busca.jsf*",
+        "https://sigaa.ufopa.edu.br/sigaa/graduacao/solicitacao_reposicao_prova/lista_turmas.jsf*",
+        "https://sigaa.ufopa.edu.br/sigaa/graduacao/solicitacao_reposicao_prova/lista.jsf*",
+        "https://sigaa.ufopa.edu.br/sigaa/graduacao/registro_atividade_autonoma/lista.jsf*",
+        "https://sigaa.ufopa.edu.br/sigaa/graduacao/matricula/plano_matricula/plano.jsf*",
+        "https://sigaa.ufopa.edu.br/sigaa/graduacao/matricula/turmas_analisadas.jsf*",
+        "https://sigaa.ufopa.edu.br/sigaa/graduacao/discente/dados_discente.jsf*",
         "https://sigaa.ufopa.edu.br/sigaa/projetos/ProjetoBase/tipos_projeto/view_acoes_associadas.jsf*",
         "https://sigaa.ufopa.edu.br/sigaa/projetos/PlanoTrabalho/planos_discente.jsf*",
         "https://sigaa.ufopa.edu.br/sigaa/projetos/DeclaracaoCertificado/certificados_declaracoes_discente.jsf*",
@@ -539,6 +592,7 @@
         "https://sigaa.ufopa.edu.br/sigaa/biblioteca/informacao_referencia/normalizacao_catalogacao/minhasSolicitacoes.jsf*",
         "https://sigaa.ufopa.edu.br/sigaa/biblioteca/informacao_referencia/outras_operacoes/paginaListaMinhasSolicitacoesEmprestimosEntreBibliotecas.jsf*",
         "https://sigaa.ufopa.edu.br/sigaa/biblioteca/informacao_referencia/normalizacao_catalogacao/minhasSolicitacoesOrientacao.jsf*",
+        "https://sigaa.ufopa.edu.br/sigaa/biblioteca/publicacoes_academicas/listaPublicacoesAcademicasDiscente.jsf*",
         "https://sigaa.ufopa.edu.br/sigaa/estagio/oferta_estagio/lista.jsf*",
         "https://sigaa.ufopa.edu.br/sigaa/estagio/convenio_estagio/lista.jsf*",
         "https://sigaa.ufopa.edu.br/sigaa/relacoes_internacionais/edital_mobilidade/lista.jsf*",
@@ -599,6 +653,8 @@
         "src/pages/biblioteca/entre-bibliotecas-mobile.css",
         "src/pages/biblioteca/agendamentos-orientacao.css",
         "src/pages/biblioteca/agendamentos-orientacao-mobile.css",
+        "src/pages/biblioteca/termos-autorizacao.css",
+        "src/pages/biblioteca/termos-autorizacao-mobile.css",
         "src/pages/discente/mobile-nav.css"
       ],
       "js": [
@@ -609,6 +665,7 @@
         "src/pages/discente/menu/menu-hover.js",
         "src/pages/discente/menu/menu-keyboard.js",
         "src/pages/discente/menu/menu-observer.js",
+        "src/pages/discente/menu/menu-search.js",
         "src/pages/discente/mobile-nav.js",
         "src/pages/monitoria/consultar-projetos.js",
         "src/pages/monitoria/meus-projetos.js",
@@ -633,7 +690,8 @@
         "src/pages/biblioteca/politicas-emprestimo.js",
         "src/pages/biblioteca/normalizacao-catalogacao.js",
         "src/pages/biblioteca/entre-bibliotecas.js",
-        "src/pages/biblioteca/agendamentos-orientacao.js"
+        "src/pages/biblioteca/agendamentos-orientacao.js",
+        "src/pages/biblioteca/termos-autorizacao.js"
       ],
       "run_at": "document_idle"
     },
@@ -1069,6 +1127,7 @@
         "src/pages/discente/menu/menu-hover.js",
         "src/pages/discente/menu/menu-keyboard.js",
         "src/pages/discente/menu/menu-observer.js",
+        "src/pages/discente/menu/menu-search.js",
         "src/pages/discente/mobile-width.js",
         "src/pages/discente/mobile-nav.js",
         "src/pages/geral/consulta-cursos.js"
@@ -1095,6 +1154,7 @@
         "src/pages/discente/menu/menu-hover.js",
         "src/pages/discente/menu/menu-keyboard.js",
         "src/pages/discente/menu/menu-observer.js",
+        "src/pages/discente/menu/menu-search.js",
         "src/pages/discente/mobile-width.js",
         "src/pages/discente/mobile-nav.js",
         "src/pages/geral/consulta-unidades.js"
@@ -1121,6 +1181,7 @@
         "src/pages/discente/menu/menu-hover.js",
         "src/pages/discente/menu/menu-keyboard.js",
         "src/pages/discente/menu/menu-observer.js",
+        "src/pages/discente/menu/menu-search.js",
         "src/pages/discente/mobile-width.js",
         "src/pages/discente/mobile-nav.js",
         "src/pages/geral/consulta-componentes.js"
@@ -1141,8 +1202,22 @@
         "src/pages/graduacao/buscar-componentes-mobile.css",
         "src/pages/graduacao/resumo-componente.css",
         "src/pages/graduacao/resumo-componente-mobile.css",
+        "src/pages/graduacao/reposicao-avaliacao.css",
+        "src/pages/graduacao/reposicao-avaliacao-mobile.css",
+        "src/pages/graduacao/reposicao-lista.css",
+        "src/pages/graduacao/reposicao-lista-mobile.css",
+        "src/pages/graduacao/atividade-autonoma.css",
+        "src/pages/graduacao/atividade-autonoma-mobile.css",
+        "src/pages/graduacao/plano-matricula.css",
+        "src/pages/graduacao/plano-matricula-mobile.css",
+        "src/pages/graduacao/turmas-analisadas.css",
+        "src/pages/graduacao/turmas-analisadas-mobile.css",
+        "src/pages/graduacao/dados-discente.css",
+        "src/pages/graduacao/dados-discente-mobile.css",
         "src/pages/discente/perfil.css",
-        "src/pages/discente/perfil-mobile.css"
+        "src/pages/discente/perfil-mobile.css",
+        "src/pages/discente/todas-turmas.css",
+        "src/pages/discente/todas-turmas-mobile.css"
       ],
       "js": [
         "src/shared/dom.js",
@@ -1152,11 +1227,19 @@
         "src/pages/discente/menu/menu-hover.js",
         "src/pages/discente/menu/menu-keyboard.js",
         "src/pages/discente/menu/menu-observer.js",
+        "src/pages/discente/menu/menu-search.js",
         "src/pages/discente/mobile-width.js",
         "src/pages/discente/mobile-nav.js",
         "src/pages/graduacao/buscar-componentes.js",
         "src/pages/graduacao/resumo-componente.js",
-        "src/pages/discente/perfil.js"
+        "src/pages/graduacao/reposicao-avaliacao.js",
+        "src/pages/graduacao/reposicao-lista.js",
+        "src/pages/graduacao/atividade-autonoma.js",
+        "src/pages/graduacao/plano-matricula.js",
+        "src/pages/graduacao/turmas-analisadas.js",
+        "src/pages/graduacao/dados-discente.js",
+        "src/pages/discente/perfil.js",
+        "src/pages/discente/todas-turmas.js"
       ],
       "run_at": "document_idle"
     },
@@ -1169,12 +1252,15 @@
         "src/styles/base.css",
         "src/styles/accessibility.css",
         "src/pages/discente/perfil.css",
-        "src/pages/discente/perfil-mobile.css"
+        "src/pages/discente/perfil-mobile.css",
+        "src/pages/discente/todas-turmas.css",
+        "src/pages/discente/todas-turmas-mobile.css"
       ],
       "js": [
         "src/shared/dom.js",
         "src/shared/icons.js",
-        "src/pages/discente/perfil.js"
+        "src/pages/discente/perfil.js",
+        "src/pages/discente/todas-turmas.js"
       ],
       "run_at": "document_idle"
     },
@@ -1202,6 +1288,7 @@
         "src/pages/discente/menu/menu-hover.js",
         "src/pages/discente/menu/menu-keyboard.js",
         "src/pages/discente/menu/menu-observer.js",
+        "src/pages/discente/menu/menu-search.js",
         "src/pages/discente/mobile-width.js",
         "src/pages/discente/mobile-nav.js",
         "src/pages/geral/consulta-estruturas.js",
@@ -1229,6 +1316,7 @@
         "src/pages/discente/menu/menu-hover.js",
         "src/pages/discente/menu/menu-keyboard.js",
         "src/pages/discente/menu/menu-observer.js",
+        "src/pages/discente/menu/menu-search.js",
         "src/pages/discente/mobile-width.js",
         "src/pages/discente/mobile-nav.js",
         "src/pages/ensino/busca-turmas.js"
@@ -1325,6 +1413,132 @@
         "src/shared/dom.js",
         "src/shared/icons.js",
         "src/pages/cxpostal/caixa-postal.js"
+      ],
+      "run_at": "document_idle"
+    },
+    {
+      "matches": [
+        "https://sigaa.ufopa.edu.br/sigaa/graduacao/solicitacao_reposicao_prova/lista_turmas.jsf*"
+      ],
+      "css": [
+        "src/styles/tokens.css",
+        "src/styles/base.css",
+        "src/styles/accessibility.css",
+        "src/pages/graduacao/reposicao-avaliacao.css",
+        "src/pages/graduacao/reposicao-avaliacao-mobile.css"
+      ],
+      "js": [
+        "src/shared/dom.js",
+        "src/shared/icons.js",
+        "src/pages/graduacao/reposicao-avaliacao.js"
+      ],
+      "run_at": "document_idle"
+    },
+    {
+      "matches": [
+        "https://sigaa.ufopa.edu.br/sigaa/graduacao/solicitacao_reposicao_prova/lista.jsf*"
+      ],
+      "css": [
+        "src/styles/tokens.css",
+        "src/styles/base.css",
+        "src/styles/accessibility.css",
+        "src/pages/graduacao/reposicao-lista.css",
+        "src/pages/graduacao/reposicao-lista-mobile.css"
+      ],
+      "js": [
+        "src/shared/dom.js",
+        "src/shared/icons.js",
+        "src/pages/graduacao/reposicao-lista.js"
+      ],
+      "run_at": "document_idle"
+    },
+    {
+      "matches": [
+        "https://sigaa.ufopa.edu.br/sigaa/graduacao/registro_atividade_autonoma/lista.jsf*"
+      ],
+      "css": [
+        "src/styles/tokens.css",
+        "src/styles/base.css",
+        "src/styles/accessibility.css",
+        "src/pages/graduacao/atividade-autonoma.css",
+        "src/pages/graduacao/atividade-autonoma-mobile.css"
+      ],
+      "js": [
+        "src/shared/dom.js",
+        "src/shared/icons.js",
+        "src/pages/graduacao/atividade-autonoma.js"
+      ],
+      "run_at": "document_idle"
+    },
+    {
+      "matches": [
+        "https://sigaa.ufopa.edu.br/sigaa/graduacao/matricula/plano_matricula/plano.jsf*"
+      ],
+      "css": [
+        "src/styles/tokens.css",
+        "src/styles/base.css",
+        "src/styles/accessibility.css",
+        "src/pages/graduacao/plano-matricula.css",
+        "src/pages/graduacao/plano-matricula-mobile.css"
+      ],
+      "js": [
+        "src/shared/dom.js",
+        "src/shared/icons.js",
+        "src/pages/graduacao/plano-matricula.js"
+      ],
+      "run_at": "document_idle"
+    },
+    {
+      "matches": [
+        "https://sigaa.ufopa.edu.br/sigaa/graduacao/matricula/turmas_analisadas.jsf*"
+      ],
+      "css": [
+        "src/styles/tokens.css",
+        "src/styles/base.css",
+        "src/styles/accessibility.css",
+        "src/pages/graduacao/turmas-analisadas.css",
+        "src/pages/graduacao/turmas-analisadas-mobile.css"
+      ],
+      "js": [
+        "src/shared/dom.js",
+        "src/shared/icons.js",
+        "src/pages/graduacao/turmas-analisadas.js"
+      ],
+      "run_at": "document_idle"
+    },
+    {
+      "matches": [
+        "https://sigaa.ufopa.edu.br/sigaa/portais/discente/turmas.jsf*"
+      ],
+      "css": [
+        "src/styles/tokens.css",
+        "src/styles/base.css",
+        "src/styles/accessibility.css",
+        "src/pages/discente/todas-turmas.css",
+        "src/pages/discente/todas-turmas-mobile.css"
+      ],
+      "js": [
+        "src/shared/dom.js",
+        "src/shared/icons.js",
+        "src/pages/discente/todas-turmas.js"
+      ],
+      "run_at": "document_idle"
+    },
+    {
+      "matches": [
+        "https://sigaa.ufopa.edu.br/sigaa/graduacao/discente/dados_discente.jsf*"
+      ],
+      "css": [
+        "src/styles/tokens.css",
+        "src/styles/base.css",
+        "src/styles/accessibility.css",
+        "src/pages/graduacao/dados-discente.css",
+        "src/pages/graduacao/dados-discente-mobile.css"
+      ],
+      "js": [
+        "src/shared/dom.js",
+        "src/shared/icons.js",
+        "src/pages/graduacao/dados-discente.js"
       ],
       "run_at": "document_idle"
     }
