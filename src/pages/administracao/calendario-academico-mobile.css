@@ -1,0 +1,98 @@
+/* SIGAA MAIS — Administração · Consulta de Calendário Acadêmico (Tablet e Mobile)
+   Escopo: body.sigaa-ux-calendario-academico-active */
+
+@media (max-width: 1080px) {
+  body.sigaa-ux-calendario-academico-active #painel-usuario.sigaa-ux-user-panel {
+    grid-template-columns: minmax(0, 1fr) !important;
+    grid-template-areas: "identity" "actions" !important;
+    gap: 12px !important;
+  }
+
+  body.sigaa-ux-calendario-academico-active .sigaa-ux-user-actions ul {
+    justify-content: flex-start !important;
+  }
+}
+
+@media (max-width: 768px) {
+  body.sigaa-ux-calendario-academico-active #info-sistema.sigaa-ux-system-header {
+    padding: 12px 14px !important;
+    gap: 10px !important;
+  }
+
+  body.sigaa-ux-calendario-academico-active #info-sistema.sigaa-ux-system-header .dir,
+  body.sigaa-ux-calendario-academico-active #info-sistema .sigaa-ux-header-tools {
+    width: 100% !important;
+    justify-content: flex-start !important;
+    margin: 0 !important;
+  }
+
+  body.sigaa-ux-calendario-academico-active #painel-usuario.sigaa-ux-user-panel {
+    padding: 12px 14px !important;
+  }
+
+  body.sigaa-ux-calendario-academico-active #info-usuario.sigaa-ux-user-info {
+    grid-template-columns: minmax(0, 1fr) !important;
+    grid-template-areas: "name" "unit" "period" !important;
+    gap: 4px !important;
+  }
+
+  body.sigaa-ux-calendario-academico-active #conteudo > h2.sigaa-ux-breadcrumb,
+  body.sigaa-ux-calendario-academico-active form.sigaa-ux-cal-list-form,
+  body.sigaa-ux-calendario-academico-active form.sigaa-ux-cal-view-form,
+  body.sigaa-ux-calendario-academico-active .sigaa-ux-back-bar {
+    width: calc(100% - 24px) !important;
+  }
+
+  body.sigaa-ux-calendario-academico-active #conteudo > h2.sigaa-ux-breadcrumb {
+    margin: 14px auto !important;
+    padding: 12px 14px !important;
+    font-size: 15px !important;
+  }
+
+  body.sigaa-ux-calendario-academico-active form.sigaa-ux-cal-view-form table.visualizacao,
+  body.sigaa-ux-calendario-academico-active form.sigaa-ux-cal-view-form table.visualizacao tbody {
+    display: block !important;
+    width: 100% !important;
+  }
+
+  body.sigaa-ux-calendario-academico-active form.sigaa-ux-cal-view-form table.visualizacao > caption {
+    display: block !important;
+    width: 100% !important;
+    box-sizing: border-box !important;
+  }
+
+  body.sigaa-ux-calendario-academico-active form.sigaa-ux-cal-view-form table.visualizacao tr {
+    display: flex !important;
+    flex-direction: column !important;
+    width: 100% !important;
+    border-bottom: 1px solid var(--sigaa-ux-line) !important;
+  }
+
+  body.sigaa-ux-calendario-academico-active form.sigaa-ux-cal-view-form table.visualizacao th,
+  body.sigaa-ux-calendario-academico-active form.sigaa-ux-cal-view-form table.visualizacao td:not(.subFormulario) {
+    width: 100% !important;
+    border: 0 !important;
+    background: transparent !important;
+    padding: 4px 14px !important;
+  }
+
+  body.sigaa-ux-calendario-academico-active form.sigaa-ux-cal-view-form table.visualizacao th {
+    padding-top: 10px !important;
+    color: var(--sigaa-ux-muted) !important;
+    font-size: 12px !important;
+  }
+
+  body.sigaa-ux-calendario-academico-active form.sigaa-ux-cal-view-form table.visualizacao td:not(.subFormulario) {
+    padding-bottom: 10px !important;
+  }
+
+  body.sigaa-ux-calendario-academico-active .sigaa-ux-action-icon-link {
+    width: 44px !important;
+    height: 44px !important;
+  }
+
+  body.sigaa-ux-calendario-academico-active .sigaa-ux-back-link {
+    width: 100% !important;
+    min-height: 44px !important;
+  }
+}
