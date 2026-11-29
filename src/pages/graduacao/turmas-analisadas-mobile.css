@@ -1,0 +1,230 @@
+/* SIGAA MAIS — Graduação · Matrículas Submetidas (Tablet e Mobile)
+   Escopo: body.sigaa-ux-graduacao-turmas-analisadas-active */
+
+@media (max-width: 1120px) {
+  body.sigaa-ux-graduacao-turmas-analisadas-active #painel-usuario.sigaa-ux-user-panel {
+    grid-template-columns: minmax(0, 1fr) !important;
+    grid-template-areas: "identity" "actions" !important;
+    gap: 12px !important;
+  }
+
+  body.sigaa-ux-graduacao-turmas-analisadas-active .sigaa-ux-user-actions ul {
+    justify-content: flex-start !important;
+  }
+}
+
+@media (max-width: 768px) {
+  body.sigaa-ux-graduacao-turmas-analisadas-active #info-sistema.sigaa-ux-system-header {
+    padding: 12px !important;
+    gap: 10px !important;
+  }
+
+  body.sigaa-ux-graduacao-turmas-analisadas-active .sigaa-ux-brand-copy {
+    flex: 1 1 180px !important;
+    min-width: 0 !important;
+  }
+
+  body.sigaa-ux-graduacao-turmas-analisadas-active #info-sistema .dir.sigaa-ux-header-tools {
+    width: 100% !important;
+    justify-content: space-between !important;
+    margin-left: 0 !important;
+  }
+
+  body.sigaa-ux-graduacao-turmas-analisadas-active #painel-usuario.sigaa-ux-user-panel {
+    padding: 12px !important;
+  }
+
+  body.sigaa-ux-graduacao-turmas-analisadas-active #info-usuario.sigaa-ux-user-info {
+    grid-template-columns: minmax(0, 1fr) !important;
+    grid-template-areas: "name" "unit" "semester" !important;
+    gap: 6px !important;
+  }
+
+  body.sigaa-ux-graduacao-turmas-analisadas-active .sigaa-ux-semester {
+    justify-self: start !important;
+  }
+
+  body.sigaa-ux-graduacao-turmas-analisadas-active .sigaa-ux-user-action-link {
+    min-height: 38px !important;
+  }
+
+  body.sigaa-ux-graduacao-turmas-analisadas-active #conteudo {
+    padding: 14px 0 20px !important;
+  }
+
+  body.sigaa-ux-graduacao-turmas-analisadas-active #conteudo > h2,
+  body.sigaa-ux-graduacao-turmas-analisadas-active #conteudo > .descricaoOperacao.sigaa-ux-operation-notice,
+  body.sigaa-ux-graduacao-turmas-analisadas-active #conteudo > .box-geral.sigaa-ux-box-geral,
+  body.sigaa-ux-graduacao-turmas-analisadas-active .sigaa-ux-back-bar {
+    width: calc(100% - 24px) !important;
+  }
+
+  body.sigaa-ux-graduacao-turmas-analisadas-active #conteudo > h2 {
+    padding: 12px 14px !important;
+    font-size: 15px !important;
+    margin-bottom: 14px !important;
+  }
+
+  body.sigaa-ux-graduacao-turmas-analisadas-active .sigaa-ux-operation-notice {
+    padding: 14px !important;
+    margin-bottom: 14px !important;
+  }
+
+  body.sigaa-ux-graduacao-turmas-analisadas-active dl.dl-horizontal {
+    grid-template-columns: minmax(0, 1fr) !important;
+    gap: 4px !important;
+    padding: 14px !important;
+  }
+
+  body.sigaa-ux-graduacao-turmas-analisadas-active dl.dl-horizontal dt {
+    text-align: left !important;
+    font-size: 11px !important;
+    margin-top: 8px !important;
+  }
+
+  body.sigaa-ux-graduacao-turmas-analisadas-active dl.dl-horizontal dt:first-child {
+    margin-top: 0 !important;
+  }
+
+  body.sigaa-ux-graduacao-turmas-analisadas-active .sigaa-ux-history-btn {
+    width: 100% !important;
+    min-height: 44px !important;
+    box-sizing: border-box !important;
+  }
+
+  body.sigaa-ux-graduacao-turmas-analisadas-active .sigaa-ux-table-scroll {
+    overflow: visible !important;
+  }
+
+  body.sigaa-ux-graduacao-turmas-analisadas-active table.listagem {
+    display: block !important;
+    width: 100% !important;
+    background: transparent !important;
+  }
+
+  body.sigaa-ux-graduacao-turmas-analisadas-active table.listagem thead {
+    display: none !important;
+  }
+
+  body.sigaa-ux-graduacao-turmas-analisadas-active table.listagem > tbody {
+    display: flex !important;
+    flex-direction: column !important;
+    gap: 10px !important;
+    padding: 12px !important;
+    box-sizing: border-box !important;
+  }
+
+  body.sigaa-ux-graduacao-turmas-analisadas-active table.listagem > tbody > tr {
+    display: flex !important;
+    flex-wrap: wrap !important;
+    width: 100% !important;
+    padding: 12px 14px !important;
+    border: 1px solid var(--sigaa-ux-line) !important;
+    border-radius: var(--sigaa-ux-radius-md) !important;
+    background: var(--sigaa-ux-surface) !important;
+    box-shadow: var(--sigaa-ux-shadow-sm) !important;
+    box-sizing: border-box !important;
+    gap: 8px !important;
+  }
+
+  body.sigaa-ux-graduacao-turmas-analisadas-active table.listagem > tbody > tr > td {
+    display: flex !important;
+    flex-direction: column !important;
+    flex: 1 1 100% !important;
+    width: 100% !important;
+    padding: 4px 0 !important;
+    border-bottom: 0 !important;
+    background: transparent !important;
+    text-align: left !important;
+  }
+
+  body.sigaa-ux-graduacao-turmas-analisadas-active table.listagem > tbody > tr > td.sigaa-ux-cell-empty {
+    display: none !important;
+  }
+
+  body.sigaa-ux-graduacao-turmas-analisadas-active table.listagem > tbody > tr > td[data-label]::before {
+    content: attr(data-label);
+    font-size: 11px !important;
+    font-weight: 700 !important;
+    text-transform: uppercase !important;
+    letter-spacing: 0.03em !important;
+    color: var(--sigaa-ux-muted) !important;
+    margin-bottom: 2px !important;
+  }
+
+  body.sigaa-ux-graduacao-turmas-analisadas-active .sigaa-ux-turma-pill,
+  body.sigaa-ux-graduacao-turmas-analisadas-active .sigaa-ux-result-badge {
+    align-self: flex-start !important;
+  }
+
+  body.sigaa-ux-graduacao-turmas-analisadas-active .sigaa-ux-back-link {
+    width: 100% !important;
+    min-height: 44px !important;
+    box-sizing: border-box !important;
+  }
+
+  /* Modal legado YUI / BasicDialog responsivo no mobile */
+  body.sigaa-ux-graduacao-turmas-analisadas-active .yui-panel-container,
+  body.sigaa-ux-graduacao-turmas-analisadas-active .ydlg,
+  body.sigaa-ux-graduacao-turmas-analisadas-active .x-dlg {
+    position: fixed !important;
+    top: 12px !important;
+    left: 12px !important;
+    right: 12px !important;
+    width: calc(100vw - 24px) !important;
+    max-width: calc(100vw - 24px) !important;
+    max-height: calc(100dvh - 24px) !important;
+    margin: 0 !important;
+  }
+
+  body.sigaa-ux-graduacao-turmas-analisadas-active .yui-panel {
+    width: 100% !important;
+    max-width: 100% !important;
+  }
+
+  body.sigaa-ux-graduacao-turmas-analisadas-active .yui-panel .container-close,
+  body.sigaa-ux-graduacao-turmas-analisadas-active .ydlg .ydlg-close,
+  body.sigaa-ux-graduacao-turmas-analisadas-active .x-dlg .x-dlg-close {
+    top: 6px !important;
+    right: 8px !important;
+    width: 36px !important;
+    height: 36px !important;
+  }
+
+  body.sigaa-ux-graduacao-turmas-analisadas-active .yui-panel .bd,
+  body.sigaa-ux-graduacao-turmas-analisadas-active .ydlg .ydlg-bd,
+  body.sigaa-ux-graduacao-turmas-analisadas-active .x-dlg .x-dlg-bd {
+    padding: 12px !important;
+    width: 100% !important;
+    height: calc(100dvh - 88px) !important;
+    max-height: calc(100dvh - 88px) !important;
+  }
+
+  body.sigaa-ux-graduacao-turmas-analisadas-active .ydlg .ydlg-bd:has(> iframe),
+  body.sigaa-ux-graduacao-turmas-analisadas-active .x-dlg .x-dlg-bd:has(> iframe) {
+    padding: 0 !important;
+  }
+
+  body.sigaa-ux-graduacao-turmas-analisadas-active .ydlg .ydlg-bd > iframe,
+  body.sigaa-ux-graduacao-turmas-analisadas-active .x-dlg .x-dlg-bd > iframe {
+    height: 100% !important;
+  }
+
+  body.sigaa-ux-graduacao-turmas-analisadas-active .yui-panel .bd table,
+  body.sigaa-ux-graduacao-turmas-analisadas-active .yui-panel .bd tbody,
+  body.sigaa-ux-graduacao-turmas-analisadas-active .yui-panel .bd tr,
+  body.sigaa-ux-graduacao-turmas-analisadas-active .yui-panel .bd th,
+  body.sigaa-ux-graduacao-turmas-analisadas-active .yui-panel .bd td {
+    display: block !important;
+    width: 100% !important;
+    text-align: left !important;
+    box-sizing: border-box !important;
+  }
+
+  body.sigaa-ux-graduacao-turmas-analisadas-active .yui-panel .bd th {
+    border-bottom: 0 !important;
+    padding-bottom: 2px !important;
+    color: var(--sigaa-ux-muted) !important;
+    font-size: 11.5px !important;
+  }
+}

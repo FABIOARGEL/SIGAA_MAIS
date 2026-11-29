@@ -1,0 +1,194 @@
+/* SIGAA MAIS — Graduação · Atualizar Dados Pessoais de Discente (Tablet e Mobile)
+   Escopo: body.sigaa-ux-graduacao-dados-discente-active */
+
+@media (max-width: 1120px) {
+  body.sigaa-ux-graduacao-dados-discente-active #painel-usuario.sigaa-ux-user-panel {
+    grid-template-columns: minmax(0, 1fr) !important;
+    grid-template-areas: "identity" "actions" !important;
+    gap: 12px !important;
+  }
+
+  body.sigaa-ux-graduacao-dados-discente-active .sigaa-ux-user-actions ul {
+    justify-content: flex-start !important;
+  }
+}
+
+@media (max-width: 768px) {
+  body.sigaa-ux-graduacao-dados-discente-active #info-sistema.sigaa-ux-system-header {
+    padding: 12px !important;
+    gap: 10px !important;
+  }
+
+  body.sigaa-ux-graduacao-dados-discente-active .sigaa-ux-brand-copy {
+    flex: 1 1 180px !important;
+    min-width: 0 !important;
+  }
+
+  body.sigaa-ux-graduacao-dados-discente-active #info-sistema .dir.sigaa-ux-header-tools {
+    width: 100% !important;
+    justify-content: space-between !important;
+    margin-left: 0 !important;
+  }
+
+  body.sigaa-ux-graduacao-dados-discente-active #painel-usuario.sigaa-ux-user-panel {
+    padding: 12px !important;
+  }
+
+  body.sigaa-ux-graduacao-dados-discente-active #info-usuario.sigaa-ux-user-info {
+    grid-template-columns: minmax(0, 1fr) !important;
+    grid-template-areas: "name" "unit" "semester" !important;
+    gap: 6px !important;
+  }
+
+  body.sigaa-ux-graduacao-dados-discente-active .sigaa-ux-semester {
+    justify-self: start !important;
+  }
+
+  body.sigaa-ux-graduacao-dados-discente-active .sigaa-ux-user-action-link {
+    min-height: 38px !important;
+  }
+
+  body.sigaa-ux-graduacao-dados-discente-active #conteudo {
+    padding: 14px 0 20px !important;
+  }
+
+  body.sigaa-ux-graduacao-dados-discente-active #conteudo > h2,
+  body.sigaa-ux-graduacao-dados-discente-active #conteudo > .descricaoOperacao.sigaa-ux-operation-notice,
+  body.sigaa-ux-graduacao-dados-discente-active .sigaa-ux-dados-discente-form,
+  body.sigaa-ux-graduacao-dados-discente-active .sigaa-ux-back-bar {
+    width: calc(100% - 24px) !important;
+  }
+
+  body.sigaa-ux-graduacao-dados-discente-active #conteudo > h2 {
+    padding: 12px 14px !important;
+    font-size: 15px !important;
+    margin-bottom: 14px !important;
+  }
+
+  /* Converte table.formulario em pilha vertical limpa no mobile */
+  body.sigaa-ux-graduacao-dados-discente-active table.formulario,
+  body.sigaa-ux-graduacao-dados-discente-active table.formulario > tbody,
+  body.sigaa-ux-graduacao-dados-discente-active table.formulario > tbody > tbody,
+  body.sigaa-ux-graduacao-dados-discente-active table.formulario > tfoot {
+    display: block !important;
+    width: 100% !important;
+  }
+
+  body.sigaa-ux-graduacao-dados-discente-active table.formulario > caption {
+    display: block !important;
+    width: 100% !important;
+    box-sizing: border-box !important;
+  }
+
+  body.sigaa-ux-graduacao-dados-discente-active table.formulario > tbody > tr,
+  body.sigaa-ux-graduacao-dados-discente-active table.formulario > tbody > tbody > tr {
+    display: flex !important;
+    flex-direction: column !important;
+    width: 100% !important;
+    box-sizing: border-box !important;
+  }
+
+  body.sigaa-ux-graduacao-dados-discente-active table.formulario > tbody > tr > th,
+  body.sigaa-ux-graduacao-dados-discente-active table.formulario > tbody > tbody > tr > th {
+    display: block !important;
+    width: 100% !important;
+    padding: 10px 14px 3px !important;
+    border-bottom: 0 !important;
+    background: transparent !important;
+    text-align: left !important;
+    font-size: 11.5px !important;
+    text-transform: uppercase !important;
+    letter-spacing: 0.02em !important;
+    box-sizing: border-box !important;
+  }
+
+  body.sigaa-ux-graduacao-dados-discente-active table.formulario > tbody > tr > td,
+  body.sigaa-ux-graduacao-dados-discente-active table.formulario > tbody > tbody > tr > td {
+    display: block !important;
+    width: 100% !important;
+    padding: 2px 14px 10px !important;
+    text-align: left !important;
+    box-sizing: border-box !important;
+  }
+
+  body.sigaa-ux-graduacao-dados-discente-active table.formulario tr.sigaa-ux-subform-row > td.subFormulario {
+    padding: 10px 14px !important;
+  }
+
+  body.sigaa-ux-graduacao-dados-discente-active table.formulario tr.sigaa-ux-empty-fields-row {
+    display: none !important;
+  }
+
+  /* Campos fluidos no mobile */
+  body.sigaa-ux-graduacao-dados-discente-active table.formulario input[type="text"],
+  body.sigaa-ux-graduacao-dados-discente-active table.formulario input[type="password"],
+  body.sigaa-ux-graduacao-dados-discente-active table.formulario select {
+    width: 100% !important;
+    min-height: 42px !important;
+    margin: 4px 0 !important;
+  }
+
+  /* Mantém campos curtos (DDD, DV) proporcionais no mobile */
+  body.sigaa-ux-graduacao-dados-discente-active input[id*="DDD"],
+  body.sigaa-ux-graduacao-dados-discente-active input[id*="dv"] {
+    width: 64px !important;
+    display: inline-block !important;
+  }
+
+  body.sigaa-ux-graduacao-dados-discente-active input[id*="txtTelefone"],
+  body.sigaa-ux-graduacao-dados-discente-active input[id*="txtCelular"] {
+    width: calc(100% - 84px) !important;
+    display: inline-block !important;
+  }
+
+  body.sigaa-ux-graduacao-dados-discente-active table.formulario .sigaa-ux-cep-btn {
+    width: 100% !important;
+    min-height: 44px !important;
+    justify-content: center !important;
+    margin: 6px 0 !important;
+    box-sizing: border-box !important;
+  }
+
+  body.sigaa-ux-graduacao-dados-discente-active .confirmaSenha {
+    width: 100% !important;
+  }
+
+  body.sigaa-ux-graduacao-dados-discente-active .confirmaSenha table.confirmacao,
+  body.sigaa-ux-graduacao-dados-discente-active .confirmaSenha table.confirmacao tbody,
+  body.sigaa-ux-graduacao-dados-discente-active .confirmaSenha table.confirmacao tr,
+  body.sigaa-ux-graduacao-dados-discente-active .confirmaSenha table.confirmacao th,
+  body.sigaa-ux-graduacao-dados-discente-active .confirmaSenha table.confirmacao td {
+    display: block !important;
+    width: 100% !important;
+    text-align: left !important;
+    box-sizing: border-box !important;
+  }
+
+  body.sigaa-ux-graduacao-dados-discente-active .confirmaSenha table.confirmacao th {
+    padding: 8px 12px 2px !important;
+    border: 0 !important;
+    background: transparent !important;
+  }
+
+  body.sigaa-ux-graduacao-dados-discente-active .confirmaSenha table.confirmacao td {
+    padding: 2px 12px 10px !important;
+    border: 0 !important;
+  }
+
+  body.sigaa-ux-graduacao-dados-discente-active table.formulario > tfoot > tr,
+  body.sigaa-ux-graduacao-dados-discente-active table.formulario > tfoot > tr > td {
+    display: flex !important;
+    flex-direction: column !important;
+    gap: 8px !important;
+    width: 100% !important;
+    box-sizing: border-box !important;
+  }
+
+  body.sigaa-ux-graduacao-dados-discente-active table.formulario > tfoot input[type="submit"],
+  body.sigaa-ux-graduacao-dados-discente-active .sigaa-ux-back-link {
+    width: 100% !important;
+    min-height: 44px !important;
+    margin: 0 !important;
+    box-sizing: border-box !important;
+  }
+}
