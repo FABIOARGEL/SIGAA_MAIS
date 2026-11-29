@@ -21,7 +21,9 @@
   const isAvaRoute = window.location.pathname.includes("/ava/");
   const isInternalSubpage =
     !document.querySelector("#portal-docente") &&
-    (Boolean(document.querySelector("#conteudo h2.tituloPagina, #conteudo .descricaoOperacao")) ||
+    (Boolean(document.querySelector('form[action*="/portais/discente/perfil.jsf"]')) ||
+      window.location.pathname.includes("/portais/discente/perfil.jsf") ||
+      Boolean(document.querySelector("#conteudo h2.tituloPagina, #conteudo .descricaoOperacao")) ||
       Boolean(document.querySelector('form[action*="/extensao/PlanoTrabalho/planos_discente.jsf"]')) ||
       Boolean(document.querySelector('form[action*="/extensao/DiscenteExtensao/atividades_discente.jsf"]')) ||
       Boolean(document.querySelector('form[action*="/extensao/RelatorioBolsistaExtensao/lista.jsf"]')) ||
@@ -90,6 +92,13 @@
       window.location.pathname.includes("/geral/atendimento_aluno/form.jsf") ||
       Boolean(document.querySelector('form[action*="/geral/discente/criar_senha_mobile.jsf"]')) ||
       window.location.pathname.includes("/geral/discente/criar_senha_mobile.jsf") ||
+      Boolean(document.querySelector('form[action*="/avaliacao/calendario/lista.jsf"]')) ||
+      Boolean(document.querySelector('form[action*="/avaliacao/calendario/lista_anterior.jsf"]')) ||
+      Boolean(document.querySelector('form[action*="/avaliacao/relatorios/departamento.jsf"]')) ||
+      Boolean(document.querySelector('form[action*="/avaliacao/observacoes_turma_discente.jsf"]')) ||
+      window.location.pathname.includes("/avaliacao/calendario/lista") ||
+      window.location.pathname.includes("/avaliacao/relatorios/departamento.jsf") ||
+      window.location.pathname.includes("/avaliacao/observacoes_turma_discente.jsf") ||
       Boolean(document.querySelector('form[action*="/ensino/discente/lista_documentos.jsf"]')) ||
       window.location.pathname.includes("/ensino/discente/lista_documentos.jsf") ||
       Boolean(document.querySelector('form#listagem[action*="/graduacao/ForumCurso/listar.jsf"], form[action*="/graduacao/ForumCurso/listar.jsf"]')) ||
@@ -114,6 +123,27 @@
       window.location.pathname.includes("/extrator/lista_publica.jsf") ||
       Boolean(document.querySelector('form#busca[action*="/geral/curso/busca_geral.jsf"], form[action*="/geral/curso/busca_geral.jsf"]')) ||
       window.location.pathname.includes("/geral/curso/busca_geral.jsf") ||
+      Boolean(document.querySelector('form#formBuscaUnidade[action*="/geral/unidade/busca_geral.jsf"], form[action*="/geral/unidade/busca_geral.jsf"]:not(#form_menu_discente), form[action*="/geral/unidade/resumo.jsf"]:not(#form_menu_discente)')) ||
+      window.location.pathname.includes("/geral/unidade/busca_geral.jsf") ||
+      window.location.pathname.includes("/geral/unidade/resumo.jsf") ||
+      Boolean(document.querySelector('form#formBusca[action*="/geral/componente_curricular/busca_geral.jsf"], form[action*="/geral/componente_curricular/busca_geral.jsf"]:not(#form_menu_discente)')) ||
+      window.location.pathname.includes("/geral/componente_curricular/busca_geral.jsf") ||
+      Boolean(document.querySelector('form#formBusca[action*="/graduacao/componente/lista.jsf"], form[action*="/graduacao/componente/lista.jsf"]:not(#form_menu_discente)')) ||
+      window.location.pathname.includes("/graduacao/componente/lista.jsf") ||
+      Boolean(document.querySelector('form[action*="/graduacao/componente_graduacao/view.jsf"]')) ||
+      window.location.pathname.includes("/graduacao/componente_graduacao/view.jsf") ||
+      Boolean(document.querySelector('form#busca[action*="/graduacao/curriculo/lista.jsf"], form[action*="/graduacao/curriculo/lista.jsf"]:not(#form_menu_discente)')) ||
+      window.location.pathname.includes("/geral/estrutura_curricular/busca_geral.jsf") ||
+      window.location.pathname.includes("/graduacao/curriculo/lista.jsf") ||
+      Boolean(document.querySelector('form#formulario[action*="/geral/estrutura_curricular/resumo.jsf"]')) ||
+      window.location.pathname.includes("/geral/estrutura_curricular/resumo.jsf") ||
+      Boolean(document.querySelector('form#form[action*="/ensino/turma/busca_turma.jsf"], form[action*="/ensino/turma/busca_turma.jsf"]:not(#form_menu_discente)')) ||
+      window.location.pathname.includes("/ensino/turma/busca_turma.jsf") ||
+      Boolean(document.querySelector('form#formulario[action*="/ensino/inscricao_atividade_campo/filtro_atividade.jsf"], form[action*="/ensino/inscricao_atividade_campo/filtro_atividade.jsf"]:not(#form_menu_discente)')) ||
+      window.location.pathname.includes("/ensino/inscricao_atividade_campo/filtro_atividade.jsf") ||
+      Boolean(document.querySelector('form#form[action*="/administracao/calendario_academico/consulta.jsf"], form[action*="/administracao/calendario_academico/consulta.jsf"]:not(#form_menu_discente), form[action*="/administracao/calendario_academico/view.jsf"]:not(#form_menu_discente)')) ||
+      window.location.pathname.includes("/administracao/calendario_academico/consulta.jsf") ||
+      window.location.pathname.includes("/administracao/calendario_academico/view.jsf") ||
       window.location.pathname.includes("/extensao/PlanoTrabalho/planos_discente.jsf") ||
       window.location.pathname.includes("/extensao/DiscenteExtensao/atividades_discente.jsf") ||
       window.location.pathname.includes("/extensao/RelatorioBolsistaExtensao/lista.jsf") ||

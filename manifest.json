@@ -9,6 +9,7 @@
         "https://sigaa.ufopa.edu.br/sigaa/verTelaLogin.do*",
         "https://sigaa.ufopa.edu.br/sigaa/verMenuPrincipal.do*",
         "https://sigaa.ufopa.edu.br/sigaa/portais/discente/discente.jsf*",
+        "https://sigaa.ufopa.edu.br/sigaa/portais/discente/perfil.jsf*",
         "https://sigaa.ufopa.edu.br/sigaa/verPortalDiscente.do*",
         "https://sigaa.ufopa.edu.br/sigaa/ava/index.jsf*",
         "https://sigaa.ufopa.edu.br/sigaa/ava/PerfilUsuarioAva/form.jsf*",
@@ -72,8 +73,25 @@
         "https://sigaa.ufopa.edu.br/sigaa/sae/psicologia/requisicao/confirmar.jsf*",
         "https://sigaa.ufopa.edu.br/sigaa//sae/psicologia/requisicao/confirmar.jsf*",
         "https://sigaa.ufopa.edu.br/sigaa/sae/atendimentoMedico/discenteMedicoSolicitacao/form.jsf*",
+        "https://sigaa.ufopa.edu.br/sigaa/avaliacao/calendario/lista.jsf*",
+        "https://sigaa.ufopa.edu.br/sigaa/avaliacao/calendario/lista_anterior.jsf*",
+        "https://sigaa.ufopa.edu.br/sigaa/avaliacao/relatorios/departamento.jsf*",
+        "https://sigaa.ufopa.edu.br/sigaa/avaliacao/observacoes_turma_discente.jsf*",
         "https://sigaa.ufopa.edu.br/sigaa/extrator/lista_publica.jsf*",
         "https://sigaa.ufopa.edu.br/sigaa/geral/curso/busca_geral.jsf*",
+        "https://sigaa.ufopa.edu.br/sigaa/geral/unidade/busca_geral.jsf*",
+        "https://sigaa.ufopa.edu.br/sigaa/geral/unidade/resumo.jsf*",
+        "https://sigaa.ufopa.edu.br/sigaa/geral/componente_curricular/busca_geral.jsf*",
+        "https://sigaa.ufopa.edu.br/sigaa/graduacao/componente/lista.jsf*",
+        "https://sigaa.ufopa.edu.br/sigaa/graduacao/componente_graduacao/view.jsf*",
+        "https://sigaa.ufopa.edu.br/sigaa/geral/estrutura_curricular/busca_geral.jsf*",
+        "https://sigaa.ufopa.edu.br/sigaa/graduacao/curriculo/lista.jsf*",
+        "https://sigaa.ufopa.edu.br/sigaa/geral/estrutura_curricular/resumo.jsf*",
+        "https://sigaa.ufopa.edu.br/sigaa/ensino/turma/busca_turma.jsf*",
+        "https://sigaa.ufopa.edu.br/sigaa/ensino/turma/view_calendario.jsf*",
+        "https://sigaa.ufopa.edu.br/sigaa/ensino/inscricao_atividade_campo/filtro_atividade.jsf*",
+        "https://sigaa.ufopa.edu.br/sigaa/administracao/calendario_academico/consulta.jsf*",
+        "https://sigaa.ufopa.edu.br/sigaa/administracao/calendario_academico/view.jsf*",
         "https://sipac.ufopa.edu.br/sipac/restaurante/vendas/saldo_cartao.jsf*",
         "https://sigadmin.ufopa.edu.br/cxpostal/caixa_postal.jsf*",
         "https://sigadmin.ufopa.edu.br/cxpostal/ver_mensagem.jsf*"
@@ -198,6 +216,12 @@
         "src/pages/ensino/aviso-falta-mobile.css",
         "src/pages/ensino/dossie-eletronico.css",
         "src/pages/ensino/dossie-eletronico-mobile.css",
+        "src/pages/ensino/busca-turmas.css",
+        "src/pages/ensino/busca-turmas-mobile.css",
+        "src/pages/avaliacao/avaliacao-institucional.css",
+        "src/pages/avaliacao/avaliacao-institucional-mobile.css",
+        "src/pages/avaliacao/avaliacao-institucional-extra.css",
+        "src/pages/avaliacao/avaliacao-relatorio.css",
         "src/pages/graduacao/valida-email.css",
         "src/pages/graduacao/valida-email-mobile.css",
         "src/pages/geral/atendimento-aluno.css",
@@ -219,7 +243,25 @@
         "src/pages/extrator/lista-publica.css",
         "src/pages/extrator/lista-publica-mobile.css",
         "src/pages/geral/consulta-cursos.css",
-        "src/pages/geral/consulta-cursos-mobile.css"
+        "src/pages/geral/consulta-cursos-mobile.css",
+        "src/pages/geral/consulta-unidades.css",
+        "src/pages/geral/consulta-unidades-mobile.css",
+        "src/pages/administracao/calendario-academico.css",
+        "src/pages/administracao/calendario-academico-mobile.css",
+        "src/pages/ensino/atividade-campo.css",
+        "src/pages/ensino/atividade-campo-mobile.css",
+        "src/pages/geral/consulta-componentes.css",
+        "src/pages/geral/consulta-componentes-mobile.css",
+        "src/pages/geral/consulta-estruturas.css",
+        "src/pages/geral/consulta-estruturas-mobile.css",
+        "src/pages/geral/resumo-estrutura.css",
+        "src/pages/geral/resumo-estrutura-mobile.css",
+        "src/pages/graduacao/buscar-componentes.css",
+        "src/pages/graduacao/buscar-componentes-mobile.css",
+        "src/pages/graduacao/resumo-componente.css",
+        "src/pages/graduacao/resumo-componente-mobile.css",
+        "src/pages/discente/perfil.css",
+        "src/pages/discente/perfil-mobile.css"
       ],
       "js": [
         "src/shared/dom.js",
@@ -281,6 +323,8 @@
         "src/pages/cv/visualizar-comunidades.js",
         "src/pages/ensino/aviso-falta.js",
         "src/pages/ensino/dossie-eletronico.js",
+        "src/pages/ensino/busca-turmas.js",
+        "src/pages/avaliacao/avaliacao-institucional.js",
         "src/pages/graduacao/valida-email.js",
         "src/pages/geral/atendimento-aluno.js",
         "src/pages/geral/criar-senha-mobile.js",
@@ -291,7 +335,34 @@
         "src/pages/sae/lista-grupo.js",
         "src/pages/sae/solicitacao-medica.js",
         "src/pages/extrator/lista-publica.js",
-        "src/pages/geral/consulta-cursos.js"
+        "src/pages/geral/consulta-cursos.js",
+        "src/pages/geral/consulta-unidades.js",
+        "src/pages/administracao/calendario-academico.js",
+        "src/pages/ensino/atividade-campo.js",
+        "src/pages/geral/consulta-componentes.js",
+        "src/pages/geral/consulta-estruturas.js",
+        "src/pages/geral/resumo-estrutura.js",
+        "src/pages/graduacao/buscar-componentes.js",
+        "src/pages/graduacao/resumo-componente.js",
+        "src/pages/discente/perfil.js"
+      ],
+      "run_at": "document_idle"
+    },
+    {
+      "matches": [
+        "https://sigaa.ufopa.edu.br/sigaa/portais/discente/perfil.jsf*"
+      ],
+      "css": [
+        "src/styles/tokens.css",
+        "src/styles/base.css",
+        "src/styles/accessibility.css",
+        "src/pages/discente/perfil.css",
+        "src/pages/discente/perfil-mobile.css"
+      ],
+      "js": [
+        "src/shared/dom.js",
+        "src/shared/icons.js",
+        "src/pages/discente/perfil.js"
       ],
       "run_at": "document_idle"
     },
@@ -733,6 +804,29 @@
     },
     {
       "matches": [
+        "https://sigaa.ufopa.edu.br/sigaa/avaliacao/calendario/lista.jsf*",
+        "https://sigaa.ufopa.edu.br/sigaa/avaliacao/calendario/lista_anterior.jsf*",
+        "https://sigaa.ufopa.edu.br/sigaa/avaliacao/relatorios/departamento.jsf*",
+        "https://sigaa.ufopa.edu.br/sigaa/avaliacao/observacoes_turma_discente.jsf*"
+      ],
+      "css": [
+        "src/styles/tokens.css",
+        "src/styles/base.css",
+        "src/styles/accessibility.css",
+        "src/pages/avaliacao/avaliacao-institucional.css",
+        "src/pages/avaliacao/avaliacao-institucional-mobile.css",
+        "src/pages/avaliacao/avaliacao-institucional-extra.css",
+        "src/pages/avaliacao/avaliacao-relatorio.css"
+      ],
+      "js": [
+        "src/shared/dom.js",
+        "src/shared/icons.js",
+        "src/pages/avaliacao/avaliacao-institucional.js"
+      ],
+      "run_at": "document_idle"
+    },
+    {
+      "matches": [
         "https://sigaa.ufopa.edu.br/sigaa/graduacao/valida_email/lista_valida_email.jsf*"
       ],
       "css": [
@@ -930,6 +1024,8 @@
       "matches": [
         "https://sigaa.ufopa.edu.br/sigaa/extrator/lista_publica.jsf*",
         "https://sigaa.ufopa.edu.br/sigaa/geral/curso/busca_geral.jsf*",
+        "https://sigaa.ufopa.edu.br/sigaa/geral/unidade/busca_geral.jsf*",
+        "https://sigaa.ufopa.edu.br/sigaa/geral/unidade/resumo.jsf*",
         "https://sipac.ufopa.edu.br/sipac/restaurante/vendas/saldo_cartao.jsf*",
         "https://sigadmin.ufopa.edu.br/cxpostal/caixa_postal.jsf*",
         "https://sigadmin.ufopa.edu.br/cxpostal/ver_mensagem.jsf*"
@@ -976,6 +1072,221 @@
         "src/pages/discente/mobile-width.js",
         "src/pages/discente/mobile-nav.js",
         "src/pages/geral/consulta-cursos.js"
+      ],
+      "run_at": "document_idle"
+    },
+    {
+      "matches": [
+        "https://sigaa.ufopa.edu.br/sigaa/geral/unidade/busca_geral.jsf*"
+      ],
+      "css": [
+        "src/styles/tokens.css",
+        "src/styles/base.css",
+        "src/styles/accessibility.css",
+        "src/pages/discente/mobile-nav.css",
+        "src/pages/geral/consulta-unidades.css",
+        "src/pages/geral/consulta-unidades-mobile.css"
+      ],
+      "js": [
+        "src/shared/dom.js",
+        "src/shared/icons.js",
+        "src/pages/discente/menu/menu-cells.js",
+        "src/pages/discente/menu/menu-controls.js",
+        "src/pages/discente/menu/menu-hover.js",
+        "src/pages/discente/menu/menu-keyboard.js",
+        "src/pages/discente/menu/menu-observer.js",
+        "src/pages/discente/mobile-width.js",
+        "src/pages/discente/mobile-nav.js",
+        "src/pages/geral/consulta-unidades.js"
+      ],
+      "run_at": "document_idle"
+    },
+    {
+      "matches": [
+        "https://sigaa.ufopa.edu.br/sigaa/geral/componente_curricular/busca_geral.jsf*"
+      ],
+      "css": [
+        "src/styles/tokens.css",
+        "src/styles/base.css",
+        "src/styles/accessibility.css",
+        "src/pages/discente/mobile-nav.css",
+        "src/pages/geral/consulta-componentes.css",
+        "src/pages/geral/consulta-componentes-mobile.css"
+      ],
+      "js": [
+        "src/shared/dom.js",
+        "src/shared/icons.js",
+        "src/pages/discente/menu/menu-cells.js",
+        "src/pages/discente/menu/menu-controls.js",
+        "src/pages/discente/menu/menu-hover.js",
+        "src/pages/discente/menu/menu-keyboard.js",
+        "src/pages/discente/menu/menu-observer.js",
+        "src/pages/discente/mobile-width.js",
+        "src/pages/discente/mobile-nav.js",
+        "src/pages/geral/consulta-componentes.js"
+      ],
+      "run_at": "document_idle"
+    },
+    {
+      "matches": [
+        "https://sigaa.ufopa.edu.br/sigaa/graduacao/componente/lista.jsf*",
+        "https://sigaa.ufopa.edu.br/sigaa/graduacao/componente_graduacao/view.jsf*"
+      ],
+      "css": [
+        "src/styles/tokens.css",
+        "src/styles/base.css",
+        "src/styles/accessibility.css",
+        "src/pages/discente/mobile-nav.css",
+        "src/pages/graduacao/buscar-componentes.css",
+        "src/pages/graduacao/buscar-componentes-mobile.css",
+        "src/pages/graduacao/resumo-componente.css",
+        "src/pages/graduacao/resumo-componente-mobile.css",
+        "src/pages/discente/perfil.css",
+        "src/pages/discente/perfil-mobile.css"
+      ],
+      "js": [
+        "src/shared/dom.js",
+        "src/shared/icons.js",
+        "src/pages/discente/menu/menu-cells.js",
+        "src/pages/discente/menu/menu-controls.js",
+        "src/pages/discente/menu/menu-hover.js",
+        "src/pages/discente/menu/menu-keyboard.js",
+        "src/pages/discente/menu/menu-observer.js",
+        "src/pages/discente/mobile-width.js",
+        "src/pages/discente/mobile-nav.js",
+        "src/pages/graduacao/buscar-componentes.js",
+        "src/pages/graduacao/resumo-componente.js",
+        "src/pages/discente/perfil.js"
+      ],
+      "run_at": "document_idle"
+    },
+    {
+      "matches": [
+        "https://sigaa.ufopa.edu.br/sigaa/portais/discente/perfil.jsf*"
+      ],
+      "css": [
+        "src/styles/tokens.css",
+        "src/styles/base.css",
+        "src/styles/accessibility.css",
+        "src/pages/discente/perfil.css",
+        "src/pages/discente/perfil-mobile.css"
+      ],
+      "js": [
+        "src/shared/dom.js",
+        "src/shared/icons.js",
+        "src/pages/discente/perfil.js"
+      ],
+      "run_at": "document_idle"
+    },
+    {
+      "matches": [
+        "https://sigaa.ufopa.edu.br/sigaa/geral/estrutura_curricular/busca_geral.jsf*",
+        "https://sigaa.ufopa.edu.br/sigaa/graduacao/curriculo/lista.jsf*",
+        "https://sigaa.ufopa.edu.br/sigaa/geral/estrutura_curricular/resumo.jsf*"
+      ],
+      "css": [
+        "src/styles/tokens.css",
+        "src/styles/base.css",
+        "src/styles/accessibility.css",
+        "src/pages/discente/mobile-nav.css",
+        "src/pages/geral/consulta-estruturas.css",
+        "src/pages/geral/consulta-estruturas-mobile.css",
+        "src/pages/geral/resumo-estrutura.css",
+        "src/pages/geral/resumo-estrutura-mobile.css"
+      ],
+      "js": [
+        "src/shared/dom.js",
+        "src/shared/icons.js",
+        "src/pages/discente/menu/menu-cells.js",
+        "src/pages/discente/menu/menu-controls.js",
+        "src/pages/discente/menu/menu-hover.js",
+        "src/pages/discente/menu/menu-keyboard.js",
+        "src/pages/discente/menu/menu-observer.js",
+        "src/pages/discente/mobile-width.js",
+        "src/pages/discente/mobile-nav.js",
+        "src/pages/geral/consulta-estruturas.js",
+        "src/pages/geral/resumo-estrutura.js"
+      ],
+      "run_at": "document_idle"
+    },
+    {
+      "matches": [
+        "https://sigaa.ufopa.edu.br/sigaa/ensino/turma/busca_turma.jsf*"
+      ],
+      "css": [
+        "src/styles/tokens.css",
+        "src/styles/base.css",
+        "src/styles/accessibility.css",
+        "src/pages/discente/mobile-nav.css",
+        "src/pages/ensino/busca-turmas.css",
+        "src/pages/ensino/busca-turmas-mobile.css"
+      ],
+      "js": [
+        "src/shared/dom.js",
+        "src/shared/icons.js",
+        "src/pages/discente/menu/menu-cells.js",
+        "src/pages/discente/menu/menu-controls.js",
+        "src/pages/discente/menu/menu-hover.js",
+        "src/pages/discente/menu/menu-keyboard.js",
+        "src/pages/discente/menu/menu-observer.js",
+        "src/pages/discente/mobile-width.js",
+        "src/pages/discente/mobile-nav.js",
+        "src/pages/ensino/busca-turmas.js"
+      ],
+      "run_at": "document_idle"
+    },
+    {
+      "matches": [
+        "https://sigaa.ufopa.edu.br/sigaa/ensino/turma/view_calendario.jsf*"
+      ],
+      "css": [
+        "src/styles/tokens.css",
+        "src/styles/base.css",
+        "src/styles/accessibility.css",
+        "src/pages/ensino/turma-calendario.css",
+        "src/pages/ensino/turma-calendario-mobile.css"
+      ],
+      "js": [
+        "src/shared/dom.js",
+        "src/shared/icons.js",
+        "src/pages/ensino/turma-calendario.js"
+      ],
+      "run_at": "document_idle",
+      "all_frames": true
+    },
+    {
+      "matches": [
+        "https://sigaa.ufopa.edu.br/sigaa/ensino/inscricao_atividade_campo/filtro_atividade.jsf*"
+      ],
+      "css": [
+        "src/styles/tokens.css",
+        "src/styles/base.css",
+        "src/styles/accessibility.css",
+        "src/pages/ensino/atividade-campo.css",
+        "src/pages/ensino/atividade-campo-mobile.css"
+      ],
+      "js": [
+        "src/shared/dom.js",
+        "src/shared/icons.js",
+        "src/pages/ensino/atividade-campo.js"
+      ],
+      "run_at": "document_idle"
+    },
+    {
+      "matches": [
+        "https://sigaa.ufopa.edu.br/sigaa/administracao/calendario_academico/consulta.jsf*"
+      ],
+      "css": [
+        "src/styles/tokens.css",
+        "src/styles/base.css",
+        "src/styles/accessibility.css",
+        "src/pages/administracao/calendario-academico.css",
+        "src/pages/administracao/calendario-academico-mobile.css"
+      ],
+      "js": [
+        "src/shared/dom.js",
+        "src/shared/icons.js",
+        "src/pages/administracao/calendario-academico.js"
       ],
       "run_at": "document_idle"
     },
