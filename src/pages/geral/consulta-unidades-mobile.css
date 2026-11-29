@@ -1,0 +1,159 @@
+/* SIGAA MAIS — Geral · Consulta Geral de Unidades Acadêmicas (Tablet e Mobile)
+   Escopo: body.sigaa-ux-geral-unidades-active */
+
+@media (max-width: 1080px) {
+  body.sigaa-ux-geral-unidades-active #painel-usuario.sigaa-ux-user-panel {
+    grid-template-columns: minmax(0, 1fr) !important;
+    grid-template-areas: "identity" "actions" !important;
+    gap: 12px !important;
+  }
+
+  body.sigaa-ux-geral-unidades-active .sigaa-ux-user-actions ul {
+    justify-content: flex-start !important;
+  }
+}
+
+@media (max-width: 768px) {
+  body.sigaa-ux-geral-unidades-active #conteudo > h2.sigaa-ux-breadcrumb,
+  body.sigaa-ux-geral-unidades-active form.sigaa-ux-search-form,
+  body.sigaa-ux-geral-unidades-active form.sigaa-ux-detail-form,
+  body.sigaa-ux-geral-unidades-active .sigaa-ux-back-bar {
+    width: calc(100% - 24px) !important;
+  }
+
+  body.sigaa-ux-geral-unidades-active #conteudo > h2.sigaa-ux-breadcrumb {
+    margin: 14px auto !important;
+    padding: 12px 14px !important;
+    font-size: 15px !important;
+  }
+
+  body.sigaa-ux-geral-unidades-active form.sigaa-ux-search-form table.formulario,
+  body.sigaa-ux-geral-unidades-active form.sigaa-ux-search-form table.formulario > tbody,
+  body.sigaa-ux-geral-unidades-active form.sigaa-ux-search-form table.formulario > tfoot {
+    display: block !important;
+    width: 100% !important;
+  }
+
+  body.sigaa-ux-geral-unidades-active form.sigaa-ux-search-form table.formulario > caption {
+    display: block !important;
+    width: 100% !important;
+    box-sizing: border-box !important;
+  }
+
+  body.sigaa-ux-geral-unidades-active form.sigaa-ux-search-form table.formulario > tbody > tr {
+    display: grid !important;
+    grid-template-columns: 28px minmax(0, 1fr) !important;
+    gap: 6px 8px !important;
+    align-items: center !important;
+    padding: 12px 14px !important;
+    border-bottom: 1px solid var(--sigaa-ux-line) !important;
+  }
+
+  body.sigaa-ux-geral-unidades-active form.sigaa-ux-search-form table.formulario > tbody > tr > th,
+  body.sigaa-ux-geral-unidades-active form.sigaa-ux-search-form table.formulario > tbody > tr > td {
+    width: auto !important;
+    padding: 0 !important;
+    border: 0 !important;
+  }
+
+  body.sigaa-ux-geral-unidades-active form.sigaa-ux-search-form table.formulario > tbody > tr > td:nth-child(3) {
+    grid-column: 1 / -1 !important;
+  }
+
+  body.sigaa-ux-geral-unidades-active form.sigaa-ux-search-form select,
+  body.sigaa-ux-geral-unidades-active form.sigaa-ux-search-form input[type="text"] {
+    min-height: 42px !important;
+  }
+
+  body.sigaa-ux-geral-unidades-active form.sigaa-ux-search-form table.formulario tfoot tr,
+  body.sigaa-ux-geral-unidades-active form.sigaa-ux-search-form table.formulario tfoot td {
+    display: flex !important;
+    flex-direction: column !important;
+    gap: 8px !important;
+    width: 100% !important;
+    box-sizing: border-box !important;
+  }
+
+  body.sigaa-ux-geral-unidades-active form.sigaa-ux-detail-form table.formulario,
+  body.sigaa-ux-geral-unidades-active form.sigaa-ux-detail-form table.formulario > tbody {
+    display: block !important;
+    width: 100% !important;
+  }
+
+  body.sigaa-ux-geral-unidades-active form.sigaa-ux-detail-form table.formulario > caption {
+    display: block !important;
+    width: 100% !important;
+    box-sizing: border-box !important;
+  }
+
+  body.sigaa-ux-geral-unidades-active form.sigaa-ux-detail-form table.formulario > tbody > tr {
+    display: flex !important;
+    flex-direction: column !important;
+    gap: 4px !important;
+    padding: 12px 14px !important;
+    border-bottom: 1px solid var(--sigaa-ux-line) !important;
+  }
+
+  body.sigaa-ux-geral-unidades-active form.sigaa-ux-detail-form table.formulario > tbody > tr > td {
+    width: 100% !important;
+    padding: 0 !important;
+    border: 0 !important;
+    background: transparent !important;
+  }
+
+  body.sigaa-ux-geral-unidades-active .sigaa-ux-btn,
+  body.sigaa-ux-geral-unidades-active .sigaa-ux-back-link {
+    width: 100% !important;
+    min-height: 44px !important;
+    margin: 0 !important;
+    box-sizing: border-box !important;
+  }
+
+  /* Listagem em cards no mobile */
+  body.sigaa-ux-geral-unidades-active table.listagem thead {
+    display: none !important;
+  }
+
+  body.sigaa-ux-geral-unidades-active table.listagem,
+  body.sigaa-ux-geral-unidades-active table.listagem tbody {
+    display: block !important;
+    width: 100% !important;
+  }
+
+  body.sigaa-ux-geral-unidades-active table.listagem tbody tr {
+    display: flex !important;
+    flex-direction: column !important;
+    padding: 12px 14px !important;
+    border-bottom: 1px solid var(--sigaa-ux-line) !important;
+  }
+
+  body.sigaa-ux-geral-unidades-active table.listagem tbody td[data-label] {
+    display: flex !important;
+    justify-content: space-between !important;
+    align-items: center !important;
+    gap: 10px !important;
+    padding: 5px 0 !important;
+    border: 0 !important;
+    text-align: right !important;
+  }
+
+  body.sigaa-ux-geral-unidades-active table.listagem tbody td[data-label="Unidade"] {
+    flex-direction: column !important;
+    align-items: flex-start !important;
+    text-align: left !important;
+    gap: 4px !important;
+  }
+
+  body.sigaa-ux-geral-unidades-active table.listagem tbody td[data-label]::before {
+    content: attr(data-label) !important;
+    font-weight: 700 !important;
+    color: var(--sigaa-ux-muted) !important;
+    text-align: left !important;
+    flex-shrink: 0 !important;
+  }
+
+  body.sigaa-ux-geral-unidades-active .sigaa-ux-action-icon-link {
+    width: 44px !important;
+    height: 44px !important;
+  }
+}
