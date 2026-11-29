@@ -119,7 +119,8 @@ window.SigaaUX.Icons = (() => {
     professor:   '<circle cx="9" cy="8" r="4"/><path d="M2 21v-2a7 7 0 0 1 14 0v2M19 8v6m-3-3h6"/>',
     student:     '<path d="m2 9 10-6 10 6-10 6L2 9Z"/><path d="M6 12v5c4 3 8 3 12 0v-5m4-3v7"/>',
     family:      '<circle cx="9" cy="7" r="3.5"/><circle cx="17" cy="9" r="2.5"/><path d="M2 21v-2a7 7 0 0 1 14 0v2m1-5a5 5 0 0 1 5 5"/>',
-    info:        '<circle cx="12" cy="12" r="9"/><path d="M12 11v5m0-8h.01"/>'
+    info:        '<circle cx="12" cy="12" r="9"/><path d="M12 11v5m0-8h.01"/>',
+    flag:        '<path d="M4 15s1-1 4-1 5 2 8 2 4-1 4-1V3s-1 1-4 1-5-2-8-2-4 1-4 1z"/><line x1="4" y1="22" x2="4" y2="15"/>'
   };
 
   const filled = new Set();
