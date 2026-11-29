@@ -14,6 +14,24 @@
 }
 
 @media (max-width: 768px) {
+  body.sigaa-ux-cv-buscar-active #cabecalho {
+    height: auto !important;
+    min-height: 0 !important;
+  }
+
+  body.sigaa-ux-cv-buscar-active #info-sistema,
+  body.sigaa-ux-cv-buscar-active #info-sistema.sigaa-ux-system-header,
+  body.sigaa-ux-cv-buscar-active #painel-usuario,
+  body.sigaa-ux-cv-buscar-active #painel-usuario.sigaa-ux-user-panel {
+    display: none !important;
+    min-height: 0 !important;
+    height: 0 !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    border: 0 !important;
+    overflow: hidden !important;
+  }
+
   body.sigaa-ux-cv-buscar-active #conteudo {
     padding: 14px 0 20px !important;
   }

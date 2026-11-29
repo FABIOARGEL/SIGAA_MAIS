@@ -54,6 +54,7 @@ body.sigaa-ux-cv-visualizar-active #info-sistema.sigaa-ux-system-header {
   background: var(--sigaa-ux-brand-950) !important;
   color: #f8fbf9 !important;
   text-align: left !important;
+  box-sizing: border-box !important;
 }
 
 body.sigaa-ux-cv-visualizar-active .sigaa-ux-brand-mark {
@@ -186,6 +187,7 @@ body.sigaa-ux-cv-visualizar-active #painel-usuario.sigaa-ux-user-panel {
   border: 0 !important;
   border-bottom: 1px solid var(--sigaa-ux-line) !important;
   background: var(--sigaa-ux-surface) !important;
+  box-sizing: border-box !important;
 }
 
 body.sigaa-ux-cv-visualizar-active #info-usuario.sigaa-ux-user-info {

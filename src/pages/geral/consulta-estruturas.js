@@ -16,10 +16,9 @@
   }
 
   const form =
-    document.querySelector("form#busca") ||
     document.querySelector('form[action*="/geral/estrutura_curricular/busca_geral.jsf"]:not(#form_menu_discente)') ||
     document.querySelector('form[action*="/graduacao/curriculo/lista.jsf"]:not(#form_menu_discente):has(table.formulario)') ||
-    document.querySelector("#conteudo form:not(#form_menu_discente):has(table.formulario)");
+    (document.querySelector("form#busca") && /estrutura\s+curricular/i.test(document.querySelector("#conteudo h2.tituloPagina, form#busca table.formulario caption")?.textContent || ""));
   const isTargetPage =
     window.location.pathname.includes("/geral/estrutura_curricular/busca_geral.jsf") ||
     window.location.pathname.includes("/graduacao/curriculo/lista.jsf") ||
