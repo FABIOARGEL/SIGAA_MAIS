@@ -251,10 +251,12 @@ body.sigaa-ux-ava-active .sigaa-ux-ava-backdrop {
   body.sigaa-ux-ava-active #baseLayout > #rodape { grid-area: footer !important; }
 
   body.sigaa-ux-ava-active #cabecalho {
+    position: sticky !important;
+    top: 0 !important;
     display: flex !important;
     flex-direction: column !important;
     gap: 0 !important;
-    z-index: 20 !important;
+    z-index: 30 !important;
     width: 100% !important;
     max-width: 100% !important;
     overflow: visible !important;
@@ -348,7 +350,9 @@ body.sigaa-ux-ava-active .sigaa-ux-ava-backdrop {
   body.sigaa-ux-ava-active #cabecalho > div:not(#info-sistema) {
     display: flex !important;
     flex-wrap: wrap !important;
-    align-items: flex-start !important;
+    align-items: center !important;
+    justify-content: center !important;
+    text-align: center !important;
     gap: 7px !important;
     padding: 9px 12px 11px !important;
     background: var(--sigaa-ux-surface) !important;
@@ -377,6 +381,8 @@ body.sigaa-ux-ava-active .sigaa-ux-ava-backdrop {
     flex: 1 1 100% !important;
     width: 100% !important;
     min-width: 0 !important;
+    justify-content: center !important;
+    text-align: center !important;
     gap: 2px 5px !important;
     font-size: 12px !important;
     overflow-wrap: anywhere !important;
@@ -391,6 +397,7 @@ body.sigaa-ux-ava-active .sigaa-ux-ava-backdrop {
     position: static !important;
     flex: 1 1 100% !important;
     flex-wrap: wrap !important;
+    justify-content: center !important;
     gap: 5px !important;
     margin: 2px 0 0 !important;
   }

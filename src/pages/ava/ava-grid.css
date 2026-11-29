@@ -150,19 +150,31 @@ body.sigaa-ux-ava-active .sigaa-ux-ava-topic-content {
 
 body.sigaa-ux-ava-active .sigaa-ux-ava-side-panel {
   border: 1px solid var(--sigaa-ux-line) !important;
-  border-radius: 14px !important;
+  border-radius: var(--sigaa-ux-radius-md) !important;
   background: var(--sigaa-ux-surface) !important;
-  box-shadow: 0 2px 7px rgba(16, 52, 43, .045) !important;
+  box-shadow: var(--sigaa-ux-shadow-sm) !important;
 }
 
 body.sigaa-ux-ava-active .sigaa-ux-ava-side-panel-heading {
-  min-height: 48px !important;
+  min-height: 46px !important;
   gap: 9px !important;
   padding: 11px 13px !important;
   color: var(--sigaa-ux-ink) !important;
-  background: var(--sigaa-ux-surface-soft) !important;
-  font-size: 12px !important;
-  font-weight: 800 !important;
+  background: var(--sigaa-ux-surface) !important;
+  font-family: var(--sigaa-ux-font) !important;
+  font-size: var(--sigaa-ux-size-sm) !important;
+  font-weight: 700 !important;
+  transition: background var(--sigaa-ux-transition), color var(--sigaa-ux-transition) !important;
+}
+
+body.sigaa-ux-ava-active .sigaa-ux-ava-side-panel-heading:hover {
+  background: var(--sigaa-ux-brand-50) !important;
+  color: var(--sigaa-ux-brand-950) !important;
+}
+
+body.sigaa-ux-ava-active .sigaa-ux-ava-side-panel-heading:focus-visible {
+  outline: 2px solid var(--sigaa-ux-focus-color) !important;
+  outline-offset: -2px !important;
 }
 
 body.sigaa-ux-ava-active #barraDireita .rich-stglpanel-body {
@@ -171,7 +183,15 @@ body.sigaa-ux-ava-active #barraDireita .rich-stglpanel-body {
 }
 
 body.sigaa-ux-ava-active .sigaa-ux-ava-drawer-head {
-  border-radius: 10px !important;
+  border-radius: 0 !important;
+  font-family: var(--sigaa-ux-font) !important;
+}
+
+body.sigaa-ux-ava-active .sigaa-ux-ava-drawer-title {
+  font-family: var(--sigaa-ux-font) !important;
+  font-size: var(--sigaa-ux-size-md) !important;
+  font-weight: 700 !important;
+  color: var(--sigaa-ux-ink) !important;
 }
 
 /* Desktop: a grade substitui as dimensÃµes rÃ­gidas das trÃªs panes do jQuery UI. */
@@ -216,7 +236,10 @@ body.sigaa-ux-ava-active .sigaa-ux-ava-drawer-head {
   body.sigaa-ux-ava-active #baseLayout > #formMenu {
     grid-area: menu !important;
     display: block !important;
-    overflow: hidden !important;
+    overflow: visible !important;
+    background: transparent !important;
+    border: 0 !important;
+    box-shadow: none !important;
   }
   body.sigaa-ux-ava-active #baseLayout > #barraDireita {
     grid-area: aside !important;
@@ -618,10 +641,15 @@ body.sigaa-ux-ava-active .sigaa-ux-ava-drawer-head {
   }
 
   body.sigaa-ux-ava-active #barraDireita .sigaa-ux-ava-side-panel-heading {
-    min-height: 48px !important;
+    min-height: 46px !important;
     padding: 11px 12px !important;
-    background: #fff !important;
-    font-size: 12px !important;
+    background: var(--sigaa-ux-surface) !important;
+    font-size: var(--sigaa-ux-size-sm) !important;
+  }
+
+  body.sigaa-ux-ava-active #barraDireita .sigaa-ux-ava-side-panel-heading:hover {
+    background: var(--sigaa-ux-brand-50) !important;
+    color: var(--sigaa-ux-brand-950) !important;
   }
 
   body.sigaa-ux-ava-active #barraDireita .rich-stglpanel-body {

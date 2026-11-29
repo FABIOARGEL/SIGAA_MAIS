@@ -293,19 +293,23 @@ body.sigaa-ux-ava-active #barraEsquerda {
 
 body.sigaa-ux-ava-active .sigaa-ux-ava-menu-title {
   width: 100% !important;
-  margin: 0 0 9px !important;
+  margin: 0 0 8px !important;
   border: 0 !important;
-  border-radius: var(--sigaa-ux-radius-sm) !important;
-  overflow: hidden !important;
+  border-radius: 0 !important;
+  background: transparent !important;
+  overflow: visible !important;
 }
 
 body.sigaa-ux-ava-active .sigaa-ux-ava-menu-title td {
   height: auto !important;
-  padding: 10px 12px !important;
-  color: var(--sigaa-ux-brand-900) !important;
-  background: var(--sigaa-ux-brand-50) !important;
-  font-size: 11px !important;
-  font-weight: 750 !important;
+  padding: 2px 4px 6px !important;
+  color: var(--sigaa-ux-muted) !important;
+  background: transparent !important;
+  font-family: var(--sigaa-ux-font) !important;
+  font-size: var(--sigaa-ux-size-xs) !important;
+  font-weight: 700 !important;
+  letter-spacing: 0.04em !important;
+  text-transform: uppercase !important;
   text-align: left !important;
 }
 
@@ -317,7 +321,7 @@ body.sigaa-ux-ava-active #formMenu .rich-panelbar {
 }
 
 body.sigaa-ux-ava-active #formMenu .rich-panelbar-interior {
-  margin: 0 0 6px !important;
+  margin: 0 0 8px !important;
   overflow: hidden !important;
   border: 1px solid var(--sigaa-ux-line) !important;
   border-radius: var(--sigaa-ux-radius-md) !important;
@@ -327,34 +331,49 @@ body.sigaa-ux-ava-active #formMenu .rich-panelbar-interior {
 
 body.sigaa-ux-ava-active #formMenu .rich-panelbar-header,
 body.sigaa-ux-ava-active #formMenu .rich-panelbar-header-act {
-  min-height: 42px !important;
+  min-height: 44px !important;
   align-items: center !important;
-  justify-content: space-between !important;
-  padding: 9px 12px !important;
+  justify-content: flex-start !important;
+  gap: 8px !important;
+  padding: 10px 12px !important;
   color: var(--sigaa-ux-ink) !important;
-  background: var(--sigaa-ux-surface) !important;
+  background: var(--sigaa-ux-surface-soft) !important;
   border: 0 !important;
   font-family: var(--sigaa-ux-font) !important;
-  font-size: 12px !important;
+  font-size: var(--sigaa-ux-size-sm) !important;
   font-weight: 700 !important;
+  text-align: left !important;
   cursor: pointer !important;
   transition: background var(--sigaa-ux-transition), color var(--sigaa-ux-transition) !important;
 }
 
+@media (min-width: 981px) {
+  body.sigaa-ux-ava-active #formMenu .rich-panelbar-header:not([style*="display: none"]),
+  body.sigaa-ux-ava-active #formMenu .rich-panelbar-header-act:not([style*="display: none"]) {
+    display: flex !important;
+  }
+
+  body.sigaa-ux-ava-active #formMenu .rich-panelbar-header[style*="display: none"],
+  body.sigaa-ux-ava-active #formMenu .rich-panelbar-header-act[style*="display: none"] {
+    display: none !important;
+  }
+}
+
 body.sigaa-ux-ava-active #formMenu .rich-panelbar-header:hover,
 body.sigaa-ux-ava-active #formMenu .rich-panelbar-header-act:hover {
-  color: var(--sigaa-ux-brand-900) !important;
+  color: var(--sigaa-ux-brand-950) !important;
   background: var(--sigaa-ux-brand-50) !important;
 }
 
-body.sigaa-ux-ava-active #formMenu .rich-panelbar-header-act {
-  color: var(--sigaa-ux-brand-900) !important;
-  background: var(--sigaa-ux-brand-50) !important;
+body.sigaa-ux-ava-active #formMenu .rich-panelbar-header:focus-visible,
+body.sigaa-ux-ava-active #formMenu .rich-panelbar-header-act:focus-visible {
+  outline: 2px solid var(--sigaa-ux-focus-color) !important;
+  outline-offset: -2px !important;
 }
 
 body.sigaa-ux-ava-active #formMenu .rich-panelbar-content-exterior {
   border-top: 1px solid var(--sigaa-ux-line) !important;
-  background: var(--sigaa-ux-surface-soft) !important;
+  background: var(--sigaa-ux-surface) !important;
 }
 
 body.sigaa-ux-ava-active #formMenu .rich-panelbar-content-exterior a[hidden],
@@ -363,31 +382,41 @@ body.sigaa-ux-ava-active #formMenu .rich-panelbar-content-exterior .itemMenu[hid
 }
 
 body.sigaa-ux-ava-active #formMenu .rich-panelbar-content {
-  padding: 5px !important;
+  padding: 6px !important;
   border: 0 !important;
+  background: var(--sigaa-ux-surface) !important;
 }
 
 body.sigaa-ux-ava-active #formMenu .rich-panelbar-content a {
   display: block !important;
   padding: 0 !important;
-  color: var(--sigaa-ux-muted) !important;
+  color: var(--sigaa-ux-ink) !important;
+  background: transparent !important;
   border-radius: var(--sigaa-ux-radius-sm) !important;
   text-decoration: none !important;
+  transition: background var(--sigaa-ux-transition), color var(--sigaa-ux-transition) !important;
 }
 
 body.sigaa-ux-ava-active #formMenu .rich-panelbar-content a:hover {
-  color: var(--sigaa-ux-brand-900) !important;
-  background: var(--sigaa-ux-brand-100) !important;
+  color: var(--sigaa-ux-brand-950) !important;
+  background: var(--sigaa-ux-brand-50) !important;
+}
+
+body.sigaa-ux-ava-active #formMenu .rich-panelbar-content a:focus-visible {
+  outline: 2px solid var(--sigaa-ux-focus-color) !important;
+  outline-offset: -2px !important;
 }
 
 body.sigaa-ux-ava-active #formMenu .itemMenu {
-  min-height: 36px !important;
+  min-height: 38px !important;
   display: flex !important;
   align-items: center !important;
   padding: 8px 10px !important;
+  background: transparent !important;
   color: inherit !important;
   font-family: var(--sigaa-ux-font) !important;
-  font-size: 12px !important;
+  font-size: var(--sigaa-ux-size-sm) !important;
+  font-weight: 500 !important;
   line-height: 1.4 !important;
 }
 
@@ -464,7 +493,8 @@ body.sigaa-ux-ava-active .sigaa-ux-ava-topic-title {
   line-height: 1.45 !important;
 }
 
-body.sigaa-ux-ava-active .sigaa-ux-ava-topic-title > .sigaa-ux-ava-collapse-icon {
+body.sigaa-ux-ava-active .sigaa-ux-ava-topic-title > .sigaa-ux-ava-collapse-icon,
+body.sigaa-ux-ava-active #ultimaNoticia h4.sigaa-ux-ava-news-toggle > .sigaa-ux-ava-collapse-icon {
   display: none !important;
 }
 

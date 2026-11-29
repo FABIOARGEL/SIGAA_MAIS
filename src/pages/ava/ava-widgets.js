@@ -33,6 +33,9 @@ window.SigaaUX.AvaWidgets = (() => {
         if (!heading.hasAttribute("tabindex")) heading.setAttribute("tabindex", "0");
         if (!content.id) content.id = createUniqueId("sigaa-ux-ava-news-content");
         setAttributeIfChanged(heading, "aria-controls", content.id);
+        if (!safeQuery(":scope > .sigaa-ux-ava-collapse-icon", heading)) {
+          heading.appendChild(makeIcon("chevronDown", "sigaa-ux-ava-collapse-icon"));
+        }
         if (!heading.dataset.sigaaUxAvaInitialized) {
           news.classList.toggle("sigaa-ux-ava-news-collapsed", mobile);
           heading.dataset.sigaaUxAvaInitialized = "true";
@@ -259,7 +262,6 @@ window.SigaaUX.AvaWidgets = (() => {
       if (!content.id) content.id = createUniqueId("sigaa-ux-ava-menu-content");
       const expanded = content.style.display !== "none";
       headers.forEach((header) => {
-        if (header.classList.contains("rich-panelbar-header-act")) return;
         const iconRule = menuIconMap.find(([className]) => header.classList.contains(className));
         if (!safeQuery(":scope > .sigaa-ux-ava-nav-icon", header)) {
           header.prepend(makeIcon(iconRule ? iconRule[1] : "more", "sigaa-ux-ava-nav-icon"));

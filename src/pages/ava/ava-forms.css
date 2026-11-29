@@ -14,12 +14,18 @@ body.sigaa-ux-ava-active form.sigaa-ux-ava-form-surface {
   display: block !important;
   width: min(100%, 980px) !important;
   max-width: 980px !important;
-  margin: 0 auto !important;
-  padding: clamp(20px, 4vw, 40px) !important;
-  border: 1px solid var(--sigaa-ux-line, #dce7e1) !important;
-  border-radius: 20px !important;
-  background: var(--sigaa-ux-surface, #fff) !important;
-  box-shadow: 0 14px 34px rgba(20, 52, 40, .1) !important;
+  margin: 0 auto 24px !important;
+  padding: clamp(20px, 3vw, 32px) !important;
+  border: 1px solid var(--sigaa-ux-line) !important;
+  border-radius: var(--sigaa-ux-radius-lg) !important;
+  background: var(--sigaa-ux-surface) !important;
+  box-shadow: var(--sigaa-ux-shadow-sm) !important;
+  font-family: var(--sigaa-ux-font) !important;
+  box-sizing: border-box !important;
+}
+
+body.sigaa-ux-ava-active #conteudo > #scroll-wrapper {
+  padding-bottom: 32px !important;
   box-sizing: border-box !important;
 }
 
@@ -36,16 +42,17 @@ body.sigaa-ux-ava-active .sigaa-ux-ava-profile-title {
   align-items: center !important;
   gap: 12px !important;
   width: 100% !important;
-  margin: 0 0 28px !important;
-  padding: 0 0 16px !important;
-  color: var(--sigaa-ux-brand-900, #173b32) !important;
-  border-bottom: 2px solid var(--sigaa-ux-brand-200, #b9d8c8) !important;
+  margin: 0 0 24px !important;
+  padding: 0 0 14px !important;
+  color: var(--sigaa-ux-brand-950) !important;
+  border-bottom: 2px solid var(--sigaa-ux-brand-200) !important;
   font-family: var(--sigaa-ux-font) !important;
-  font-size: clamp(19px, 2.4vw, 28px) !important;
-  font-weight: 800 !important;
+  font-size: clamp(16px, 2vw, 19px) !important;
+  font-weight: 700 !important;
   font-variant: normal !important;
   text-transform: none !important;
-  line-height: 1.25 !important;
+  letter-spacing: 0 !important;
+  line-height: 1.3 !important;
   box-sizing: border-box !important;
 }
 
@@ -55,9 +62,9 @@ body.sigaa-ux-ava-active .sigaa-ux-ava-profile-title .sigaa-ux-ava-profile-icon 
   width: 28px !important;
   height: 28px !important;
   padding: 6px !important;
-  color: #fff !important;
+  color: var(--sigaa-ux-surface) !important;
   border-radius: 8px !important;
-  background: var(--sigaa-ux-brand-600, #34785f) !important;
+  background: var(--sigaa-ux-brand-950) !important;
   box-sizing: border-box !important;
 }
 
@@ -111,6 +118,9 @@ body.sigaa-ux-ava-active form.sigaa-ux-ava-form-surface .mceLayout,
 body.sigaa-ux-ava-active form.sigaa-ux-ava-form-surface table.mceLayout {
   width: 100% !important;
   max-width: 100% !important;
+  height: auto !important;
+  min-height: 0 !important;
+  max-height: none !important;
   border: 1px solid var(--sigaa-ux-line, #cbd9d1) !important;
   border-radius: 12px !important;
   overflow: hidden !important;
@@ -163,9 +173,33 @@ body.sigaa-ux-ava-active form.sigaa-ux-ava-form-surface .botoes input[type="subm
 }
 
 body.sigaa-ux-ava-active form.sigaa-ux-ava-form-surface .required-items {
-  margin-top: 14px !important;
-  color: var(--sigaa-ux-muted, #66736c) !important;
-  font-size: 13px !important;
+  display: block !important;
+  text-align: center !important;
+  margin-top: 8px !important;
+  color: var(--sigaa-ux-muted) !important;
+  font-family: var(--sigaa-ux-font) !important;
+  font-size: 12.5px !important;
+  line-height: 1.4 !important;
+}
+
+body.sigaa-ux-ava-active form.sigaa-ux-ava-form-surface .obrigatorio,
+body.sigaa-ux-ava-active form.sigaa-ux-ava-form-surface span.required {
+  display: inline-block !important;
+  width: auto !important;
+  height: auto !important;
+  margin: 0 2px !important;
+  padding: 0 !important;
+  background: none !important;
+  color: var(--sigaa-ux-error) !important;
+  font-weight: 700 !important;
+  font-size: 14px !important;
+  line-height: 1 !important;
+  vertical-align: middle !important;
+}
+
+body.sigaa-ux-ava-active form.sigaa-ux-ava-form-surface .obrigatorio::before,
+body.sigaa-ux-ava-active form.sigaa-ux-ava-form-surface span.required::before {
+  content: "*" !important;
 }
 
 /* ── Mapa de Frequências (/sigaa/ava/FrequenciaAluno/mapa.jsf) ──────────────── */
@@ -353,6 +387,9 @@ body.sigaa-ux-ava-active form.sigaa-ux-ava-profile-form table.mceLayout {
   display: block !important;
   width: 100% !important;
   max-width: 100% !important;
+  height: auto !important;
+  min-height: 0 !important;
+  max-height: none !important;
   border: 1px solid var(--sigaa-ux-line, #cbd9d1) !important;
   border-radius: 14px !important;
   overflow: hidden !important;
@@ -363,18 +400,26 @@ body.sigaa-ux-ava-active form.sigaa-ux-ava-profile-form table.mceLayout {
 
 body.sigaa-ux-ava-active form.sigaa-ux-ava-profile-form table.mceLayout > tbody,
 body.sigaa-ux-ava-active form.sigaa-ux-ava-profile-form table.mceLayout > tbody > tr,
-body.sigaa-ux-ava-active form.sigaa-ux-ava-profile-form table.mceLayout > tbody > tr > td {
+body.sigaa-ux-ava-active form.sigaa-ux-ava-profile-form table.mceLayout > tbody > tr > td:not(.mceIframeContainer) {
   display: block !important;
+  position: static !important;
   width: 100% !important;
   max-width: 100% !important;
+  height: auto !important;
+  min-height: 0 !important;
+  max-height: none !important;
   box-sizing: border-box !important;
 }
 
 body.sigaa-ux-ava-active form.sigaa-ux-ava-profile-form td.mceToolbar,
 body.sigaa-ux-ava-active form.sigaa-ux-ava-profile-form table.mceLayout > tbody > tr > td.mceToolbar {
+  position: relative !important;
+  z-index: 2 !important;
   height: auto !important;
   min-height: 0 !important;
-  padding: 6px 8px !important;
+  max-height: none !important;
+  overflow: visible !important;
+  padding: 8px !important;
   border: 0 !important;
   border-bottom: 1px solid var(--sigaa-ux-line, #e1ebe5) !important;
   background: var(--sigaa-ux-surface-soft, #f4f8f6) !important;
@@ -387,9 +432,14 @@ body.sigaa-ux-ava-active form.sigaa-ux-ava-profile-form td.mceToolbar > div,
 body.sigaa-ux-ava-active form.sigaa-ux-ava-profile-form td.mceToolbar table.mceToolbar,
 body.sigaa-ux-ava-active form.sigaa-ux-ava-profile-form td.mceToolbar table.mceToolbar > tbody {
   display: block !important;
+  position: static !important;
   float: none !important;
   width: 100% !important;
   max-width: 100% !important;
+  height: auto !important;
+  min-height: 0 !important;
+  max-height: none !important;
+  overflow: visible !important;
   margin: 0 !important;
   padding: 0 !important;
   border: 0 !important;
@@ -407,9 +457,12 @@ body.sigaa-ux-ava-active form.sigaa-ux-ava-profile-form td.mceToolbar table.mceT
   display: flex !important;
   flex-wrap: wrap !important;
   align-items: center !important;
-  gap: 2px !important;
+  gap: 3px !important;
   width: 100% !important;
   max-width: 100% !important;
+  height: auto !important;
+  min-height: 0 !important;
+  max-height: none !important;
 }
 
 body.sigaa-ux-ava-active form.sigaa-ux-ava-profile-form td.mceToolbar table.mceToolbar > tbody > tr > td {
@@ -612,13 +665,14 @@ body.sigaa-ux-ava-active form.sigaa-ux-ava-profile-form .sigaa-ux-ava-editor-ico
   pointer-events: none !important;
 }
 
+body.sigaa-ux-ava-active form.sigaa-ux-ava-profile-form table.mceLayout > tbody > tr > td.mceIframeContainer,
 body.sigaa-ux-ava-active form.sigaa-ux-ava-profile-form .mceIframeContainer,
 body.sigaa-ux-ava-active form.sigaa-ux-ava-profile-form .mceIframeContainer iframe,
 body.sigaa-ux-ava-active form.sigaa-ux-ava-profile-form iframe.sigaa-ux-ava-editor-frame {
   display: block !important;
   width: 100% !important;
-  min-height: 280px !important;
-  height: 280px !important;
+  min-height: 240px !important;
+  height: 240px !important;
   border: 0 !important;
   background: #fff !important;
   box-sizing: border-box !important;
@@ -631,9 +685,11 @@ body.sigaa-ux-ava-active form.sigaa-ux-ava-profile-form .botoes.sigaa-ux-ava-for
   gap: 12px !important;
   width: 100% !important;
   max-width: 100% !important;
-  margin-top: 30px !important;
-  padding-top: 22px !important;
-  border-top: 1px solid var(--sigaa-ux-line, #dce7e1) !important;
+  height: auto !important;
+  overflow: visible !important;
+  margin-top: 24px !important;
+  padding: 20px 0 4px !important;
+  border-top: 1px solid var(--sigaa-ux-line) !important;
   box-sizing: border-box !important;
 }
 
@@ -653,19 +709,31 @@ body.sigaa-ux-ava-active form.sigaa-ux-ava-profile-form .botoes input[type="subm
   min-height: 44px !important;
   margin: 0 !important;
   padding: 10px 22px !important;
-  border: 1px solid var(--sigaa-ux-brand-700, #276246) !important;
-  border-radius: 10px !important;
-  color: #fff !important;
-  background: var(--sigaa-ux-brand-700, #276246) !important;
-  font: inherit !important;
+  border: 1px solid var(--sigaa-ux-brand-950) !important;
+  border-radius: var(--sigaa-ux-radius-md) !important;
+  color: var(--sigaa-ux-surface) !important;
+  background: var(--sigaa-ux-brand-950) !important;
+  font-family: var(--sigaa-ux-font) !important;
+  font-size: 14px !important;
   font-weight: 700 !important;
   cursor: pointer !important;
   box-sizing: border-box !important;
 }
 
+body.sigaa-ux-ava-active form.sigaa-ux-ava-profile-form .botoes input[type="submit"]:hover {
+  background: var(--sigaa-ux-brand-900) !important;
+  border-color: var(--sigaa-ux-brand-900) !important;
+}
+
 body.sigaa-ux-ava-active form.sigaa-ux-ava-profile-form .botoes input[type="submit"][value="Cancelar"] {
-  color: var(--sigaa-ux-brand-900, #173b32) !important;
-  background: var(--sigaa-ux-surface, #fff) !important;
+  color: var(--sigaa-ux-brand-950) !important;
+  border-color: var(--sigaa-ux-line) !important;
+  background: var(--sigaa-ux-surface) !important;
+}
+
+body.sigaa-ux-ava-active form.sigaa-ux-ava-profile-form .botoes input[type="submit"][value="Cancelar"]:hover {
+  background: var(--sigaa-ux-brand-50) !important;
+  border-color: var(--sigaa-ux-brand-950) !important;
 }
 
 body.sigaa-ux-ava-active form.sigaa-ux-ava-profile-form .botoes input[type="submit"]:focus-visible,
@@ -731,10 +799,12 @@ body.sigaa-ux-ava-active form.sigaa-ux-ava-profile-form .mceButton:focus-visible
     line-height: 34px !important;
   }
 
+  body.sigaa-ux-ava-active form.sigaa-ux-ava-profile-form table.mceLayout > tbody > tr > td.mceIframeContainer,
+  body.sigaa-ux-ava-active form.sigaa-ux-ava-profile-form .mceIframeContainer,
   body.sigaa-ux-ava-active form.sigaa-ux-ava-profile-form .mceIframeContainer iframe,
   body.sigaa-ux-ava-active form.sigaa-ux-ava-profile-form iframe.sigaa-ux-ava-editor-frame {
-    min-height: 240px !important;
-    height: 240px !important;
+    min-height: 260px !important;
+    height: 260px !important;
   }
 
   body.sigaa-ux-ava-active form.sigaa-ux-ava-profile-form .botoes.sigaa-ux-ava-form-actions > div:not(.required-items) {
