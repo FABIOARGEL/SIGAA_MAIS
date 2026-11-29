@@ -1,0 +1,137 @@
+/* SIGAA MAIS — Graduação · Resumo do Componente Curricular (Tablet e Mobile)
+   Escopo: body.sigaa-ux-graduacao-componente-view-active */
+
+@media (max-width: 1080px) {
+  body.sigaa-ux-graduacao-componente-view-active #painel-usuario.sigaa-ux-user-panel {
+    grid-template-columns: minmax(0, 1fr) !important;
+    grid-template-areas: "identity" "actions" !important;
+    gap: 12px !important;
+  }
+
+  body.sigaa-ux-graduacao-componente-view-active .sigaa-ux-user-actions ul {
+    justify-content: flex-start !important;
+  }
+}
+
+@media (max-width: 768px) {
+  body.sigaa-ux-graduacao-componente-view-active #conteudo > h2.sigaa-ux-breadcrumb,
+  body.sigaa-ux-graduacao-componente-view-active #conteudo .infoAltRem.sigaa-ux-legend,
+  body.sigaa-ux-graduacao-componente-view-active .sigaa-ux-view-card,
+  body.sigaa-ux-graduacao-componente-view-active .sigaa-ux-actions-footer {
+    width: calc(100% - 24px) !important;
+  }
+
+  body.sigaa-ux-graduacao-componente-view-active #conteudo > h2.sigaa-ux-breadcrumb {
+    margin: 14px auto !important;
+    padding: 12px 14px !important;
+    font-size: 15px !important;
+  }
+
+  /* Dados Gerais empilhados */
+  body.sigaa-ux-graduacao-componente-view-active table.visualizacao,
+  body.sigaa-ux-graduacao-componente-view-active table.visualizacao > tbody {
+    display: block !important;
+    width: 100% !important;
+  }
+
+  body.sigaa-ux-graduacao-componente-view-active table.visualizacao > caption {
+    display: block !important;
+    width: 100% !important;
+    box-sizing: border-box !important;
+  }
+
+  body.sigaa-ux-graduacao-componente-view-active table.visualizacao > tbody > tr {
+    display: flex !important;
+    flex-direction: column !important;
+    width: 100% !important;
+    box-sizing: border-box !important;
+  }
+
+  body.sigaa-ux-graduacao-componente-view-active table.visualizacao > tbody > tr > th,
+  body.sigaa-ux-graduacao-componente-view-active table.visualizacao > tbody > tr > td {
+    display: block !important;
+    width: 100% !important;
+    text-align: left !important;
+    box-sizing: border-box !important;
+  }
+
+  body.sigaa-ux-graduacao-componente-view-active table.visualizacao > tbody > tr > th {
+    padding: 10px 14px 4px !important;
+    border-bottom: 0 !important;
+    font-size: 12px !important;
+  }
+
+  body.sigaa-ux-graduacao-componente-view-active table.visualizacao > tbody > tr > td {
+    padding: 4px 14px 12px !important;
+  }
+
+  body.sigaa-ux-graduacao-componente-view-active table.visualizacao > tbody > tr > td[colspan="2"] {
+    padding: 12px !important;
+  }
+
+  /* Cargas Horárias */
+  body.sigaa-ux-graduacao-componente-view-active .sigaa-ux-inline-help {
+    width: 38px !important;
+    height: 38px !important;
+  }
+
+  body.sigaa-ux-graduacao-componente-view-active .popUp {
+    right: 0 !important;
+    left: auto !important;
+    max-width: min(280px, 80vw) !important;
+  }
+
+  /* Currículos em cards */
+  body.sigaa-ux-graduacao-componente-view-active #listaCurriculosComponente thead {
+    display: none !important;
+  }
+
+  body.sigaa-ux-graduacao-componente-view-active #listaCurriculosComponente,
+  body.sigaa-ux-graduacao-componente-view-active #listaCurriculosComponente tbody {
+    display: block !important;
+    width: 100% !important;
+  }
+
+  body.sigaa-ux-graduacao-componente-view-active #listaCurriculosComponente > caption {
+    display: block !important;
+    width: 100% !important;
+    box-sizing: border-box !important;
+  }
+
+  body.sigaa-ux-graduacao-componente-view-active #listaCurriculosComponente tbody tr {
+    display: flex !important;
+    flex-direction: column !important;
+    padding: 10px 14px !important;
+    border-bottom: 1px solid var(--sigaa-ux-line) !important;
+  }
+
+  body.sigaa-ux-graduacao-componente-view-active #listaCurriculosComponente tbody td[data-label] {
+    display: flex !important;
+    align-items: center !important;
+    justify-content: space-between !important;
+    gap: 10px !important;
+    padding: 4px 0 !important;
+    border: 0 !important;
+    text-align: right !important;
+  }
+
+  body.sigaa-ux-graduacao-componente-view-active #listaCurriculosComponente tbody td[data-label]::before {
+    content: attr(data-label) !important;
+    flex-shrink: 0 !important;
+    font-size: 12px !important;
+    font-weight: 700 !important;
+    color: var(--sigaa-ux-muted) !important;
+    text-align: left !important;
+  }
+
+  body.sigaa-ux-graduacao-componente-view-active .sigaa-ux-actions-footer {
+    flex-direction: column !important;
+  }
+
+  body.sigaa-ux-graduacao-componente-view-active .sigaa-ux-back-btn,
+  body.sigaa-ux-graduacao-componente-view-active .sigaa-ux-back-link {
+    width: 100% !important;
+    min-height: 44px !important;
+    box-sizing: border-box !important;
+  }
+}
