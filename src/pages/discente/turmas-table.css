@@ -11,6 +11,10 @@
    ============================================================================= */
 
 /* ── Tabela (todas as larguras): zebra e linha de semestre ──────────────────── */
+body.sigaa-ux-discente-active table.sigaa-ux-classes-table tbody tr.sigaa-ux-spacer-row {
+  display: none !important;
+}
+
 body.sigaa-ux-discente-active table.sigaa-ux-classes-table tbody tr td {
   background: var(--sigaa-ux-surface) !important;
 }

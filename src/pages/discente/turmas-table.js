@@ -58,6 +58,11 @@
     let n = 0;
     Array.from(table.rows).forEach((row) => {
       if (row.querySelector("th") && !row.querySelector("td")) return; // cabeçalho
+      if (!row.querySelector("a, button, input") && !row.textContent.replace(/\u00a0/g, "").trim()) {
+        row.classList.add("sigaa-ux-spacer-row");
+        return;
+      }
+      row.classList.remove("sigaa-ux-spacer-row");
       if (isGroupRow(row)) {
         if (!row.classList.contains("sigaa-ux-row-group")) row.classList.add("sigaa-ux-row-group");
         n = 0;

@@ -1,0 +1,244 @@
+/* =============================================================================
+   SIGAA UX — Portal do Discente · Minhas Atividades e Fórum do Curso
+   Escopo: body.sigaa-ux-discente-active
+   ============================================================================= */
+
+/* ── Minhas atividades (desktop) ────────────────────────────────────────────── */
+body.sigaa-ux-discente-active #avaliacao-portal table {
+  width: 100% !important;
+  margin: 0 !important;
+  border-collapse: collapse !important;
+  background: var(--sigaa-ux-surface) !important;
+}
+
+body.sigaa-ux-discente-active #avaliacao-portal thead th {
+  padding: 10px 16px !important;
+  background: var(--sigaa-ux-surface) !important;
+  border: 0 !important;
+  border-bottom: 1px solid var(--sigaa-ux-line) !important;
+  font-size: 0.75rem !important;
+  font-weight: 700 !important;
+  letter-spacing: 0.05em !important;
+  text-transform: uppercase !important;
+  color: var(--sigaa-ux-brand-950) !important;
+}
+
+body.sigaa-ux-discente-active #avaliacao-portal tbody td[colspan] {
+  padding: 8px 16px !important;
+  background: var(--sigaa-ux-brand-50) !important;
+  color: var(--sigaa-ux-brand-950) !important;
+  font-size: 0.75rem !important;
+  font-weight: 700 !important;
+  letter-spacing: 0.05em !important;
+  border-bottom: 1px solid var(--sigaa-ux-line) !important;
+}
+
+body.sigaa-ux-discente-active #avaliacao-portal tbody tr:not(:has(> td[colspan])) > td {
+  padding: 12px 16px !important;
+  background: var(--sigaa-ux-surface) !important;
+  border-bottom: 1px solid var(--sigaa-ux-line) !important;
+  font-size: 0.875rem !important;
+  line-height: 1.45 !important;
+  color: var(--sigaa-ux-ink) !important;
+  vertical-align: middle !important;
+}
+
+body.sigaa-ux-discente-active #avaliacao-portal tbody tr:hover:not(:has(> td[colspan])) > td {
+  background: var(--sigaa-ux-brand-50) !important;
+}
+
+/* Data em destaque (tabular) */
+body.sigaa-ux-discente-active #avaliacao-portal tbody tr:not(:has(> td[colspan])) > td:nth-child(2) {
+  font-weight: 700 !important;
+  font-variant-numeric: tabular-nums !important;
+  white-space: nowrap !important;
+}
+
+body.sigaa-ux-discente-active #avaliacao-portal tbody td small {
+  font-size: 0.875rem !important;
+}
+
+body.sigaa-ux-discente-active #avaliacao-portal tbody td font {
+  color: inherit !important;
+}
+
+/* Atividades já passadas ficam discretas (contraste AA mantido) */
+body.sigaa-ux-discente-active #avaliacao-portal tbody td font[color="gray"] {
+  color: var(--sigaa-ux-muted) !important;
+}
+
+body.sigaa-ux-discente-active #avaliacao-portal tbody td strong {
+  color: var(--sigaa-ux-brand-950) !important;
+  font-weight: 700 !important;
+}
+
+body.sigaa-ux-discente-active #avaliacao-portal .sigaa-ux-activity-icon {
+  display: inline-flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  flex: 0 0 28px !important;
+  width: 28px !important;
+  min-width: 28px !important;
+  max-width: 28px !important;
+  height: 28px !important;
+  min-height: 28px !important;
+  padding: 0 !important;
+  box-sizing: border-box !important;
+  border-radius: 50% !important;
+  background: var(--sigaa-ux-warning-bg) !important;
+  border: 1px solid var(--sigaa-ux-warning-line) !important;
+  color: var(--sigaa-ux-warning-text) !important;
+}
+
+body.sigaa-ux-discente-active #avaliacao-portal .sigaa-ux-activity-icon svg {
+  display: block !important;
+  width: 16px !important;
+  height: 16px !important;
+  min-width: 16px !important;
+  max-width: none !important;
+  stroke: currentColor !important;
+  fill: none !important;
+}
+
+/* Link "Minhas avaliações não aparecem" como ação discreta e arredondada */
+body.sigaa-ux-discente-active #avaliacao-portal a.mais {
+  display: flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  min-height: 40px !important;
+  margin: 14px 16px 16px !important;
+  padding: 8px 14px !important;
+  box-sizing: border-box !important;
+  border: 1px solid var(--sigaa-ux-line) !important;
+  border-radius: var(--sigaa-ux-radius-md) !important;
+  background: var(--sigaa-ux-surface) !important;
+  color: var(--sigaa-ux-brand-950) !important;
+  font-size: 0.8125rem !important;
+  font-weight: 650 !important;
+  text-align: center !important;
+  text-decoration: none !important;
+  transition: background var(--sigaa-ux-transition), border-color var(--sigaa-ux-transition) !important;
+}
+
+body.sigaa-ux-discente-active #avaliacao-portal a.mais:hover {
+  background: var(--sigaa-ux-brand-50) !important;
+  border-color: var(--sigaa-ux-brand-950) !important;
+}
+
+/* ── Fórum do curso (desktop): remove colunas vazias e sobras legadas ───────── */
+body.sigaa-ux-discente-active #forum-portal br {
+  display: none !important;
+}
+
+body.sigaa-ux-discente-active #forum-portal table.listagem {
+  width: calc(100% - 32px) !important;
+  margin: 0 16px 16px !important;
+  border: 1px solid var(--sigaa-ux-line) !important;
+  border-radius: var(--sigaa-ux-radius-md) !important;
+  border-collapse: separate !important;
+  border-spacing: 0 !important;
+  overflow: hidden !important;
+  background: var(--sigaa-ux-surface) !important;
+  box-shadow: none !important;
+}
+
+body.sigaa-ux-discente-active #forum-portal table.listagem thead th {
+  padding: 10px 14px !important;
+  background: var(--sigaa-ux-brand-50) !important;
+  border: 0 !important;
+  border-bottom: 1px solid var(--sigaa-ux-line) !important;
+  color: var(--sigaa-ux-brand-950) !important;
+  font-size: 0.75rem !important;
+  font-weight: 700 !important;
+  letter-spacing: 0.05em !important;
+  text-transform: uppercase !important;
+}
+
+/* Colunas extras vazias do SIGAA (th 6 e 7) causavam a "sobra" cinza à direita */
+body.sigaa-ux-discente-active #forum-portal table.listagem thead th:nth-child(n+6),
+body.sigaa-ux-discente-active #forum-portal table.listagem tbody td:nth-child(n+6) {
+  display: none !important;
+}
+
+body.sigaa-ux-discente-active #forum-portal table.listagem tbody tr,
+body.sigaa-ux-discente-active #forum-portal table.listagem tbody tr.linhaPar,
+body.sigaa-ux-discente-active #forum-portal table.listagem tbody tr.linhaImpar {
+  background: var(--sigaa-ux-surface) !important;
+}
+
+body.sigaa-ux-discente-active #forum-portal table.listagem tbody td {
+  padding: 12px 14px !important;
+  background: var(--sigaa-ux-surface) !important;
+  border: 0 !important;
+  border-bottom: 1px solid var(--sigaa-ux-line) !important;
+  vertical-align: middle !important;
+}
+
+body.sigaa-ux-discente-active #forum-portal table.listagem tbody tr:last-child td {
+  border-bottom: 0 !important;
+}
+
+body.sigaa-ux-discente-active #forum-portal table.listagem tbody tr:hover td {
+  background: var(--sigaa-ux-brand-50) !important;
+}
+
+body.sigaa-ux-discente-active #forum-portal table.listagem tbody td:nth-child(5) {
+  width: 44px !important;
+  text-align: center !important;
+}
+
+/* ── Mobile ─────────────────────────────────────────────────────────────────── */
+@media (max-width: 768px) {
+  body.sigaa-ux-discente-active #avaliacao-portal .sigaa-ux-cell-empty {
+    display: none !important;
+  }
+
+  /* Ícone de "atividade na semana": selo compacto (ícone + rótulo) no topo do cartão */
+  body.sigaa-ux-discente-active #avaliacao-portal tbody tr:not(:has(> td[colspan])) > td:first-child:not(.sigaa-ux-cell-empty) {
+    display: flex !important;
+    align-items: center !important;
+    justify-content: flex-start !important;
+    gap: 8px !important;
+    padding: 12px 14px 4px !important;
+    border-bottom: 0 !important;
+    background: transparent !important;
+  }
+
+  body.sigaa-ux-discente-active #avaliacao-portal tbody tr:not(:has(> td[colspan])) > td:first-child::before {
+    display: none !important;
+  }
+
+  body.sigaa-ux-discente-active #avaliacao-portal tbody tr:not(:has(> td[colspan])) > td:first-child:has(.sigaa-ux-activity-icon)::after {
+    content: "Atividade na semana";
+    font-size: 0.75rem;
+    font-weight: 700;
+    letter-spacing: 0.03em;
+    color: var(--sigaa-ux-warning-text);
+  }
+
+  body.sigaa-ux-discente-active #avaliacao-portal tbody tr:not(:has(> td[colspan])) > td:nth-child(2) {
+    white-space: normal !important;
+  }
+
+  body.sigaa-ux-discente-active #avaliacao-portal a.mais {
+    margin: 4px 14px 14px !important;
+  }
+
+  body.sigaa-ux-discente-active #forum-portal table.listagem {
+    width: 100% !important;
+    margin: 0 !important;
+    border: 0 !important;
+    border-radius: 0 !important;
+    overflow: visible !important;
+    background: transparent !important;
+  }
+
+  body.sigaa-ux-discente-active #forum-portal table.listagem tbody td:nth-child(5) {
+    width: 100% !important;
+    text-align: right !important;
+  }
+
+  body.sigaa-ux-discente-active #forum-portal table.listagem tbody td:nth-child(5)::before {
+    content: "ACOMPANHAR" !important;
+  }
+}

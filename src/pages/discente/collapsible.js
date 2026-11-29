@@ -157,7 +157,7 @@
       scope._sigaaHome = document.createComment("sigaa-ux-updates-home");
       scope.parentNode.insertBefore(scope._sigaaHome, scope);
     }
-    if (mq.matches && news && news.parentNode) {
+    if (news && news.parentNode) {
       if (news.nextSibling !== scope) news.parentNode.insertBefore(scope, news.nextSibling);
     } else if (scope._sigaaHome.parentNode && scope._sigaaHome.nextSibling !== scope) {
       scope._sigaaHome.parentNode.insertBefore(scope, scope._sigaaHome.nextSibling);

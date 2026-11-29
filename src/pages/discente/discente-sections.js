@@ -221,6 +221,11 @@ window.SigaaUX.DiscenteSections = (() => {
     if (avaliacao) {
       avaliacao.classList.add("sigaa-ux-panel", "sigaa-ux-atividades-panel");
       avaliacao.querySelectorAll("table").forEach(function(t) { t.classList.add("sigaa-ux-table"); });
+      avaliacao.querySelectorAll("tbody td").forEach(function(td) {
+        if (!td.children.length && !td.textContent.replace(/\u00a0/g, "").trim()) {
+          td.classList.add("sigaa-ux-cell-empty");
+        }
+      });
       avaliacao.querySelectorAll('img[src*="prova_semana"]').forEach(function(img) {
         var icon = SigaaUX.Icons.makeIcon("clock", "sigaa-ux-activity-icon");
         icon.setAttribute("title", img.getAttribute("title") || "Atividade na semana");

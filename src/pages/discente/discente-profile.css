@@ -152,10 +152,10 @@ body.sigaa-ux-discente-active a.sigaa-ux-profile-link {
   align-items: center !important;
   gap: 6px !important;
   padding: 5px 8px !important;
-  background: #f8fafc !important;
-  border: 1px solid #e2e8f0 !important;
+  background: var(--sigaa-ux-surface) !important;
+  border: 1px solid var(--sigaa-ux-line) !important;
   border-radius: 6px !important;
-  color: #111827 !important;
+  color: var(--sigaa-ux-ink) !important;
   font-size: 0.725rem !important;
   font-weight: 600 !important;
   text-decoration: none !important;
@@ -168,10 +168,10 @@ body.sigaa-ux-discente-active a.sigaa-ux-profile-link {
 
 body.sigaa-ux-discente-active .pessoal-docente ul li a:hover,
 body.sigaa-ux-discente-active a.sigaa-ux-profile-link:hover {
-  background: #f1f5f9 !important;
-  border-color: #94a3b8 !important;
-  color: #000000 !important;
-  box-shadow: 0 1px 2px rgba(0, 0, 0, 0.05) !important;
+  background: var(--sigaa-ux-brand-50) !important;
+  border-color: var(--sigaa-ux-brand-950) !important;
+  color: var(--sigaa-ux-brand-950) !important;
+  box-shadow: var(--sigaa-ux-shadow-sm) !important;
 }
 
 body.sigaa-ux-discente-active .sigaa-ux-profile-link-icon {
@@ -184,7 +184,7 @@ body.sigaa-ux-discente-active .sigaa-ux-profile-link-icon {
 body.sigaa-ux-discente-active .sigaa-ux-profile-link-icon svg {
   width: 13px !important;
   height: 13px !important;
-  stroke: #111827 !important;
+  stroke: var(--sigaa-ux-brand-950) !important;
   stroke-width: 2 !important;
   fill: none !important;
 }
@@ -211,7 +211,7 @@ body.sigaa-ux-discente-active .sigaa-ux-profile-name {
   display: block !important;
   font-size: 0.875rem !important;
   font-weight: 700 !important;
-  color: #111827 !important;
+  color: var(--sigaa-ux-brand-950) !important;
   margin-bottom: 6px !important;
   letter-spacing: 0.01em !important;
   text-transform: uppercase !important;
@@ -270,10 +270,10 @@ body.sigaa-ux-discente-active #form_links #agenda-docente input[type="image"]:ho
 body.sigaa-ux-discente-active #form_links #agenda-docente a:hover,
 body.sigaa-ux-discente-active a.sigaa-ux-quicklink-item:hover,
 body.sigaa-ux-discente-active input.sigaa-ux-quicklink-item:hover {
-  background: #f8fafc !important;
-  border-color: #94a3b8 !important;
+  background: var(--sigaa-ux-brand-50) !important;
+  border-color: var(--sigaa-ux-brand-950) !important;
   transform: translateY(-1px) !important;
-  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.06) !important;
+  box-shadow: var(--sigaa-ux-shadow-sm) !important;
 }
 
 body.sigaa-ux-discente-active #form_links #agenda-docente img,
@@ -307,15 +307,16 @@ body.sigaa-ux-discente-active #perfil-docente > p a[href*="proen"] {
   align-items: center !important;
   justify-content: center !important;
   gap: 6px !important;
+  min-height: 36px !important;
   padding: 6px 10px !important;
-  background: #ffffff !important;
-  border: 1px solid #e5e7eb !important;
-  border-radius: 6px !important;
-  color: #111827 !important;
+  background: var(--sigaa-ux-surface) !important;
+  border: 1px solid var(--sigaa-ux-line) !important;
+  border-radius: 8px !important;
+  color: var(--sigaa-ux-brand-950) !important;
   font-size: 0.725rem !important;
   font-weight: 600 !important;
   text-decoration: none !important;
-  box-shadow: 0 1px 2px rgba(0, 0, 0, 0.04) !important;
+  box-shadow: var(--sigaa-ux-shadow-sm) !important;
   transition: all 0.15s ease !important;
   box-sizing: border-box !important;
   width: 100% !important;
@@ -325,10 +326,10 @@ body.sigaa-ux-discente-active a.sigaa-ux-regulatory-link:hover,
 body.sigaa-ux-discente-active #perfil-docente > p a[href*="regulamento"]:hover,
 body.sigaa-ux-discente-active #perfil-docente > p a[href*="calendario"]:hover,
 body.sigaa-ux-discente-active #perfil-docente > p a[href*="proen"]:hover {
-  background: #f8fafc !important;
-  border-color: #94a3b8 !important;
-  color: #000000 !important;
-  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.08) !important;
+  background: var(--sigaa-ux-brand-50) !important;
+  border-color: var(--sigaa-ux-brand-950) !important;
+  color: var(--sigaa-ux-brand-900) !important;
+  box-shadow: var(--sigaa-ux-shadow-sm) !important;
 }
 
 body.sigaa-ux-discente-active .sigaa-ux-regulatory-icon {
@@ -341,7 +342,7 @@ body.sigaa-ux-discente-active .sigaa-ux-regulatory-icon {
 body.sigaa-ux-discente-active .sigaa-ux-regulatory-icon svg {
   width: 15px !important;
   height: 15px !important;
-  stroke: #111827 !important;
+  stroke: var(--sigaa-ux-brand-950) !important;
   stroke-width: 2 !important;
   fill: none !important;
 }
@@ -349,7 +350,7 @@ body.sigaa-ux-discente-active .sigaa-ux-regulatory-icon svg {
 /* ── 5. Painel de Dados Institucionais (#agenda-docente) ─────────────── */
 body.sigaa-ux-discente-active .sigaa-ux-institutional-panel,
 body.sigaa-ux-discente-active #perfil-docente > #agenda-docente:last-of-type {
-  background: #ffffff !important;
+  background: var(--sigaa-ux-surface) !important;
   border: 1px solid var(--sigaa-ux-line) !important;
   border-radius: var(--sigaa-ux-radius-lg) !important;
   box-shadow: var(--sigaa-ux-shadow-sm) !important;
@@ -366,9 +367,9 @@ body.sigaa-ux-discente-active #perfil-docente > #agenda-docente:last-of-type h4 
   font-weight: 700 !important;
   letter-spacing: 0.04em !important;
   text-transform: uppercase !important;
-  color: #111827 !important;
-  background: #f8fafc !important;
-  border-bottom: 1px solid var(--sigaa-ux-line) !important;
+  color: var(--sigaa-ux-surface) !important;
+  background: var(--sigaa-ux-brand-950) !important;
+  border-bottom: 1px solid var(--sigaa-ux-brand-900) !important;
   display: flex !important;
   align-items: center !important;
   gap: 8px !important;
@@ -384,7 +385,7 @@ body.sigaa-ux-discente-active .sigaa-ux-heading-icon {
 body.sigaa-ux-discente-active .sigaa-ux-heading-icon svg {
   width: 16px !important;
   height: 16px !important;
-  stroke: #111827 !important;
+  stroke: var(--sigaa-ux-surface) !important;
   stroke-width: 2 !important;
   fill: none !important;
 }
@@ -437,23 +438,40 @@ body.sigaa-ux-discente-active .sigaa-ux-status-active {
 }
 
 /* Divisores de seção interna: Índices Acadêmicos e Integralizações */
-body.sigaa-ux-discente-active .sigaa-ux-institutional-panel td[style*="italic"],
-body.sigaa-ux-discente-active #perfil-docente td[style*="italic"],
-body.sigaa-ux-discente-active .sigaa-ux-institutional-panel center,
-body.sigaa-ux-discente-active #perfil-docente i center {
-  display: block !important;
+body.sigaa-ux-discente-active .sigaa-ux-institutional-panel td[colspan]:has(i),
+body.sigaa-ux-discente-active .sigaa-ux-institutional-panel td[colspan]:has(center),
+body.sigaa-ux-discente-active .sigaa-ux-institutional-panel td[style*="italic"] {
+  display: table-cell !important;
+  width: 100% !important;
   padding: 8px 16px !important;
-  background: var(--sigaa-ux-surface-soft) !important;
+  background: var(--sigaa-ux-brand-50) !important;
   font-weight: 700 !important;
   font-size: 0.75rem !important;
   text-transform: uppercase !important;
   letter-spacing: 0.05em !important;
-  color: var(--sigaa-ux-ink) !important;
+  color: var(--sigaa-ux-brand-950) !important;
   font-style: normal !important;
   text-align: left !important;
   border-top: 1px solid var(--sigaa-ux-line) !important;
   border-bottom: 1px solid var(--sigaa-ux-line) !important;
-  margin: 6px 0 !important;
+  box-sizing: border-box !important;
+}
+
+body.sigaa-ux-discente-active .sigaa-ux-institutional-panel center,
+body.sigaa-ux-discente-active #perfil-docente i center {
+  display: block !important;
+  width: 100% !important;
+  padding: 0 !important;
+  margin: 0 !important;
+  background: transparent !important;
+  font-weight: 700 !important;
+  font-size: 0.75rem !important;
+  text-transform: uppercase !important;
+  letter-spacing: 0.05em !important;
+  color: var(--sigaa-ux-brand-950) !important;
+  font-style: normal !important;
+  text-align: left !important;
+  border: 0 !important;
 }
 
 /* Tabela de Índices Acadêmicos */

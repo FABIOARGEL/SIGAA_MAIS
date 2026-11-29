@@ -8,12 +8,12 @@ body.sigaa-ux-discente-active #main-docente.sigaa-ux-main-enriched {
   flex-direction: column;
   gap: 16px;
   padding: 16px 0;
-  color: #111827 !important;
+  color: var(--sigaa-ux-ink) !important;
 }
 
 /* Card base para todas as seções */
 body.sigaa-ux-discente-active .sigaa-ux-panel {
-  background: #ffffff !important;
+  background: var(--sigaa-ux-surface) !important;
   border: 1px solid var(--sigaa-ux-line) !important;
   border-radius: var(--sigaa-ux-radius-lg) !important;
   box-shadow: var(--sigaa-ux-shadow-sm) !important;
@@ -25,7 +25,7 @@ body.sigaa-ux-discente-active .sigaa-ux-panel:hover {
   box-shadow: var(--sigaa-ux-shadow-md) !important;
 }
 
-/* Cabeçalho de seção */
+/* Cabeçalho de seção (Verde institucional UFOPA + texto branco) */
 body.sigaa-ux-discente-active .sigaa-ux-panel h4.sigaa-ux-panel-heading,
 body.sigaa-ux-discente-active .sigaa-ux-panel .simple-panel > h4,
 body.sigaa-ux-discente-active .sigaa-ux-panel > .simple-panel > h4 {
@@ -35,9 +35,9 @@ body.sigaa-ux-discente-active .sigaa-ux-panel > .simple-panel > h4 {
   font-weight: 700 !important;
   letter-spacing: 0.04em !important;
   text-transform: uppercase !important;
-  color: #111827 !important;
-  background: #f8fafc !important;
-  border-bottom: 1px solid var(--sigaa-ux-line) !important;
+  color: var(--sigaa-ux-surface) !important;
+  background: var(--sigaa-ux-brand-950) !important;
+  border-bottom: 1px solid var(--sigaa-ux-brand-900) !important;
   font-family: var(--sigaa-ux-font) !important;
 }
 
@@ -46,19 +46,21 @@ body.sigaa-ux-discente-active .sigaa-ux-news-panel td,
 body.sigaa-ux-discente-active .sigaa-ux-news-panel p,
 body.sigaa-ux-discente-active .sigaa-ux-news-panel span {
   font-size: 0.875rem !important;
-  color: #111827 !important;
+  color: var(--sigaa-ux-ink) !important;
   line-height: 1.5 !important;
 }
 
 body.sigaa-ux-discente-active .sigaa-ux-news-panel a {
-  color: #111827 !important;
+  color: var(--sigaa-ux-brand-950) !important;
   text-decoration: underline !important;
+  text-decoration-color: var(--sigaa-ux-brand-200) !important;
   font-weight: 600 !important;
 }
 
 body.sigaa-ux-discente-active .sigaa-ux-news-panel a:hover {
   text-decoration: underline !important;
-  color: #000000 !important;
+  color: var(--sigaa-ux-brand-900) !important;
+  text-decoration-color: var(--sigaa-ux-brand-900) !important;
 }
 
 /* Tabelas redesenhadas */
@@ -67,11 +69,11 @@ body.sigaa-ux-discente-active .sigaa-ux-table {
   border-collapse: collapse !important;
   font-size: 0.875rem !important;
   font-family: var(--sigaa-ux-font) !important;
-  color: #111827 !important;
+  color: var(--sigaa-ux-ink) !important;
 }
 
 body.sigaa-ux-discente-active .sigaa-ux-table thead tr {
-  background: #f1f5f9 !important;
+  background: var(--sigaa-ux-surface) !important;
   border-bottom: 1px solid var(--sigaa-ux-line) !important;
 }
 
@@ -81,15 +83,19 @@ body.sigaa-ux-discente-active .sigaa-ux-table thead th {
   font-weight: 700 !important;
   letter-spacing: 0.05em !important;
   text-transform: uppercase !important;
-  color: #111827 !important;
+  color: var(--sigaa-ux-brand-950) !important;
+  background: var(--sigaa-ux-surface) !important;
   border: none !important;
   text-align: left !important;
 }
 
-body.sigaa-ux-discente-active .sigaa-ux-table tbody td {
+body.sigaa-ux-discente-active .sigaa-ux-table tbody tr td,
+body.sigaa-ux-discente-active .sigaa-ux-table tbody tr.linhaPar td,
+body.sigaa-ux-discente-active .sigaa-ux-table tbody tr.linhaImpar td {
   padding: 10px 14px !important;
   border-bottom: 1px solid var(--sigaa-ux-line) !important;
-  color: #111827 !important;
+  background: var(--sigaa-ux-surface) !important;
+  color: var(--sigaa-ux-ink) !important;
   vertical-align: middle !important;
 }
 
@@ -97,16 +103,18 @@ body.sigaa-ux-discente-active .sigaa-ux-table tbody tr:last-child td {
   border-bottom: none !important;
 }
 
-body.sigaa-ux-discente-active .sigaa-ux-table tbody tr:hover td {
-  background: #f8fafc !important;
+body.sigaa-ux-discente-active .sigaa-ux-table tbody tr:hover td,
+body.sigaa-ux-discente-active .sigaa-ux-table tbody tr.linhaPar:hover td,
+body.sigaa-ux-discente-active .sigaa-ux-table tbody tr.linhaImpar:hover td {
+  background: var(--sigaa-ux-brand-50) !important;
 }
 
 /* Linha de agrupamento por semestre */
 body.sigaa-ux-discente-active .sigaa-ux-table tbody tr.agrupador td,
 body.sigaa-ux-discente-active .sigaa-ux-table tbody tr[class*="grupo"] td,
 body.sigaa-ux-discente-active .sigaa-ux-table tbody tr td[colspan] {
-  background: #f8fafc !important;
-  color: #111827 !important;
+  background: var(--sigaa-ux-brand-50) !important;
+  color: var(--sigaa-ux-brand-950) !important;
   font-weight: 700 !important;
   font-size: 0.75rem !important;
   letter-spacing: 0.04em !important;
@@ -117,44 +125,98 @@ body.sigaa-ux-discente-active .sigaa-ux-table tbody tr td[colspan] {
 
 /* Links dentro das tabelas */
 body.sigaa-ux-discente-active .sigaa-ux-table a {
-  color: #111827 !important;
+  color: var(--sigaa-ux-brand-950) !important;
   text-decoration: underline !important;
-  text-decoration-color: #cbd5e1 !important;
+  text-decoration-color: var(--sigaa-ux-brand-200) !important;
   text-underline-offset: 2px !important;
   font-weight: 600 !important;
 }
 
 body.sigaa-ux-discente-active .sigaa-ux-table a:hover {
-  color: #000000 !important;
-  text-decoration-color: #000000 !important;
+  color: var(--sigaa-ux-brand-900) !important;
+  text-decoration-color: var(--sigaa-ux-brand-900) !important;
 }
 
 /* ── Turmas do semestre ───────────────────────────────────────── */
-/* Rotator de últimas atualizações */
-body.sigaa-ux-discente-active .sigaa-ux-updates-rotator {
-  background: #f8fafc !important;
+/* Rotator de últimas atualizações — remove qualquer cinza legado e largura fixa do SIGAA */
+body.sigaa-ux-discente-active .sigaa-ux-updates-rotator,
+body.sigaa-ux-discente-active #turmas-portal .rotator,
+body.sigaa-ux-discente-active #turmas-portal #atualizacoes-turma {
+  position: relative !important;
+  width: 100% !important;
+  max-width: 100% !important;
+  height: auto !important;
+  min-height: 48px !important;
+  overflow: visible !important;
+  background: var(--sigaa-ux-surface) !important;
   border-bottom: 1px solid var(--sigaa-ux-line) !important;
   padding: 10px 16px !important;
+  box-sizing: border-box !important;
+}
+
+body.sigaa-ux-discente-active .sigaa-ux-updates-rotator > div,
+body.sigaa-ux-discente-active #turmas-portal .rotator > div,
+body.sigaa-ux-discente-active #atualizacoes-turma > div {
+  position: relative !important;
+  top: auto !important;
+  left: auto !important;
+  width: 100% !important;
+  max-width: 100% !important;
+  height: auto !important;
+  background: var(--sigaa-ux-surface) !important;
+  border: 0 !important;
+  box-shadow: none !important;
+  box-sizing: border-box !important;
+}
+
+body.sigaa-ux-discente-active .sigaa-ux-updates-rotator table,
+body.sigaa-ux-discente-active #turmas-portal .rotator table,
+body.sigaa-ux-discente-active #atualizacoes-turma table {
+  width: 100% !important;
+  border-collapse: collapse !important;
+  background: var(--sigaa-ux-surface) !important;
+}
+
+body.sigaa-ux-discente-active .sigaa-ux-updates-rotator tr,
+body.sigaa-ux-discente-active #turmas-portal .rotator tr,
+body.sigaa-ux-discente-active #atualizacoes-turma tr {
+  background: var(--sigaa-ux-surface) !important;
+}
+
+body.sigaa-ux-discente-active .sigaa-ux-updates-rotator th,
+body.sigaa-ux-discente-active #turmas-portal .rotator th,
+body.sigaa-ux-discente-active #atualizacoes-turma th,
+body.sigaa-ux-discente-active #turmas-portal table th {
+  background: var(--sigaa-ux-surface) !important;
+  color: var(--sigaa-ux-brand-950) !important;
+  border-bottom: 1px solid var(--sigaa-ux-line) !important;
+  padding: 8px 16px !important;
+  font-size: 0.75rem !important;
+  font-weight: 700 !important;
+  letter-spacing: 0.04em !important;
+  text-transform: uppercase !important;
+  text-align: left !important;
 }
 
 body.sigaa-ux-discente-active .sigaa-ux-updates-rotator td {
-  padding: 4px 8px 4px 0 !important;
-  font-size: 0.8rem !important;
-  color: #374151 !important;
+  padding: 10px 16px !important;
+  font-size: 0.85rem !important;
+  color: var(--sigaa-ux-ink) !important;
+  background: var(--sigaa-ux-surface) !important;
   border: none !important;
   vertical-align: top !important;
 }
 
 body.sigaa-ux-discente-active .sigaa-ux-updates-rotator a {
-  color: #111827 !important;
+  color: var(--sigaa-ux-brand-950) !important;
   font-weight: 600 !important;
   text-decoration: underline !important;
-  text-decoration-color: #cbd5e1 !important;
+  text-decoration-color: var(--sigaa-ux-brand-200) !important;
 }
 
 body.sigaa-ux-discente-active .sigaa-ux-updates-rotator a:hover {
-  color: #000000 !important;
-  text-decoration-color: #000000 !important;
+  color: var(--sigaa-ux-brand-900) !important;
+  text-decoration-color: var(--sigaa-ux-brand-900) !important;
 }
 
 /* Controles do rotator (“<<” Parar “>>”) */
@@ -162,13 +224,13 @@ body.sigaa-ux-discente-active .sigaa-ux-turmas-panel div[class*="controles"],
 body.sigaa-ux-discente-active .sigaa-ux-turmas-panel .rotator-controls {
   padding: 6px 16px !important;
   font-size: 0.75rem !important;
-  color: #374151 !important;
-  background: #f8fafc !important;
+  color: var(--sigaa-ux-muted) !important;
+  background: var(--sigaa-ux-surface) !important;
 }
 
 body.sigaa-ux-discente-active .sigaa-ux-turmas-panel div[class*="controles"] a,
 body.sigaa-ux-discente-active .sigaa-ux-turmas-panel .rotator-controls a {
-  color: #111827 !important;
+  color: var(--sigaa-ux-brand-950) !important;
   margin: 0 4px !important;
   font-weight: 700 !important;
   text-decoration: none !important;
@@ -205,21 +267,21 @@ body.sigaa-ux-discente-active .sigaa-ux-forum-panel a[href*="forum"] {
   display: inline-block !important;
   font-size: 0.8rem !important;
   font-weight: 600 !important;
-  color: #111827 !important;
+  color: var(--sigaa-ux-brand-950) !important;
   padding: 5px 12px !important;
   margin: 8px 8px 0 16px !important;
-  border: 1px solid #d1d5db !important;
+  border: 1px solid var(--sigaa-ux-line) !important;
   border-radius: var(--sigaa-ux-radius-sm) !important;
-  background: #ffffff !important;
+  background: var(--sigaa-ux-surface) !important;
   text-decoration: none !important;
-  transition: background var(--sigaa-ux-transition), color var(--sigaa-ux-transition) !important;
+  transition: background var(--sigaa-ux-transition), color var(--sigaa-ux-transition), border-color var(--sigaa-ux-transition) !important;
 }
 
 body.sigaa-ux-discente-active .sigaa-ux-forum-panel > .simple-panel > a:hover,
 body.sigaa-ux-discente-active .sigaa-ux-forum-panel a[href*="forum"]:hover {
-  background: #f1f5f9 !important;
-  color: #000000 !important;
-  border-color: #94a3b8 !important;
+  background: var(--sigaa-ux-brand-50) !important;
+  color: var(--sigaa-ux-brand-900) !important;
+  border-color: var(--sigaa-ux-brand-950) !important;
 }
 
 /* Responsive */
@@ -233,6 +295,22 @@ body.sigaa-ux-discente-active .sigaa-ux-forum-panel a[href*="forum"]:hover {
   body.sigaa-ux-discente-active .sigaa-ux-table tbody td {
     padding: 8px 10px !important;
     font-size: 0.8rem !important;
+  }
+
+  body.sigaa-ux-discente-active .sigaa-ux-btn,
+  body.sigaa-ux-discente-active .sigaa-ux-news-ctrl-btn,
+  body.sigaa-ux-discente-active #turmas-portal a[class*="rotator-"] {
+    min-height: 38px !important;
+  }
+
+  body.sigaa-ux-discente-active .sigaa-ux-news-btn-prev,
+  body.sigaa-ux-discente-active .sigaa-ux-news-btn-pause,
+  body.sigaa-ux-discente-active .sigaa-ux-news-btn-next,
+  body.sigaa-ux-discente-active #turmas-portal a.rotator-prev,
+  body.sigaa-ux-discente-active #turmas-portal a.rotator-next {
+    width: 38px !important;
+    min-width: 38px !important;
+    height: 38px !important;
   }
 }
 
@@ -276,34 +354,34 @@ body.sigaa-ux-discente-active .sigaa-ux-btn .sigaa-ux-btn-icon svg {
 
 /* Botão Secundário / Outline */
 body.sigaa-ux-discente-active .sigaa-ux-btn-secondary {
-  background: #ffffff !important;
-  border: 1px solid #d1d5db !important;
-  color: #111827 !important;
+  background: var(--sigaa-ux-surface) !important;
+  border: 1px solid var(--sigaa-ux-line) !important;
+  color: var(--sigaa-ux-brand-950) !important;
 }
 
 body.sigaa-ux-discente-active .sigaa-ux-btn-secondary:hover {
-  background: #f8fafc !important;
-  border-color: #94a3b8 !important;
-  color: #000000 !important;
-  box-shadow: 0 2px 4px rgba(0,0,0,0.08) !important;
+  background: var(--sigaa-ux-brand-50) !important;
+  border-color: var(--sigaa-ux-brand-950) !important;
+  color: var(--sigaa-ux-brand-900) !important;
+  box-shadow: var(--sigaa-ux-shadow-sm) !important;
 }
 
 /* Botão Primário (Fórum - Novo Tópico) */
 body.sigaa-ux-discente-active .sigaa-ux-btn-primary {
-  background: #111827 !important;
-  border: 1px solid #111827 !important;
-  color: #ffffff !important;
+  background: var(--sigaa-ux-brand-950) !important;
+  border: 1px solid var(--sigaa-ux-brand-950) !important;
+  color: var(--sigaa-ux-surface) !important;
 }
 
 body.sigaa-ux-discente-active .sigaa-ux-btn-primary:hover {
-  background: #1f2937 !important;
-  border-color: #1f2937 !important;
-  color: #ffffff !important;
-  box-shadow: 0 2px 4px rgba(0,0,0,0.12) !important;
+  background: var(--sigaa-ux-brand-900) !important;
+  border-color: var(--sigaa-ux-brand-900) !important;
+  color: var(--sigaa-ux-surface) !important;
+  box-shadow: var(--sigaa-ux-shadow-sm) !important;
 }
 
 body.sigaa-ux-discente-active .sigaa-ux-btn-primary .sigaa-ux-btn-icon svg {
-  stroke: #ffffff !important;
+  stroke: var(--sigaa-ux-surface) !important;
 }
 
 /* ── Turmas (Baixo): exatamente 3 botões: [ < ] [ Parar ] [ > ] ───────── */
@@ -312,7 +390,7 @@ body.sigaa-ux-discente-active #turmas-portal th[nowrap] {
   text-align: right !important;
   white-space: nowrap !important;
   padding: 6px 12px !important;
-  background: #f1f5f9 !important;
+  background: var(--sigaa-ux-surface) !important;
 }
 
 body.sigaa-ux-discente-active #turmas-portal a.rotator-prev,
@@ -327,16 +405,16 @@ body.sigaa-ux-discente-active .sigaa-ux-turmas-panel a[class*="rotator-"] {
   height: 28px !important;
   box-sizing: border-box !important;
   margin: 0 2px !important;
-  background: #ffffff !important;
-  border: 1px solid #d1d5db !important;
-  border-radius: 4px !important;
-  color: #111827 !important;
+  background: var(--sigaa-ux-surface) !important;
+  border: 1px solid var(--sigaa-ux-line) !important;
+  border-radius: 6px !important;
+  color: var(--sigaa-ux-brand-950) !important;
   font-family: var(--sigaa-ux-font) !important;
   font-size: 0.75rem !important;
   font-weight: 600 !important;
   text-decoration: none !important;
   text-transform: none !important;
-  box-shadow: 0 1px 2px rgba(0,0,0,0.05) !important;
+  box-shadow: 0 1px 2px rgba(0,0,0,0.04) !important;
   transition: all 0.15s ease !important;
   vertical-align: middle !important;
   cursor: pointer !important;
@@ -348,11 +426,11 @@ body.sigaa-ux-discente-active #turmas-portal a.rotator-continue:hover,
 body.sigaa-ux-discente-active #turmas-portal a.rotator-next:hover,
 body.sigaa-ux-discente-active .sigaa-ux-turmas-panel a.sigaa-ux-rotator-btn:hover,
 body.sigaa-ux-discente-active .sigaa-ux-turmas-panel a[class*="rotator-"]:hover {
-  background: #f1f5f9 !important;
-  border-color: #94a3b8 !important;
-  color: #000000 !important;
+  background: var(--sigaa-ux-brand-50) !important;
+  border-color: var(--sigaa-ux-brand-950) !important;
+  color: var(--sigaa-ux-brand-900) !important;
   text-decoration: none !important;
-  box-shadow: 0 2px 4px rgba(0,0,0,0.08) !important;
+  box-shadow: var(--sigaa-ux-shadow-sm) !important;
 }
 
 /* Botões de seta < e >: quadrados 28px com SVG */
@@ -372,7 +450,7 @@ body.sigaa-ux-discente-active .sigaa-ux-turmas-panel a.sigaa-ux-rotator-prev svg
 body.sigaa-ux-discente-active .sigaa-ux-turmas-panel a.sigaa-ux-rotator-next svg {
   width: 14px !important;
   height: 14px !important;
-  stroke: #111827 !important;
+  stroke: var(--sigaa-ux-brand-950) !important;
   stroke-width: 2.2 !important;
   fill: none !important;
   display: block !important;
@@ -388,7 +466,7 @@ body.sigaa-ux-discente-active .sigaa-ux-turmas-panel a.rotator-continue {
   width: auto !important;
   min-width: 58px !important;
   padding: 0 10px !important;
-  color: #111827 !important;
+  color: var(--sigaa-ux-brand-950) !important;
   font-size: 0.75rem !important;
   font-weight: 600 !important;
   text-decoration: none !important;
@@ -408,7 +486,7 @@ body.sigaa-ux-discente-active #turmas-portal .mais,
 body.sigaa-ux-discente-active .sigaa-ux-turmas-panel .mais {
   display: block !important;
   padding: 12px 16px !important;
-  background: #f8fafc !important;
+  background: var(--sigaa-ux-surface) !important;
   border-top: 1px solid var(--sigaa-ux-line) !important;
   text-align: left !important;
 }
@@ -422,17 +500,17 @@ body.sigaa-ux-discente-active #forum-portal .descricaoOperacao + center {
   gap: 10px !important;
   padding: 12px 16px !important;
   margin: 0 !important;
-  background: #f8fafc !important;
+  background: var(--sigaa-ux-surface) !important;
   border-bottom: 1px solid var(--sigaa-ux-line) !important;
 }
 
 body.sigaa-ux-discente-active #forum-portal .descricaoOperacao {
   padding: 12px 16px !important;
   font-size: 0.85rem !important;
-  color: #374151 !important;
+  color: var(--sigaa-ux-muted) !important;
   line-height: 1.5 !important;
   border-bottom: 1px solid var(--sigaa-ux-line) !important;
-  background: #ffffff !important;
+  background: var(--sigaa-ux-surface) !important;
 }
 
 /* Ícones SVG e links em Minhas Atividades e Fórum */
@@ -518,23 +596,23 @@ body.sigaa-ux-discente-active #noticias-portal > p {
   box-sizing: border-box !important;
 }
 
-/* Header bar de notícias — identico ao "Últimas Atualizações" */
+/* Header bar de notícias — branco limpo com título verde UFOPA */
 body.sigaa-ux-discente-active .sigaa-ux-news-header {
   display: flex !important;
   align-items: center !important;
   justify-content: space-between !important;
-  background: #f1f5f9 !important;
-  border-bottom: 1px solid #e2e8f0 !important;
-  padding: 6px 12px !important;
-  min-height: 36px !important;
+  background: var(--sigaa-ux-surface) !important;
+  border-bottom: 1px solid var(--sigaa-ux-line) !important;
+  padding: 8px 16px !important;
+  min-height: 40px !important;
   box-sizing: border-box !important;
 }
 
 body.sigaa-ux-discente-active .sigaa-ux-news-title {
   font-size: 0.75rem !important;
   font-weight: 700 !important;
-  color: #374151 !important;
-  letter-spacing: 0.03em !important;
+  color: var(--sigaa-ux-brand-950) !important;
+  letter-spacing: 0.04em !important;
   text-transform: uppercase !important;
   flex: 1 !important;
 }
@@ -595,16 +673,16 @@ body.sigaa-ux-discente-active .sigaa-ux-news-ctrl-btn {
   height: 28px !important;
   box-sizing: border-box !important;
   margin: 0 !important;
-  background: #ffffff !important;
-  border: 1px solid #d1d5db !important;
-  border-radius: 4px !important;
-  color: #111827 !important;
+  background: var(--sigaa-ux-surface) !important;
+  border: 1px solid var(--sigaa-ux-line) !important;
+  border-radius: 6px !important;
+  color: var(--sigaa-ux-brand-950) !important;
   font-family: var(--sigaa-ux-font) !important;
   font-size: 0.75rem !important;
   font-weight: 600 !important;
   text-decoration: none !important;
   text-transform: none !important;
-  box-shadow: 0 1px 2px rgba(0, 0, 0, 0.05) !important;
+  box-shadow: 0 1px 2px rgba(0, 0, 0, 0.04) !important;
   transition: all 0.15s ease !important;
   vertical-align: middle !important;
   cursor: pointer !important;
@@ -612,14 +690,14 @@ body.sigaa-ux-discente-active .sigaa-ux-news-ctrl-btn {
 }
 
 body.sigaa-ux-discente-active .sigaa-ux-news-ctrl-btn:hover {
-  background: #f1f5f9 !important;
-  border-color: #94a3b8 !important;
-  color: #000000 !important;
-  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.08) !important;
+  background: var(--sigaa-ux-brand-50) !important;
+  border-color: var(--sigaa-ux-brand-950) !important;
+  color: var(--sigaa-ux-brand-900) !important;
+  box-shadow: var(--sigaa-ux-shadow-sm) !important;
 }
 
 body.sigaa-ux-discente-active .sigaa-ux-news-ctrl-btn:focus-visible {
-  outline: 2px solid #15803d !important;
+  outline: 2px solid var(--sigaa-ux-focus-color) !important;
   outline-offset: 1px !important;
 }
 
@@ -638,7 +716,7 @@ body.sigaa-ux-discente-active .sigaa-ux-news-btn-next svg,
 body.sigaa-ux-discente-active .sigaa-ux-news-btn-next .sigaa-ux-icon svg {
   width: 14px !important;
   height: 14px !important;
-  stroke: #111827 !important;
+  stroke: var(--sigaa-ux-brand-950) !important;
   stroke-width: 2.2 !important;
   fill: none !important;
   display: block !important;
@@ -648,21 +726,21 @@ body.sigaa-ux-discente-active .sigaa-ux-news-btn-pause svg,
 body.sigaa-ux-discente-active .sigaa-ux-news-btn-pause .sigaa-ux-icon svg {
   width: 14px !important;
   height: 14px !important;
-  stroke: #111827 !important;
+  stroke: var(--sigaa-ux-brand-950) !important;
   stroke-width: 1.5 !important;
   display: block !important;
 }
 
 body.sigaa-ux-discente-active .sigaa-ux-news-btn-pause svg rect,
 body.sigaa-ux-discente-active .sigaa-ux-news-btn-pause .sigaa-ux-icon svg rect {
-  fill: #111827 !important;
-  stroke: #111827 !important;
+  fill: var(--sigaa-ux-brand-950) !important;
+  stroke: var(--sigaa-ux-brand-950) !important;
 }
 
 body.sigaa-ux-discente-active .sigaa-ux-news-btn-pause svg polygon,
 body.sigaa-ux-discente-active .sigaa-ux-news-btn-pause .sigaa-ux-icon svg polygon {
-  fill: #111827 !important;
-  stroke: #111827 !important;
+  fill: var(--sigaa-ux-brand-950) !important;
+  stroke: var(--sigaa-ux-brand-950) !important;
 }
 
 /* Botão Todas — altura 28px, largura automática e padding */
@@ -672,6 +750,6 @@ body.sigaa-ux-discente-active .sigaa-ux-news-btn-all {
   padding: 0 10px !important;
   font-size: 0.75rem !important;
   font-weight: 600 !important;
-  color: #111827 !important;
+  color: var(--sigaa-ux-brand-950) !important;
 }
 

@@ -342,8 +342,27 @@ body.sigaa-ux-discente-active #main-docente {
   box-sizing: border-box !important;
 }
 
-body.sigaa-ux-discente-active #rodape.sigaa-ux-discente-footer {
+body.sigaa-ux-discente-active #rodape.sigaa-ux-discente-footer,
+body.sigaa-ux-discente-active #rodape {
   border-top: 1px solid var(--sigaa-ux-line) !important;
+  background: var(--sigaa-ux-surface) !important;
+  color: var(--sigaa-ux-muted) !important;
+  padding: 14px 16px !important;
+  text-align: center !important;
+  font-size: 12px !important;
+  line-height: 1.5 !important;
+}
+
+body.sigaa-ux-discente-active #rodape p,
+body.sigaa-ux-discente-active #rodape span {
+  color: var(--sigaa-ux-muted) !important;
+}
+
+body.sigaa-ux-discente-active #rodape a,
+body.sigaa-ux-discente-active #portal-docente ~ div a[href*="discente.jsf"],
+body.sigaa-ux-discente-active .sigaa-ux-back-bar a {
+  color: var(--sigaa-ux-brand-950) !important;
+  font-weight: 600 !important;
 }
 
 /* ══════════════════════════════════════════════════════════════════════════
