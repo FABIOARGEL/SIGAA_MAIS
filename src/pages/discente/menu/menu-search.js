@@ -1,0 +1,412 @@
+/* SIGAA MAIS — Menu Search & Tree Parser
+   Extrai a árvore completa do JSCookMenu (menu, submenu, submenu do submenu)
+   e fornece busca recursiva para o drawer mobile e para a barra de busca desktop. */
+
+window.SigaaUX = window.SigaaUX || {};
+
+window.SigaaUX.MenuSearch = (() => {
+  "use strict";
+
+  let cachedTree = null;
+
+  function normalize(value) {
+    return String(value || "")
+      .replace(/\s+/g, " ")
+      .trim()
+      .normalize("NFD")
+      .replace(/[\u0300-\u036f]/g, "")
+      .toLowerCase();
+  }
+
+  function decodeHtmlText(raw) {
+    if (!raw) return "";
+    const cleaned = String(raw).replace(/<[^>]*>/g, " ");
+    const textarea = document.createElement("textarea");
+    textarea.innerHTML = cleaned;
+    return textarea.value.replace(/\s+/g, " ").trim();
+  }
+
+  /**
+   * Faz o parse seguro (sem eval) do array JS `menu_form_menu_discente_discente_menu`
+   * presente no script inline do #menu-dropdown.
+   */
+  function parseMenuArrayLiteral(source) {
+    const marker = "menu_form_menu_discente_discente_menu";
+    const markerIdx = source.indexOf(marker);
+    if (markerIdx === -1) return null;
+
+    const startIdx = source.indexOf("[", markerIdx);
+    if (startIdx === -1) return null;
+
+    let pos = startIdx;
+    const len = source.length;
+
+    function skipWhitespaceAndTokens() {
+      while (pos < len) {
+        const ch = source[pos];
+        if (ch === " " || ch === "\t" || ch === "\n" || ch === "\r" || ch === ",") {
+          pos += 1;
+          continue;
+        }
+        if (source.startsWith("_cmSplit", pos)) {
+          pos += 8;
+          continue;
+        }
+        break;
+      }
+    }
+
+    function parseString(quote) {
+      pos += 1; // skip opening quote
+      let out = "";
+      while (pos < len) {
+        const ch = source[pos];
+        if (ch === "\\") {
+          pos += 1;
+          if (pos < len) {
+            const esc = source[pos];
+            if (esc === "n") out += "\n";
+            else if (esc === "r") out += "\r";
+            else if (esc === "t") out += "\t";
+            else out += esc;
+            pos += 1;
+          }
+          continue;
+        }
+        if (ch === quote) {
+          pos += 1;
+          return out;
+        }
+        out += ch;
+        pos += 1;
+      }
+      return out;
+    }
+
+    function parseValue() {
+      skipWhitespaceAndTokens();
+      if (pos >= len) return undefined;
+      const ch = source[pos];
+      if (ch === "[") return parseArray();
+      if (ch === "'" || ch === '"') return parseString(ch);
+      if (source.startsWith("null", pos)) {
+        pos += 4;
+        return null;
+      }
+      // Fallback para qualquer outro literal simples
+      let token = "";
+      while (pos < len && source[pos] !== "," && source[pos] !== "]") {
+        token += source[pos];
+        pos += 1;
+      }
+      return token.trim();
+    }
+
+    function parseArray() {
+      pos += 1; // skip '['
+      const arr = [];
+      while (pos < len) {
+        skipWhitespaceAndTokens();
+        if (pos >= len || source[pos] === "]") {
+          if (source[pos] === "]") pos += 1;
+          return arr;
+        }
+        const val = parseValue();
+        if (val !== undefined) arr.push(val);
+      }
+      return arr;
+    }
+
+    return parseArray();
+  }
+
+  function convertNode(rawNode) {
+    if (!Array.isArray(rawNode) || rawNode.length < 2) return null;
+    const label = decodeHtmlText(rawNode[1]);
+    if (!label) return null;
+
+    const action = typeof rawNode[2] === "string" ? rawNode[2] : null;
+    const formName = typeof rawNode[3] === "string" ? rawNode[3] : "menu:form_menu_discente";
+    const children = [];
+
+    for (let i = 5; i < rawNode.length; i += 1) {
+      if (Array.isArray(rawNode[i])) {
+        const child = convertNode(rawNode[i]);
+        if (child) children.push(child);
+      }
+    }
+
+    return {
+      label,
+      normalizedLabel: normalize(label),
+      action,
+      formName,
+      isFolder: children.length > 0,
+      children
+    };
+  }
+
+  function getTree() {
+    if (cachedTree) return cachedTree;
+    const scripts = Array.from(document.querySelectorAll("#menu-dropdown script, script"));
+    for (const script of scripts) {
+      const text = script.textContent || "";
+      if (!text.includes("menu_form_menu_discente_discente_menu")) continue;
+      const parsed = parseMenuArrayLiteral(text);
+      if (Array.isArray(parsed) && parsed.length > 0) {
+        cachedTree = parsed.map(convertNode).filter(Boolean);
+        return cachedTree;
+      }
+    }
+    cachedTree = [];
+    return cachedTree;
+  }
+
+  function triggerAction(action, formName) {
+    if (!action) return false;
+    const form =
+      (formName && document.forms && document.forms[formName]) ||
+      document.getElementById(formName || "menu:form_menu_discente") ||
+      document.querySelector('form[name="menu:form_menu_discente"]');
+    if (!form) return false;
+
+    let actionInput = form.querySelector('input[name="jscook_action"]');
+    if (!actionInput) {
+      actionInput = document.createElement("input");
+      actionInput.type = "hidden";
+      actionInput.name = "jscook_action";
+      form.appendChild(actionInput);
+    }
+    actionInput.value = action;
+    form.submit();
+    return true;
+  }
+
+  function flattenMatches(query) {
+    const normQuery = normalize(query);
+    if (!normQuery) return [];
+    const tree = getTree();
+    const results = [];
+
+    function walk(nodes, path) {
+      nodes.forEach((node) => {
+        const currentPath = [...path, node.label];
+        if (node.action && node.normalizedLabel.includes(normQuery)) {
+          results.push({
+            label: node.label,
+            path: path.join(" › "),
+            fullPath: currentPath.join(" › "),
+            action: node.action,
+            formName: node.formName
+          });
+        }
+        if (node.children && node.children.length > 0) {
+          walk(node.children, currentPath);
+        }
+      });
+    }
+
+    walk(tree, []);
+    return results;
+  }
+
+  function highlightMatch(text, query) {
+    const frag = document.createDocumentFragment();
+    const normText = normalize(text);
+    const normQuery = normalize(query);
+    const idx = normQuery ? normText.indexOf(normQuery) : -1;
+    if (idx === -1) {
+      frag.appendChild(document.createTextNode(text));
+      return frag;
+    }
+
+    // Mapeia índice normalizado aproximado para o texto original
+    const before = text.slice(0, idx);
+    const match = text.slice(idx, idx + query.trim().length);
+    const after = text.slice(idx + query.trim().length);
+    if (before) frag.appendChild(document.createTextNode(before));
+    const mark = document.createElement("mark");
+    mark.className = "sigaa-ux-search-mark";
+    mark.textContent = match;
+    frag.appendChild(mark);
+    if (after) frag.appendChild(document.createTextNode(after));
+    return frag;
+  }
+
+  function initDesktopSearch(menuDropdown) {
+    if (!menuDropdown || document.querySelector(".sigaa-ux-desktop-menu-search")) return;
+    const wrapper = menuDropdown.querySelector(".wrapper") || menuDropdown;
+    const tree = getTree();
+    if (!tree.length) return;
+
+    const { makeIcon } = SigaaUX.Icons;
+    const { menuIconFor } = SigaaUX.MenuControls;
+
+    const container = document.createElement("div");
+    container.className = "sigaa-ux-desktop-menu-search";
+
+    const field = document.createElement("div");
+    field.className = "sigaa-ux-desktop-search-field";
+
+    const iconWrap = document.createElement("span");
+    iconWrap.className = "sigaa-ux-desktop-search-icon";
+    iconWrap.setAttribute("aria-hidden", "true");
+    iconWrap.appendChild(makeIcon("research", "sigaa-ux-desktop-search-svg"));
+
+    const input = document.createElement("input");
+    input.type = "search";
+    input.className = "sigaa-ux-desktop-search-input";
+    input.placeholder = "Buscar no menu (ex: notas, histórico, matrícula)...";
+    input.setAttribute("aria-label", "Buscar opção no menu acadêmico");
+    input.setAttribute("autocomplete", "off");
+    input.setAttribute("aria-autocomplete", "list");
+    input.setAttribute("aria-expanded", "false");
+    input.setAttribute("aria-controls", "sigaa-ux-desktop-search-listbox");
+
+    const clearBtn = document.createElement("button");
+    clearBtn.type = "button";
+    clearBtn.className = "sigaa-ux-desktop-search-clear";
+    clearBtn.setAttribute("aria-label", "Limpar busca do menu");
+    clearBtn.hidden = true;
+    clearBtn.appendChild(makeIcon("close", "sigaa-ux-desktop-search-clear-svg"));
+
+    field.append(iconWrap, input, clearBtn);
+
+    const resultsBox = document.createElement("div");
+    resultsBox.className = "sigaa-ux-desktop-search-results";
+    resultsBox.id = "sigaa-ux-desktop-search-listbox";
+    resultsBox.setAttribute("role", "listbox");
+    resultsBox.hidden = true;
+
+    container.append(field, resultsBox);
+    const systemHeader = document.getElementById("info-sistema");
+    const headerTools = systemHeader?.querySelector(".sigaa-ux-header-tools, .dir");
+    if (systemHeader && headerTools) {
+      systemHeader.insertBefore(container, headerTools);
+    } else if (systemHeader) {
+      systemHeader.appendChild(container);
+    } else {
+      wrapper.prepend(container);
+    }
+
+    let activeIndex = -1;
+
+    function closeResults() {
+      resultsBox.hidden = true;
+      input.setAttribute("aria-expanded", "false");
+      activeIndex = -1;
+    }
+
+    function updateActiveOption(options) {
+      options.forEach((opt, idx) => {
+        const isSelected = idx === activeIndex;
+        opt.classList.toggle("is-active", isSelected);
+        opt.setAttribute("aria-selected", String(isSelected));
+        if (isSelected) opt.scrollIntoView({ block: "nearest" });
+      });
+    }
+
+    function renderResults() {
+      const rawQuery = input.value;
+      const trimmed = rawQuery.trim();
+      clearBtn.hidden = !trimmed;
+
+      if (!trimmed) {
+        resultsBox.replaceChildren();
+        closeResults();
+        return;
+      }
+
+      const matches = flattenMatches(trimmed);
+      resultsBox.replaceChildren();
+      activeIndex = -1;
+
+      const header = document.createElement("div");
+      header.className = "sigaa-ux-desktop-search-count";
+      header.textContent = matches.length
+        ? `${matches.length} ${matches.length === 1 ? "opção encontrada" : "opções encontradas"}`
+        : `Nenhuma opção encontrada para "${trimmed}"`;
+      resultsBox.appendChild(header);
+
+      matches.slice(0, 30).forEach((item, idx) => {
+        const option = document.createElement("button");
+        option.type = "button";
+        option.className = "sigaa-ux-desktop-search-item";
+        option.setAttribute("role", "option");
+        option.setAttribute("aria-selected", "false");
+        option.id = `sigaa-ux-desktop-opt-${idx}`;
+
+        const itemIcon = makeIcon(menuIconFor(item.label, ""), "sigaa-ux-desktop-search-item-icon");
+        const textWrap = document.createElement("span");
+        textWrap.className = "sigaa-ux-desktop-search-item-text";
+
+        const titleEl = document.createElement("span");
+        titleEl.className = "sigaa-ux-desktop-search-item-title";
+        titleEl.appendChild(highlightMatch(item.label, trimmed));
+
+        const pathEl = document.createElement("span");
+        pathEl.className = "sigaa-ux-desktop-search-item-path";
+        pathEl.textContent = item.path;
+
+        textWrap.append(titleEl, pathEl);
+        option.append(itemIcon, textWrap);
+
+        option.addEventListener("click", () => {
+          closeResults();
+          triggerAction(item.action, item.formName);
+        });
+
+        resultsBox.appendChild(option);
+      });
+
+      resultsBox.hidden = false;
+      input.setAttribute("aria-expanded", "true");
+    }
+
+    input.addEventListener("input", renderResults);
+    input.addEventListener("focus", () => {
+      if (input.value.trim()) renderResults();
+    });
+
+    clearBtn.addEventListener("click", () => {
+      input.value = "";
+      renderResults();
+      input.focus();
+    });
+
+    input.addEventListener("keydown", (event) => {
+      const options = Array.from(resultsBox.querySelectorAll(".sigaa-ux-desktop-search-item"));
+      if (event.key === "Escape") {
+        closeResults();
+        input.blur();
+        return;
+      }
+      if (!options.length || resultsBox.hidden) return;
+      if (event.key === "ArrowDown") {
+        event.preventDefault();
+        activeIndex = (activeIndex + 1) % options.length;
+        updateActiveOption(options);
+      } else if (event.key === "ArrowUp") {
+        event.preventDefault();
+        activeIndex = activeIndex <= 0 ? options.length - 1 : activeIndex - 1;
+        updateActiveOption(options);
+      } else if (event.key === "Enter" && activeIndex >= 0 && options[activeIndex]) {
+        event.preventDefault();
+        options[activeIndex].click();
+      }
+    });
+
+    document.addEventListener("click", (event) => {
+      if (!container.contains(event.target)) {
+        closeResults();
+      }
+    });
+  }
+
+  return {
+    getTree,
+    triggerAction,
+    flattenMatches,
+    initDesktopSearch
+  };
+})();

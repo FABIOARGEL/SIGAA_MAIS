@@ -480,16 +480,29 @@ window.SigaaUX.MobileNav = (() => {
       submenu.classList.add("sigaa-ux-drawer-submenu--open");
       if (submenu.dataset.loaded !== "1") {
         submenu.dataset.loaded = "1";
-        await loadSubmenuItems(cell, submenu);
+        await loadSubmenuItems(cell, submenu, label);
       }
     });
 
+    wrapper._sigaaCell = cell;
     wrapper.append(categoryButton, submenu);
     return wrapper;
   }
 
-  async function loadSubmenuItems(cell, submenu) {
+  async function loadSubmenuItems(cell, submenu, categoryLabel) {
     submenu.replaceChildren();
+
+    const MenuSearch = window.SigaaUX && window.SigaaUX.MenuSearch;
+    if (MenuSearch && typeof MenuSearch.getTree === "function") {
+      const tree = MenuSearch.getTree();
+      const normCat = normalize(categoryLabel || (cell && cell.textContent) || "");
+      const catNode = tree.find((n) => n.normalizedLabel === normCat);
+      if (catNode && Array.isArray(catNode.children) && catNode.children.length > 0) {
+        renderTreeNodes(catNode.children, submenu, 0);
+        return;
+      }
+    }
+
     const loading = document.createElement("div");
     loading.className = "sigaa-ux-drawer-submenu-loading";
     loading.textContent = "Carregando opções...";
@@ -503,6 +516,75 @@ window.SigaaUX.MobileNav = (() => {
     const items = await collectSubmenuItems(cell);
     submenuCache.set(cell, items);
     if (submenu.isConnected) renderSubmenuItems(items, submenu);
+  }
+
+  function renderTreeNodes(nodes, parent, depth = 0) {
+    parent.replaceChildren();
+    if (!Array.isArray(nodes) || !nodes.length) {
+      const empty = document.createElement("div");
+      empty.className = "sigaa-ux-drawer-submenu-loading";
+      empty.textContent = "Nenhuma opção disponível nesta categoria.";
+      parent.appendChild(empty);
+      return;
+    }
+
+    nodes.forEach((node) => {
+      const hasChildren = Array.isArray(node.children) && node.children.length > 0 && depth < 4;
+      const control = document.createElement("button");
+      control.type = "button";
+      control.className = "sigaa-ux-drawer-submenu-item";
+      control.dataset.itemLabel = node.label;
+
+      const dot = document.createElement("span");
+      dot.className = "sigaa-ux-drawer-submenu-dot";
+      dot.setAttribute("aria-hidden", "true");
+
+      const text = document.createElement("span");
+      text.className = "sigaa-ux-drawer-submenu-label";
+      text.textContent = node.label;
+
+      if (hasChildren) {
+        const nestedId = `${CATEGORY_ID_PREFIX}nested-${++categoryId}`;
+        control.classList.add("sigaa-ux-drawer-submenu-folder");
+        control.setAttribute("aria-expanded", "false");
+        control.setAttribute("aria-controls", nestedId);
+
+        const arrow = document.createElement("span");
+        arrow.className = "sigaa-ux-drawer-submenu-chevron";
+        arrow.textContent = "›";
+        arrow.setAttribute("aria-hidden", "true");
+
+        const nested = document.createElement("div");
+        nested.className = "sigaa-ux-drawer-nested";
+        nested.id = nestedId;
+        nested.dataset.loaded = "1";
+        renderTreeNodes(node.children, nested, depth + 1);
+
+        control.append(dot, text, arrow);
+        control.addEventListener("click", () => {
+          const opening = control.getAttribute("aria-expanded") !== "true";
+          control.setAttribute("aria-expanded", String(opening));
+          nested.classList.toggle("sigaa-ux-drawer-nested--open", opening);
+        });
+
+        const entry = document.createElement("div");
+        entry.className = "sigaa-ux-drawer-submenu-entry";
+        entry.dataset.itemLabel = node.label;
+        entry.append(control, nested);
+        parent.appendChild(entry);
+        return;
+      }
+
+      control.append(dot, text);
+      control.addEventListener("click", () => {
+        const MenuSearch = window.SigaaUX && window.SigaaUX.MenuSearch;
+        closeDrawer();
+        if (MenuSearch && node.action) {
+          window.setTimeout(() => MenuSearch.triggerAction(node.action, node.formName), 80);
+        }
+      });
+      parent.appendChild(control);
+    });
   }
 
   async function collectSubmenuItems(cell) {
@@ -766,57 +848,109 @@ window.SigaaUX.MobileNav = (() => {
     }
   }
 
+  function filterDrawerContainer(container, query, ancestorMatched) {
+    let anyVisible = false;
+    Array.from(container.children).forEach((child) => {
+      if (child.classList.contains("sigaa-ux-drawer-submenu-entry")) {
+        const folderBtn = child.querySelector(":scope > .sigaa-ux-drawer-submenu-folder");
+        const nested = child.querySelector(":scope > .sigaa-ux-drawer-nested");
+        const folderText = normalize(
+          (folderBtn && (folderBtn.dataset.itemLabel || folderBtn.textContent)) ||
+            child.dataset.itemLabel ||
+            ""
+        );
+        const folderMatched = ancestorMatched || (Boolean(query) && folderText.includes(query));
+        const childMatched = nested ? filterDrawerContainer(nested, query, folderMatched) : false;
+        const show = !query || folderMatched || childMatched;
+
+        child.hidden = !show;
+        if (folderBtn) {
+          folderBtn.hidden = !show;
+          folderBtn.setAttribute("aria-expanded", query ? String(show) : "false");
+        }
+        if (nested) {
+          nested.classList.toggle("sigaa-ux-drawer-nested--open", Boolean(query && show));
+        }
+        if (show) anyVisible = true;
+        return;
+      }
+
+      if (child.classList.contains("sigaa-ux-drawer-submenu-item")) {
+        const itemText = normalize(child.dataset.itemLabel || child.textContent || "");
+        const matched = !query || ancestorMatched || itemText.includes(query);
+        child.hidden = !matched;
+        if (matched) anyVisible = true;
+      }
+    });
+    return anyVisible;
+  }
+
+  function ensureTreeLoadedForSearch() {
+    const MenuSearch = window.SigaaUX && window.SigaaUX.MenuSearch;
+    if (!MenuSearch || typeof MenuSearch.getTree !== "function") return;
+    const tree = MenuSearch.getTree();
+    if (!tree.length) return;
+
+    drawerEl.querySelectorAll(".sigaa-ux-drawer-category-wrapper").forEach((wrapper) => {
+      const submenu = wrapper.querySelector(".sigaa-ux-drawer-submenu");
+      if (!submenu || submenu.dataset.loaded === "1") return;
+      const normCat = normalize(wrapper.dataset.categoryLabel || "");
+      const catNode = tree.find((n) => n.normalizedLabel === normCat);
+      if (catNode && Array.isArray(catNode.children) && catNode.children.length > 0) {
+        submenu.dataset.loaded = "1";
+        renderTreeNodes(catNode.children, submenu, 0);
+      }
+    });
+  }
+
   function onSearchInput() {
     if (!drawerEl || !searchInput) return;
     const query = normalize(searchInput.value);
-    const lowerQuery = query.toLowerCase();
+    const nav = drawerEl.querySelector(".sigaa-ux-drawer-nav");
+
+    if (query) {
+      ensureTreeLoadedForSearch();
+    }
+
+    let visibleCategories = 0;
 
     drawerEl.querySelectorAll(".sigaa-ux-drawer-category-wrapper").forEach((wrapper) => {
-      const categoryLabel = wrapper.dataset.categoryLabel ? wrapper.dataset.categoryLabel.toLowerCase() : "";
-      const submenuItems = Array.from(wrapper.querySelectorAll(".sigaa-ux-drawer-submenu-item"));
-      let itemMatches = false;
-      let categoryHasMatch = false;
+      const categoryLabel = normalize(wrapper.dataset.categoryLabel || "");
+      const submenu = wrapper.querySelector(".sigaa-ux-drawer-submenu");
+      const categoryButton = wrapper.querySelector(".sigaa-ux-drawer-category");
 
-      // 1. Verifica se a label da categoria corresponde ao termo pesquisado
-      if (categoryLabel && categoryLabel.includes(lowerQuery)) {
-        categoryHasMatch = true;
+      const categoryMatched = Boolean(query) && categoryLabel.includes(query);
+      const anyChildMatched = submenu
+        ? filterDrawerContainer(submenu, query, categoryMatched)
+        : false;
+
+      const showWrapper = !query || categoryMatched || anyChildMatched;
+      wrapper.hidden = !showWrapper;
+      if (showWrapper) visibleCategories += 1;
+
+      if (submenu && categoryButton) {
+        const shouldOpen = Boolean(query && showWrapper);
+        submenu.style.display = shouldOpen ? "block" : "";
+        submenu.classList.toggle("sigaa-ux-drawer-submenu--open", shouldOpen);
+        categoryButton.setAttribute("aria-expanded", String(shouldOpen));
+        categoryButton.classList.remove("sigaa-ux-ava-news-collapsed");
       }
-
-      // 2. Verifica se algum item de submenu corresponde ao termo pesquisado
-      submenuItems.forEach((item) => {
-        const itemLabel = item.dataset.itemLabel
-          ? item.dataset.itemLabel.toLowerCase()
-          : (item.textContent || "").trim().toLowerCase();
-        const matches = !query || itemLabel.includes(lowerQuery);
-        item.hidden = !matches;
-        if (matches) itemMatches = true;
-      })
-
-      // Logic: hide wrapper only if there's a query AND no category match AND no item match
-      const shouldHide = query && !categoryHasMatch && !itemMatches;
-      wrapper.hidden = shouldHide;
-
-      // 3. Expansão automática: sempre que houver match em categoria OU em itens,
-      // expande o submenu para que o usuário veja as opções disponíveis
-      if (categoryHasMatch || itemMatches) {
-        const submenu = wrapper.querySelector(".sigaa-ux-drawer-submenu");
-        if (submenu) {
-          // Remove display none se estiver aplicado e garante visibilidade
-          submenu.style.display = "block";
-          submenu.classList.add("sigaa-ux-drawer-submenu--open");
-          // Atualiza o estado do botão da categoria
-          const categoryButton = wrapper.querySelector(".sigaa-ux-drawer-category");
-          if (categoryButton) {
-            categoryButton.setAttribute("aria-expanded", "true");
-            // Remove classe de collapse caso esteja aplicada dinamicamente
-            categoryButton.classList.remove("sigaa-ux-ava-news-collapsed");
-          }
-        }
-      }
-
-      // 4. Esconde a wrapper se houver query mas não houver match em categoria nem em itens
-      wrapper.hidden = query && !categoryHasMatch && !itemMatches;
     });
+
+    if (nav) {
+      let emptySearch = nav.querySelector(".sigaa-ux-drawer-search-empty");
+      if (query && visibleCategories === 0) {
+        if (!emptySearch) {
+          emptySearch = document.createElement("p");
+          emptySearch.className = "sigaa-ux-drawer-empty sigaa-ux-drawer-search-empty";
+          nav.appendChild(emptySearch);
+        }
+        emptySearch.textContent = `Nenhuma opção encontrada para "${searchInput.value.trim()}".`;
+        emptySearch.hidden = false;
+      } else if (emptySearch) {
+        emptySearch.hidden = true;
+      }
+    }
   }
 
   function destroy() {
