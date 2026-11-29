@@ -1,0 +1,929 @@
+/* SIGAA MAIS — Ensino · Consulta Geral de Turmas
+   (/sigaa/ensino/turma/busca_turma.jsf)
+   Escopo: body.sigaa-ux-ensino-turmas-active */
+
+html.sigaa-ux-document,
+body.sigaa-ux-ensino-turmas-active {
+  min-height: 100vh !important;
+  background: var(--sigaa-ux-canvas) !important;
+  background-image: none !important;
+  color: var(--sigaa-ux-ink) !important;
+}
+
+body.sigaa-ux-ensino-turmas-active {
+  display: flex !important;
+  flex-direction: column !important;
+  margin: 0 !important;
+  overflow-x: clip !important;
+}
+
+body.sigaa-ux-ensino-turmas-active #container {
+  display: flex !important;
+  flex-direction: column !important;
+  flex: 1 0 auto !important;
+  width: 100% !important;
+  max-width: 100% !important;
+  min-width: 0 !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  border: 0 !important;
+  border-radius: 0 !important;
+  box-shadow: none !important;
+  background: transparent !important;
+  box-sizing: border-box !important;
+  overflow-x: clip !important;
+}
+
+body.sigaa-ux-ensino-turmas-active #cabecalho,
+body.sigaa-ux-ensino-turmas-active #conteudo,
+body.sigaa-ux-ensino-turmas-active #rodape {
+  width: 100% !important;
+  max-width: 100% !important;
+  min-width: 0 !important;
+  margin: 0 !important;
+  border: 0 !important;
+  border-radius: 0 !important;
+  box-shadow: none !important;
+  background: transparent !important;
+  box-sizing: border-box !important;
+}
+
+/* ── 1. Cabeçalho institucional ─────────────────────────────────────────────── */
+body.sigaa-ux-ensino-turmas-active #info-sistema.sigaa-ux-system-header {
+  position: relative !important;
+  inset: auto !important;
+  display: flex !important;
+  align-items: center !important;
+  justify-content: space-between !important;
+  gap: 18px !important;
+  flex-wrap: wrap !important;
+  width: 100% !important;
+  min-height: 72px !important;
+  height: auto !important;
+  margin: 0 !important;
+  padding: 13px clamp(18px, 2.4vw, 38px) !important;
+  border: 0 !important;
+  border-bottom: 3px solid var(--sigaa-ux-brand-200) !important;
+  background: var(--sigaa-ux-brand-950) !important;
+  color: #f8fbf9 !important;
+  text-align: left !important;
+  box-sizing: border-box !important;
+}
+
+body.sigaa-ux-ensino-turmas-active .sigaa-ux-brand-mark {
+  display: grid !important;
+  flex: 0 0 42px !important;
+  place-items: center !important;
+  width: 42px !important;
+  height: 42px !important;
+  border: 1px solid rgba(255, 255, 255, 0.16) !important;
+  border-radius: var(--sigaa-ux-radius-lg) !important;
+  background: rgba(255, 255, 255, 0.08) !important;
+  color: #e1f1e9 !important;
+}
+
+body.sigaa-ux-ensino-turmas-active .sigaa-ux-brand-mark img {
+  display: block !important;
+  width: 28px !important;
+  height: 28px !important;
+  object-fit: contain !important;
+}
+
+body.sigaa-ux-ensino-turmas-active .sigaa-ux-brand-copy {
+  display: flex !important;
+  flex: 1 1 300px !important;
+  min-width: 190px !important;
+  flex-direction: column !important;
+  gap: 3px !important;
+}
+
+body.sigaa-ux-ensino-turmas-active #info-sistema h1 {
+  margin: 0 !important;
+  padding: 0 !important;
+  color: #fbfdfc !important;
+  font-family: var(--sigaa-ux-font) !important;
+  font-size: var(--sigaa-ux-size-lg) !important;
+  line-height: 1.2 !important;
+  font-weight: 800 !important;
+  text-align: left !important;
+}
+
+body.sigaa-ux-ensino-turmas-active #info-sistema h1 span {
+  color: inherit !important;
+}
+
+body.sigaa-ux-ensino-turmas-active #info-sistema h3 {
+  margin: 0 !important;
+  padding: 0 !important;
+  color: rgba(245, 250, 247, 0.78) !important;
+  font-family: var(--sigaa-ux-font) !important;
+  font-size: 11px !important;
+  line-height: 1.35 !important;
+  font-weight: 450 !important;
+  text-align: left !important;
+}
+
+body.sigaa-ux-ensino-turmas-active #info-sistema .sigaa-ux-header-tools {
+  position: static !important;
+  inset: auto !important;
+  display: flex !important;
+  flex: 0 1 auto !important;
+  align-items: center !important;
+  justify-content: flex-end !important;
+  flex-wrap: wrap !important;
+  gap: 8px !important;
+  width: auto !important;
+  height: auto !important;
+  margin: 0 0 0 auto !important;
+  padding: 0 !important;
+  color: #f8fbf9 !important;
+}
+
+body.sigaa-ux-ensino-turmas-active #info-sistema span.acessibilidade {
+  display: inline-flex !important;
+  align-items: center !important;
+  gap: 4px !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  border: 0 !important;
+}
+
+body.sigaa-ux-ensino-turmas-active #info-sistema span.acessibilidade a {
+  display: inline-flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  min-width: 30px !important;
+  min-height: 30px !important;
+  padding: 4px 8px !important;
+  border: 1px solid rgba(255, 255, 255, 0.17) !important;
+  border-radius: var(--sigaa-ux-radius-md) !important;
+  background: rgba(255, 255, 255, 0.07) !important;
+  color: #f8fbf9 !important;
+  font-family: var(--sigaa-ux-font) !important;
+  font-size: 11.5px !important;
+  font-weight: 700 !important;
+  text-decoration: none !important;
+}
+
+body.sigaa-ux-ensino-turmas-active #info-sistema #tempoSessao {
+  position: static !important;
+  margin: 0 !important;
+  color: rgba(245, 250, 247, 0.78) !important;
+  font-size: var(--sigaa-ux-size-xs) !important;
+  white-space: nowrap !important;
+}
+
+body.sigaa-ux-ensino-turmas-active .sigaa-ux-exit-link {
+  display: inline-flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  min-height: 34px !important;
+  padding: 7px 12px !important;
+  border: 1px solid rgba(255, 255, 255, 0.2) !important;
+  border-radius: var(--sigaa-ux-radius-md) !important;
+  background: rgba(255, 255, 255, 0.1) !important;
+  color: var(--sigaa-ux-surface) !important;
+  font-family: var(--sigaa-ux-font) !important;
+  font-size: var(--sigaa-ux-size-sm) !important;
+  font-weight: 750 !important;
+  text-decoration: none !important;
+}
+
+/* ── 2. Faixa do usuário e ações rápidas ────────────────────────────────────── */
+body.sigaa-ux-ensino-turmas-active #painel-usuario.sigaa-ux-user-panel {
+  display: grid !important;
+  grid-template-columns: minmax(260px, 1fr) minmax(0, auto) !important;
+  grid-template-areas: "identity actions" !important;
+  align-items: center !important;
+  gap: 16px 22px !important;
+  width: 100% !important;
+  min-height: 78px !important;
+  height: auto !important;
+  margin: 0 !important;
+  padding: 13px clamp(18px, 2.4vw, 38px) !important;
+  border-bottom: 1px solid var(--sigaa-ux-line) !important;
+  background: var(--sigaa-ux-surface) !important;
+  box-sizing: border-box !important;
+}
+
+body.sigaa-ux-ensino-turmas-active #info-usuario.sigaa-ux-user-info {
+  grid-area: identity !important;
+  display: grid !important;
+  grid-template-columns: minmax(0, 1fr) auto !important;
+  grid-template-areas: "name period" "unit period" !important;
+  align-items: center !important;
+  justify-items: start !important;
+  gap: 3px 16px !important;
+  min-width: 0 !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  background: transparent !important;
+  text-align: left !important;
+}
+
+body.sigaa-ux-ensino-turmas-active .sigaa-ux-user-name {
+  grid-area: name !important;
+  margin: 0 !important;
+  color: var(--sigaa-ux-ink) !important;
+  font-family: var(--sigaa-ux-font) !important;
+  font-size: var(--sigaa-ux-size-base) !important;
+  font-weight: 800 !important;
+}
+
+body.sigaa-ux-ensino-turmas-active .sigaa-ux-user-unit {
+  grid-area: unit !important;
+  margin: 0 !important;
+  color: var(--sigaa-ux-muted) !important;
+  font-family: var(--sigaa-ux-font) !important;
+  font-size: 11px !important;
+}
+
+body.sigaa-ux-ensino-turmas-active .sigaa-ux-semester {
+  grid-area: period !important;
+  margin: 0 !important;
+  padding: 6px 10px !important;
+  border: 1px solid var(--sigaa-ux-line) !important;
+  border-radius: var(--sigaa-ux-radius-md) !important;
+  background: var(--sigaa-ux-brand-50) !important;
+  color: var(--sigaa-ux-muted) !important;
+  font-family: var(--sigaa-ux-font) !important;
+  font-size: 11px !important;
+  white-space: nowrap !important;
+}
+
+body.sigaa-ux-ensino-turmas-active .sigaa-ux-semester strong {
+  color: var(--sigaa-ux-brand-950) !important;
+}
+
+body.sigaa-ux-ensino-turmas-active #menu-usuario.sigaa-ux-user-actions {
+  grid-area: actions !important;
+  display: block !important;
+  float: none !important;
+  width: auto !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  background: transparent !important;
+}
+
+body.sigaa-ux-ensino-turmas-active .sigaa-ux-user-actions ul {
+  display: flex !important;
+  flex-wrap: wrap !important;
+  align-items: center !important;
+  justify-content: flex-end !important;
+  gap: 8px !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  list-style: none !important;
+}
+
+body.sigaa-ux-ensino-turmas-active .sigaa-ux-user-action {
+  position: static !important;
+  float: none !important;
+  width: auto !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  background: transparent !important;
+}
+
+body.sigaa-ux-ensino-turmas-active .sigaa-ux-user-action-link {
+  display: inline-flex !important;
+  align-items: center !important;
+  gap: 6px !important;
+  min-height: 36px !important;
+  padding: 7px 12px !important;
+  border: 1px solid var(--sigaa-ux-line) !important;
+  border-radius: var(--sigaa-ux-radius-md) !important;
+  background: var(--sigaa-ux-surface) !important;
+  color: var(--sigaa-ux-ink) !important;
+  font-family: var(--sigaa-ux-font) !important;
+  font-size: 11.5px !important;
+  font-weight: 650 !important;
+  text-decoration: none !important;
+  white-space: nowrap !important;
+  box-shadow: var(--sigaa-ux-shadow-sm) !important;
+}
+
+body.sigaa-ux-ensino-turmas-active .sigaa-ux-user-action-link:hover,
+body.sigaa-ux-ensino-turmas-active .sigaa-ux-user-action-link:focus-visible {
+  border-color: var(--sigaa-ux-brand-200) !important;
+  background: var(--sigaa-ux-brand-100) !important;
+  color: var(--sigaa-ux-brand-900) !important;
+}
+
+body.sigaa-ux-ensino-turmas-active .sigaa-ux-user-action-icon svg {
+  display: block !important;
+  width: 15px !important;
+  height: 15px !important;
+  color: var(--sigaa-ux-brand-500) !important;
+}
+
+/* ── 3. Menu acadêmico (#menu-dropdown) ─────────────────────────────────────── */
+body.sigaa-ux-ensino-turmas-active #menu-dropdown {
+  position: relative !important;
+  z-index: 40 !important;
+  width: 100% !important;
+  margin: 0 !important;
+  padding: 8px clamp(18px, 2.4vw, 38px) !important;
+  border: 0 !important;
+  border-bottom: 1px solid var(--sigaa-ux-line) !important;
+  background: var(--sigaa-ux-surface) !important;
+  box-shadow: 0 2px 10px rgba(28, 53, 41, 0.045) !important;
+  box-sizing: border-box !important;
+}
+
+body.sigaa-ux-ensino-turmas-active #menu-dropdown .wrapper {
+  width: 100% !important;
+  max-width: none !important;
+  margin: 0 !important;
+  padding: 0 !important;
+}
+
+body.sigaa-ux-ensino-turmas-active #menu-dropdown td[class*="Left"],
+body.sigaa-ux-ensino-turmas-active #menu-dropdown td[class*="Right"] {
+  width: 0 !important;
+  min-width: 0 !important;
+  max-width: 0 !important;
+  padding: 0 !important;
+  font-size: 0 !important;
+  overflow: hidden !important;
+}
+
+body.sigaa-ux-ensino-turmas-active #menu-dropdown td,
+body.sigaa-ux-ensino-turmas-active div[id^="cmSubMenu"] td {
+  padding: 2px 3px !important;
+  border: 0 !important;
+  background: transparent !important;
+  background-image: none !important;
+  font-family: var(--sigaa-ux-font) !important;
+  font-size: 12.5px !important;
+  color: var(--sigaa-ux-ink) !important;
+  white-space: nowrap !important;
+}
+
+body.sigaa-ux-ensino-turmas-active #menu-dropdown .sigaa-ux-menu-control {
+  display: inline-flex !important;
+  align-items: center !important;
+  gap: 8px !important;
+  min-height: 38px !important;
+  padding: 5px 12px 5px 8px !important;
+  border: 1px solid var(--sigaa-ux-line) !important;
+  border-radius: var(--sigaa-ux-radius-md) !important;
+  background: var(--sigaa-ux-surface) !important;
+  color: var(--sigaa-ux-ink) !important;
+  font-family: var(--sigaa-ux-font) !important;
+  font-size: var(--sigaa-ux-size-sm) !important;
+  font-weight: 650 !important;
+  box-shadow: var(--sigaa-ux-shadow-sm) !important;
+  cursor: pointer !important;
+}
+
+body.sigaa-ux-ensino-turmas-active #menu-dropdown .sigaa-ux-menu-control:hover,
+body.sigaa-ux-ensino-turmas-active #menu-dropdown .sigaa-ux-menu-control[aria-expanded="true"] {
+  border-color: var(--sigaa-ux-brand-200) !important;
+  background: var(--sigaa-ux-brand-100) !important;
+  color: var(--sigaa-ux-brand-900) !important;
+}
+
+body.sigaa-ux-ensino-turmas-active div[id^="cmSubMenu"] {
+  border: 1px solid var(--sigaa-ux-line) !important;
+  border-radius: var(--sigaa-ux-radius-lg) !important;
+  background: var(--sigaa-ux-surface) !important;
+  box-shadow: var(--sigaa-ux-shadow-lg) !important;
+  padding: 6px !important;
+}
+
+body.sigaa-ux-ensino-turmas-active #menu-dropdown svg,
+body.sigaa-ux-ensino-turmas-active .sigaa-ux-menu-icon svg {
+  width: 17px !important;
+  height: 17px !important;
+  color: var(--sigaa-ux-brand-700) !important;
+  flex-shrink: 0 !important;
+}
+
+body.sigaa-ux-ensino-turmas-active #menu-dropdown img,
+body.sigaa-ux-ensino-turmas-active div[id^="cmSubMenu"] img {
+  max-width: 18px !important;
+  max-height: 18px !important;
+}
+
+/* ── 4. Conteúdo, Breadcrumb e Formulário de Busca ──────────────────────────── */
+body.sigaa-ux-ensino-turmas-active #conteudo {
+  padding: 0 0 28px !important;
+}
+
+body.sigaa-ux-ensino-turmas-active #conteudo > h2.sigaa-ux-breadcrumb {
+  display: flex !important;
+  flex-wrap: wrap !important;
+  align-items: center !important;
+  gap: 6px !important;
+  width: calc(100% - 2 * clamp(18px, 2.4vw, 38px)) !important;
+  max-width: 1180px !important;
+  margin: 22px auto 18px !important;
+  padding: 12px 16px !important;
+  border: 1px solid var(--sigaa-ux-line) !important;
+  border-radius: var(--sigaa-ux-radius-md) !important;
+  background: var(--sigaa-ux-surface) !important;
+  color: var(--sigaa-ux-ink) !important;
+  font-family: var(--sigaa-ux-font) !important;
+  font-variant: normal !important;
+  text-transform: none !important;
+  font-size: clamp(15px, 1.7vw, 18px) !important;
+  font-weight: 750 !important;
+  box-shadow: var(--sigaa-ux-shadow-sm) !important;
+  box-sizing: border-box !important;
+}
+
+body.sigaa-ux-ensino-turmas-active #conteudo > h2.sigaa-ux-breadcrumb a {
+  color: var(--sigaa-ux-brand-700) !important;
+  text-decoration: none !important;
+}
+
+body.sigaa-ux-ensino-turmas-active #conteudo > h2.sigaa-ux-breadcrumb a:hover {
+  text-decoration: underline !important;
+}
+
+body.sigaa-ux-ensino-turmas-active form.sigaa-ux-search-form {
+  width: calc(100% - 2 * clamp(18px, 2.4vw, 38px)) !important;
+  max-width: 1180px !important;
+  margin: 0 auto 18px !important;
+  box-sizing: border-box !important;
+}
+
+body.sigaa-ux-ensino-turmas-active form.sigaa-ux-search-form table.formulario {
+  width: 100% !important;
+  max-width: 100% !important;
+  margin: 0 0 18px !important;
+  border: 1px solid var(--sigaa-ux-line) !important;
+  border-radius: var(--sigaa-ux-radius-lg) !important;
+  background: var(--sigaa-ux-surface) !important;
+  border-collapse: separate !important;
+  border-spacing: 0 !important;
+  overflow: hidden !important;
+  box-shadow: var(--sigaa-ux-shadow-sm) !important;
+  font-family: var(--sigaa-ux-font) !important;
+}
+
+body.sigaa-ux-ensino-turmas-active form.sigaa-ux-search-form table.formulario > caption {
+  padding: 13px 18px !important;
+  background: var(--sigaa-ux-brand-950) !important;
+  color: #f8fbf9 !important;
+  font-size: 13px !important;
+  font-weight: 750 !important;
+  letter-spacing: 0.03em !important;
+  text-transform: uppercase !important;
+  text-align: left !important;
+  border-bottom: 2px solid var(--sigaa-ux-brand-200) !important;
+}
+
+body.sigaa-ux-ensino-turmas-active form.sigaa-ux-search-form table.formulario tbody td {
+  padding: 10px 14px !important;
+  border-bottom: 1px solid var(--sigaa-ux-line) !important;
+  font-size: 13.5px !important;
+  vertical-align: middle !important;
+  background: var(--sigaa-ux-surface) !important;
+}
+
+body.sigaa-ux-ensino-turmas-active form.sigaa-ux-search-form table.formulario tbody td:first-child {
+  width: 36px !important;
+  text-align: center !important;
+  padding-right: 4px !important;
+}
+
+body.sigaa-ux-ensino-turmas-active form.sigaa-ux-search-form table.formulario tbody tr.sigaa-ux-filter-row td:nth-child(2) {
+  width: 210px !important;
+  font-weight: 650 !important;
+  color: var(--sigaa-ux-ink) !important;
+  white-space: nowrap !important;
+}
+
+body.sigaa-ux-ensino-turmas-active form.sigaa-ux-search-form table.formulario tbody label {
+  font-weight: 650 !important;
+  color: var(--sigaa-ux-ink) !important;
+  cursor: pointer !important;
+}
+
+body.sigaa-ux-ensino-turmas-active form.sigaa-ux-search-form select,
+body.sigaa-ux-ensino-turmas-active form.sigaa-ux-search-form input[type="text"] {
+  width: 100% !important;
+  max-width: 100% !important;
+  min-height: 38px !important;
+  padding: 7px 12px !important;
+  border: 1px solid var(--sigaa-ux-line) !important;
+  border-radius: var(--sigaa-ux-radius-md) !important;
+  background: var(--sigaa-ux-surface) !important;
+  color: var(--sigaa-ux-ink) !important;
+  font-family: var(--sigaa-ux-font) !important;
+  font-size: 13.5px !important;
+  box-sizing: border-box !important;
+}
+
+body.sigaa-ux-ensino-turmas-active form.sigaa-ux-search-form tr.sigaa-ux-ano-periodo-row td:last-child {
+  display: flex !important;
+  align-items: center !important;
+  gap: 8px !important;
+}
+
+body.sigaa-ux-ensino-turmas-active form.sigaa-ux-search-form tr.sigaa-ux-ano-periodo-row input[id$=":inputAno"] {
+  width: 96px !important;
+}
+
+body.sigaa-ux-ensino-turmas-active form.sigaa-ux-search-form tr.sigaa-ux-ano-periodo-row input[id$=":inputPeriodo"] {
+  width: 58px !important;
+  text-align: center !important;
+}
+
+body.sigaa-ux-ensino-turmas-active form.sigaa-ux-search-form input[type="checkbox"] {
+  width: 17px !important;
+  height: 17px !important;
+  accent-color: var(--sigaa-ux-brand-950) !important;
+  cursor: pointer !important;
+}
+
+body.sigaa-ux-ensino-turmas-active form.sigaa-ux-search-form table.formulario tfoot td {
+  padding: 14px 18px !important;
+  background: var(--sigaa-ux-surface-soft) !important;
+  text-align: center !important;
+}
+
+body.sigaa-ux-ensino-turmas-active .sigaa-ux-btn {
+  display: inline-flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  min-height: 38px !important;
+  margin: 0 6px !important;
+  padding: 8px 20px !important;
+  border: 1px solid var(--sigaa-ux-line) !important;
+  border-radius: var(--sigaa-ux-radius-md) !important;
+  font-family: var(--sigaa-ux-font) !important;
+  font-size: 13px !important;
+  font-weight: 700 !important;
+  cursor: pointer !important;
+}
+
+body.sigaa-ux-ensino-turmas-active .sigaa-ux-btn--primary {
+  border-color: var(--sigaa-ux-brand-950) !important;
+  background: var(--sigaa-ux-brand-950) !important;
+  color: #ffffff !important;
+}
+
+body.sigaa-ux-ensino-turmas-active .sigaa-ux-btn--primary:hover {
+  border-color: var(--sigaa-ux-brand-900) !important;
+  background: var(--sigaa-ux-brand-900) !important;
+}
+
+body.sigaa-ux-ensino-turmas-active .sigaa-ux-btn--secondary {
+  background: var(--sigaa-ux-surface) !important;
+  color: var(--sigaa-ux-ink) !important;
+}
+
+body.sigaa-ux-ensino-turmas-active .sigaa-ux-btn--secondary:hover {
+  background: var(--sigaa-ux-brand-100) !important;
+  border-color: var(--sigaa-ux-brand-200) !important;
+}
+
+/* ── 5. Legenda e Tabela de Turmas (#lista-turmas) ──────────────────────────── */
+body.sigaa-ux-ensino-turmas-active .infoAltRem.sigaa-ux-legend {
+  display: flex !important;
+  flex-wrap: wrap !important;
+  align-items: center !important;
+  gap: 10px 18px !important;
+  margin: 0 0 12px !important;
+  padding: 10px 16px !important;
+  border: 1px solid var(--sigaa-ux-line) !important;
+  border-radius: var(--sigaa-ux-radius-md) !important;
+  background: var(--sigaa-ux-surface) !important;
+  color: var(--sigaa-ux-ink) !important;
+  font-family: var(--sigaa-ux-font) !important;
+  font-size: 12.5px !important;
+  font-weight: 600 !important;
+  box-shadow: var(--sigaa-ux-shadow-sm) !important;
+  box-sizing: border-box !important;
+}
+
+body.sigaa-ux-ensino-turmas-active .sigaa-ux-legend-item {
+  display: inline-flex !important;
+  align-items: center !important;
+  gap: 8px !important;
+}
+
+body.sigaa-ux-ensino-turmas-active .sigaa-ux-legend-icon {
+  display: inline-flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  width: 26px !important;
+  height: 26px !important;
+  border: 1px solid var(--sigaa-ux-line) !important;
+  border-radius: var(--sigaa-ux-radius-sm) !important;
+  background: var(--sigaa-ux-brand-50) !important;
+  color: var(--sigaa-ux-brand-950) !important;
+}
+
+body.sigaa-ux-ensino-turmas-active .sigaa-ux-legend-icon svg {
+  display: block !important;
+  width: 15px !important;
+  height: 15px !important;
+}
+
+body.sigaa-ux-ensino-turmas-active .sigaa-ux-table-scroll {
+  width: 100% !important;
+  border: 1px solid var(--sigaa-ux-line) !important;
+  border-radius: var(--sigaa-ux-radius-lg) !important;
+  background: var(--sigaa-ux-surface) !important;
+  box-shadow: var(--sigaa-ux-shadow-sm) !important;
+  overflow-x: auto !important;
+  box-sizing: border-box !important;
+}
+
+body.sigaa-ux-ensino-turmas-active table#lista-turmas.listagem {
+  width: 100% !important;
+  margin: 0 !important;
+  border: 0 !important;
+  border-collapse: collapse !important;
+  font-family: var(--sigaa-ux-font) !important;
+}
+
+body.sigaa-ux-ensino-turmas-active table#lista-turmas > caption {
+  padding: 13px 18px !important;
+  background: var(--sigaa-ux-brand-950) !important;
+  color: #f8fbf9 !important;
+  font-size: 13px !important;
+  font-weight: 750 !important;
+  text-transform: uppercase !important;
+  text-align: left !important;
+  border-bottom: 2px solid var(--sigaa-ux-brand-200) !important;
+}
+
+body.sigaa-ux-ensino-turmas-active table#lista-turmas thead th {
+  padding: 10px 12px !important;
+  background: var(--sigaa-ux-surface-soft) !important;
+  border-bottom: 1px solid var(--sigaa-ux-line) !important;
+  color: var(--sigaa-ux-muted) !important;
+  font-size: 11.5px !important;
+  font-weight: 750 !important;
+  text-transform: uppercase !important;
+  text-align: left !important;
+}
+
+body.sigaa-ux-ensino-turmas-active table#lista-turmas tbody tr.destaque td {
+  padding: 10px 14px !important;
+  background: var(--sigaa-ux-brand-50) !important;
+  color: var(--sigaa-ux-brand-950) !important;
+  font-variant: normal !important;
+  font-size: 13px !important;
+  font-weight: 800 !important;
+  border-top: 1px solid var(--sigaa-ux-brand-200) !important;
+  border-bottom: 1px solid var(--sigaa-ux-brand-200) !important;
+}
+
+body.sigaa-ux-ensino-turmas-active table#lista-turmas tbody tr.destaque small {
+  color: var(--sigaa-ux-muted) !important;
+  font-weight: 600 !important;
+}
+
+body.sigaa-ux-ensino-turmas-active table#lista-turmas tbody tr.linhaPar td,
+body.sigaa-ux-ensino-turmas-active table#lista-turmas tbody tr.linhaImpar td {
+  padding: 10px 12px !important;
+  border-bottom: 1px solid var(--sigaa-ux-line) !important;
+  font-size: 13px !important;
+  color: var(--sigaa-ux-ink) !important;
+  vertical-align: middle !important;
+}
+
+body.sigaa-ux-ensino-turmas-active .sigaa-ux-turma-link {
+  display: inline-block !important;
+  padding: 3px 9px !important;
+  border: 1px solid var(--sigaa-ux-brand-200) !important;
+  border-radius: var(--sigaa-ux-radius-sm) !important;
+  background: var(--sigaa-ux-brand-50) !important;
+  color: var(--sigaa-ux-brand-950) !important;
+  font-weight: 700 !important;
+  text-decoration: none !important;
+  white-space: nowrap !important;
+}
+
+body.sigaa-ux-ensino-turmas-active .sigaa-ux-turma-link:hover {
+  background: var(--sigaa-ux-brand-100) !important;
+}
+
+body.sigaa-ux-ensino-turmas-active .sigaa-ux-status-badge {
+  display: inline-flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  padding: 3px 9px !important;
+  border-radius: 999px !important;
+  font-size: 11px !important;
+  font-weight: 750 !important;
+  white-space: nowrap !important;
+}
+
+body.sigaa-ux-ensino-turmas-active .sigaa-ux-status-badge--open {
+  background: var(--sigaa-ux-brand-50) !important;
+  color: var(--sigaa-ux-brand-950) !important;
+  border: 1px solid var(--sigaa-ux-brand-200) !important;
+}
+
+body.sigaa-ux-ensino-turmas-active .sigaa-ux-status-badge--closed {
+  background: var(--sigaa-ux-surface-soft) !important;
+  color: var(--sigaa-ux-muted) !important;
+  border: 1px solid var(--sigaa-ux-line) !important;
+}
+
+body.sigaa-ux-ensino-turmas-active .sigaa-ux-status-badge--warn {
+  background: var(--sigaa-ux-warning-bg) !important;
+  color: var(--sigaa-ux-warning-text) !important;
+  border: 1px solid var(--sigaa-ux-warning-line) !important;
+}
+
+body.sigaa-ux-ensino-turmas-active .sigaa-ux-action-icon-link {
+  display: inline-flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  width: 34px !important;
+  height: 34px !important;
+  padding: 0 !important;
+  border: 1px solid var(--sigaa-ux-line) !important;
+  border-radius: var(--sigaa-ux-radius-md) !important;
+  background: var(--sigaa-ux-surface) !important;
+  color: var(--sigaa-ux-brand-950) !important;
+  cursor: pointer !important;
+}
+
+body.sigaa-ux-ensino-turmas-active .sigaa-ux-action-icon-link:hover,
+body.sigaa-ux-ensino-turmas-active .sigaa-ux-action-icon-link:focus-visible {
+  background: var(--sigaa-ux-brand-100) !important;
+  border-color: var(--sigaa-ux-brand-200) !important;
+}
+
+body.sigaa-ux-ensino-turmas-active .sigaa-ux-action-svg svg {
+  display: block !important;
+  width: 16px !important;
+  height: 16px !important;
+}
+
+/* Submenu de opções expandido da turma (trOpcoes...) */
+body.sigaa-ux-ensino-turmas-active tr[id^="trOpcoes"] > td {
+  padding: 10px 14px !important;
+  background: var(--sigaa-ux-surface-soft) !important;
+}
+
+body.sigaa-ux-ensino-turmas-active ul.listaOpcoes {
+  display: flex !important;
+  flex-wrap: wrap !important;
+  align-items: center !important;
+  gap: 8px !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  border: 0 !important;
+  border-radius: 0 !important;
+  background: transparent !important;
+  box-shadow: none !important;
+  list-style: none !important;
+}
+
+body.sigaa-ux-ensino-turmas-active ul.listaOpcoes > li {
+  float: none !important;
+  width: auto !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  border: 0 !important;
+  background: transparent !important;
+  background-image: none !important;
+}
+
+body.sigaa-ux-ensino-turmas-active ul.listaOpcoes > li[style*="clear: both"] {
+  display: none !important;
+}
+
+body.sigaa-ux-ensino-turmas-active ul.listaOpcoes > li > a {
+  display: inline-flex !important;
+  align-items: center !important;
+  gap: 6px !important;
+  min-height: 36px !important;
+  padding: 6px 14px !important;
+  border: 1px solid var(--sigaa-ux-line) !important;
+  border-radius: var(--sigaa-ux-radius-md) !important;
+  background: var(--sigaa-ux-surface) !important;
+  color: var(--sigaa-ux-brand-950) !important;
+  font-size: 12.5px !important;
+  font-weight: 700 !important;
+  text-decoration: none !important;
+  box-shadow: var(--sigaa-ux-shadow-sm) !important;
+}
+
+body.sigaa-ux-ensino-turmas-active ul.listaOpcoes > li > a:hover,
+body.sigaa-ux-ensino-turmas-active ul.listaOpcoes > li > a:focus-visible {
+  background: var(--sigaa-ux-brand-100) !important;
+  border-color: var(--sigaa-ux-brand-200) !important;
+}
+
+/* ── 6. Barra de retorno, Rodapé e Modal PainelTurma ────────────────────────── */
+body.sigaa-ux-ensino-turmas-active .sigaa-ux-back-bar {
+  display: flex !important;
+  justify-content: center !important;
+  width: calc(100% - 2 * clamp(18px, 2.4vw, 38px)) !important;
+  max-width: 1180px !important;
+  margin: 0 auto 24px !important;
+  box-sizing: border-box !important;
+}
+
+body.sigaa-ux-ensino-turmas-active .sigaa-ux-back-link {
+  display: inline-flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  gap: 8px !important;
+  min-height: 40px !important;
+  padding: 8px 18px !important;
+  border: 1px solid var(--sigaa-ux-line) !important;
+  border-radius: var(--sigaa-ux-radius-md) !important;
+  background: var(--sigaa-ux-surface) !important;
+  color: var(--sigaa-ux-brand-700) !important;
+  font-family: var(--sigaa-ux-font) !important;
+  font-size: 13px !important;
+  font-weight: 700 !important;
+  text-decoration: none !important;
+  box-shadow: var(--sigaa-ux-shadow-sm) !important;
+}
+
+body.sigaa-ux-ensino-turmas-active .sigaa-ux-back-link:hover {
+  background: var(--sigaa-ux-brand-100) !important;
+  border-color: var(--sigaa-ux-brand-200) !important;
+}
+
+body.sigaa-ux-ensino-turmas-active .sigaa-ux-back-icon svg {
+  display: block !important;
+  width: 17px !important;
+  height: 17px !important;
+}
+
+body.sigaa-ux-ensino-turmas-active #rodape.sigaa-ux-footer {
+  margin-top: auto !important;
+  padding: 16px clamp(18px, 2.4vw, 38px) !important;
+  border-top: 1px solid var(--sigaa-ux-line) !important;
+  background: var(--sigaa-ux-surface) !important;
+  color: var(--sigaa-ux-muted) !important;
+  font-family: var(--sigaa-ux-font) !important;
+  font-size: 12px !important;
+  text-align: center !important;
+}
+
+body.sigaa-ux-ensino-turmas-active #rodape.sigaa-ux-footer p {
+  margin: 0 !important;
+  color: var(--sigaa-ux-muted) !important;
+}
+
+body.sigaa-ux-ensino-turmas-active #painel-detalhar.ydlg {
+  border: 1px solid var(--sigaa-ux-line) !important;
+  border-radius: var(--sigaa-ux-radius-lg) !important;
+  background: var(--sigaa-ux-surface) !important;
+  box-shadow: var(--sigaa-ux-shadow-lg) !important;
+  overflow: hidden !important;
+  font-family: var(--sigaa-ux-font) !important;
+}
+
+body.sigaa-ux-ensino-turmas-active #painel-detalhar .ydlg-hd-left,
+body.sigaa-ux-ensino-turmas-active #painel-detalhar .ydlg-hd-right {
+  background: transparent !important;
+  background-image: none !important;
+  padding: 0 !important;
+  border: 0 !important;
+}
+
+body.sigaa-ux-ensino-turmas-active #painel-detalhar .ydlg-hd {
+  padding: 12px 44px 12px 18px !important;
+  background: var(--sigaa-ux-brand-950) !important;
+  background-image: none !important;
+  border-bottom: 2px solid var(--sigaa-ux-brand-200) !important;
+  color: #f8fbf9 !important;
+  font-family: var(--sigaa-ux-font) !important;
+  font-size: 13.5px !important;
+  font-weight: 750 !important;
+}
+
+body.sigaa-ux-ensino-turmas-active #painel-detalhar .ydlg-close {
+  top: 7px !important;
+  right: 10px !important;
+  display: inline-flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  width: 28px !important;
+  height: 28px !important;
+  border: 1px solid rgba(255, 255, 255, 0.25) !important;
+  border-radius: var(--sigaa-ux-radius-sm) !important;
+  background-color: rgba(255, 255, 255, 0.14) !important;
+  background-image: none !important;
+  color: #ffffff !important;
+}
+
+body.sigaa-ux-ensino-turmas-active #painel-detalhar .ydlg-close .sigaa-ux-close-svg svg {
+  display: block !important;
+  width: 16px !important;
+  height: 16px !important;
+}
+
+body.sigaa-ux-ensino-turmas-active #painel-detalhar .ydlg-bd {
+  padding: 16px !important;
+  background: var(--sigaa-ux-surface) !important;
+  color: var(--sigaa-ux-ink) !important;
+  overflow-y: auto !important;
+  box-sizing: border-box !important;
+}

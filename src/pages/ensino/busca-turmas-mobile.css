@@ -1,0 +1,189 @@
+/* SIGAA MAIS — Ensino · Consulta Geral de Turmas (Tablet e Mobile)
+   Escopo: body.sigaa-ux-ensino-turmas-active */
+
+@media (max-width: 1080px) {
+  body.sigaa-ux-ensino-turmas-active #painel-usuario.sigaa-ux-user-panel {
+    grid-template-columns: minmax(0, 1fr) !important;
+    grid-template-areas: "identity" "actions" !important;
+    gap: 12px !important;
+  }
+
+  body.sigaa-ux-ensino-turmas-active .sigaa-ux-user-actions ul {
+    justify-content: flex-start !important;
+  }
+}
+
+@media (max-width: 768px) {
+  body.sigaa-ux-ensino-turmas-active #conteudo > h2.sigaa-ux-breadcrumb,
+  body.sigaa-ux-ensino-turmas-active form.sigaa-ux-search-form,
+  body.sigaa-ux-ensino-turmas-active .sigaa-ux-back-bar {
+    width: calc(100% - 24px) !important;
+  }
+
+  body.sigaa-ux-ensino-turmas-active #conteudo > h2.sigaa-ux-breadcrumb {
+    margin: 14px auto !important;
+    padding: 12px 14px !important;
+    font-size: 15px !important;
+  }
+
+  /* Formulário empilhado */
+  body.sigaa-ux-ensino-turmas-active form.sigaa-ux-search-form table.formulario,
+  body.sigaa-ux-ensino-turmas-active form.sigaa-ux-search-form table.formulario tbody,
+  body.sigaa-ux-ensino-turmas-active form.sigaa-ux-search-form table.formulario tfoot {
+    display: block !important;
+    width: 100% !important;
+  }
+
+  body.sigaa-ux-ensino-turmas-active form.sigaa-ux-search-form table.formulario > caption {
+    display: block !important;
+    width: 100% !important;
+    box-sizing: border-box !important;
+  }
+
+  body.sigaa-ux-ensino-turmas-active form.sigaa-ux-search-form table.formulario tbody tr {
+    display: grid !important;
+    grid-template-columns: 28px minmax(0, 1fr) !important;
+    gap: 8px !important;
+    align-items: center !important;
+    padding: 12px 14px !important;
+    border-bottom: 1px solid var(--sigaa-ux-line) !important;
+  }
+
+  body.sigaa-ux-ensino-turmas-active form.sigaa-ux-search-form table.formulario tbody td {
+    width: auto !important;
+    padding: 0 !important;
+    border: 0 !important;
+  }
+
+  body.sigaa-ux-ensino-turmas-active form.sigaa-ux-search-form table.formulario tbody tr.sigaa-ux-filter-row td:nth-child(2) {
+    width: auto !important;
+    white-space: normal !important;
+  }
+
+  body.sigaa-ux-ensino-turmas-active form.sigaa-ux-search-form table.formulario tbody tr.sigaa-ux-filter-row td:nth-child(3) {
+    grid-column: 1 / -1 !important;
+  }
+
+  body.sigaa-ux-ensino-turmas-active form.sigaa-ux-search-form select,
+  body.sigaa-ux-ensino-turmas-active form.sigaa-ux-search-form input[type="text"] {
+    min-height: 44px !important;
+  }
+
+  body.sigaa-ux-ensino-turmas-active form.sigaa-ux-search-form table.formulario tfoot tr,
+  body.sigaa-ux-ensino-turmas-active form.sigaa-ux-search-form table.formulario tfoot td {
+    display: flex !important;
+    flex-direction: column !important;
+    gap: 8px !important;
+    width: 100% !important;
+    box-sizing: border-box !important;
+  }
+
+  body.sigaa-ux-ensino-turmas-active .sigaa-ux-btn,
+  body.sigaa-ux-ensino-turmas-active .sigaa-ux-back-link {
+    width: 100% !important;
+    min-height: 44px !important;
+    margin: 0 !important;
+    box-sizing: border-box !important;
+  }
+
+  /* Listagem de turmas em cards */
+  body.sigaa-ux-ensino-turmas-active .sigaa-ux-table-scroll {
+    overflow-x: visible !important;
+  }
+
+  body.sigaa-ux-ensino-turmas-active table#lista-turmas thead {
+    display: none !important;
+  }
+
+  body.sigaa-ux-ensino-turmas-active table#lista-turmas,
+  body.sigaa-ux-ensino-turmas-active table#lista-turmas tbody {
+    display: block !important;
+    width: 100% !important;
+  }
+
+  body.sigaa-ux-ensino-turmas-active table#lista-turmas > caption {
+    display: block !important;
+    width: 100% !important;
+    box-sizing: border-box !important;
+  }
+
+  body.sigaa-ux-ensino-turmas-active table#lista-turmas tbody tr.destaque,
+  body.sigaa-ux-ensino-turmas-active table#lista-turmas tbody tr.linhaPar,
+  body.sigaa-ux-ensino-turmas-active table#lista-turmas tbody tr.linhaImpar {
+    display: flex !important;
+    flex-direction: column !important;
+    width: 100% !important;
+    box-sizing: border-box !important;
+  }
+
+  body.sigaa-ux-ensino-turmas-active table#lista-turmas tbody tr.linhaPar:not([id^="trOpcoes"]),
+  body.sigaa-ux-ensino-turmas-active table#lista-turmas tbody tr.linhaImpar:not([id^="trOpcoes"]) {
+    padding: 12px 14px !important;
+    gap: 4px !important;
+    border-bottom: 1px solid var(--sigaa-ux-line) !important;
+  }
+
+  body.sigaa-ux-ensino-turmas-active table#lista-turmas tbody tr[id^="trOpcoes"][style*="display: none"] {
+    display: none !important;
+  }
+
+  body.sigaa-ux-ensino-turmas-active table#lista-turmas tbody td[data-label] {
+    display: flex !important;
+    align-items: center !important;
+    justify-content: space-between !important;
+    gap: 12px !important;
+    width: 100% !important;
+    padding: 4px 0 !important;
+    border: 0 !important;
+    text-align: right !important;
+    box-sizing: border-box !important;
+  }
+
+  body.sigaa-ux-ensino-turmas-active table#lista-turmas tbody td[data-label]::before {
+    content: attr(data-label) !important;
+    flex-shrink: 0 !important;
+    font-size: 12px !important;
+    font-weight: 700 !important;
+    color: var(--sigaa-ux-muted) !important;
+    text-align: left !important;
+  }
+
+  body.sigaa-ux-ensino-turmas-active table#lista-turmas tbody td.sigaa-ux-action-cell {
+    display: flex !important;
+    justify-content: flex-end !important;
+    padding: 6px 0 0 !important;
+    border: 0 !important;
+  }
+
+  body.sigaa-ux-ensino-turmas-active .sigaa-ux-action-icon-link {
+    width: 44px !important;
+    height: 44px !important;
+  }
+
+  body.sigaa-ux-ensino-turmas-active ul.listaOpcoes > li,
+  body.sigaa-ux-ensino-turmas-active ul.listaOpcoes > li > a {
+    width: 100% !important;
+    min-height: 44px !important;
+    justify-content: center !important;
+    box-sizing: border-box !important;
+  }
+
+  /* Modal PainelTurma responsivo */
+  body.sigaa-ux-ensino-turmas-active #painel-detalhar.ydlg {
+    position: fixed !important;
+    top: 5vh !important;
+    left: 12px !important;
+    right: 12px !important;
+    width: calc(100vw - 24px) !important;
+    max-width: calc(100vw - 24px) !important;
+    height: auto !important;
+    max-height: 90vh !important;
+  }
+
+  body.sigaa-ux-ensino-turmas-active #painel-detalhar .ydlg-bd {
+    width: 100% !important;
+    height: auto !important;
+    max-height: calc(90vh - 54px) !important;
+    padding: 12px !important;
+  }
+}

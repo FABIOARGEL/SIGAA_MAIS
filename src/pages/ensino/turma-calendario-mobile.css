@@ -1,0 +1,143 @@
+/* SIGAA MAIS — Ensino · Agenda da Turma (Responsividade Mobile)
+   Ajustes para telas estreitas sem overflow horizontal e com alvos de toque confortáveis. */
+
+@media (max-width: 768px) {
+  body.sigaa-ux-turma-calendario-active {
+    padding: var(--sigaa-ux-space-2) !important;
+  }
+
+  body.sigaa-ux-turma-calendario-active #conteudo > form {
+    gap: var(--sigaa-ux-space-3) !important;
+  }
+
+  body.sigaa-ux-turma-calendario-active .sigaa-ux-cal-header {
+    flex-wrap: wrap !important;
+    padding: var(--sigaa-ux-space-3) !important;
+    gap: var(--sigaa-ux-space-2) !important;
+  }
+
+  body.sigaa-ux-turma-calendario-active .sigaa-ux-cal-header h2.sigaa-ux-cal-title {
+    font-size: var(--sigaa-ux-size-md) !important;
+  }
+
+  body.sigaa-ux-turma-calendario-active .sigaa-ux-cal-card {
+    padding: var(--sigaa-ux-space-3) !important;
+  }
+
+  /* Empilha toolbar do FullCalendar para caber sem cortes */
+  body.sigaa-ux-turma-calendario-active .fc-header,
+  body.sigaa-ux-turma-calendario-active .fc-header tbody,
+  body.sigaa-ux-turma-calendario-active .fc-header tr {
+    display: flex !important;
+    flex-wrap: wrap !important;
+    align-items: center !important;
+    justify-content: space-between !important;
+    gap: var(--sigaa-ux-space-2) !important;
+    width: 100% !important;
+  }
+
+  body.sigaa-ux-turma-calendario-active .fc-header td.fc-header-center {
+    order: -1 !important;
+    flex: 1 1 100% !important;
+    width: 100% !important;
+    text-align: center !important;
+    padding-bottom: var(--sigaa-ux-space-1) !important;
+  }
+
+  body.sigaa-ux-turma-calendario-active .fc-header td.fc-header-left {
+    display: flex !important;
+    flex-wrap: nowrap !important;
+    align-items: center !important;
+    gap: 6px !important;
+    width: auto !important;
+    flex: 0 0 auto !important;
+  }
+
+  body.sigaa-ux-turma-calendario-active .fc-header td.fc-header-right {
+    display: flex !important;
+    flex-wrap: nowrap !important;
+    align-items: center !important;
+    justify-content: flex-end !important;
+    gap: 6px !important;
+    width: auto !important;
+    flex: 1 1 auto !important;
+  }
+
+  body.sigaa-ux-turma-calendario-active .fc-button {
+    min-height: 40px !important;
+    padding: 0 10px !important;
+    margin: 0 !important;
+    white-space: nowrap !important;
+  }
+
+  body.sigaa-ux-turma-calendario-active .fc-button.fc-button-prev,
+  body.sigaa-ux-turma-calendario-active .fc-button.fc-button-next {
+    min-width: 40px !important;
+    padding: 0 !important;
+  }
+
+  body.sigaa-ux-turma-calendario-active .fc-event {
+    font-size: 10px !important;
+    padding: 2px 3px !important;
+    overflow: hidden !important;
+  }
+
+  body.sigaa-ux-turma-calendario-active .fc-event-time,
+  body.sigaa-ux-turma-calendario-active .fc-event-title {
+    display: block !important;
+    overflow: hidden !important;
+    text-overflow: ellipsis !important;
+    white-space: nowrap !important;
+  }
+
+  /* Permite rolagem horizontal contida apenas nas visões de grade horária semanais */
+  body.sigaa-ux-turma-calendario-active .fc-content {
+    overflow-x: auto !important;
+    -webkit-overflow-scrolling: touch !important;
+  }
+
+  /* Altura mínima confortável das células do mês no mobile */
+  body.sigaa-ux-turma-calendario-active .fc-view-month .fc-day-content > div {
+    min-height: 44px !important;
+  }
+
+  body.sigaa-ux-turma-calendario-active .fc-view-agendaWeek > table {
+    min-width: 560px !important;
+  }
+}
+
+@media (max-width: 640px) {
+  body.sigaa-ux-turma-calendario-active .sigaa-ux-cal-actions {
+    flex-direction: row !important;
+    justify-content: space-between !important;
+    padding: var(--sigaa-ux-space-3) !important;
+  }
+
+  body.sigaa-ux-turma-calendario-active .sigaa-ux-cal-export-wrap {
+    flex: 1 1 auto !important;
+    min-width: 0 !important;
+  }
+
+  body.sigaa-ux-turma-calendario-active .sigaa-ux-cal-export-btn {
+    width: 100% !important;
+    min-height: 44px !important;
+  }
+
+  body.sigaa-ux-turma-calendario-active .sigaa-ux-cal-help-btn {
+    width: 44px !important;
+    height: 44px !important;
+    flex-shrink: 0 !important;
+  }
+
+  body.sigaa-ux-turma-calendario-active .sigaa-ux-cal-help-popover {
+    left: auto !important;
+    right: 0 !important;
+    transform: none !important;
+  }
+
+  body.sigaa-ux-turma-calendario-active .yui-panel-container {
+    left: 12px !important;
+    right: 12px !important;
+    width: auto !important;
+  }
+}

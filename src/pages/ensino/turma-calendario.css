@@ -1,0 +1,588 @@
+/* SIGAA MAIS — Ensino · Agenda da Turma (/sigaa/ensino/turma/view_calendario.jsf)
+   Estilos escopados para desktop e base da agenda PrimeFaces/FullCalendar + modal YUI. */
+
+body.sigaa-ux-turma-calendario-active {
+  background: var(--sigaa-ux-canvas) !important;
+  color: var(--sigaa-ux-ink) !important;
+  font-family: var(--sigaa-ux-font) !important;
+  padding: var(--sigaa-ux-space-4) !important;
+}
+
+body.sigaa-ux-turma-calendario-active #conteudo {
+  max-width: 1120px !important;
+  width: 100% !important;
+  min-width: 0 !important;
+  margin: 0 auto !important;
+  padding: 0 !important;
+  background: transparent !important;
+  border: none !important;
+  overflow-x: clip !important;
+}
+
+body.sigaa-ux-turma-calendario-active #conteudo > form {
+  display: flex !important;
+  flex-direction: column !important;
+  gap: var(--sigaa-ux-space-4) !important;
+  width: 100% !important;
+  min-width: 0 !important;
+}
+
+body.sigaa-ux-turma-calendario-active #conteudo > form > br {
+  display: none !important;
+}
+
+/* ── Cabeçalho da Agenda ──────────────────────────────────────────────────── */
+body.sigaa-ux-turma-calendario-active .sigaa-ux-cal-header {
+  display: flex !important;
+  align-items: center !important;
+  gap: var(--sigaa-ux-space-3) !important;
+  background: var(--sigaa-ux-surface) !important;
+  border: 1px solid var(--sigaa-ux-line) !important;
+  border-radius: var(--sigaa-ux-radius-lg) !important;
+  padding: var(--sigaa-ux-space-4) var(--sigaa-ux-space-5) !important;
+  box-shadow: var(--sigaa-ux-shadow-sm) !important;
+}
+
+body.sigaa-ux-turma-calendario-active .sigaa-ux-cal-header-icon {
+  display: inline-flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  flex-shrink: 0 !important;
+  width: 44px !important;
+  height: 44px !important;
+  border-radius: var(--sigaa-ux-radius-md) !important;
+  background: var(--sigaa-ux-brand-100) !important;
+  color: var(--sigaa-ux-brand-950) !important;
+}
+
+body.sigaa-ux-turma-calendario-active .sigaa-ux-cal-header-icon svg {
+  width: 22px !important;
+  height: 22px !important;
+}
+
+body.sigaa-ux-turma-calendario-active .sigaa-ux-cal-header-copy {
+  display: flex !important;
+  flex-direction: column !important;
+  align-items: flex-start !important;
+  text-align: left !important;
+  gap: 2px !important;
+  min-width: 0 !important;
+  flex: 1 1 auto !important;
+}
+
+body.sigaa-ux-turma-calendario-active .sigaa-ux-cal-eyebrow {
+  font-size: var(--sigaa-ux-size-xs) !important;
+  font-weight: 700 !important;
+  letter-spacing: 0.06em !important;
+  text-transform: uppercase !important;
+  color: var(--sigaa-ux-brand-950) !important;
+  text-align: left !important;
+}
+
+body.sigaa-ux-turma-calendario-active .sigaa-ux-cal-header h2.sigaa-ux-cal-title {
+  margin: 0 !important;
+  padding: 0 !important;
+  border: none !important;
+  background: transparent !important;
+  background-image: none !important;
+  font-family: var(--sigaa-ux-font) !important;
+  font-size: var(--sigaa-ux-size-lg) !important;
+  font-weight: 700 !important;
+  font-variant: normal !important;
+  line-height: 1.35 !important;
+  color: var(--sigaa-ux-ink) !important;
+  text-align: left !important;
+  word-break: break-word !important;
+}
+
+body.sigaa-ux-turma-calendario-active .sigaa-ux-cal-turma-badge {
+  display: inline-flex !important;
+  align-items: center !important;
+  flex-shrink: 0 !important;
+  padding: 5px 12px !important;
+  border-radius: 999px !important;
+  background: var(--sigaa-ux-brand-50) !important;
+  border: 1px solid var(--sigaa-ux-brand-200) !important;
+  color: var(--sigaa-ux-brand-950) !important;
+  font-size: var(--sigaa-ux-size-sm) !important;
+  font-weight: 600 !important;
+  white-space: nowrap !important;
+}
+
+/* ── Card do Calendário (PrimeFaces Schedule / FullCalendar v1.x) ─────────── */
+body.sigaa-ux-turma-calendario-active .sigaa-ux-cal-card {
+  background: var(--sigaa-ux-surface) !important;
+  border: 1px solid var(--sigaa-ux-line) !important;
+  border-radius: var(--sigaa-ux-radius-lg) !important;
+  padding: var(--sigaa-ux-space-4) !important;
+  box-shadow: var(--sigaa-ux-shadow-sm) !important;
+  width: 100% !important;
+  min-width: 0 !important;
+}
+
+body.sigaa-ux-turma-calendario-active .fc {
+  font-family: var(--sigaa-ux-font) !important;
+  color: var(--sigaa-ux-ink) !important;
+  width: 100% !important;
+  min-width: 0 !important;
+}
+
+body.sigaa-ux-turma-calendario-active .fc-header {
+  width: 100% !important;
+  margin-bottom: var(--sigaa-ux-space-4) !important;
+  border-collapse: collapse !important;
+}
+
+body.sigaa-ux-turma-calendario-active .fc-header td {
+  vertical-align: middle !important;
+  padding: 0 !important;
+  border: none !important;
+}
+
+body.sigaa-ux-turma-calendario-active .fc-header-center {
+  text-align: center !important;
+}
+
+body.sigaa-ux-turma-calendario-active .fc-header-title,
+body.sigaa-ux-turma-calendario-active .fc-header-title h2 {
+  margin: 0 !important;
+  padding: 0 !important;
+  border: none !important;
+  background: transparent !important;
+  background-color: transparent !important;
+  background-image: none !important;
+  box-shadow: none !important;
+  font-family: var(--sigaa-ux-font) !important;
+  font-size: 16px !important;
+  font-weight: 700 !important;
+  font-variant: normal !important;
+  letter-spacing: 0 !important;
+  color: var(--sigaa-ux-ink) !important;
+  text-transform: capitalize !important;
+  display: inline-block !important;
+}
+
+/* Botões da toolbar do FullCalendar (jQuery UI overrides) */
+body.sigaa-ux-turma-calendario-active .fc-header-space {
+  display: none !important;
+}
+
+body.sigaa-ux-turma-calendario-active .fc-header-left,
+body.sigaa-ux-turma-calendario-active .fc-header-right {
+  white-space: nowrap !important;
+}
+
+body.sigaa-ux-turma-calendario-active .fc-button,
+body.sigaa-ux-turma-calendario-active .fc-button.fc-state-default,
+body.sigaa-ux-turma-calendario-active .fc-button.ui-state-default,
+body.sigaa-ux-turma-calendario-active .fc-header .fc-button,
+body.sigaa-ux-turma-calendario-active .fc-header .ui-state-default,
+body.sigaa-ux-turma-calendario-active .fc-header .fc-state-default {
+  display: inline-flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  min-height: 36px !important;
+  padding: 0 var(--sigaa-ux-space-3) !important;
+  margin: 0 3px !important;
+  border: 1px solid var(--sigaa-ux-line) !important;
+  border-radius: var(--sigaa-ux-radius-sm) !important;
+  background: var(--sigaa-ux-surface) !important;
+  background-color: var(--sigaa-ux-surface) !important;
+  background-image: none !important;
+  color: var(--sigaa-ux-ink) !important;
+  font-family: var(--sigaa-ux-font) !important;
+  font-size: var(--sigaa-ux-size-sm) !important;
+  font-weight: 600 !important;
+  cursor: pointer !important;
+  text-shadow: none !important;
+  box-shadow: var(--sigaa-ux-shadow-sm) !important;
+  transition: background-color var(--sigaa-ux-transition), border-color var(--sigaa-ux-transition), color var(--sigaa-ux-transition) !important;
+}
+
+body.sigaa-ux-turma-calendario-active .fc-button:focus-visible {
+  outline: 2px solid var(--sigaa-ux-focus-color) !important;
+  outline-offset: 2px !important;
+  box-shadow: var(--sigaa-ux-focus-ring) !important;
+}
+
+body.sigaa-ux-turma-calendario-active .fc-button.fc-button-prev,
+body.sigaa-ux-turma-calendario-active .fc-button.fc-button-next {
+  min-width: 36px !important;
+  padding: 0 var(--sigaa-ux-space-2) !important;
+}
+
+body.sigaa-ux-turma-calendario-active .fc-button .fc-button-inner,
+body.sigaa-ux-turma-calendario-active .fc-button .fc-button-content,
+body.sigaa-ux-turma-calendario-active .fc-state-default .fc-button-inner,
+body.sigaa-ux-turma-calendario-active .fc-state-default .fc-button-content,
+body.sigaa-ux-turma-calendario-active .fc-header .fc-button > *,
+body.sigaa-ux-turma-calendario-active .fc-header .fc-button > * > * {
+  display: inline-flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  background: transparent !important;
+  background-color: transparent !important;
+  background-image: none !important;
+  border: none !important;
+  box-shadow: none !important;
+  padding: 0 !important;
+  margin: 0 !important;
+  height: auto !important;
+  line-height: 1.2 !important;
+  color: inherit !important;
+}
+
+body.sigaa-ux-turma-calendario-active .fc-button .fc-button-effect {
+  display: none !important;
+}
+
+body.sigaa-ux-turma-calendario-active .fc-button:hover:not(.ui-state-disabled):not(.fc-state-disabled):not(.ui-state-active):not(.fc-state-active),
+body.sigaa-ux-turma-calendario-active .fc-button.ui-state-hover:not(.ui-state-disabled):not(.fc-state-disabled):not(.ui-state-active):not(.fc-state-active) {
+  background: var(--sigaa-ux-brand-50) !important;
+  background-color: var(--sigaa-ux-brand-50) !important;
+  background-image: none !important;
+  border-color: var(--sigaa-ux-brand-200) !important;
+  color: var(--sigaa-ux-brand-950) !important;
+}
+
+body.sigaa-ux-turma-calendario-active .fc-button.ui-state-active,
+body.sigaa-ux-turma-calendario-active .fc-button.fc-state-active,
+body.sigaa-ux-turma-calendario-active .fc-header .ui-state-active {
+  background: var(--sigaa-ux-brand-950) !important;
+  background-color: var(--sigaa-ux-brand-950) !important;
+  background-image: none !important;
+  border-color: var(--sigaa-ux-brand-950) !important;
+  color: #ffffff !important;
+}
+
+body.sigaa-ux-turma-calendario-active .fc-button.ui-state-disabled,
+body.sigaa-ux-turma-calendario-active .fc-button.fc-state-disabled {
+  background: var(--sigaa-ux-surface-soft) !important;
+  background-color: var(--sigaa-ux-surface-soft) !important;
+  color: var(--sigaa-ux-muted) !important;
+  box-shadow: none !important;
+  opacity: 0.72 !important;
+  cursor: not-allowed !important;
+}
+
+body.sigaa-ux-turma-calendario-active .sigaa-ux-cal-nav-icon {
+  display: inline-flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+}
+
+body.sigaa-ux-turma-calendario-active .sigaa-ux-cal-nav-icon svg {
+  width: 16px !important;
+  height: 16px !important;
+}
+
+/* Grade e cabeçalhos do calendário */
+body.sigaa-ux-turma-calendario-active .fc-content {
+  width: 100% !important;
+  min-width: 0 !important;
+  border-radius: var(--sigaa-ux-radius-md) !important;
+  overflow: hidden !important;
+  border: 1px solid var(--sigaa-ux-line) !important;
+}
+
+body.sigaa-ux-turma-calendario-active .fc-content table {
+  border-collapse: collapse !important;
+  table-layout: fixed !important;
+  width: 100% !important;
+}
+
+body.sigaa-ux-turma-calendario-active .fc-widget-header,
+body.sigaa-ux-turma-calendario-active th.ui-widget-header {
+  background: var(--sigaa-ux-surface-soft) !important;
+  background-color: var(--sigaa-ux-surface-soft) !important;
+  background-image: none !important;
+  border-color: var(--sigaa-ux-line) !important;
+  color: var(--sigaa-ux-muted) !important;
+  font-size: var(--sigaa-ux-size-sm) !important;
+  font-weight: 700 !important;
+  padding: var(--sigaa-ux-space-2) var(--sigaa-ux-space-1) !important;
+  text-transform: uppercase !important;
+  letter-spacing: 0.03em !important;
+  text-align: center !important;
+}
+
+body.sigaa-ux-turma-calendario-active .fc-widget-content,
+body.sigaa-ux-turma-calendario-active td.ui-widget-content {
+  border-color: var(--sigaa-ux-line) !important;
+  background: var(--sigaa-ux-surface) !important;
+  background-color: var(--sigaa-ux-surface) !important;
+  background-image: none !important;
+}
+
+body.sigaa-ux-turma-calendario-active .fc-day-number {
+  font-size: var(--sigaa-ux-size-sm) !important;
+  font-weight: 600 !important;
+  color: var(--sigaa-ux-ink) !important;
+  padding: 6px 8px !important;
+}
+
+body.sigaa-ux-turma-calendario-active .fc-other-month .fc-day-number {
+  color: var(--sigaa-ux-muted) !important;
+  opacity: 0.55 !important;
+}
+
+body.sigaa-ux-turma-calendario-active td.fc-today,
+body.sigaa-ux-turma-calendario-active td.ui-state-highlight {
+  background: var(--sigaa-ux-brand-50) !important;
+  background-color: var(--sigaa-ux-brand-50) !important;
+  background-image: none !important;
+  border-color: var(--sigaa-ux-line) !important;
+}
+
+body.sigaa-ux-turma-calendario-active td.fc-today .fc-day-number {
+  display: inline-flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  float: right !important;
+  min-width: 24px !important;
+  height: 24px !important;
+  margin: 4px 6px 0 0 !important;
+  padding: 0 6px !important;
+  border-radius: 999px !important;
+  background: var(--sigaa-ux-brand-950) !important;
+  color: #ffffff !important;
+  font-weight: 700 !important;
+}
+
+/* Eventos */
+body.sigaa-ux-turma-calendario-active .fc-event,
+body.sigaa-ux-turma-calendario-active .fc-event-skin,
+body.sigaa-ux-turma-calendario-active .fc-event-inner,
+body.sigaa-ux-turma-calendario-active .fc-event-bg {
+  background: var(--sigaa-ux-brand-950) !important;
+  background-color: var(--sigaa-ux-brand-950) !important;
+  background-image: none !important;
+  border-color: var(--sigaa-ux-brand-900) !important;
+  color: #ffffff !important;
+  border-radius: var(--sigaa-ux-radius-sm) !important;
+}
+
+body.sigaa-ux-turma-calendario-active .fc-event {
+  font-size: 11px !important;
+  line-height: 1.3 !important;
+  padding: 3px 6px !important;
+  box-shadow: var(--sigaa-ux-shadow-sm) !important;
+  cursor: pointer !important;
+}
+
+body.sigaa-ux-turma-calendario-active .fc-event-inner {
+  border: none !important;
+  padding: 0 !important;
+}
+
+body.sigaa-ux-turma-calendario-active .fc-event:hover,
+body.sigaa-ux-turma-calendario-active .fc-event:hover .fc-event-skin,
+body.sigaa-ux-turma-calendario-active .fc-event:hover .fc-event-inner,
+body.sigaa-ux-turma-calendario-active .fc-event:hover .fc-event-bg {
+  background: var(--sigaa-ux-brand-900) !important;
+  background-color: var(--sigaa-ux-brand-900) !important;
+}
+
+body.sigaa-ux-turma-calendario-active .fc-event a,
+body.sigaa-ux-turma-calendario-active .fc-event:hover a,
+body.sigaa-ux-turma-calendario-active .fc-event-time,
+body.sigaa-ux-turma-calendario-active .fc-event-title {
+  background: transparent !important;
+  background-color: transparent !important;
+  background-image: none !important;
+  border: none !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  color: #ffffff !important;
+  text-decoration: none !important;
+}
+
+body.sigaa-ux-turma-calendario-active .fc-event:focus-visible,
+body.sigaa-ux-turma-calendario-active .fc-event a:focus-visible {
+  outline: 2px solid var(--sigaa-ux-focus-color) !important;
+  outline-offset: 2px !important;
+  box-shadow: var(--sigaa-ux-focus-ring) !important;
+}
+
+/* ── Barra de Exportação e Ajuda ──────────────────────────────────────────── */
+body.sigaa-ux-turma-calendario-active .sigaa-ux-cal-actions {
+  display: flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  flex-wrap: wrap !important;
+  gap: var(--sigaa-ux-space-2) !important;
+  background: var(--sigaa-ux-surface) !important;
+  border: 1px solid var(--sigaa-ux-line) !important;
+  border-radius: var(--sigaa-ux-radius-lg) !important;
+  padding: var(--sigaa-ux-space-3) var(--sigaa-ux-space-4) !important;
+  box-shadow: var(--sigaa-ux-shadow-sm) !important;
+  position: relative !important;
+}
+
+body.sigaa-ux-turma-calendario-active .sigaa-ux-cal-export-wrap {
+  position: relative !important;
+  display: inline-flex !important;
+  align-items: center !important;
+}
+
+body.sigaa-ux-turma-calendario-active .sigaa-ux-cal-export-icon {
+  position: absolute !important;
+  left: 14px !important;
+  top: 50% !important;
+  transform: translateY(-50%) !important;
+  display: inline-flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  color: #ffffff !important;
+  pointer-events: none !important;
+}
+
+body.sigaa-ux-turma-calendario-active .sigaa-ux-cal-export-icon svg {
+  width: 16px !important;
+  height: 16px !important;
+}
+
+body.sigaa-ux-turma-calendario-active .sigaa-ux-cal-export-btn {
+  display: inline-flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  min-height: 40px !important;
+  padding: 0 var(--sigaa-ux-space-4) 0 38px !important;
+  border: 1px solid var(--sigaa-ux-brand-950) !important;
+  border-radius: var(--sigaa-ux-radius-sm) !important;
+  background: var(--sigaa-ux-brand-950) !important;
+  color: #ffffff !important;
+  font-family: var(--sigaa-ux-font) !important;
+  font-size: var(--sigaa-ux-size-base) !important;
+  font-weight: 600 !important;
+  cursor: pointer !important;
+  transition: background-color var(--sigaa-ux-transition), border-color var(--sigaa-ux-transition) !important;
+}
+
+body.sigaa-ux-turma-calendario-active .sigaa-ux-cal-export-btn:hover {
+  background: var(--sigaa-ux-brand-900) !important;
+  border-color: var(--sigaa-ux-brand-900) !important;
+}
+
+body.sigaa-ux-turma-calendario-active .sigaa-ux-cal-legacy-help-img {
+  display: none !important;
+}
+
+body.sigaa-ux-turma-calendario-active .sigaa-ux-cal-help-wrap {
+  position: relative !important;
+  display: inline-flex !important;
+  align-items: center !important;
+}
+
+body.sigaa-ux-turma-calendario-active .sigaa-ux-cal-help-btn {
+  display: inline-flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  width: 40px !important;
+  height: 40px !important;
+  padding: 0 !important;
+  border: 1px solid var(--sigaa-ux-line) !important;
+  border-radius: 999px !important;
+  background: var(--sigaa-ux-surface-soft) !important;
+  color: var(--sigaa-ux-brand-950) !important;
+  cursor: pointer !important;
+  transition: background-color var(--sigaa-ux-transition), border-color var(--sigaa-ux-transition) !important;
+}
+
+body.sigaa-ux-turma-calendario-active .sigaa-ux-cal-help-btn:hover,
+body.sigaa-ux-turma-calendario-active .sigaa-ux-cal-help-btn[aria-expanded="true"] {
+  background: var(--sigaa-ux-brand-100) !important;
+  border-color: var(--sigaa-ux-brand-950) !important;
+}
+
+body.sigaa-ux-turma-calendario-active .sigaa-ux-cal-help-icon svg {
+  width: 18px !important;
+  height: 18px !important;
+}
+
+body.sigaa-ux-turma-calendario-active .sigaa-ux-cal-help-popover {
+  position: absolute !important;
+  bottom: calc(100% + 8px) !important;
+  left: 50% !important;
+  transform: translateX(-50%) !important;
+  width: min(300px, calc(100vw - 32px)) !important;
+  padding: var(--sigaa-ux-space-3) !important;
+  border-radius: var(--sigaa-ux-radius-md) !important;
+  background: var(--sigaa-ux-ink) !important;
+  color: #ffffff !important;
+  font-size: var(--sigaa-ux-size-sm) !important;
+  line-height: 1.45 !important;
+  text-align: left !important;
+  box-shadow: var(--sigaa-ux-shadow-lg) !important;
+  z-index: 1200 !important;
+  visibility: hidden !important;
+  opacity: 0 !important;
+  pointer-events: none !important;
+  transition: opacity var(--sigaa-ux-transition) !important;
+}
+
+body.sigaa-ux-turma-calendario-active .sigaa-ux-cal-help-popover.is-open {
+  visibility: visible !important;
+  opacity: 1 !important;
+  pointer-events: auto !important;
+}
+
+/* ── Modal de Detalhes do Horário (YUI Panel) ─────────────────────────────── */
+body.sigaa-ux-turma-calendario-active .mask {
+  background: rgba(15, 23, 42, 0.45) !important;
+  opacity: 1 !important;
+}
+
+body.sigaa-ux-turma-calendario-active .yui-panel-container {
+  max-width: calc(100vw - 24px) !important;
+}
+
+body.sigaa-ux-turma-calendario-active .yui-panel {
+  border: 1px solid var(--sigaa-ux-line) !important;
+  border-radius: var(--sigaa-ux-radius-lg) !important;
+  background: var(--sigaa-ux-surface) !important;
+  box-shadow: var(--sigaa-ux-shadow-lg) !important;
+  overflow: hidden !important;
+  font-family: var(--sigaa-ux-font) !important;
+}
+
+body.sigaa-ux-turma-calendario-active .yui-panel .hd {
+  background: var(--sigaa-ux-brand-950) !important;
+  background-image: none !important;
+  color: #ffffff !important;
+  border: none !important;
+  padding: var(--sigaa-ux-space-3) var(--sigaa-ux-space-4) !important;
+  font-size: var(--sigaa-ux-size-md) !important;
+  font-weight: 700 !important;
+}
+
+body.sigaa-ux-turma-calendario-active .yui-panel .bd {
+  background: var(--sigaa-ux-surface) !important;
+  color: var(--sigaa-ux-ink) !important;
+  border: none !important;
+  padding: var(--sigaa-ux-space-4) !important;
+  font-size: var(--sigaa-ux-size-base) !important;
+}
+
+body.sigaa-ux-turma-calendario-active .yui-panel .container-close {
+  display: inline-flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  width: 32px !important;
+  height: 32px !important;
+  top: 6px !important;
+  right: 8px !important;
+  background: transparent !important;
+  color: #ffffff !important;
+  text-indent: 0 !important;
+  border-radius: var(--sigaa-ux-radius-sm) !important;
+}
+
+body.sigaa-ux-turma-calendario-active .yui-panel .container-close:hover {
+  background: rgba(255, 255, 255, 0.16) !important;
+}
+
+body.sigaa-ux-turma-calendario-active .sigaa-ux-cal-close-icon svg {
+  width: 18px !important;
+  height: 18px !important;
+}
