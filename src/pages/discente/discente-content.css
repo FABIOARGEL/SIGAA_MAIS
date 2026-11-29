@@ -435,6 +435,61 @@ body.sigaa-ux-discente-active #forum-portal .descricaoOperacao {
   background: #ffffff !important;
 }
 
+/* Ícones SVG e links em Minhas Atividades e Fórum */
+body.sigaa-ux-discente-active #avaliacao-portal td:first-child {
+  width: 38px !important;
+  min-width: 38px !important;
+  padding-left: 10px !important;
+  padding-right: 6px !important;
+  text-align: center !important;
+}
+
+body.sigaa-ux-discente-active .sigaa-ux-activity-icon {
+  display: inline-flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  width: 24px !important;
+  height: 24px !important;
+  border-radius: 999px !important;
+  background: var(--sigaa-ux-warning-bg) !important;
+  color: var(--sigaa-ux-warning-text) !important;
+}
+
+body.sigaa-ux-discente-active .sigaa-ux-activity-icon svg {
+  width: 14px !important;
+  height: 14px !important;
+}
+
+body.sigaa-ux-discente-active #avaliacao-portal a.mais {
+  display: inline-block !important;
+  padding: 10px 16px !important;
+  color: var(--sigaa-ux-brand-950) !important;
+  font-weight: 650 !important;
+}
+
+body.sigaa-ux-discente-active .sigaa-ux-forum-flag-icon {
+  display: inline-flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  width: 24px !important;
+  height: 24px !important;
+  color: var(--sigaa-ux-muted) !important;
+}
+
+body.sigaa-ux-discente-active .sigaa-ux-forum-flag-icon.is-followed {
+  color: var(--sigaa-ux-brand-950) !important;
+}
+
+body.sigaa-ux-discente-active .sigaa-ux-forum-flag-icon svg {
+  width: 15px !important;
+  height: 15px !important;
+}
+
+body.sigaa-ux-discente-active #forum-portal table.listagem {
+  width: 100% !important;
+  table-layout: auto !important;
+}
+
 /* ── Notícias (Topo): Controles modernos com SVG (<, ||, >, Todas) ──── */
 body.sigaa-ux-discente-active #noticias-portal,
 body.sigaa-ux-discente-active .sigaa-ux-news-panel {

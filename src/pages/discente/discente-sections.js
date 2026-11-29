@@ -221,6 +221,12 @@ window.SigaaUX.DiscenteSections = (() => {
     if (avaliacao) {
       avaliacao.classList.add("sigaa-ux-panel", "sigaa-ux-atividades-panel");
       avaliacao.querySelectorAll("table").forEach(function(t) { t.classList.add("sigaa-ux-table"); });
+      avaliacao.querySelectorAll('img[src*="prova_semana"]').forEach(function(img) {
+        var icon = SigaaUX.Icons.makeIcon("clock", "sigaa-ux-activity-icon");
+        icon.setAttribute("title", img.getAttribute("title") || "Atividade na semana");
+        icon.setAttribute("aria-label", img.getAttribute("title") || "Atividade na semana");
+        img.replaceWith(icon);
+      });
     }
 
     // Fórum do curso
@@ -228,6 +234,14 @@ window.SigaaUX.DiscenteSections = (() => {
     if (forum) {
       forum.classList.add("sigaa-ux-panel", "sigaa-ux-forum-panel");
       forum.querySelectorAll("table").forEach(function(t) { t.classList.add("sigaa-ux-table"); });
+      forum.querySelectorAll('img[src*="flag_"]').forEach(function(img) {
+        var isFollowed = (img.getAttribute("src") || "").includes("green");
+        var icon = SigaaUX.Icons.makeIcon("flag", isFollowed ? "sigaa-ux-forum-flag-icon is-followed" : "sigaa-ux-forum-flag-icon");
+        var label = img.getAttribute("title") || (isFollowed ? "Tópico seguido" : "Tópico não seguido");
+        icon.setAttribute("title", label);
+        icon.setAttribute("aria-label", label);
+        img.replaceWith(icon);
+      });
 
       // Botões de ação do fórum com SVG
       var novoTopico = forum.querySelector("a[id*='novoTopicoForum'], a[onclick*='novoTopicoForum']");
