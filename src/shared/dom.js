@@ -38,5 +38,33 @@ window.SigaaUX.DOM = (() => {
     };
   }
 
+  /** Envolve a logo da UFOPA no cabeçalho com link de retorno ao Portal do Discente. */
+  function linkHeaderBrand() {
+    const mark = safeQuery("#info-sistema .sigaa-ux-brand-mark, #info-sistema .sigaa-ux-ava-brand-mark");
+    if (!mark || mark.querySelector("a.sigaa-ux-brand-home-link") || mark.closest("a")) return;
+    const link = document.createElement("a");
+    link.className = "sigaa-ux-brand-home-link";
+    link.href = "/sigaa/portais/discente/discente.jsf";
+    link.setAttribute("aria-label", "Voltar ao Portal do Discente");
+    link.setAttribute("title", "Voltar ao Portal do Discente");
+    while (mark.firstChild) {
+      link.appendChild(mark.firstChild);
+    }
+    mark.appendChild(link);
+  }
+
+  if (typeof document !== "undefined") {
+    const scheduleBrandLink = () => {
+      linkHeaderBrand();
+      window.requestAnimationFrame(linkHeaderBrand);
+      window.setTimeout(linkHeaderBrand, 120);
+    };
+    if (document.readyState === "loading") {
+      document.addEventListener("DOMContentLoaded", scheduleBrandLink, { once: true });
+    } else {
+      scheduleBrandLink();
+    }
+  }
+
   return { safeQuery, safeQueryAll, isVisible, addClass, debounce };
 })();

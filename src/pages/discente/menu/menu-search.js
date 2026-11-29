@@ -146,6 +146,31 @@ window.SigaaUX.MenuSearch = (() => {
     };
   }
 
+  const MENU_CACHE_KEY = "sigaa_ux_discente_menu_cache_v1";
+
+  function readCachedMenu() {
+    try {
+      const raw = window.localStorage.getItem(MENU_CACHE_KEY);
+      if (!raw) return null;
+      const parsed = JSON.parse(raw);
+      return parsed && Array.isArray(parsed.tree) ? parsed : null;
+    } catch (_) {
+      return null;
+    }
+  }
+
+  function writeCachedMenu(tree) {
+    if (!Array.isArray(tree) || !tree.length) return;
+    try {
+      const form = document.getElementById("menu:form_menu_discente");
+      const id = form?.querySelector('input[name="id"]')?.value || "";
+      const viewState = form?.querySelector('input[name="javax.faces.ViewState"]')?.value || "";
+      window.localStorage.setItem(MENU_CACHE_KEY, JSON.stringify({ tree, id, viewState }));
+    } catch (_) {
+      // ignora quota/storage bloqueado
+    }
+  }
+
   function getTree() {
     if (cachedTree) return cachedTree;
     const scripts = Array.from(document.querySelectorAll("#menu-dropdown script, script"));
@@ -155,30 +180,67 @@ window.SigaaUX.MenuSearch = (() => {
       const parsed = parseMenuArrayLiteral(text);
       if (Array.isArray(parsed) && parsed.length > 0) {
         cachedTree = parsed.map(convertNode).filter(Boolean);
+        writeCachedMenu(cachedTree);
         return cachedTree;
       }
     }
-    cachedTree = [];
+    const cached = readCachedMenu();
+    cachedTree = cached ? cached.tree : [];
     return cachedTree;
   }
 
   function triggerAction(action, formName) {
     if (!action) return false;
-    const form =
+
+    const directMatch = action.match(/menu_form_menu_discente_discente_menu:A](https?:\/\/.+|\/.+)$/);
+    if (directMatch && !directMatch[1].startsWith("#{")) {
+      window.location.assign(directMatch[1]);
+      return true;
+    }
+
+    const existingForm =
       (formName && document.forms && document.forms[formName]) ||
       document.getElementById(formName || "menu:form_menu_discente") ||
       document.querySelector('form[name="menu:form_menu_discente"]');
-    if (!form) return false;
 
-    let actionInput = form.querySelector('input[name="jscook_action"]');
-    if (!actionInput) {
-      actionInput = document.createElement("input");
-      actionInput.type = "hidden";
-      actionInput.name = "jscook_action";
-      form.appendChild(actionInput);
+    if (existingForm) {
+      let actionInput = existingForm.querySelector('input[name="jscook_action"]');
+      if (!actionInput) {
+        actionInput = document.createElement("input");
+        actionInput.type = "hidden";
+        actionInput.name = "jscook_action";
+        existingForm.appendChild(actionInput);
+      }
+      actionInput.value = action;
+      existingForm.submit();
+      return true;
     }
-    actionInput.value = action;
-    form.submit();
+
+    const cached = readCachedMenu();
+    const viewState =
+      document.querySelector('input[name="javax.faces.ViewState"]')?.value ||
+      (cached && cached.viewState) ||
+      "j_id1";
+    const tempForm = document.createElement("form");
+    tempForm.method = "post";
+    tempForm.action = "/sigaa/portais/discente/discente.jsf";
+    tempForm.style.display = "none";
+
+    const fields = {
+      "menu:form_menu_discente": "menu:form_menu_discente",
+      id: (cached && cached.id) || "",
+      jscook_action: action,
+      "javax.faces.ViewState": viewState
+    };
+    Object.entries(fields).forEach(([name, value]) => {
+      const input = document.createElement("input");
+      input.type = "hidden";
+      input.name = name;
+      input.value = value;
+      tempForm.appendChild(input);
+    });
+    document.body.appendChild(tempForm);
+    tempForm.submit();
     return true;
   }
 

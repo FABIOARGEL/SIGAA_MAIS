@@ -130,93 +130,8 @@ window.SigaaUX.MobileNav = (() => {
       document.querySelector("#menuTurmaVirtual")
     );
     if (hasAvaStructure) return;
-
-    const isDocumentosAutenticados =
-      window.location.pathname.includes("/extensao/DocumentosAutenticados/lista.jsf") ||
-      Boolean(document.querySelector('form[action*="/extensao/DocumentosAutenticados/lista.jsf"]'));
-
-    const isAreaInternaExtensao =
-      window.location.pathname.includes("/extensao/areaInternaCursosEventosExtensao.jsf") ||
-      window.location.pathname.includes("/extensao/viewDadosCursoEvento.jsf") ||
-      window.location.pathname.includes("/extensao/visualizacaoAcaoExtensao/") ||
-      Boolean(document.querySelector('form[action*="/extensao/areaInternaCursosEventosExtensao.jsf"], form[action*="/extensao/viewDadosCursoEvento.jsf"], #formListaCursosEventosExtensao'));
-
-    const isMonitoriaRelatorios =
-      window.location.pathname.includes("/monitoria/RelatorioMonitor/lista.jsf") ||
-      Boolean(document.querySelector('form[action*="/monitoria/RelatorioMonitor/lista.jsf"]'));
-
-    const isAgregadorBolsas =
-      window.location.pathname.includes("/graduacao/agregador_bolsa/busca.jsf") ||
-      Boolean(document.querySelector('form[action*="/graduacao/agregador_bolsa/busca.jsf"]'));
-
-    const isEstagioMural =
-      window.location.pathname.includes("/estagio/oferta_estagio/lista.jsf") ||
-      Boolean(document.querySelector('form[action*="/estagio/oferta_estagio/lista.jsf"]'));
-
-    const isRelacoesEditais =
-      window.location.pathname.includes("/relacoes_internacionais/edital_mobilidade/lista.jsf") ||
-      Boolean(document.querySelector('form#formListaEditais, form[action*="/relacoes_internacionais/edital_mobilidade/lista.jsf"]'));
-
-    const isComunidadesBusca =
-      window.location.pathname.includes("/cv/buscar_comunidade.jsf") ||
-      Boolean(document.querySelector('form#formulario[action*="/cv/buscar_comunidade.jsf"], form[action*="/cv/buscar_comunidade.jsf"]'));
-
-    const isComunidadesVisualizar =
-      window.location.pathname.includes("/cv/visualizar_comunidades.jsf") ||
-      Boolean(document.querySelector('form[action*="/cv/visualizar_comunidades.jsf"]'));
-
-    const isAvisoFalta =
-      window.location.pathname.includes("/ensino/aviso_falta/discente/form.jsf") ||
-      Boolean(document.querySelector('form#formDenuncia, form[action*="/ensino/aviso_falta/discente/form.jsf"]'));
-
-    const isValidaEmail =
-      window.location.pathname.includes("/graduacao/valida_email/lista_valida_email.jsf") ||
-      Boolean(document.querySelector('form#formValidaEmail, form[action*="/graduacao/valida_email/lista_valida_email.jsf"]'));
-
-    const isAtendimentoAluno =
-      window.location.pathname.includes("/geral/atendimento_aluno/form.jsf") ||
-      Boolean(document.querySelector('form#novaPergunta, form[action*="/geral/atendimento_aluno/form.jsf"]'));
-
-    const isForumCurso =
-      window.location.pathname.includes("/graduacao/ForumCurso/listar.jsf") ||
-      Boolean(document.querySelector('form#listagem[action*="/graduacao/ForumCurso/listar.jsf"], form[action*="/graduacao/ForumCurso/listar.jsf"]'));
-
-    const isForumMostrar =
-      window.location.pathname.includes("/graduacao/ForumCurso/mostrar.jsf") ||
-      Boolean(document.querySelector('form[action*="/graduacao/ForumCurso/mostrar.jsf"]'));
-
-    const isAcervoDigital =
-      window.location.pathname.includes("/prodocente/acervo_digital.jsf") ||
-      Boolean(document.querySelector('form#formBusca[action*="/prodocente/acervo_digital.jsf"], form[action*="/prodocente/acervo_digital.jsf"]'));
-
-    const isNoMenuSubpage =
-      window.location.pathname.includes("/ensino/discente/lista_documentos.jsf") ||
-      window.location.pathname.includes("/geral/discente/criar_senha_mobile.jsf") ||
-      Boolean(document.querySelector('form[action*="/ensino/discente/lista_documentos.jsf"], form[action*="/geral/discente/criar_senha_mobile.jsf"]'));
-    if (isNoMenuSubpage) return;
-
-    const isInternalSubpage =
-      !isDocumentosAutenticados &&
-      !isAreaInternaExtensao &&
-      !isMonitoriaRelatorios &&
-      !isAgregadorBolsas &&
-      !isEstagioMural &&
-      !isRelacoesEditais &&
-      !isComunidadesBusca &&
-      !isComunidadesVisualizar &&
-      !isAvisoFalta &&
-      !isValidaEmail &&
-      !isAtendimentoAluno &&
-      !isForumCurso &&
-      !isForumMostrar &&
-      !isAcervoDigital &&
-      !document.querySelector("#portal-docente") &&
-      Boolean(
-        document.querySelector(
-          "#conteudo h2.tituloPagina, #conteudo .descricaoOperacao, #formBuscaAtividade"
-        )
-      );
-    if (isInternalSubpage) return;
+    if (window.location.pathname.includes("/portais/docente/")) return;
+    if (!document.querySelector("#cabecalho, #info-sistema")) return;
 
     initialized = true;
     document.body.dataset.sigaaUxMobileNavReady = "1";
@@ -235,8 +150,11 @@ window.SigaaUX.MobileNav = (() => {
     header.className = "sigaa-ux-mobile-header";
     header.setAttribute("role", "banner");
 
-    const brand = document.createElement("div");
+    const brand = document.createElement("a");
     brand.className = "sigaa-ux-mobile-header-brand";
+    brand.href = "/sigaa/portais/discente/discente.jsf";
+    brand.setAttribute("aria-label", "Voltar ao Portal do Discente");
+    brand.setAttribute("title", "Voltar ao Portal do Discente");
 
     const icons = window.SigaaUX && window.SigaaUX.Icons;
     const logo = icons && typeof icons.makeIcon === "function"
@@ -364,66 +282,145 @@ window.SigaaUX.MobileNav = (() => {
     buildCategories(nav);
   }
 
+  function categoryIconFor(label) {
+    const MenuControls = window.SigaaUX && window.SigaaUX.MenuControls;
+    if (MenuControls && typeof MenuControls.menuIconFor === "function") {
+      return MenuControls.menuIconFor(label, "");
+    }
+    const norm = normalize(label);
+    if (norm.includes("ensino")) return "academic";
+    if (norm.includes("pesquisa")) return "research";
+    if (norm.includes("extens")) return "extension";
+    if (norm.includes("monitoria")) return "book";
+    if (norm.includes("associad")) return "layers";
+    if (norm.includes("biblioteca")) return "library";
+    if (norm.includes("bolsa")) return "award";
+    if (norm.includes("estag")) return "briefcase";
+    if (norm.includes("internacion")) return "globe";
+    return "more";
+  }
+
+  function accountIconFor(label) {
+    const norm = normalize(label);
+    if (norm.includes("sair")) return "close";
+    if (norm.includes("modulo")) return "grid";
+    if (norm.includes("postal")) return "mail";
+    if (norm.includes("chamado")) return "support";
+    if (norm.includes("menu discente")) return "academic";
+    if (norm.includes("senha")) return "shield";
+    return "more";
+  }
+
+  function appendAccountActions(nav) {
+    const rawLinks = Array.from(
+      document.querySelectorAll(
+        "#menu-usuario a, #info-sistema .sair-sistema a, #menu_info a, #cabecalhoInternoCursosEventosExtensao a"
+      )
+    );
+    if (!rawLinks.length) return;
+
+    const regularLinks = [];
+    const exitLinks = [];
+    const seen = new Set();
+
+    rawLinks.forEach((origLink) => {
+      const text = (origLink.textContent || "").replace(/\s+/g, " ").trim();
+      if (!text) return;
+      const key = normalize(text);
+      if (seen.has(key)) return;
+      seen.add(key);
+      if (origLink.closest(".sair-sistema") || key === "sair") {
+        exitLinks.push({ origLink, text });
+      } else {
+        regularLinks.push({ origLink, text });
+      }
+    });
+
+    const ordered = [...regularLinks, ...exitLinks];
+    if (!ordered.length) return;
+
+    const section = document.createElement("div");
+    section.className = "sigaa-ux-drawer-account";
+
+    const heading = document.createElement("div");
+    heading.className = "sigaa-ux-drawer-account-title";
+    heading.textContent = "Conta e acessos";
+    section.appendChild(heading);
+
+    const list = document.createElement("div");
+    list.className = "sigaa-ux-drawer-account-list";
+
+    ordered.forEach(({ origLink, text }) => {
+      const isExit = origLink.closest(".sair-sistema") || normalize(text) === "sair";
+      const btn = document.createElement("button");
+      btn.type = "button";
+      btn.className = isExit
+        ? "sigaa-ux-drawer-account-item sigaa-ux-drawer-account-item--exit"
+        : "sigaa-ux-drawer-account-item";
+
+      const iconWrap = document.createElement("span");
+      iconWrap.className = "sigaa-ux-drawer-account-icon";
+      iconWrap.setAttribute("aria-hidden", "true");
+      iconWrap.appendChild(makeIcon(accountIconFor(text), "sigaa-ux-drawer-account-svg"));
+
+      const labelSpan = document.createElement("span");
+      labelSpan.className = "sigaa-ux-drawer-account-label";
+      labelSpan.textContent = text;
+
+      btn.append(iconWrap, labelSpan);
+      btn.addEventListener("click", () => {
+        closeDrawer();
+        origLink.click();
+      });
+      list.appendChild(btn);
+    });
+
+    section.appendChild(list);
+    nav.appendChild(section);
+  }
+
   function buildCategories(nav) {
     const MenuCells = window.SigaaUX && window.SigaaUX.MenuCells;
     const MenuControls = window.SigaaUX && window.SigaaUX.MenuControls;
+    const MenuSearch = window.SigaaUX && window.SigaaUX.MenuSearch;
     const mainTable = getMainMenuTable();
 
-    if (!MenuCells || !MenuControls || !mainTable) {
-      const quickLinks = Array.from(
-        document.querySelectorAll(
-          "#menu-usuario a, #info-sistema .sair-sistema a, #menu_info a, #cabecalhoInternoCursosEventosExtensao a"
-        )
-      );
-      if (quickLinks.length > 0) {
-        const list = document.createElement("div");
-        list.className = "sigaa-ux-drawer-submenu sigaa-ux-drawer-submenu--open";
-        list.style.display = "block";
-        quickLinks.forEach((origLink) => {
-          const text = (origLink.textContent || "").replace(/\s+/g, " ").trim();
-          if (!text) return;
-          const btn = document.createElement("button");
-          btn.type = "button";
-          btn.className = "sigaa-ux-drawer-submenu-item";
-          btn.dataset.itemLabel = normalize(text);
-          btn.textContent = text;
-          btn.addEventListener("click", () => {
-            closeDrawer();
-            origLink.click();
-          });
-          list.appendChild(btn);
+    if (MenuCells && MenuControls && mainTable) {
+      const cells = getMainMenuCells(mainTable);
+      if (cells.length) {
+        cells.forEach((cell) => {
+          const button = MenuCells.menuButton(cell);
+          if (!button) return;
+          const label = (button.getAttribute("aria-label") || cell.textContent || "")
+            .replace(/\s+/g, " ")
+            .trim();
+          if (!label) return;
+
+          const iconKey = MenuControls.menuIconFor(label, "");
+          nav.appendChild(buildCategoryItem(label, iconKey, cell));
         });
-        nav.appendChild(list);
+        appendAccountActions(nav);
         return;
       }
+    }
 
+    const cachedTree = MenuSearch && typeof MenuSearch.getTree === "function" ? MenuSearch.getTree() : [];
+    if (cachedTree.length > 0) {
+      cachedTree.forEach((node) => {
+        if (!node || !node.label) return;
+        nav.appendChild(buildCategoryItem(node.label, categoryIconFor(node.label), null));
+      });
+      appendAccountActions(nav);
+      return;
+    }
+
+    appendAccountActions(nav);
+    if (!nav.children.length) {
       const message = document.createElement("p");
       message.className = "sigaa-ux-drawer-empty";
       message.textContent = "Não foi possível localizar o menu acadêmico original do SIGAA.";
       nav.appendChild(message);
-      return;
     }
-
-    const cells = getMainMenuCells(mainTable);
-    if (!cells.length) {
-      const message = document.createElement("p");
-      message.className = "sigaa-ux-drawer-empty";
-      message.textContent = "As categorias do menu ainda não estão disponíveis. Atualize a página e tente novamente.";
-      nav.appendChild(message);
-      return;
-    }
-
-    cells.forEach((cell) => {
-      const button = MenuCells.menuButton(cell);
-      if (!button) return;
-      const label = (button.getAttribute("aria-label") || cell.textContent || "")
-        .replace(/\s+/g, " ")
-        .trim();
-      if (!label) return;
-
-      const iconKey = MenuControls.menuIconFor(label, "");
-      nav.appendChild(buildCategoryItem(label, iconKey, cell));
-    });
   }
 
   function buildCategoryItem(label, iconKey, cell) {
@@ -936,6 +933,11 @@ window.SigaaUX.MobileNav = (() => {
         categoryButton.classList.remove("sigaa-ux-ava-news-collapsed");
       }
     });
+
+    const accountSection = drawerEl.querySelector(".sigaa-ux-drawer-account");
+    if (accountSection) {
+      accountSection.hidden = Boolean(query);
+    }
 
     if (nav) {
       let emptySearch = nav.querySelector(".sigaa-ux-drawer-search-empty");
