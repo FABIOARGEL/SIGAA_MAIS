@@ -32,7 +32,7 @@ body.sigaa-ux-active {
   --sigaa-ux-info:         #0f6460;
 
   /* ── Tipografia institucional UFOPA ──────────────── */
-  --sigaa-ux-font:         "Rawline", "Open Sans", "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  --sigaa-ux-font:         "Poppins", Arial, sans-serif;
   --sigaa-ux-size-xs:      10px;
   --sigaa-ux-size-sm:      12px;
   --sigaa-ux-size-base:    13px;

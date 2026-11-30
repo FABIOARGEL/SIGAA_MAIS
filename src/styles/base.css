@@ -38,6 +38,7 @@ html.sigaa-ux-document body.sigaa-ux-active #cabecalho,
 html.sigaa-ux-document body.sigaa-ux-active #info-sistema.sigaa-ux-system-header,
 html.sigaa-ux-document body.sigaa-ux-active #painel-usuario.sigaa-ux-user-panel {
   box-sizing: border-box !important;
+  font-family: var(--sigaa-ux-font) !important;
 }
 
 body.sigaa-ux-discente-active .sigaa-ux-brand-home-link,
