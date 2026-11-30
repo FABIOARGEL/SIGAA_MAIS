@@ -195,7 +195,12 @@
                 "sigaa-ux-calendar-trigger",
                 "Selecionar data no calendário"
               );
-              if (trigger) group.appendChild(trigger);
+              if (trigger) {
+                group.appendChild(trigger);
+                if (SigaaUX.DOM.attachNativeDatePicker) {
+                  SigaaUX.DOM.attachNativeDatePicker(trigger, input, calImg);
+                }
+              }
             }
           });
 

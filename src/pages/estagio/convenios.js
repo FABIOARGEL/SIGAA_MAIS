@@ -142,7 +142,8 @@
           const fieldCell = row.querySelector("td:nth-child(3)");
           if (fieldCell) {
             fieldCell.classList.add("sigaa-ux-date-range-cell");
-            fieldCell.querySelectorAll('img[src*="calendar.gif"]').forEach((calImg) => {
+            const dateInputs = Array.from(fieldCell.querySelectorAll('input[type="text"]'));
+            fieldCell.querySelectorAll('img[src*="calendar.gif"]').forEach((calImg, idx) => {
               if (calImg.closest(".sigaa-ux-calendar-wrap")) return;
               const wrap = document.createElement("span");
               wrap.className = "sigaa-ux-calendar-wrap";
@@ -152,6 +153,9 @@
               calImg.parentNode.insertBefore(wrap, calImg);
               wrap.appendChild(makeIcon("calendar", "sigaa-ux-calendar-icon"));
               wrap.appendChild(calImg);
+              if (dateInputs[idx] && SigaaUX.DOM.attachNativeDatePicker) {
+                SigaaUX.DOM.attachNativeDatePicker(wrap, dateInputs[idx], calImg);
+              }
             });
           }
         }

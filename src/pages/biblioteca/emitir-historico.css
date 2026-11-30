@@ -5,7 +5,7 @@
 html.sigaa-ux-document,
 body.sigaa-ux-biblioteca-historico-active {
   min-height: 100vh !important;
-  background: var(--sigaa-ux-canvas) !important;
+  background: var(--sigaa-ux-surface) !important;
   background-image: none !important;
   color: var(--sigaa-ux-ink) !important;
 }
@@ -421,7 +421,7 @@ body.sigaa-ux-biblioteca-historico-active table.sigaa-ux-profile-card {
 body.sigaa-ux-biblioteca-historico-active .sigaa-ux-profile-photo-cell {
   width: 140px !important;
   padding: 18px !important;
-  background: var(--sigaa-ux-surface-soft) !important;
+  background: var(--sigaa-ux-surface) !important;
   border-right: 1px solid var(--sigaa-ux-line) !important;
   text-align: center !important;
   vertical-align: middle !important;
@@ -452,6 +452,7 @@ body.sigaa-ux-biblioteca-historico-active .sigaa-ux-profile-data-cell table {
 body.sigaa-ux-biblioteca-historico-active .sigaa-ux-profile-data-cell th,
 body.sigaa-ux-biblioteca-historico-active .sigaa-ux-profile-data-cell td {
   padding: 6px 8px !important;
+  background: var(--sigaa-ux-surface) !important;
   border-bottom: 1px solid var(--sigaa-ux-line) !important;
   font-size: 13px !important;
   line-height: 1.4 !important;
@@ -564,11 +565,33 @@ body.sigaa-ux-biblioteca-historico-active .sigaa-ux-cal-wrap {
 
 body.sigaa-ux-biblioteca-historico-active .sigaa-ux-calendar-trigger {
   position: absolute !important;
+  width: 1px !important;
+  height: 1px !important;
+  opacity: 0 !important;
+  pointer-events: none !important;
+}
+
+body.sigaa-ux-biblioteca-historico-active .sigaa-ux-date-proxy {
+  position: absolute !important;
   inset: 0 !important;
   z-index: 2 !important;
   width: 100% !important;
   height: 100% !important;
   opacity: 0 !important;
+  pointer-events: auto !important;
+  cursor: pointer !important;
+  border: 0 !important;
+  padding: 0 !important;
+  margin: 0 !important;
+}
+
+body.sigaa-ux-biblioteca-historico-active .sigaa-ux-date-proxy::-webkit-calendar-picker-indicator {
+  position: absolute !important;
+  inset: 0 !important;
+  width: 100% !important;
+  height: 100% !important;
+  margin: 0 !important;
+  padding: 0 !important;
   cursor: pointer !important;
 }
 
@@ -581,7 +604,7 @@ body.sigaa-ux-biblioteca-historico-active .sigaa-ux-calendar-btn {
   padding: 0 !important;
   border: 1px solid var(--sigaa-ux-line) !important;
   border-radius: var(--sigaa-ux-radius-md) !important;
-  background: var(--sigaa-ux-surface-soft) !important;
+  background: var(--sigaa-ux-surface) !important;
   color: var(--sigaa-ux-brand-700) !important;
   cursor: pointer !important;
   transition: background var(--sigaa-ux-transition), border-color var(--sigaa-ux-transition) !important;
@@ -606,7 +629,7 @@ body.sigaa-ux-biblioteca-historico-active .sigaa-ux-calendar-svg {
 body.sigaa-ux-biblioteca-historico-active .sigaa-ux-historico-form table.formulario tfoot td {
   padding: 14px 18px !important;
   border-top: 1px solid var(--sigaa-ux-line) !important;
-  background: var(--sigaa-ux-surface-soft) !important;
+  background: var(--sigaa-ux-surface) !important;
   text-align: center !important;
 }
 
@@ -651,46 +674,107 @@ body.sigaa-ux-biblioteca-historico-active .sigaa-ux-btn-secondary:focus-visible 
 
 /* ── 4b. Calendário popup MyFaces (jscalendar-DB) ──────────────────────────── */
 body.sigaa-ux-biblioteca-historico-active .jscalendar-DB-div-style {
-  max-width: calc(100vw - 24px) !important;
-  border: 1px solid var(--sigaa-ux-line) !important;
+  width: 328px !important;
+  max-width: calc(100vw - 20px) !important;
+  border: 1px solid var(--sigaa-ux-brand-100) !important;
   border-radius: var(--sigaa-ux-radius-lg) !important;
   background: var(--sigaa-ux-surface) !important;
   box-shadow: var(--sigaa-ux-shadow-lg) !important;
   font-family: var(--sigaa-ux-font) !important;
   overflow: hidden !important;
+  box-sizing: border-box !important;
   z-index: 1050 !important;
 }
 
-body.sigaa-ux-biblioteca-historico-active .jscalendar-DB-table-style {
+body.sigaa-ux-biblioteca-historico-active .sigaa-ux-historico-form table.formulario .jscalendar-DB-div-style table {
   width: 100% !important;
+  max-width: 100% !important;
+  border-collapse: collapse !important;
+  border-spacing: 0 !important;
   border: 0 !important;
   background: var(--sigaa-ux-surface) !important;
   font-family: var(--sigaa-ux-font) !important;
 }
 
-body.sigaa-ux-biblioteca-historico-active .jscalendar-DB-title-background-style,
-body.sigaa-ux-biblioteca-historico-active .jscalendar-DB-title-background-style table,
-body.sigaa-ux-biblioteca-historico-active .jscalendar-DB-title-style {
-  width: 100% !important;
+/* Cabeçalho verde: navegação + mês/ano + fechar */
+body.sigaa-ux-biblioteca-historico-active .sigaa-ux-historico-form table.formulario .jscalendar-DB-div-style .jscalendar-DB-title-background-style,
+body.sigaa-ux-biblioteca-historico-active .sigaa-ux-historico-form table.formulario .jscalendar-DB-div-style .jscalendar-DB-title-background-style table {
+  background: var(--sigaa-ux-brand-950) !important;
+  color: #ffffff !important;
+}
+
+body.sigaa-ux-biblioteca-historico-active .sigaa-ux-historico-form table.formulario .jscalendar-DB-div-style .jscalendar-DB-title-style {
+  padding: 8px 4px 8px 8px !important;
   background: var(--sigaa-ux-brand-950) !important;
   color: #ffffff !important;
   border: 0 !important;
+  text-align: left !important;
 }
 
-body.sigaa-ux-biblioteca-historico-active .jscalendar-DB-title-style {
-  padding: 8px 10px !important;
+body.sigaa-ux-biblioteca-historico-active .sigaa-ux-historico-form table.formulario .jscalendar-DB-div-style .jscalendar-DB-title-style > span {
+  display: inline-flex !important;
+  flex-wrap: nowrap !important;
+  align-items: center !important;
+  gap: 3px !important;
+  white-space: nowrap !important;
+  font-size: 11.5px !important;
 }
 
-body.sigaa-ux-biblioteca-historico-active .jscalendar-DB-cal-close-cell {
+body.sigaa-ux-biblioteca-historico-active .sigaa-ux-historico-form table.formulario .jscalendar-DB-div-style .jscalendar-DB-title-control-normal-style,
+body.sigaa-ux-biblioteca-historico-active .sigaa-ux-historico-form table.formulario .jscalendar-DB-div-style .jscalendar-DB-title-control-select-style {
+  display: inline-flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  gap: 3px !important;
+  min-height: 26px !important;
+  min-width: 0 !important;
+  padding: 2px 6px !important;
+  border: 1px solid rgba(255, 255, 255, .28) !important;
+  border-radius: var(--sigaa-ux-radius-sm) !important;
+  background: rgba(255, 255, 255, .12) !important;
+  color: #ffffff !important;
+  font-size: 11.5px !important;
+  font-weight: 650 !important;
+  white-space: nowrap !important;
+  cursor: pointer !important;
+  transition: background var(--sigaa-ux-transition) !important;
+}
+
+body.sigaa-ux-biblioteca-historico-active .sigaa-ux-historico-form table.formulario .jscalendar-DB-div-style .jscalendar-DB-title-control-normal-style:hover,
+body.sigaa-ux-biblioteca-historico-active .sigaa-ux-historico-form table.formulario .jscalendar-DB-div-style .jscalendar-DB-title-control-select-style:hover {
+  background: rgba(255, 255, 255, .22) !important;
+}
+
+body.sigaa-ux-biblioteca-historico-active .sigaa-ux-historico-form table.formulario .jscalendar-DB-div-style .jscalendar-DB-cal-close-cell {
+  width: 32px !important;
+  min-width: 32px !important;
+  padding: 5px 6px 0 0 !important;
   background: var(--sigaa-ux-brand-950) !important;
+  text-align: right !important;
+  vertical-align: top !important;
 }
 
-body.sigaa-ux-biblioteca-historico-active .jscalendar-DB-cal-nav-svg,
-body.sigaa-ux-biblioteca-historico-active .jscalendar-DB-title-style .sigaa-ux-cal-nav-svg {
+body.sigaa-ux-biblioteca-historico-active .sigaa-ux-historico-form table.formulario .jscalendar-DB-div-style .jscalendar-DB-cal-close-cell a {
+  display: inline-flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  width: 28px !important;
+  height: 28px !important;
+  border-radius: var(--sigaa-ux-radius-sm) !important;
+  color: #ffffff !important;
+  text-decoration: none !important;
+}
+
+body.sigaa-ux-biblioteca-historico-active .sigaa-ux-historico-form table.formulario .jscalendar-DB-div-style .jscalendar-DB-cal-close-cell a:hover {
+  background: rgba(255, 255, 255, .18) !important;
+}
+
+body.sigaa-ux-biblioteca-historico-active .sigaa-ux-historico-form table.formulario .jscalendar-DB-div-style .sigaa-ux-cal-nav-svg,
+body.sigaa-ux-biblioteca-historico-active .sigaa-ux-historico-form table.formulario .jscalendar-DB-div-style .sigaa-ux-cal-close-svg {
   display: inline-block !important;
   width: 14px !important;
   height: 14px !important;
-  vertical-align: middle !important;
+  flex: 0 0 14px !important;
   fill: none !important;
   stroke: #ffffff !important;
   stroke-width: 2.2 !important;
@@ -698,63 +782,128 @@ body.sigaa-ux-biblioteca-historico-active .jscalendar-DB-title-style .sigaa-ux-c
   stroke-linejoin: round !important;
 }
 
-body.sigaa-ux-biblioteca-historico-active .jscalendar-DB-title-style > span {
-  display: inline-flex !important;
-  flex-wrap: wrap !important;
-  align-items: center !important;
-  gap: 4px !important;
-  font-size: 12.5px !important;
-}
-
-body.sigaa-ux-biblioteca-historico-active .jscalendar-DB-title-control-normal-style,
-body.sigaa-ux-biblioteca-historico-active .jscalendar-DB-title-control-select-style {
-  border-color: rgba(255, 255, 255, 0.25) !important;
-  background: rgba(255, 255, 255, 0.12) !important;
-  color: #ffffff !important;
-  border-radius: var(--sigaa-ux-radius-sm) !important;
-  padding: 2px 6px !important;
-  font-size: 12.5px !important;
-  white-space: nowrap !important;
-}
-
-body.sigaa-ux-biblioteca-historico-active .jscalendar-DB-dropdown-style {
-  border: 1px solid var(--sigaa-ux-line) !important;
+body.sigaa-ux-biblioteca-historico-active .sigaa-ux-historico-form table.formulario .jscalendar-DB-div-style .jscalendar-DB-dropdown-style {
+  width: auto !important;
+  min-width: 96px !important;
+  padding: 4px !important;
+  border: 1px solid var(--sigaa-ux-brand-100) !important;
   border-radius: var(--sigaa-ux-radius-md) !important;
   background: var(--sigaa-ux-surface) !important;
   color: var(--sigaa-ux-ink) !important;
   box-shadow: var(--sigaa-ux-shadow-md) !important;
 }
 
-body.sigaa-ux-biblioteca-historico-active .jscalendar-DB-dropdown-select-style {
+body.sigaa-ux-biblioteca-historico-active .sigaa-ux-historico-form table.formulario .jscalendar-DB-div-style .jscalendar-DB-dropdown-style table {
+  width: auto !important;
+  min-width: 100% !important;
+}
+
+body.sigaa-ux-biblioteca-historico-active .sigaa-ux-historico-form table.formulario .jscalendar-DB-div-style .jscalendar-DB-dropdown-style td {
+  height: auto !important;
+  padding: 4px 10px !important;
+  font-size: 12px !important;
+  line-height: 1.35 !important;
+  text-align: center !important;
+  border-radius: var(--sigaa-ux-radius-sm) !important;
+  cursor: pointer !important;
+}
+
+body.sigaa-ux-biblioteca-historico-active .sigaa-ux-historico-form table.formulario .jscalendar-DB-div-style .jscalendar-DB-dropdown-select-style,
+body.sigaa-ux-biblioteca-historico-active .sigaa-ux-historico-form table.formulario .jscalendar-DB-div-style .jscalendar-DB-dropdown-style td:hover {
+  background: var(--sigaa-ux-brand-100) !important;
+  color: var(--sigaa-ux-brand-950) !important;
+  font-weight: 700 !important;
+}
+
+/* Corpo: grade de dias */
+body.sigaa-ux-biblioteca-historico-active .sigaa-ux-historico-form table.formulario .jscalendar-DB-div-style td.jscalendar-DB-body-style {
+  padding: 10px 12px 8px !important;
+  background: var(--sigaa-ux-surface) !important;
+  border: 0 !important;
+}
+
+body.sigaa-ux-biblioteca-historico-active .sigaa-ux-historico-form table.formulario .jscalendar-DB-div-style td.jscalendar-DB-body-style table {
+  table-layout: fixed !important;
+}
+
+body.sigaa-ux-biblioteca-historico-active .sigaa-ux-historico-form table.formulario .jscalendar-DB-div-style td.jscalendar-DB-body-style th,
+body.sigaa-ux-biblioteca-historico-active .sigaa-ux-historico-form table.formulario .jscalendar-DB-div-style td.jscalendar-DB-body-style td {
+  display: table-cell !important;
+  width: auto !important;
+  min-width: 0 !important;
+  height: 34px !important;
+  padding: 0 !important;
+  border: 0 !important;
+  background: transparent !important;
+  color: var(--sigaa-ux-ink) !important;
+  font-size: 12.5px !important;
+  line-height: 1 !important;
+  text-align: center !important;
+  vertical-align: middle !important;
+}
+
+/* Cabeçalho dos dias da semana */
+body.sigaa-ux-biblioteca-historico-active .sigaa-ux-historico-form table.formulario .jscalendar-DB-div-style td.jscalendar-DB-body-style tr:first-child th,
+body.sigaa-ux-biblioteca-historico-active .sigaa-ux-historico-form table.formulario .jscalendar-DB-div-style td.jscalendar-DB-body-style tr:first-child td {
+  height: 30px !important;
+  color: var(--sigaa-ux-brand-950) !important;
+  font-size: 11px !important;
+  font-weight: 700 !important;
+  letter-spacing: .03em !important;
+  text-transform: uppercase !important;
+  border-bottom: 1px solid var(--sigaa-ux-brand-100) !important;
+}
+
+/* Oculta apenas a coluna WK (1ª coluna), mantendo Dom a Sáb (7 colunas) */
+body.sigaa-ux-biblioteca-historico-active .sigaa-ux-historico-form table.formulario .jscalendar-DB-div-style td.jscalendar-DB-body-style tr > :nth-child(1) {
+  display: none !important;
+}
+
+body.sigaa-ux-biblioteca-historico-active .sigaa-ux-historico-form table.formulario .jscalendar-DB-div-style .jscalendar-DB-normal-day-style,
+body.sigaa-ux-biblioteca-historico-active .sigaa-ux-historico-form table.formulario .jscalendar-DB-div-style .jscalendar-DB-weekend-style {
+  border-radius: var(--sigaa-ux-radius-sm) !important;
+  color: var(--sigaa-ux-ink) !important;
+  font-weight: 600 !important;
+  cursor: pointer !important;
+  transition: background var(--sigaa-ux-transition), color var(--sigaa-ux-transition) !important;
+}
+
+body.sigaa-ux-biblioteca-historico-active .sigaa-ux-historico-form table.formulario .jscalendar-DB-div-style .jscalendar-DB-weekend-style {
+  color: var(--sigaa-ux-brand-950) !important;
+}
+
+body.sigaa-ux-biblioteca-historico-active .sigaa-ux-historico-form table.formulario .jscalendar-DB-div-style .jscalendar-DB-normal-day-style:hover,
+body.sigaa-ux-biblioteca-historico-active .sigaa-ux-historico-form table.formulario .jscalendar-DB-div-style .jscalendar-DB-weekend-style:hover {
   background: var(--sigaa-ux-brand-100) !important;
   color: var(--sigaa-ux-brand-950) !important;
 }
 
-body.sigaa-ux-biblioteca-historico-active .jscalendar-DB-normal-day-style,
-body.sigaa-ux-biblioteca-historico-active .jscalendar-DB-weekend-style {
-  color: var(--sigaa-ux-ink) !important;
+body.sigaa-ux-biblioteca-historico-active .sigaa-ux-historico-form table.formulario .jscalendar-DB-div-style .jscalendar-DB-current-day-style {
+  box-shadow: inset 0 0 0 1.5px var(--sigaa-ux-brand-950) !important;
   border-radius: var(--sigaa-ux-radius-sm) !important;
-  padding: 4px !important;
-}
-
-body.sigaa-ux-biblioteca-historico-active .jscalendar-DB-current-day-style {
-  border: 1px solid var(--sigaa-ux-brand-950) !important;
   color: var(--sigaa-ux-brand-950) !important;
-  font-weight: 700 !important;
+  font-weight: 800 !important;
 }
 
-body.sigaa-ux-biblioteca-historico-active .jscalendar-DB-selected-day-style {
+body.sigaa-ux-biblioteca-historico-active .sigaa-ux-historico-form table.formulario .jscalendar-DB-div-style .jscalendar-DB-selected-day-style {
   background: var(--sigaa-ux-brand-950) !important;
+  border-radius: var(--sigaa-ux-radius-sm) !important;
   color: #ffffff !important;
-  border-color: var(--sigaa-ux-brand-950) !important;
-  font-weight: 700 !important;
+  font-weight: 800 !important;
 }
 
-body.sigaa-ux-biblioteca-historico-active .jscalendar-DB-today-style {
-  background: var(--sigaa-ux-surface-soft) !important;
-  color: var(--sigaa-ux-brand-900) !important;
-  border-top: 1px solid var(--sigaa-ux-line) !important;
-  padding: 6px !important;
+/* Rodapé "Hoje" */
+body.sigaa-ux-biblioteca-historico-active .sigaa-ux-historico-form table.formulario .jscalendar-DB-div-style td.jscalendar-DB-today-style,
+body.sigaa-ux-biblioteca-historico-active .sigaa-ux-historico-form table.formulario .jscalendar-DB-div-style .jscalendar-DB-today-style {
+  height: 38px !important;
+  padding: 0 12px !important;
+  border-top: 1px solid var(--sigaa-ux-brand-100) !important;
+  background: var(--sigaa-ux-surface) !important;
+  color: var(--sigaa-ux-brand-950) !important;
+  font-size: 12px !important;
+  font-weight: 650 !important;
+  text-align: center !important;
+  vertical-align: middle !important;
 }
 
 /* ── 5. Barra de retorno e rodapé ───────────────────────────────────────────── */
@@ -987,6 +1136,29 @@ body.sigaa-ux-biblioteca-historico-active #rodape.sigaa-ux-biblioteca-footer a {
     top: 50% !important;
     left: 50% !important;
     transform: translate(-50%, -50%) !important;
-    width: min(320px, calc(100vw - 24px)) !important;
+    width: min(320px, calc(100vw - 20px)) !important;
+    max-width: calc(100vw - 20px) !important;
+    max-height: calc(100dvh - 32px) !important;
+    overflow: hidden !important;
+  }
+
+  body.sigaa-ux-biblioteca-historico-active .sigaa-ux-historico-form table.formulario .jscalendar-DB-div-style tr {
+    display: table-row !important;
+  }
+
+  body.sigaa-ux-biblioteca-historico-active .sigaa-ux-historico-form table.formulario .jscalendar-DB-div-style td.jscalendar-DB-body-style th,
+  body.sigaa-ux-biblioteca-historico-active .sigaa-ux-historico-form table.formulario .jscalendar-DB-div-style td.jscalendar-DB-body-style td {
+    height: 38px !important;
+    font-size: 13px !important;
+  }
+
+  body.sigaa-ux-biblioteca-historico-active .sigaa-ux-historico-form table.formulario .jscalendar-DB-div-style .jscalendar-DB-title-control-normal-style,
+  body.sigaa-ux-biblioteca-historico-active .sigaa-ux-historico-form table.formulario .jscalendar-DB-div-style .jscalendar-DB-title-control-select-style {
+    min-height: 32px !important;
+  }
+
+  body.sigaa-ux-biblioteca-historico-active .sigaa-ux-historico-form table.formulario .jscalendar-DB-div-style .jscalendar-DB-cal-close-cell a {
+    width: 32px !important;
+    height: 32px !important;
   }
 }

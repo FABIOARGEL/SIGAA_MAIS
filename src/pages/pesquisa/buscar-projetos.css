@@ -5,7 +5,7 @@
 html.sigaa-ux-document,
 body.sigaa-ux-pesquisa-active {
   min-height: 100vh !important;
-  background: var(--sigaa-ux-canvas) !important;
+  background: var(--sigaa-ux-surface) !important;
   background-image: none !important;
   color: var(--sigaa-ux-ink) !important;
 }
@@ -775,14 +775,14 @@ body.sigaa-ux-pesquisa-active #conteudo table.listagem > caption {
 
 body.sigaa-ux-pesquisa-active #conteudo table.listagem thead th {
   padding: 10px 12px !important;
-  background: var(--sigaa-ux-surface-soft) !important;
-  color: var(--sigaa-ux-ink) !important;
+  background: var(--sigaa-ux-surface) !important;
+  color: var(--sigaa-ux-brand-950) !important;
   font-size: 12px !important;
   font-weight: 700 !important;
   letter-spacing: 0.02em !important;
   text-transform: uppercase !important;
   text-align: left !important;
-  border-bottom: 1px solid var(--sigaa-ux-line) !important;
+  border-bottom: 1px solid var(--sigaa-ux-brand-200) !important;
 }
 
 body.sigaa-ux-pesquisa-active #conteudo table.listagem tbody tr.ano td,
@@ -800,14 +800,20 @@ body.sigaa-ux-pesquisa-active #conteudo table.listagem tbody tr.orientador td {
   border-bottom: 1px solid var(--sigaa-ux-line) !important;
 }
 
+body.sigaa-ux-pesquisa-active #conteudo table.listagem tfoot,
+body.sigaa-ux-pesquisa-active #conteudo table.listagem tfoot tr,
+body.sigaa-ux-pesquisa-active #conteudo table.listagem tfoot td {
+  background: var(--sigaa-ux-surface) !important;
+  background-image: none !important;
+}
+
 body.sigaa-ux-pesquisa-active #conteudo table.listagem tfoot td {
   padding: 14px 12px !important;
-  background: var(--sigaa-ux-surface-soft) !important;
   color: var(--sigaa-ux-muted) !important;
   font-size: 13px !important;
   font-weight: 600 !important;
   text-align: center !important;
-  border-top: 1px solid var(--sigaa-ux-line) !important;
+  border-top: 1px solid var(--sigaa-ux-brand-100) !important;
 }
 
 body.sigaa-ux-pesquisa-active #conteudo table.listagem tbody tr.linhaPar td {
@@ -815,7 +821,7 @@ body.sigaa-ux-pesquisa-active #conteudo table.listagem tbody tr.linhaPar td {
 }
 
 body.sigaa-ux-pesquisa-active #conteudo table.listagem tbody tr.linhaImpar td {
-  background: var(--sigaa-ux-surface-soft) !important;
+  background: var(--sigaa-ux-surface) !important;
 }
 
 @media (hover: hover) {
@@ -1176,8 +1182,9 @@ body.sigaa-ux-pesquisa-active #rodape.sigaa-ux-pesquisa-footer a {
 
   body.sigaa-ux-pesquisa-active.sigaa-ux-planos-list-active #conteudo table.listagem th:nth-child(3),
   body.sigaa-ux-pesquisa-active.sigaa-ux-planos-list-active #conteudo table.listagem td:nth-child(3) {
-    width: 20% !important;
+    width: 32% !important;
     padding: 8px 4px !important;
+    overflow-wrap: normal !important;
   }
 
   body.sigaa-ux-pesquisa-active.sigaa-ux-planos-list-active #conteudo table.listagem th:nth-child(4),
@@ -1190,7 +1197,7 @@ body.sigaa-ux-pesquisa-active #rodape.sigaa-ux-pesquisa-footer a {
   body.sigaa-ux-pesquisa-active.sigaa-ux-planos-list-active #conteudo table.listagem td:nth-child(5),
   body.sigaa-ux-pesquisa-active.sigaa-ux-planos-list-active #conteudo table.listagem th:nth-child(6),
   body.sigaa-ux-pesquisa-active.sigaa-ux-planos-list-active #conteudo table.listagem td:nth-child(6) {
-    width: 10% !important;
+    width: 8% !important;
     padding: 8px 2px !important;
     text-align: center !important;
   }

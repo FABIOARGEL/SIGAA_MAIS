@@ -177,11 +177,14 @@
           calWrap.appendChild(makeIcon("calendar", "sigaa-ux-calendar-icon"));
           calWrap.appendChild(calImg);
           fieldWrap.appendChild(calWrap);
+          if (SigaaUX.DOM.attachNativeDatePicker) {
+            SigaaUX.DOM.attachNativeDatePicker(calWrap, dateInput, calImg);
+          }
 
           calWrap.addEventListener("keydown", (event) => {
             if (event.key === "Enter" || event.key === " ") {
               event.preventDefault();
-              calImg.click();
+              calWrap.click();
             }
           });
         }

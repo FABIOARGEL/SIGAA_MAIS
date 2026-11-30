@@ -181,17 +181,19 @@
       helpImg.replaceWith(btn);
     });
 
-    // Substitui ícone calendar.gif preservando onclick do MyFaces PopupCalendar
+    // Substitui ícone calendar.gif pelo seletor nativo padrão
     form.querySelectorAll('img[src*="calendar.gif"]').forEach((calImg) => {
-      const onclickAttr = calImg.getAttribute("onclick");
+      const textInput = calImg.closest("td")?.querySelector('input[type="text"]') || null;
       const calBtn = document.createElement("button");
       calBtn.type = "button";
       calBtn.className = "sigaa-ux-calendar-btn";
       calBtn.setAttribute("aria-label", "Abrir calendário para selecionar data");
       calBtn.setAttribute("title", "Selecionar data");
-      if (onclickAttr) calBtn.setAttribute("onclick", onclickAttr);
       calBtn.appendChild(makeIcon("calendar", "sigaa-ux-calendar-icon"));
       calImg.replaceWith(calBtn);
+      if (textInput && SigaaUX.DOM.attachNativeDatePicker) {
+        SigaaUX.DOM.attachNativeDatePicker(calBtn, textInput);
+      }
     });
 
     // Marca linhas de somente leitura vs editáveis e subformulários

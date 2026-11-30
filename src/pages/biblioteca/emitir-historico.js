@@ -154,7 +154,7 @@
           if (input && label && !input.getAttribute("aria-label")) {
             input.setAttribute("aria-label", label);
           }
-          if (calImg) {
+          if (calImg && input) {
             calImg.classList.add("sigaa-ux-calendar-trigger");
             if (!td.querySelector(".sigaa-ux-cal-wrap")) {
               const calWrap = document.createElement("span");
@@ -166,14 +166,13 @@
               calBtn.setAttribute("aria-label", `Selecionar ${label || "data"}`);
               calBtn.setAttribute("title", `Selecionar ${label || "data"}`);
               calBtn.appendChild(makeSvg("calendar", "sigaa-ux-calendar-svg"));
-              calBtn.addEventListener("click", (event) => {
-                event.stopPropagation();
-                calImg.click();
-              });
 
               calImg.parentNode.insertBefore(calWrap, calImg);
               calWrap.appendChild(calBtn);
               calWrap.appendChild(calImg);
+              if (SigaaUX.DOM.attachNativeDatePicker) {
+                SigaaUX.DOM.attachNativeDatePicker(calWrap, input, calImg);
+              }
             }
           }
           if (input && !td.querySelector(".sigaa-ux-date-field")) {
@@ -199,21 +198,33 @@
 
   // ── 6. Ícones SVG no calendário popup MyFaces ──────────────────────────────
   function enhanceCalendarPopup() {
-    document.querySelectorAll(".jscalendar-DB-div-style .jscalendar-DB-title-style img").forEach((img) => {
-      if (img.dataset.sigaaUxSvgReplaced === "1") return;
-      const src = (img.getAttribute("src") || "").toLowerCase();
-      let iconName = null;
-      if (src.includes("left")) iconName = "chevronLeft";
-      else if (src.includes("right")) iconName = "chevronRight";
-      else if (src.includes("drop")) iconName = "chevronDown";
-      else if (src.includes("close")) iconName = "close";
-      if (!iconName) return;
+    document
+      .querySelectorAll(
+        ".jscalendar-DB-div-style .jscalendar-DB-title-background-style img, .jscalendar-DB-div-style .jscalendar-DB-title-style img, .jscalendar-DB-div-style img[src*='close']"
+      )
+      .forEach((img) => {
+        if (img.dataset.sigaaUxSvgReplaced === "1") return;
+        const src = (img.getAttribute("src") || "").toLowerCase();
+        let iconName = null;
+        if (src.includes("left")) iconName = "chevronLeft";
+        else if (src.includes("right")) iconName = "chevronRight";
+        else if (src.includes("drop")) iconName = "chevronDown";
+        else if (src.includes("close")) iconName = "close";
+        if (!iconName) return;
 
-      img.dataset.sigaaUxSvgReplaced = "1";
-      img.style.display = "none";
-      const svg = makeSvg(iconName, "sigaa-ux-cal-nav-svg");
-      img.after(svg);
-    });
+        img.dataset.sigaaUxSvgReplaced = "1";
+        img.style.display = "none";
+        const svg = makeSvg(iconName, "sigaa-ux-cal-nav-svg");
+        if (iconName === "close") {
+          svg.classList.add("sigaa-ux-cal-close-svg");
+          const closeTrigger = img.closest("a, td, span") || img.parentElement;
+          if (closeTrigger && !closeTrigger.getAttribute("aria-label")) {
+            closeTrigger.setAttribute("aria-label", "Fechar calendário");
+            closeTrigger.setAttribute("title", "Fechar calendário");
+          }
+        }
+        img.after(svg);
+      });
   }
 
   enhanceCalendarPopup();

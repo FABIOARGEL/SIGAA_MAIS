@@ -152,15 +152,25 @@
       tr.classList.add(checkbox ? "sigaa-ux-filter-row" : "sigaa-ux-select-row");
     });
 
-    // Substitui ícones legados de calendário e ajuda mantendo handlers onclick/hover
+    // Substitui ícones legados de calendário pelo seletor nativo padrão
     form.querySelectorAll('img[src*="calendar.gif"]').forEach((img) => {
       const btn = document.createElement("span");
       btn.className = "sigaa-ux-inline-icon-btn";
       btn.setAttribute("role", "button");
       btn.setAttribute("tabindex", "0");
       btn.setAttribute("aria-label", "Abrir calendário");
-      const onclickAttr = img.getAttribute("onclick");
-      if (onclickAttr) btn.setAttribute("onclick", onclickAttr);
+      let textInput = null;
+      let prev = img.previousElementSibling;
+      while (prev) {
+        if (prev.matches && prev.matches('input[type="text"]')) {
+          textInput = prev;
+          break;
+        }
+        prev = prev.previousElementSibling;
+      }
+      if (!textInput) {
+        textInput = img.closest("td")?.querySelector('input[type="text"]') || null;
+      }
       btn.addEventListener("keydown", (e) => {
         if (e.key === "Enter" || e.key === " ") {
           e.preventDefault();
@@ -169,6 +179,9 @@
       });
       btn.appendChild(makeIcon("calendar", "sigaa-ux-inline-svg"));
       img.replaceWith(btn);
+      if (textInput && SigaaUX.DOM.attachNativeDatePicker) {
+        SigaaUX.DOM.attachNativeDatePicker(btn, textInput);
+      }
     });
 
     form.querySelectorAll('img[src*="ajuda.gif"]').forEach((img) => {
