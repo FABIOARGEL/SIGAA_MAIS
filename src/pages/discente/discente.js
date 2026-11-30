@@ -72,6 +72,12 @@
       window.location.pathname.includes("/biblioteca/informacao_referencia/outras_operacoes/paginaListaMinhasSolicitacoesEmprestimosEntreBibliotecas.jsf") ||
       Boolean(document.querySelector('form[action*="/biblioteca/informacao_referencia/normalizacao_catalogacao/minhasSolicitacoesOrientacao.jsf"]')) ||
       window.location.pathname.includes("/biblioteca/informacao_referencia/normalizacao_catalogacao/minhasSolicitacoesOrientacao.jsf") ||
+      Boolean(document.querySelector("#relatorio-paisagem-container")) ||
+      Boolean(document.querySelector("#relatorio-container")) ||
+      Boolean(document.querySelector('form[action*="/diplomas/diploma_digital/lista.jsf"]')) ||
+      window.location.pathname.includes("/diplomas/diploma_digital/lista.jsf") ||
+      Boolean(document.querySelector('form[action*="/diplomas/documentos_diploma/form_solicitacao_discente.jsf"]')) ||
+      window.location.pathname.includes("/diplomas/documentos_diploma/form_solicitacao_discente.jsf") ||
       Boolean(document.querySelector('#formListaTermosAutorizacaoPublicacoes, form[action*="/biblioteca/publicacoes_academicas/listaPublicacoesAcademicasDiscente.jsf"]')) ||
       window.location.pathname.includes("/biblioteca/publicacoes_academicas/listaPublicacoesAcademicasDiscente.jsf") ||
       Boolean(document.querySelector('form[action*="/graduacao/solicitacao_reposicao_prova/lista_turmas.jsf"]')) ||
@@ -82,6 +88,8 @@
       window.location.pathname.includes("/graduacao/registro_atividade_autonoma/lista.jsf") ||
       Boolean(document.querySelector('form[action*="/graduacao/matricula/plano_matricula/plano.jsf"]')) ||
       window.location.pathname.includes("/graduacao/matricula/plano_matricula/plano.jsf") ||
+      Boolean(document.querySelector('form[action*="/graduacao/solicitacao_ensino_individual/lista.jsf"]')) ||
+      window.location.pathname.includes("/graduacao/solicitacao_ensino_individual/") ||
       Boolean(document.querySelector('form[action*="/graduacao/matricula/turmas_analisadas.jsf"]')) ||
       window.location.pathname.includes("/graduacao/matricula/turmas_analisadas.jsf") ||
       Boolean(document.querySelector('form[action*="/portais/discente/turmas.jsf"]')) ||

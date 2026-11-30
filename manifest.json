@@ -288,7 +288,15 @@
         "src/pages/discente/perfil.css",
         "src/pages/discente/perfil-mobile.css",
         "src/pages/discente/todas-turmas.css",
-        "src/pages/discente/todas-turmas-mobile.css"
+        "src/pages/discente/todas-turmas-mobile.css",
+        "src/pages/discente/mobile-tabbar.css",
+        "src/pages/discente/relatorio-notas.css",
+        "src/pages/discente/relatorio-indices.css",
+        "src/pages/discente/atestado-matricula.css",
+        "src/pages/diplomas/diploma-digital.css",
+        "src/pages/diplomas/documentos-diploma.css",
+        "src/pages/graduacao/comprovante-solicitacoes.css",
+        "src/pages/graduacao/turma-ferias-lista.css"
       ],
       "js": [
         "src/shared/dom.js",
@@ -381,7 +389,15 @@
         "src/pages/graduacao/turmas-analisadas.js",
         "src/pages/graduacao/dados-discente.js",
         "src/pages/discente/perfil.js",
-        "src/pages/discente/todas-turmas.js"
+        "src/pages/discente/todas-turmas.js",
+        "src/pages/discente/mobile-tabbar.js",
+        "src/pages/discente/relatorio-notas.js",
+        "src/pages/discente/relatorio-indices.js",
+        "src/pages/discente/atestado-matricula.js",
+        "src/pages/diplomas/diploma-digital.js",
+        "src/pages/diplomas/documentos-diploma.js",
+        "src/pages/graduacao/comprovante-solicitacoes.js",
+        "src/pages/graduacao/turma-ferias-lista.js"
       ],
       "run_at": "document_idle"
     },
@@ -397,7 +413,8 @@
         "src/pages/discente/perfil-mobile.css",
         "src/pages/discente/todas-turmas.css",
         "src/pages/discente/todas-turmas-mobile.css",
-        "src/pages/discente/mobile-nav.css"
+        "src/pages/discente/mobile-nav.css",
+        "src/pages/discente/mobile-tabbar.css"
       ],
       "js": [
         "src/shared/dom.js",
@@ -405,7 +422,8 @@
         "src/pages/discente/perfil.js",
         "src/pages/discente/todas-turmas.js",
         "src/pages/discente/menu/menu-search.js",
-        "src/pages/discente/mobile-nav.js"
+        "src/pages/discente/mobile-nav.js",
+        "src/pages/discente/mobile-tabbar.js"
       ],
       "run_at": "document_idle"
     },
@@ -431,7 +449,8 @@
         "src/pages/ava/ava-icons.css",
         "src/pages/ava/ava-mobile.css",
         "src/pages/pesquisa/buscar-projetos.css",
-        "src/pages/discente/mobile-nav.css"
+        "src/pages/discente/mobile-nav.css",
+        "src/pages/discente/mobile-tabbar.css"
       ],
       "js": [
         "src/shared/dom.js",
@@ -444,7 +463,8 @@
         "src/pages/ava/ava.js",
         "src/pages/pesquisa/buscar-projetos.js",
         "src/pages/discente/menu/menu-search.js",
-        "src/pages/discente/mobile-nav.js"
+        "src/pages/discente/mobile-nav.js",
+        "src/pages/discente/mobile-tabbar.js"
       ],
       "run_at": "document_idle",
       "all_frames": true
@@ -461,14 +481,16 @@
         "src/styles/accessibility.css",
         "src/pages/pesquisa/buscar-projetos.css",
         "src/pages/pesquisa/visualizar-projeto.css",
-        "src/pages/discente/mobile-nav.css"
+        "src/pages/discente/mobile-nav.css",
+        "src/pages/discente/mobile-tabbar.css"
       ],
       "js": [
         "src/shared/dom.js",
         "src/shared/icons.js",
         "src/pages/pesquisa/buscar-projetos.js",
         "src/pages/discente/menu/menu-search.js",
-        "src/pages/discente/mobile-nav.js"
+        "src/pages/discente/mobile-nav.js",
+        "src/pages/discente/mobile-tabbar.js"
       ],
       "run_at": "document_idle"
     },
@@ -551,7 +573,8 @@
         "src/pages/extensao/documentos-autenticados.css",
         "src/pages/extensao/area-interna-cursos.css",
         "src/pages/extensao/view-curso-evento.css",
-        "src/pages/discente/mobile-nav.css"
+        "src/pages/discente/mobile-nav.css",
+        "src/pages/discente/mobile-tabbar.css"
       ],
       "js": [
         "src/shared/dom.js",
@@ -569,7 +592,8 @@
         "src/pages/extensao/relatorios-discente.js",
         "src/pages/extensao/documentos-autenticados.js",
         "src/pages/extensao/area-interna-cursos.js",
-        "src/pages/extensao/view-curso-evento.js"
+        "src/pages/extensao/view-curso-evento.js",
+        "src/pages/discente/mobile-tabbar.js"
       ],
       "run_at": "document_idle"
     },
@@ -668,7 +692,8 @@
         "src/pages/biblioteca/agendamentos-orientacao-mobile.css",
         "src/pages/biblioteca/termos-autorizacao.css",
         "src/pages/biblioteca/termos-autorizacao-mobile.css",
-        "src/pages/discente/mobile-nav.css"
+        "src/pages/discente/mobile-nav.css",
+        "src/pages/discente/mobile-tabbar.css"
       ],
       "js": [
         "src/shared/dom.js",
@@ -704,7 +729,8 @@
         "src/pages/biblioteca/normalizacao-catalogacao.js",
         "src/pages/biblioteca/entre-bibliotecas.js",
         "src/pages/biblioteca/agendamentos-orientacao.js",
-        "src/pages/biblioteca/termos-autorizacao.js"
+        "src/pages/biblioteca/termos-autorizacao.js",
+        "src/pages/discente/mobile-tabbar.js"
       ],
       "run_at": "document_idle"
     },
@@ -718,7 +744,8 @@
         "src/styles/accessibility.css",
         "src/pages/discente/mobile-nav.css",
         "src/pages/estagio/mural-vagas.css",
-        "src/pages/estagio/mural-vagas-mobile.css"
+        "src/pages/estagio/mural-vagas-mobile.css",
+        "src/pages/discente/mobile-tabbar.css"
       ],
       "js": [
         "src/shared/dom.js",
@@ -726,7 +753,8 @@
         "src/pages/discente/mobile-width.js",
         "src/pages/discente/menu/menu-search.js",
         "src/pages/discente/mobile-nav.js",
-        "src/pages/estagio/mural-vagas.js"
+        "src/pages/estagio/mural-vagas.js",
+        "src/pages/discente/mobile-tabbar.js"
       ],
       "run_at": "document_idle"
     },
@@ -740,7 +768,8 @@
         "src/styles/accessibility.css",
         "src/pages/discente/mobile-nav.css",
         "src/pages/estagio/convenios.css",
-        "src/pages/estagio/convenios-mobile.css"
+        "src/pages/estagio/convenios-mobile.css",
+        "src/pages/discente/mobile-tabbar.css"
       ],
       "js": [
         "src/shared/dom.js",
@@ -748,7 +777,8 @@
         "src/pages/discente/mobile-width.js",
         "src/pages/discente/menu/menu-search.js",
         "src/pages/discente/mobile-nav.js",
-        "src/pages/estagio/convenios.js"
+        "src/pages/estagio/convenios.js",
+        "src/pages/discente/mobile-tabbar.js"
       ],
       "run_at": "document_idle"
     },
@@ -762,7 +792,8 @@
         "src/styles/accessibility.css",
         "src/pages/discente/mobile-nav.css",
         "src/pages/relacoes_internacionais/editais-mobilidade.css",
-        "src/pages/relacoes_internacionais/editais-mobilidade-mobile.css"
+        "src/pages/relacoes_internacionais/editais-mobilidade-mobile.css",
+        "src/pages/discente/mobile-tabbar.css"
       ],
       "js": [
         "src/shared/dom.js",
@@ -770,7 +801,8 @@
         "src/pages/discente/mobile-width.js",
         "src/pages/discente/menu/menu-search.js",
         "src/pages/discente/mobile-nav.js",
-        "src/pages/relacoes_internacionais/editais-mobilidade.js"
+        "src/pages/relacoes_internacionais/editais-mobilidade.js",
+        "src/pages/discente/mobile-tabbar.js"
       ],
       "run_at": "document_idle"
     },
@@ -784,7 +816,8 @@
         "src/styles/accessibility.css",
         "src/pages/discente/mobile-nav.css",
         "src/pages/relacoes_internacionais/inscricoes-mobilidade.css",
-        "src/pages/relacoes_internacionais/inscricoes-mobilidade-mobile.css"
+        "src/pages/relacoes_internacionais/inscricoes-mobilidade-mobile.css",
+        "src/pages/discente/mobile-tabbar.css"
       ],
       "js": [
         "src/shared/dom.js",
@@ -792,7 +825,8 @@
         "src/pages/discente/mobile-width.js",
         "src/pages/discente/menu/menu-search.js",
         "src/pages/discente/mobile-nav.js",
-        "src/pages/relacoes_internacionais/inscricoes-mobilidade.js"
+        "src/pages/relacoes_internacionais/inscricoes-mobilidade.js",
+        "src/pages/discente/mobile-tabbar.js"
       ],
       "run_at": "document_idle"
     },
@@ -806,7 +840,8 @@
         "src/styles/accessibility.css",
         "src/pages/discente/mobile-nav.css",
         "src/pages/cv/buscar-comunidade.css",
-        "src/pages/cv/buscar-comunidade-mobile.css"
+        "src/pages/cv/buscar-comunidade-mobile.css",
+        "src/pages/discente/mobile-tabbar.css"
       ],
       "js": [
         "src/shared/dom.js",
@@ -814,7 +849,8 @@
         "src/pages/discente/mobile-width.js",
         "src/pages/discente/menu/menu-search.js",
         "src/pages/discente/mobile-nav.js",
-        "src/pages/cv/buscar-comunidade.js"
+        "src/pages/cv/buscar-comunidade.js",
+        "src/pages/discente/mobile-tabbar.js"
       ],
       "run_at": "document_idle"
     },
@@ -828,7 +864,8 @@
         "src/styles/accessibility.css",
         "src/pages/discente/mobile-nav.css",
         "src/pages/cv/visualizar-comunidades.css",
-        "src/pages/cv/visualizar-comunidades-mobile.css"
+        "src/pages/cv/visualizar-comunidades-mobile.css",
+        "src/pages/discente/mobile-tabbar.css"
       ],
       "js": [
         "src/shared/dom.js",
@@ -836,7 +873,8 @@
         "src/pages/discente/mobile-width.js",
         "src/pages/discente/menu/menu-search.js",
         "src/pages/discente/mobile-nav.js",
-        "src/pages/cv/visualizar-comunidades.js"
+        "src/pages/cv/visualizar-comunidades.js",
+        "src/pages/discente/mobile-tabbar.js"
       ],
       "run_at": "document_idle"
     },
@@ -850,7 +888,8 @@
         "src/styles/accessibility.css",
         "src/pages/discente/mobile-nav.css",
         "src/pages/ensino/aviso-falta.css",
-        "src/pages/ensino/aviso-falta-mobile.css"
+        "src/pages/ensino/aviso-falta-mobile.css",
+        "src/pages/discente/mobile-tabbar.css"
       ],
       "js": [
         "src/shared/dom.js",
@@ -858,7 +897,8 @@
         "src/pages/discente/mobile-width.js",
         "src/pages/discente/menu/menu-search.js",
         "src/pages/discente/mobile-nav.js",
-        "src/pages/ensino/aviso-falta.js"
+        "src/pages/ensino/aviso-falta.js",
+        "src/pages/discente/mobile-tabbar.js"
       ],
       "run_at": "document_idle"
     },
@@ -872,14 +912,16 @@
         "src/styles/accessibility.css",
         "src/pages/ensino/dossie-eletronico.css",
         "src/pages/ensino/dossie-eletronico-mobile.css",
-        "src/pages/discente/mobile-nav.css"
+        "src/pages/discente/mobile-nav.css",
+        "src/pages/discente/mobile-tabbar.css"
       ],
       "js": [
         "src/shared/dom.js",
         "src/shared/icons.js",
         "src/pages/ensino/dossie-eletronico.js",
         "src/pages/discente/menu/menu-search.js",
-        "src/pages/discente/mobile-nav.js"
+        "src/pages/discente/mobile-nav.js",
+        "src/pages/discente/mobile-tabbar.js"
       ],
       "run_at": "document_idle"
     },
@@ -898,14 +940,16 @@
         "src/pages/avaliacao/avaliacao-institucional-mobile.css",
         "src/pages/avaliacao/avaliacao-institucional-extra.css",
         "src/pages/avaliacao/avaliacao-relatorio.css",
-        "src/pages/discente/mobile-nav.css"
+        "src/pages/discente/mobile-nav.css",
+        "src/pages/discente/mobile-tabbar.css"
       ],
       "js": [
         "src/shared/dom.js",
         "src/shared/icons.js",
         "src/pages/avaliacao/avaliacao-institucional.js",
         "src/pages/discente/menu/menu-search.js",
-        "src/pages/discente/mobile-nav.js"
+        "src/pages/discente/mobile-nav.js",
+        "src/pages/discente/mobile-tabbar.js"
       ],
       "run_at": "document_idle"
     },
@@ -919,7 +963,8 @@
         "src/styles/accessibility.css",
         "src/pages/discente/mobile-nav.css",
         "src/pages/graduacao/valida-email.css",
-        "src/pages/graduacao/valida-email-mobile.css"
+        "src/pages/graduacao/valida-email-mobile.css",
+        "src/pages/discente/mobile-tabbar.css"
       ],
       "js": [
         "src/shared/dom.js",
@@ -927,7 +972,8 @@
         "src/pages/discente/mobile-width.js",
         "src/pages/discente/menu/menu-search.js",
         "src/pages/discente/mobile-nav.js",
-        "src/pages/graduacao/valida-email.js"
+        "src/pages/graduacao/valida-email.js",
+        "src/pages/discente/mobile-tabbar.js"
       ],
       "run_at": "document_idle"
     },
@@ -941,7 +987,8 @@
         "src/styles/accessibility.css",
         "src/pages/discente/mobile-nav.css",
         "src/pages/geral/atendimento-aluno.css",
-        "src/pages/geral/atendimento-aluno-mobile.css"
+        "src/pages/geral/atendimento-aluno-mobile.css",
+        "src/pages/discente/mobile-tabbar.css"
       ],
       "js": [
         "src/shared/dom.js",
@@ -949,7 +996,8 @@
         "src/pages/discente/mobile-width.js",
         "src/pages/discente/menu/menu-search.js",
         "src/pages/discente/mobile-nav.js",
-        "src/pages/geral/atendimento-aluno.js"
+        "src/pages/geral/atendimento-aluno.js",
+        "src/pages/discente/mobile-tabbar.js"
       ],
       "run_at": "document_idle"
     },
@@ -963,14 +1011,16 @@
         "src/styles/accessibility.css",
         "src/pages/geral/criar-senha-mobile.css",
         "src/pages/geral/criar-senha-mobile-responsive.css",
-        "src/pages/discente/mobile-nav.css"
+        "src/pages/discente/mobile-nav.css",
+        "src/pages/discente/mobile-tabbar.css"
       ],
       "js": [
         "src/shared/dom.js",
         "src/shared/icons.js",
         "src/pages/geral/criar-senha-mobile.js",
         "src/pages/discente/menu/menu-search.js",
-        "src/pages/discente/mobile-nav.js"
+        "src/pages/discente/mobile-nav.js",
+        "src/pages/discente/mobile-tabbar.js"
       ],
       "run_at": "document_idle"
     },
@@ -986,7 +1036,8 @@
         "src/pages/graduacao/forum-curso.css",
         "src/pages/graduacao/forum-curso-mobile.css",
         "src/pages/graduacao/forum-mostrar.css",
-        "src/pages/graduacao/forum-mostrar-mobile.css"
+        "src/pages/graduacao/forum-mostrar-mobile.css",
+        "src/pages/discente/mobile-tabbar.css"
       ],
       "js": [
         "src/shared/dom.js",
@@ -995,7 +1046,8 @@
         "src/pages/discente/menu/menu-search.js",
         "src/pages/discente/mobile-nav.js",
         "src/pages/graduacao/forum-curso.js",
-        "src/pages/graduacao/forum-mostrar.js"
+        "src/pages/graduacao/forum-mostrar.js",
+        "src/pages/discente/mobile-tabbar.js"
       ],
       "run_at": "document_idle"
     },
@@ -1009,7 +1061,8 @@
         "src/styles/accessibility.css",
         "src/pages/discente/mobile-nav.css",
         "src/pages/graduacao/forum-mostrar.css",
-        "src/pages/graduacao/forum-mostrar-mobile.css"
+        "src/pages/graduacao/forum-mostrar-mobile.css",
+        "src/pages/discente/mobile-tabbar.css"
       ],
       "js": [
         "src/shared/dom.js",
@@ -1017,7 +1070,8 @@
         "src/pages/discente/mobile-width.js",
         "src/pages/discente/menu/menu-search.js",
         "src/pages/discente/mobile-nav.js",
-        "src/pages/graduacao/forum-mostrar.js"
+        "src/pages/graduacao/forum-mostrar.js",
+        "src/pages/discente/mobile-tabbar.js"
       ],
       "run_at": "document_idle"
     },
@@ -1031,7 +1085,8 @@
         "src/styles/accessibility.css",
         "src/pages/discente/mobile-nav.css",
         "src/pages/prodocente/acervo-digital.css",
-        "src/pages/prodocente/acervo-digital-mobile.css"
+        "src/pages/prodocente/acervo-digital-mobile.css",
+        "src/pages/discente/mobile-tabbar.css"
       ],
       "js": [
         "src/shared/dom.js",
@@ -1039,7 +1094,8 @@
         "src/pages/discente/mobile-width.js",
         "src/pages/discente/menu/menu-search.js",
         "src/pages/discente/mobile-nav.js",
-        "src/pages/prodocente/acervo-digital.js"
+        "src/pages/prodocente/acervo-digital.js",
+        "src/pages/discente/mobile-tabbar.js"
       ],
       "run_at": "document_idle"
     },
@@ -1054,7 +1110,8 @@
         "src/styles/accessibility.css",
         "src/pages/discente/mobile-nav.css",
         "src/pages/stricto/consulta-defesas.css",
-        "src/pages/stricto/consulta-defesas-mobile.css"
+        "src/pages/stricto/consulta-defesas-mobile.css",
+        "src/pages/discente/mobile-tabbar.css"
       ],
       "js": [
         "src/shared/dom.js",
@@ -1062,7 +1119,8 @@
         "src/pages/discente/mobile-width.js",
         "src/pages/discente/menu/menu-search.js",
         "src/pages/discente/mobile-nav.js",
-        "src/pages/stricto/consulta-defesas.js"
+        "src/pages/stricto/consulta-defesas.js",
+        "src/pages/discente/mobile-tabbar.js"
       ],
       "run_at": "document_idle"
     },
@@ -1081,7 +1139,8 @@
         "src/styles/accessibility.css",
         "src/pages/discente/mobile-nav.css",
         "src/pages/sae/lista-grupo.css",
-        "src/pages/sae/lista-grupo-mobile.css"
+        "src/pages/sae/lista-grupo-mobile.css",
+        "src/pages/discente/mobile-tabbar.css"
       ],
       "js": [
         "src/shared/dom.js",
@@ -1089,7 +1148,8 @@
         "src/pages/discente/mobile-width.js",
         "src/pages/discente/menu/menu-search.js",
         "src/pages/discente/mobile-nav.js",
-        "src/pages/sae/lista-grupo.js"
+        "src/pages/sae/lista-grupo.js",
+        "src/pages/discente/mobile-tabbar.js"
       ],
       "run_at": "document_idle"
     },
@@ -1103,7 +1163,8 @@
         "src/styles/accessibility.css",
         "src/pages/discente/mobile-nav.css",
         "src/pages/sae/solicitacao-medica.css",
-        "src/pages/sae/solicitacao-medica-mobile.css"
+        "src/pages/sae/solicitacao-medica-mobile.css",
+        "src/pages/discente/mobile-tabbar.css"
       ],
       "js": [
         "src/shared/dom.js",
@@ -1111,7 +1172,8 @@
         "src/pages/discente/mobile-width.js",
         "src/pages/discente/menu/menu-search.js",
         "src/pages/discente/mobile-nav.js",
-        "src/pages/sae/solicitacao-medica.js"
+        "src/pages/sae/solicitacao-medica.js",
+        "src/pages/discente/mobile-tabbar.js"
       ],
       "run_at": "document_idle"
     },
@@ -1155,7 +1217,8 @@
         "src/styles/accessibility.css",
         "src/pages/discente/mobile-nav.css",
         "src/pages/geral/consulta-cursos.css",
-        "src/pages/geral/consulta-cursos-mobile.css"
+        "src/pages/geral/consulta-cursos-mobile.css",
+        "src/pages/discente/mobile-tabbar.css"
       ],
       "js": [
         "src/shared/dom.js",
@@ -1168,7 +1231,8 @@
         "src/pages/discente/menu/menu-search.js",
         "src/pages/discente/mobile-width.js",
         "src/pages/discente/mobile-nav.js",
-        "src/pages/geral/consulta-cursos.js"
+        "src/pages/geral/consulta-cursos.js",
+        "src/pages/discente/mobile-tabbar.js"
       ],
       "run_at": "document_idle"
     },
@@ -1182,7 +1246,8 @@
         "src/styles/accessibility.css",
         "src/pages/discente/mobile-nav.css",
         "src/pages/geral/consulta-unidades.css",
-        "src/pages/geral/consulta-unidades-mobile.css"
+        "src/pages/geral/consulta-unidades-mobile.css",
+        "src/pages/discente/mobile-tabbar.css"
       ],
       "js": [
         "src/shared/dom.js",
@@ -1195,7 +1260,8 @@
         "src/pages/discente/menu/menu-search.js",
         "src/pages/discente/mobile-width.js",
         "src/pages/discente/mobile-nav.js",
-        "src/pages/geral/consulta-unidades.js"
+        "src/pages/geral/consulta-unidades.js",
+        "src/pages/discente/mobile-tabbar.js"
       ],
       "run_at": "document_idle"
     },
@@ -1209,7 +1275,8 @@
         "src/styles/accessibility.css",
         "src/pages/discente/mobile-nav.css",
         "src/pages/geral/consulta-componentes.css",
-        "src/pages/geral/consulta-componentes-mobile.css"
+        "src/pages/geral/consulta-componentes-mobile.css",
+        "src/pages/discente/mobile-tabbar.css"
       ],
       "js": [
         "src/shared/dom.js",
@@ -1222,7 +1289,8 @@
         "src/pages/discente/menu/menu-search.js",
         "src/pages/discente/mobile-width.js",
         "src/pages/discente/mobile-nav.js",
-        "src/pages/geral/consulta-componentes.js"
+        "src/pages/geral/consulta-componentes.js",
+        "src/pages/discente/mobile-tabbar.js"
       ],
       "run_at": "document_idle"
     },
@@ -1255,7 +1323,8 @@
         "src/pages/discente/perfil.css",
         "src/pages/discente/perfil-mobile.css",
         "src/pages/discente/todas-turmas.css",
-        "src/pages/discente/todas-turmas-mobile.css"
+        "src/pages/discente/todas-turmas-mobile.css",
+        "src/pages/discente/mobile-tabbar.css"
       ],
       "js": [
         "src/shared/dom.js",
@@ -1277,7 +1346,8 @@
         "src/pages/graduacao/turmas-analisadas.js",
         "src/pages/graduacao/dados-discente.js",
         "src/pages/discente/perfil.js",
-        "src/pages/discente/todas-turmas.js"
+        "src/pages/discente/todas-turmas.js",
+        "src/pages/discente/mobile-tabbar.js"
       ],
       "run_at": "document_idle"
     },
@@ -1293,7 +1363,8 @@
         "src/pages/discente/perfil-mobile.css",
         "src/pages/discente/todas-turmas.css",
         "src/pages/discente/todas-turmas-mobile.css",
-        "src/pages/discente/mobile-nav.css"
+        "src/pages/discente/mobile-nav.css",
+        "src/pages/discente/mobile-tabbar.css"
       ],
       "js": [
         "src/shared/dom.js",
@@ -1301,7 +1372,8 @@
         "src/pages/discente/perfil.js",
         "src/pages/discente/todas-turmas.js",
         "src/pages/discente/menu/menu-search.js",
-        "src/pages/discente/mobile-nav.js"
+        "src/pages/discente/mobile-nav.js",
+        "src/pages/discente/mobile-tabbar.js"
       ],
       "run_at": "document_idle"
     },
@@ -1319,7 +1391,8 @@
         "src/pages/geral/consulta-estruturas.css",
         "src/pages/geral/consulta-estruturas-mobile.css",
         "src/pages/geral/resumo-estrutura.css",
-        "src/pages/geral/resumo-estrutura-mobile.css"
+        "src/pages/geral/resumo-estrutura-mobile.css",
+        "src/pages/discente/mobile-tabbar.css"
       ],
       "js": [
         "src/shared/dom.js",
@@ -1333,7 +1406,8 @@
         "src/pages/discente/mobile-width.js",
         "src/pages/discente/mobile-nav.js",
         "src/pages/geral/consulta-estruturas.js",
-        "src/pages/geral/resumo-estrutura.js"
+        "src/pages/geral/resumo-estrutura.js",
+        "src/pages/discente/mobile-tabbar.js"
       ],
       "run_at": "document_idle"
     },
@@ -1347,7 +1421,8 @@
         "src/styles/accessibility.css",
         "src/pages/discente/mobile-nav.css",
         "src/pages/ensino/busca-turmas.css",
-        "src/pages/ensino/busca-turmas-mobile.css"
+        "src/pages/ensino/busca-turmas-mobile.css",
+        "src/pages/discente/mobile-tabbar.css"
       ],
       "js": [
         "src/shared/dom.js",
@@ -1360,7 +1435,8 @@
         "src/pages/discente/menu/menu-search.js",
         "src/pages/discente/mobile-width.js",
         "src/pages/discente/mobile-nav.js",
-        "src/pages/ensino/busca-turmas.js"
+        "src/pages/ensino/busca-turmas.js",
+        "src/pages/discente/mobile-tabbar.js"
       ],
       "run_at": "document_idle"
     },
@@ -1374,14 +1450,16 @@
         "src/styles/accessibility.css",
         "src/pages/ensino/turma-calendario.css",
         "src/pages/ensino/turma-calendario-mobile.css",
-        "src/pages/discente/mobile-nav.css"
+        "src/pages/discente/mobile-nav.css",
+        "src/pages/discente/mobile-tabbar.css"
       ],
       "js": [
         "src/shared/dom.js",
         "src/shared/icons.js",
         "src/pages/ensino/turma-calendario.js",
         "src/pages/discente/menu/menu-search.js",
-        "src/pages/discente/mobile-nav.js"
+        "src/pages/discente/mobile-nav.js",
+        "src/pages/discente/mobile-tabbar.js"
       ],
       "run_at": "document_idle",
       "all_frames": true
@@ -1396,14 +1474,16 @@
         "src/styles/accessibility.css",
         "src/pages/ensino/atividade-campo.css",
         "src/pages/ensino/atividade-campo-mobile.css",
-        "src/pages/discente/mobile-nav.css"
+        "src/pages/discente/mobile-nav.css",
+        "src/pages/discente/mobile-tabbar.css"
       ],
       "js": [
         "src/shared/dom.js",
         "src/shared/icons.js",
         "src/pages/ensino/atividade-campo.js",
         "src/pages/discente/menu/menu-search.js",
-        "src/pages/discente/mobile-nav.js"
+        "src/pages/discente/mobile-nav.js",
+        "src/pages/discente/mobile-tabbar.js"
       ],
       "run_at": "document_idle"
     },
@@ -1417,14 +1497,16 @@
         "src/styles/accessibility.css",
         "src/pages/administracao/calendario-academico.css",
         "src/pages/administracao/calendario-academico-mobile.css",
-        "src/pages/discente/mobile-nav.css"
+        "src/pages/discente/mobile-nav.css",
+        "src/pages/discente/mobile-tabbar.css"
       ],
       "js": [
         "src/shared/dom.js",
         "src/shared/icons.js",
         "src/pages/administracao/calendario-academico.js",
         "src/pages/discente/menu/menu-search.js",
-        "src/pages/discente/mobile-nav.js"
+        "src/pages/discente/mobile-nav.js",
+        "src/pages/discente/mobile-tabbar.js"
       ],
       "run_at": "document_idle"
     },
@@ -1476,14 +1558,16 @@
         "src/styles/accessibility.css",
         "src/pages/graduacao/reposicao-avaliacao.css",
         "src/pages/graduacao/reposicao-avaliacao-mobile.css",
-        "src/pages/discente/mobile-nav.css"
+        "src/pages/discente/mobile-nav.css",
+        "src/pages/discente/mobile-tabbar.css"
       ],
       "js": [
         "src/shared/dom.js",
         "src/shared/icons.js",
         "src/pages/graduacao/reposicao-avaliacao.js",
         "src/pages/discente/menu/menu-search.js",
-        "src/pages/discente/mobile-nav.js"
+        "src/pages/discente/mobile-nav.js",
+        "src/pages/discente/mobile-tabbar.js"
       ],
       "run_at": "document_idle"
     },
@@ -1497,14 +1581,16 @@
         "src/styles/accessibility.css",
         "src/pages/graduacao/reposicao-lista.css",
         "src/pages/graduacao/reposicao-lista-mobile.css",
-        "src/pages/discente/mobile-nav.css"
+        "src/pages/discente/mobile-nav.css",
+        "src/pages/discente/mobile-tabbar.css"
       ],
       "js": [
         "src/shared/dom.js",
         "src/shared/icons.js",
         "src/pages/graduacao/reposicao-lista.js",
         "src/pages/discente/menu/menu-search.js",
-        "src/pages/discente/mobile-nav.js"
+        "src/pages/discente/mobile-nav.js",
+        "src/pages/discente/mobile-tabbar.js"
       ],
       "run_at": "document_idle"
     },
@@ -1518,14 +1604,16 @@
         "src/styles/accessibility.css",
         "src/pages/graduacao/atividade-autonoma.css",
         "src/pages/graduacao/atividade-autonoma-mobile.css",
-        "src/pages/discente/mobile-nav.css"
+        "src/pages/discente/mobile-nav.css",
+        "src/pages/discente/mobile-tabbar.css"
       ],
       "js": [
         "src/shared/dom.js",
         "src/shared/icons.js",
         "src/pages/graduacao/atividade-autonoma.js",
         "src/pages/discente/menu/menu-search.js",
-        "src/pages/discente/mobile-nav.js"
+        "src/pages/discente/mobile-nav.js",
+        "src/pages/discente/mobile-tabbar.js"
       ],
       "run_at": "document_idle"
     },
@@ -1539,14 +1627,16 @@
         "src/styles/accessibility.css",
         "src/pages/graduacao/plano-matricula.css",
         "src/pages/graduacao/plano-matricula-mobile.css",
-        "src/pages/discente/mobile-nav.css"
+        "src/pages/discente/mobile-nav.css",
+        "src/pages/discente/mobile-tabbar.css"
       ],
       "js": [
         "src/shared/dom.js",
         "src/shared/icons.js",
         "src/pages/graduacao/plano-matricula.js",
         "src/pages/discente/menu/menu-search.js",
-        "src/pages/discente/mobile-nav.js"
+        "src/pages/discente/mobile-nav.js",
+        "src/pages/discente/mobile-tabbar.js"
       ],
       "run_at": "document_idle"
     },
@@ -1560,14 +1650,16 @@
         "src/styles/accessibility.css",
         "src/pages/graduacao/turmas-analisadas.css",
         "src/pages/graduacao/turmas-analisadas-mobile.css",
-        "src/pages/discente/mobile-nav.css"
+        "src/pages/discente/mobile-nav.css",
+        "src/pages/discente/mobile-tabbar.css"
       ],
       "js": [
         "src/shared/dom.js",
         "src/shared/icons.js",
         "src/pages/graduacao/turmas-analisadas.js",
         "src/pages/discente/menu/menu-search.js",
-        "src/pages/discente/mobile-nav.js"
+        "src/pages/discente/mobile-nav.js",
+        "src/pages/discente/mobile-tabbar.js"
       ],
       "run_at": "document_idle"
     },
@@ -1581,14 +1673,16 @@
         "src/styles/accessibility.css",
         "src/pages/discente/todas-turmas.css",
         "src/pages/discente/todas-turmas-mobile.css",
-        "src/pages/discente/mobile-nav.css"
+        "src/pages/discente/mobile-nav.css",
+        "src/pages/discente/mobile-tabbar.css"
       ],
       "js": [
         "src/shared/dom.js",
         "src/shared/icons.js",
         "src/pages/discente/todas-turmas.js",
         "src/pages/discente/menu/menu-search.js",
-        "src/pages/discente/mobile-nav.js"
+        "src/pages/discente/mobile-nav.js",
+        "src/pages/discente/mobile-tabbar.js"
       ],
       "run_at": "document_idle"
     },
@@ -1602,14 +1696,163 @@
         "src/styles/accessibility.css",
         "src/pages/graduacao/dados-discente.css",
         "src/pages/graduacao/dados-discente-mobile.css",
-        "src/pages/discente/mobile-nav.css"
+        "src/pages/discente/mobile-nav.css",
+        "src/pages/discente/mobile-tabbar.css"
       ],
       "js": [
         "src/shared/dom.js",
         "src/shared/icons.js",
         "src/pages/graduacao/dados-discente.js",
         "src/pages/discente/menu/menu-search.js",
-        "src/pages/discente/mobile-nav.js"
+        "src/pages/discente/mobile-nav.js",
+        "src/pages/discente/mobile-tabbar.js"
+      ],
+      "run_at": "document_idle"
+    },
+    {
+      "matches": [
+        "https://sigaa.ufopa.edu.br/sigaa/graduacao/discente/relatorio_indices_discente.jsf*"
+      ],
+      "js": [
+        "src/shared/viewport.js"
+      ],
+      "run_at": "document_start"
+    },
+    {
+      "matches": [
+        "https://sigaa.ufopa.edu.br/sigaa/graduacao/discente/relatorio_indices_discente.jsf*"
+      ],
+      "css": [
+        "src/styles/tokens.css",
+        "src/styles/base.css",
+        "src/styles/accessibility.css",
+        "src/pages/discente/relatorio-indices.css"
+      ],
+      "js": [
+        "src/shared/dom.js",
+        "src/shared/icons.js",
+        "src/pages/discente/relatorio-indices.js"
+      ],
+      "run_at": "document_idle"
+    },
+    {
+      "matches": [
+        "https://sigaa.ufopa.edu.br/sigaa/diplomas/diploma_digital/lista.jsf*"
+      ],
+      "js": [
+        "src/shared/viewport.js"
+      ],
+      "run_at": "document_start"
+    },
+    {
+      "matches": [
+        "https://sigaa.ufopa.edu.br/sigaa/diplomas/diploma_digital/lista.jsf*"
+      ],
+      "css": [
+        "src/styles/tokens.css",
+        "src/styles/base.css",
+        "src/styles/accessibility.css",
+        "src/pages/discente/mobile-nav.css",
+        "src/pages/discente/mobile-tabbar.css",
+        "src/pages/diplomas/diploma-digital.css"
+      ],
+      "js": [
+        "src/shared/dom.js",
+        "src/shared/icons.js",
+        "src/pages/discente/menu/menu-search.js",
+        "src/pages/discente/mobile-nav.js",
+        "src/pages/discente/mobile-tabbar.js",
+        "src/pages/diplomas/diploma-digital.js"
+      ],
+      "run_at": "document_idle"
+    },
+    {
+      "matches": [
+        "https://sigaa.ufopa.edu.br/sigaa/diplomas/documentos_diploma/form_solicitacao_discente.jsf*"
+      ],
+      "js": [
+        "src/shared/viewport.js"
+      ],
+      "run_at": "document_start"
+    },
+    {
+      "matches": [
+        "https://sigaa.ufopa.edu.br/sigaa/diplomas/documentos_diploma/form_solicitacao_discente.jsf*"
+      ],
+      "css": [
+        "src/styles/tokens.css",
+        "src/styles/base.css",
+        "src/styles/accessibility.css",
+        "src/pages/discente/mobile-nav.css",
+        "src/pages/discente/mobile-tabbar.css",
+        "src/pages/diplomas/documentos-diploma.css"
+      ],
+      "js": [
+        "src/shared/dom.js",
+        "src/shared/icons.js",
+        "src/pages/discente/menu/menu-search.js",
+        "src/pages/discente/mobile-nav.js",
+        "src/pages/discente/mobile-tabbar.js",
+        "src/pages/diplomas/documentos-diploma.js"
+      ],
+      "run_at": "document_idle"
+    },
+    {
+      "matches": [
+        "https://sigaa.ufopa.edu.br/sigaa/graduacao/matricula/comprovante_solicitacoes.jsf*"
+      ],
+      "js": [
+        "src/shared/viewport.js"
+      ],
+      "run_at": "document_start"
+    },
+    {
+      "matches": [
+        "https://sigaa.ufopa.edu.br/sigaa/graduacao/matricula/comprovante_solicitacoes.jsf*"
+      ],
+      "css": [
+        "src/styles/tokens.css",
+        "src/styles/base.css",
+        "src/styles/accessibility.css",
+        "src/pages/discente/mobile-tabbar.css",
+        "src/pages/graduacao/comprovante-solicitacoes.css"
+      ],
+      "js": [
+        "src/shared/dom.js",
+        "src/shared/icons.js",
+        "src/pages/discente/mobile-tabbar.js",
+        "src/pages/graduacao/comprovante-solicitacoes.js"
+      ],
+      "run_at": "document_idle"
+    },
+    {
+      "matches": [
+        "https://sigaa.ufopa.edu.br/sigaa/graduacao/solicitacao_ensino_individual/lista.jsf*"
+      ],
+      "js": [
+        "src/shared/viewport.js"
+      ],
+      "run_at": "document_start"
+    },
+    {
+      "matches": [
+        "https://sigaa.ufopa.edu.br/sigaa/graduacao/solicitacao_ensino_individual/lista.jsf*"
+      ],
+      "css": [
+        "src/styles/tokens.css",
+        "src/styles/base.css",
+        "src/styles/accessibility.css",
+        "src/pages/discente/mobile-nav.css",
+        "src/pages/discente/mobile-tabbar.css",
+        "src/pages/graduacao/turma-ferias-lista.css"
+      ],
+      "js": [
+        "src/shared/dom.js",
+        "src/shared/icons.js",
+        "src/pages/discente/menu/menu-search.js",
+        "src/pages/discente/mobile-nav.js",
+        "src/pages/discente/mobile-tabbar.js",
+        "src/pages/graduacao/turma-ferias-lista.js"
       ],
       "run_at": "document_idle"
     }
