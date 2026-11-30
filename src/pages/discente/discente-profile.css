@@ -246,46 +246,74 @@ body.sigaa-ux-discente-active .sigaa-ux-quicklinks-grid {
   text-align: center !important;
 }
 
-body.sigaa-ux-discente-active #form_links #agenda-docente input[type="image"],
-body.sigaa-ux-discente-active #form_links #agenda-docente a,
-body.sigaa-ux-discente-active a.sigaa-ux-quicklink-item,
-body.sigaa-ux-discente-active input.sigaa-ux-quicklink-item {
+body.sigaa-ux-discente-active #form_links #agenda-docente input[type="image"].sigaa-ux-quicklink-legacy-input {
+  position: absolute !important;
+  width: 1px !important;
+  height: 1px !important;
+  padding: 0 !important;
+  margin: -1px !important;
+  overflow: hidden !important;
+  clip: rect(0, 0, 0, 0) !important;
+  white-space: nowrap !important;
+  border: 0 !important;
+}
+
+body.sigaa-ux-discente-active #form_links #agenda-docente a.sigaa-ux-quicklink-item,
+body.sigaa-ux-discente-active #form_links #agenda-docente button.sigaa-ux-quicklink-item {
   display: flex !important;
   align-items: center !important;
-  justify-content: center !important;
-  height: 52px !important;
+  justify-content: flex-start !important;
+  gap: 8px !important;
+  min-height: 46px !important;
+  height: auto !important;
   width: 100% !important;
-  padding: 4px 6px !important;
-  background: #ffffff !important;
-  border: 1px solid #e5e7eb !important;
-  border-radius: 8px !important;
+  padding: 10px 10px !important;
+  background: var(--sigaa-ux-surface) !important;
+  color: var(--sigaa-ux-ink) !important;
+  border: 1px solid var(--sigaa-ux-line) !important;
+  border-radius: var(--sigaa-ux-radius-md) !important;
   box-sizing: border-box !important;
+  font-family: var(--sigaa-ux-font) !important;
+  font-size: var(--sigaa-ux-size-sm) !important;
+  font-weight: 600 !important;
+  line-height: 1.25 !important;
+  text-align: left !important;
   cursor: pointer !important;
-  transition: all 0.15s ease !important;
+  transition: all var(--sigaa-ux-transition) !important;
   text-decoration: none !important;
   margin: 0 !important;
 }
 
-body.sigaa-ux-discente-active #form_links #agenda-docente input[type="image"]:hover,
-body.sigaa-ux-discente-active #form_links #agenda-docente a:hover,
-body.sigaa-ux-discente-active a.sigaa-ux-quicklink-item:hover,
-body.sigaa-ux-discente-active input.sigaa-ux-quicklink-item:hover {
+body.sigaa-ux-discente-active #form_links #agenda-docente a.sigaa-ux-quicklink-item:hover,
+body.sigaa-ux-discente-active #form_links #agenda-docente button.sigaa-ux-quicklink-item:hover {
   background: var(--sigaa-ux-brand-50) !important;
   border-color: var(--sigaa-ux-brand-950) !important;
+  color: var(--sigaa-ux-brand-950) !important;
   transform: translateY(-1px) !important;
   box-shadow: var(--sigaa-ux-shadow-sm) !important;
 }
 
-body.sigaa-ux-discente-active #form_links #agenda-docente img,
-body.sigaa-ux-discente-active #form_links #agenda-docente input[type="image"] {
-  max-width: 100% !important;
-  max-height: 42px !important;
-  width: auto !important;
-  height: auto !important;
-  object-fit: contain !important;
-  border: none !important;
-  margin: 0 !important;
+body.sigaa-ux-discente-active #form_links #agenda-docente .sigaa-ux-quicklink-icon {
+  display: inline-flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  width: 22px !important;
+  height: 22px !important;
+  color: var(--sigaa-ux-brand-950) !important;
+  flex-shrink: 0 !important;
+}
+
+body.sigaa-ux-discente-active #form_links #agenda-docente .sigaa-ux-quicklink-icon svg {
+  width: 18px !important;
+  height: 18px !important;
   display: block !important;
+  stroke: currentColor !important;
+}
+
+body.sigaa-ux-discente-active #form_links #agenda-docente .sigaa-ux-quicklink-label {
+  flex: 1 1 auto !important;
+  min-width: 0 !important;
+  overflow-wrap: break-word !important;
 }
 
 /* ── 4. Links Regulamentares (Regulamento e Calendário) ─────────────── */
@@ -530,11 +558,13 @@ body.sigaa-ux-discente-active a.sigaa-ux-btn-detalhar:hover {
   color: var(--sigaa-ux-brand-700) !important;
 }
 
-/* Barra de Integralização */
-body.sigaa-ux-discente-active td[style*="border-color: black"],
+/* Barra de Integralização (idêntica a Andamento das Aulas no AVA) */
+body.sigaa-ux-discente-active .sigaa-ux-institutional-panel table table td[style*="border-color: black"],
+body.sigaa-ux-discente-active .sigaa-ux-institutional-panel table table td.sigaa-ux-progress-track,
 body.sigaa-ux-discente-active td.sigaa-ux-progress-track {
   display: block !important;
   height: 12px !important;
+  min-height: 12px !important;
   background: var(--sigaa-ux-line) !important;
   border-radius: 9999px !important;
   overflow: hidden !important;
@@ -544,20 +574,33 @@ body.sigaa-ux-discente-active td.sigaa-ux-progress-track {
   box-shadow: inset 0 1px 2px rgba(0, 0, 0, 0.08) !important;
 }
 
-body.sigaa-ux-discente-active td[style*="border-color: black"] > div,
+body.sigaa-ux-discente-active .sigaa-ux-institutional-panel table table td[style*="border-color: black"] > div,
+body.sigaa-ux-discente-active .sigaa-ux-institutional-panel table table td.sigaa-ux-progress-track > div.sigaa-ux-progress-fill,
 body.sigaa-ux-discente-active div.sigaa-ux-progress-fill {
+  display: block !important;
   height: 100% !important;
+  min-height: 12px !important;
+  min-width: 0 !important;
+  padding: 0 !important;
+  margin: 0 !important;
   background: var(--sigaa-ux-brand-700) !important;
-  border: none !important;
+  color: #ffffff !important;
+  font-family: var(--sigaa-ux-font) !important;
+  font-size: 10px !important;
+  font-weight: 700 !important;
+  line-height: 12px !important;
+  text-align: center !important;
+  white-space: nowrap !important;
+  border: 0 !important;
   border-radius: 9999px !important;
   transition: width 0.4s ease !important;
 }
 
 /* Rótulo de % Integralizado */
 body.sigaa-ux-discente-active .sigaa-ux-institutional-panel tr:last-child > td[align="center"] {
-  font-size: 0.8125rem !important;
-  font-weight: 700 !important;
-  color: var(--sigaa-ux-ink) !important;
-  padding: 4px 16px 14px 16px !important;
+  font-size: 10px !important;
+  font-weight: 500 !important;
+  color: var(--sigaa-ux-muted) !important;
+  padding: 0 16px 14px 16px !important;
 }
 

@@ -34,10 +34,6 @@
   }
   document.documentElement.classList.add("sigaa-ux-document");
 
-  if (window.SigaaUX && window.SigaaUX.MobileNav && typeof window.SigaaUX.MobileNav.destroy === "function") {
-    window.SigaaUX.MobileNav.destroy();
-  }
-
   const { safeQuery, addClass } = SigaaUX.DOM;
   const { makeIcon } = SigaaUX.Icons;
   const clean = (text) => (text || "").replace(/\s+/g, " ").trim();

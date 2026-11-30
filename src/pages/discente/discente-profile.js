@@ -114,7 +114,8 @@ window.SigaaUX.DiscenteProfile = (() => {
       if (formLinks) {
         formLinks.classList.add("sigaa-ux-panel", "sigaa-ux-quicklinks-panel");
         var agendaLinks = formLinks.querySelector("#agenda-docente");
-        if (agendaLinks) {
+        if (agendaLinks && agendaLinks.dataset.sigaaUxQuicklinksReady !== "1") {
+          agendaLinks.dataset.sigaaUxQuicklinksReady = "1";
           agendaLinks.classList.add("sigaa-ux-quicklinks-grid");
           agendaLinks.removeAttribute("style");
 
@@ -125,10 +126,52 @@ window.SigaaUX.DiscenteProfile = (() => {
             }
           });
 
+          function resolveQuicklinkMeta(el) {
+            var id = (el.id || "").toLowerCase();
+            var href = (el.getAttribute("href") || "").toLowerCase();
+            var src = (el.getAttribute("src") || (el.querySelector("img") && el.querySelector("img").getAttribute("src")) || "").toLowerCase();
+            var title = (el.getAttribute("title") || "").toLowerCase();
+            if (id.includes("forum") || src.includes("portal-de-cursos")) {
+              return { label: "Fórum de Curso", icon: "bookOpen" };
+            }
+            if (href.includes("capes") || src.includes("capes") || title.includes("capes")) {
+              return { label: "Periódicos CAPES", icon: "globe" };
+            }
+            if (id.includes("comunidade") || src.includes("cv.gif") || title.includes("comunidade")) {
+              return { label: "Comunidade Virtual", icon: "users" };
+            }
+            return { label: "Solicitar E-mail", icon: "mail" };
+          }
+
           agendaLinks.querySelectorAll("input[type='image'], a").forEach(function(item) {
+            var meta = resolveQuicklinkMeta(item);
+            if (item.tagName === "INPUT") {
+              item.classList.add("sigaa-ux-quicklink-legacy-input");
+              var btn = document.createElement("button");
+              btn.type = "button";
+              btn.className = "sigaa-ux-quicklink-item sigaa-ux-quicklink-btn";
+              btn.setAttribute("aria-label", meta.label);
+              btn.appendChild(SigaaUX.Icons.makeIcon(meta.icon, "sigaa-ux-quicklink-icon"));
+              var lbl = document.createElement("span");
+              lbl.className = "sigaa-ux-quicklink-label";
+              lbl.textContent = meta.label;
+              btn.appendChild(lbl);
+              btn.addEventListener("click", function() {
+                item.click();
+              });
+              item.insertAdjacentElement("afterend", btn);
+              return;
+            }
+
             item.classList.add("sigaa-ux-quicklink-item");
-            var img = item.querySelector("img");
-            if (img) img.removeAttribute("style");
+            item.setAttribute("aria-label", meta.label);
+            item.replaceChildren(
+              SigaaUX.Icons.makeIcon(meta.icon, "sigaa-ux-quicklink-icon")
+            );
+            var span = document.createElement("span");
+            span.className = "sigaa-ux-quicklink-label";
+            span.textContent = meta.label;
+            item.appendChild(span);
           });
         }
       }
@@ -184,8 +227,8 @@ window.SigaaUX.DiscenteProfile = (() => {
           }
         }
 
-        // Barra de progresso de integralização
-        var progBarDiv = instAgenda.querySelector("div[style*='width'][style*='silver'], div[style*='width'][style*='background']");
+        // Barra de progresso de integralização (padrão Andamento das Aulas)
+        var progBarDiv = instAgenda.querySelector("div[style*='width'][style*='silver'], div[style*='width'][style*='background'], div.sigaa-ux-progress-fill");
         if (progBarDiv) {
           progBarDiv.classList.add("sigaa-ux-progress-fill");
           var styleAttr = progBarDiv.getAttribute("style") || "";
@@ -196,9 +239,21 @@ window.SigaaUX.DiscenteProfile = (() => {
           progBarDiv.style.border = "none";
           progBarDiv.style.background = "";
           var progTrackTd = progBarDiv.closest("td");
+          var pctLabel = "";
           if (progTrackTd) {
             progTrackTd.classList.add("sigaa-ux-progress-track");
             progTrackTd.removeAttribute("style");
+            var nextRow = progTrackTd.closest("tr") && progTrackTd.closest("tr").nextElementSibling;
+            if (nextRow) {
+              var labelMatch = (nextRow.textContent || "").match(/([0-9]+)\s*%/);
+              if (labelMatch) pctLabel = labelMatch[1] + "%";
+            }
+          }
+          if (!pctLabel && pctMatch) {
+            pctLabel = Math.round(parseFloat(pctMatch[1])) + "%";
+          }
+          if (pctLabel) {
+            progBarDiv.textContent = pctLabel;
           }
         }
       }
