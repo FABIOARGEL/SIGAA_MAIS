@@ -2,7 +2,7 @@
    6. Navegação académica — #menu-dropdown (JSCookMenu/JSF preservado)
    ══════════════════════════════════════════════════════════════════════════ */
 
-body.sigaa-ux-discente-active #menu-dropdown.sigaa-ux-academic-nav {
+:is(body.sigaa-ux-discente-active, body.sigaa-ux-active:has(#menu-dropdown.sigaa-ux-academic-nav)) #menu-dropdown.sigaa-ux-academic-nav {
   position: relative !important;
   z-index: 40 !important;
   width: 100% !important;
@@ -17,7 +17,7 @@ body.sigaa-ux-discente-active #menu-dropdown.sigaa-ux-academic-nav {
   overflow: visible !important;
 }
 
-body.sigaa-ux-discente-active #menu-dropdown .wrapper {
+:is(body.sigaa-ux-discente-active, body.sigaa-ux-active:has(#menu-dropdown.sigaa-ux-academic-nav)) #menu-dropdown .wrapper {
   width: 100% !important;
   max-width: none !important;
   margin: 0 !important;
@@ -25,15 +25,15 @@ body.sigaa-ux-discente-active #menu-dropdown .wrapper {
   overflow: visible !important;
 }
 
-body.sigaa-ux-discente-active #menu-dropdown,
-body.sigaa-ux-discente-active #menu-dropdown * {
+:is(body.sigaa-ux-discente-active, body.sigaa-ux-active:has(#menu-dropdown.sigaa-ux-academic-nav)) #menu-dropdown,
+:is(body.sigaa-ux-discente-active, body.sigaa-ux-active:has(#menu-dropdown.sigaa-ux-academic-nav)) #menu-dropdown * {
   box-sizing: border-box !important;
   font-family: var(--sigaa-ux-font) !important;
   text-shadow: none !important;
 }
 
 /* JSCookMenu usa tabelas para posicionar painéis — neutraliza apresentação */
-body.sigaa-ux-discente-active #menu_form_menu_discente_discente_menu > table[class~="ThemeOfficeMenu"] {
+:is(body.sigaa-ux-discente-active, body.sigaa-ux-active:has(#menu-dropdown.sigaa-ux-academic-nav)) #menu_form_menu_discente_discente_menu > table[class~="ThemeOfficeMenu"] {
   border: 0 !important;
   border-collapse: separate !important;
   border-spacing: 4px 0 !important;
@@ -42,20 +42,20 @@ body.sigaa-ux-discente-active #menu_form_menu_discente_discente_menu > table[cla
   width: 100% !important;
 }
 
-body.sigaa-ux-discente-active #menu_form_menu_discente_discente_menu td,
-body.sigaa-ux-discente-active #menu-dropdown td,
-body.sigaa-ux-discente-active table[class*="ThemeOffice"] tr,
-body.sigaa-ux-discente-active table[class*="ThemeOffice"] td,
-body.sigaa-ux-discente-active div[id^="cmSubMenu"] tr,
-body.sigaa-ux-discente-active div[id^="cmSubMenu"] td,
-body.sigaa-ux-discente-active tr[class*="ThemeOffice"],
-body.sigaa-ux-discente-active tr[class*="ThemeOffice"]:hover,
-body.sigaa-ux-discente-active [class*="ThemeOfficeMenuItemHover"],
-body.sigaa-ux-discente-active [class*="ThemeOfficeMenuFolderHover"],
-body.sigaa-ux-discente-active td[class*="ThemeOfficeMainItem"],
-body.sigaa-ux-discente-active td[class*="ThemeOfficeMainFolder"],
-body.sigaa-ux-discente-active td[class*="ThemeOfficeMenuItemText"],
-body.sigaa-ux-discente-active td[class*="ThemeOfficeMenuFolderText"] {
+:is(body.sigaa-ux-discente-active, body.sigaa-ux-active:has(#menu-dropdown.sigaa-ux-academic-nav)) #menu_form_menu_discente_discente_menu td,
+:is(body.sigaa-ux-discente-active, body.sigaa-ux-active:has(#menu-dropdown.sigaa-ux-academic-nav)) #menu-dropdown td,
+:is(body.sigaa-ux-discente-active, body.sigaa-ux-active:has(#menu-dropdown.sigaa-ux-academic-nav)) table[class*="ThemeOffice"] tr,
+:is(body.sigaa-ux-discente-active, body.sigaa-ux-active:has(#menu-dropdown.sigaa-ux-academic-nav)) table[class*="ThemeOffice"] td,
+:is(body.sigaa-ux-discente-active, body.sigaa-ux-active:has(#menu-dropdown.sigaa-ux-academic-nav)) div[id^="cmSubMenu"] tr,
+:is(body.sigaa-ux-discente-active, body.sigaa-ux-active:has(#menu-dropdown.sigaa-ux-academic-nav)) div[id^="cmSubMenu"] td,
+:is(body.sigaa-ux-discente-active, body.sigaa-ux-active:has(#menu-dropdown.sigaa-ux-academic-nav)) tr[class*="ThemeOffice"],
+:is(body.sigaa-ux-discente-active, body.sigaa-ux-active:has(#menu-dropdown.sigaa-ux-academic-nav)) tr[class*="ThemeOffice"]:hover,
+:is(body.sigaa-ux-discente-active, body.sigaa-ux-active:has(#menu-dropdown.sigaa-ux-academic-nav)) [class*="ThemeOfficeMenuItemHover"],
+:is(body.sigaa-ux-discente-active, body.sigaa-ux-active:has(#menu-dropdown.sigaa-ux-academic-nav)) [class*="ThemeOfficeMenuFolderHover"],
+:is(body.sigaa-ux-discente-active, body.sigaa-ux-active:has(#menu-dropdown.sigaa-ux-academic-nav)) td[class*="ThemeOfficeMainItem"],
+:is(body.sigaa-ux-discente-active, body.sigaa-ux-active:has(#menu-dropdown.sigaa-ux-academic-nav)) td[class*="ThemeOfficeMainFolder"],
+:is(body.sigaa-ux-discente-active, body.sigaa-ux-active:has(#menu-dropdown.sigaa-ux-academic-nav)) td[class*="ThemeOfficeMenuItemText"],
+:is(body.sigaa-ux-discente-active, body.sigaa-ux-active:has(#menu-dropdown.sigaa-ux-academic-nav)) td[class*="ThemeOfficeMenuFolderText"] {
   padding: 2px 3px !important;
   border: 0 !important;
   background: transparent !important;
@@ -66,17 +66,17 @@ body.sigaa-ux-discente-active td[class*="ThemeOfficeMenuFolderText"] {
 }
 
 /* Células de ícone/seta — colapsadas; conteúdo vive dentro do botão SVG */
-body.sigaa-ux-discente-active td[class*="ThemeOfficeMainItemLeft"],
-body.sigaa-ux-discente-active td[class*="ThemeOfficeMainFolderLeft"],
-body.sigaa-ux-discente-active td[class*="ThemeOfficeMainItemRight"],
-body.sigaa-ux-discente-active td[class*="ThemeOfficeMainFolderRight"],
-body.sigaa-ux-discente-active td[class*="ThemeOfficeMenuItemLeft"],
-body.sigaa-ux-discente-active td[class*="ThemeOfficeMenuFolderLeft"],
-body.sigaa-ux-discente-active td[class*="ThemeOfficeMenuItemRight"],
-body.sigaa-ux-discente-active td[class*="ThemeOfficeMenuFolderRight"],
-body.sigaa-ux-discente-active td[class*="ThemeOfficeMenuItemArrow"],
-body.sigaa-ux-discente-active #menu-dropdown td[class*="Left"],
-body.sigaa-ux-discente-active #menu-dropdown td[class*="Right"] {
+:is(body.sigaa-ux-discente-active, body.sigaa-ux-active:has(#menu-dropdown.sigaa-ux-academic-nav)) td[class*="ThemeOfficeMainItemLeft"],
+:is(body.sigaa-ux-discente-active, body.sigaa-ux-active:has(#menu-dropdown.sigaa-ux-academic-nav)) td[class*="ThemeOfficeMainFolderLeft"],
+:is(body.sigaa-ux-discente-active, body.sigaa-ux-active:has(#menu-dropdown.sigaa-ux-academic-nav)) td[class*="ThemeOfficeMainItemRight"],
+:is(body.sigaa-ux-discente-active, body.sigaa-ux-active:has(#menu-dropdown.sigaa-ux-academic-nav)) td[class*="ThemeOfficeMainFolderRight"],
+:is(body.sigaa-ux-discente-active, body.sigaa-ux-active:has(#menu-dropdown.sigaa-ux-academic-nav)) td[class*="ThemeOfficeMenuItemLeft"],
+:is(body.sigaa-ux-discente-active, body.sigaa-ux-active:has(#menu-dropdown.sigaa-ux-academic-nav)) td[class*="ThemeOfficeMenuFolderLeft"],
+:is(body.sigaa-ux-discente-active, body.sigaa-ux-active:has(#menu-dropdown.sigaa-ux-academic-nav)) td[class*="ThemeOfficeMenuItemRight"],
+:is(body.sigaa-ux-discente-active, body.sigaa-ux-active:has(#menu-dropdown.sigaa-ux-academic-nav)) td[class*="ThemeOfficeMenuFolderRight"],
+:is(body.sigaa-ux-discente-active, body.sigaa-ux-active:has(#menu-dropdown.sigaa-ux-academic-nav)) td[class*="ThemeOfficeMenuItemArrow"],
+:is(body.sigaa-ux-discente-active, body.sigaa-ux-active:has(#menu-dropdown.sigaa-ux-academic-nav)) #menu-dropdown td[class*="Left"],
+:is(body.sigaa-ux-discente-active, body.sigaa-ux-active:has(#menu-dropdown.sigaa-ux-academic-nav)) #menu-dropdown td[class*="Right"] {
   width: 0 !important;
   min-width: 0 !important;
   max-width: 0 !important;
@@ -89,11 +89,11 @@ body.sigaa-ux-discente-active #menu-dropdown td[class*="Right"] {
 }
 
 /* Botões da barra principal */
-body.sigaa-ux-discente-active #menu_form_menu_discente_discente_menu td > .sigaa-ux-menu-control,
-body.sigaa-ux-discente-active #menu-dropdown td[class*="ThemeOfficeMainItem"] > .sigaa-ux-menu-control,
-body.sigaa-ux-discente-active #menu-dropdown td[class*="ThemeOfficeMainFolder"] > .sigaa-ux-menu-control,
-body.sigaa-ux-discente-active td[class*="ThemeOfficeMainItem"] > .sigaa-ux-menu-control,
-body.sigaa-ux-discente-active td[class*="ThemeOfficeMainFolder"] > .sigaa-ux-menu-control {
+:is(body.sigaa-ux-discente-active, body.sigaa-ux-active:has(#menu-dropdown.sigaa-ux-academic-nav)) #menu_form_menu_discente_discente_menu td > .sigaa-ux-menu-control,
+:is(body.sigaa-ux-discente-active, body.sigaa-ux-active:has(#menu-dropdown.sigaa-ux-academic-nav)) #menu-dropdown td[class*="ThemeOfficeMainItem"] > .sigaa-ux-menu-control,
+:is(body.sigaa-ux-discente-active, body.sigaa-ux-active:has(#menu-dropdown.sigaa-ux-academic-nav)) #menu-dropdown td[class*="ThemeOfficeMainFolder"] > .sigaa-ux-menu-control,
+:is(body.sigaa-ux-discente-active, body.sigaa-ux-active:has(#menu-dropdown.sigaa-ux-academic-nav)) td[class*="ThemeOfficeMainItem"] > .sigaa-ux-menu-control,
+:is(body.sigaa-ux-discente-active, body.sigaa-ux-active:has(#menu-dropdown.sigaa-ux-academic-nav)) td[class*="ThemeOfficeMainFolder"] > .sigaa-ux-menu-control {
   min-width: 0 !important;
   width: auto !important;
   min-height: 38px !important;
@@ -113,50 +113,50 @@ body.sigaa-ux-discente-active td[class*="ThemeOfficeMainFolder"] > .sigaa-ux-men
   transition: background-color var(--sigaa-ux-transition), border-color var(--sigaa-ux-transition), color var(--sigaa-ux-transition), box-shadow var(--sigaa-ux-transition) !important;
 }
 
-body.sigaa-ux-discente-active #menu_form_menu_discente_discente_menu td > .sigaa-ux-menu-control:hover,
-body.sigaa-ux-discente-active #menu-dropdown td[class*="ThemeOfficeMainItem"] > .sigaa-ux-menu-control:hover,
-body.sigaa-ux-discente-active #menu-dropdown td[class*="ThemeOfficeMainFolder"] > .sigaa-ux-menu-control:hover,
-body.sigaa-ux-discente-active td[class*="ThemeOfficeMainItem"] > .sigaa-ux-menu-control:hover,
-body.sigaa-ux-discente-active td[class*="ThemeOfficeMainFolder"] > .sigaa-ux-menu-control:hover {
+:is(body.sigaa-ux-discente-active, body.sigaa-ux-active:has(#menu-dropdown.sigaa-ux-academic-nav)) #menu_form_menu_discente_discente_menu td > .sigaa-ux-menu-control:hover,
+:is(body.sigaa-ux-discente-active, body.sigaa-ux-active:has(#menu-dropdown.sigaa-ux-academic-nav)) #menu-dropdown td[class*="ThemeOfficeMainItem"] > .sigaa-ux-menu-control:hover,
+:is(body.sigaa-ux-discente-active, body.sigaa-ux-active:has(#menu-dropdown.sigaa-ux-academic-nav)) #menu-dropdown td[class*="ThemeOfficeMainFolder"] > .sigaa-ux-menu-control:hover,
+:is(body.sigaa-ux-discente-active, body.sigaa-ux-active:has(#menu-dropdown.sigaa-ux-academic-nav)) td[class*="ThemeOfficeMainItem"] > .sigaa-ux-menu-control:hover,
+:is(body.sigaa-ux-discente-active, body.sigaa-ux-active:has(#menu-dropdown.sigaa-ux-academic-nav)) td[class*="ThemeOfficeMainFolder"] > .sigaa-ux-menu-control:hover {
   border-color: var(--sigaa-ux-brand-200) !important;
   background: var(--sigaa-ux-brand-100) !important;
   color: var(--sigaa-ux-brand-900) !important;
   box-shadow: var(--sigaa-ux-shadow-sm) !important;
 }
 
-body.sigaa-ux-discente-active #menu_form_menu_discente_discente_menu td > .sigaa-ux-menu-control:hover .sigaa-ux-menu-icon-wrap,
-body.sigaa-ux-discente-active #menu-dropdown td[class*="ThemeOfficeMainItem"] > .sigaa-ux-menu-control:hover .sigaa-ux-menu-icon-wrap,
-body.sigaa-ux-discente-active #menu-dropdown td[class*="ThemeOfficeMainFolder"] > .sigaa-ux-menu-control:hover .sigaa-ux-menu-icon-wrap,
-body.sigaa-ux-discente-active td[class*="ThemeOfficeMainItem"] > .sigaa-ux-menu-control:hover .sigaa-ux-menu-icon-wrap,
-body.sigaa-ux-discente-active td[class*="ThemeOfficeMainFolder"] > .sigaa-ux-menu-control:hover .sigaa-ux-menu-icon-wrap {
+:is(body.sigaa-ux-discente-active, body.sigaa-ux-active:has(#menu-dropdown.sigaa-ux-academic-nav)) #menu_form_menu_discente_discente_menu td > .sigaa-ux-menu-control:hover .sigaa-ux-menu-icon-wrap,
+:is(body.sigaa-ux-discente-active, body.sigaa-ux-active:has(#menu-dropdown.sigaa-ux-academic-nav)) #menu-dropdown td[class*="ThemeOfficeMainItem"] > .sigaa-ux-menu-control:hover .sigaa-ux-menu-icon-wrap,
+:is(body.sigaa-ux-discente-active, body.sigaa-ux-active:has(#menu-dropdown.sigaa-ux-academic-nav)) #menu-dropdown td[class*="ThemeOfficeMainFolder"] > .sigaa-ux-menu-control:hover .sigaa-ux-menu-icon-wrap,
+:is(body.sigaa-ux-discente-active, body.sigaa-ux-active:has(#menu-dropdown.sigaa-ux-academic-nav)) td[class*="ThemeOfficeMainItem"] > .sigaa-ux-menu-control:hover .sigaa-ux-menu-icon-wrap,
+:is(body.sigaa-ux-discente-active, body.sigaa-ux-active:has(#menu-dropdown.sigaa-ux-academic-nav)) td[class*="ThemeOfficeMainFolder"] > .sigaa-ux-menu-control:hover .sigaa-ux-menu-icon-wrap {
   background: transparent !important;
   color: var(--sigaa-ux-brand-900) !important;
 }
 
 /* Estado expandido (aria-expanded="true") — botões de pasta */
-body.sigaa-ux-discente-active #menu_form_menu_discente_discente_menu td > .sigaa-ux-menu-control[aria-expanded="true"],
-body.sigaa-ux-discente-active #menu-dropdown td[class*="ThemeOfficeMainFolder"] > .sigaa-ux-menu-control[aria-expanded="true"],
-body.sigaa-ux-discente-active td[class*="ThemeOfficeMainFolder"] > .sigaa-ux-menu-control[aria-expanded="true"] {
+:is(body.sigaa-ux-discente-active, body.sigaa-ux-active:has(#menu-dropdown.sigaa-ux-academic-nav)) #menu_form_menu_discente_discente_menu td > .sigaa-ux-menu-control[aria-expanded="true"],
+:is(body.sigaa-ux-discente-active, body.sigaa-ux-active:has(#menu-dropdown.sigaa-ux-academic-nav)) #menu-dropdown td[class*="ThemeOfficeMainFolder"] > .sigaa-ux-menu-control[aria-expanded="true"],
+:is(body.sigaa-ux-discente-active, body.sigaa-ux-active:has(#menu-dropdown.sigaa-ux-academic-nav)) td[class*="ThemeOfficeMainFolder"] > .sigaa-ux-menu-control[aria-expanded="true"] {
   border-color: var(--sigaa-ux-brand-700) !important;
   background: var(--sigaa-ux-brand-100) !important;
   color: var(--sigaa-ux-brand-900) !important;
   box-shadow: 0 0 0 3px rgba(44, 121, 88, .12) !important;
 }
 
-body.sigaa-ux-discente-active #menu_form_menu_discente_discente_menu td > .sigaa-ux-menu-control[aria-expanded="true"] .sigaa-ux-menu-icon-wrap,
-body.sigaa-ux-discente-active #menu-dropdown td[class*="ThemeOfficeMainFolder"] > .sigaa-ux-menu-control[aria-expanded="true"] .sigaa-ux-menu-icon-wrap,
-body.sigaa-ux-discente-active td[class*="ThemeOfficeMainFolder"] > .sigaa-ux-menu-control[aria-expanded="true"] .sigaa-ux-menu-icon-wrap {
+:is(body.sigaa-ux-discente-active, body.sigaa-ux-active:has(#menu-dropdown.sigaa-ux-academic-nav)) #menu_form_menu_discente_discente_menu td > .sigaa-ux-menu-control[aria-expanded="true"] .sigaa-ux-menu-icon-wrap,
+:is(body.sigaa-ux-discente-active, body.sigaa-ux-active:has(#menu-dropdown.sigaa-ux-academic-nav)) #menu-dropdown td[class*="ThemeOfficeMainFolder"] > .sigaa-ux-menu-control[aria-expanded="true"] .sigaa-ux-menu-icon-wrap,
+:is(body.sigaa-ux-discente-active, body.sigaa-ux-active:has(#menu-dropdown.sigaa-ux-academic-nav)) td[class*="ThemeOfficeMainFolder"] > .sigaa-ux-menu-control[aria-expanded="true"] .sigaa-ux-menu-icon-wrap {
   background: transparent !important;
   color: var(--sigaa-ux-brand-900) !important;
 }
 
 /* Botões dos itens de submenu */
-body.sigaa-ux-discente-active td[class*="ThemeOfficeMenuItemText"] > .sigaa-ux-menu-control,
-body.sigaa-ux-discente-active td[class*="ThemeOfficeMenuFolderText"] > .sigaa-ux-menu-control,
-body.sigaa-ux-discente-active div[id^="cmSubMenu"] td > .sigaa-ux-menu-control,
-body.sigaa-ux-discente-active table[class*="SubMenu"] td > .sigaa-ux-menu-control,
-body.sigaa-ux-discente-active #menu-dropdown td[class*="ThemeOfficeMenuItemText"] > .sigaa-ux-menu-control,
-body.sigaa-ux-discente-active #menu-dropdown td[class*="ThemeOfficeMenuFolderText"] > .sigaa-ux-menu-control {
+:is(body.sigaa-ux-discente-active, body.sigaa-ux-active:has(#menu-dropdown.sigaa-ux-academic-nav)) td[class*="ThemeOfficeMenuItemText"] > .sigaa-ux-menu-control,
+:is(body.sigaa-ux-discente-active, body.sigaa-ux-active:has(#menu-dropdown.sigaa-ux-academic-nav)) td[class*="ThemeOfficeMenuFolderText"] > .sigaa-ux-menu-control,
+:is(body.sigaa-ux-discente-active, body.sigaa-ux-active:has(#menu-dropdown.sigaa-ux-academic-nav)) div[id^="cmSubMenu"] td > .sigaa-ux-menu-control,
+:is(body.sigaa-ux-discente-active, body.sigaa-ux-active:has(#menu-dropdown.sigaa-ux-academic-nav)) table[class*="SubMenu"] td > .sigaa-ux-menu-control,
+:is(body.sigaa-ux-discente-active, body.sigaa-ux-active:has(#menu-dropdown.sigaa-ux-academic-nav)) #menu-dropdown td[class*="ThemeOfficeMenuItemText"] > .sigaa-ux-menu-control,
+:is(body.sigaa-ux-discente-active, body.sigaa-ux-active:has(#menu-dropdown.sigaa-ux-academic-nav)) #menu-dropdown td[class*="ThemeOfficeMenuFolderText"] > .sigaa-ux-menu-control {
   display: flex !important;
   align-items: center !important;
   width: 100% !important;
@@ -179,20 +179,20 @@ body.sigaa-ux-discente-active #menu-dropdown td[class*="ThemeOfficeMenuFolderTex
   transition: background-color var(--sigaa-ux-transition), border-color var(--sigaa-ux-transition), color var(--sigaa-ux-transition) !important;
 }
 
-body.sigaa-ux-discente-active td[class*="ThemeOfficeMenuItemText"] > .sigaa-ux-menu-control:hover,
-body.sigaa-ux-discente-active td[class*="ThemeOfficeMenuFolderText"] > .sigaa-ux-menu-control:hover,
-body.sigaa-ux-discente-active div[id^="cmSubMenu"] td > .sigaa-ux-menu-control:hover,
-body.sigaa-ux-discente-active table[class*="SubMenu"] td > .sigaa-ux-menu-control:hover,
-body.sigaa-ux-discente-active #menu-dropdown td[class*="ThemeOfficeMenuItemText"] > .sigaa-ux-menu-control:hover,
-body.sigaa-ux-discente-active #menu-dropdown td[class*="ThemeOfficeMenuFolderText"] > .sigaa-ux-menu-control:hover {
+:is(body.sigaa-ux-discente-active, body.sigaa-ux-active:has(#menu-dropdown.sigaa-ux-academic-nav)) td[class*="ThemeOfficeMenuItemText"] > .sigaa-ux-menu-control:hover,
+:is(body.sigaa-ux-discente-active, body.sigaa-ux-active:has(#menu-dropdown.sigaa-ux-academic-nav)) td[class*="ThemeOfficeMenuFolderText"] > .sigaa-ux-menu-control:hover,
+:is(body.sigaa-ux-discente-active, body.sigaa-ux-active:has(#menu-dropdown.sigaa-ux-academic-nav)) div[id^="cmSubMenu"] td > .sigaa-ux-menu-control:hover,
+:is(body.sigaa-ux-discente-active, body.sigaa-ux-active:has(#menu-dropdown.sigaa-ux-academic-nav)) table[class*="SubMenu"] td > .sigaa-ux-menu-control:hover,
+:is(body.sigaa-ux-discente-active, body.sigaa-ux-active:has(#menu-dropdown.sigaa-ux-academic-nav)) #menu-dropdown td[class*="ThemeOfficeMenuItemText"] > .sigaa-ux-menu-control:hover,
+:is(body.sigaa-ux-discente-active, body.sigaa-ux-active:has(#menu-dropdown.sigaa-ux-academic-nav)) #menu-dropdown td[class*="ThemeOfficeMenuFolderText"] > .sigaa-ux-menu-control:hover {
   border-color: var(--sigaa-ux-line) !important;
   background: var(--sigaa-ux-brand-50) !important;
   color: var(--sigaa-ux-brand-900) !important;
 }
 
 /* Aparência base de todos os controles de menu */
-body.sigaa-ux-discente-active .sigaa-ux-menu-control,
-body.sigaa-ux-discente-active #menu-dropdown .sigaa-ux-menu-control {
+:is(body.sigaa-ux-discente-active, body.sigaa-ux-active:has(#menu-dropdown.sigaa-ux-academic-nav)) .sigaa-ux-menu-control,
+:is(body.sigaa-ux-discente-active, body.sigaa-ux-active:has(#menu-dropdown.sigaa-ux-academic-nav)) #menu-dropdown .sigaa-ux-menu-control {
   appearance: none !important;
   -webkit-appearance: none !important;
   display: inline-flex !important;
@@ -206,8 +206,8 @@ body.sigaa-ux-discente-active #menu-dropdown .sigaa-ux-menu-control {
 }
 
 /* Contêiner do ícone — submenu */
-body.sigaa-ux-discente-active .sigaa-ux-menu-icon-wrap,
-body.sigaa-ux-discente-active #menu-dropdown .sigaa-ux-menu-icon-wrap {
+:is(body.sigaa-ux-discente-active, body.sigaa-ux-active:has(#menu-dropdown.sigaa-ux-academic-nav)) .sigaa-ux-menu-icon-wrap,
+:is(body.sigaa-ux-discente-active, body.sigaa-ux-active:has(#menu-dropdown.sigaa-ux-academic-nav)) #menu-dropdown .sigaa-ux-menu-icon-wrap {
   display: grid !important;
   place-items: center !important;
   flex: 0 0 22px !important;
@@ -219,11 +219,11 @@ body.sigaa-ux-discente-active #menu-dropdown .sigaa-ux-menu-icon-wrap {
 }
 
 /* Contêiner do ícone — barra principal (ligeiramente menor) */
-body.sigaa-ux-discente-active #menu_form_menu_discente_discente_menu .sigaa-ux-menu-icon-wrap,
-body.sigaa-ux-discente-active td[class*="ThemeOfficeMainItem"] .sigaa-ux-menu-icon-wrap,
-body.sigaa-ux-discente-active td[class*="ThemeOfficeMainFolder"] .sigaa-ux-menu-icon-wrap,
-body.sigaa-ux-discente-active #menu-dropdown td[class*="ThemeOfficeMainItem"] .sigaa-ux-menu-icon-wrap,
-body.sigaa-ux-discente-active #menu-dropdown td[class*="ThemeOfficeMainFolder"] .sigaa-ux-menu-icon-wrap {
+:is(body.sigaa-ux-discente-active, body.sigaa-ux-active:has(#menu-dropdown.sigaa-ux-academic-nav)) #menu_form_menu_discente_discente_menu .sigaa-ux-menu-icon-wrap,
+:is(body.sigaa-ux-discente-active, body.sigaa-ux-active:has(#menu-dropdown.sigaa-ux-academic-nav)) td[class*="ThemeOfficeMainItem"] .sigaa-ux-menu-icon-wrap,
+:is(body.sigaa-ux-discente-active, body.sigaa-ux-active:has(#menu-dropdown.sigaa-ux-academic-nav)) td[class*="ThemeOfficeMainFolder"] .sigaa-ux-menu-icon-wrap,
+:is(body.sigaa-ux-discente-active, body.sigaa-ux-active:has(#menu-dropdown.sigaa-ux-academic-nav)) #menu-dropdown td[class*="ThemeOfficeMainItem"] .sigaa-ux-menu-icon-wrap,
+:is(body.sigaa-ux-discente-active, body.sigaa-ux-active:has(#menu-dropdown.sigaa-ux-academic-nav)) #menu-dropdown td[class*="ThemeOfficeMainFolder"] .sigaa-ux-menu-icon-wrap {
   flex: 0 0 20px !important;
   width: 20px !important;
   height: 20px !important;
@@ -233,8 +233,8 @@ body.sigaa-ux-discente-active #menu-dropdown td[class*="ThemeOfficeMainFolder"] 
 }
 
 /* SVG do ícone */
-body.sigaa-ux-discente-active .sigaa-ux-menu-svg-icon,
-body.sigaa-ux-discente-active #menu-dropdown .sigaa-ux-menu-svg-icon {
+:is(body.sigaa-ux-discente-active, body.sigaa-ux-active:has(#menu-dropdown.sigaa-ux-academic-nav)) .sigaa-ux-menu-svg-icon,
+:is(body.sigaa-ux-discente-active, body.sigaa-ux-active:has(#menu-dropdown.sigaa-ux-academic-nav)) #menu-dropdown .sigaa-ux-menu-svg-icon {
   display: block !important;
   width: 18px !important;
   height: 18px !important;
@@ -244,18 +244,18 @@ body.sigaa-ux-discente-active #menu-dropdown .sigaa-ux-menu-svg-icon {
 }
 
 /* SVG nos botões da barra principal — ligeiramente menor */
-body.sigaa-ux-discente-active #menu_form_menu_discente_discente_menu .sigaa-ux-menu-svg-icon,
-body.sigaa-ux-discente-active td[class*="ThemeOfficeMainItem"] .sigaa-ux-menu-svg-icon,
-body.sigaa-ux-discente-active td[class*="ThemeOfficeMainFolder"] .sigaa-ux-menu-svg-icon,
-body.sigaa-ux-discente-active #menu-dropdown td[class*="ThemeOfficeMainItem"] .sigaa-ux-menu-svg-icon,
-body.sigaa-ux-discente-active #menu-dropdown td[class*="ThemeOfficeMainFolder"] .sigaa-ux-menu-svg-icon {
+:is(body.sigaa-ux-discente-active, body.sigaa-ux-active:has(#menu-dropdown.sigaa-ux-academic-nav)) #menu_form_menu_discente_discente_menu .sigaa-ux-menu-svg-icon,
+:is(body.sigaa-ux-discente-active, body.sigaa-ux-active:has(#menu-dropdown.sigaa-ux-academic-nav)) td[class*="ThemeOfficeMainItem"] .sigaa-ux-menu-svg-icon,
+:is(body.sigaa-ux-discente-active, body.sigaa-ux-active:has(#menu-dropdown.sigaa-ux-academic-nav)) td[class*="ThemeOfficeMainFolder"] .sigaa-ux-menu-svg-icon,
+:is(body.sigaa-ux-discente-active, body.sigaa-ux-active:has(#menu-dropdown.sigaa-ux-academic-nav)) #menu-dropdown td[class*="ThemeOfficeMainItem"] .sigaa-ux-menu-svg-icon,
+:is(body.sigaa-ux-discente-active, body.sigaa-ux-active:has(#menu-dropdown.sigaa-ux-academic-nav)) #menu-dropdown td[class*="ThemeOfficeMainFolder"] .sigaa-ux-menu-svg-icon {
   width: 16px !important;
   height: 16px !important;
 }
 
 /* Rótulo de texto */
-body.sigaa-ux-discente-active .sigaa-ux-menu-label,
-body.sigaa-ux-discente-active #menu-dropdown .sigaa-ux-menu-label {
+:is(body.sigaa-ux-discente-active, body.sigaa-ux-active:has(#menu-dropdown.sigaa-ux-academic-nav)) .sigaa-ux-menu-label,
+:is(body.sigaa-ux-discente-active, body.sigaa-ux-active:has(#menu-dropdown.sigaa-ux-academic-nav)) #menu-dropdown .sigaa-ux-menu-label {
   display: block !important;
   flex: 1 1 auto !important;
   min-width: 0 !important;
@@ -266,8 +266,8 @@ body.sigaa-ux-discente-active #menu-dropdown .sigaa-ux-menu-label {
 }
 
 /* Seta de expansão (caret) */
-body.sigaa-ux-discente-active .sigaa-ux-menu-caret,
-body.sigaa-ux-discente-active #menu-dropdown .sigaa-ux-menu-caret {
+:is(body.sigaa-ux-discente-active, body.sigaa-ux-active:has(#menu-dropdown.sigaa-ux-academic-nav)) .sigaa-ux-menu-caret,
+:is(body.sigaa-ux-discente-active, body.sigaa-ux-active:has(#menu-dropdown.sigaa-ux-academic-nav)) #menu-dropdown .sigaa-ux-menu-caret {
   display: block !important;
   flex: 0 0 16px !important;
   width: 16px !important;
@@ -277,25 +277,25 @@ body.sigaa-ux-discente-active #menu-dropdown .sigaa-ux-menu-caret {
   transition: transform var(--sigaa-ux-transition) !important;
 }
 
-body.sigaa-ux-discente-active .sigaa-ux-menu-control[aria-expanded="true"] .sigaa-ux-menu-caret,
-body.sigaa-ux-discente-active #menu-dropdown .sigaa-ux-menu-control[aria-expanded="true"] .sigaa-ux-menu-caret {
+:is(body.sigaa-ux-discente-active, body.sigaa-ux-active:has(#menu-dropdown.sigaa-ux-academic-nav)) .sigaa-ux-menu-control[aria-expanded="true"] .sigaa-ux-menu-caret,
+:is(body.sigaa-ux-discente-active, body.sigaa-ux-active:has(#menu-dropdown.sigaa-ux-academic-nav)) #menu-dropdown .sigaa-ux-menu-control[aria-expanded="true"] .sigaa-ux-menu-caret {
   transform: rotate(90deg) !important;
 }
 
 /* Opções folha (sem submenu) nunca exibem o chevron */
-body.sigaa-ux-discente-active td[class*="MenuItem"] .sigaa-ux-menu-caret,
-body.sigaa-ux-discente-active td.sigaa-ux-menu-cell-item .sigaa-ux-menu-caret,
-body.sigaa-ux-discente-active .sigaa-ux-menu-cell-item .sigaa-ux-menu-caret,
-body.sigaa-ux-discente-active .sigaa-ux-menu-control:not([aria-haspopup="true"]) .sigaa-ux-menu-caret,
-body.sigaa-ux-discente-active td:not(.sigaa-ux-menu-cell-folder) .sigaa-ux-menu-caret {
+:is(body.sigaa-ux-discente-active, body.sigaa-ux-active:has(#menu-dropdown.sigaa-ux-academic-nav)) td[class*="MenuItem"] .sigaa-ux-menu-caret,
+:is(body.sigaa-ux-discente-active, body.sigaa-ux-active:has(#menu-dropdown.sigaa-ux-academic-nav)) td.sigaa-ux-menu-cell-item .sigaa-ux-menu-caret,
+:is(body.sigaa-ux-discente-active, body.sigaa-ux-active:has(#menu-dropdown.sigaa-ux-academic-nav)) .sigaa-ux-menu-cell-item .sigaa-ux-menu-caret,
+:is(body.sigaa-ux-discente-active, body.sigaa-ux-active:has(#menu-dropdown.sigaa-ux-academic-nav)) .sigaa-ux-menu-control:not([aria-haspopup="true"]) .sigaa-ux-menu-caret,
+:is(body.sigaa-ux-discente-active, body.sigaa-ux-active:has(#menu-dropdown.sigaa-ux-academic-nav)) td:not(.sigaa-ux-menu-cell-folder) .sigaa-ux-menu-caret {
   display: none !important;
 }
 
 /* Invólucro externo do submenu (JSCookMenu) — remove borda/fundo legados */
-body.sigaa-ux-discente-active div[id*="SubMenu"],
-body.sigaa-ux-discente-active div[class*="ThemeOfficeSubMenu"],
-body.sigaa-ux-discente-active #menu-dropdown div[id*="SubMenu"],
-body.sigaa-ux-discente-active #menu-dropdown div[class*="ThemeOfficeSubMenu"] {
+:is(body.sigaa-ux-discente-active, body.sigaa-ux-active:has(#menu-dropdown.sigaa-ux-academic-nav)) div[id*="SubMenu"],
+:is(body.sigaa-ux-discente-active, body.sigaa-ux-active:has(#menu-dropdown.sigaa-ux-academic-nav)) div[class*="ThemeOfficeSubMenu"],
+:is(body.sigaa-ux-discente-active, body.sigaa-ux-active:has(#menu-dropdown.sigaa-ux-academic-nav)) #menu-dropdown div[id*="SubMenu"],
+:is(body.sigaa-ux-discente-active, body.sigaa-ux-active:has(#menu-dropdown.sigaa-ux-academic-nav)) #menu-dropdown div[class*="ThemeOfficeSubMenu"] {
   border: 0 !important;
   padding: 0 !important;
   background: transparent !important;
@@ -305,10 +305,10 @@ body.sigaa-ux-discente-active #menu-dropdown div[class*="ThemeOfficeSubMenu"] {
 }
 
 /* Painel de submenu */
-body.sigaa-ux-discente-active table[class*="ThemeOfficeSubMenu"],
-body.sigaa-ux-discente-active div[id*="SubMenu"] table,
-body.sigaa-ux-discente-active #menu-dropdown table[class~="ThemeOfficeSubMenu"],
-body.sigaa-ux-discente-active #menu-dropdown table[class~="ThemeOfficeMenu"]:not(#menu_form_menu_discente_discente_menu > table) {
+:is(body.sigaa-ux-discente-active, body.sigaa-ux-active:has(#menu-dropdown.sigaa-ux-academic-nav)) table[class*="ThemeOfficeSubMenu"],
+:is(body.sigaa-ux-discente-active, body.sigaa-ux-active:has(#menu-dropdown.sigaa-ux-academic-nav)) div[id*="SubMenu"] table,
+:is(body.sigaa-ux-discente-active, body.sigaa-ux-active:has(#menu-dropdown.sigaa-ux-academic-nav)) #menu-dropdown table[class~="ThemeOfficeSubMenu"],
+:is(body.sigaa-ux-discente-active, body.sigaa-ux-active:has(#menu-dropdown.sigaa-ux-academic-nav)) #menu-dropdown table[class~="ThemeOfficeMenu"]:not(#menu_form_menu_discente_discente_menu > table) {
   border: 1px solid var(--sigaa-ux-line) !important;
   border-collapse: separate !important;
   border-spacing: 0 !important;
@@ -324,8 +324,8 @@ body.sigaa-ux-discente-active #menu-dropdown table[class~="ThemeOfficeMenu"]:not
 }
 
 /* Separador entre grupos de itens */
-body.sigaa-ux-discente-active td[class*="ThemeOfficeMenuSplit"],
-body.sigaa-ux-discente-active #menu-dropdown td[class*="ThemeOfficeMenuSplit"] {
+:is(body.sigaa-ux-discente-active, body.sigaa-ux-active:has(#menu-dropdown.sigaa-ux-academic-nav)) td[class*="ThemeOfficeMenuSplit"],
+:is(body.sigaa-ux-discente-active, body.sigaa-ux-active:has(#menu-dropdown.sigaa-ux-academic-nav)) #menu-dropdown td[class*="ThemeOfficeMenuSplit"] {
   height: 8px !important;
   padding: 0 !important;
   border: 0 !important;
@@ -337,8 +337,8 @@ body.sigaa-ux-discente-active #menu-dropdown td[class*="ThemeOfficeMenuSplit"] {
    7. Foco — controle de menu (anel específico com z-index relativo ao menu)
    ══════════════════════════════════════════════════════════════════════════ */
 
-body.sigaa-ux-discente-active .sigaa-ux-menu-control:focus-visible,
-body.sigaa-ux-discente-active #menu-dropdown .sigaa-ux-menu-control:focus-visible {
+:is(body.sigaa-ux-discente-active, body.sigaa-ux-active:has(#menu-dropdown.sigaa-ux-academic-nav)) .sigaa-ux-menu-control:focus-visible,
+:is(body.sigaa-ux-discente-active, body.sigaa-ux-active:has(#menu-dropdown.sigaa-ux-academic-nav)) #menu-dropdown .sigaa-ux-menu-control:focus-visible {
   position: relative !important;
   z-index: 3 !important;
   outline: 3px solid var(--sigaa-ux-focus-color) !important;
@@ -347,8 +347,8 @@ body.sigaa-ux-discente-active #menu-dropdown .sigaa-ux-menu-control:focus-visibl
   box-shadow: var(--sigaa-ux-focus-ring) !important;
 }
 
-body.sigaa-ux-discente-active .sigaa-ux-menu-control:active,
-body.sigaa-ux-discente-active #menu-dropdown .sigaa-ux-menu-control:active {
+:is(body.sigaa-ux-discente-active, body.sigaa-ux-active:has(#menu-dropdown.sigaa-ux-academic-nav)) .sigaa-ux-menu-control:active,
+:is(body.sigaa-ux-discente-active, body.sigaa-ux-active:has(#menu-dropdown.sigaa-ux-academic-nav)) #menu-dropdown .sigaa-ux-menu-control:active {
   transform: translateY(0) !important;
 }
 
@@ -357,11 +357,11 @@ body.sigaa-ux-discente-active #menu-dropdown .sigaa-ux-menu-control:active {
    ══════════════════════════════════════════════════════════════════════════ */
 
 @media (max-width: 1100px) {
-  body.sigaa-ux-discente-active #menu-dropdown #menu_form_menu_discente_discente_menu > table {
+  :is(body.sigaa-ux-discente-active, body.sigaa-ux-active:has(#menu-dropdown.sigaa-ux-academic-nav)) #menu-dropdown #menu_form_menu_discente_discente_menu > table {
     border-spacing: 4px 0 !important;
   }
-  body.sigaa-ux-discente-active #menu-dropdown td[class*="ThemeOfficeMainItem"] > .sigaa-ux-menu-control,
-  body.sigaa-ux-discente-active #menu-dropdown td[class*="ThemeOfficeMainFolder"] > .sigaa-ux-menu-control {
+  :is(body.sigaa-ux-discente-active, body.sigaa-ux-active:has(#menu-dropdown.sigaa-ux-academic-nav)) #menu-dropdown td[class*="ThemeOfficeMainItem"] > .sigaa-ux-menu-control,
+  :is(body.sigaa-ux-discente-active, body.sigaa-ux-active:has(#menu-dropdown.sigaa-ux-academic-nav)) #menu-dropdown td[class*="ThemeOfficeMainFolder"] > .sigaa-ux-menu-control {
     min-width: 0 !important;
     padding: 4px 8px 4px 6px !important;
     font-size: 11.5px !important;
@@ -369,47 +369,47 @@ body.sigaa-ux-discente-active #menu-dropdown .sigaa-ux-menu-control:active {
 }
 
 @media (max-width: 700px) {
-  body.sigaa-ux-discente-active #menu-dropdown.sigaa-ux-academic-nav {
+  :is(body.sigaa-ux-discente-active, body.sigaa-ux-active:has(#menu-dropdown.sigaa-ux-academic-nav)) #menu-dropdown.sigaa-ux-academic-nav {
     padding: 10px 12px 12px !important;
     overflow-x: auto !important;
   }
-  body.sigaa-ux-discente-active #menu_form_menu_discente_discente_menu > table[class~="ThemeOfficeMenu"] {
+  :is(body.sigaa-ux-discente-active, body.sigaa-ux-active:has(#menu-dropdown.sigaa-ux-academic-nav)) #menu_form_menu_discente_discente_menu > table[class~="ThemeOfficeMenu"] {
     border-spacing: 4px 0 !important;
     width: max-content !important;
   }
-  body.sigaa-ux-discente-active #menu-dropdown td[class*="ThemeOfficeMainItem"] > .sigaa-ux-menu-control,
-  body.sigaa-ux-discente-active #menu-dropdown td[class*="ThemeOfficeMainFolder"] > .sigaa-ux-menu-control {
+  :is(body.sigaa-ux-discente-active, body.sigaa-ux-active:has(#menu-dropdown.sigaa-ux-academic-nav)) #menu-dropdown td[class*="ThemeOfficeMainItem"] > .sigaa-ux-menu-control,
+  :is(body.sigaa-ux-discente-active, body.sigaa-ux-active:has(#menu-dropdown.sigaa-ux-academic-nav)) #menu-dropdown td[class*="ThemeOfficeMainFolder"] > .sigaa-ux-menu-control {
     min-height: 36px !important;
     padding: 4px 8px 4px 6px !important;
   }
-  body.sigaa-ux-discente-active #menu-dropdown td[class*="ThemeOfficeMenuItemText"] > .sigaa-ux-menu-control,
-  body.sigaa-ux-discente-active #menu-dropdown td[class*="ThemeOfficeMenuFolderText"] > .sigaa-ux-menu-control {
+  :is(body.sigaa-ux-discente-active, body.sigaa-ux-active:has(#menu-dropdown.sigaa-ux-academic-nav)) #menu-dropdown td[class*="ThemeOfficeMenuItemText"] > .sigaa-ux-menu-control,
+  :is(body.sigaa-ux-discente-active, body.sigaa-ux-active:has(#menu-dropdown.sigaa-ux-academic-nav)) #menu-dropdown td[class*="ThemeOfficeMenuFolderText"] > .sigaa-ux-menu-control {
     min-width: 230px !important;
   }
 }
 
 /* Redução de movimento específica ao menu (complementa a regra global em base.css) */
 @media (prefers-reduced-motion: reduce) {
-  body.sigaa-ux-discente-active #menu-dropdown .sigaa-ux-menu-control,
-  body.sigaa-ux-discente-active #menu-dropdown .sigaa-ux-menu-caret {
+  :is(body.sigaa-ux-discente-active, body.sigaa-ux-active:has(#menu-dropdown.sigaa-ux-academic-nav)) #menu-dropdown .sigaa-ux-menu-control,
+  :is(body.sigaa-ux-discente-active, body.sigaa-ux-active:has(#menu-dropdown.sigaa-ux-academic-nav)) #menu-dropdown .sigaa-ux-menu-caret {
     transition: none !important;
   }
 }
 
 /* ── Busca no menu acadêmico (Desktop - Cabeçalho #info-sistema) ───────────── */
-body.sigaa-ux-discente-active #info-sistema.sigaa-ux-system-header:has(.sigaa-ux-desktop-menu-search) {
+:is(body.sigaa-ux-discente-active, body.sigaa-ux-active:has(#menu-dropdown.sigaa-ux-academic-nav)) #info-sistema.sigaa-ux-system-header:has(.sigaa-ux-desktop-menu-search) {
   z-index: 90 !important;
 }
 
-body.sigaa-ux-discente-active #info-sistema.sigaa-ux-system-header:has(.sigaa-ux-desktop-menu-search) .sigaa-ux-brand-copy {
+:is(body.sigaa-ux-discente-active, body.sigaa-ux-active:has(#menu-dropdown.sigaa-ux-academic-nav)) #info-sistema.sigaa-ux-system-header:has(.sigaa-ux-desktop-menu-search) .sigaa-ux-brand-copy {
   flex: 0 1 auto !important;
 }
 
-body.sigaa-ux-discente-active #info-sistema.sigaa-ux-system-header:has(.sigaa-ux-desktop-menu-search) .sigaa-ux-header-tools {
+:is(body.sigaa-ux-discente-active, body.sigaa-ux-active:has(#menu-dropdown.sigaa-ux-academic-nav)) #info-sistema.sigaa-ux-system-header:has(.sigaa-ux-desktop-menu-search) .sigaa-ux-header-tools {
   margin-left: 0 !important;
 }
 
-body.sigaa-ux-discente-active .sigaa-ux-desktop-menu-search {
+:is(body.sigaa-ux-discente-active, body.sigaa-ux-active:has(#menu-dropdown.sigaa-ux-academic-nav)) .sigaa-ux-desktop-menu-search {
   position: relative !important;
   flex: 1 1 280px !important;
   width: 100% !important;
@@ -419,7 +419,7 @@ body.sigaa-ux-discente-active .sigaa-ux-desktop-menu-search {
   z-index: 95 !important;
 }
 
-body.sigaa-ux-discente-active .sigaa-ux-desktop-search-field {
+:is(body.sigaa-ux-discente-active, body.sigaa-ux-active:has(#menu-dropdown.sigaa-ux-academic-nav)) .sigaa-ux-desktop-search-field {
   display: flex !important;
   align-items: center !important;
   gap: 8px !important;
@@ -432,19 +432,19 @@ body.sigaa-ux-discente-active .sigaa-ux-desktop-search-field {
   transition: border-color var(--sigaa-ux-transition), background-color var(--sigaa-ux-transition), box-shadow var(--sigaa-ux-transition) !important;
 }
 
-body.sigaa-ux-discente-active .sigaa-ux-desktop-search-field:hover {
+:is(body.sigaa-ux-discente-active, body.sigaa-ux-active:has(#menu-dropdown.sigaa-ux-academic-nav)) .sigaa-ux-desktop-search-field:hover {
   background: rgba(255, 255, 255, 0.17) !important;
   border-color: rgba(255, 255, 255, 0.36) !important;
 }
 
-body.sigaa-ux-discente-active .sigaa-ux-desktop-search-field:focus-within {
+:is(body.sigaa-ux-discente-active, body.sigaa-ux-active:has(#menu-dropdown.sigaa-ux-academic-nav)) .sigaa-ux-desktop-search-field:focus-within {
   border-color: rgba(255, 255, 255, 0.65) !important;
   background: rgba(255, 255, 255, 0.2) !important;
   box-shadow: 0 0 0 3px rgba(255, 255, 255, 0.18) !important;
 }
 
-body.sigaa-ux-discente-active .sigaa-ux-desktop-search-icon,
-body.sigaa-ux-discente-active .sigaa-ux-desktop-search-clear-svg {
+:is(body.sigaa-ux-discente-active, body.sigaa-ux-active:has(#menu-dropdown.sigaa-ux-academic-nav)) .sigaa-ux-desktop-search-icon,
+:is(body.sigaa-ux-discente-active, body.sigaa-ux-active:has(#menu-dropdown.sigaa-ux-academic-nav)) .sigaa-ux-desktop-search-clear-svg {
   display: inline-flex !important;
   align-items: center !important;
   justify-content: center !important;
@@ -452,13 +452,13 @@ body.sigaa-ux-discente-active .sigaa-ux-desktop-search-clear-svg {
   flex: 0 0 auto !important;
 }
 
-body.sigaa-ux-discente-active .sigaa-ux-desktop-search-svg,
-body.sigaa-ux-discente-active .sigaa-ux-desktop-search-clear-svg {
+:is(body.sigaa-ux-discente-active, body.sigaa-ux-active:has(#menu-dropdown.sigaa-ux-academic-nav)) .sigaa-ux-desktop-search-svg,
+:is(body.sigaa-ux-discente-active, body.sigaa-ux-active:has(#menu-dropdown.sigaa-ux-academic-nav)) .sigaa-ux-desktop-search-clear-svg {
   width: 16px !important;
   height: 16px !important;
 }
 
-body.sigaa-ux-discente-active .sigaa-ux-desktop-search-input {
+:is(body.sigaa-ux-discente-active, body.sigaa-ux-active:has(#menu-dropdown.sigaa-ux-academic-nav)) .sigaa-ux-desktop-search-input {
   flex: 1 1 auto !important;
   min-width: 0 !important;
   border: 0 !important;
@@ -470,11 +470,11 @@ body.sigaa-ux-discente-active .sigaa-ux-desktop-search-input {
   outline: none !important;
 }
 
-body.sigaa-ux-discente-active .sigaa-ux-desktop-search-input::placeholder {
+:is(body.sigaa-ux-discente-active, body.sigaa-ux-active:has(#menu-dropdown.sigaa-ux-academic-nav)) .sigaa-ux-desktop-search-input::placeholder {
   color: rgba(248, 251, 249, 0.76) !important;
 }
 
-body.sigaa-ux-discente-active .sigaa-ux-desktop-search-clear {
+:is(body.sigaa-ux-discente-active, body.sigaa-ux-active:has(#menu-dropdown.sigaa-ux-academic-nav)) .sigaa-ux-desktop-search-clear {
   display: inline-flex !important;
   align-items: center !important;
   justify-content: center !important;
@@ -487,15 +487,15 @@ body.sigaa-ux-discente-active .sigaa-ux-desktop-search-clear {
   cursor: pointer !important;
 }
 
-body.sigaa-ux-discente-active .sigaa-ux-desktop-search-clear[hidden] {
+:is(body.sigaa-ux-discente-active, body.sigaa-ux-active:has(#menu-dropdown.sigaa-ux-academic-nav)) .sigaa-ux-desktop-search-clear[hidden] {
   display: none !important;
 }
 
-body.sigaa-ux-discente-active .sigaa-ux-desktop-search-clear:hover {
+:is(body.sigaa-ux-discente-active, body.sigaa-ux-active:has(#menu-dropdown.sigaa-ux-academic-nav)) .sigaa-ux-desktop-search-clear:hover {
   background: rgba(255, 255, 255, 0.16) !important;
 }
 
-body.sigaa-ux-discente-active .sigaa-ux-desktop-search-results {
+:is(body.sigaa-ux-discente-active, body.sigaa-ux-active:has(#menu-dropdown.sigaa-ux-academic-nav)) .sigaa-ux-desktop-search-results {
   position: absolute !important;
   top: calc(100% + 8px) !important;
   left: 0 !important;
@@ -511,11 +511,11 @@ body.sigaa-ux-discente-active .sigaa-ux-desktop-search-results {
   z-index: 200 !important;
 }
 
-body.sigaa-ux-discente-active .sigaa-ux-desktop-search-results[hidden] {
+:is(body.sigaa-ux-discente-active, body.sigaa-ux-active:has(#menu-dropdown.sigaa-ux-academic-nav)) .sigaa-ux-desktop-search-results[hidden] {
   display: none !important;
 }
 
-body.sigaa-ux-discente-active .sigaa-ux-desktop-search-count {
+:is(body.sigaa-ux-discente-active, body.sigaa-ux-active:has(#menu-dropdown.sigaa-ux-academic-nav)) .sigaa-ux-desktop-search-count {
   padding: 6px 10px !important;
   font-size: 11px !important;
   font-weight: 700 !important;
@@ -526,7 +526,7 @@ body.sigaa-ux-discente-active .sigaa-ux-desktop-search-count {
   margin-bottom: 4px !important;
 }
 
-body.sigaa-ux-discente-active .sigaa-ux-desktop-search-item {
+:is(body.sigaa-ux-discente-active, body.sigaa-ux-active:has(#menu-dropdown.sigaa-ux-academic-nav)) .sigaa-ux-desktop-search-item {
   display: flex !important;
   align-items: flex-start !important;
   gap: 10px !important;
@@ -540,12 +540,12 @@ body.sigaa-ux-discente-active .sigaa-ux-desktop-search-item {
   cursor: pointer !important;
 }
 
-body.sigaa-ux-discente-active .sigaa-ux-desktop-search-item:hover,
-body.sigaa-ux-discente-active .sigaa-ux-desktop-search-item.is-active {
+:is(body.sigaa-ux-discente-active, body.sigaa-ux-active:has(#menu-dropdown.sigaa-ux-academic-nav)) .sigaa-ux-desktop-search-item:hover,
+:is(body.sigaa-ux-discente-active, body.sigaa-ux-active:has(#menu-dropdown.sigaa-ux-academic-nav)) .sigaa-ux-desktop-search-item.is-active {
   background: var(--sigaa-ux-brand-50) !important;
 }
 
-body.sigaa-ux-discente-active .sigaa-ux-desktop-search-item-icon {
+:is(body.sigaa-ux-discente-active, body.sigaa-ux-active:has(#menu-dropdown.sigaa-ux-academic-nav)) .sigaa-ux-desktop-search-item-icon {
   display: inline-flex !important;
   align-items: center !important;
   justify-content: center !important;
@@ -556,7 +556,7 @@ body.sigaa-ux-discente-active .sigaa-ux-desktop-search-item-icon {
   color: var(--sigaa-ux-brand-700) !important;
 }
 
-body.sigaa-ux-discente-active .sigaa-ux-desktop-search-item-icon svg {
+:is(body.sigaa-ux-discente-active, body.sigaa-ux-active:has(#menu-dropdown.sigaa-ux-academic-nav)) .sigaa-ux-desktop-search-item-icon svg {
   width: 16px !important;
   height: 16px !important;
   fill: none !important;
@@ -564,25 +564,25 @@ body.sigaa-ux-discente-active .sigaa-ux-desktop-search-item-icon svg {
   stroke-width: 1.8 !important;
 }
 
-body.sigaa-ux-discente-active .sigaa-ux-desktop-search-item-text {
+:is(body.sigaa-ux-discente-active, body.sigaa-ux-active:has(#menu-dropdown.sigaa-ux-academic-nav)) .sigaa-ux-desktop-search-item-text {
   display: flex !important;
   flex-direction: column !important;
   gap: 2px !important;
   min-width: 0 !important;
 }
 
-body.sigaa-ux-discente-active .sigaa-ux-desktop-search-item-title {
+:is(body.sigaa-ux-discente-active, body.sigaa-ux-active:has(#menu-dropdown.sigaa-ux-academic-nav)) .sigaa-ux-desktop-search-item-title {
   font-size: 13px !important;
   font-weight: 700 !important;
   color: var(--sigaa-ux-ink) !important;
 }
 
-body.sigaa-ux-discente-active .sigaa-ux-desktop-search-item-path {
+:is(body.sigaa-ux-discente-active, body.sigaa-ux-active:has(#menu-dropdown.sigaa-ux-academic-nav)) .sigaa-ux-desktop-search-item-path {
   font-size: 11.5px !important;
   color: var(--sigaa-ux-muted) !important;
 }
 
-body.sigaa-ux-discente-active .sigaa-ux-search-mark {
+:is(body.sigaa-ux-discente-active, body.sigaa-ux-active:has(#menu-dropdown.sigaa-ux-academic-nav)) .sigaa-ux-search-mark {
   background: var(--sigaa-ux-brand-100) !important;
   color: var(--sigaa-ux-brand-950) !important;
   border-radius: 2px !important;
@@ -590,11 +590,11 @@ body.sigaa-ux-discente-active .sigaa-ux-search-mark {
 }
 
 @media (max-width: 1024px) {
-  body.sigaa-ux-discente-active #info-sistema.sigaa-ux-system-header:has(.sigaa-ux-desktop-menu-search) .sigaa-ux-header-tools {
+  :is(body.sigaa-ux-discente-active, body.sigaa-ux-active:has(#menu-dropdown.sigaa-ux-academic-nav)) #info-sistema.sigaa-ux-system-header:has(.sigaa-ux-desktop-menu-search) .sigaa-ux-header-tools {
     margin-left: auto !important;
   }
 
-  body.sigaa-ux-discente-active .sigaa-ux-desktop-menu-search {
+  :is(body.sigaa-ux-discente-active, body.sigaa-ux-active:has(#menu-dropdown.sigaa-ux-academic-nav)) .sigaa-ux-desktop-menu-search {
     order: 3 !important;
     flex: 1 1 100% !important;
     max-width: 100% !important;
@@ -603,7 +603,7 @@ body.sigaa-ux-discente-active .sigaa-ux-search-mark {
 }
 
 @media (max-width: 768px) {
-  body.sigaa-ux-discente-active .sigaa-ux-desktop-menu-search {
+  :is(body.sigaa-ux-discente-active, body.sigaa-ux-active:has(#menu-dropdown.sigaa-ux-academic-nav)) .sigaa-ux-desktop-menu-search {
     display: none !important;
   }
 }

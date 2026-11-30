@@ -40,6 +40,8 @@
       Boolean(document.querySelector('form[action*="/projetos/ProjetoBase/tipos_projeto/view_acoes_associadas.jsf"]')) ||
       Boolean(document.querySelector('form[action*="/projetos/PlanoTrabalho/planos_discente.jsf"]')) ||
       window.location.pathname.includes("/projetos/PlanoTrabalho/planos_discente.jsf") ||
+      Boolean(document.querySelector('#conteudo form[action*="/projetos/MembroProjeto/projetos_que_participo.jsf"]')) ||
+      window.location.pathname.includes("/projetos/MembroProjeto/projetos_que_participo.jsf") ||
       Boolean(document.querySelector('form[action*="/projetos/DeclaracaoCertificado/certificados_declaracoes_discente.jsf"]')) ||
       window.location.pathname.includes("/projetos/DeclaracaoCertificado/certificados_declaracoes_discente.jsf") ||
       Boolean(document.querySelector('form[action*="/biblioteca/circulacao/criarSenhaUsuarioBiblioteca.jsf"]')) ||
@@ -110,6 +112,8 @@
       window.location.pathname.includes("/cv/visualizar_comunidades.jsf") ||
       Boolean(document.querySelector('form#formDenuncia, form[action*="/ensino/aviso_falta/discente/form.jsf"]')) ||
       window.location.pathname.includes("/ensino/aviso_falta/discente/form.jsf") ||
+      Boolean(document.querySelector('#conteudo form[action*="/ensino/trancamento_matricula/solicitacao.jsf"]:not([id*="form_menu_discente"]):not([name*="form_menu_discente"])')) ||
+      window.location.pathname.includes("/ensino/trancamento_matricula/solicitacao.jsf") ||
       Boolean(document.querySelector('form#formValidaEmail, form[action*="/graduacao/valida_email/lista_valida_email.jsf"]')) ||
       window.location.pathname.includes("/graduacao/valida_email/lista_valida_email.jsf") ||
       Boolean(document.querySelector('form#novaPergunta, form[action*="/geral/atendimento_aluno/form.jsf"]')) ||
@@ -143,6 +147,8 @@
       window.location.pathname.includes("/sae/psicologia/requisicao/confirmar.jsf") ||
       Boolean(document.querySelector('form#form[action*="/sae/atendimentoMedico/discenteMedicoSolicitacao/form.jsf"], form[action*="/sae/atendimentoMedico/discenteMedicoSolicitacao/form.jsf"]')) ||
       window.location.pathname.includes("/sae/atendimentoMedico/discenteMedicoSolicitacao/form.jsf") ||
+      Boolean(document.querySelector('form[action*="/sae/cadastro_unico/adesao/adesoes_discente.jsf"]')) ||
+      window.location.pathname.includes("/sae/cadastro_unico/adesao/adesoes_discente.jsf") ||
       Boolean(document.querySelector('form#form[action*="/extrator/lista_publica.jsf"], form[action*="/extrator/lista_publica.jsf"]')) ||
       window.location.pathname.includes("/extrator/lista_publica.jsf") ||
       Boolean(document.querySelector('form#busca[action*="/geral/curso/busca_geral.jsf"], form[action*="/geral/curso/busca_geral.jsf"]')) ||
