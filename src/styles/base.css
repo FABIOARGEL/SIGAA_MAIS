@@ -79,3 +79,190 @@ body.sigaa-ux-ava-active canvas {
     animation-iteration-count: 1 !important;
   }
 }
+
+/* ── Alertas e avisos globais (#painel-erros) ──────────────────────────────── */
+:is(body.sigaa-ux-discente-active, body.sigaa-ux-ava-active, body.sigaa-ux-active) #painel-erros.sigaa-ux-alert {
+  position: relative !important;
+  display: flex !important;
+  align-items: center !important;
+  gap: 12px !important;
+  width: calc(100% - 2 * clamp(18px, 2.4vw, 38px)) !important;
+  max-width: 1200px !important;
+  margin: 0 auto 16px !important;
+  padding: 12px 14px !important;
+  border-radius: var(--sigaa-ux-radius-md) !important;
+  box-shadow: var(--sigaa-ux-shadow-sm) !important;
+  box-sizing: border-box !important;
+  font-family: var(--sigaa-ux-font) !important;
+}
+
+body.sigaa-ux-discente-active #portal-docente > #painel-erros.sigaa-ux-alert {
+  grid-column: 1 / -1 !important;
+  max-width: none !important;
+}
+
+:is(body.sigaa-ux-discente-active, body.sigaa-ux-ava-active, body.sigaa-ux-active) #painel-erros.sigaa-ux-alert.sigaa-ux-alert--error {
+  background: #fef2f2 !important;
+  border: 1px solid #fecaca !important;
+  border-left: 4px solid var(--sigaa-ux-error) !important;
+  color: #991b1b !important;
+}
+
+:is(body.sigaa-ux-discente-active, body.sigaa-ux-ava-active, body.sigaa-ux-active) #painel-erros.sigaa-ux-alert.sigaa-ux-alert--warning {
+  background: var(--sigaa-ux-warning-bg) !important;
+  border: 1px solid var(--sigaa-ux-warning-line) !important;
+  border-left: 4px solid #b45309 !important;
+  color: var(--sigaa-ux-warning-text) !important;
+}
+
+:is(body.sigaa-ux-discente-active, body.sigaa-ux-ava-active, body.sigaa-ux-active) #painel-erros.sigaa-ux-alert.sigaa-ux-alert--info {
+  background: #eef6f5 !important;
+  border: 1px solid var(--sigaa-ux-brand-200) !important;
+  border-left: 4px solid var(--sigaa-ux-brand-950) !important;
+  color: var(--sigaa-ux-brand-950) !important;
+}
+
+:is(body.sigaa-ux-discente-active, body.sigaa-ux-ava-active, body.sigaa-ux-active) #painel-erros.sigaa-ux-alert .sigaa-ux-alert-icon {
+  display: inline-flex !important;
+  flex: 0 0 20px !important;
+  align-items: center !important;
+  justify-content: center !important;
+  width: 20px !important;
+  height: 20px !important;
+  margin-top: 1px !important;
+  color: currentColor !important;
+}
+
+:is(body.sigaa-ux-discente-active, body.sigaa-ux-ava-active, body.sigaa-ux-active) #painel-erros.sigaa-ux-alert .sigaa-ux-alert-icon svg {
+  width: 20px !important;
+  height: 20px !important;
+  display: block !important;
+}
+
+:is(body.sigaa-ux-discente-active, body.sigaa-ux-ava-active, body.sigaa-ux-active) #painel-erros.sigaa-ux-alert ul {
+  flex: 1 1 auto !important;
+  min-width: 0 !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  border: 0 !important;
+  background: transparent !important;
+  background-image: none !important;
+  list-style: none !important;
+  color: currentColor !important;
+  font-size: 13px !important;
+  font-weight: 600 !important;
+  line-height: 1.45 !important;
+}
+
+:is(body.sigaa-ux-discente-active, body.sigaa-ux-ava-active, body.sigaa-ux-active) #painel-erros.sigaa-ux-alert ul li {
+  margin: 0 !important;
+  padding: 0 !important;
+  border: 0 !important;
+  background: transparent !important;
+  background-image: none !important;
+  list-style: none !important;
+  color: currentColor !important;
+}
+
+:is(body.sigaa-ux-discente-active, body.sigaa-ux-ava-active, body.sigaa-ux-active) #painel-erros.sigaa-ux-alert ul li + li {
+  margin-top: 4px !important;
+}
+
+:is(body.sigaa-ux-discente-active, body.sigaa-ux-ava-active, body.sigaa-ux-active) #painel-erros.sigaa-ux-alert #fechar-painel-erros {
+  position: static !important;
+  inset: auto !important;
+  flex: 0 0 auto !important;
+  margin: 0 0 0 auto !important;
+  padding: 0 !important;
+}
+
+:is(body.sigaa-ux-discente-active, body.sigaa-ux-ava-active, body.sigaa-ux-active) #painel-erros.sigaa-ux-alert .sigaa-ux-alert-legacy-close {
+  display: none !important;
+}
+
+:is(body.sigaa-ux-discente-active, body.sigaa-ux-ava-active, body.sigaa-ux-active) #painel-erros.sigaa-ux-alert .sigaa-ux-alert-close {
+  display: inline-flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  width: 32px !important;
+  height: 32px !important;
+  margin: -5px -4px -5px 0 !important;
+  padding: 0 !important;
+  border: 1px solid transparent !important;
+  border-radius: var(--sigaa-ux-radius-sm) !important;
+  background: transparent !important;
+  color: currentColor !important;
+  cursor: pointer !important;
+  transition: background var(--sigaa-ux-transition) !important;
+}
+
+:is(body.sigaa-ux-discente-active, body.sigaa-ux-ava-active, body.sigaa-ux-active) #painel-erros.sigaa-ux-alert .sigaa-ux-alert-close:hover {
+  background: rgba(0, 0, 0, .06) !important;
+}
+
+:is(body.sigaa-ux-discente-active, body.sigaa-ux-ava-active, body.sigaa-ux-active) #painel-erros.sigaa-ux-alert .sigaa-ux-alert-close:focus-visible {
+  outline: 2px solid var(--sigaa-ux-focus-color) !important;
+  outline-offset: 2px !important;
+}
+
+:is(body.sigaa-ux-discente-active, body.sigaa-ux-ava-active, body.sigaa-ux-active) #painel-erros.sigaa-ux-alert .sigaa-ux-alert-close svg {
+  width: 16px !important;
+  height: 16px !important;
+  display: block !important;
+}
+
+@media (max-width: 768px) {
+  :is(body.sigaa-ux-discente-active, body.sigaa-ux-ava-active, body.sigaa-ux-active) #painel-erros.sigaa-ux-alert {
+    width: calc(100% - 20px) !important;
+    margin: 0 auto 12px !important;
+    padding: 10px 12px !important;
+    gap: 10px !important;
+  }
+
+  :is(body.sigaa-ux-discente-active, body.sigaa-ux-ava-active, body.sigaa-ux-active) #painel-erros.sigaa-ux-alert .sigaa-ux-alert-close {
+    width: 44px !important;
+    height: 44px !important;
+    margin: -8px -8px -8px 0 !important;
+  }
+}
+
+:is(body.sigaa-ux-discente-active, body.sigaa-ux-ava-active, body.sigaa-ux-active) #conteudo .infoAltRem .sigaa-ux-legend-icon {
+  display: inline-block !important;
+  width: 16px !important;
+  height: 16px !important;
+  vertical-align: middle !important;
+  color: var(--sigaa-ux-brand-950) !important;
+}
+
+/* ── Seletor de data nativo (<input type="date">) sobre botões de calendário ── */
+:is(body.sigaa-ux-discente-active, body.sigaa-ux-ava-active, body.sigaa-ux-active) .sigaa-ux-date-picker-host {
+  position: relative !important;
+}
+
+:is(body.sigaa-ux-discente-active, body.sigaa-ux-ava-active, body.sigaa-ux-active) .sigaa-ux-legacy-cal-hidden {
+  pointer-events: none !important;
+}
+
+:is(body.sigaa-ux-discente-active, body.sigaa-ux-ava-active, body.sigaa-ux-active) .sigaa-ux-date-proxy {
+  position: absolute !important;
+  inset: 0 !important;
+  z-index: 4 !important;
+  width: 100% !important;
+  height: 100% !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  border: 0 !important;
+  opacity: 0 !important;
+  pointer-events: auto !important;
+  cursor: pointer !important;
+}
+
+:is(body.sigaa-ux-discente-active, body.sigaa-ux-ava-active, body.sigaa-ux-active) .sigaa-ux-date-proxy::-webkit-calendar-picker-indicator {
+  position: absolute !important;
+  inset: 0 !important;
+  width: 100% !important;
+  height: 100% !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  cursor: pointer !important;
+}
