@@ -110,13 +110,13 @@
     display: flex !important;
     flex-direction: column !important;
     gap: 10px !important;
-    padding: 12px !important;
+    padding: 10px !important;
     box-sizing: border-box !important;
   }
 
   body.sigaa-ux-graduacao-turmas-analisadas-active table.listagem > tbody > tr {
-    display: flex !important;
-    flex-wrap: wrap !important;
+    display: grid !important;
+    grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
     width: 100% !important;
     padding: 12px 14px !important;
     border: 1px solid var(--sigaa-ux-line) !important;
@@ -124,27 +124,45 @@
     background: var(--sigaa-ux-surface) !important;
     box-shadow: var(--sigaa-ux-shadow-sm) !important;
     box-sizing: border-box !important;
-    gap: 8px !important;
+    gap: 8px 12px !important;
   }
 
-  body.sigaa-ux-graduacao-turmas-analisadas-active table.listagem > tbody > tr > td {
+  body.sigaa-ux-graduacao-turmas-analisadas-active table.listagem > tbody > tr > td,
+  body.sigaa-ux-graduacao-turmas-analisadas-active table.listagem tbody tr.linhaPar > td,
+  body.sigaa-ux-graduacao-turmas-analisadas-active table.listagem tbody tr.linhaImpar > td {
     display: flex !important;
     flex-direction: column !important;
-    flex: 1 1 100% !important;
+    align-items: flex-start !important;
     width: 100% !important;
-    padding: 4px 0 !important;
+    min-width: 0 !important;
+    padding: 2px 0 !important;
     border-bottom: 0 !important;
     background: transparent !important;
+    font-size: 13px !important;
     text-align: left !important;
   }
 
-  body.sigaa-ux-graduacao-turmas-analisadas-active table.listagem > tbody > tr > td.sigaa-ux-cell-empty {
+  body.sigaa-ux-graduacao-turmas-analisadas-active table.listagem tbody tr > td[data-label="Componente Curricular"] {
+    grid-column: 1 / -1 !important;
+    order: -1 !important;
+    padding-bottom: 8px !important;
+    border-bottom: 1px solid var(--sigaa-ux-line) !important;
+  }
+
+  body.sigaa-ux-graduacao-turmas-analisadas-active table.listagem tbody tr > td[data-label*="Observa"],
+  body.sigaa-ux-graduacao-turmas-analisadas-active table.listagem tbody tr > td[data-label*="Orienta"] {
+    grid-column: 1 / -1 !important;
+    padding-top: 6px !important;
+    border-top: 1px dashed var(--sigaa-ux-line) !important;
+  }
+
+  body.sigaa-ux-graduacao-turmas-analisadas-active table.listagem tbody tr > td.sigaa-ux-cell-empty {
     display: none !important;
   }
 
   body.sigaa-ux-graduacao-turmas-analisadas-active table.listagem > tbody > tr > td[data-label]::before {
     content: attr(data-label);
-    font-size: 11px !important;
+    font-size: 10.5px !important;
     font-weight: 700 !important;
     text-transform: uppercase !important;
     letter-spacing: 0.03em !important;

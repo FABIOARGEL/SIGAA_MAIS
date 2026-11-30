@@ -383,7 +383,8 @@ body.sigaa-ux-graduacao-plano-matricula-active #conteudo > h2 a:hover {
 }
 
 /* ── 4. Card de resumo do discente ──────────────────────────────────────────── */
-body.sigaa-ux-graduacao-plano-matricula-active table.sigaa-ux-student-summary {
+body.sigaa-ux-graduacao-plano-matricula-active table.sigaa-ux-student-summary,
+body.sigaa-ux-graduacao-plano-matricula-active table.sigaa-ux-student-summary.bg-claro {
   display: table !important;
   margin-top: 0 !important;
   margin-bottom: 18px !important;
@@ -396,6 +397,11 @@ body.sigaa-ux-graduacao-plano-matricula-active table.sigaa-ux-student-summary {
   overflow: hidden !important;
 }
 
+body.sigaa-ux-graduacao-plano-matricula-active table.sigaa-ux-student-summary tbody,
+body.sigaa-ux-graduacao-plano-matricula-active table.sigaa-ux-student-summary tr {
+  background: transparent !important;
+}
+
 body.sigaa-ux-graduacao-plano-matricula-active table.sigaa-ux-student-summary td.sigaa-ux-spacer-cell {
   display: none !important;
 }
@@ -404,7 +410,7 @@ body.sigaa-ux-graduacao-plano-matricula-active table.sigaa-ux-student-summary th
   width: 140px !important;
   padding: 9px 14px !important;
   border-bottom: 1px solid var(--sigaa-ux-line) !important;
-  background: var(--sigaa-ux-surface-soft) !important;
+  background: transparent !important;
   color: var(--sigaa-ux-muted) !important;
   font-size: 12px !important;
   font-weight: 700 !important;
@@ -416,6 +422,7 @@ body.sigaa-ux-graduacao-plano-matricula-active table.sigaa-ux-student-summary th
 body.sigaa-ux-graduacao-plano-matricula-active table.sigaa-ux-student-summary td {
   padding: 9px 16px !important;
   border-bottom: 1px solid var(--sigaa-ux-line) !important;
+  background: transparent !important;
   color: var(--sigaa-ux-ink) !important;
   font-size: 13.5px !important;
   font-weight: 600 !important;
@@ -690,7 +697,13 @@ body.sigaa-ux-graduacao-plano-matricula-active .x-dlg {
 
 body.sigaa-ux-graduacao-plano-matricula-active .yui-panel-container .underlay,
 body.sigaa-ux-graduacao-plano-matricula-active .ydlg .ydlg-shadow,
-body.sigaa-ux-graduacao-plano-matricula-active .x-dlg .x-dlg-shadow {
+body.sigaa-ux-graduacao-plano-matricula-active .x-dlg .x-dlg-shadow,
+body.sigaa-ux-graduacao-plano-matricula-active .yui-panel-container [class*="resize"],
+body.sigaa-ux-graduacao-plano-matricula-active .yui-panel-container [class*="handle"],
+body.sigaa-ux-graduacao-plano-matricula-active .ydlg [class*="resize"],
+body.sigaa-ux-graduacao-plano-matricula-active .ydlg [class*="handle"],
+body.sigaa-ux-graduacao-plano-matricula-active .x-dlg [class*="resize"],
+body.sigaa-ux-graduacao-plano-matricula-active .x-dlg [class*="handle"] {
   display: none !important;
 }
 

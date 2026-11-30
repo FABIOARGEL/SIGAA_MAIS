@@ -149,8 +149,8 @@
   }
 
   body.sigaa-ux-graduacao-plano-matricula-active #conteudo table.listagem > tbody > tr:not(.sigaa-ux-subform-row) {
-    display: flex !important;
-    flex-wrap: wrap !important;
+    display: grid !important;
+    grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
     width: 100% !important;
     padding: 12px 14px !important;
     border: 1px solid var(--sigaa-ux-line) !important;
@@ -158,18 +158,31 @@
     background: var(--sigaa-ux-surface) !important;
     box-shadow: var(--sigaa-ux-shadow-sm) !important;
     box-sizing: border-box !important;
-    gap: 8px !important;
+    gap: 8px 12px !important;
   }
 
-  body.sigaa-ux-graduacao-plano-matricula-active #conteudo table.listagem > tbody > tr > td:not(.subFormulario) {
+  body.sigaa-ux-graduacao-plano-matricula-active #conteudo table.listagem > tbody > tr > td:not(.subFormulario):not(.sigaa-ux-cell-empty),
+  body.sigaa-ux-graduacao-plano-matricula-active #conteudo table.listagem tbody tr.linhaPar > td:not(.subFormulario):not(.sigaa-ux-cell-empty),
+  body.sigaa-ux-graduacao-plano-matricula-active #conteudo table.listagem tbody tr.linhaImpar > td:not(.subFormulario):not(.sigaa-ux-cell-empty) {
     display: flex !important;
     flex-direction: column !important;
-    flex: 1 1 100% !important;
+    align-items: flex-start !important;
     width: 100% !important;
-    padding: 4px 0 !important;
+    min-width: 0 !important;
+    padding: 2px 0 !important;
     border-bottom: 0 !important;
     background: transparent !important;
+    font-size: 13px !important;
     text-align: left !important;
+    visibility: visible !important;
+    opacity: 1 !important;
+  }
+
+  body.sigaa-ux-graduacao-plano-matricula-active #conteudo table.listagem tbody tr > td[data-label="Componente Curricular"] {
+    grid-column: 1 / -1 !important;
+    order: -1 !important;
+    padding-bottom: 8px !important;
+    border-bottom: 1px solid var(--sigaa-ux-line) !important;
   }
 
   body.sigaa-ux-graduacao-plano-matricula-active #conteudo table.listagem > tbody > tr > td.sigaa-ux-cell-empty {
@@ -178,7 +191,7 @@
 
   body.sigaa-ux-graduacao-plano-matricula-active #conteudo table.listagem > tbody > tr > td[data-label]::before {
     content: attr(data-label);
-    font-size: 11px !important;
+    font-size: 10.5px !important;
     font-weight: 700 !important;
     text-transform: uppercase !important;
     letter-spacing: 0.03em !important;
@@ -208,13 +221,26 @@
     right: 12px !important;
     width: calc(100vw - 24px) !important;
     max-width: calc(100vw - 24px) !important;
+    height: auto !important;
     max-height: calc(100dvh - 24px) !important;
     margin: 0 !important;
+    display: flex !important;
+    flex-direction: column !important;
+    z-index: 10050 !important;
   }
 
-  body.sigaa-ux-graduacao-plano-matricula-active .yui-panel {
+  body.sigaa-ux-graduacao-plano-matricula-active .yui-panel,
+  body.sigaa-ux-graduacao-plano-matricula-active .ydlg .ydlg-dlg-body,
+  body.sigaa-ux-graduacao-plano-matricula-active .x-dlg .x-dlg-dlg-body {
     width: 100% !important;
     max-width: 100% !important;
+    height: auto !important;
+    min-height: 0 !important;
+    flex: 1 1 auto !important;
+    display: flex !important;
+    flex-direction: column !important;
+    box-sizing: border-box !important;
+    overflow: hidden !important;
   }
 
   body.sigaa-ux-graduacao-plano-matricula-active .yui-panel .container-close,
@@ -229,10 +255,18 @@
   body.sigaa-ux-graduacao-plano-matricula-active .yui-panel .bd,
   body.sigaa-ux-graduacao-plano-matricula-active .ydlg .ydlg-bd,
   body.sigaa-ux-graduacao-plano-matricula-active .x-dlg .x-dlg-bd {
-    padding: 12px !important;
+    padding: 10px 12px 24px !important;
     width: 100% !important;
-    height: calc(100dvh - 88px) !important;
-    max-height: calc(100dvh - 88px) !important;
+    max-width: 100% !important;
+    height: auto !important;
+    min-height: 0 !important;
+    max-height: calc(100dvh - 96px) !important;
+    flex: 1 1 auto !important;
+    box-sizing: border-box !important;
+    overflow-y: auto !important;
+    overflow-x: hidden !important;
+    -webkit-overflow-scrolling: touch !important;
+    overscroll-behavior: contain !important;
   }
 
   body.sigaa-ux-graduacao-plano-matricula-active .ydlg .ydlg-bd:has(> iframe),
@@ -241,25 +275,66 @@
   }
 
   body.sigaa-ux-graduacao-plano-matricula-active .ydlg .ydlg-bd > iframe,
-  body.sigaa-ux-graduacao-plano-matricula-active .x-dlg .x-dlg-bd > iframe {
+  body.sigaa-ux-graduacao-plano-matricula-active .x-dlg .x-dlg-bd > iframe,
+  body.sigaa-ux-graduacao-plano-matricula-active .yui-panel .bd > iframe {
+    display: block !important;
+    width: 100% !important;
+    max-width: 100% !important;
+    min-width: 0 !important;
     height: 100% !important;
+    border: 0 !important;
   }
 
   body.sigaa-ux-graduacao-plano-matricula-active .yui-panel .bd table,
   body.sigaa-ux-graduacao-plano-matricula-active .yui-panel .bd tbody,
   body.sigaa-ux-graduacao-plano-matricula-active .yui-panel .bd tr,
   body.sigaa-ux-graduacao-plano-matricula-active .yui-panel .bd th,
-  body.sigaa-ux-graduacao-plano-matricula-active .yui-panel .bd td {
+  body.sigaa-ux-graduacao-plano-matricula-active .yui-panel .bd td,
+  body.sigaa-ux-graduacao-plano-matricula-active .ydlg .ydlg-bd table,
+  body.sigaa-ux-graduacao-plano-matricula-active .ydlg .ydlg-bd tbody,
+  body.sigaa-ux-graduacao-plano-matricula-active .ydlg .ydlg-bd tr,
+  body.sigaa-ux-graduacao-plano-matricula-active .ydlg .ydlg-bd th,
+  body.sigaa-ux-graduacao-plano-matricula-active .ydlg .ydlg-bd td,
+  body.sigaa-ux-graduacao-plano-matricula-active .x-dlg .x-dlg-bd table,
+  body.sigaa-ux-graduacao-plano-matricula-active .x-dlg .x-dlg-bd tbody,
+  body.sigaa-ux-graduacao-plano-matricula-active .x-dlg .x-dlg-bd tr,
+  body.sigaa-ux-graduacao-plano-matricula-active .x-dlg .x-dlg-bd th,
+  body.sigaa-ux-graduacao-plano-matricula-active .x-dlg .x-dlg-bd td {
     display: block !important;
     width: 100% !important;
+    max-width: 100% !important;
+    min-width: 0 !important;
     text-align: left !important;
+    background: transparent !important;
     box-sizing: border-box !important;
   }
 
-  body.sigaa-ux-graduacao-plano-matricula-active .yui-panel .bd th {
+  body.sigaa-ux-graduacao-plano-matricula-active .yui-panel .bd th,
+  body.sigaa-ux-graduacao-plano-matricula-active .ydlg .ydlg-bd th,
+  body.sigaa-ux-graduacao-plano-matricula-active .x-dlg .x-dlg-bd th {
     border-bottom: 0 !important;
-    padding-bottom: 2px !important;
+    padding: 8px 0 2px !important;
+    line-height: 1.25 !important;
     color: var(--sigaa-ux-muted) !important;
     font-size: 11.5px !important;
+  }
+
+  body.sigaa-ux-graduacao-plano-matricula-active .yui-panel .bd td,
+  body.sigaa-ux-graduacao-plano-matricula-active .ydlg .ydlg-bd td,
+  body.sigaa-ux-graduacao-plano-matricula-active .x-dlg .x-dlg-bd td {
+    padding: 0 0 8px !important;
+    line-height: 1.35 !important;
+  }
+
+  body.sigaa-ux-graduacao-plano-matricula-active .ydlg .ydlg-bd caption,
+  body.sigaa-ux-graduacao-plano-matricula-active .ydlg .ydlg-bd h3,
+  body.sigaa-ux-graduacao-plano-matricula-active .ydlg .ydlg-bd h4,
+  body.sigaa-ux-graduacao-plano-matricula-active .x-dlg .x-dlg-bd caption,
+  body.sigaa-ux-graduacao-plano-matricula-active .x-dlg .x-dlg-bd h3,
+  body.sigaa-ux-graduacao-plano-matricula-active .x-dlg .x-dlg-bd h4 {
+    display: block !important;
+    width: 100% !important;
+    max-width: 100% !important;
+    box-sizing: border-box !important;
   }
 }

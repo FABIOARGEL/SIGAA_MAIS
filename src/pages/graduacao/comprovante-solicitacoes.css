@@ -1,0 +1,610 @@
+/* =============================================================================
+   SIGAA UX — Comprovante de Solicitação de Matrícula
+   Escopo estrito: body.sigaa-ux-comprovante-solicitacoes-active
+   ============================================================================= */
+
+body.sigaa-ux-comprovante-solicitacoes-active {
+  background: var(--sigaa-ux-canvas) !important;
+  color: var(--sigaa-ux-ink) !important;
+  font-family: var(--sigaa-ux-font) !important;
+  font-size: var(--sigaa-ux-size-base) !important;
+  line-height: 1.5 !important;
+  overflow-x: clip !important;
+}
+
+body.sigaa-ux-comprovante-solicitacoes-active #relatorio-container {
+  width: 100% !important;
+  max-width: 1120px !important;
+  min-width: 0 !important;
+  margin: 0 auto !important;
+  padding: 20px 16px 40px !important;
+  background: transparent !important;
+  border: 0 !important;
+  box-shadow: none !important;
+  box-sizing: border-box !important;
+}
+
+/* Cabeçalho institucional moderno */
+body.sigaa-ux-comprovante-solicitacoes-active #relatorio-cabecalho {
+  display: flex !important;
+  flex-wrap: wrap !important;
+  align-items: center !important;
+  justify-content: space-between !important;
+  gap: 14px !important;
+  margin: 0 0 18px !important;
+  padding: 16px 20px !important;
+  background: var(--sigaa-ux-brand-950) !important;
+  color: var(--sigaa-ux-surface) !important;
+  border: 0 !important;
+  border-radius: var(--sigaa-ux-radius-lg) !important;
+  box-shadow: var(--sigaa-ux-shadow-sm) !important;
+}
+
+body.sigaa-ux-comprovante-solicitacoes-active #relatorio-cabecalho #ufrn,
+body.sigaa-ux-comprovante-solicitacoes-active #relatorio-cabecalho #sinfo,
+body.sigaa-ux-comprovante-solicitacoes-active #relatorio-cabecalho #texto {
+  display: none !important;
+}
+
+body.sigaa-ux-comprovante-solicitacoes-active .sigaa-ux-comprovante-header-brand {
+  display: flex !important;
+  align-items: center !important;
+  gap: 12px !important;
+  min-width: 0 !important;
+  flex: 1 1 260px !important;
+}
+
+body.sigaa-ux-comprovante-solicitacoes-active .sigaa-ux-comprovante-logo {
+  display: inline-flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  width: 42px !important;
+  height: 42px !important;
+  border-radius: var(--sigaa-ux-radius-md) !important;
+  background: rgba(255, 255, 255, 0.14) !important;
+  flex-shrink: 0 !important;
+}
+
+body.sigaa-ux-comprovante-solicitacoes-active .sigaa-ux-comprovante-logo img,
+body.sigaa-ux-comprovante-solicitacoes-active .sigaa-ux-comprovante-logo svg {
+  width: 28px !important;
+  height: 28px !important;
+  object-fit: contain !important;
+  display: block !important;
+}
+
+body.sigaa-ux-comprovante-solicitacoes-active .sigaa-ux-comprovante-brand-text {
+  display: flex !important;
+  flex-direction: column !important;
+  gap: 2px !important;
+  min-width: 0 !important;
+}
+
+body.sigaa-ux-comprovante-solicitacoes-active .sigaa-ux-comprovante-brand-title {
+  margin: 0 !important;
+  font-size: var(--sigaa-ux-size-lg) !important;
+  font-weight: 700 !important;
+  color: var(--sigaa-ux-surface) !important;
+  line-height: 1.25 !important;
+}
+
+body.sigaa-ux-comprovante-solicitacoes-active .sigaa-ux-comprovante-brand-sub {
+  margin: 0 !important;
+  font-size: var(--sigaa-ux-size-sm) !important;
+  color: rgba(255, 255, 255, 0.86) !important;
+  line-height: 1.3 !important;
+}
+
+body.sigaa-ux-comprovante-solicitacoes-active .sigaa-ux-comprovante-header-actions {
+  display: flex !important;
+  flex-wrap: wrap !important;
+  align-items: center !important;
+  gap: 8px !important;
+}
+
+body.sigaa-ux-comprovante-solicitacoes-active .sigaa-ux-comprovante-btn {
+  display: inline-flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  gap: 8px !important;
+  min-height: 40px !important;
+  padding: 8px 14px !important;
+  border-radius: var(--sigaa-ux-radius-md) !important;
+  font-family: var(--sigaa-ux-font) !important;
+  font-size: var(--sigaa-ux-size-sm) !important;
+  font-weight: 600 !important;
+  text-decoration: none !important;
+  cursor: pointer !important;
+  box-sizing: border-box !important;
+  transition: background-color 0.15s ease, border-color 0.15s ease !important;
+}
+
+body.sigaa-ux-comprovante-solicitacoes-active .sigaa-ux-comprovante-btn.is-header {
+  border: 1px solid rgba(255, 255, 255, 0.28) !important;
+  background: rgba(255, 255, 255, 0.14) !important;
+  color: var(--sigaa-ux-surface) !important;
+}
+
+body.sigaa-ux-comprovante-solicitacoes-active .sigaa-ux-comprovante-btn.is-header:hover {
+  background: rgba(255, 255, 255, 0.24) !important;
+}
+
+body.sigaa-ux-comprovante-solicitacoes-active .sigaa-ux-comprovante-btn.is-surface {
+  border: 1px solid var(--sigaa-ux-line) !important;
+  background: var(--sigaa-ux-surface) !important;
+  color: var(--sigaa-ux-ink) !important;
+  box-shadow: var(--sigaa-ux-shadow-sm) !important;
+}
+
+body.sigaa-ux-comprovante-solicitacoes-active .sigaa-ux-comprovante-btn.is-surface:hover {
+  border-color: var(--sigaa-ux-brand-200) !important;
+  background: var(--sigaa-ux-brand-50) !important;
+  color: var(--sigaa-ux-brand-950) !important;
+}
+
+body.sigaa-ux-comprovante-solicitacoes-active .sigaa-ux-comprovante-btn:focus-visible {
+  outline: 2px solid var(--sigaa-ux-focus-color) !important;
+  outline-offset: 2px !important;
+}
+
+body.sigaa-ux-comprovante-solicitacoes-active .sigaa-ux-comprovante-btn svg {
+  width: 16px !important;
+  height: 16px !important;
+  stroke: currentColor !important;
+  flex-shrink: 0 !important;
+}
+
+/* Títulos do relatório */
+body.sigaa-ux-comprovante-solicitacoes-active #relatorio {
+  width: 100% !important;
+  min-width: 0 !important;
+}
+
+body.sigaa-ux-comprovante-solicitacoes-active #relatorio > h3 {
+  margin: 0 0 4px !important;
+  font-size: 20px !important;
+  font-weight: 700 !important;
+  font-variant: normal !important;
+  color: var(--sigaa-ux-ink) !important;
+  text-align: left !important;
+}
+
+body.sigaa-ux-comprovante-solicitacoes-active #relatorio > h4 {
+  margin: 0 0 16px !important;
+  font-size: var(--sigaa-ux-size-sm) !important;
+  font-weight: 600 !important;
+  font-variant: normal !important;
+  color: var(--sigaa-ux-muted) !important;
+  text-align: left !important;
+}
+
+/* Card de identificação do discente */
+body.sigaa-ux-comprovante-solicitacoes-active #relatorio table.visualizacao,
+body.sigaa-ux-comprovante-solicitacoes-active #relatorio table.visualizacao.bg-claro {
+  width: 100% !important;
+  margin: 0 0 18px !important;
+  padding: 12px 16px !important;
+  border: 1px solid var(--sigaa-ux-line) !important;
+  border-radius: var(--sigaa-ux-radius-lg) !important;
+  background: var(--sigaa-ux-surface) !important;
+  box-shadow: var(--sigaa-ux-shadow-sm) !important;
+  border-collapse: separate !important;
+  box-sizing: border-box !important;
+}
+
+body.sigaa-ux-comprovante-solicitacoes-active #relatorio table.visualizacao tbody,
+body.sigaa-ux-comprovante-solicitacoes-active #relatorio table.visualizacao tr,
+body.sigaa-ux-comprovante-solicitacoes-active #relatorio table.visualizacao.bg-claro tbody,
+body.sigaa-ux-comprovante-solicitacoes-active #relatorio table.visualizacao.bg-claro tr {
+  background: transparent !important;
+}
+
+body.sigaa-ux-comprovante-solicitacoes-active #relatorio table.visualizacao td:empty {
+  display: none !important;
+}
+
+body.sigaa-ux-comprovante-solicitacoes-active #relatorio table.visualizacao th,
+body.sigaa-ux-comprovante-solicitacoes-active #relatorio table.visualizacao td {
+  padding: 6px 10px 6px 0 !important;
+  border: 0 !important;
+  background: transparent !important;
+  font-size: var(--sigaa-ux-size-sm) !important;
+  text-align: left !important;
+  vertical-align: top !important;
+}
+
+body.sigaa-ux-comprovante-solicitacoes-active #relatorio table.visualizacao th {
+  width: 110px !important;
+  color: var(--sigaa-ux-muted) !important;
+  font-weight: 600 !important;
+}
+
+body.sigaa-ux-comprovante-solicitacoes-active #relatorio table.visualizacao td {
+  color: var(--sigaa-ux-ink) !important;
+  font-weight: 700 !important;
+}
+
+/* Listagem de turmas selecionadas */
+body.sigaa-ux-comprovante-solicitacoes-active #relatorio table.listagem {
+  width: 100% !important;
+  margin: 0 0 18px !important;
+  border-collapse: separate !important;
+  border-spacing: 0 !important;
+  border: 1px solid var(--sigaa-ux-line) !important;
+  border-radius: var(--sigaa-ux-radius-lg) !important;
+  background: var(--sigaa-ux-surface) !important;
+  box-shadow: var(--sigaa-ux-shadow-sm) !important;
+  overflow: hidden !important;
+}
+
+body.sigaa-ux-comprovante-solicitacoes-active #relatorio table.listagem caption {
+  padding: 12px 16px !important;
+  background: var(--sigaa-ux-brand-950) !important;
+  color: var(--sigaa-ux-surface) !important;
+  font-size: var(--sigaa-ux-size-md) !important;
+  font-weight: 700 !important;
+  text-align: left !important;
+}
+
+body.sigaa-ux-comprovante-solicitacoes-active #relatorio table.listagem thead th {
+  padding: 10px 14px !important;
+  background: var(--sigaa-ux-surface-soft) !important;
+  border-bottom: 1px solid var(--sigaa-ux-line) !important;
+  font-size: var(--sigaa-ux-size-xs) !important;
+  font-weight: 700 !important;
+  text-transform: uppercase !important;
+  letter-spacing: 0.03em !important;
+  color: var(--sigaa-ux-muted) !important;
+}
+
+body.sigaa-ux-comprovante-solicitacoes-active #relatorio table.listagem tbody tr {
+  background: var(--sigaa-ux-surface) !important;
+  font-size: var(--sigaa-ux-size-sm) !important;
+  border: 0 !important;
+}
+
+body.sigaa-ux-comprovante-solicitacoes-active #relatorio table.listagem tbody tr:nth-child(even) {
+  background: var(--sigaa-ux-surface-soft) !important;
+}
+
+body.sigaa-ux-comprovante-solicitacoes-active #relatorio table.listagem tbody td {
+  padding: 12px 14px !important;
+  border: 0 !important;
+  border-bottom: 1px solid var(--sigaa-ux-line) !important;
+  font-size: var(--sigaa-ux-size-sm) !important;
+  color: var(--sigaa-ux-ink) !important;
+  vertical-align: middle !important;
+}
+
+body.sigaa-ux-comprovante-solicitacoes-active #relatorio table.listagem tbody tr:last-child td {
+  border-bottom: 0 !important;
+}
+
+/* Status pills */
+body.sigaa-ux-comprovante-solicitacoes-active .sigaa-ux-status-pill {
+  display: inline-flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  min-height: 28px !important;
+  padding: 4px 12px !important;
+  border-radius: 999px !important;
+  font-size: var(--sigaa-ux-size-xs) !important;
+  font-weight: 700 !important;
+  text-decoration: none !important;
+  letter-spacing: 0.02em !important;
+  border: 1px solid transparent !important;
+}
+
+body.sigaa-ux-comprovante-solicitacoes-active .sigaa-ux-status-pill.is-enrolled {
+  background: rgba(20, 122, 82, 0.12) !important;
+  border-color: rgba(20, 122, 82, 0.25) !important;
+  color: var(--sigaa-ux-success, #147a52) !important;
+}
+
+body.sigaa-ux-comprovante-solicitacoes-active .sigaa-ux-status-pill.is-rejected {
+  background: rgba(181, 43, 43, 0.1) !important;
+  border-color: rgba(181, 43, 43, 0.24) !important;
+  color: var(--sigaa-ux-error, #b52b2b) !important;
+}
+
+body.sigaa-ux-comprovante-solicitacoes-active .sigaa-ux-status-pill.is-neutral {
+  background: var(--sigaa-ux-surface-soft) !important;
+  border-color: var(--sigaa-ux-line) !important;
+  color: var(--sigaa-ux-muted) !important;
+}
+
+body.sigaa-ux-comprovante-solicitacoes-active .sigaa-ux-status-pill:hover {
+  filter: brightness(0.95) !important;
+}
+
+/* Grade de horários desktop */
+body.sigaa-ux-comprovante-solicitacoes-active .sigaa-ux-comprovante-horario-wrap {
+  width: 100% !important;
+  margin: 0 0 18px !important;
+  border: 1px solid var(--sigaa-ux-line) !important;
+  border-radius: var(--sigaa-ux-radius-lg) !important;
+  background: var(--sigaa-ux-surface) !important;
+  box-shadow: var(--sigaa-ux-shadow-sm) !important;
+  overflow: hidden !important;
+}
+
+body.sigaa-ux-comprovante-solicitacoes-active .sigaa-ux-comprovante-horario-wrap table.formulario {
+  width: 100% !important;
+  margin: 0 !important;
+  border: 0 !important;
+  border-collapse: collapse !important;
+  background: transparent !important;
+}
+
+body.sigaa-ux-comprovante-solicitacoes-active .sigaa-ux-comprovante-horario-wrap tr.titulo td {
+  padding: 10px 8px !important;
+  background: var(--sigaa-ux-brand-950) !important;
+  color: var(--sigaa-ux-surface) !important;
+  font-size: var(--sigaa-ux-size-xs) !important;
+  font-weight: 700 !important;
+  text-transform: uppercase !important;
+}
+
+body.sigaa-ux-comprovante-solicitacoes-active .sigaa-ux-comprovante-horario-wrap tr:not(.titulo) td {
+  padding: 7px 6px !important;
+  border-bottom: 1px solid var(--sigaa-ux-line) !important;
+  font-size: 11px !important;
+  color: var(--sigaa-ux-muted) !important;
+}
+
+body.sigaa-ux-comprovante-solicitacoes-active .sigaa-ux-comprovante-horario-wrap tr:not(.titulo) td:first-child {
+  font-weight: 700 !important;
+  color: var(--sigaa-ux-ink) !important;
+  font-variant-numeric: tabular-nums !important;
+  white-space: nowrap !important;
+}
+
+body.sigaa-ux-comprovante-solicitacoes-active .sigaa-ux-horario-filled {
+  display: inline-block !important;
+  padding: 3px 8px !important;
+  border-radius: var(--sigaa-ux-radius-sm) !important;
+  background: var(--sigaa-ux-brand-50) !important;
+  border: 1px solid var(--sigaa-ux-brand-200) !important;
+  color: var(--sigaa-ux-brand-950) !important;
+  font-size: 11px !important;
+  font-weight: 700 !important;
+}
+
+body.sigaa-ux-comprovante-solicitacoes-active .sigaa-ux-comprovante-horario-mobile {
+  display: none !important;
+}
+
+/* Autenticidade */
+body.sigaa-ux-comprovante-solicitacoes-active .sigaa-ux-comprovante-auth {
+  margin: 0 0 18px !important;
+  padding: 14px 18px !important;
+  border: 1px solid var(--sigaa-ux-line) !important;
+  border-radius: var(--sigaa-ux-radius-lg) !important;
+  background: var(--sigaa-ux-surface) !important;
+  box-shadow: var(--sigaa-ux-shadow-sm) !important;
+  color: var(--sigaa-ux-muted) !important;
+  font-size: var(--sigaa-ux-size-xs) !important;
+  line-height: 1.6 !important;
+  text-align: center !important;
+}
+
+/* Rodapé do relatório */
+body.sigaa-ux-comprovante-solicitacoes-active #relatorio-rodape {
+  margin: 0 !important;
+  padding: 14px 16px !important;
+  border: 1px solid var(--sigaa-ux-line) !important;
+  border-radius: var(--sigaa-ux-radius-lg) !important;
+  background: var(--sigaa-ux-surface) !important;
+  box-shadow: var(--sigaa-ux-shadow-sm) !important;
+  color: var(--sigaa-ux-muted) !important;
+  font-size: var(--sigaa-ux-size-xs) !important;
+}
+
+body.sigaa-ux-comprovante-solicitacoes-active #relatorio-rodape table {
+  width: 100% !important;
+  border-collapse: collapse !important;
+}
+
+@media (max-width: 768px) {
+  body.sigaa-ux-comprovante-solicitacoes-active #relatorio-container {
+    padding: 12px 10px 32px !important;
+  }
+
+  body.sigaa-ux-comprovante-solicitacoes-active #relatorio-cabecalho {
+    height: auto !important;
+    min-height: 0 !important;
+    padding: 14px !important;
+    flex-direction: column !important;
+    align-items: stretch !important;
+  }
+
+  body.sigaa-ux-comprovante-solicitacoes-active .sigaa-ux-comprovante-header-brand {
+    flex: 0 0 auto !important;
+    width: 100% !important;
+  }
+
+  body.sigaa-ux-comprovante-solicitacoes-active .sigaa-ux-comprovante-header-actions {
+    flex: 0 0 auto !important;
+    width: 100% !important;
+  }
+
+  body.sigaa-ux-comprovante-solicitacoes-active .sigaa-ux-comprovante-btn {
+    flex: 1 1 auto !important;
+    min-height: 44px !important;
+  }
+
+  body.sigaa-ux-comprovante-solicitacoes-active #relatorio table.visualizacao tr,
+  body.sigaa-ux-comprovante-solicitacoes-active #relatorio table.visualizacao th,
+  body.sigaa-ux-comprovante-solicitacoes-active #relatorio table.visualizacao td {
+    display: block !important;
+    width: 100% !important;
+  }
+
+  body.sigaa-ux-comprovante-solicitacoes-active #relatorio table.visualizacao th {
+    padding: 8px 0 2px !important;
+  }
+
+  body.sigaa-ux-comprovante-solicitacoes-active #relatorio table.visualizacao td {
+    padding: 0 0 8px !important;
+    border-bottom: 1px solid var(--sigaa-ux-line) !important;
+  }
+
+  body.sigaa-ux-comprovante-solicitacoes-active #relatorio table.visualizacao tr:last-child td {
+    border-bottom: 0 !important;
+  }
+
+  /* Cards de turmas selecionadas no mobile */
+  body.sigaa-ux-comprovante-solicitacoes-active #relatorio table.listagem thead {
+    display: none !important;
+  }
+
+  body.sigaa-ux-comprovante-solicitacoes-active #relatorio table.listagem,
+  body.sigaa-ux-comprovante-solicitacoes-active #relatorio table.listagem caption,
+  body.sigaa-ux-comprovante-solicitacoes-active #relatorio table.listagem tbody,
+  body.sigaa-ux-comprovante-solicitacoes-active #relatorio table.listagem tr,
+  body.sigaa-ux-comprovante-solicitacoes-active #relatorio table.listagem td {
+    display: block !important;
+    width: 100% !important;
+    box-sizing: border-box !important;
+  }
+
+  body.sigaa-ux-comprovante-solicitacoes-active #relatorio table.listagem tbody tr {
+    padding: 12px 14px !important;
+    border-bottom: 1px solid var(--sigaa-ux-line) !important;
+  }
+
+  body.sigaa-ux-comprovante-solicitacoes-active #relatorio table.listagem tbody tr:last-child {
+    border-bottom: 0 !important;
+  }
+
+  body.sigaa-ux-comprovante-solicitacoes-active #relatorio table.listagem tbody td {
+    display: flex !important;
+    align-items: center !important;
+    justify-content: space-between !important;
+    gap: 10px !important;
+    padding: 5px 0 !important;
+    border: 0 !important;
+    text-align: right !important;
+  }
+
+  body.sigaa-ux-comprovante-solicitacoes-active #relatorio table.listagem tbody td:first-child {
+    display: block !important;
+    text-align: left !important;
+    font-weight: 700 !important;
+    padding-bottom: 8px !important;
+  }
+
+  body.sigaa-ux-comprovante-solicitacoes-active #relatorio table.listagem tbody td[data-label]:not(:first-child)::before {
+    content: attr(data-label) !important;
+    font-size: var(--sigaa-ux-size-xs) !important;
+    font-weight: 600 !important;
+    color: var(--sigaa-ux-muted) !important;
+    text-align: left !important;
+  }
+
+  /* Grade mobile em cards por dia */
+  body.sigaa-ux-comprovante-solicitacoes-active .sigaa-ux-comprovante-horario-wrap {
+    display: none !important;
+  }
+
+  body.sigaa-ux-comprovante-solicitacoes-active .sigaa-ux-comprovante-horario-mobile {
+    display: flex !important;
+    flex-direction: column !important;
+    gap: 10px !important;
+    margin: 0 0 18px !important;
+  }
+
+  body.sigaa-ux-comprovante-solicitacoes-active .sigaa-ux-horario-day-card {
+    border: 1px solid var(--sigaa-ux-line) !important;
+    border-radius: var(--sigaa-ux-radius-md) !important;
+    background: var(--sigaa-ux-surface) !important;
+    box-shadow: var(--sigaa-ux-shadow-sm) !important;
+    overflow: hidden !important;
+  }
+
+  body.sigaa-ux-comprovante-solicitacoes-active .sigaa-ux-horario-day-head {
+    padding: 9px 14px !important;
+    background: var(--sigaa-ux-surface-soft) !important;
+    border-bottom: 1px solid var(--sigaa-ux-line) !important;
+    font-size: var(--sigaa-ux-size-sm) !important;
+    font-weight: 700 !important;
+    color: var(--sigaa-ux-brand-950) !important;
+  }
+
+  body.sigaa-ux-comprovante-solicitacoes-active .sigaa-ux-horario-day-list {
+    display: flex !important;
+    flex-direction: column !important;
+  }
+
+  body.sigaa-ux-comprovante-solicitacoes-active .sigaa-ux-horario-slot {
+    display: flex !important;
+    align-items: center !important;
+    gap: 10px !important;
+    padding: 9px 14px !important;
+    border-bottom: 1px solid var(--sigaa-ux-line) !important;
+  }
+
+  body.sigaa-ux-comprovante-solicitacoes-active .sigaa-ux-horario-slot:last-child {
+    border-bottom: 0 !important;
+  }
+
+  body.sigaa-ux-comprovante-solicitacoes-active .sigaa-ux-horario-slot-time {
+    flex: 0 0 auto !important;
+    font-size: 11.5px !important;
+    font-weight: 700 !important;
+    color: var(--sigaa-ux-ink) !important;
+    font-variant-numeric: tabular-nums !important;
+    white-space: nowrap !important;
+  }
+
+  body.sigaa-ux-comprovante-solicitacoes-active .sigaa-ux-horario-slot-info {
+    display: flex !important;
+    flex-wrap: wrap !important;
+    align-items: center !important;
+    gap: 6px !important;
+    min-width: 0 !important;
+    flex: 1 1 auto !important;
+  }
+
+  body.sigaa-ux-comprovante-solicitacoes-active .sigaa-ux-horario-slot-name {
+    font-size: 11.5px !important;
+    font-weight: 600 !important;
+    color: var(--sigaa-ux-muted) !important;
+    line-height: 1.3 !important;
+  }
+
+  body.sigaa-ux-comprovante-solicitacoes-active #relatorio-rodape tr {
+    display: flex !important;
+    flex-direction: column !important;
+    gap: 10px !important;
+    text-align: center !important;
+  }
+
+  body.sigaa-ux-comprovante-solicitacoes-active #relatorio-rodape td {
+    width: 100% !important;
+    text-align: center !important;
+  }
+}
+
+@media print {
+  .sigaa-ux-comprovante-header-brand,
+  .sigaa-ux-comprovante-header-actions,
+  .sigaa-ux-comprovante-horario-mobile,
+  .sigaa-ux-tabbar,
+  .sigaa-ux-tabbar-backdrop,
+  .sigaa-ux-tabbar-sheet {
+    display: none !important;
+  }
+
+  .sigaa-ux-comprovante-horario-wrap {
+    border: 0 !important;
+    border-radius: 0 !important;
+    box-shadow: none !important;
+    overflow: visible !important;
+  }
+
+  body.sigaa-ux-comprovante-solicitacoes-active #relatorio-rodape .voltar,
+  body.sigaa-ux-comprovante-solicitacoes-active #relatorio-rodape .naoImprimir {
+    display: none !important;
+  }
+}

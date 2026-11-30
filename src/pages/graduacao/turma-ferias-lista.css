@@ -1,0 +1,641 @@
+/* =============================================================================
+   SIGAA UX — Solicitações de Turma de Férias
+   Escopo estrito: body.sigaa-ux-turma-ferias-active
+   ============================================================================= */
+
+body.sigaa-ux-turma-ferias-active {
+  background: var(--sigaa-ux-canvas) !important;
+  color: var(--sigaa-ux-ink) !important;
+  font-family: var(--sigaa-ux-font) !important;
+  font-size: var(--sigaa-ux-size-base) !important;
+  line-height: 1.5 !important;
+  overflow-x: clip !important;
+}
+
+body.sigaa-ux-turma-ferias-active #container {
+  display: flex !important;
+  flex-direction: column !important;
+  min-height: 100vh !important;
+  width: 100% !important;
+  max-width: none !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  border: 0 !important;
+  background: transparent !important;
+}
+
+body.sigaa-ux-turma-ferias-active #cabecalho {
+  width: 100% !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  border: 0 !important;
+  background: transparent !important;
+}
+
+body.sigaa-ux-turma-ferias-active #info-sistema.sigaa-ux-system-header {
+  display: flex !important;
+  flex-wrap: wrap !important;
+  align-items: center !important;
+  gap: 12px 16px !important;
+  width: 100% !important;
+  min-height: 76px !important;
+  padding: 14px 20px !important;
+  background: var(--sigaa-ux-brand-950) !important;
+  color: #ffffff !important;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.14) !important;
+  box-shadow: var(--sigaa-ux-shadow-sm) !important;
+  box-sizing: border-box !important;
+}
+
+body.sigaa-ux-turma-ferias-active .sigaa-ux-brand-mark {
+  display: grid !important;
+  place-items: center !important;
+  flex: 0 0 44px !important;
+  width: 44px !important;
+  height: 44px !important;
+  border-radius: var(--sigaa-ux-radius-md) !important;
+  background: rgba(255, 255, 255, 0.13) !important;
+  border: 1px solid rgba(255, 255, 255, 0.22) !important;
+  overflow: hidden !important;
+}
+
+body.sigaa-ux-turma-ferias-active .sigaa-ux-brand-mark img {
+  display: block !important;
+  width: 30px !important;
+  height: 30px !important;
+  object-fit: contain !important;
+}
+
+body.sigaa-ux-turma-ferias-active .sigaa-ux-brand-copy {
+  display: grid !important;
+  gap: 2px !important;
+  flex: 1 1 280px !important;
+  min-width: 0 !important;
+}
+
+body.sigaa-ux-turma-ferias-active #info-sistema h1,
+body.sigaa-ux-turma-ferias-active #info-sistema h1 span {
+  display: block !important;
+  position: static !important;
+  width: auto !important;
+  height: auto !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  background: transparent !important;
+  color: #ffffff !important;
+  font-size: var(--sigaa-ux-size-lg) !important;
+  font-weight: 800 !important;
+  line-height: 1.2 !important;
+  text-indent: 0 !important;
+}
+
+body.sigaa-ux-turma-ferias-active #info-sistema h3 {
+  display: block !important;
+  position: static !important;
+  width: auto !important;
+  height: auto !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  color: rgba(255, 255, 255, 0.86) !important;
+  font-size: 12px !important;
+  font-weight: 500 !important;
+  line-height: 1.3 !important;
+}
+
+body.sigaa-ux-turma-ferias-active #info-sistema .dir.sigaa-ux-header-tools {
+  position: static !important;
+  display: flex !important;
+  flex-wrap: wrap !important;
+  align-items: center !important;
+  justify-content: flex-end !important;
+  gap: 8px !important;
+  width: auto !important;
+  height: auto !important;
+  margin: 0 0 0 auto !important;
+  padding: 0 !important;
+  color: #ffffff !important;
+}
+
+body.sigaa-ux-turma-ferias-active #info-sistema .sigaa-ux-accessibility-tools {
+  display: inline-flex !important;
+  align-items: center !important;
+  gap: 6px !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  border: 0 !important;
+}
+
+body.sigaa-ux-turma-ferias-active #info-sistema .sigaa-ux-accessibility-tools a {
+  display: inline-flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  min-width: 32px !important;
+  min-height: 32px !important;
+  margin: 0 !important;
+  padding: 5px 9px !important;
+  border-radius: var(--sigaa-ux-radius-md) !important;
+  background: rgba(255, 255, 255, 0.14) !important;
+  border: 1px solid rgba(255, 255, 255, 0.22) !important;
+  color: #ffffff !important;
+  font-size: 11px !important;
+  font-weight: 700 !important;
+  text-decoration: none !important;
+}
+
+body.sigaa-ux-turma-ferias-active #info-sistema #tempoSessao {
+  position: static !important;
+  padding: 5px 9px !important;
+  border-radius: var(--sigaa-ux-radius-md) !important;
+  background: rgba(255, 255, 255, 0.1) !important;
+  color: rgba(255, 255, 255, 0.88) !important;
+  font-size: 11px !important;
+  font-weight: 600 !important;
+}
+
+body.sigaa-ux-turma-ferias-active #info-sistema .sair-sistema a.sigaa-ux-exit-link {
+  display: inline-flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  min-height: 32px !important;
+  padding: 6px 12px !important;
+  border-radius: var(--sigaa-ux-radius-md) !important;
+  background: rgba(255, 255, 255, 0.16) !important;
+  border: 1px solid rgba(255, 255, 255, 0.28) !important;
+  color: #ffffff !important;
+  font-size: 11px !important;
+  font-weight: 800 !important;
+  text-decoration: none !important;
+}
+
+/* Painel do usuário */
+body.sigaa-ux-turma-ferias-active #painel-usuario.sigaa-ux-user-panel {
+  display: grid !important;
+  grid-template-columns: minmax(260px, 1fr) auto !important;
+  grid-template-areas: "identity actions" !important;
+  align-items: center !important;
+  gap: 12px 24px !important;
+  width: 100% !important;
+  margin: 0 !important;
+  padding: 13px 20px !important;
+  background: var(--sigaa-ux-surface) !important;
+  border: 0 !important;
+  border-bottom: 1px solid var(--sigaa-ux-line) !important;
+  box-shadow: var(--sigaa-ux-shadow-sm) !important;
+  box-sizing: border-box !important;
+}
+
+body.sigaa-ux-turma-ferias-active #info-usuario.sigaa-ux-user-info {
+  grid-area: identity !important;
+  display: grid !important;
+  grid-template-columns: minmax(0, 1fr) auto !important;
+  grid-template-areas: "name semester" "unit semester" !important;
+  align-items: center !important;
+  gap: 2px 14px !important;
+  width: 100% !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  background: transparent !important;
+  text-align: left !important;
+}
+
+body.sigaa-ux-turma-ferias-active .sigaa-ux-user-name {
+  grid-area: name !important;
+  margin: 0 !important;
+  color: var(--sigaa-ux-ink) !important;
+  font-size: var(--sigaa-ux-size-base) !important;
+  font-weight: 800 !important;
+}
+
+body.sigaa-ux-turma-ferias-active .sigaa-ux-user-unit {
+  grid-area: unit !important;
+  margin: 0 !important;
+  color: var(--sigaa-ux-muted) !important;
+  font-size: 11px !important;
+}
+
+body.sigaa-ux-turma-ferias-active .sigaa-ux-semester {
+  grid-area: semester !important;
+  justify-self: end !important;
+  margin: 0 !important;
+  padding: 7px 10px !important;
+  border: 1px solid var(--sigaa-ux-line) !important;
+  border-radius: var(--sigaa-ux-radius-md) !important;
+  background: var(--sigaa-ux-brand-50) !important;
+  color: var(--sigaa-ux-muted) !important;
+  font-size: 11px !important;
+  white-space: nowrap !important;
+}
+
+body.sigaa-ux-turma-ferias-active .sigaa-ux-semester strong {
+  color: var(--sigaa-ux-ink) !important;
+}
+
+body.sigaa-ux-turma-ferias-active #menu-usuario.sigaa-ux-user-actions {
+  grid-area: actions !important;
+  display: block !important;
+  float: none !important;
+  min-width: 0 !important;
+  width: auto !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  background: transparent !important;
+}
+
+body.sigaa-ux-turma-ferias-active .sigaa-ux-user-actions ul {
+  display: flex !important;
+  flex-direction: row !important;
+  flex-wrap: wrap !important;
+  align-items: center !important;
+  justify-content: flex-end !important;
+  gap: 7px !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  list-style: none !important;
+}
+
+body.sigaa-ux-turma-ferias-active .sigaa-ux-user-action {
+  display: block !important;
+  float: none !important;
+  width: auto !important;
+  margin: 0 !important;
+  padding: 0 !important;
+}
+
+body.sigaa-ux-turma-ferias-active .sigaa-ux-user-action-icon {
+  display: block !important;
+  width: 16px !important;
+  height: 16px !important;
+  margin-right: 6px !important;
+  color: var(--sigaa-ux-brand-500) !important;
+  stroke: currentColor !important;
+}
+
+body.sigaa-ux-turma-ferias-active .sigaa-ux-user-action-link {
+  display: inline-flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  min-height: 36px !important;
+  padding: 8px 11px !important;
+  border: 1px solid var(--sigaa-ux-line) !important;
+  border-radius: var(--sigaa-ux-radius-md) !important;
+  background: var(--sigaa-ux-surface) !important;
+  color: var(--sigaa-ux-ink) !important;
+  font-size: 11px !important;
+  font-weight: 650 !important;
+  text-decoration: none !important;
+  white-space: nowrap !important;
+  box-shadow: var(--sigaa-ux-shadow-sm) !important;
+}
+
+body.sigaa-ux-turma-ferias-active .sigaa-ux-user-action-link:hover,
+body.sigaa-ux-turma-ferias-active .sigaa-ux-user-action-link:focus-visible {
+  border-color: var(--sigaa-ux-brand-200) !important;
+  background: var(--sigaa-ux-brand-100) !important;
+  color: var(--sigaa-ux-brand-900) !important;
+}
+
+body.sigaa-ux-turma-ferias-active .sigaa-ux-user-action-link font {
+  color: #b54747 !important;
+  margin-left: 3px !important;
+}
+
+body.sigaa-ux-turma-ferias-active #menu-principal,
+body.sigaa-ux-turma-ferias-active #menu-dropdown {
+  display: none !important;
+}
+
+/* Conteúdo */
+body.sigaa-ux-turma-ferias-active #conteudo {
+  width: 100% !important;
+  max-width: 1120px !important;
+  min-width: 0 !important;
+  margin: 20px auto 32px !important;
+  padding: 0 16px !important;
+  background: transparent !important;
+  border: 0 !important;
+  box-sizing: border-box !important;
+}
+
+body.sigaa-ux-turma-ferias-active #conteudo > h2 {
+  margin: 0 0 16px !important;
+  padding: 14px 18px !important;
+  border: 1px solid var(--sigaa-ux-line) !important;
+  border-radius: var(--sigaa-ux-radius-lg) !important;
+  background: var(--sigaa-ux-surface) !important;
+  box-shadow: var(--sigaa-ux-shadow-sm) !important;
+  font-size: var(--sigaa-ux-size-md) !important;
+  font-weight: 700 !important;
+  color: var(--sigaa-ux-ink) !important;
+  text-align: left !important;
+}
+
+body.sigaa-ux-turma-ferias-active #conteudo > h2 a {
+  color: var(--sigaa-ux-brand-950) !important;
+  text-decoration: none !important;
+}
+
+body.sigaa-ux-turma-ferias-active #conteudo > h2 a:hover {
+  text-decoration: underline !important;
+}
+
+/* Descrição da operação */
+body.sigaa-ux-turma-ferias-active .descricaoOperacao {
+  width: 100% !important;
+  margin: 0 0 16px !important;
+  padding: 16px 18px !important;
+  border: 1px solid var(--sigaa-ux-line) !important;
+  border-left: 4px solid var(--sigaa-ux-brand-950) !important;
+  border-radius: var(--sigaa-ux-radius-lg) !important;
+  background: var(--sigaa-ux-surface) !important;
+  box-shadow: var(--sigaa-ux-shadow-sm) !important;
+  color: var(--sigaa-ux-ink) !important;
+  font-size: var(--sigaa-ux-size-sm) !important;
+  line-height: 1.55 !important;
+  text-align: left !important;
+  box-sizing: border-box !important;
+}
+
+body.sigaa-ux-turma-ferias-active .descricaoOperacao p {
+  margin: 0 0 8px !important;
+}
+
+body.sigaa-ux-turma-ferias-active .descricaoOperacao p:last-child {
+  margin-bottom: 0 !important;
+}
+
+body.sigaa-ux-turma-ferias-active .descricaoOperacao br {
+  display: none !important;
+}
+
+body.sigaa-ux-turma-ferias-active .descricaoOperacao ul {
+  display: grid !important;
+  grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+  gap: 8px 12px !important;
+  margin: 10px 0 12px !important;
+  padding: 0 !important;
+  list-style: none !important;
+}
+
+body.sigaa-ux-turma-ferias-active .descricaoOperacao li {
+  display: block !important;
+  list-style: none !important;
+  margin: 0 !important;
+  padding: 10px 12px !important;
+  border: 1px solid var(--sigaa-ux-line) !important;
+  border-radius: var(--sigaa-ux-radius-md) !important;
+  background: var(--sigaa-ux-surface-soft) !important;
+  font-size: var(--sigaa-ux-size-xs) !important;
+  color: var(--sigaa-ux-muted) !important;
+}
+
+body.sigaa-ux-turma-ferias-active .descricaoOperacao li b {
+  display: block !important;
+  margin-bottom: 2px !important;
+  color: var(--sigaa-ux-brand-950) !important;
+  font-size: var(--sigaa-ux-size-sm) !important;
+}
+
+/* Legenda .infoAltRem */
+body.sigaa-ux-turma-ferias-active .infoAltRem {
+  display: flex !important;
+  align-items: center !important;
+  gap: 8px !important;
+  width: 100% !important;
+  margin: 0 0 12px !important;
+  padding: 10px 14px !important;
+  border: 1px solid var(--sigaa-ux-line) !important;
+  border-radius: var(--sigaa-ux-radius-md) !important;
+  background: var(--sigaa-ux-surface) !important;
+  color: var(--sigaa-ux-muted) !important;
+  font-size: var(--sigaa-ux-size-sm) !important;
+  font-weight: 600 !important;
+  box-sizing: border-box !important;
+}
+
+body.sigaa-ux-turma-ferias-active .infoAltRem .sigaa-ux-icon {
+  display: inline-flex !important;
+  color: var(--sigaa-ux-error, #b52b2b) !important;
+}
+
+body.sigaa-ux-turma-ferias-active .infoAltRem .sigaa-ux-icon svg {
+  width: 17px !important;
+  height: 17px !important;
+  stroke: currentColor !important;
+}
+
+/* Estado vazio */
+body.sigaa-ux-turma-ferias-active .sigaa-ux-turma-ferias-empty {
+  display: flex !important;
+  flex-direction: column !important;
+  align-items: center !important;
+  justify-content: center !important;
+  gap: 10px !important;
+  padding: 28px 20px !important;
+  border: 1px solid var(--sigaa-ux-line) !important;
+  border-radius: var(--sigaa-ux-radius-lg) !important;
+  background: var(--sigaa-ux-surface) !important;
+  box-shadow: var(--sigaa-ux-shadow-sm) !important;
+  color: var(--sigaa-ux-muted) !important;
+  font-size: var(--sigaa-ux-size-sm) !important;
+  font-style: normal !important;
+  font-weight: 600 !important;
+  text-align: center !important;
+}
+
+body.sigaa-ux-turma-ferias-active .sigaa-ux-turma-ferias-empty .sigaa-ux-icon {
+  display: inline-flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  width: 44px !important;
+  height: 44px !important;
+  border-radius: 999px !important;
+  background: var(--sigaa-ux-brand-50) !important;
+  color: var(--sigaa-ux-brand-950) !important;
+}
+
+body.sigaa-ux-turma-ferias-active .sigaa-ux-turma-ferias-empty .sigaa-ux-icon svg {
+  width: 22px !important;
+  height: 22px !important;
+  stroke: currentColor !important;
+}
+
+/* Listagem caso existam solicitações */
+body.sigaa-ux-turma-ferias-active table.listagem {
+  width: 100% !important;
+  margin: 0 !important;
+  border-collapse: separate !important;
+  border-spacing: 0 !important;
+  border: 1px solid var(--sigaa-ux-line) !important;
+  border-radius: var(--sigaa-ux-radius-lg) !important;
+  background: var(--sigaa-ux-surface) !important;
+  box-shadow: var(--sigaa-ux-shadow-sm) !important;
+  overflow: hidden !important;
+}
+
+body.sigaa-ux-turma-ferias-active table.listagem caption {
+  padding: 12px 16px !important;
+  background: var(--sigaa-ux-brand-950) !important;
+  color: var(--sigaa-ux-surface) !important;
+  font-size: var(--sigaa-ux-size-md) !important;
+  font-weight: 700 !important;
+  text-align: left !important;
+}
+
+body.sigaa-ux-turma-ferias-active table.listagem thead th {
+  padding: 10px 14px !important;
+  background: var(--sigaa-ux-surface-soft) !important;
+  border-bottom: 1px solid var(--sigaa-ux-line) !important;
+  color: var(--sigaa-ux-muted) !important;
+  font-size: var(--sigaa-ux-size-xs) !important;
+  font-weight: 700 !important;
+  text-transform: uppercase !important;
+  text-align: left !important;
+}
+
+body.sigaa-ux-turma-ferias-active table.listagem tbody tr {
+  background: var(--sigaa-ux-surface) !important;
+}
+
+body.sigaa-ux-turma-ferias-active table.listagem tbody td {
+  padding: 11px 14px !important;
+  border-bottom: 1px solid var(--sigaa-ux-line) !important;
+  background: transparent !important;
+  font-size: var(--sigaa-ux-size-sm) !important;
+  color: var(--sigaa-ux-ink) !important;
+  vertical-align: middle !important;
+}
+
+body.sigaa-ux-turma-ferias-active table.listagem tbody tr:last-child td {
+  border-bottom: 0 !important;
+}
+
+body.sigaa-ux-turma-ferias-active .sigaa-ux-action-icon-btn {
+  display: inline-flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  min-width: 36px !important;
+  min-height: 36px !important;
+  border-radius: var(--sigaa-ux-radius-md) !important;
+  color: var(--sigaa-ux-error, #b52b2b) !important;
+  text-decoration: none !important;
+}
+
+body.sigaa-ux-turma-ferias-active .sigaa-ux-action-icon-btn:hover {
+  background: rgba(181, 43, 43, 0.1) !important;
+}
+
+/* Botão voltar + Rodapé */
+body.sigaa-ux-turma-ferias-active .sigaa-ux-turma-ferias-back-btn {
+  display: inline-flex !important;
+  align-items: center !important;
+  gap: 8px !important;
+  min-height: 40px !important;
+  padding: 8px 16px !important;
+  border: 1px solid var(--sigaa-ux-line) !important;
+  border-radius: var(--sigaa-ux-radius-md) !important;
+  background: var(--sigaa-ux-surface) !important;
+  color: var(--sigaa-ux-ink) !important;
+  font-size: var(--sigaa-ux-size-sm) !important;
+  font-weight: 600 !important;
+  text-decoration: none !important;
+  box-shadow: var(--sigaa-ux-shadow-sm) !important;
+}
+
+body.sigaa-ux-turma-ferias-active .sigaa-ux-turma-ferias-back-btn svg {
+  width: 16px !important;
+  height: 16px !important;
+  stroke: currentColor !important;
+}
+
+body.sigaa-ux-turma-ferias-active #rodape {
+  margin: auto 0 0 !important;
+  width: 100% !important;
+  padding: 14px 16px !important;
+  border: 0 !important;
+  border-top: 1px solid var(--sigaa-ux-line) !important;
+  background: var(--sigaa-ux-surface) !important;
+  color: var(--sigaa-ux-muted) !important;
+  font-size: var(--sigaa-ux-size-xs) !important;
+  text-align: center !important;
+}
+
+body.sigaa-ux-turma-ferias-active #rodape p,
+body.sigaa-ux-turma-ferias-active #rodape a {
+  color: var(--sigaa-ux-muted) !important;
+}
+
+@media (max-width: 1120px) {
+  body.sigaa-ux-turma-ferias-active #painel-usuario.sigaa-ux-user-panel {
+    grid-template-columns: minmax(0, 1fr) !important;
+    grid-template-areas: "identity" "actions" !important;
+    gap: 12px !important;
+  }
+
+  body.sigaa-ux-turma-ferias-active .sigaa-ux-user-actions ul {
+    justify-content: flex-start !important;
+  }
+}
+
+@media (max-width: 768px) {
+  body.sigaa-ux-turma-ferias-active #conteudo {
+    margin: 12px auto 24px !important;
+    padding: 0 10px !important;
+  }
+
+  body.sigaa-ux-turma-ferias-active .descricaoOperacao ul {
+    grid-template-columns: minmax(0, 1fr) !important;
+  }
+
+  body.sigaa-ux-turma-ferias-active table.listagem thead {
+    display: none !important;
+  }
+
+  body.sigaa-ux-turma-ferias-active table.listagem,
+  body.sigaa-ux-turma-ferias-active table.listagem caption,
+  body.sigaa-ux-turma-ferias-active table.listagem tbody {
+    display: block !important;
+    width: 100% !important;
+    box-sizing: border-box !important;
+  }
+
+  body.sigaa-ux-turma-ferias-active table.listagem tbody {
+    padding: 10px !important;
+    display: flex !important;
+    flex-direction: column !important;
+    gap: 10px !important;
+  }
+
+  body.sigaa-ux-turma-ferias-active table.listagem tbody tr {
+    display: grid !important;
+    grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+    gap: 8px 12px !important;
+    padding: 12px 14px !important;
+    border: 1px solid var(--sigaa-ux-line) !important;
+    border-radius: var(--sigaa-ux-radius-md) !important;
+    box-shadow: var(--sigaa-ux-shadow-sm) !important;
+  }
+
+  body.sigaa-ux-turma-ferias-active table.listagem tbody td {
+    display: flex !important;
+    flex-direction: column !important;
+    align-items: flex-start !important;
+    width: 100% !important;
+    padding: 2px 0 !important;
+    border: 0 !important;
+    background: transparent !important;
+  }
+
+  body.sigaa-ux-turma-ferias-active table.listagem tbody td[data-label]::before {
+    content: attr(data-label) !important;
+    font-size: 10.5px !important;
+    font-weight: 700 !important;
+    text-transform: uppercase !important;
+    color: var(--sigaa-ux-muted) !important;
+    margin-bottom: 2px !important;
+  }
+
+  body.sigaa-ux-turma-ferias-active .sigaa-ux-action-icon-btn {
+    min-width: 44px !important;
+    min-height: 44px !important;
+  }
+}
