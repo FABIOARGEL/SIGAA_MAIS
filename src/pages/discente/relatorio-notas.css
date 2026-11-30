@@ -1,0 +1,598 @@
+/* =============================================================================
+   SIGAA UX — Relatório de Notas do Aluno(a)
+   Escopo estrito: body.sigaa-ux-relatorio-notas-active
+   ============================================================================= */
+
+body.sigaa-ux-relatorio-notas-active {
+  background: var(--sigaa-ux-canvas) !important;
+  color: var(--sigaa-ux-ink) !important;
+  font-family: var(--sigaa-ux-font) !important;
+  font-size: var(--sigaa-ux-size-base) !important;
+  line-height: 1.5 !important;
+  overflow-x: clip !important;
+}
+
+body.sigaa-ux-relatorio-notas-active #relatorio-paisagem-container {
+  width: 100% !important;
+  max-width: 1120px !important;
+  min-width: 0 !important;
+  margin: 0 auto !important;
+  padding: 20px 16px 40px !important;
+  background: transparent !important;
+  border: 0 !important;
+  box-shadow: none !important;
+  box-sizing: border-box !important;
+}
+
+/* Cabeçalho institucional moderno */
+body.sigaa-ux-relatorio-notas-active #relatorio-cabecalho {
+  display: flex !important;
+  flex-wrap: wrap !important;
+  align-items: center !important;
+  justify-content: space-between !important;
+  gap: 14px !important;
+  margin: 0 0 18px !important;
+  padding: 16px 20px !important;
+  background: var(--sigaa-ux-brand-950) !important;
+  color: var(--sigaa-ux-surface) !important;
+  border: 0 !important;
+  border-radius: var(--sigaa-ux-radius-lg) !important;
+  box-shadow: var(--sigaa-ux-shadow-sm) !important;
+}
+
+body.sigaa-ux-relatorio-notas-active #relatorio-cabecalho #ufrn,
+body.sigaa-ux-relatorio-notas-active #relatorio-cabecalho #sinfo,
+body.sigaa-ux-relatorio-notas-active #relatorio-cabecalho #texto {
+  display: none !important;
+}
+
+body.sigaa-ux-relatorio-notas-active .sigaa-ux-notas-header-brand {
+  display: flex !important;
+  align-items: center !important;
+  gap: 12px !important;
+  min-width: 0 !important;
+  flex: 1 1 260px !important;
+}
+
+body.sigaa-ux-relatorio-notas-active .sigaa-ux-notas-logo {
+  display: inline-flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  width: 42px !important;
+  height: 42px !important;
+  border-radius: var(--sigaa-ux-radius-md) !important;
+  background: rgba(255, 255, 255, 0.14) !important;
+  flex-shrink: 0 !important;
+}
+
+body.sigaa-ux-relatorio-notas-active .sigaa-ux-notas-logo img {
+  width: 28px !important;
+  height: 28px !important;
+  object-fit: contain !important;
+  display: block !important;
+}
+
+body.sigaa-ux-relatorio-notas-active .sigaa-ux-notas-brand-text {
+  display: flex !important;
+  flex-direction: column !important;
+  gap: 2px !important;
+  min-width: 0 !important;
+}
+
+body.sigaa-ux-relatorio-notas-active .sigaa-ux-notas-brand-title {
+  margin: 0 !important;
+  font-size: var(--sigaa-ux-size-lg) !important;
+  font-weight: 700 !important;
+  color: var(--sigaa-ux-surface) !important;
+  line-height: 1.25 !important;
+}
+
+body.sigaa-ux-relatorio-notas-active .sigaa-ux-notas-brand-sub {
+  margin: 0 !important;
+  font-size: var(--sigaa-ux-size-sm) !important;
+  color: rgba(255, 255, 255, 0.86) !important;
+  line-height: 1.3 !important;
+}
+
+body.sigaa-ux-relatorio-notas-active .sigaa-ux-notas-header-actions {
+  display: flex !important;
+  flex-wrap: wrap !important;
+  align-items: center !important;
+  gap: 8px !important;
+}
+
+body.sigaa-ux-relatorio-notas-active .sigaa-ux-notas-btn {
+  display: inline-flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  gap: 7px !important;
+  min-height: 40px !important;
+  padding: 8px 14px !important;
+  border-radius: var(--sigaa-ux-radius-md) !important;
+  font-family: var(--sigaa-ux-font) !important;
+  font-size: var(--sigaa-ux-size-sm) !important;
+  font-weight: 600 !important;
+  text-decoration: none !important;
+  cursor: pointer !important;
+  transition: background var(--sigaa-ux-transition), border-color var(--sigaa-ux-transition), color var(--sigaa-ux-transition) !important;
+}
+
+body.sigaa-ux-relatorio-notas-active .sigaa-ux-notas-btn.is-header {
+  border: 1px solid rgba(255, 255, 255, 0.25) !important;
+  background: rgba(255, 255, 255, 0.12) !important;
+  color: var(--sigaa-ux-surface) !important;
+}
+
+body.sigaa-ux-relatorio-notas-active .sigaa-ux-notas-btn.is-header:hover {
+  background: rgba(255, 255, 255, 0.22) !important;
+  border-color: rgba(255, 255, 255, 0.45) !important;
+}
+
+body.sigaa-ux-relatorio-notas-active .sigaa-ux-notas-btn.is-surface {
+  border: 1px solid var(--sigaa-ux-line) !important;
+  background: var(--sigaa-ux-surface) !important;
+  color: var(--sigaa-ux-ink) !important;
+}
+
+body.sigaa-ux-relatorio-notas-active .sigaa-ux-notas-btn.is-surface:hover {
+  background: var(--sigaa-ux-brand-50) !important;
+  border-color: var(--sigaa-ux-brand-950) !important;
+  color: var(--sigaa-ux-brand-950) !important;
+}
+
+body.sigaa-ux-relatorio-notas-active .sigaa-ux-notas-btn:focus-visible {
+  outline: 2px solid var(--sigaa-ux-focus-color) !important;
+  outline-offset: 2px !important;
+}
+
+body.sigaa-ux-relatorio-notas-active .sigaa-ux-notas-btn.is-header:focus-visible {
+  outline: 2px solid var(--sigaa-ux-surface) !important;
+  outline-offset: 2px !important;
+}
+
+body.sigaa-ux-relatorio-notas-active .sigaa-ux-notas-btn .sigaa-ux-icon svg {
+  width: 16px !important;
+  height: 16px !important;
+  display: block !important;
+  stroke: currentColor !important;
+}
+
+/* Título + Identificação do Discente */
+body.sigaa-ux-relatorio-notas-active #relatorio {
+  margin: 0 !important;
+  padding: 0 !important;
+  background: transparent !important;
+  border: 0 !important;
+}
+
+body.sigaa-ux-relatorio-notas-active #relatorio > br,
+body.sigaa-ux-relatorio-notas-active #relatorio .notas > br {
+  display: none !important;
+}
+
+body.sigaa-ux-relatorio-notas-active #relatorio > h3 {
+  margin: 0 0 14px !important;
+  padding: 0 !important;
+  border: 0 !important;
+  background: transparent !important;
+  font-family: var(--sigaa-ux-font) !important;
+  font-size: 20px !important;
+  font-weight: 700 !important;
+  font-variant: normal !important;
+  text-transform: none !important;
+  text-align: left !important;
+  color: var(--sigaa-ux-ink) !important;
+}
+
+body.sigaa-ux-relatorio-notas-active #identificacao {
+  width: 100% !important;
+  margin: 0 0 18px !important;
+  padding: 14px 18px !important;
+  border: 1px solid var(--sigaa-ux-line) !important;
+  border-radius: var(--sigaa-ux-radius-lg) !important;
+  background: var(--sigaa-ux-surface) !important;
+  box-shadow: var(--sigaa-ux-shadow-sm) !important;
+  border-collapse: separate !important;
+}
+
+body.sigaa-ux-relatorio-notas-active #identificacao td:first-child:has(img[src*="celular.jpg"]),
+body.sigaa-ux-relatorio-notas-active #identificacao img[src*="celular.jpg"] {
+  display: none !important;
+}
+
+body.sigaa-ux-relatorio-notas-active #identificacao th,
+body.sigaa-ux-relatorio-notas-active #identificacao td {
+  padding: 4px 10px 4px 0 !important;
+  border: 0 !important;
+  font-family: var(--sigaa-ux-font) !important;
+  font-size: var(--sigaa-ux-size-base) !important;
+  color: var(--sigaa-ux-ink) !important;
+  text-align: left !important;
+}
+
+body.sigaa-ux-relatorio-notas-active #identificacao th {
+  color: var(--sigaa-ux-muted) !important;
+  font-weight: 600 !important;
+  white-space: nowrap !important;
+  width: 90px !important;
+}
+
+body.sigaa-ux-relatorio-notas-active #identificacao td {
+  font-weight: 700 !important;
+}
+
+/* Cards de notas por período */
+body.sigaa-ux-relatorio-notas-active .notas {
+  display: flex !important;
+  flex-direction: column !important;
+  gap: 18px !important;
+}
+
+body.sigaa-ux-relatorio-notas-active .sigaa-ux-notas-period-card {
+  border: 1px solid var(--sigaa-ux-line) !important;
+  border-radius: var(--sigaa-ux-radius-lg) !important;
+  background: var(--sigaa-ux-surface) !important;
+  box-shadow: var(--sigaa-ux-shadow-sm) !important;
+  overflow: hidden !important;
+}
+
+body.sigaa-ux-relatorio-notas-active .sigaa-ux-notas-period-head {
+  padding: 12px 16px !important;
+  background: var(--sigaa-ux-brand-950) !important;
+  color: var(--sigaa-ux-surface) !important;
+  font-family: var(--sigaa-ux-font) !important;
+  font-size: var(--sigaa-ux-size-md) !important;
+  font-weight: 700 !important;
+  text-align: left !important;
+}
+
+body.sigaa-ux-relatorio-notas-active .sigaa-ux-notas-table-scroll {
+  width: 100% !important;
+  overflow-x: auto !important;
+  -webkit-overflow-scrolling: touch !important;
+}
+
+body.sigaa-ux-relatorio-notas-active table.tabelaRelatorio {
+  width: 100% !important;
+  min-width: 680px !important;
+  margin: 0 !important;
+  border-collapse: collapse !important;
+  border: 0 !important;
+  background: var(--sigaa-ux-surface) !important;
+  box-shadow: none !important;
+}
+
+body.sigaa-ux-relatorio-notas-active table.tabelaRelatorio caption {
+  display: none !important;
+}
+
+body.sigaa-ux-relatorio-notas-active table.tabelaRelatorio thead th {
+  padding: 10px 10px !important;
+  background: var(--sigaa-ux-surface-soft) !important;
+  color: var(--sigaa-ux-muted) !important;
+  border: 0 !important;
+  border-bottom: 1px solid var(--sigaa-ux-line) !important;
+  font-family: var(--sigaa-ux-font) !important;
+  font-size: 11px !important;
+  font-weight: 700 !important;
+  text-transform: uppercase !important;
+  letter-spacing: 0.03em !important;
+}
+
+body.sigaa-ux-relatorio-notas-active table.tabelaRelatorio tbody tr {
+  background: var(--sigaa-ux-surface) !important;
+  transition: background var(--sigaa-ux-transition) !important;
+}
+
+body.sigaa-ux-relatorio-notas-active table.tabelaRelatorio tbody tr:hover {
+  background: var(--sigaa-ux-brand-50) !important;
+}
+
+body.sigaa-ux-relatorio-notas-active table.tabelaRelatorio tbody td {
+  padding: 11px 10px !important;
+  border: 0 !important;
+  border-right: 0 !important;
+  border-bottom: 1px solid var(--sigaa-ux-line) !important;
+  font-family: var(--sigaa-ux-font) !important;
+  font-size: var(--sigaa-ux-size-sm) !important;
+  color: var(--sigaa-ux-ink) !important;
+  vertical-align: middle !important;
+}
+
+body.sigaa-ux-relatorio-notas-active table.tabelaRelatorio tbody tr:last-child td {
+  border-bottom: 0 !important;
+}
+
+body.sigaa-ux-relatorio-notas-active table.tabelaRelatorio tbody td:nth-child(2) {
+  font-weight: 600 !important;
+  white-space: normal !important;
+}
+
+body.sigaa-ux-relatorio-notas-active table.tabelaRelatorio td.nota,
+body.sigaa-ux-relatorio-notas-active table.tabelaRelatorio th.nota {
+  width: auto !important;
+  text-align: center !important;
+  font-variant-numeric: tabular-nums !important;
+}
+
+body.sigaa-ux-relatorio-notas-active table.tabelaRelatorio td.situacao,
+body.sigaa-ux-relatorio-notas-active table.tabelaRelatorio th.situacao {
+  width: auto !important;
+  text-align: center !important;
+}
+
+body.sigaa-ux-relatorio-notas-active .sigaa-ux-nota-badge {
+  display: inline-flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  padding: 3px 10px !important;
+  border-radius: 9999px !important;
+  font-size: 11px !important;
+  font-weight: 700 !important;
+  letter-spacing: 0.02em !important;
+  white-space: nowrap !important;
+}
+
+body.sigaa-ux-relatorio-notas-active .sigaa-ux-nota-badge.is-approved {
+  background: var(--sigaa-ux-brand-50) !important;
+  color: var(--sigaa-ux-brand-950) !important;
+  border: 1px solid var(--sigaa-ux-brand-200) !important;
+}
+
+body.sigaa-ux-relatorio-notas-active .sigaa-ux-nota-badge.is-failed {
+  background: #fef2f2 !important;
+  color: var(--sigaa-ux-error) !important;
+  border: 1px solid #fecaca !important;
+}
+
+body.sigaa-ux-relatorio-notas-active .sigaa-ux-nota-badge.is-pending {
+  background: var(--sigaa-ux-surface-soft) !important;
+  color: var(--sigaa-ux-muted) !important;
+  border: 1px solid var(--sigaa-ux-line) !important;
+}
+
+/* Rodapé limpo */
+body.sigaa-ux-relatorio-notas-active #relatorio-rodape {
+  margin: 20px 0 0 !important;
+  padding: 14px 18px !important;
+  background: var(--sigaa-ux-surface) !important;
+  border: 1px solid var(--sigaa-ux-line) !important;
+  border-radius: var(--sigaa-ux-radius-lg) !important;
+  box-shadow: var(--sigaa-ux-shadow-sm) !important;
+}
+
+body.sigaa-ux-relatorio-notas-active #relatorio-rodape table {
+  width: 100% !important;
+  border-collapse: collapse !important;
+}
+
+body.sigaa-ux-relatorio-notas-active #relatorio-rodape td {
+  font-family: var(--sigaa-ux-font) !important;
+  font-size: var(--sigaa-ux-size-xs) !important;
+  color: var(--sigaa-ux-muted) !important;
+  vertical-align: middle !important;
+}
+
+/* Responsividade Mobile */
+@media (max-width: 768px) {
+  body.sigaa-ux-relatorio-notas-active #relatorio-paisagem-container {
+    padding: 12px 10px 28px !important;
+  }
+
+  body.sigaa-ux-relatorio-notas-active #relatorio-cabecalho {
+    height: auto !important;
+    min-height: 0 !important;
+    padding: 14px !important;
+    flex-direction: column !important;
+    align-items: stretch !important;
+  }
+
+  body.sigaa-ux-relatorio-notas-active .sigaa-ux-notas-header-brand {
+    flex: 0 0 auto !important;
+    width: 100% !important;
+  }
+
+  body.sigaa-ux-relatorio-notas-active .sigaa-ux-notas-header-actions {
+    flex: 0 0 auto !important;
+    width: 100% !important;
+  }
+
+  body.sigaa-ux-relatorio-notas-active .sigaa-ux-notas-btn {
+    flex: 1 1 auto !important;
+    min-height: 44px !important;
+  }
+
+  body.sigaa-ux-relatorio-notas-active #identificacao {
+    padding: 12px 14px !important;
+  }
+
+  body.sigaa-ux-relatorio-notas-active #identificacao table,
+  body.sigaa-ux-relatorio-notas-active #identificacao tbody,
+  body.sigaa-ux-relatorio-notas-active #identificacao tr,
+  body.sigaa-ux-relatorio-notas-active #identificacao th,
+  body.sigaa-ux-relatorio-notas-active #identificacao td {
+    display: block !important;
+    width: 100% !important;
+    padding: 2px 0 !important;
+  }
+
+  body.sigaa-ux-relatorio-notas-active .sigaa-ux-notas-period-card {
+    border: 0 !important;
+    background: transparent !important;
+    box-shadow: none !important;
+    overflow: visible !important;
+  }
+
+  body.sigaa-ux-relatorio-notas-active .sigaa-ux-notas-period-head {
+    border-radius: var(--sigaa-ux-radius-md) !important;
+    margin-bottom: 10px !important;
+  }
+
+  body.sigaa-ux-relatorio-notas-active .sigaa-ux-notas-table-scroll {
+    overflow-x: visible !important;
+  }
+
+  body.sigaa-ux-relatorio-notas-active table.tabelaRelatorio {
+    width: 100% !important;
+    min-width: 0 !important;
+    background: transparent !important;
+  }
+
+  body.sigaa-ux-relatorio-notas-active table.tabelaRelatorio thead {
+    display: none !important;
+  }
+
+  body.sigaa-ux-relatorio-notas-active table.tabelaRelatorio tbody {
+    display: flex !important;
+    flex-direction: column !important;
+    gap: 10px !important;
+  }
+
+  body.sigaa-ux-relatorio-notas-active table.tabelaRelatorio tbody tr {
+    display: grid !important;
+    grid-template-columns: repeat(3, minmax(0, 1fr)) !important;
+    gap: 0 !important;
+    border: 1px solid var(--sigaa-ux-line) !important;
+    border-radius: var(--sigaa-ux-radius-md) !important;
+    background: var(--sigaa-ux-surface) !important;
+    box-shadow: var(--sigaa-ux-shadow-sm) !important;
+    overflow: hidden !important;
+  }
+
+  body.sigaa-ux-relatorio-notas-active table.tabelaRelatorio tbody tr:last-child {
+    border-bottom: 1px solid var(--sigaa-ux-line) !important;
+  }
+
+  /* Linha 1: Nome completo da disciplina */
+  body.sigaa-ux-relatorio-notas-active table.tabelaRelatorio tbody td:nth-child(2) {
+    grid-column: 1 / 4 !important;
+    grid-row: 1 !important;
+    padding: 12px 14px 8px !important;
+    border-bottom: 0 !important;
+    font-size: var(--sigaa-ux-size-md) !important;
+    font-weight: 700 !important;
+    line-height: 1.35 !important;
+    color: var(--sigaa-ux-ink) !important;
+    min-width: 0 !important;
+  }
+
+  /* Linha 2: Código + Badge de situação na mesma faixa contínua */
+  body.sigaa-ux-relatorio-notas-active table.tabelaRelatorio tbody td:nth-child(1) {
+    grid-column: 1 / 2 !important;
+    grid-row: 2 !important;
+    display: flex !important;
+    align-items: center !important;
+    padding: 8px 8px 8px 14px !important;
+    border-top: 1px solid var(--sigaa-ux-line) !important;
+    border-bottom: 1px solid var(--sigaa-ux-line) !important;
+    background: var(--sigaa-ux-surface-soft) !important;
+    font-size: var(--sigaa-ux-size-sm) !important;
+    font-weight: 600 !important;
+    color: var(--sigaa-ux-muted) !important;
+  }
+
+  body.sigaa-ux-relatorio-notas-active table.tabelaRelatorio tbody td.situacao {
+    grid-column: 2 / 4 !important;
+    grid-row: 2 !important;
+    display: flex !important;
+    align-items: center !important;
+    justify-content: flex-end !important;
+    padding: 8px 14px 8px 8px !important;
+    border-top: 1px solid var(--sigaa-ux-line) !important;
+    border-bottom: 1px solid var(--sigaa-ux-line) !important;
+    background: var(--sigaa-ux-surface-soft) !important;
+  }
+
+  /* Linhas 3 e 4: grade 3x2 legível com nomes por extenso */
+  body.sigaa-ux-relatorio-notas-active table.tabelaRelatorio tbody td.nota {
+    display: flex !important;
+    flex-direction: column !important;
+    align-items: center !important;
+    justify-content: center !important;
+    padding: 10px 6px !important;
+    border-right: 1px solid var(--sigaa-ux-line) !important;
+    border-bottom: 1px solid var(--sigaa-ux-line) !important;
+    font-size: var(--sigaa-ux-size-md) !important;
+    font-weight: 700 !important;
+    text-align: center !important;
+    color: var(--sigaa-ux-ink) !important;
+  }
+
+  body.sigaa-ux-relatorio-notas-active table.tabelaRelatorio tbody td:nth-child(3),
+  body.sigaa-ux-relatorio-notas-active table.tabelaRelatorio tbody td:nth-child(4),
+  body.sigaa-ux-relatorio-notas-active table.tabelaRelatorio tbody td:nth-child(5) {
+    grid-row: 3 !important;
+  }
+
+  body.sigaa-ux-relatorio-notas-active table.tabelaRelatorio tbody td:nth-child(6),
+  body.sigaa-ux-relatorio-notas-active table.tabelaRelatorio tbody td:nth-child(7),
+  body.sigaa-ux-relatorio-notas-active table.tabelaRelatorio tbody td:nth-child(8) {
+    grid-row: 4 !important;
+    border-bottom: 0 !important;
+  }
+
+  body.sigaa-ux-relatorio-notas-active table.tabelaRelatorio tbody td:nth-child(5),
+  body.sigaa-ux-relatorio-notas-active table.tabelaRelatorio tbody td:nth-child(8) {
+    border-right: 0 !important;
+  }
+
+  body.sigaa-ux-relatorio-notas-active table.tabelaRelatorio tbody td.is-result {
+    background: var(--sigaa-ux-brand-50) !important;
+    color: var(--sigaa-ux-brand-950) !important;
+  }
+
+  body.sigaa-ux-relatorio-notas-active table.tabelaRelatorio tbody td.nota::before {
+    content: attr(data-label) !important;
+    display: block !important;
+    margin-bottom: 3px !important;
+    font-size: 11px !important;
+    font-weight: 600 !important;
+    color: var(--sigaa-ux-muted) !important;
+    text-transform: none !important;
+  }
+
+  body.sigaa-ux-relatorio-notas-active table.tabelaRelatorio tbody td.is-result::before {
+    color: var(--sigaa-ux-brand-950) !important;
+    font-weight: 700 !important;
+  }
+
+  body.sigaa-ux-relatorio-notas-active #relatorio-rodape tr {
+    display: flex !important;
+    flex-direction: column !important;
+    gap: 10px !important;
+    text-align: center !important;
+  }
+
+  body.sigaa-ux-relatorio-notas-active #relatorio-rodape td {
+    width: 100% !important;
+    text-align: center !important;
+  }
+}
+
+@media print {
+  .sigaa-ux-notas-header-brand,
+  .sigaa-ux-notas-header-actions,
+  .sigaa-ux-notas-period-head,
+  .sigaa-ux-tabbar,
+  .sigaa-ux-tabbar-backdrop,
+  .sigaa-ux-tabbar-sheet {
+    display: none !important;
+  }
+
+  .sigaa-ux-notas-period-card,
+  .sigaa-ux-notas-table-scroll {
+    display: block !important;
+    border: 0 !important;
+    border-radius: 0 !important;
+    background: transparent !important;
+    box-shadow: none !important;
+    overflow: visible !important;
+    margin: 0 0 12px 0 !important;
+    padding: 0 !important;
+  }
+
+  body.sigaa-ux-relatorio-notas-active #relatorio-rodape .voltar,
+  body.sigaa-ux-relatorio-notas-active #relatorio-rodape .naoImprimir {
+    display: none !important;
+  }
+}
