@@ -1,0 +1,210 @@
+/* SIGAA MAIS — SAE · Cadastro Único (Tablet e Mobile)
+   Escopo: body.sigaa-ux-sae-adesoes-active */
+
+@media (max-width: 1120px) {
+  body.sigaa-ux-sae-adesoes-active #painel-usuario.sigaa-ux-user-panel {
+    grid-template-columns: minmax(0, 1fr) !important;
+    grid-template-areas: "identity" "actions" !important;
+    gap: 12px !important;
+  }
+
+  body.sigaa-ux-sae-adesoes-active .sigaa-ux-user-actions ul {
+    justify-content: flex-start !important;
+  }
+}
+
+@media (max-width: 768px) {
+  body.sigaa-ux-sae-adesoes-active #conteudo {
+    padding: 14px 0 20px !important;
+  }
+
+  body.sigaa-ux-sae-adesoes-active #conteudo > h2,
+  body.sigaa-ux-sae-adesoes-active .sigaa-ux-sae-form,
+  body.sigaa-ux-sae-adesoes-active .sigaa-ux-back-bar {
+    width: calc(100% - 24px) !important;
+  }
+
+  body.sigaa-ux-sae-adesoes-active #conteudo > h2 {
+    padding: 12px 14px !important;
+    font-size: 15px !important;
+    margin-bottom: 12px !important;
+  }
+
+  body.sigaa-ux-sae-adesoes-active .sigaa-ux-legend-bar {
+    justify-content: flex-start !important;
+    gap: 6px 14px !important;
+    padding: 8px 12px !important;
+    margin-bottom: 12px !important;
+    font-size: 11.5px !important;
+  }
+
+  /* ── Listagem em cards no mobile ─────────────────────────────────────────── */
+  body.sigaa-ux-sae-adesoes-active .sigaa-ux-table-scroll {
+    overflow-x: visible !important;
+    border: none !important;
+    box-shadow: none !important;
+    background: transparent !important;
+  }
+
+  body.sigaa-ux-sae-adesoes-active #conteudo table.listagem,
+  body.sigaa-ux-sae-adesoes-active #conteudo table.listagem tbody {
+    display: block !important;
+    width: 100% !important;
+    background: transparent !important;
+  }
+
+  body.sigaa-ux-sae-adesoes-active #conteudo table.listagem > caption {
+    display: block !important;
+    width: 100% !important;
+    box-sizing: border-box !important;
+    border: 1px solid var(--sigaa-ux-line) !important;
+    border-radius: var(--sigaa-ux-radius-lg) !important;
+    margin-bottom: var(--sigaa-ux-space-3) !important;
+  }
+
+  body.sigaa-ux-sae-adesoes-active #conteudo table.listagem thead {
+    display: none !important;
+  }
+
+  body.sigaa-ux-sae-adesoes-active #conteudo table.listagem tbody > tr {
+    display: flex !important;
+    flex-wrap: wrap !important;
+    align-items: center !important;
+    gap: 10px 10px !important;
+    padding: 14px !important;
+    margin-bottom: 12px !important;
+    background: var(--sigaa-ux-surface) !important;
+    border: 1px solid var(--sigaa-ux-line) !important;
+    border-radius: var(--sigaa-ux-radius-lg) !important;
+    box-shadow: var(--sigaa-ux-shadow-sm) !important;
+  }
+
+  body.sigaa-ux-sae-adesoes-active #conteudo table.listagem tbody > tr > td,
+  body.sigaa-ux-sae-adesoes-active #conteudo table.listagem tbody > tr.linhaPar > td,
+  body.sigaa-ux-sae-adesoes-active #conteudo table.listagem tbody > tr.linhaImpar > td {
+    padding: 0 !important;
+    border: none !important;
+    background: transparent !important;
+    box-sizing: border-box !important;
+  }
+
+  body.sigaa-ux-sae-adesoes-active #conteudo table.listagem tbody > tr > td:empty {
+    display: none !important;
+  }
+
+  body.sigaa-ux-sae-adesoes-active #conteudo table.listagem tbody > tr > td[data-label]::before {
+    content: attr(data-label) !important;
+    font-size: var(--sigaa-ux-size-xs) !important;
+    font-weight: 700 !important;
+    text-transform: uppercase !important;
+    letter-spacing: 0.03em !important;
+    color: var(--sigaa-ux-muted) !important;
+  }
+
+  /* Linha 1 esquerda: Ano-Período */
+  body.sigaa-ux-sae-adesoes-active #conteudo table.listagem tbody > tr > td:nth-child(1) {
+    order: 1 !important;
+    flex: 1 1 auto !important;
+    min-width: 0 !important;
+    width: auto !important;
+    display: flex !important;
+    flex-direction: column !important;
+    align-items: flex-start !important;
+    gap: 2px !important;
+    text-align: left !important;
+  }
+
+  body.sigaa-ux-sae-adesoes-active .sigaa-ux-title-link {
+    min-height: 0 !important;
+    font-size: 16px !important;
+    font-weight: 800 !important;
+    line-height: 1.25 !important;
+  }
+
+  /* Linha 1 direita: Situação (badge) */
+  body.sigaa-ux-sae-adesoes-active #conteudo table.listagem tbody > tr > td:nth-child(3) {
+    order: 2 !important;
+    flex: 0 0 auto !important;
+    width: auto !important;
+    max-width: 100% !important;
+    display: flex !important;
+    align-items: center !important;
+    justify-content: flex-end !important;
+  }
+
+  body.sigaa-ux-sae-adesoes-active #conteudo table.listagem tbody > tr > td:nth-child(3)::before {
+    display: none !important;
+  }
+
+  /* Linha 2: Data da adesão em linha compacta */
+  body.sigaa-ux-sae-adesoes-active #conteudo table.listagem tbody > tr > td:nth-child(2) {
+    order: 3 !important;
+    flex: 0 0 100% !important;
+    width: 100% !important;
+    display: flex !important;
+    flex-direction: row !important;
+    align-items: center !important;
+    justify-content: space-between !important;
+    gap: 12px !important;
+    padding: 8px 0 !important;
+    border-top: 1px solid var(--sigaa-ux-line) !important;
+    border-bottom: 1px solid var(--sigaa-ux-line) !important;
+    font-size: 13px !important;
+    font-weight: 600 !important;
+    text-align: right !important;
+  }
+
+  /* Linha 3: Ações */
+  body.sigaa-ux-sae-adesoes-active #conteudo table.listagem tbody > tr > td:nth-child(4) {
+    order: 4 !important;
+    flex: 1 1 0% !important;
+    min-width: 0 !important;
+    width: auto !important;
+    display: flex !important;
+  }
+
+  body.sigaa-ux-sae-adesoes-active #conteudo table.listagem tbody > tr > td:nth-child(5) {
+    order: 5 !important;
+    flex: 0 0 auto !important;
+    display: flex !important;
+    justify-content: flex-end !important;
+    width: auto !important;
+  }
+
+  body.sigaa-ux-sae-adesoes-active #conteudo table.listagem tbody > tr > td:nth-child(4) .sigaa-ux-view-action {
+    width: 100% !important;
+    min-height: 44px !important;
+    gap: 8px !important;
+    padding: 0 14px !important;
+    font-size: 13px !important;
+    font-weight: 700 !important;
+    background: var(--sigaa-ux-brand-50) !important;
+    border-color: var(--sigaa-ux-brand-200) !important;
+    color: var(--sigaa-ux-brand-900) !important;
+  }
+
+  body.sigaa-ux-sae-adesoes-active #conteudo table.listagem tbody > tr > td:nth-child(5) a.sigaa-ux-edit-action {
+    width: auto !important;
+    min-width: 112px !important;
+    min-height: 44px !important;
+    gap: 8px !important;
+    padding: 0 14px !important;
+    font-size: 13px !important;
+    font-weight: 700 !important;
+  }
+
+  body.sigaa-ux-sae-adesoes-active #conteudo table.listagem tbody > tr > td:nth-child(5) .sigaa-ux-action-disabled {
+    width: 44px !important;
+    height: 44px !important;
+  }
+
+  body.sigaa-ux-sae-adesoes-active .sigaa-ux-action-label {
+    display: inline !important;
+  }
+
+  body.sigaa-ux-sae-adesoes-active .sigaa-ux-back-link {
+    width: 100% !important;
+    min-height: 44px !important;
+    box-sizing: border-box !important;
+  }
+}
