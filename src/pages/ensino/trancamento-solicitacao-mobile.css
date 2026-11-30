@@ -1,0 +1,303 @@
+/* SIGAA MAIS — Ensino · Solicitação de Trancamento de Matrícula (Tablet e Mobile)
+   Escopo: body.sigaa-ux-ensino-trancamento-solicitacao-active */
+
+@media (max-width: 1120px) {
+  body.sigaa-ux-ensino-trancamento-solicitacao-active #painel-usuario.sigaa-ux-user-panel {
+    grid-template-columns: minmax(0, 1fr) !important;
+    grid-template-areas: "identity" "actions" !important;
+    gap: 10px !important;
+  }
+
+  body.sigaa-ux-ensino-trancamento-solicitacao-active .sigaa-ux-user-actions ul {
+    justify-content: flex-start !important;
+  }
+}
+
+@media (max-width: 768px) {
+  body.sigaa-ux-ensino-trancamento-solicitacao-active #conteudo {
+    padding: 10px 0 16px !important;
+  }
+
+  body.sigaa-ux-ensino-trancamento-solicitacao-active #conteudo > h2,
+  body.sigaa-ux-ensino-trancamento-solicitacao-active #conteudo > .descricaoOperacao.sigaa-ux-operation-notice,
+  body.sigaa-ux-ensino-trancamento-solicitacao-active #conteudo > table.visualizacao.sigaa-ux-student-card,
+  body.sigaa-ux-ensino-trancamento-solicitacao-active .sigaa-ux-trancamento-form,
+  body.sigaa-ux-ensino-trancamento-solicitacao-active .sigaa-ux-required-legend,
+  body.sigaa-ux-ensino-trancamento-solicitacao-active .sigaa-ux-back-bar {
+    width: calc(100% - 20px) !important;
+  }
+
+  body.sigaa-ux-ensino-trancamento-solicitacao-active #conteudo > h2 {
+    padding: 10px 12px !important;
+    font-size: 14.5px !important;
+    margin-bottom: 10px !important;
+  }
+
+  body.sigaa-ux-ensino-trancamento-solicitacao-active .sigaa-ux-operation-notice {
+    padding: 11px 12px !important;
+    margin-bottom: 10px !important;
+  }
+
+  body.sigaa-ux-ensino-trancamento-solicitacao-active .sigaa-ux-operation-notice p {
+    margin-bottom: 4px !important;
+    font-size: 12.5px !important;
+    line-height: 1.45 !important;
+  }
+
+  /* ── Card de dados do discente compacto ──────────────────────────────────── */
+  body.sigaa-ux-ensino-trancamento-solicitacao-active #conteudo > table.visualizacao.sigaa-ux-student-card {
+    margin-bottom: 12px !important;
+  }
+
+  body.sigaa-ux-ensino-trancamento-solicitacao-active #conteudo > table.visualizacao.sigaa-ux-student-card,
+  body.sigaa-ux-ensino-trancamento-solicitacao-active table.visualizacao.sigaa-ux-student-card > tbody {
+    display: block !important;
+    width: calc(100% - 20px) !important;
+  }
+
+  body.sigaa-ux-ensino-trancamento-solicitacao-active table.visualizacao.sigaa-ux-student-card > tbody {
+    width: 100% !important;
+    display: grid !important;
+    grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+  }
+
+  body.sigaa-ux-ensino-trancamento-solicitacao-active table.visualizacao.sigaa-ux-student-card > tbody > tr {
+    display: flex !important;
+    flex-direction: column !important;
+    gap: 1px !important;
+    padding: 7px 10px !important;
+    border-bottom: 1px solid var(--sigaa-ux-brand-100) !important;
+    box-sizing: border-box !important;
+  }
+
+  body.sigaa-ux-ensino-trancamento-solicitacao-active table.visualizacao.sigaa-ux-student-card > tbody > tr:nth-child(2),
+  body.sigaa-ux-ensino-trancamento-solicitacao-active table.visualizacao.sigaa-ux-student-card > tbody > tr:nth-child(3) {
+    grid-column: 1 / -1 !important;
+  }
+
+  body.sigaa-ux-ensino-trancamento-solicitacao-active table.visualizacao.sigaa-ux-student-card > tbody > tr:nth-last-child(-n+2) {
+    border-bottom: 0 !important;
+  }
+
+  body.sigaa-ux-ensino-trancamento-solicitacao-active table.visualizacao.sigaa-ux-student-card th,
+  body.sigaa-ux-ensino-trancamento-solicitacao-active table.visualizacao.sigaa-ux-student-card td {
+    width: 100% !important;
+    padding: 0 !important;
+    border-bottom: 0 !important;
+    background: transparent !important;
+    line-height: 1.3 !important;
+  }
+
+  body.sigaa-ux-ensino-trancamento-solicitacao-active table.visualizacao.sigaa-ux-student-card th {
+    color: var(--sigaa-ux-brand-950) !important;
+    font-size: 10px !important;
+    text-transform: uppercase !important;
+    letter-spacing: 0.03em !important;
+  }
+
+  body.sigaa-ux-ensino-trancamento-solicitacao-active table.visualizacao.sigaa-ux-student-card td {
+    font-size: 12.5px !important;
+  }
+
+  /* ── Listagem de componentes em cards compactos (eixo Y reduzido) ────────── */
+  body.sigaa-ux-ensino-trancamento-solicitacao-active #conteudo table.listagem.sigaa-ux-trancamento-table,
+  body.sigaa-ux-ensino-trancamento-solicitacao-active #conteudo table.listagem.sigaa-ux-trancamento-table > caption,
+  body.sigaa-ux-ensino-trancamento-solicitacao-active #conteudo table.listagem.sigaa-ux-trancamento-table > tbody,
+  body.sigaa-ux-ensino-trancamento-solicitacao-active #conteudo table.listagem.sigaa-ux-trancamento-table > tfoot {
+    display: block !important;
+    width: 100% !important;
+    box-sizing: border-box !important;
+  }
+
+  body.sigaa-ux-ensino-trancamento-solicitacao-active #conteudo table.listagem.sigaa-ux-trancamento-table > caption {
+    padding: 10px 12px !important;
+    font-size: 12px !important;
+  }
+
+  body.sigaa-ux-ensino-trancamento-solicitacao-active #conteudo table.listagem.sigaa-ux-trancamento-table > thead,
+  body.sigaa-ux-ensino-trancamento-solicitacao-active #conteudo table.listagem.sigaa-ux-trancamento-table > thead > tr,
+  body.sigaa-ux-ensino-trancamento-solicitacao-active #conteudo table.listagem.sigaa-ux-trancamento-table > thead th {
+    display: none !important;
+  }
+
+  body.sigaa-ux-ensino-trancamento-solicitacao-active #conteudo table.listagem.sigaa-ux-trancamento-table > tbody > tr.sigaa-ux-component-row {
+    display: flex !important;
+    flex-wrap: wrap !important;
+    gap: 6px 8px !important;
+    align-items: center !important;
+    width: 100% !important;
+    padding: 10px 12px !important;
+    border-bottom: 1px solid var(--sigaa-ux-brand-100) !important;
+    background: var(--sigaa-ux-surface) !important;
+    box-sizing: border-box !important;
+  }
+
+  body.sigaa-ux-ensino-trancamento-solicitacao-active #conteudo table.listagem.sigaa-ux-trancamento-table > tbody > tr.sigaa-ux-component-row > td {
+    display: block !important;
+    flex: 0 0 auto !important;
+    width: auto !important;
+    min-width: 0 !important;
+    max-width: 100% !important;
+    padding: 0 !important;
+    border-bottom: 0 !important;
+    background: transparent !important;
+    text-align: left !important;
+    line-height: 1.3 !important;
+  }
+
+  body.sigaa-ux-ensino-trancamento-solicitacao-active #conteudo table.listagem.sigaa-ux-trancamento-table > tbody > tr.sigaa-ux-component-row > td.sigaa-ux-cell-empty,
+  body.sigaa-ux-ensino-trancamento-solicitacao-active #conteudo table.listagem.sigaa-ux-trancamento-table > tbody > tr.sigaa-ux-component-row > td.sigaa-ux-cell-check:empty {
+    display: none !important;
+  }
+
+  body.sigaa-ux-ensino-trancamento-solicitacao-active #conteudo table.listagem.sigaa-ux-trancamento-table > tbody > tr.sigaa-ux-component-row > td.sigaa-ux-cell-check:not(.sigaa-ux-cell-empty) {
+    display: flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    min-width: 44px !important;
+    min-height: 44px !important;
+    order: 0 !important;
+  }
+
+  body.sigaa-ux-ensino-trancamento-solicitacao-active #conteudo table.listagem.sigaa-ux-trancamento-table > tbody > tr.sigaa-ux-component-row > td.sigaa-ux-cell-check input[type="checkbox"] {
+    width: 22px !important;
+    height: 22px !important;
+  }
+
+  /* Badges compactos na linha 1: Código + Ano-Período + Status */
+  body.sigaa-ux-ensino-trancamento-solicitacao-active #conteudo table.listagem.sigaa-ux-trancamento-table > tbody > tr.sigaa-ux-component-row > td.sigaa-ux-cell-code,
+  body.sigaa-ux-ensino-trancamento-solicitacao-active #conteudo table.listagem.sigaa-ux-trancamento-table > tbody > tr.sigaa-ux-component-row > td.sigaa-ux-cell-period {
+    display: inline-flex !important;
+    align-items: center !important;
+    padding: 2px 7px !important;
+    border: 1px solid var(--sigaa-ux-brand-100) !important;
+    border-radius: var(--sigaa-ux-radius-sm) !important;
+    background: var(--sigaa-ux-brand-50) !important;
+    color: var(--sigaa-ux-brand-950) !important;
+    font-size: 11px !important;
+    font-weight: 750 !important;
+    white-space: nowrap !important;
+  }
+
+  body.sigaa-ux-ensino-trancamento-solicitacao-active #conteudo table.listagem.sigaa-ux-trancamento-table > tbody > tr.sigaa-ux-component-row > td.sigaa-ux-cell-code {
+    order: 1 !important;
+  }
+
+  body.sigaa-ux-ensino-trancamento-solicitacao-active #conteudo table.listagem.sigaa-ux-trancamento-table > tbody > tr.sigaa-ux-component-row > td.sigaa-ux-cell-period {
+    order: 2 !important;
+  }
+
+  body.sigaa-ux-ensino-trancamento-solicitacao-active #conteudo table.listagem.sigaa-ux-trancamento-table > tbody > tr.sigaa-ux-component-row > td.sigaa-ux-cell-status {
+    order: 3 !important;
+    margin-left: auto !important;
+    color: var(--sigaa-ux-brand-950) !important;
+    font-size: 11px !important;
+    font-weight: 700 !important;
+    white-space: nowrap !important;
+  }
+
+  body.sigaa-ux-ensino-trancamento-solicitacao-active #conteudo table.listagem.sigaa-ux-trancamento-table > tbody > tr.sigaa-ux-component-row > td.sigaa-ux-cell-code::before,
+  body.sigaa-ux-ensino-trancamento-solicitacao-active #conteudo table.listagem.sigaa-ux-trancamento-table > tbody > tr.sigaa-ux-component-row > td.sigaa-ux-cell-period::before,
+  body.sigaa-ux-ensino-trancamento-solicitacao-active #conteudo table.listagem.sigaa-ux-trancamento-table > tbody > tr.sigaa-ux-component-row > td.sigaa-ux-cell-status::before,
+  body.sigaa-ux-ensino-trancamento-solicitacao-active #conteudo table.listagem.sigaa-ux-trancamento-table > tbody > tr.sigaa-ux-component-row > td.sigaa-ux-cell-name::before {
+    display: none !important;
+  }
+
+  /* Nome da disciplina */
+  body.sigaa-ux-ensino-trancamento-solicitacao-active #conteudo table.listagem.sigaa-ux-trancamento-table > tbody > tr.sigaa-ux-component-row > td.sigaa-ux-cell-name {
+    order: 4 !important;
+    flex: 1 0 100% !important;
+    width: 100% !important;
+    font-size: 13px !important;
+    font-weight: 700 !important;
+    color: var(--sigaa-ux-ink) !important;
+  }
+
+  /* Metadados compactos com quebra fluida */
+  body.sigaa-ux-ensino-trancamento-solicitacao-active #conteudo table.listagem.sigaa-ux-trancamento-table > tbody > tr.sigaa-ux-component-row > td.sigaa-ux-cell-turma {
+    order: 5 !important;
+    font-size: 11.5px !important;
+    color: var(--sigaa-ux-ink) !important;
+    white-space: nowrap !important;
+  }
+
+  body.sigaa-ux-ensino-trancamento-solicitacao-active #conteudo table.listagem.sigaa-ux-trancamento-table > tbody > tr.sigaa-ux-component-row > td.sigaa-ux-cell-dates {
+    order: 6 !important;
+    font-size: 11.5px !important;
+    color: var(--sigaa-ux-ink) !important;
+    white-space: nowrap !important;
+  }
+
+  body.sigaa-ux-ensino-trancamento-solicitacao-active #conteudo table.listagem.sigaa-ux-trancamento-table > tbody > tr.sigaa-ux-component-row > td.sigaa-ux-cell-deadline {
+    order: 7 !important;
+    font-size: 11.5px !important;
+    font-weight: 650 !important;
+    color: var(--sigaa-ux-brand-950) !important;
+    white-space: nowrap !important;
+  }
+
+  body.sigaa-ux-ensino-trancamento-solicitacao-active #conteudo table.listagem.sigaa-ux-trancamento-table > tbody > tr.sigaa-ux-component-row > td.sigaa-ux-cell-turma[data-label]::before,
+  body.sigaa-ux-ensino-trancamento-solicitacao-active #conteudo table.listagem.sigaa-ux-trancamento-table > tbody > tr.sigaa-ux-component-row > td.sigaa-ux-cell-dates[data-label]::before,
+  body.sigaa-ux-ensino-trancamento-solicitacao-active #conteudo table.listagem.sigaa-ux-trancamento-table > tbody > tr.sigaa-ux-component-row > td.sigaa-ux-cell-deadline[data-label]::before {
+    content: attr(data-label) ": " !important;
+    display: inline !important;
+    color: var(--sigaa-ux-brand-950) !important;
+    font-size: 10.5px !important;
+    font-weight: 700 !important;
+    text-transform: uppercase !important;
+  }
+
+  /* Sub-linha de justificativa no mobile */
+  body.sigaa-ux-ensino-trancamento-solicitacao-active #conteudo table.listagem.sigaa-ux-trancamento-table > tbody > tr.sigaa-ux-justificativa-row {
+    display: block;
+    width: 100%;
+    box-sizing: border-box;
+  }
+
+  body.sigaa-ux-ensino-trancamento-solicitacao-active #conteudo table.listagem.sigaa-ux-trancamento-table > tbody > tr.sigaa-ux-justificativa-row[style*="display: none"],
+  body.sigaa-ux-ensino-trancamento-solicitacao-active #conteudo table.listagem.sigaa-ux-trancamento-table > tbody > tr.sigaa-ux-justificativa-row[style*="display:none"] {
+    display: none !important;
+  }
+
+  body.sigaa-ux-ensino-trancamento-solicitacao-active #conteudo table.listagem.sigaa-ux-trancamento-table > tbody > tr.sigaa-ux-justificativa-row > td {
+    display: block !important;
+    width: 100% !important;
+    padding: 10px 12px !important;
+    box-sizing: border-box !important;
+  }
+
+  body.sigaa-ux-ensino-trancamento-solicitacao-active tr.sigaa-ux-justificativa-row > td:last-child:empty {
+    display: none !important;
+  }
+
+  body.sigaa-ux-ensino-trancamento-solicitacao-active .sigaa-ux-motivo-input {
+    max-width: 100% !important;
+    min-height: 44px !important;
+  }
+
+  /* Botões de ação */
+  body.sigaa-ux-ensino-trancamento-solicitacao-active table.listagem.sigaa-ux-trancamento-table > tfoot td {
+    padding: 10px 12px !important;
+  }
+
+  body.sigaa-ux-ensino-trancamento-solicitacao-active table.listagem.sigaa-ux-trancamento-table > tfoot > tr,
+  body.sigaa-ux-ensino-trancamento-solicitacao-active table.listagem.sigaa-ux-trancamento-table > tfoot > tr > td {
+    display: flex !important;
+    flex-direction: column !important;
+    gap: 8px !important;
+    width: 100% !important;
+    box-sizing: border-box !important;
+  }
+
+  body.sigaa-ux-ensino-trancamento-solicitacao-active table.listagem.sigaa-ux-trancamento-table tfoot td > * + * {
+    margin-left: 0 !important;
+  }
+
+  body.sigaa-ux-ensino-trancamento-solicitacao-active .sigaa-ux-btn-primary,
+  body.sigaa-ux-ensino-trancamento-solicitacao-active .sigaa-ux-btn-secondary,
+  body.sigaa-ux-ensino-trancamento-solicitacao-active .sigaa-ux-back-link {
+    width: 100% !important;
+    min-height: 44px !important;
+    box-sizing: border-box !important;
+  }
+}

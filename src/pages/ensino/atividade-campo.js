@@ -186,21 +186,22 @@
         const startImg = calImgs[0];
         const endImg = calImgs[1];
 
-        const makeDateBtn = (img, label) => {
+        const makeDateBtn = (img, label, targetInput) => {
           if (!img) return null;
           const btn = document.createElement("button");
           btn.type = "button";
           btn.className = "sigaa-ux-date-btn";
           btn.setAttribute("aria-label", label);
           btn.setAttribute("title", label);
-          const onclickCode = img.getAttribute("onclick");
-          if (onclickCode) btn.setAttribute("onclick", onclickCode);
           btn.appendChild(makeIcon("calendar", "sigaa-ux-date-icon"));
+          if (targetInput && SigaaUX.DOM.attachNativeDatePicker) {
+            SigaaUX.DOM.attachNativeDatePicker(btn, targetInput);
+          }
           return btn;
         };
 
-        const startBtn = makeDateBtn(startImg, "Abrir calendário para data inicial");
-        const endBtn = makeDateBtn(endImg, "Abrir calendário para data final");
+        const startBtn = makeDateBtn(startImg, "Abrir calendário para data inicial", startInput);
+        const endBtn = makeDateBtn(endImg, "Abrir calendário para data final", endInput);
         const startSpan = safeQuery('[id$="Data_de_Inicio_do_Periodo_da_AtividadeSpan"]', periodCell);
         const endSpan = safeQuery('[id$="Data_de_Fim_do_Periodo_da_AtividadeSpan"]', periodCell);
 
