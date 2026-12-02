@@ -1,0 +1,137 @@
+/* SIGAA MAIS — SAE · Declaração de Não Acúmulo de Bolsas (Tablet e Mobile)
+   Escopo: body.sigaa-ux-sae-declaracao-active */
+
+@media (max-width: 1120px) {
+  body.sigaa-ux-sae-declaracao-active #painel-usuario.sigaa-ux-user-panel {
+    grid-template-columns: minmax(0, 1fr) !important;
+    grid-template-areas: "identity" "actions" !important;
+    gap: 12px !important;
+  }
+
+  body.sigaa-ux-sae-declaracao-active .sigaa-ux-user-actions ul {
+    justify-content: flex-start !important;
+  }
+}
+
+@media (max-width: 768px) {
+  body.sigaa-ux-sae-declaracao-active #info-sistema.sigaa-ux-system-header {
+    padding: 12px 14px !important;
+    gap: 10px !important;
+  }
+
+  body.sigaa-ux-sae-declaracao-active #info-sistema .dir.sigaa-ux-header-tools {
+    width: 100% !important;
+    margin: 0 !important;
+    justify-content: space-between !important;
+  }
+
+  body.sigaa-ux-sae-declaracao-active #painel-usuario.sigaa-ux-user-panel {
+    padding: 12px 14px !important;
+  }
+
+  body.sigaa-ux-sae-declaracao-active #info-usuario.sigaa-ux-user-info {
+    grid-template-columns: minmax(0, 1fr) !important;
+    grid-template-areas: "name" "unit" "semester" !important;
+    gap: 6px !important;
+  }
+
+  body.sigaa-ux-sae-declaracao-active #info-usuario .sigaa-ux-semester {
+    justify-self: start !important;
+    margin-top: 2px !important;
+  }
+
+  body.sigaa-ux-sae-declaracao-active #conteudo {
+    padding: 14px 0 20px !important;
+  }
+
+  body.sigaa-ux-sae-declaracao-active #conteudo > h2,
+  body.sigaa-ux-sae-declaracao-active .sigaa-ux-sae-declaracao-form,
+  body.sigaa-ux-sae-declaracao-active .sigaa-ux-back-bar {
+    width: calc(100% - 24px) !important;
+  }
+
+  body.sigaa-ux-sae-declaracao-active #conteudo > h2 {
+    padding: 12px 14px !important;
+    font-size: 15px !important;
+    margin-bottom: 12px !important;
+  }
+
+  body.sigaa-ux-sae-declaracao-active table.sigaa-ux-declaracao-table,
+  body.sigaa-ux-sae-declaracao-active table.sigaa-ux-declaracao-table > caption,
+  body.sigaa-ux-sae-declaracao-active table.sigaa-ux-declaracao-table > tbody,
+  body.sigaa-ux-sae-declaracao-active table.sigaa-ux-declaracao-table > tbody > tr,
+  body.sigaa-ux-sae-declaracao-active table.sigaa-ux-declaracao-table > tbody > tr > th,
+  body.sigaa-ux-sae-declaracao-active table.sigaa-ux-declaracao-table > tbody > tr > td,
+  body.sigaa-ux-sae-declaracao-active table.sigaa-ux-declaracao-table > tfoot,
+  body.sigaa-ux-sae-declaracao-active table.sigaa-ux-declaracao-table > tfoot > tr,
+  body.sigaa-ux-sae-declaracao-active table.sigaa-ux-declaracao-table > tfoot > tr > td {
+    display: block !important;
+    width: 100% !important;
+    box-sizing: border-box !important;
+  }
+
+  body.sigaa-ux-sae-declaracao-active th.tituloDecl {
+    display: flex !important;
+    flex-direction: column !important;
+    align-items: center !important;
+    gap: 10px !important;
+    padding: 16px 14px 12px !important;
+    font-size: 14.5px !important;
+  }
+
+  body.sigaa-ux-sae-declaracao-active td.corpoDecl {
+    padding: 14px !important;
+  }
+
+  body.sigaa-ux-sae-declaracao-active td.corpoDecl > .sigaa-ux-declaracao-text {
+    padding: 14px !important;
+    font-size: 13.5px !important;
+    line-height: 1.65 !important;
+    text-align: left !important;
+  }
+
+  body.sigaa-ux-sae-declaracao-active tr.sigaa-ux-declaracao-confirm-row > td {
+    padding: 16px 14px !important;
+  }
+
+  body.sigaa-ux-sae-declaracao-active .confirmaSenha table.confirmacao,
+  body.sigaa-ux-sae-declaracao-active .confirmaSenha table.confirmacao > caption,
+  body.sigaa-ux-sae-declaracao-active .confirmaSenha table.confirmacao > tbody,
+  body.sigaa-ux-sae-declaracao-active .confirmaSenha table.confirmacao > tbody > tr,
+  body.sigaa-ux-sae-declaracao-active .confirmaSenha table.confirmacao > tbody > tr > th,
+  body.sigaa-ux-sae-declaracao-active .confirmaSenha table.confirmacao > tbody > tr > td {
+    display: block !important;
+    width: 100% !important;
+    box-sizing: border-box !important;
+  }
+
+  body.sigaa-ux-sae-declaracao-active .confirmaSenha table.confirmacao tr > th {
+    padding: 10px 14px 4px !important;
+    border-bottom: 0 !important;
+    background: var(--sigaa-ux-surface) !important;
+  }
+
+  body.sigaa-ux-sae-declaracao-active .confirmaSenha table.confirmacao tr > td {
+    padding: 4px 14px 12px !important;
+  }
+
+  body.sigaa-ux-sae-declaracao-active .confirmaSenha input.sigaa-ux-input {
+    min-height: 44px !important;
+  }
+
+  body.sigaa-ux-sae-declaracao-active table.sigaa-ux-declaracao-table > tfoot td.sigaa-ux-declaracao-actions {
+    display: flex !important;
+    flex-direction: column-reverse !important;
+    align-items: stretch !important;
+    gap: 10px !important;
+    padding: 14px !important;
+  }
+
+  body.sigaa-ux-sae-declaracao-active input.sigaa-ux-btn-primary,
+  body.sigaa-ux-sae-declaracao-active input.sigaa-ux-btn-secondary,
+  body.sigaa-ux-sae-declaracao-active .sigaa-ux-back-link {
+    width: 100% !important;
+    min-height: 44px !important;
+    box-sizing: border-box !important;
+  }
+}
