@@ -107,6 +107,10 @@
 
   // ── 3. Navegação acadêmica (#menu-dropdown — padrão do projeto) ────────────
   const menuDropdown = safeQuery("#menu-dropdown");
+  const headerContainer = safeQuery("#cabecalho");
+  if (menuDropdown && headerContainer && menuDropdown.parentElement !== headerContainer) {
+    headerContainer.appendChild(menuDropdown);
+  }
   if (menuDropdown && window.SigaaUX && window.SigaaUX.MenuControls) {
     menuDropdown.classList.add("sigaa-ux-academic-nav");
     menuDropdown.setAttribute("role", "navigation");
@@ -114,6 +118,9 @@
     SigaaUX.MenuControls.prepareMenu(document);
     if (SigaaUX.MenuKeyboard) SigaaUX.MenuKeyboard.initKeyboard();
     if (SigaaUX.MenuObserver) SigaaUX.MenuObserver.initObserver(menuDropdown);
+    if (SigaaUX.MenuSearch && typeof SigaaUX.MenuSearch.initDesktopSearch === "function") {
+      SigaaUX.MenuSearch.initDesktopSearch(menuDropdown);
+    }
   }
 
   // ── 4. Legenda (.infoAltRem) ───────────────────────────────────────────────

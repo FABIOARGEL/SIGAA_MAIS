@@ -566,14 +566,24 @@ body.sigaa-ux-diploma-digital-active #rodape a {
     font-size: var(--sigaa-ux-size-base) !important;
   }
 
+  body.sigaa-ux-diploma-digital-active table.listagem#listagem,
+  body.sigaa-ux-diploma-digital-active table.listagem#listagem > caption,
+  body.sigaa-ux-diploma-digital-active table.listagem#listagem > tbody {
+    display: block !important;
+    width: 100% !important;
+    box-sizing: border-box !important;
+  }
+
   body.sigaa-ux-diploma-digital-active table.listagem#listagem thead {
     display: none !important;
   }
 
   body.sigaa-ux-diploma-digital-active table.listagem#listagem tbody tr {
     display: block !important;
+    width: 100% !important;
     padding: 10px 12px !important;
     border-bottom: 1px solid var(--sigaa-ux-line) !important;
+    box-sizing: border-box !important;
   }
 
   body.sigaa-ux-diploma-digital-active table.listagem#listagem tbody tr:last-child {
@@ -585,8 +595,19 @@ body.sigaa-ux-diploma-digital-active #rodape a {
     flex-direction: column !important;
     align-items: flex-start !important;
     gap: 2px !important;
+    width: 100% !important;
     padding: 6px 0 !important;
     border: 0 !important;
+    box-sizing: border-box !important;
+  }
+
+  body.sigaa-ux-diploma-digital-active table.listagem#listagem tbody td:has(.sigaa-ux-diploma-empty) {
+    align-items: center !important;
+  }
+
+  body.sigaa-ux-diploma-digital-active .sigaa-ux-diploma-empty {
+    width: 100% !important;
+    box-sizing: border-box !important;
   }
 
   body.sigaa-ux-diploma-digital-active table.listagem#listagem tbody td[data-label]::before {

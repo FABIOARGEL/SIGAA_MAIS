@@ -10,8 +10,15 @@
     Boolean(document.querySelector("table.visualizacao")) ||
     Boolean(document.querySelector("form#formPlanoTrabalho"));
 
+  const hasOtherModuleForm = Boolean(
+    document.querySelector(
+      '#conteudo form[action*="/sae/"], #conteudo form[action*="/graduacao/"], #conteudo form[action*="/extensao/"], #conteudo form[action*="/monitoria/"], #conteudo form[action*="/biblioteca/"], #conteudo form[action*="/estagio/"], #conteudo form[action*="/ensino/"], #conteudo form[action*="/diplomas/"], #conteudo form[action*="/projetos/"]'
+    )
+  );
+
   const isPlanosList =
     !isPesquisaView &&
+    !hasOtherModuleForm &&
     (window.location.pathname.includes("/pesquisa/planoTrabalho/wizard.do") ||
       Boolean(document.querySelector("#conteudo h2.tituloPagina"))) &&
     Boolean(document.querySelector("#conteudo table.listagem:not(.voltar table.listagem)"));

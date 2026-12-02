@@ -3,11 +3,11 @@ body.sigaa-ux-ava-active #formAva.sigaa-ux-ava-form-surface {
   position: relative !important;
   max-width: 1040px !important;
   margin: 0 auto !important;
-  padding: clamp(18px, 3vw, 34px) !important;
-  border: 1px solid var(--sigaa-ux-line, #dce7e1) !important;
-  border-radius: 20px !important;
-  background: var(--sigaa-ux-surface, #fff) !important;
-  box-shadow: 0 12px 30px rgba(20, 52, 40, .08) !important;
+  padding: 0 !important;
+  border: 0 !important;
+  border-radius: 0 !important;
+  background: transparent !important;
+  box-shadow: none !important;
 }
 
 body.sigaa-ux-ava-active form.sigaa-ux-ava-form-surface {

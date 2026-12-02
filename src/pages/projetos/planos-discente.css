@@ -336,10 +336,15 @@ body.sigaa-ux-projetos-planos-active #conteudo {
   padding: 0 0 24px !important;
 }
 
+html.sigaa-ux-document body.sigaa-ux-projetos-planos-active #cabecalho > #menu-dropdown,
+html.sigaa-ux-document body.sigaa-ux-projetos-planos-active #conteudo > #menu-dropdown,
 body.sigaa-ux-projetos-planos-active #menu-dropdown.sigaa-ux-academic-nav,
 body.sigaa-ux-projetos-planos-active #menu-dropdown {
   position: relative !important;
+  inset: auto !important;
   z-index: 40 !important;
+  display: block !important;
+  float: none !important;
   width: 100% !important;
   max-width: 100% !important;
   margin: 0 0 22px !important;
@@ -354,13 +359,20 @@ body.sigaa-ux-projetos-planos-active #menu-dropdown {
   box-sizing: border-box !important;
 }
 
-body.sigaa-ux-projetos-planos-active #menu-dropdown .wrapper {
+body.sigaa-ux-projetos-planos-active #menu-dropdown .wrapper,
+body.sigaa-ux-projetos-planos-active #menu-dropdown form,
+body.sigaa-ux-projetos-planos-active #menu_form_menu_discente_discente_menu,
+body.sigaa-ux-projetos-planos-active #form_menu_discente_discente_menu {
+  display: block !important;
+  float: none !important;
   width: 100% !important;
   max-width: none !important;
   margin: 0 !important;
   padding: 0 !important;
   background: transparent !important;
   border: 0 !important;
+  border-radius: 0 !important;
+  box-shadow: none !important;
   overflow: visible !important;
 }
 
@@ -371,7 +383,8 @@ body.sigaa-ux-projetos-planos-active #menu-dropdown * {
   text-shadow: none !important;
 }
 
-body.sigaa-ux-projetos-planos-active #menu_form_menu_discente_discente_menu > table[class~="ThemeOfficeMenu"] {
+body.sigaa-ux-projetos-planos-active #menu_form_menu_discente_discente_menu > table[class~="ThemeOfficeMenu"],
+body.sigaa-ux-projetos-planos-active #form_menu_discente_discente_menu > table[class~="ThemeOfficeMenu"] {
   border: 0 !important;
   border-collapse: separate !important;
   border-spacing: 4px 0 !important;

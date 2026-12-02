@@ -601,7 +601,7 @@ body.sigaa-ux-geral-estrutura-resumo-active .sigaa-ux-code-link {
   border-radius: var(--sigaa-ux-radius-sm) !important;
   background: var(--sigaa-ux-brand-50) !important;
   color: var(--sigaa-ux-brand-950) !important;
-  font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace !important;
+  font-family: var(--sigaa-ux-font) !important;
   font-size: 12px !important;
   font-weight: 700 !important;
   text-decoration: none !important;
