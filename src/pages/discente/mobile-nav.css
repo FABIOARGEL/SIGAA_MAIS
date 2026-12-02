@@ -585,9 +585,11 @@
     min-width: 0 !important;
     min-height: 40px !important;
     margin: 0 !important;
-    padding: 0 14px !important;
-    border-radius: 9px !important;
-    background: var(--sigaa-ux-brand-50, #edf5f0) !important;
+    padding: 0 !important;
+    border: 0 !important;
+    border-radius: 0 !important;
+    background: transparent !important;
+    box-shadow: none !important;
     color: var(--sigaa-ux-brand-950, #173b32) !important;
     font-size: 15px !important;
     font-weight: 750 !important;

@@ -6,6 +6,21 @@
 
 body.sigaa-ux-discente-active {
   background: var(--sigaa-ux-canvas) !important;
+  font-family: var(--sigaa-ux-font) !important;
+  color: var(--sigaa-ux-ink) !important;
+}
+
+body.sigaa-ux-discente-active :is(#container, #cabecalho, #conteudo, #portal-docente, #main-docente, #perfil-docente, #rodape) {
+  font-family: var(--sigaa-ux-font) !important;
+}
+
+body.sigaa-ux-discente-active :is(#main-docente, #perfil-docente) :is(p, td, th, li, a, span, small, font, strong, b, label, input, select, button) {
+  font-family: var(--sigaa-ux-font) !important;
+}
+
+body.sigaa-ux-discente-active #perfil-docente p[style*="font-size"],
+body.sigaa-ux-discente-active #perfil-docente a[id*="detalharIndiceAcademico"] {
+  font-size: var(--sigaa-ux-size-sm, 12px) !important;
 }
 
 body.sigaa-ux-discente-active #container,
@@ -152,7 +167,7 @@ body.sigaa-ux-discente-active .sigaa-ux-accessibility-tools a,
 body.sigaa-ux-discente-active #info-sistema .dir > span > a:not(.sigaa-ux-exit-link) {
   color: #f8fbf9 !important;
   font-size: var(--sigaa-ux-size-sm) !important;
-  font-weight: 650 !important;
+  font-weight: 600 !important;
   text-decoration: none !important;
 }
 
@@ -173,7 +188,7 @@ body.sigaa-ux-discente-active .sigaa-ux-exit-link {
   background: rgba(255,255,255,.1) !important;
   color: var(--sigaa-ux-surface) !important;
   font-size: var(--sigaa-ux-size-sm) !important;
-  font-weight: 750 !important;
+  font-weight: 600 !important;
   text-decoration: none !important;
 }
 
@@ -223,7 +238,7 @@ body.sigaa-ux-discente-active .sigaa-ux-user-name {
   color: var(--sigaa-ux-ink) !important;
   font-size: var(--sigaa-ux-size-base) !important;
   line-height: 1.35 !important;
-  font-weight: 800 !important;
+  font-weight: 700 !important;
   text-align: left !important;
 }
 
@@ -233,7 +248,7 @@ body.sigaa-ux-discente-active .sigaa-ux-user-unit {
   grid-area: unit !important;
   margin: 0 !important;
   color: var(--sigaa-ux-muted) !important;
-  font-size: 11px !important;
+  font-size: var(--sigaa-ux-size-sm) !important;
   line-height: 1.4 !important;
   text-align: left !important;
 }
@@ -247,7 +262,7 @@ body.sigaa-ux-discente-active .sigaa-ux-semester {
   border-radius: var(--sigaa-ux-radius-md) !important;
   background: var(--sigaa-ux-brand-50) !important;
   color: var(--sigaa-ux-muted) !important;
-  font-size: 11px !important;
+  font-size: var(--sigaa-ux-size-sm) !important;
   white-space: nowrap !important;
 }
 
@@ -301,15 +316,16 @@ body.sigaa-ux-discente-active .sigaa-ux-user-action-link {
   display: inline-flex !important;
   align-items: center !important;
   justify-content: center !important;
+  gap: 8px !important;
   min-height: 36px !important;
   padding: 8px 11px !important;
   border: 1px solid var(--sigaa-ux-line) !important;
   border-radius: var(--sigaa-ux-radius-md) !important;
   background: var(--sigaa-ux-surface) !important;
   color: var(--sigaa-ux-ink) !important;
-  font-size: 11px !important;
+  font-size: var(--sigaa-ux-size-sm) !important;
   line-height: 1.25 !important;
-  font-weight: 650 !important;
+  font-weight: 600 !important;
   text-align: center !important;
   text-decoration: none !important;
   white-space: nowrap !important;
@@ -334,7 +350,10 @@ body.sigaa-ux-discente-active .sigaa-ux-user-action-link font {
    ══════════════════════════════════════════════════════════════════════════ */
 
 /* Área auxiliar vazia do SIGAA; a navegação ativa é #menu-dropdown. */
-body.sigaa-ux-discente-active #menu-principal { display: none !important; }
+body.sigaa-ux-discente-active #menu-principal,
+body.sigaa-ux-discente-active #conteudo ~ div:has(> a[href*="verPortalDiscente"]) {
+  display: none !important;
+}
 
 /* Conteúdo acadêmico conserva a estrutura original do SIGAA. */
 body.sigaa-ux-discente-active #perfil-docente,
@@ -371,7 +390,8 @@ body.sigaa-ux-discente-active .sigaa-ux-back-bar a {
    ══════════════════════════════════════════════════════════════════════════ */
 
 body.sigaa-ux-discente-active #info-sistema a:focus-visible,
-body.sigaa-ux-discente-active #painel-usuario a:focus-visible {
+body.sigaa-ux-discente-active #painel-usuario a:focus-visible,
+body.sigaa-ux-discente-active :is(#main-docente, #perfil-docente, #rodape) :is(a, button, input, select, [tabindex]):focus-visible {
   outline: 3px solid var(--sigaa-ux-focus-color) !important;
   outline-offset: 2px !important;
   border-radius: var(--sigaa-ux-radius-md) !important;

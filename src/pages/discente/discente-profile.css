@@ -158,7 +158,7 @@ body.sigaa-ux-discente-active a.sigaa-ux-profile-link {
   border: 1px solid var(--sigaa-ux-line) !important;
   border-radius: 6px !important;
   color: var(--sigaa-ux-ink) !important;
-  font-size: 0.725rem !important;
+  font-size: var(--sigaa-ux-size-sm) !important;
   font-weight: 600 !important;
   text-align: left !important;
   text-decoration: none !important;
@@ -203,7 +203,7 @@ body.sigaa-ux-discente-active .sigaa-ux-profile-bio {
   padding: 14px 16px !important;
   margin: 0 !important;
   color: var(--sigaa-ux-ink) !important;
-  font-size: 0.8125rem !important;
+  font-size: var(--sigaa-ux-size-base) !important;
   line-height: 1.5 !important;
   box-sizing: border-box !important;
 }
@@ -212,11 +212,11 @@ body.sigaa-ux-discente-active .info-docente .nome,
 body.sigaa-ux-discente-active .info-docente span.nome,
 body.sigaa-ux-discente-active .sigaa-ux-profile-name {
   display: block !important;
-  font-size: 0.875rem !important;
+  font-size: var(--sigaa-ux-size-base) !important;
   font-weight: 700 !important;
   color: var(--sigaa-ux-brand-950) !important;
   margin-bottom: 6px !important;
-  letter-spacing: 0.01em !important;
+  letter-spacing: 0.02em !important;
   text-transform: uppercase !important;
 }
 
@@ -282,7 +282,7 @@ body.sigaa-ux-discente-active #form_links #agenda-docente button.sigaa-ux-quickl
   border-radius: var(--sigaa-ux-radius-md) !important;
   box-sizing: border-box !important;
   font-family: var(--sigaa-ux-font) !important;
-  font-size: 11.5px !important;
+  font-size: var(--sigaa-ux-size-sm) !important;
   font-weight: 600 !important;
   line-height: 1.25 !important;
   text-align: left !important;
@@ -350,7 +350,7 @@ body.sigaa-ux-discente-active #perfil-docente > p a[href*="proen"] {
   border: 1px solid var(--sigaa-ux-line) !important;
   border-radius: 8px !important;
   color: var(--sigaa-ux-brand-950) !important;
-  font-size: 0.725rem !important;
+  font-size: var(--sigaa-ux-size-sm) !important;
   font-weight: 600 !important;
   text-decoration: none !important;
   box-shadow: var(--sigaa-ux-shadow-sm) !important;
@@ -432,18 +432,24 @@ body.sigaa-ux-discente-active #perfil-docente > #agenda-docente:last-of-type > t
   width: 100% !important;
   border-collapse: collapse !important;
   margin: 0 !important;
+  background: var(--sigaa-ux-surface) !important;
+}
+
+body.sigaa-ux-discente-active .sigaa-ux-institutional-panel tr,
+body.sigaa-ux-discente-active .sigaa-ux-institutional-panel td:not(.sigaa-ux-progress-track) {
+  background: var(--sigaa-ux-surface) !important;
 }
 
 body.sigaa-ux-discente-active .sigaa-ux-institutional-panel > table > tbody > tr > td:first-child:not([colspan]),
 body.sigaa-ux-discente-active #perfil-docente > #agenda-docente:last-of-type > table > tbody > tr > td:first-child:not([colspan]) {
   padding: 6px 10px 6px 16px !important;
-  font-size: 0.725rem !important;
+  font-size: var(--sigaa-ux-size-sm) !important;
   font-weight: 600 !important;
   color: var(--sigaa-ux-muted) !important;
   text-transform: uppercase !important;
   white-space: nowrap !important;
   vertical-align: top !important;
-  border-bottom: 1px solid var(--sigaa-ux-line) !important;
+  border-bottom: none !important;
 }
 
 body.sigaa-ux-discente-active .sigaa-ux-institutional-panel > table > tbody > tr > td:last-child:not([colspan]),
@@ -453,7 +459,7 @@ body.sigaa-ux-discente-active #perfil-docente > #agenda-docente:last-of-type > t
   font-weight: 600 !important;
   color: var(--sigaa-ux-ink) !important;
   vertical-align: top !important;
-  border-bottom: 1px solid var(--sigaa-ux-line) !important;
+  border-bottom: none !important;
   word-break: break-word !important;
 }
 
@@ -481,7 +487,7 @@ body.sigaa-ux-discente-active .sigaa-ux-institutional-panel td[style*="italic"] 
   display: table-cell !important;
   width: 100% !important;
   padding: 8px 16px !important;
-  background: var(--sigaa-ux-brand-50) !important;
+  background: var(--sigaa-ux-surface) !important;
   font-weight: 700 !important;
   font-size: 0.75rem !important;
   text-transform: uppercase !important;
@@ -489,8 +495,8 @@ body.sigaa-ux-discente-active .sigaa-ux-institutional-panel td[style*="italic"] 
   color: var(--sigaa-ux-brand-950) !important;
   font-style: normal !important;
   text-align: left !important;
-  border-top: 1px solid var(--sigaa-ux-line) !important;
-  border-bottom: 1px solid var(--sigaa-ux-line) !important;
+  border-top: none !important;
+  border-bottom: none !important;
   box-sizing: border-box !important;
 }
 
