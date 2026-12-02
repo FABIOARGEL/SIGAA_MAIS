@@ -1,0 +1,243 @@
+/* SIGAA MAIS — Graduação · Vagas de Bolsas Disponíveis na UFOPA (Tablet e Mobile)
+   Escopo: body.sigaa-ux-agregador-bolsas-active */
+
+@media (max-width: 1120px) {
+  body.sigaa-ux-agregador-bolsas-active #painel-usuario.sigaa-ux-user-panel {
+    grid-template-columns: minmax(0, 1fr) !important;
+    grid-template-areas: "identity" "actions" !important;
+    gap: 12px !important;
+  }
+
+  body.sigaa-ux-agregador-bolsas-active .sigaa-ux-user-actions ul {
+    justify-content: flex-start !important;
+  }
+}
+
+@media (max-width: 768px) {
+  body.sigaa-ux-agregador-bolsas-active #info-sistema.sigaa-ux-system-header {
+    padding: 12px 14px !important;
+    gap: 10px !important;
+  }
+
+  body.sigaa-ux-agregador-bolsas-active #info-sistema .dir.sigaa-ux-header-tools {
+    width: 100% !important;
+    margin: 0 !important;
+    justify-content: space-between !important;
+  }
+
+  body.sigaa-ux-agregador-bolsas-active #painel-usuario.sigaa-ux-user-panel {
+    padding: 12px 14px !important;
+  }
+
+  body.sigaa-ux-agregador-bolsas-active #info-usuario.sigaa-ux-user-info {
+    grid-template-columns: minmax(0, 1fr) !important;
+    grid-template-areas: "name" "unit" "semester" !important;
+    gap: 6px !important;
+  }
+
+  body.sigaa-ux-agregador-bolsas-active #info-usuario .sigaa-ux-semester {
+    justify-self: start !important;
+    margin-top: 2px !important;
+  }
+
+  body.sigaa-ux-agregador-bolsas-active #conteudo {
+    padding: 14px 0 24px !important;
+  }
+
+  body.sigaa-ux-agregador-bolsas-active #conteudo > h2,
+  body.sigaa-ux-agregador-bolsas-active #conteudo .descricaoOperacao,
+  body.sigaa-ux-agregador-bolsas-active #busca,
+  body.sigaa-ux-agregador-bolsas-active #conteudo .infoAltRem,
+  body.sigaa-ux-agregador-bolsas-active .sigaa-ux-table-scroll,
+  body.sigaa-ux-agregador-bolsas-active .sigaa-ux-back-bar {
+    width: calc(100% - 24px) !important;
+  }
+
+  body.sigaa-ux-agregador-bolsas-active #conteudo .descricaoOperacao {
+    padding: 14px !important;
+    margin-bottom: 14px !important;
+  }
+
+  body.sigaa-ux-agregador-bolsas-active #conteudo > h2 {
+    padding: 12px 14px !important;
+    font-size: 15px !important;
+    margin-bottom: 14px !important;
+  }
+
+  body.sigaa-ux-agregador-bolsas-active #busca > table.formulario > caption {
+    padding: 14px !important;
+    font-size: 14px !important;
+  }
+
+  body.sigaa-ux-agregador-bolsas-active #busca > table.formulario > tbody > tr {
+    grid-template-columns: 28px minmax(0, 1fr) !important;
+    gap: 8px 10px !important;
+    padding: 12px 14px !important;
+  }
+
+  body.sigaa-ux-agregador-bolsas-active #busca > table.formulario > tbody > tr > td:first-child:empty {
+    display: none !important;
+  }
+
+  body.sigaa-ux-agregador-bolsas-active #busca > table.formulario > tbody > tr > td:first-child:empty + th {
+    grid-column: 1 / -1 !important;
+  }
+
+  body.sigaa-ux-agregador-bolsas-active #busca > table.formulario > tbody > tr > td:nth-child(3) {
+    grid-column: 1 / -1 !important;
+  }
+
+  body.sigaa-ux-agregador-bolsas-active #busca input[id="busca:buscaAnoAtividade"] {
+    max-width: 100% !important;
+  }
+
+  body.sigaa-ux-agregador-bolsas-active #busca input[type="text"],
+  body.sigaa-ux-agregador-bolsas-active #busca select {
+    max-width: 100% !important;
+    min-height: 44px !important;
+    font-size: 16px !important;
+  }
+
+  body.sigaa-ux-agregador-bolsas-active #busca input[type="checkbox"] {
+    width: 20px !important;
+    height: 20px !important;
+  }
+
+  body.sigaa-ux-agregador-bolsas-active #busca > table.formulario > tfoot td {
+    flex-direction: column !important;
+    padding: 14px !important;
+  }
+
+  body.sigaa-ux-agregador-bolsas-active #busca > table.formulario > tfoot input[type="submit"] {
+    width: 100% !important;
+    min-height: 44px !important;
+    font-size: 15px !important;
+  }
+
+  body.sigaa-ux-agregador-bolsas-active #conteudo .infoAltRem {
+    justify-content: flex-start !important;
+    gap: 8px 14px !important;
+    padding: 10px 12px !important;
+    font-size: 12px !important;
+  }
+
+  /* Tabela de resultados em cards empilhados no mobile (zero overflow horizontal) */
+  body.sigaa-ux-agregador-bolsas-active .sigaa-ux-table-scroll {
+    overflow: visible !important;
+  }
+
+  body.sigaa-ux-agregador-bolsas-active #conteudo table.listagem {
+    display: block !important;
+    width: 100% !important;
+    border: 0 !important;
+    background: transparent !important;
+    box-shadow: none !important;
+  }
+
+  body.sigaa-ux-agregador-bolsas-active #conteudo table.listagem > caption {
+    display: block !important;
+    width: 100% !important;
+    padding: 12px 14px !important;
+    border-radius: var(--sigaa-ux-radius-md) !important;
+    font-size: 12px !important;
+    box-sizing: border-box !important;
+    margin-bottom: 10px !important;
+  }
+
+  body.sigaa-ux-agregador-bolsas-active #conteudo table.listagem thead {
+    display: none !important;
+  }
+
+  body.sigaa-ux-agregador-bolsas-active #conteudo table.listagem tbody {
+    display: flex !important;
+    flex-direction: column !important;
+    gap: 10px !important;
+    width: 100% !important;
+  }
+
+  body.sigaa-ux-agregador-bolsas-active #conteudo table.listagem tbody tr {
+    display: flex !important;
+    flex-wrap: wrap !important;
+    width: 100% !important;
+    padding: 12px 14px !important;
+    border: 1px solid var(--sigaa-ux-line) !important;
+    border-radius: var(--sigaa-ux-radius-md) !important;
+    background: var(--sigaa-ux-surface) !important;
+    box-shadow: var(--sigaa-ux-shadow-sm) !important;
+    box-sizing: border-box !important;
+    gap: 6px !important;
+  }
+
+  body.sigaa-ux-agregador-bolsas-active #conteudo table.listagem tbody tr.sigaa-ux-group-row {
+    padding: 0 !important;
+    border: 0 !important;
+    background: transparent !important;
+    box-shadow: none !important;
+  }
+
+  body.sigaa-ux-agregador-bolsas-active #conteudo table.listagem tbody tr.sigaa-ux-group-row td.responsavelBolsa {
+    padding: 10px 12px !important;
+    border: 1px solid var(--sigaa-ux-brand-200) !important;
+    border-radius: var(--sigaa-ux-radius-md) !important;
+    background: var(--sigaa-ux-brand-50) !important;
+  }
+
+  body.sigaa-ux-agregador-bolsas-active #conteudo table.listagem tbody td,
+  body.sigaa-ux-agregador-bolsas-active #conteudo table.listagem tbody tr.linhaPar td,
+  body.sigaa-ux-agregador-bolsas-active #conteudo table.listagem tbody tr.linhaImpar td {
+    display: flex !important;
+    flex-direction: column !important;
+    flex: 1 1 100% !important;
+    width: 100% !important;
+    padding: 4px 0 !important;
+    border-bottom: 0 !important;
+    background: transparent !important;
+    background-color: transparent !important;
+    text-align: left !important;
+    white-space: normal !important;
+  }
+
+  body.sigaa-ux-agregador-bolsas-active #conteudo table.listagem tbody td[data-label]::before {
+    content: attr(data-label);
+    font-size: 11px !important;
+    font-weight: 700 !important;
+    text-transform: uppercase !important;
+    letter-spacing: 0.03em !important;
+    color: var(--sigaa-ux-muted) !important;
+    margin-bottom: 2px !important;
+  }
+
+  body.sigaa-ux-agregador-bolsas-active #conteudo table.listagem tbody td.sigaa-ux-col-title .sigaa-ux-title-link {
+    display: inline-flex !important;
+    align-items: center !important;
+    min-height: 38px !important;
+    padding: 2px 0 !important;
+  }
+
+  body.sigaa-ux-agregador-bolsas-active #conteudo table.listagem tbody td.sigaa-ux-col-action {
+    flex-direction: row !important;
+    justify-content: flex-start !important;
+    width: 100% !important;
+    padding-top: 8px !important;
+    text-align: left !important;
+  }
+
+  body.sigaa-ux-agregador-bolsas-active .sigaa-ux-action-group {
+    justify-content: flex-start !important;
+    gap: 8px !important;
+  }
+
+  body.sigaa-ux-agregador-bolsas-active .sigaa-ux-view-action {
+    width: 44px !important;
+    height: 44px !important;
+  }
+
+  body.sigaa-ux-agregador-bolsas-active .sigaa-ux-back-bar {
+    padding: 0 12px !important;
+  }
+
+  body.sigaa-ux-agregador-bolsas-active .sigaa-ux-back-link {
+    width: 100% !important;
+    min-height: 44px !important;
+  }
+}
