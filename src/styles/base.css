@@ -39,6 +39,7 @@ html.sigaa-ux-document body.sigaa-ux-active #info-sistema.sigaa-ux-system-header
 html.sigaa-ux-document body.sigaa-ux-active #painel-usuario.sigaa-ux-user-panel {
   box-sizing: border-box !important;
   font-family: var(--sigaa-ux-font) !important;
+  font-variant-caps: normal !important;
 }
 
 body.sigaa-ux-discente-active .sigaa-ux-brand-home-link,
@@ -94,6 +95,7 @@ body.sigaa-ux-ava-active canvas {
   box-shadow: var(--sigaa-ux-shadow-sm) !important;
   box-sizing: border-box !important;
   font-family: var(--sigaa-ux-font) !important;
+  font-variant-caps: normal !important;
 }
 
 body.sigaa-ux-discente-active #portal-docente > #painel-erros.sigaa-ux-alert {
@@ -265,4 +267,242 @@ body.sigaa-ux-discente-active #portal-docente > #painel-erros.sigaa-ux-alert {
   margin: 0 !important;
   padding: 0 !important;
   cursor: pointer !important;
+}
+
+/* ── Alinhamento universal das ferramentas do cabeçalho (#info-sistema) ──── */
+:is(body.sigaa-ux-discente-active, body.sigaa-ux-active) #info-sistema .dir.sigaa-ux-header-tools {
+  display: flex !important;
+  align-items: center !important;
+  justify-content: flex-end !important;
+  flex-wrap: wrap !important;
+  gap: 8px !important;
+}
+
+:is(body.sigaa-ux-discente-active, body.sigaa-ux-active) #info-sistema .dir span.acessibilidade,
+:is(body.sigaa-ux-discente-active, body.sigaa-ux-active) #info-sistema .dir span.ajuda,
+:is(body.sigaa-ux-discente-active, body.sigaa-ux-active) #info-sistema .dir span.sair-sistema {
+  position: static !important;
+  inset: auto !important;
+  display: inline-flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  margin: 0 !important;
+  vertical-align: middle !important;
+  line-height: 1.2 !important;
+}
+
+:is(body.sigaa-ux-discente-active, body.sigaa-ux-active) #info-sistema .dir span.sair-sistema {
+  padding: 0 !important;
+  border: 0 !important;
+  background: transparent !important;
+}
+
+:is(body.sigaa-ux-discente-active, body.sigaa-ux-active) #info-sistema .dir .sigaa-ux-accessibility-tools {
+  min-height: 34px !important;
+  padding: 0 10px !important;
+  box-sizing: border-box !important;
+  line-height: 1.2 !important;
+}
+
+:is(body.sigaa-ux-discente-active, body.sigaa-ux-active) #info-sistema .dir .sigaa-ux-accessibility-tools a {
+  display: inline-flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  min-height: 26px !important;
+  padding: 0 4px !important;
+  line-height: 1.2 !important;
+}
+
+:is(body.sigaa-ux-discente-active, body.sigaa-ux-active) #info-sistema .dir #tempoSessao {
+  display: inline-flex !important;
+  align-items: center !important;
+  margin: 0 !important;
+  padding: 0 2px !important;
+  line-height: 1.2 !important;
+}
+
+:is(body.sigaa-ux-discente-active, body.sigaa-ux-active) #info-sistema .dir .sigaa-ux-exit-link {
+  display: inline-flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  min-height: 34px !important;
+  margin: 0 !important;
+  padding: 0 12px !important;
+  line-height: 1.2 !important;
+  vertical-align: middle !important;
+}
+
+/* ── Botão de Tema e Controle de Fonte no Cabeçalho ──────────────────────── */
+:is(body.sigaa-ux-discente-active, body.sigaa-ux-ava-active, body.sigaa-ux-active) .sigaa-ux-theme-control {
+  position: relative !important;
+  display: inline-flex !important;
+  align-items: center !important;
+  margin: 0 !important;
+  padding: 0 !important;
+}
+
+:is(body.sigaa-ux-discente-active, body.sigaa-ux-ava-active, body.sigaa-ux-active) .sigaa-ux-theme-btn {
+  display: inline-flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  gap: 6px !important;
+  min-height: 34px !important;
+  margin: 0 !important;
+  padding: 0 10px !important;
+  border: 1px solid rgba(255, 255, 255, .2) !important;
+  border-radius: var(--sigaa-ux-radius-md) !important;
+  background: rgba(255, 255, 255, .08) !important;
+  color: #f8fbf9 !important;
+  font-family: var(--sigaa-ux-font) !important;
+  font-size: var(--sigaa-ux-size-sm) !important;
+  font-weight: 650 !important;
+  line-height: 1.2 !important;
+  cursor: pointer !important;
+  transition: background var(--sigaa-ux-transition), border-color var(--sigaa-ux-transition) !important;
+}
+
+:is(body.sigaa-ux-discente-active, body.sigaa-ux-ava-active, body.sigaa-ux-active) .sigaa-ux-theme-btn:hover {
+  background: rgba(255, 255, 255, .18) !important;
+}
+
+:is(body.sigaa-ux-discente-active, body.sigaa-ux-ava-active, body.sigaa-ux-active) .sigaa-ux-theme-btn svg {
+  width: 15px !important;
+  height: 15px !important;
+  flex-shrink: 0 !important;
+}
+
+:is(body.sigaa-ux-discente-active, body.sigaa-ux-ava-active, body.sigaa-ux-active) .sigaa-ux-theme-menu {
+  position: absolute !important;
+  top: calc(100% + 6px) !important;
+  right: 0 !important;
+  z-index: 9999 !important;
+  display: flex !important;
+  flex-direction: column !important;
+  gap: 4px !important;
+  min-width: 196px !important;
+  padding: 6px !important;
+  border: 1px solid var(--sigaa-ux-line) !important;
+  border-radius: var(--sigaa-ux-radius-md) !important;
+  background: var(--sigaa-ux-surface) !important;
+  color: var(--sigaa-ux-ink) !important;
+  box-shadow: var(--sigaa-ux-shadow-lg) !important;
+}
+
+:is(body.sigaa-ux-discente-active, body.sigaa-ux-ava-active, body.sigaa-ux-active) .sigaa-ux-theme-menu[hidden] {
+  display: none !important;
+}
+
+:is(body.sigaa-ux-discente-active, body.sigaa-ux-ava-active, body.sigaa-ux-active) .sigaa-ux-theme-option {
+  display: flex !important;
+  align-items: center !important;
+  justify-content: space-between !important;
+  gap: 8px !important;
+  width: 100% !important;
+  min-height: 36px !important;
+  padding: 6px 10px !important;
+  border: 1px solid transparent !important;
+  border-radius: var(--sigaa-ux-radius-sm) !important;
+  background: transparent !important;
+  color: var(--sigaa-ux-ink) !important;
+  font-family: var(--sigaa-ux-font) !important;
+  font-size: var(--sigaa-ux-size-sm) !important;
+  font-weight: 600 !important;
+  text-align: left !important;
+  cursor: pointer !important;
+}
+
+:is(body.sigaa-ux-discente-active, body.sigaa-ux-ava-active, body.sigaa-ux-active) .sigaa-ux-theme-option:hover {
+  background: var(--sigaa-ux-surface-soft) !important;
+}
+
+:is(body.sigaa-ux-discente-active, body.sigaa-ux-ava-active, body.sigaa-ux-active) .sigaa-ux-theme-option[aria-checked="true"] {
+  background: var(--sigaa-ux-brand-100) !important;
+  border-color: var(--sigaa-ux-brand-200) !important;
+  color: var(--sigaa-ux-brand-950) !important;
+  font-weight: 700 !important;
+}
+
+:is(body.sigaa-ux-discente-active, body.sigaa-ux-ava-active, body.sigaa-ux-active) .sigaa-ux-theme-option-left {
+  display: inline-flex !important;
+  align-items: center !important;
+  gap: 8px !important;
+}
+
+:is(body.sigaa-ux-discente-active, body.sigaa-ux-ava-active, body.sigaa-ux-active) .sigaa-ux-theme-option svg {
+  width: 15px !important;
+  height: 15px !important;
+  flex-shrink: 0 !important;
+}
+
+:is(body.sigaa-ux-discente-active, body.sigaa-ux-ava-active, body.sigaa-ux-active) .sigaa-ux-theme-divider {
+  height: 1px !important;
+  margin: 2px 4px !important;
+  background: var(--sigaa-ux-line) !important;
+}
+
+:is(body.sigaa-ux-discente-active, body.sigaa-ux-ava-active, body.sigaa-ux-active) .sigaa-ux-font-badge {
+  display: inline-flex !important;
+  align-items: center !important;
+  padding: 1px 6px !important;
+  border-radius: 999px !important;
+  background: var(--sigaa-ux-surface-soft) !important;
+  border: 1px solid var(--sigaa-ux-line) !important;
+  color: var(--sigaa-ux-muted) !important;
+  font-size: var(--sigaa-ux-size-xs) !important;
+  font-weight: 700 !important;
+}
+
+@media (max-width: 768px) {
+  :is(body.sigaa-ux-discente-active, body.sigaa-ux-ava-active, body.sigaa-ux-active) .sigaa-ux-theme-btn,
+  :is(body.sigaa-ux-discente-active, body.sigaa-ux-active) #info-sistema .dir .sigaa-ux-accessibility-tools,
+  :is(body.sigaa-ux-discente-active, body.sigaa-ux-active) #info-sistema .dir .sigaa-ux-exit-link {
+    min-height: 44px !important;
+  }
+
+  :is(body.sigaa-ux-discente-active, body.sigaa-ux-ava-active, body.sigaa-ux-active) .sigaa-ux-theme-option {
+    min-height: 44px !important;
+  }
+}
+
+/* ── Controles A+ A- e Tema dentro do drawer mobile ─────────────────────── */
+:is(body.sigaa-ux-discente-active, body.sigaa-ux-ava-active, body.sigaa-ux-active) .sigaa-ux-drawer-a11y {
+  display: flex !important;
+  align-items: center !important;
+  justify-content: space-between !important;
+  gap: 8px !important;
+  padding: 10px 14px 2px !important;
+  box-sizing: border-box !important;
+}
+
+:is(body.sigaa-ux-discente-active, body.sigaa-ux-ava-active, body.sigaa-ux-active) .sigaa-ux-drawer-font-group {
+  display: inline-flex !important;
+  align-items: center !important;
+  gap: 6px !important;
+}
+
+:is(body.sigaa-ux-discente-active, body.sigaa-ux-ava-active, body.sigaa-ux-active) .sigaa-ux-drawer-font-btn,
+:is(body.sigaa-ux-discente-active, body.sigaa-ux-ava-active, body.sigaa-ux-active) .sigaa-ux-drawer-a11y .sigaa-ux-theme-btn {
+  display: inline-flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  min-height: 44px !important;
+  min-width: 44px !important;
+  padding: 0 12px !important;
+  border: 1px solid var(--sigaa-ux-line) !important;
+  border-radius: var(--sigaa-ux-radius-md) !important;
+  background: var(--sigaa-ux-surface-soft) !important;
+  color: var(--sigaa-ux-ink) !important;
+  font-family: var(--sigaa-ux-font) !important;
+  font-size: var(--sigaa-ux-size-sm) !important;
+  font-weight: 700 !important;
+  cursor: pointer !important;
+}
+
+:is(body.sigaa-ux-discente-active, body.sigaa-ux-ava-active, body.sigaa-ux-active) .sigaa-ux-drawer-a11y .sigaa-ux-theme-control {
+  flex: 1 1 auto !important;
+  justify-content: flex-end !important;
+}
+
+:is(body.sigaa-ux-discente-active, body.sigaa-ux-ava-active, body.sigaa-ux-active) .sigaa-ux-drawer-a11y .sigaa-ux-theme-btn {
+  width: 100% !important;
 }

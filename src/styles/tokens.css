@@ -32,12 +32,12 @@ body.sigaa-ux-active {
   --sigaa-ux-info:         #0f6460;
 
   /* ── Tipografia institucional UFOPA ──────────────── */
-  --sigaa-ux-font:         "Poppins", Arial, sans-serif;
-  --sigaa-ux-size-xs:      10px;
-  --sigaa-ux-size-sm:      12px;
-  --sigaa-ux-size-base:    13px;
-  --sigaa-ux-size-md:      14px;
-  --sigaa-ux-size-lg:      17px;
+  --sigaa-ux-font:         Arial, sans-serif;
+  --sigaa-ux-size-xs:      calc(10px * var(--sigaa-ux-font-scale, 1));
+  --sigaa-ux-size-sm:      calc(12px * var(--sigaa-ux-font-scale, 1));
+  --sigaa-ux-size-base:    calc(13px * var(--sigaa-ux-font-scale, 1));
+  --sigaa-ux-size-md:      calc(14px * var(--sigaa-ux-font-scale, 1));
+  --sigaa-ux-size-lg:      calc(17px * var(--sigaa-ux-font-scale, 1));
 
   /* ── Espaçamentos ────────────────────────────────── */
   --sigaa-ux-space-1:  4px;

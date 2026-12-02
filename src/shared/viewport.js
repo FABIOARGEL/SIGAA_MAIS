@@ -13,6 +13,27 @@
 
   const CONTENT = "width=device-width, initial-scale=1, minimum-scale=1, viewport-fit=cover";
 
+  function applySavedPreferences() {
+    try {
+      const root = document.documentElement;
+      if (!root) return;
+      const theme = window.localStorage.getItem("sigaa-ux-theme");
+      if (theme === "dark" || theme === "high-contrast") {
+        root.setAttribute("data-sigaa-ux-theme", theme);
+      }
+      const scaleRaw = window.localStorage.getItem("sigaa-ux-font-scale");
+      const scale = scaleRaw ? Number(scaleRaw) : 1;
+      if (Number.isFinite(scale) && scale >= 0.85 && scale <= 1.4 && scale !== 1) {
+        root.style.setProperty("--sigaa-ux-font-scale", String(scale));
+        root.setAttribute("data-sigaa-ux-font-scale", String(scale));
+      }
+    } catch (_) {
+      // Ignora indisponibilidade de storage em contextos restritos.
+    }
+  }
+
+  applySavedPreferences();
+
   function ensure() {
     const parent = document.head || document.documentElement;
     if (!parent) return false;
