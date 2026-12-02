@@ -249,7 +249,7 @@ window.SigaaUX.AvaWidgets = (() => {
   function decorateDisclosureHeaders() {
     const menuIconMap = [
       ["itemMenuHeaderTurma", "graduation"],
-      ["itemMenuHeaderAlunos", "student"],
+      ["itemMenuHeaderAlunos", "users"],
       ["itemMenuHeaderMateriais", "folder"],
       ["itemMenuHeaderAtividades", "clipboardCheck"],
       ["itemMenuHeaderRelatorios", "chart"],

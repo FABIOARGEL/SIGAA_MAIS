@@ -165,7 +165,9 @@ body.sigaa-ux-ava-active .sigaa-ux-ava-backdrop {
 /* Desktop: o jQuery UI continua gerindo as trÃªs regiÃµes; o botÃ£o controla west/east. */
 @media (min-width: 981px) {
   body.sigaa-ux-ava-active .sigaa-ux-ava-drawer-head,
-  body.sigaa-ux-ava-active .sigaa-ux-ava-drawer-close {
+  body.sigaa-ux-ava-active .sigaa-ux-ava-drawer-close,
+  body.sigaa-ux-ava-active #barraEsquerda .sigaa-ux-drawer-a11y,
+  body.sigaa-ux-ava-active #barraEsquerda .sigaa-ux-drawer-account {
     display: none !important;
   }
 
@@ -174,8 +176,7 @@ body.sigaa-ux-ava-active .sigaa-ux-ava-backdrop {
   }
 
   body.sigaa-ux-ava-active #baseLayout > #conteudo {
-    border-left: 1px solid rgba(205, 219, 215, .65) !important;
-    border-right: 1px solid rgba(205, 219, 215, .65) !important;
+    border: 0 !important;
   }
 }
 

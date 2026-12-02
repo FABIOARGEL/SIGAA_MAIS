@@ -10,6 +10,7 @@
   const layout = window.SigaaUX && window.SigaaUX.AvaLayout;
   const forms = window.SigaaUX && window.SigaaUX.AvaForms;
   const widgets = window.SigaaUX && window.SigaaUX.AvaWidgets;
+  const desktopMenu = window.SigaaUX && window.SigaaUX.AvaDesktopMenu;
   if (!dom || !core || !layout || !forms || !widgets) return;
 
   const { safeQuery, safeQueryAll, isVisible } = dom;
@@ -236,6 +237,7 @@
         widgets.decorateMobileAccordions();
         widgets.collapseSidePanelsOnMobile();
         widgets.replaceLegacyIcons(baseLayout);
+        if (desktopMenu && typeof desktopMenu.sync === "function") desktopMenu.sync();
       });
     });
     observer.observe(baseLayout, { childList: true, subtree: true, attributes: true, attributeFilter: ["style", "src", "class"] });
@@ -256,6 +258,7 @@
     layout.decorateRegions();
     layout.createToolbar(baseLayout);
     layout.createDrawerElements(baseLayout);
+    if (desktopMenu && typeof desktopMenu.sync === "function") desktopMenu.sync();
     layout.ensureContentLandmarks();
     forms.decorateFormControls();
     widgets.addContentSectionHeading();

@@ -52,7 +52,30 @@ window.SigaaUX.AvaLayout = (() => {
         system.prepend(mobileBrand);
       }
       const tools = safeQuery(".dir", system);
-      if (tools) tools.classList.add("sigaa-ux-ava-header-tools");
+      if (tools) {
+        tools.classList.add("sigaa-ux-ava-header-tools");
+        if (!safeQuery(".sigaa-ux-ava-accessibility-tools", tools)) {
+          const a11yWrap = document.createElement("span");
+          a11yWrap.className = "sigaa-ux-ava-accessibility-tools";
+          const prefs = window.SigaaUX && window.SigaaUX.Preferences;
+          [
+            { label: "A+", delta: 1, aria: "Aumentar tamanho da fonte (A+)" },
+            { label: "A-", delta: -1, aria: "Diminuir tamanho da fonte (A-)" }
+          ].forEach((cfg) => {
+            const btn = document.createElement("button");
+            btn.type = "button";
+            btn.className = "sigaa-ux-ava-font-btn";
+            btn.textContent = cfg.label;
+            btn.setAttribute("aria-label", cfg.aria);
+            btn.title = cfg.aria;
+            btn.addEventListener("click", () => {
+              if (prefs && typeof prefs.stepFont === "function") prefs.stepFont(cfg.delta);
+            });
+            a11yWrap.appendChild(btn);
+          });
+          tools.prepend(a11yWrap);
+        }
+      }
     }
 
     if (user) {
@@ -169,6 +192,93 @@ window.SigaaUX.AvaLayout = (() => {
 
       panel.hidden = Boolean(query) && !categoryMatches && !itemMatches;
     });
+
+    const accountSection = safeQuery(".sigaa-ux-drawer-account", menu);
+    if (accountSection) accountSection.hidden = Boolean(query);
+  }
+
+  function normalizeText(value) {
+    return (value || "").toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "").replace(/\s+/g, " ").trim();
+  }
+
+  function accountIconFor(label) {
+    const norm = normalizeText(label);
+    if (norm.includes("sair")) return "close";
+    if (norm.includes("modulo")) return "grid";
+    if (norm.includes("postal")) return "mail";
+    if (norm.includes("chamado")) return "support";
+    if (norm.includes("menu discente") || norm.includes("portal")) return "academic";
+    if (norm.includes("senha")) return "shield";
+    return "more";
+  }
+
+  function appendDrawerAccountActions(menu) {
+    if (!menu || safeQuery(".sigaa-ux-drawer-account", menu)) return;
+    const rawLinks = safeQueryAll(
+      "#menu-usuario a, #info-sistema .sair-sistema a, #menu_info a, #cabecalhoInternoCursosEventosExtensao a, #painel-usuario a"
+    );
+    if (!rawLinks.length) return;
+
+    const regularLinks = [];
+    const exitLinks = [];
+    const seen = new Set();
+
+    rawLinks.forEach((origLink) => {
+      const text = (origLink.textContent || "").replace(/\s+/g, " ").trim();
+      if (!text) return;
+      const key = normalizeText(text);
+      if (seen.has(key)) return;
+      seen.add(key);
+      if (origLink.closest(".sair-sistema") || key === "sair") {
+        exitLinks.push({ origLink, text });
+      } else {
+        regularLinks.push({ origLink, text });
+      }
+    });
+
+    const ordered = [...regularLinks, ...exitLinks];
+    if (!ordered.length) return;
+
+    const section = document.createElement("div");
+    section.className = "sigaa-ux-drawer-account";
+
+    const heading = document.createElement("div");
+    heading.className = "sigaa-ux-drawer-account-title";
+    heading.textContent = "Conta e acessos";
+    section.appendChild(heading);
+
+    const list = document.createElement("div");
+    list.className = "sigaa-ux-drawer-account-list";
+
+    ordered.forEach(({ origLink, text }) => {
+      const isExit = Boolean(origLink.closest(".sair-sistema")) || normalizeText(text) === "sair";
+      const btn = document.createElement("button");
+      btn.type = "button";
+      btn.className = isExit
+        ? "sigaa-ux-drawer-account-item sigaa-ux-drawer-account-item--exit"
+        : "sigaa-ux-drawer-account-item";
+
+      const iconWrap = document.createElement("span");
+      iconWrap.className = "sigaa-ux-drawer-account-icon";
+      iconWrap.setAttribute("aria-hidden", "true");
+      iconWrap.appendChild(makeIcon(accountIconFor(text), "sigaa-ux-drawer-account-svg"));
+
+      const labelSpan = document.createElement("span");
+      labelSpan.className = "sigaa-ux-drawer-account-label";
+      labelSpan.textContent = text;
+
+      btn.append(iconWrap, labelSpan);
+      btn.addEventListener("click", () => {
+        const closeBtn = safeQuery(".sigaa-ux-ava-drawer-close", menu);
+        if (closeBtn) closeBtn.click();
+        origLink.click();
+      });
+      list.appendChild(btn);
+    });
+
+    section.appendChild(list);
+    const panelBar = safeQuery(":scope > .rich-panelbar", menu);
+    (panelBar || menu).appendChild(section);
   }
 
   function createDrawerSearch() {
@@ -207,12 +317,24 @@ window.SigaaUX.AvaLayout = (() => {
       head.append(title, createCloseButton("Fechar menu", "menu"));
       menu.prepend(head);
     }
+    if (menu && !safeQuery(".sigaa-ux-drawer-a11y", menu)) {
+      const prefs = window.SigaaUX && window.SigaaUX.Preferences;
+      const a11yBar = prefs && typeof prefs.buildDrawerBar === "function" ? prefs.buildDrawerBar() : null;
+      if (a11yBar) {
+        const head = safeQuery(".sigaa-ux-ava-drawer-head", menu);
+        if (head) head.after(a11yBar);
+        else menu.prepend(a11yBar);
+      }
+    }
     if (menu && !safeQuery(".sigaa-ux-ava-drawer-search", menu)) {
       const searchWrap = createDrawerSearch();
+      const a11yBar = safeQuery(".sigaa-ux-drawer-a11y", menu);
       const head = safeQuery(".sigaa-ux-ava-drawer-head", menu);
-      if (head) head.after(searchWrap);
+      if (a11yBar) a11yBar.after(searchWrap);
+      else if (head) head.after(searchWrap);
       else menu.prepend(searchWrap);
     }
+    if (menu) appendDrawerAccountActions(menu);
     if (aside && !safeQuery(".sigaa-ux-ava-drawer-head", aside)) {
       const head = document.createElement("div");
       head.className = "sigaa-ux-ava-drawer-head";

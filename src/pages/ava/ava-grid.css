@@ -75,11 +75,11 @@ body.sigaa-ux-ava-active #barraDireita {
 }
 
 body.sigaa-ux-ava-active #conteudo {
-  padding: 8px 10px !important;
-  border: 1px solid var(--sigaa-ux-line) !important;
-  border-radius: 15px !important;
-  background: var(--sigaa-ux-surface-soft) !important;
-  box-shadow: var(--sigaa-ux-shadow-sm) !important;
+  padding: 0 !important;
+  border: 0 !important;
+  border-radius: 0 !important;
+  background: transparent !important;
+  box-shadow: none !important;
 }
 
 body.sigaa-ux-ava-active #ultimaNoticia {
@@ -198,20 +198,22 @@ body.sigaa-ux-ava-active .sigaa-ux-ava-drawer-title {
 @media (min-width: 981px) {
   body.sigaa-ux-ava-active #baseLayout {
     display: grid !important;
-    grid-template-columns: minmax(220px, var(--sigaa-ux-ava-sidebar-width)) minmax(0, 1fr) minmax(270px, var(--sigaa-ux-ava-aside-width)) !important;
-    grid-template-rows: auto minmax(0, 1fr) auto !important;
+    grid-template-columns: minmax(0, 1fr) minmax(300px, 340px) !important;
+    grid-template-rows: auto auto minmax(0, 1fr) auto !important;
     grid-template-areas:
-      "header header header"
-      "menu main aside"
-      "footer footer footer" !important;
-    align-content: stretch !important;
-    align-items: stretch !important;
-    gap: var(--sigaa-ux-ava-gap) !important;
+      "header header"
+      "menu menu"
+      "main aside"
+      "footer footer" !important;
+    align-content: start !important;
+    align-items: start !important;
+    gap: 0 !important;
     width: 100% !important;
-    height: 100vh !important;
-    min-height: 640px !important;
-    padding: 12px 14px !important;
-    overflow: hidden !important;
+    height: auto !important;
+    min-height: 100vh !important;
+    padding: 0 0 28px !important;
+    background: var(--sigaa-ux-canvas) !important;
+    overflow: visible !important;
   }
 
   body.sigaa-ux-ava-active #baseLayout > #cabecalho,
@@ -244,12 +246,18 @@ body.sigaa-ux-ava-active .sigaa-ux-ava-drawer-title {
   body.sigaa-ux-ava-active #baseLayout > #barraDireita {
     grid-area: aside !important;
     display: block !important;
-    overflow: auto !important;
+    overflow: visible !important;
+    padding: 22px clamp(18px, 2.4vw, 38px) 0 20px !important;
+    border: 0 !important;
+    border-radius: 0 !important;
+    background: transparent !important;
+    box-shadow: none !important;
   }
   body.sigaa-ux-ava-active #baseLayout > #conteudo {
     grid-area: main !important;
     display: block !important;
-    overflow: hidden !important;
+    overflow: visible !important;
+    padding: 22px 0 0 clamp(18px, 2.4vw, 38px) !important;
   }
   body.sigaa-ux-ava-active #baseLayout > #rodape {
     grid-area: footer !important;
@@ -268,24 +276,24 @@ body.sigaa-ux-ava-active .sigaa-ux-ava-drawer-title {
   body.sigaa-ux-ava-active #conteudo #scroll-wrapper {
     position: relative !important;
     width: 100% !important;
-    height: 100% !important;
-    max-height: 100% !important;
-    overflow: auto !important;
+    height: auto !important;
+    max-height: none !important;
+    overflow: visible !important;
   }
 
   body.sigaa-ux-ava-active #conteudo #formAva {
     position: relative !important;
     width: 100% !important;
     height: auto !important;
-    min-height: 100% !important;
+    min-height: 0 !important;
     overflow: visible !important;
   }
 
   body.sigaa-ux-ava-active #barraDireita {
     display: block !important;
-    height: 100% !important;
-    max-height: 100% !important;
-    overflow: auto !important;
+    height: auto !important;
+    max-height: none !important;
+    overflow: visible !important;
   }
 
   body.sigaa-ux-ava-active.sigaa-ux-ava-menu-collapsed #baseLayout {

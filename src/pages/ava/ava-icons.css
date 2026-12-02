@@ -282,9 +282,9 @@ body.sigaa-ux-ava-active .sigaa-ux-ava-svg-icon.sigaa-ux-icon-filled {
 
 @media (min-width: 981px) {
   body.sigaa-ux-ava-active #baseLayout > #cabecalho {
-    width: calc(100% + 28px) !important;
-    max-width: calc(100% + 28px) !important;
-    margin: -12px -14px 0 !important;
+    width: 100% !important;
+    max-width: 100% !important;
+    margin: 0 !important;
     border-radius: 0 !important;
     overflow: visible !important;
   }
@@ -364,6 +364,41 @@ body.sigaa-ux-ava-active .sigaa-ux-ava-svg-icon.sigaa-ux-icon-filled {
     font-size: var(--sigaa-ux-size-sm) !important;
   }
 
+  body.sigaa-ux-ava-active .sigaa-ux-ava-accessibility-tools {
+    display: inline-flex !important;
+    align-items: center !important;
+    gap: 7px !important;
+    margin: 0 !important;
+    padding: 5px 9px !important;
+    border: 1px solid rgba(255, 255, 255, .17) !important;
+    border-radius: var(--sigaa-ux-radius-md) !important;
+    background: rgba(255, 255, 255, .07) !important;
+  }
+
+  body.sigaa-ux-ava-active .sigaa-ux-ava-font-btn {
+    appearance: none !important;
+    -webkit-appearance: none !important;
+    display: inline-flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    min-width: 22px !important;
+    min-height: 22px !important;
+    padding: 0 3px !important;
+    border: 0 !important;
+    border-radius: 4px !important;
+    background: transparent !important;
+    color: #f8fbf9 !important;
+    font-family: var(--sigaa-ux-font) !important;
+    font-size: var(--sigaa-ux-size-sm) !important;
+    font-weight: 700 !important;
+    line-height: 1 !important;
+    cursor: pointer !important;
+  }
+
+  body.sigaa-ux-ava-active .sigaa-ux-ava-font-btn:hover {
+    background: rgba(255, 255, 255, .16) !important;
+  }
+
   body.sigaa-ux-ava-active .sigaa-ux-ava-header-tools .ajuda-link,
   body.sigaa-ux-ava-active .sigaa-ux-ava-header-tools .sair-sistema {
     position: static !important;
@@ -424,7 +459,7 @@ body.sigaa-ux-ava-active .sigaa-ux-ava-svg-icon.sigaa-ux-icon-filled {
     flex-direction: column !important;
     gap: 3px !important;
     min-width: 240px !important;
-    max-width: 420px !important;
+    max-width: 520px !important;
     padding: 0 18px 0 0 !important;
     border: 0 !important;
     border-right: 1px solid var(--sigaa-ux-line) !important;
@@ -437,6 +472,7 @@ body.sigaa-ux-ava-active .sigaa-ux-ava-svg-icon.sigaa-ux-icon-filled {
     color: var(--sigaa-ux-muted) !important;
     font-size: 11px !important;
     line-height: 1.4 !important;
+    white-space: nowrap !important;
   }
 
   body.sigaa-ux-ava-active .sigaa-ux-ava-user-name {
