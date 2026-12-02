@@ -60,6 +60,10 @@ html[data-sigaa-ux-theme="dark"] body[class*="sigaa-ux-"] .sigaa-ux-mobile-heade
   color: #ffffff !important;
 }
 
+html[data-sigaa-ux-theme="dark"] body[class*="sigaa-ux-"] :is(#info-sistema .sigaa-ux-exit-link, #info-sistema .sair-sistema a, #info-sistema .ajuda-link a) {
+  color: #ffffff !important;
+}
+
 /* Cabeçalhos de painel/seção em Verde UFOPA com texto branco nítido */
 html[data-sigaa-ux-theme="dark"] body[class*="sigaa-ux-"] :is(.sigaa-ux-panel h4.sigaa-ux-panel-heading, .sigaa-ux-panel .simple-panel > h4, #perfil-docente > #agenda-docente:last-of-type > h4, table.formulario caption, table.listagem caption, table.visualizacao caption, .descricaoOperacao h4) {
   background: #0f6460 !important;
@@ -74,23 +78,30 @@ html[data-sigaa-ux-theme="dark"] body[class*="sigaa-ux-"] :is(#noticias-portal, 
   color: var(--sigaa-ux-ink) !important;
 }
 
-html[data-sigaa-ux-theme="dark"] body[class*="sigaa-ux-"] :is(.sigaa-ux-profile-name, .info-docente .nome, .sigaa-ux-table thead th, .sigaa-ux-table tbody tr.sigaa-ux-row-group td, .sigaa-ux-table tbody tr.agrupador td),
-html[data-sigaa-ux-theme="dark"] body[class*="sigaa-ux-"] #conteudo :is(table th, table thead th, .sigaa-ux-classes-table th, .sigaa-ux-turmas-panel table.sigaa-ux-classes-table th),
+html[data-sigaa-ux-theme="dark"] body[class*="sigaa-ux-"] :is(.sigaa-ux-profile-name, .info-docente .nome, .sigaa-ux-institutional-panel center, #perfil-docente i center, .sigaa-ux-institutional-panel td[colspan]:has(center), .sigaa-ux-table thead th, .sigaa-ux-table tbody tr.sigaa-ux-row-group td, .sigaa-ux-table tbody tr.agrupador td),
+html[data-sigaa-ux-theme="dark"] body[class*="sigaa-ux-"] #conteudo :is(table th, table thead th, .sigaa-ux-classes-table th, .sigaa-ux-turmas-panel table.sigaa-ux-classes-table th, .sigaa-ux-turmas-panel .rotator-controls a, .sigaa-ux-rotator-btn, .sigaa-ux-rotator-btn span),
 html[data-sigaa-ux-theme="dark"] body.sigaa-ux-discente-active #perfil-docente > #agenda-docente:last-of-type > table > tbody > tr > td[colspan] {
   color: #f2f3f5 !important;
 }
 
-/* SVGs em branco e cinza suave no modo escuro (nunca verdes) */
-html[data-sigaa-ux-theme="dark"] body[class*="sigaa-ux-"] :is(#conteudo, #painel-usuario, #menu-dropdown, #perfil-docente, #barraEsquerda, #barraDireita, #formAva, .sigaa-ux-panel, .sigaa-ux-card, .sigaa-ux-theme-menu, .sigaa-ux-ava-toolbar) svg {
-  color: #dbdee1 !important;
+/* SVGs em branco no modo escuro (verdes apenas nos menus) */
+html[data-sigaa-ux-theme="dark"] body[class*="sigaa-ux-"] :is(#conteudo, #painel-usuario, #sigaa-ux-ava-user-actions, #perfil-docente, #barraEsquerda, #barraDireita, #formAva, .sigaa-ux-panel, .sigaa-ux-card, .sigaa-ux-theme-menu, .sigaa-ux-ava-toolbar) :is(svg, .sigaa-ux-icon svg, .sigaa-ux-btn-icon svg, .sigaa-ux-profile-link-icon svg, .sigaa-ux-quicklink-icon svg, .sigaa-ux-legend-icon, .sigaa-ux-rotator-btn svg, .sigaa-ux-news-ctrl-btn svg, .sigaa-ux-ava-svg-icon, .sigaa-ux-ava-nav-icon svg, .sigaa-ux-ava-collapse-icon svg) {
+  color: #ffffff !important;
+  stroke: #ffffff !important;
 }
 
-html[data-sigaa-ux-theme="dark"] body[class*="sigaa-ux-"] :is(.sigaa-ux-profile-link-icon svg, .sigaa-ux-quicklink-icon svg, .sigaa-ux-legend-icon, .sigaa-ux-rotator-btn svg, .sigaa-ux-ava-svg-icon, .sigaa-ux-ava-nav-icon svg, .sigaa-ux-ava-collapse-icon svg, .sigaa-ux-menu-icon svg, .sigaa-ux-nav-icon svg) {
-  color: #dbdee1 !important;
-  stroke: #dbdee1 !important;
+html[data-sigaa-ux-theme="dark"] body[class*="sigaa-ux-"] .sigaa-ux-news-btn-pause svg :is(rect, polygon) {
+  fill: #ffffff !important;
+  stroke: #ffffff !important;
 }
 
-html[data-sigaa-ux-theme="dark"] body[class*="sigaa-ux-"] :is(#painel-usuario a:hover svg, #menu-dropdown a:hover svg, .sigaa-ux-quicklink-item:hover svg, .sigaa-ux-profile-card a:hover svg, #barraEsquerda a:hover svg, #barraDireita a:hover svg) {
+/* SVGs verdes apenas nos menus de navegação no modo escuro */
+html[data-sigaa-ux-theme="dark"] body[class*="sigaa-ux-"] :is(#menu-dropdown, div[id^="cmSubMenu"], #sigaa-ux-ava-desktop-menu, .sigaa-ux-nav-drawer) :is(.sigaa-ux-menu-icon, .sigaa-ux-menu-icon-wrap svg, .sigaa-ux-ava-desktop-icon svg, .sigaa-ux-drawer-cat-icon svg) {
+  color: #1b9e97 !important;
+  stroke: #1b9e97 !important;
+}
+
+html[data-sigaa-ux-theme="dark"] body[class*="sigaa-ux-"] :is(#painel-usuario a:hover svg, .sigaa-ux-quicklink-item:hover svg, .sigaa-ux-profile-card a:hover svg, #barraEsquerda a:hover svg, #barraDireita a:hover svg) {
   color: #ffffff !important;
   stroke: #ffffff !important;
 }
@@ -172,8 +183,18 @@ html[data-sigaa-ux-theme="dark"] body.sigaa-ux-ava-active #formMenu .rich-panelb
   color: #ffffff !important;
 }
 
-html[data-sigaa-ux-theme="dark"] body[class*="sigaa-ux-"] #menu-dropdown :is(td[class*="ThemeOfficeMainItem"]:hover, td[class*="ThemeOfficeMainItemHover"], td[class*="ThemeOfficeMainFolderHover"], .sigaa-ux-menu-item--open, a:hover, button:hover) {
+html[data-sigaa-ux-theme="dark"] body[class*="sigaa-ux-"] #menu-dropdown.sigaa-ux-global-menu :is(.sigaa-ux-global-menu-btn:hover, .sigaa-ux-global-menu-btn:focus-visible, .sigaa-ux-global-menu-item.is-open > .sigaa-ux-global-menu-btn, .sigaa-ux-global-submenu-btn:hover, .sigaa-ux-global-submenu-btn:focus-visible, .sigaa-ux-global-submenu-item.is-open > .sigaa-ux-global-submenu-btn),
+html[data-sigaa-ux-theme="dark"] body[class*="sigaa-ux-"] :is(#menu-dropdown, #menu_form_menu_discente_discente_menu, div[id^="cmSubMenu"], table[class*="ThemeOffice"]) :is(td, tr) > :is(.sigaa-ux-menu-control:hover, .sigaa-ux-menu-control:focus-visible, .sigaa-ux-menu-control[aria-expanded="true"], .sigaa-ux-menu-control.sigaa-ux-menu-item--open),
+html[data-sigaa-ux-theme="dark"] body[class*="sigaa-ux-"] :is(#menu-dropdown, #menu_form_menu_discente_discente_menu, div[id^="cmSubMenu"], table[class*="ThemeOffice"]) :is(td[class*="ThemeOfficeMainItem"]:hover, td[class*="ThemeOfficeMainItemHover"], td[class*="ThemeOfficeMainFolderHover"], tr[class*="ThemeOffice"]:hover, [class*="ThemeOfficeMenuItemHover"], [class*="ThemeOfficeMenuFolderHover"], .sigaa-ux-menu-item--open, .sigaa-ux-menu-control:hover, .sigaa-ux-menu-control:focus-visible, .sigaa-ux-menu-control[aria-expanded="true"], a:hover, button:hover),
+html[data-sigaa-ux-theme="dark"] body.sigaa-ux-ava-active #sigaa-ux-ava-desktop-menu :is(.sigaa-ux-ava-desktop-btn:hover, .sigaa-ux-ava-desktop-item.is-open > .sigaa-ux-ava-desktop-btn, .sigaa-ux-ava-desktop-subbtn:hover) {
   background-color: #383a40 !important;
+  color: #ffffff !important;
+}
+
+html[data-sigaa-ux-theme="dark"] body[class*="sigaa-ux-"] #menu-dropdown.sigaa-ux-global-menu :is(.sigaa-ux-global-menu-btn:hover, .sigaa-ux-global-menu-btn:focus-visible, .sigaa-ux-global-menu-item.is-open > .sigaa-ux-global-menu-btn, .sigaa-ux-global-submenu-btn:hover, .sigaa-ux-global-submenu-btn:focus-visible, .sigaa-ux-global-submenu-item.is-open > .sigaa-ux-global-submenu-btn) :is(.sigaa-ux-menu-label, span),
+html[data-sigaa-ux-theme="dark"] body[class*="sigaa-ux-"] :is(#menu-dropdown, #menu_form_menu_discente_discente_menu, div[id^="cmSubMenu"], table[class*="ThemeOffice"]) :is(td, tr) > :is(.sigaa-ux-menu-control:hover, .sigaa-ux-menu-control:focus-visible, .sigaa-ux-menu-control[aria-expanded="true"], .sigaa-ux-menu-control.sigaa-ux-menu-item--open) :is(.sigaa-ux-menu-label, span),
+html[data-sigaa-ux-theme="dark"] body[class*="sigaa-ux-"] :is(#menu-dropdown, #menu_form_menu_discente_discente_menu, div[id^="cmSubMenu"], table[class*="ThemeOffice"]) :is(tr[class*="ThemeOffice"]:hover, [class*="ThemeOfficeMenuItemHover"], [class*="ThemeOfficeMenuFolderHover"], .sigaa-ux-menu-item--open, .sigaa-ux-menu-control:hover, .sigaa-ux-menu-control:focus-visible, .sigaa-ux-menu-control[aria-expanded="true"]) :is(.sigaa-ux-menu-control, .sigaa-ux-menu-label, span),
+html[data-sigaa-ux-theme="dark"] body.sigaa-ux-ava-active #sigaa-ux-ava-desktop-menu :is(.sigaa-ux-ava-desktop-btn:hover, .sigaa-ux-ava-desktop-item.is-open > .sigaa-ux-ava-desktop-btn, .sigaa-ux-ava-desktop-subbtn:hover) span {
   color: #ffffff !important;
 }
 
@@ -311,14 +332,8 @@ html[data-sigaa-ux-theme="high-contrast"] body[class*="sigaa-ux-"] :is(#conteudo
   color: #ffffff !important;
 }
 
-html[data-sigaa-ux-theme="high-contrast"] body[class*="sigaa-ux-"] :is(#info-sistema, #painel-usuario) {
+html[data-sigaa-ux-theme="high-contrast"] body[class*="sigaa-ux-"] :is(#info-sistema, #painel-usuario, .sigaa-ux-mobile-header) {
   background: #000000 !important;
-  border-bottom: 1.5px solid #ffffff !important;
-  color: #ffffff !important;
-}
-
-html[data-sigaa-ux-theme="high-contrast"] body[class*="sigaa-ux-"] .sigaa-ux-mobile-header {
-  background: linear-gradient(135deg, #0b4c49 0%, #0f6460 100%) !important;
   border-bottom: 1.5px solid #ffffff !important;
   color: #ffffff !important;
 }
@@ -329,7 +344,7 @@ html[data-sigaa-ux-theme="high-contrast"] body[class*="sigaa-ux-"] .sigaa-ux-mob
 }
 
 html[data-sigaa-ux-theme="high-contrast"] body[class*="sigaa-ux-"] .sigaa-ux-mobile-menu-toggle {
-  background: rgba(255, 255, 255, 0.14) !important;
+  background: #000000 !important;
   border: 1.5px solid #ffffff !important;
 }
 
@@ -392,7 +407,8 @@ html[data-sigaa-ux-theme="high-contrast"] body[class*="sigaa-ux-"] :is(#formBusc
   color: #ffffff !important;
 }
 
-html[data-sigaa-ux-theme="high-contrast"] body[class*="sigaa-ux-"] #menu-dropdown :is(td[class*="ThemeOfficeMainItem"]:hover, td[class*="ThemeOfficeMainItemHover"], td[class*="ThemeOfficeMainFolderHover"], .sigaa-ux-menu-item--open, a:hover, button:hover) {
+html[data-sigaa-ux-theme="high-contrast"] body[class*="sigaa-ux-"] #menu-dropdown :is(td[class*="ThemeOfficeMainItem"]:hover, td[class*="ThemeOfficeMainItemHover"], td[class*="ThemeOfficeMainFolderHover"], .sigaa-ux-menu-item--open, a:hover, button:hover),
+html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-ava-active #sigaa-ux-ava-desktop-menu :is(.sigaa-ux-ava-desktop-btn:hover, .sigaa-ux-ava-desktop-item.is-open > .sigaa-ux-ava-desktop-btn, .sigaa-ux-ava-desktop-subbtn:hover) {
   background-color: #1a1a1a !important;
   color: #ffd60a !important;
 }
@@ -458,14 +474,20 @@ html[data-sigaa-ux-theme="high-contrast"] body[class*="sigaa-ux-"] :is(#conteudo
   text-decoration: underline !important;
 }
 
-/* Todos os SVGs em branco no alto contraste para máximo contraste */
-html[data-sigaa-ux-theme="high-contrast"] body[class*="sigaa-ux-"] :is(#conteudo, #painel-usuario, #menu-dropdown, #perfil-docente, #barraEsquerda, #barraDireita, #formAva, .sigaa-ux-panel, .sigaa-ux-card, .sigaa-ux-nav-drawer, .sigaa-ux-tabbar, .sigaa-ux-ava-toolbar, .sigaa-ux-theme-menu) svg {
-  color: #ffffff !important;
-}
-
-html[data-sigaa-ux-theme="high-contrast"] body[class*="sigaa-ux-"] :is(.sigaa-ux-profile-link-icon svg, .sigaa-ux-quicklink-icon svg, .sigaa-ux-legend-icon, .sigaa-ux-rotator-btn svg, .sigaa-ux-ava-svg-icon, .sigaa-ux-ava-nav-icon svg, .sigaa-ux-ava-collapse-icon svg, .sigaa-ux-menu-icon svg, .sigaa-ux-nav-icon svg, .sigaa-ux-drawer-cat-icon svg, .sigaa-ux-tabbar-icon svg, .sigaa-ux-ava-toolbar svg) {
+/* Todos os SVGs em branco no alto contraste (amarelos apenas nos menus) */
+html[data-sigaa-ux-theme="high-contrast"] body[class*="sigaa-ux-"] :is(#conteudo, #painel-usuario, #sigaa-ux-ava-user-actions, #perfil-docente, #barraEsquerda, #barraDireita, #formAva, .sigaa-ux-panel, .sigaa-ux-card, .sigaa-ux-tabbar, .sigaa-ux-ava-toolbar, .sigaa-ux-theme-menu) :is(svg, .sigaa-ux-icon svg, .sigaa-ux-btn-icon svg, .sigaa-ux-profile-link-icon svg, .sigaa-ux-quicklink-icon svg, .sigaa-ux-legend-icon, .sigaa-ux-rotator-btn svg, .sigaa-ux-news-ctrl-btn svg, .sigaa-ux-ava-svg-icon, .sigaa-ux-ava-nav-icon svg, .sigaa-ux-ava-collapse-icon svg, .sigaa-ux-tabbar-icon svg, .sigaa-ux-ava-toolbar svg) {
   color: #ffffff !important;
   stroke: #ffffff !important;
+}
+
+html[data-sigaa-ux-theme="high-contrast"] body[class*="sigaa-ux-"] .sigaa-ux-news-btn-pause svg :is(rect, polygon) {
+  fill: #ffffff !important;
+  stroke: #ffffff !important;
+}
+
+html[data-sigaa-ux-theme="high-contrast"] body[class*="sigaa-ux-"] :is(#menu-dropdown, div[id^="cmSubMenu"], #sigaa-ux-ava-desktop-menu, .sigaa-ux-nav-drawer) :is(svg, .sigaa-ux-menu-icon, .sigaa-ux-menu-icon-wrap svg, .sigaa-ux-ava-desktop-icon svg, .sigaa-ux-drawer-cat-icon svg) {
+  color: #ffd60a !important;
+  stroke: #ffd60a !important;
 }
 
 html[data-sigaa-ux-theme="high-contrast"] body[class*="sigaa-ux-"] :is(input[type="submit"], button[type="submit"], .sigaa-ux-btn-primary, .sigaa-ux-theme-option[aria-checked="true"]) svg {

@@ -303,6 +303,7 @@ window.SigaaUX.Preferences = (() => {
     buildDrawerBar,
     applyTheme,
     applyFontScale,
+    stepFont,
     getSavedTheme,
     getSavedFontScale
   };
