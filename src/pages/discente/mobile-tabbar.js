@@ -516,8 +516,10 @@
   function init() {
     if (!document.body) return;
     if (document.body.dataset.sigaaUxTabbarReady === "1") return;
+    if (window.location.hostname !== "sigaa.ufopa.edu.br") return;
     const path = window.location.pathname || "";
-    if (path.includes("/portais/docente/") || path.includes("verTelaLogin.do")) return;
+    if (path.includes("/portais/docente/") || path.includes("verTelaLogin.do") || path.includes("verMenuPrincipal.do")) return;
+    if (safeQuery("#relatorio-paisagem-container, #relatorio-container, #relatorio")) return;
     if (!safeQuery("#cabecalho, #info-sistema, #baseLayout")) return;
 
     document.body.dataset.sigaaUxTabbarReady = "1";

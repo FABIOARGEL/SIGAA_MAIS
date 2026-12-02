@@ -112,7 +112,7 @@ window.SigaaUX.DiscenteProfile = (() => {
       // 3. Atalhos e Banners rápidos (#form_links)
       var formLinks = profile.querySelector("#form_links");
       if (formLinks) {
-        formLinks.classList.add("sigaa-ux-panel", "sigaa-ux-quicklinks-panel");
+        formLinks.classList.add("sigaa-ux-quicklinks-panel");
         var agendaLinks = formLinks.querySelector("#agenda-docente");
         if (agendaLinks && agendaLinks.dataset.sigaaUxQuicklinksReady !== "1") {
           agendaLinks.dataset.sigaaUxQuicklinksReady = "1";

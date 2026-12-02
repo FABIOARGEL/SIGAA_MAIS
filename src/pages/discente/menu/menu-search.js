@@ -31,8 +31,10 @@ window.SigaaUX.MenuSearch = (() => {
    * presente no script inline do #menu-dropdown.
    */
   function parseMenuArrayLiteral(source) {
-    const marker = "menu_form_menu_discente_discente_menu";
-    const markerIdx = source.indexOf(marker);
+    let markerIdx = source.indexOf("menu_form_menu_discente_discente_menu");
+    if (markerIdx === -1) {
+      markerIdx = source.indexOf("form_menu_discente_discente_menu");
+    }
     if (markerIdx === -1) return null;
 
     const startIdx = source.indexOf("[", markerIdx);
@@ -176,7 +178,12 @@ window.SigaaUX.MenuSearch = (() => {
     const scripts = Array.from(document.querySelectorAll("#menu-dropdown script, script"));
     for (const script of scripts) {
       const text = script.textContent || "";
-      if (!text.includes("menu_form_menu_discente_discente_menu")) continue;
+      if (
+        !text.includes("menu_form_menu_discente_discente_menu") &&
+        !text.includes("form_menu_discente_discente_menu")
+      ) {
+        continue;
+      }
       const parsed = parseMenuArrayLiteral(text);
       if (Array.isArray(parsed) && parsed.length > 0) {
         cachedTree = parsed.map(convertNode).filter(Boolean);
@@ -302,7 +309,8 @@ window.SigaaUX.MenuSearch = (() => {
     if (!tree.length) return;
 
     const { makeIcon } = SigaaUX.Icons;
-    const { menuIconFor } = SigaaUX.MenuControls;
+    const menuIconFor =
+      (SigaaUX.MenuControls && SigaaUX.MenuControls.menuIconFor) || (() => "file");
 
     const container = document.createElement("div");
     container.className = "sigaa-ux-desktop-menu-search";

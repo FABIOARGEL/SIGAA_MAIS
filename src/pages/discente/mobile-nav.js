@@ -119,18 +119,28 @@ window.SigaaUX.MobileNav = (() => {
   function init() {
     if (initialized || !document.body) return;
     if (document.body.dataset.sigaaUxMobileNavReady === "1") return;
+    if (window.location.hostname !== "sigaa.ufopa.edu.br") return;
+
+    const path = window.location.pathname || "";
+    if (
+      path.includes("/ava/") ||
+      path.includes("/portais/docente/") ||
+      path.includes("/verTelaLogin.do") ||
+      path.includes("/verMenuPrincipal.do") ||
+      document.body.classList.contains("sigaa-ux-ava-active")
+    ) {
+      return;
+    }
 
     // Não construir a navegação mobile do Portal sobre a Turma Virtual quando
     // o SIGAA mantém a URL do portal, mas substitui o conteúdo pelo AVA.
     const hasAvaStructure = Boolean(
-      document.querySelector("#baseLayout") &&
-      document.querySelector("#formMenu #barraEsquerda") &&
-      document.querySelector("#barraDireita") &&
-      document.querySelector("#conteudo #formAva") &&
-      document.querySelector("#menuTurmaVirtual")
+      document.querySelector("#baseLayout #formMenu #barraEsquerda") ||
+      document.querySelector("#conteudo #formAva") ||
+      document.querySelector("#menuTurmaVirtual, #formAcoesTurma, #painelDadosUsuario")
     );
     if (hasAvaStructure) return;
-    if (window.location.pathname.includes("/portais/docente/")) return;
+    if (document.querySelector("#relatorio-paisagem-container, #relatorio-container, #relatorio")) return;
     if (!document.querySelector("#cabecalho, #info-sistema")) return;
 
     initialized = true;
@@ -277,7 +287,13 @@ window.SigaaUX.MobileNav = (() => {
     nav.setAttribute("aria-label", "Categorias do SIGAA");
     nav.setAttribute("role", "list");
 
-    drawerEl.append(header, searchWrap, nav);
+    const prefs = window.SigaaUX && window.SigaaUX.Preferences;
+    const a11yBar = prefs && typeof prefs.buildDrawerBar === "function" ? prefs.buildDrawerBar() : null;
+    if (a11yBar) {
+      drawerEl.append(header, a11yBar, searchWrap, nav);
+    } else {
+      drawerEl.append(header, searchWrap, nav);
+    }
     document.body.append(overlayEl, drawerEl);
     buildCategories(nav);
   }

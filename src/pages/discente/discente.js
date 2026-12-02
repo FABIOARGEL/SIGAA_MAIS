@@ -149,6 +149,16 @@
       window.location.pathname.includes("/sae/atendimentoMedico/discenteMedicoSolicitacao/form.jsf") ||
       Boolean(document.querySelector('form[action*="/sae/cadastro_unico/adesao/adesoes_discente.jsf"]')) ||
       window.location.pathname.includes("/sae/cadastro_unico/adesao/adesoes_discente.jsf") ||
+      Boolean(document.querySelector('form[action*="/sae/cadastro_unico/adesao/aprensentacao_programa.jsf"]')) ||
+      window.location.pathname.includes("/sae/cadastro_unico/adesao/aprensentacao_programa.jsf") ||
+      Boolean(document.querySelector('form#formConfirmacaoMatricula[action*="/sae/DeclaracaoNaoAcumuloBolsas/declaracao.jsf"], form[action*="/sae/DeclaracaoNaoAcumuloBolsas/declaracao.jsf"]')) ||
+      window.location.pathname.includes("/sae/DeclaracaoNaoAcumuloBolsas/declaracao.jsf") ||
+      Boolean(document.querySelector('form#formAviso[action*="/sae/BolsaAuxilio/solicitacao.jsf"], form[action*="/sae/BolsaAuxilio/solicitacao.jsf"]')) ||
+      window.location.pathname.includes("/sae/BolsaAuxilio/solicitacao.jsf") ||
+      Boolean(document.querySelector('form[action*="/sae/BolsaAuxilio/acompanhamento.jsf"]')) ||
+      window.location.pathname.includes("/sae/BolsaAuxilio/acompanhamento.jsf") ||
+      Boolean(document.querySelector('form[action*="/sae/desbloqueioAcessoRU/acompanhar_solicitacao.jsf"]')) ||
+      window.location.pathname.includes("/sae/desbloqueioAcessoRU/acompanhar_solicitacao.jsf") ||
       Boolean(document.querySelector('form#form[action*="/extrator/lista_publica.jsf"], form[action*="/extrator/lista_publica.jsf"]')) ||
       window.location.pathname.includes("/extrator/lista_publica.jsf") ||
       Boolean(document.querySelector('form#busca[action*="/geral/curso/busca_geral.jsf"], form[action*="/geral/curso/busca_geral.jsf"]')) ||
@@ -301,11 +311,14 @@
     menuDropdown.setAttribute("role", "navigation");
     menuDropdown.setAttribute("aria-label", "Navegação acadêmica");
 
-    SigaaUX.MenuControls.prepareMenu(document);
-    SigaaUX.MenuKeyboard.initKeyboard();
-    SigaaUX.MenuObserver.initObserver(menuDropdown);
-    if (SigaaUX.MenuSearch) {
-      SigaaUX.MenuSearch.initDesktopSearch(menuDropdown);
+    const hasGlobalTree = Boolean(SigaaUX.MenuSearch && SigaaUX.MenuSearch.getTree().length > 0);
+    if (!hasGlobalTree) {
+      SigaaUX.MenuControls.prepareMenu(document);
+      SigaaUX.MenuKeyboard.initKeyboard();
+      SigaaUX.MenuObserver.initObserver(menuDropdown);
+      if (SigaaUX.MenuSearch) {
+        SigaaUX.MenuSearch.initDesktopSearch(menuDropdown);
+      }
     }
   }
 

@@ -35,7 +35,7 @@ body.sigaa-ux-discente-active .sigaa-ux-panel > .simple-panel > h4 {
   font-weight: 700 !important;
   letter-spacing: 0.04em !important;
   text-transform: uppercase !important;
-  color: var(--sigaa-ux-surface) !important;
+  color: #ffffff !important;
   background: var(--sigaa-ux-brand-950) !important;
   border-bottom: 1px solid var(--sigaa-ux-brand-900) !important;
   font-family: var(--sigaa-ux-font) !important;
@@ -573,7 +573,7 @@ body.sigaa-ux-discente-active #noticias-portal,
 body.sigaa-ux-discente-active .sigaa-ux-news-panel {
   position: relative !important;
   padding: 0 !important;
-  background: #ffffff !important;
+  background: var(--sigaa-ux-surface) !important;
   overflow: visible !important;
   /* Sobrescreve height inline que o scroller-portal.js injeta */
   height: auto !important;

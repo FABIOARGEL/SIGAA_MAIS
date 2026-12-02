@@ -336,11 +336,11 @@ body.sigaa-ux-discente-active .sigaa-ux-collapse-toggle {
     justify-content: center !important;
     box-sizing: border-box !important;
     padding: 0 12px !important;
-    background: #ffffff !important;
-    border: 1px solid #d1d5db !important;
+    background: var(--sigaa-ux-surface) !important;
+    border: 1px solid var(--sigaa-ux-line) !important;
     border-radius: 8px !important;
-    box-shadow: 0 1px 2px rgba(0, 0, 0, 0.05) !important;
-    color: #111827 !important;
+    box-shadow: var(--sigaa-ux-shadow-sm) !important;
+    color: var(--sigaa-ux-ink) !important;
     font-family: var(--sigaa-ux-font) !important;
     font-size: 14px !important;
     font-weight: 600 !important;
@@ -354,7 +354,7 @@ body.sigaa-ux-discente-active .sigaa-ux-collapse-toggle {
   body.sigaa-ux-discente-active .sigaa-ux-updates-box a.sigaa-ux-rotator-next svg {
     width: 18px !important;
     height: 18px !important;
-    stroke: #111827 !important;
+    stroke: var(--sigaa-ux-ink) !important;
     stroke-width: 2.2 !important;
     fill: none !important;
     display: block !important;

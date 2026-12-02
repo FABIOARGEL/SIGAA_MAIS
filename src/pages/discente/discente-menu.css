@@ -33,7 +33,8 @@
 }
 
 /* JSCookMenu usa tabelas para posicionar painéis — neutraliza apresentação */
-:is(body.sigaa-ux-discente-active, body.sigaa-ux-active:has(#menu-dropdown.sigaa-ux-academic-nav)) #menu_form_menu_discente_discente_menu > table[class~="ThemeOfficeMenu"] {
+:is(body.sigaa-ux-discente-active, body.sigaa-ux-active:has(#menu-dropdown.sigaa-ux-academic-nav)) #menu_form_menu_discente_discente_menu > table[class~="ThemeOfficeMenu"],
+:is(body.sigaa-ux-discente-active, body.sigaa-ux-active:has(#menu-dropdown.sigaa-ux-academic-nav)) #form_menu_discente_discente_menu > table[class~="ThemeOfficeMenu"] {
   border: 0 !important;
   border-collapse: separate !important;
   border-spacing: 4px 0 !important;
@@ -373,7 +374,8 @@
     padding: 10px 12px 12px !important;
     overflow-x: auto !important;
   }
-  :is(body.sigaa-ux-discente-active, body.sigaa-ux-active:has(#menu-dropdown.sigaa-ux-academic-nav)) #menu_form_menu_discente_discente_menu > table[class~="ThemeOfficeMenu"] {
+  :is(body.sigaa-ux-discente-active, body.sigaa-ux-active:has(#menu-dropdown.sigaa-ux-academic-nav)) #menu_form_menu_discente_discente_menu > table[class~="ThemeOfficeMenu"],
+:is(body.sigaa-ux-discente-active, body.sigaa-ux-active:has(#menu-dropdown.sigaa-ux-academic-nav)) #form_menu_discente_discente_menu > table[class~="ThemeOfficeMenu"] {
     border-spacing: 4px 0 !important;
     width: max-content !important;
   }

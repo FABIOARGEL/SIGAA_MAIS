@@ -53,7 +53,7 @@ body.sigaa-ux-discente-active table.sigaa-ux-classes-table tbody tr.sigaa-ux-row
     border-collapse: collapse !important;
     border: 0 !important;
     overflow: visible !important;
-    background: #ffffff !important;
+    background: var(--sigaa-ux-surface) !important;
   }
 
   body.sigaa-ux-discente-active .sigaa-ux-turmas-panel table.sigaa-ux-classes-table thead {

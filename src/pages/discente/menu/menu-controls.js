@@ -33,6 +33,8 @@ window.SigaaUX.MenuControls = (() => {
   function menuIconFor(label, imageSource = "") {
     const text = normalizedMenuLabel(label);
     const src = (imageSource || "").toLowerCase();
+
+    // 1. Categorias principais (barra superior)
     if (/^ensino\b/.test(text)) return "graduation";
     if (/^pesquisa\b/.test(text)) return "flask";
     if (/^extensao\b/.test(text)) return "users";
@@ -53,25 +55,75 @@ window.SigaaUX.MenuControls = (() => {
     if (src.includes("estagio_menu")) return "briefcase";
     if (src.includes("mobilidade.png")) return "globe";
     if (src.includes("outros.png")) return "app";
-    if (/ensino|nota|historico|matricula|trancamento|turma|calendario|ferias/.test(text)) return "calendar";
-    if (/pesquis|consultar|buscar|busca|resultado|indice/.test(text)) return "research";
-    if (/extensao|atividade|campo|acao/.test(text)) return "sparkles";
+
+    // 2. Itens específicos (submenus e sub-submenus — evita repetições entre irmãos)
+    if (/senha.*celular|acesso por celular/.test(text)) return "smartphone";
+    if (/alterar senha|criar senha|senha/.test(text)) return "key";
+    if (/validar e-?mail|e-?mail/.test(text)) return "mailOpen";
+    if (/mensagem|caixa postal|cx\. postal|contato|comunicacao/.test(text)) return "mail";
+    if (/avisar ausencia|ausencia/.test(text)) return "bell";
+    if (/ouvidoria/.test(text)) return "megaphone";
+    if (/necessidades educacionais|acessibilidade/.test(text)) return "accessibility";
+    if (/psicologia/.test(text)) return "brain";
+    if (/medico|odontologico|saude/.test(text)) return "stethoscope";
+    if (/atendimento/.test(text)) return "heart";
+    if (/coordenacao de curso|repositorio institucional|unidade/.test(text)) return "building";
+    if (/ambientes virtuais/.test(text)) return "monitor";
+    if (/comunidade virtual/.test(text)) return "network";
+    if (/producoes intelectuais/.test(text)) return "lightbulb";
+    if (/assinatura|sipac|termos de autorizacao/.test(text)) return "fileSignature";
+    if (/carga horaria|indices|relatorio/.test(text)) return "chart";
+
+    // Biblioteca & Empréstimos
+    if (/cadastrar para utilizar|cadastro unico/.test(text)) return "userPlus";
+    if (/pesquisar artigo/.test(text)) return "fileText";
+    if (/pesquisar|consultar|buscar|busca/.test(text)) return "research";
+    if (/renovar|renovacao/.test(text)) return "refresh";
+    if (/entre bibliotecas/.test(text)) return "send";
+    if (/historico/.test(text)) return "history";
+    if (/emprestimo/.test(text)) return "swap";
+    if (/disseminacao seletiva/.test(text)) return "bell";
+    if (/perfil de interesse|reserva/.test(text)) return "bookmark";
+    if (/quitacao|verificar minha situacao/.test(text)) return "fileCheck";
+    if (/politica/.test(text)) return "shield";
+    if (/vinculo/.test(text)) return "link";
+    if (/informacoes ao usuario/.test(text)) return "info";
+    if (/normalizacao|catalogacao/.test(text)) return "stamp";
+    if (/orientacao|ajuda/.test(text)) return "helpCircle";
+    if (/servicos ao usuario/.test(text)) return "settings";
+    if (/compras de livro|compra/.test(text)) return "shoppingBag";
+
+    // Bolsas, SAE & Estágio
+    if (/desbloqueio.*ru|restaurante/.test(text)) return "utensils";
+    if (/nao acumulo|declaracao|atestado|comprovante/.test(text)) return "fileCheck";
+    if (/bolsa auxilio|auxilio financeiro|pagamento/.test(text)) return "wallet";
+    if (/certificado|diploma/.test(text)) return "award";
+    if (/convenio/.test(text)) return "fileSignature";
+    if (/oferta/.test(text)) return "briefcase";
+
+    // Ensino & Matrícula
+    if (/trancamento/.test(text)) return "calendarX";
+    if (/ferias/.test(text)) return "sun";
+    if (/reposicao/.test(text)) return "refresh";
+    if (/notas|boletim|avaliacao/.test(text)) return "clipboardCheck";
+    if (/plano de matricula|realizar matricula|matricula/.test(text)) return "plus";
+    if (/turmas analisadas|listar|lista/.test(text)) return "list";
+    if (/estruturas curriculares/.test(text)) return "layers";
+    if (/componentes curriculares/.test(text)) return "book";
+    if (/calendario|agendamento/.test(text)) return "calendar";
+    if (/ensino individual|dados pessoais|dados do discente|discente|usuario/.test(text)) return "idCard";
+    if (/atividades autonomas|atividade/.test(text)) return "sparkles";
+
+    // Mobilidade, Cursos/Eventos, Planos & Projetos
+    if (/edital/.test(text)) return "megaphone";
+    if (/mobilidade|internacional/.test(text)) return "compass";
+    if (/curso|evento|inscricao/.test(text)) return "ticket";
+    if (/plano de trabalho|solicitacao|solicitar|acompanhar/.test(text)) return "clipboard";
+    if (/participo|membro/.test(text)) return "users";
+    if (/projeto|turma/.test(text)) return "folder";
+    if (/biblioteca|acervo|livro/.test(text)) return "library";
     if (/monitoria|monitor/.test(text)) return "monitor";
-    if (/projeto|plano de trabalho|producao|trabalho/.test(text)) return "book";
-    if (/biblioteca|acervo|livro|emprestimo|reserva|normalizacao/.test(text)) return "library";
-    if (/bolsa|auxilio|financeiro|pagamento/.test(text)) return "wallet";
-    if (/estagio/.test(text)) return "briefcase";
-    if (/mobilidade|internacional/.test(text)) return "globe";
-    if (/declaracao|documento|diploma|atestado|comprovante|certificado|termo/.test(text)) return "fileCheck";
-    if (/relatorio|avaliacao|indices/.test(text)) return "chart";
-    if (/inscricao|solicitacao|solicitar|acompanhar|procedimento/.test(text)) return "clipboard";
-    if (/usuario|discente|aluno|docente|membro|pessoal/.test(text)) return "user";
-    if (/mensagem|email|contato|comunicacao/.test(text)) return "mail";
-    if (/comunidade|forum|ambiente virtual/.test(text)) return "network";
-    if (/medico|odontologico|psicologia|saude|atendimento/.test(text)) return "heart";
-    if (/presenca|entrevista|prazo|horario/.test(text)) return "clock";
-    if (/curso|colagio|graduacao|universidade/.test(text)) return "graduation";
-    if (/outros|mais opcoes/.test(text)) return "more";
+    if (/prazo|horario/.test(text)) return "clock";
     return "file";
   }
 
