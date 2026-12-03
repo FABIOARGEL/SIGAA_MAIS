@@ -61,7 +61,7 @@
 
   body.sigaa-ux-sipac-saldo-cartao-active #conteudo > h2.title {
     padding: 12px 14px !important;
-    font-size: 15px !important;
+    font-size: var(--sigaa-ux-size-md)!important;
     margin-bottom: 14px !important;
   }
 

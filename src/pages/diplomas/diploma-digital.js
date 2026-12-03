@@ -27,6 +27,7 @@
     if (!legend || legend.dataset.sigaaUxReady === "1") return;
     legend.dataset.sigaaUxReady = "1";
     legend.removeAttribute("style");
+    legend.setAttribute("aria-label", "Legenda de ações");
 
     const img = safeQuery("img", legend);
     if (img && makeIcon) {
@@ -84,6 +85,7 @@
     const systemHeader = safeQuery("#info-sistema");
     if (systemHeader) {
       systemHeader.classList.add("sigaa-ux-system-header");
+      systemHeader.setAttribute("aria-label", "Cabeçalho institucional");
       const title = safeQuery("h1", systemHeader);
       const subtitle = safeQuery("h3", systemHeader);
       if (title && subtitle && !safeQuery(".sigaa-ux-brand-copy", systemHeader)) {
@@ -105,7 +107,11 @@
       }
     }
 
-    addClass(safeQuery("#painel-usuario"), "sigaa-ux-user-panel");
+    const userPanel = safeQuery("#painel-usuario");
+    if (userPanel) {
+      addClass(userPanel, "sigaa-ux-user-panel");
+      userPanel.setAttribute("aria-label", "Painel do usuário");
+    }
 
     const userInfo = safeQuery("#info-usuario");
     if (userInfo) {
@@ -118,6 +124,7 @@
     const userMenu = safeQuery("#menu-usuario");
     if (userMenu) {
       userMenu.classList.add("sigaa-ux-user-actions");
+      userMenu.setAttribute("aria-label", "Ações rápidas do usuário");
       const list = safeQuery("ul", userMenu);
       if (list) {
         const quickIcons = {
@@ -145,6 +152,7 @@
     const backWrap = safeQuery('#container > div[style*="text-align: center"] a[href*="verPortalDiscente"]');
     if (backWrap && !backWrap.classList.contains("sigaa-ux-diploma-back-btn")) {
       backWrap.classList.add("sigaa-ux-diploma-back-btn");
+      backWrap.setAttribute("aria-label", "Voltar ao Portal do Discente");
       if (makeIcon) backWrap.prepend(makeIcon("arrowLeft"));
     }
   }

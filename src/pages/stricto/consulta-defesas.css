@@ -91,7 +91,7 @@ body.sigaa-ux-stricto-defesas-active #info-sistema h1 {
   color: #fbfdfc !important;
   font-size: var(--sigaa-ux-size-lg) !important;
   line-height: 1.2 !important;
-  font-weight: 800 !important;
+  font-weight: 700 !important;
   letter-spacing: .025em !important;
   text-align: left !important;
 }
@@ -104,9 +104,9 @@ body.sigaa-ux-stricto-defesas-active #info-sistema h3 {
   margin: 0 !important;
   padding: 0 !important;
   color: rgba(245, 250, 247, .78) !important;
-  font-size: 11px !important;
+  font-size: var(--sigaa-ux-size-sm)!important;
   line-height: 1.35 !important;
-  font-weight: 450 !important;
+  font-weight: 400 !important;
   text-align: left !important;
 }
 
@@ -142,7 +142,7 @@ body.sigaa-ux-stricto-defesas-active .sigaa-ux-accessibility-tools a,
 body.sigaa-ux-stricto-defesas-active #info-sistema .dir > span > a:not(.sigaa-ux-exit-link) {
   color: #f8fbf9 !important;
   font-size: var(--sigaa-ux-size-sm) !important;
-  font-weight: 650 !important;
+  font-weight: 700 !important;
   text-decoration: none !important;
 }
 
@@ -163,7 +163,7 @@ body.sigaa-ux-stricto-defesas-active .sigaa-ux-exit-link {
   background: rgba(255, 255, 255, .1) !important;
   color: var(--sigaa-ux-surface) !important;
   font-size: var(--sigaa-ux-size-sm) !important;
-  font-weight: 750 !important;
+  font-weight: 700 !important;
   text-decoration: none !important;
 }
 
@@ -221,14 +221,14 @@ body.sigaa-ux-stricto-defesas-active #info-usuario .sigaa-ux-user-name {
   color: var(--sigaa-ux-ink) !important;
   font-size: var(--sigaa-ux-size-base) !important;
   line-height: 1.35 !important;
-  font-weight: 800 !important;
+  font-weight: 700 !important;
 }
 
 body.sigaa-ux-stricto-defesas-active #info-usuario .sigaa-ux-user-unit {
   grid-area: unit !important;
   color: var(--sigaa-ux-muted) !important;
-  font-size: 11px !important;
-  font-weight: 500 !important;
+  font-size: var(--sigaa-ux-size-sm)!important;
+  font-weight: 600 !important;
 }
 
 body.sigaa-ux-stricto-defesas-active #info-usuario .sigaa-ux-semester {
@@ -239,7 +239,7 @@ body.sigaa-ux-stricto-defesas-active #info-usuario .sigaa-ux-semester {
   border-radius: var(--sigaa-ux-radius-md) !important;
   background: var(--sigaa-ux-brand-50) !important;
   color: var(--sigaa-ux-muted) !important;
-  font-size: 11px !important;
+  font-size: var(--sigaa-ux-size-sm)!important;
   font-weight: 600 !important;
   white-space: nowrap !important;
 }
@@ -295,7 +295,7 @@ body.sigaa-ux-stricto-defesas-active .sigaa-ux-user-action-link {
   background: var(--sigaa-ux-surface) !important;
   color: var(--sigaa-ux-ink) !important;
   font-size: var(--sigaa-ux-size-sm) !important;
-  font-weight: 650 !important;
+  font-weight: 700 !important;
   text-decoration: none !important;
   white-space: nowrap !important;
   box-shadow: var(--sigaa-ux-shadow-sm) !important;
@@ -326,7 +326,7 @@ body.sigaa-ux-stricto-defesas-active .sigaa-ux-user-action-icon svg {
 body.sigaa-ux-stricto-defesas-active .sigaa-ux-user-action-link font {
   color: var(--sigaa-ux-error) !important;
   margin-left: 3px !important;
-  font-size: 11px !important;
+  font-size: var(--sigaa-ux-size-sm)!important;
   font-weight: 700 !important;
 }
 
@@ -387,8 +387,8 @@ body.sigaa-ux-stricto-defesas-active #conteudo > h2.tituloPagina {
   border-radius: var(--sigaa-ux-radius-md) !important;
   background: var(--sigaa-ux-surface) !important;
   color: var(--sigaa-ux-ink) !important;
-  font-size: clamp(15px, 1.8vw, 19px) !important;
-  font-weight: 750 !important;
+  font-size: var(--sigaa-ux-size-lg)!important;
+  font-weight: 700 !important;
   line-height: 1.35 !important;
   box-shadow: var(--sigaa-ux-shadow-sm) !important;
 }
@@ -422,7 +422,7 @@ body.sigaa-ux-stricto-defesas-active #conteudo table.formulario > caption {
   background: var(--sigaa-ux-brand-950) !important;
   background-image: none !important;
   color: #f8fbf9 !important;
-  font-size: 13px !important;
+  font-size: var(--sigaa-ux-size-base)!important;
   font-weight: 700 !important;
   letter-spacing: 0.03em !important;
   text-transform: uppercase !important;
@@ -435,7 +435,7 @@ body.sigaa-ux-stricto-defesas-active #conteudo table.formulario > tbody > tr > t
   border-bottom: 1px solid var(--sigaa-ux-line) !important;
   vertical-align: middle !important;
   color: var(--sigaa-ux-ink) !important;
-  font-size: 13px !important;
+  font-size: var(--sigaa-ux-size-base)!important;
   background: var(--sigaa-ux-surface) !important;
   transition: background var(--sigaa-ux-transition) !important;
 }
@@ -448,7 +448,7 @@ body.sigaa-ux-stricto-defesas-active #conteudo table.formulario > tbody > tr > t
 body.sigaa-ux-stricto-defesas-active #conteudo table.formulario > tbody > tr > td:nth-child(2) {
   width: 240px !important;
   min-width: 190px !important;
-  font-weight: 650 !important;
+  font-weight: 700 !important;
   text-align: left !important;
   white-space: normal !important;
 }
@@ -476,7 +476,7 @@ body.sigaa-ux-stricto-defesas-active #conteudo table.formulario select {
   border-radius: var(--sigaa-ux-radius-md) !important;
   background: var(--sigaa-ux-surface) !important;
   color: var(--sigaa-ux-ink) !important;
-  font-size: 13px !important;
+  font-size: var(--sigaa-ux-size-base)!important;
   box-sizing: border-box !important;
 }
 
@@ -520,7 +520,7 @@ body.sigaa-ux-stricto-defesas-active #conteudo table.formulario .sigaa-ux-radio-
 
 body.sigaa-ux-stricto-defesas-active #conteudo table.formulario .sigaa-ux-radio-group td label {
   cursor: pointer !important;
-  font-weight: 500 !important;
+  font-weight: 600 !important;
   color: var(--sigaa-ux-ink) !important;
   margin: 0 !important;
 }
@@ -602,7 +602,7 @@ body.sigaa-ux-stricto-defesas-active .sigaa-ux-btn-primary {
   border-radius: var(--sigaa-ux-radius-md) !important;
   background: var(--sigaa-ux-brand-950) !important;
   color: #ffffff !important;
-  font-size: 13px !important;
+  font-size: var(--sigaa-ux-size-base)!important;
   font-weight: 700 !important;
   cursor: pointer !important;
   box-shadow: var(--sigaa-ux-shadow-sm) !important;
@@ -623,7 +623,7 @@ body.sigaa-ux-stricto-defesas-active .sigaa-ux-btn-secondary {
   border-radius: var(--sigaa-ux-radius-md) !important;
   background: var(--sigaa-ux-surface) !important;
   color: var(--sigaa-ux-ink) !important;
-  font-size: 13px !important;
+  font-size: var(--sigaa-ux-size-base)!important;
   font-weight: 700 !important;
   cursor: pointer !important;
   box-shadow: var(--sigaa-ux-shadow-sm) !important;
@@ -647,7 +647,7 @@ body.sigaa-ux-stricto-defesas-active .sigaa-ux-legend-bar {
   border-radius: var(--sigaa-ux-radius-md) !important;
   background: var(--sigaa-ux-surface) !important;
   color: var(--sigaa-ux-muted) !important;
-  font-size: 12px !important;
+  font-size: var(--sigaa-ux-size-sm)!important;
   font-weight: 600 !important;
   box-shadow: var(--sigaa-ux-shadow-sm) !important;
 }
@@ -681,7 +681,7 @@ body.sigaa-ux-stricto-defesas-active .sigaa-ux-empty-card {
   border-radius: var(--sigaa-ux-radius-lg) !important;
   background: var(--sigaa-ux-surface) !important;
   color: var(--sigaa-ux-muted) !important;
-  font-size: 14px !important;
+  font-size: var(--sigaa-ux-size-md)!important;
   font-weight: 600 !important;
   box-shadow: var(--sigaa-ux-shadow-sm) !important;
 }
@@ -723,7 +723,7 @@ body.sigaa-ux-stricto-defesas-active #conteudo table.listagem > caption {
   background: var(--sigaa-ux-brand-950) !important;
   background-image: none !important;
   border-bottom: 2px solid var(--sigaa-ux-brand-200) !important;
-  font-size: 13px !important;
+  font-size: var(--sigaa-ux-size-base)!important;
   font-weight: 700 !important;
   letter-spacing: 0.04em !important;
   text-transform: uppercase !important;
@@ -735,7 +735,7 @@ body.sigaa-ux-stricto-defesas-active #conteudo table.listagem thead td {
   padding: 10px 12px !important;
   background: var(--sigaa-ux-surface-soft) !important;
   border-bottom: 1px solid var(--sigaa-ux-line) !important;
-  font-size: 12px !important;
+  font-size: var(--sigaa-ux-size-sm)!important;
   font-weight: 700 !important;
   text-transform: uppercase !important;
   letter-spacing: 0.02em !important;
@@ -749,7 +749,7 @@ body.sigaa-ux-stricto-defesas-active #conteudo table.listagem tbody > tr.sigaa-u
   background: var(--sigaa-ux-brand-50) !important;
   border-top: 1px solid var(--sigaa-ux-line) !important;
   border-bottom: 1px solid var(--sigaa-ux-line) !important;
-  font-size: 12px !important;
+  font-size: var(--sigaa-ux-size-sm)!important;
   font-weight: 700 !important;
   letter-spacing: 0.05em !important;
   text-transform: uppercase !important;
@@ -760,11 +760,11 @@ body.sigaa-ux-stricto-defesas-active #conteudo table.listagem tbody > tr.sigaa-u
 body.sigaa-ux-stricto-defesas-active #conteudo table.listagem tbody > tr:not(.sigaa-ux-group-row) > td {
   padding: 10px 12px !important;
   border-bottom: 1px solid var(--sigaa-ux-line) !important;
-  font-size: 13px !important;
+  font-size: var(--sigaa-ux-size-base)!important;
   color: var(--sigaa-ux-ink) !important;
   vertical-align: middle !important;
   line-height: 1.45 !important;
-  overflow-wrap: anywhere !important;
+  overflow-wrap: break-word !important;
 }
 
 body.sigaa-ux-stricto-defesas-active #conteudo table.listagem tbody > tr:last-child > td {
@@ -776,7 +776,7 @@ body.sigaa-ux-stricto-defesas-active #conteudo table.listagem tbody > tr.linhaPa
 }
 
 body.sigaa-ux-stricto-defesas-active #conteudo table.listagem tbody > tr.linhaImpar > td {
-  background: var(--sigaa-ux-surface-soft) !important;
+  background: var(--sigaa-ux-surface) !important;
 }
 
 body.sigaa-ux-stricto-defesas-active #conteudo table.listagem tbody > tr.sigaa-ux-discente-row > td {
@@ -797,7 +797,7 @@ body.sigaa-ux-stricto-defesas-active #conteudo table.listagem tbody > tr.sigaa-u
 
 body.sigaa-ux-stricto-defesas-active .sigaa-ux-title-link {
   color: var(--sigaa-ux-brand-900) !important;
-  font-weight: 650 !important;
+  font-weight: 700 !important;
   text-decoration: none !important;
 }
 
@@ -861,7 +861,7 @@ body.sigaa-ux-stricto-defesas-active #conteudo table.visualizacao > caption {
   background: var(--sigaa-ux-brand-950) !important;
   background-image: none !important;
   color: #f8fbf9 !important;
-  font-size: 13px !important;
+  font-size: var(--sigaa-ux-size-base)!important;
   font-weight: 700 !important;
   letter-spacing: 0.03em !important;
   text-transform: uppercase !important;
@@ -875,8 +875,8 @@ body.sigaa-ux-stricto-defesas-active #conteudo table.visualizacao > tbody > tr >
   border-bottom: 1px solid var(--sigaa-ux-line) !important;
   background: var(--sigaa-ux-surface-soft) !important;
   color: var(--sigaa-ux-ink) !important;
-  font-size: 13px !important;
-  font-weight: 650 !important;
+  font-size: var(--sigaa-ux-size-base)!important;
+  font-weight: 700 !important;
   text-align: left !important;
   vertical-align: top !important;
 }
@@ -886,9 +886,9 @@ body.sigaa-ux-stricto-defesas-active #conteudo table.visualizacao > tbody > tr >
   border-bottom: 1px solid var(--sigaa-ux-line) !important;
   background: var(--sigaa-ux-surface) !important;
   color: var(--sigaa-ux-ink) !important;
-  font-size: 13px !important;
+  font-size: var(--sigaa-ux-size-base)!important;
   line-height: 1.55 !important;
-  overflow-wrap: anywhere !important;
+  overflow-wrap: break-word !important;
 }
 
 body.sigaa-ux-stricto-defesas-active #conteudo table.visualizacao > tbody > tr.sigaa-ux-section-row > td.subFormulario {
@@ -897,7 +897,7 @@ body.sigaa-ux-stricto-defesas-active #conteudo table.visualizacao > tbody > tr.s
   border-top: 1px solid var(--sigaa-ux-line) !important;
   border-bottom: 1px solid var(--sigaa-ux-line) !important;
   color: var(--sigaa-ux-brand-700) !important;
-  font-size: 12px !important;
+  font-size: var(--sigaa-ux-size-sm)!important;
   font-weight: 700 !important;
   letter-spacing: 0.04em !important;
   text-transform: uppercase !important;
@@ -915,8 +915,8 @@ body.sigaa-ux-stricto-defesas-active .sigaa-ux-pdf-btn {
   border-radius: var(--sigaa-ux-radius-md) !important;
   background: var(--sigaa-ux-brand-50) !important;
   color: var(--sigaa-ux-brand-900) !important;
-  font-size: 13px !important;
-  font-weight: 650 !important;
+  font-size: var(--sigaa-ux-size-base)!important;
+  font-weight: 700 !important;
   text-decoration: none !important;
   transition: background var(--sigaa-ux-transition), border-color var(--sigaa-ux-transition) !important;
 }
@@ -953,7 +953,7 @@ body.sigaa-ux-stricto-defesas-active table.sigaa-ux-members-table thead th {
   padding: 9px 12px !important;
   background: var(--sigaa-ux-surface-soft) !important;
   border-bottom: 1px solid var(--sigaa-ux-line) !important;
-  font-size: 12px !important;
+  font-size: var(--sigaa-ux-size-sm)!important;
   font-weight: 700 !important;
   text-transform: uppercase !important;
   color: var(--sigaa-ux-ink) !important;
@@ -962,7 +962,7 @@ body.sigaa-ux-stricto-defesas-active table.sigaa-ux-members-table thead th {
 body.sigaa-ux-stricto-defesas-active table.sigaa-ux-members-table tbody td {
   padding: 9px 12px !important;
   border-bottom: 1px solid var(--sigaa-ux-line) !important;
-  font-size: 13px !important;
+  font-size: var(--sigaa-ux-size-base)!important;
   color: var(--sigaa-ux-ink) !important;
 }
 
@@ -997,7 +997,7 @@ body.sigaa-ux-stricto-defesas-active .sigaa-ux-back-link {
   background: var(--sigaa-ux-surface) !important;
   color: var(--sigaa-ux-brand-700) !important;
   font-family: var(--sigaa-ux-font) !important;
-  font-size: 13px !important;
+  font-size: var(--sigaa-ux-size-base)!important;
   font-weight: 700 !important;
   text-decoration: none !important;
   box-shadow: var(--sigaa-ux-shadow-sm) !important;
@@ -1027,19 +1027,19 @@ body.sigaa-ux-stricto-defesas-active #rodape.sigaa-ux-stricto-footer {
   background: var(--sigaa-ux-surface) !important;
   color: var(--sigaa-ux-muted) !important;
   font-family: var(--sigaa-ux-font) !important;
-  font-size: 12px !important;
+  font-size: var(--sigaa-ux-size-sm)!important;
   text-align: center !important;
 }
 
 body.sigaa-ux-stricto-defesas-active #rodape.sigaa-ux-stricto-footer p {
   margin: 0 !important;
   color: var(--sigaa-ux-muted) !important;
-  font-size: 12px !important;
+  font-size: var(--sigaa-ux-size-sm)!important;
   line-height: 1.5 !important;
 }
 
 body.sigaa-ux-stricto-defesas-active #rodape.sigaa-ux-stricto-footer a {
   color: var(--sigaa-ux-brand-700) !important;
-  font-weight: 650 !important;
+  font-weight: 700 !important;
   text-decoration: none !important;
 }

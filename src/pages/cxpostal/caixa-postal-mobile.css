@@ -41,7 +41,7 @@
 
   body.sigaa-ux-cxpostal-active form.sigaa-ux-cxpostal-form h2.title {
     padding: 12px 14px !important;
-    font-size: 16px !important;
+    font-size: var(--sigaa-ux-size-lg)!important;
     margin-bottom: 12px !important;
   }
 
@@ -114,13 +114,13 @@
   }
 
   body.sigaa-ux-cxpostal-active table[id="form:itens"] tbody td:nth-child(2) {
-    font-size: 14px !important;
+    font-size: var(--sigaa-ux-size-md)!important;
     line-height: 1.4 !important;
   }
 
   body.sigaa-ux-cxpostal-active table[id="form:itens"] tbody td:nth-child(3),
   body.sigaa-ux-cxpostal-active table[id="form:itens"] tbody td:nth-child(5) {
-    font-size: 12px !important;
+    font-size: var(--sigaa-ux-size-sm)!important;
     color: var(--sigaa-ux-muted) !important;
   }
 

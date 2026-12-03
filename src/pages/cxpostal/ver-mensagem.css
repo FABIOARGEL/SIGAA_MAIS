@@ -39,8 +39,8 @@ body.sigaa-ux-cxpostal-active table.lerMsg > caption {
   background: var(--sigaa-ux-brand-950) !important;
   color: #f8fbf9 !important;
   font-family: var(--sigaa-ux-font) !important;
-  font-size: 13px !important;
-  font-weight: 750 !important;
+  font-size: var(--sigaa-ux-size-base)!important;
+  font-weight: 700 !important;
   letter-spacing: 0.03em !important;
   text-transform: uppercase !important;
   text-align: left !important;
@@ -50,7 +50,7 @@ body.sigaa-ux-cxpostal-active table.lerMsg > caption {
 body.sigaa-ux-cxpostal-active tr.sigaa-ux-msg-meta-row td {
   padding: 9px 16px !important;
   border-bottom: 1px solid var(--sigaa-ux-line) !important;
-  font-size: 13.5px !important;
+  font-size: var(--sigaa-ux-size-base)!important;
   line-height: 1.45 !important;
   vertical-align: top !important;
 }
@@ -67,7 +67,7 @@ body.sigaa-ux-cxpostal-active td.sigaa-ux-msg-meta-label {
 body.sigaa-ux-cxpostal-active td.sigaa-ux-msg-meta-value {
   color: var(--sigaa-ux-ink) !important;
   text-align: left !important;
-  overflow-wrap: anywhere !important;
+  overflow-wrap: break-word !important;
 }
 
 /* Barra de ações da mensagem (Responder, Encaminhar, Imprimir, Remover) */
@@ -115,8 +115,8 @@ body.sigaa-ux-cxpostal-active .sigaa-ux-msg-action-btn {
   background: var(--sigaa-ux-surface) !important;
   color: var(--sigaa-ux-ink) !important;
   font-family: var(--sigaa-ux-font) !important;
-  font-size: 12.5px !important;
-  font-weight: 650 !important;
+  font-size: var(--sigaa-ux-size-base)!important;
+  font-weight: 700 !important;
   text-decoration: none !important;
   box-shadow: var(--sigaa-ux-shadow-sm) !important;
   transition: background var(--sigaa-ux-transition), border-color var(--sigaa-ux-transition), color var(--sigaa-ux-transition) !important;
@@ -160,7 +160,7 @@ body.sigaa-ux-cxpostal-active tr.sigaa-ux-msg-auto-row td {
   border-bottom: 1px solid var(--sigaa-ux-warning-line) !important;
   background: var(--sigaa-ux-warning-bg) !important;
   color: var(--sigaa-ux-warning-text) !important;
-  font-size: 12.5px !important;
+  font-size: var(--sigaa-ux-size-base)!important;
   line-height: 1.45 !important;
 }
 
@@ -192,9 +192,9 @@ body.sigaa-ux-cxpostal-active #mensagem {
   width: 100% !important;
   color: var(--sigaa-ux-ink) !important;
   font-family: var(--sigaa-ux-font) !important;
-  font-size: 14px !important;
+  font-size: var(--sigaa-ux-size-md)!important;
   line-height: 1.65 !important;
-  overflow-wrap: anywhere !important;
+  overflow-wrap: break-word !important;
 }
 
 body.sigaa-ux-cxpostal-active .sigaa-ux-form-back-bar {
@@ -243,7 +243,7 @@ body.sigaa-ux-cxpostal-active .sigaa-ux-form-back-bar {
   }
 
   body.sigaa-ux-cxpostal-active td.sigaa-ux-msg-meta-label {
-    font-size: 11.5px !important;
+    font-size: var(--sigaa-ux-size-sm)!important;
   }
 
   body.sigaa-ux-cxpostal-active table.lerMsg > thead > tr:last-child,

@@ -7,14 +7,14 @@ body.sigaa-ux-avaliacao-active .descricaoOperacao.sigaa-ux-operation-note {
   max-width: 100% !important;
   margin: 0 0 14px !important;
   padding: 12px 16px !important;
-  border: 1px solid var(--sigaa-ux-brand-200) !important;
-  border-left: 4px solid var(--sigaa-ux-brand-950) !important;
+  border: 1px solid var(--sigaa-ux-line) !important;
   border-radius: var(--sigaa-ux-radius-md) !important;
-  background: var(--sigaa-ux-brand-50) !important;
+  background: var(--sigaa-ux-surface) !important;
   color: var(--sigaa-ux-ink) !important;
   font-family: var(--sigaa-ux-font) !important;
-  font-size: 13px !important;
+  font-size: var(--sigaa-ux-size-base) !important;
   line-height: 1.5 !important;
+  box-shadow: var(--sigaa-ux-shadow-sm) !important;
   box-sizing: border-box !important;
 }
 
@@ -26,6 +26,13 @@ body.sigaa-ux-avaliacao-active .sigaa-ux-avaliacao-form table.formulario {
   box-shadow: var(--sigaa-ux-shadow-sm) !important;
 }
 
+body.sigaa-ux-avaliacao-active .sigaa-ux-avaliacao-form table.formulario tbody,
+body.sigaa-ux-avaliacao-active .sigaa-ux-avaliacao-form table.formulario tbody tr,
+body.sigaa-ux-avaliacao-active .sigaa-ux-avaliacao-form table.formulario tbody td {
+  background: var(--sigaa-ux-surface) !important;
+  background-color: var(--sigaa-ux-surface) !important;
+}
+
 body.sigaa-ux-avaliacao-active .sigaa-ux-avaliacao-form table.formulario thead td {
   width: auto !important;
 }
@@ -34,7 +41,7 @@ body.sigaa-ux-avaliacao-active .sigaa-ux-empty-cell {
   padding: 28px 16px !important;
   text-align: center !important;
   color: var(--sigaa-ux-muted) !important;
-  font-size: 13.5px !important;
+  font-size: var(--sigaa-ux-size-base) !important;
 }
 
 body.sigaa-ux-avaliacao-active .sigaa-ux-empty-state {
@@ -63,9 +70,9 @@ body.sigaa-ux-avaliacao-active #conteudo table.formulario tfoot input[type="subm
   border: 1px solid var(--sigaa-ux-line) !important;
   border-radius: var(--sigaa-ux-radius-md) !important;
   background: var(--sigaa-ux-surface) !important;
-  color: var(--sigaa-ux-brand-900) !important;
+  color: var(--sigaa-ux-ink) !important;
   font-family: var(--sigaa-ux-font) !important;
-  font-size: 13px !important;
+  font-size: var(--sigaa-ux-size-base) !important;
   font-weight: 700 !important;
   cursor: pointer !important;
   box-shadow: var(--sigaa-ux-shadow-sm) !important;
@@ -96,4 +103,134 @@ body.sigaa-ux-avaliacao-active #conteudo table.formulario tfoot input[type="subm
     width: 100% !important;
     box-sizing: border-box !important;
   }
+}
+
+/* ── Modo Escuro ─────────────────────────────────────────────────────────── */
+html[data-sigaa-ux-theme="dark"] body.sigaa-ux-avaliacao-active :is(
+  .sigaa-ux-user-action-link:hover,
+  .sigaa-ux-user-action-link:focus-visible,
+  #conteudo > h2 a,
+  .sigaa-ux-back-link,
+  .sigaa-ux-back-link:hover,
+  #conteudo table.formulario tfoot input[type="submit"],
+  #conteudo table.formulario tfoot input[type="submit"]:hover,
+  #rodape.sigaa-ux-avaliacao-footer a
+) {
+  color: #ffffff !important;
+}
+
+html[data-sigaa-ux-theme="dark"] body.sigaa-ux-avaliacao-active .sigaa-ux-user-action-link font {
+  color: #fca5a5 !important;
+}
+
+html[data-sigaa-ux-theme="dark"] body.sigaa-ux-avaliacao-active :is(
+  .sigaa-ux-user-action-icon,
+  .sigaa-ux-legend-icon,
+  .sigaa-ux-empty-state svg,
+  .sigaa-ux-action-icon,
+  .sigaa-ux-back-icon
+) {
+  color: #ffffff !important;
+  stroke: #ffffff !important;
+}
+
+/* ── Alto Contraste ──────────────────────────────────────────────────────── */
+html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-avaliacao-active,
+html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-avaliacao-active #container {
+  background: #000000 !important;
+  color: #ffffff !important;
+}
+
+html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-avaliacao-active :is(
+  #info-sistema.sigaa-ux-system-header,
+  #painel-usuario.sigaa-ux-user-panel,
+  #rodape.sigaa-ux-avaliacao-footer
+) {
+  background: #000000 !important;
+  color: #ffffff !important;
+  border-color: #ffffff !important;
+}
+
+html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-avaliacao-active :is(
+  #conteudo > h2,
+  .descricaoOperacao.sigaa-ux-operation-note,
+  .sigaa-ux-legend,
+  .sigaa-ux-semester
+) {
+  background: #000000 !important;
+  color: #ffffff !important;
+  border: 1.5px solid #ffffff !important;
+  box-shadow: none !important;
+}
+
+html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-avaliacao-active .sigaa-ux-avaliacao-form table.formulario {
+  overflow: visible !important;
+  border: 1.5px solid #ffffff !important;
+  border-top-left-radius: 0 !important;
+  border-top-right-radius: 0 !important;
+  background: #000000 !important;
+  box-shadow: none !important;
+}
+
+html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-avaliacao-active .sigaa-ux-avaliacao-form table.formulario > caption {
+  background: #000000 !important;
+  color: #ffffff !important;
+  border: 1.5px solid #ffffff !important;
+  border-bottom: 0 !important;
+  border-top-left-radius: var(--sigaa-ux-radius-lg) !important;
+  border-top-right-radius: var(--sigaa-ux-radius-lg) !important;
+}
+
+html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-avaliacao-active :is(
+  table.formulario thead th,
+  table.formulario thead td,
+  table.formulario tbody,
+  table.formulario tbody tr,
+  table.formulario tbody td,
+  table.formulario tfoot td
+) {
+  background: #000000 !important;
+  color: #ffffff !important;
+  border-color: rgba(255, 255, 255, 0.45) !important;
+}
+
+html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-avaliacao-active :is(
+  .sigaa-ux-user-name,
+  .sigaa-ux-user-unit,
+  .sigaa-ux-semester strong,
+  .sigaa-ux-empty-cell,
+  .sigaa-ux-empty-state span,
+  #rodape.sigaa-ux-avaliacao-footer p
+) {
+  color: #ffffff !important;
+}
+
+html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-avaliacao-active :is(
+  .sigaa-ux-user-action-link,
+  .sigaa-ux-view-action,
+  .sigaa-ux-back-link,
+  #conteudo table.formulario tfoot input[type="submit"]
+) {
+  background: #000000 !important;
+  color: #ffd60a !important;
+  border: 1.5px solid #ffffff !important;
+  box-shadow: none !important;
+}
+
+html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-avaliacao-active :is(
+  #conteudo > h2 a,
+  #rodape.sigaa-ux-avaliacao-footer a
+) {
+  color: #ffd60a !important;
+}
+
+html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-avaliacao-active :is(
+  .sigaa-ux-user-action-icon,
+  .sigaa-ux-legend-icon,
+  .sigaa-ux-empty-state svg,
+  .sigaa-ux-action-icon,
+  .sigaa-ux-back-icon
+) {
+  color: #ffffff !important;
+  stroke: #ffffff !important;
 }

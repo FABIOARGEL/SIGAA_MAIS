@@ -4,7 +4,7 @@
 
 body.sigaa-ux-avaliacao-active #conteudo > .descricaoOperacao.sigaa-ux-operation-note {
   width: calc(100% - 2 * clamp(18px, 2.4vw, 38px)) !important;
-  max-width: 1020px !important;
+  max-width: 1200px !important;
   margin: 0 auto 14px !important;
 }
 
@@ -12,12 +12,12 @@ body.sigaa-ux-avaliacao-active.sigaa-ux-avaliacao-relatorio #conteudo table.form
   width: 210px !important;
   min-width: 170px !important;
   padding: 13px 16px !important;
-  border-bottom: 1px solid var(--sigaa-ux-line) !important;
+  border: 0 !important;
   background: var(--sigaa-ux-surface) !important;
   background-image: none !important;
   color: var(--sigaa-ux-ink) !important;
   font-family: var(--sigaa-ux-font) !important;
-  font-size: 13px !important;
+  font-size: var(--sigaa-ux-size-base) !important;
   font-weight: 700 !important;
   text-align: left !important;
   vertical-align: middle !important;
@@ -33,7 +33,7 @@ body.sigaa-ux-avaliacao-active.sigaa-ux-avaliacao-relatorio #conteudo table.form
 
 body.sigaa-ux-avaliacao-active.sigaa-ux-avaliacao-relatorio #conteudo table.formulario > tbody > tr > td {
   padding: 13px 16px !important;
-  border-bottom: 1px solid var(--sigaa-ux-line) !important;
+  border: 0 !important;
   background: var(--sigaa-ux-surface) !important;
   vertical-align: middle !important;
 }
@@ -46,7 +46,7 @@ body.sigaa-ux-avaliacao-active.sigaa-ux-avaliacao-relatorio #conteudo table.form
 body.sigaa-ux-avaliacao-active.sigaa-ux-avaliacao-relatorio .sigaa-ux-required-mark {
   display: inline-block !important;
   color: var(--sigaa-ux-error) !important;
-  font-weight: 800 !important;
+  font-weight: 700 !important;
   line-height: 1 !important;
 }
 
@@ -60,7 +60,7 @@ body.sigaa-ux-avaliacao-active.sigaa-ux-avaliacao-relatorio #conteudo table.form
   background: var(--sigaa-ux-surface) !important;
   color: var(--sigaa-ux-ink) !important;
   font-family: var(--sigaa-ux-font) !important;
-  font-size: 13.5px !important;
+  font-size: var(--sigaa-ux-size-base) !important;
   box-sizing: border-box !important;
   transition: border-color var(--sigaa-ux-transition), box-shadow var(--sigaa-ux-transition) !important;
 }
@@ -97,13 +97,15 @@ body.sigaa-ux-avaliacao-active.sigaa-ux-avaliacao-relatorio .sigaa-ux-required-l
   gap: 6px !important;
   margin: 0 0 16px !important;
   padding: 0 4px !important;
+  background: transparent !important;
+  background-image: none !important;
   color: var(--sigaa-ux-muted) !important;
   font-family: var(--sigaa-ux-font) !important;
-  font-size: 12px !important;
+  font-size: var(--sigaa-ux-size-sm) !important;
 }
 
 body.sigaa-ux-avaliacao-active.sigaa-ux-avaliacao-relatorio .sigaa-ux-required-legend .fontePequena {
-  font-size: 12px !important;
+  font-size: var(--sigaa-ux-size-sm) !important;
   color: var(--sigaa-ux-muted) !important;
 }
 
@@ -114,7 +116,7 @@ body.sigaa-ux-avaliacao-active.sigaa-ux-avaliacao-relatorio .sigaa-ux-required-l
 
   body.sigaa-ux-avaliacao-active.sigaa-ux-avaliacao-relatorio #conteudo table.formulario > tbody > tr {
     padding: 4px 0 !important;
-    border-bottom: 1px solid var(--sigaa-ux-line) !important;
+    border-bottom: 0 !important;
   }
 
   body.sigaa-ux-avaliacao-active.sigaa-ux-avaliacao-relatorio #conteudo table.formulario > tbody > tr:last-child {
@@ -155,4 +157,38 @@ body.sigaa-ux-avaliacao-active.sigaa-ux-avaliacao-relatorio .sigaa-ux-required-l
   body.sigaa-ux-avaliacao-active.sigaa-ux-avaliacao-relatorio #conteudo table.formulario tfoot input[type="submit"] + input[type="submit"] {
     margin-left: 0 !important;
   }
+}
+
+/* ── Alto Contraste ──────────────────────────────────────────────────────── */
+html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-avaliacao-active.sigaa-ux-avaliacao-relatorio #conteudo :is(
+  table.formulario > tbody > tr,
+  table.formulario > tbody > tr > th,
+  table.formulario > tbody > tr > td
+) {
+  background: #000000 !important;
+  color: #ffffff !important;
+  border: 0 !important;
+}
+
+html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-avaliacao-active.sigaa-ux-avaliacao-relatorio #conteudo table.formulario select {
+  background: #000000 !important;
+  color: #ffffff !important;
+  border: 1.5px solid #ffffff !important;
+}
+
+html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-avaliacao-active.sigaa-ux-avaliacao-relatorio #conteudo table.formulario tfoot input[type="submit"].sigaa-ux-btn-primary {
+  background: #ffd60a !important;
+  color: #000000 !important;
+  border: 1.5px solid #ffffff !important;
+}
+
+html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-avaliacao-active.sigaa-ux-avaliacao-relatorio :is(
+  .sigaa-ux-required-legend,
+  .sigaa-ux-required-legend .fontePequena
+) {
+  color: #ffffff !important;
+}
+
+html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-avaliacao-active.sigaa-ux-avaliacao-relatorio .sigaa-ux-required-mark {
+  color: #ff6b6b !important;
 }
