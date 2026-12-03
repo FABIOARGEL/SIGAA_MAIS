@@ -106,7 +106,7 @@ body.sigaa-ux-pesquisa-active #info-sistema h1 {
   color: #fbfdfc !important;
   font-size: var(--sigaa-ux-size-lg) !important;
   line-height: 1.2 !important;
-  font-weight: 800 !important;
+  font-weight: 700 !important;
   letter-spacing: .025em !important;
   text-align: left !important;
 }
@@ -119,9 +119,9 @@ body.sigaa-ux-pesquisa-active #info-sistema h3 {
   margin: 0 !important;
   padding: 0 !important;
   color: rgba(245, 250, 247, .78) !important;
-  font-size: 11px !important;
+  font-size: var(--sigaa-ux-size-sm)!important;
   line-height: 1.35 !important;
-  font-weight: 450 !important;
+  font-weight: 400 !important;
   text-align: left !important;
 }
 
@@ -157,7 +157,7 @@ body.sigaa-ux-pesquisa-active .sigaa-ux-accessibility-tools a,
 body.sigaa-ux-pesquisa-active #info-sistema .dir > span > a:not(.sigaa-ux-exit-link) {
   color: #f8fbf9 !important;
   font-size: var(--sigaa-ux-size-sm) !important;
-  font-weight: 650 !important;
+  font-weight: 700 !important;
   text-decoration: none !important;
 }
 
@@ -178,7 +178,7 @@ body.sigaa-ux-pesquisa-active .sigaa-ux-exit-link {
   background: rgba(255, 255, 255, .1) !important;
   color: var(--sigaa-ux-surface) !important;
   font-size: var(--sigaa-ux-size-sm) !important;
-  font-weight: 750 !important;
+  font-weight: 700 !important;
   text-decoration: none !important;
 }
 
@@ -225,7 +225,7 @@ body.sigaa-ux-pesquisa-active .sigaa-ux-user-name {
   color: var(--sigaa-ux-ink) !important;
   font-size: var(--sigaa-ux-size-base) !important;
   line-height: 1.35 !important;
-  font-weight: 800 !important;
+  font-weight: 700 !important;
   text-align: left !important;
 }
 
@@ -233,7 +233,7 @@ body.sigaa-ux-pesquisa-active .sigaa-ux-user-unit {
   grid-area: unit !important;
   margin: 0 !important;
   color: var(--sigaa-ux-muted) !important;
-  font-size: 11px !important;
+  font-size: var(--sigaa-ux-size-sm)!important;
   line-height: 1.4 !important;
   text-align: left !important;
 }
@@ -247,7 +247,7 @@ body.sigaa-ux-pesquisa-active .sigaa-ux-semester {
   border-radius: var(--sigaa-ux-radius-md) !important;
   background: var(--sigaa-ux-brand-50) !important;
   color: var(--sigaa-ux-muted) !important;
-  font-size: 11px !important;
+  font-size: var(--sigaa-ux-size-sm)!important;
   white-space: nowrap !important;
 }
 
@@ -310,9 +310,9 @@ body.sigaa-ux-pesquisa-active .sigaa-ux-user-action-link {
   border-radius: var(--sigaa-ux-radius-md) !important;
   background: var(--sigaa-ux-surface) !important;
   color: var(--sigaa-ux-ink) !important;
-  font-size: 11px !important;
+  font-size: var(--sigaa-ux-size-sm)!important;
   line-height: 1.25 !important;
-  font-weight: 650 !important;
+  font-weight: 700 !important;
   text-decoration: none !important;
   white-space: nowrap !important;
   box-shadow: var(--sigaa-ux-shadow-sm) !important;
@@ -346,7 +346,7 @@ body.sigaa-ux-pesquisa-active #conteudo button {
 }
 
 body.sigaa-ux-pesquisa-active #conteudo {
-  max-width: 1080px !important;
+  max-width: 1200px !important;
   margin: 0 auto !important;
   padding: 22px clamp(14px, 3vw, 32px) 32px !important;
 }
@@ -362,8 +362,8 @@ body.sigaa-ux-pesquisa-active #conteudo > h2 {
   border-radius: var(--sigaa-ux-radius-md) !important;
   background: var(--sigaa-ux-surface) !important;
   color: var(--sigaa-ux-ink) !important;
-  font-size: clamp(15px, 1.8vw, 19px) !important;
-  font-weight: 750 !important;
+  font-size: var(--sigaa-ux-size-lg)!important;
+  font-weight: 700 !important;
   line-height: 1.35 !important;
   box-shadow: var(--sigaa-ux-shadow-sm) !important;
 }
@@ -411,8 +411,8 @@ body.sigaa-ux-pesquisa-active form[name="projetoPesquisaForm"] table.formulario 
   background: var(--sigaa-ux-brand-50) !important;
   background-image: none !important;
   color: var(--sigaa-ux-brand-900) !important;
-  font-size: 15px !important;
-  font-weight: 800 !important;
+  font-size: var(--sigaa-ux-size-md)!important;
+  font-weight: 700 !important;
   text-align: left !important;
 }
 
@@ -474,8 +474,8 @@ body.sigaa-ux-pesquisa-active form[name="projetoPesquisaForm"] label {
   align-items: center !important;
   gap: 6px !important;
   color: var(--sigaa-ux-ink) !important;
-  font-size: 13px !important;
-  font-weight: 650 !important;
+  font-size: var(--sigaa-ux-size-base)!important;
+  font-weight: 700 !important;
   cursor: pointer !important;
   line-height: 1.4 !important;
 }
@@ -497,7 +497,7 @@ body.sigaa-ux-pesquisa-active form[name="projetoPesquisaForm"] input[type="radio
 
 body.sigaa-ux-pesquisa-active form[name="projetoPesquisaForm"] input[type="radio"] + label {
   margin-right: 16px !important;
-  font-weight: 550 !important;
+  font-weight: 600 !important;
 }
 
 /* Inputs de texto e Selects */
@@ -514,7 +514,7 @@ body.sigaa-ux-pesquisa-active form[name="projetoPesquisaForm"] select {
   background: #ffffff !important;
   color: var(--sigaa-ux-ink) !important;
   font-family: var(--sigaa-ux-font) !important;
-  font-size: 13.5px !important;
+  font-size: var(--sigaa-ux-size-base)!important;
   line-height: 1.4 !important;
   transition: border-color var(--sigaa-ux-transition), box-shadow var(--sigaa-ux-transition) !important;
 }
@@ -539,7 +539,7 @@ body.sigaa-ux-pesquisa-active form[name="projetoPesquisaForm"] span.info {
   display: block !important;
   margin-top: 4px !important;
   color: var(--sigaa-ux-muted) !important;
-  font-size: 11.5px !important;
+  font-size: var(--sigaa-ux-size-sm)!important;
   line-height: 1.35 !important;
 }
 
@@ -591,7 +591,7 @@ body.sigaa-ux-pesquisa-active div.autocomplete ul {
 body.sigaa-ux-pesquisa-active div.autocomplete ul li {
   padding: 8px 10px !important;
   border-radius: 4px !important;
-  font-size: 13px !important;
+  font-size: var(--sigaa-ux-size-base)!important;
   cursor: pointer !important;
 }
 
@@ -635,7 +635,7 @@ body.sigaa-ux-pesquisa-active form[name="projetoPesquisaForm"] table.formulario 
   padding: 10px 20px !important;
   border-radius: var(--sigaa-ux-radius-md) !important;
   font-family: var(--sigaa-ux-font) !important;
-  font-size: 13.5px !important;
+  font-size: var(--sigaa-ux-size-base)!important;
   font-weight: 700 !important;
   cursor: pointer !important;
   transition: background var(--sigaa-ux-transition), border-color var(--sigaa-ux-transition), transform .1s ease !important;
@@ -674,7 +674,7 @@ body.sigaa-ux-pesquisa-active .sigaa-ux-filters-toggle {
   background: var(--sigaa-ux-surface) !important;
   color: var(--sigaa-ux-brand-900) !important;
   font-family: var(--sigaa-ux-font) !important;
-  font-size: 12px !important;
+  font-size: var(--sigaa-ux-size-sm)!important;
   font-weight: 700 !important;
   cursor: pointer !important;
 }
@@ -698,11 +698,10 @@ body.sigaa-ux-pesquisa-active #conteudo .descricaoOperacao {
   margin: 0 0 16px !important;
   padding: 16px 20px !important;
   border: 1px solid var(--sigaa-ux-line) !important;
-  border-left: 4px solid var(--sigaa-ux-brand-700) !important;
   border-radius: var(--sigaa-ux-radius-md) !important;
   background: var(--sigaa-ux-surface) !important;
   color: var(--sigaa-ux-ink) !important;
-  font-size: 13px !important;
+  font-size: var(--sigaa-ux-size-base)!important;
   line-height: 1.55 !important;
   box-shadow: var(--sigaa-ux-shadow-sm) !important;
 }
@@ -711,8 +710,8 @@ body.sigaa-ux-pesquisa-active #conteudo .descricaoOperacao h3 {
   margin: 0 0 12px !important;
   color: var(--sigaa-ux-brand-950) !important;
   font-family: var(--sigaa-ux-font) !important;
-  font-size: 16px !important;
-  font-weight: 800 !important;
+  font-size: var(--sigaa-ux-size-lg)!important;
+  font-weight: 700 !important;
   font-variant: normal !important;
 }
 
@@ -742,7 +741,7 @@ body.sigaa-ux-pesquisa-active #conteudo .infoAltRem {
   border-radius: var(--sigaa-ux-radius-md) !important;
   background: var(--sigaa-ux-surface) !important;
   color: var(--sigaa-ux-muted) !important;
-  font-size: 12.5px !important;
+  font-size: var(--sigaa-ux-size-base)!important;
   font-weight: 600 !important;
 }
 
@@ -765,7 +764,7 @@ body.sigaa-ux-pesquisa-active #conteudo table.listagem > caption {
   background: var(--sigaa-ux-brand-950) !important;
   background-image: none !important;
   color: #f8fbf9 !important;
-  font-size: 13px !important;
+  font-size: var(--sigaa-ux-size-base)!important;
   font-weight: 700 !important;
   letter-spacing: 0.04em !important;
   text-transform: uppercase !important;
@@ -777,7 +776,7 @@ body.sigaa-ux-pesquisa-active #conteudo table.listagem thead th {
   padding: 10px 12px !important;
   background: var(--sigaa-ux-surface) !important;
   color: var(--sigaa-ux-brand-950) !important;
-  font-size: 12px !important;
+  font-size: var(--sigaa-ux-size-sm)!important;
   font-weight: 700 !important;
   letter-spacing: 0.02em !important;
   text-transform: uppercase !important;
@@ -790,7 +789,7 @@ body.sigaa-ux-pesquisa-active #conteudo table.listagem tbody tr.orientador td {
   padding: 8px 14px !important;
   background: var(--sigaa-ux-brand-50) !important;
   color: var(--sigaa-ux-brand-700) !important;
-  font-size: 12px !important;
+  font-size: var(--sigaa-ux-size-sm)!important;
   font-weight: 700 !important;
   font-variant: normal !important;
   font-style: normal !important;
@@ -810,7 +809,7 @@ body.sigaa-ux-pesquisa-active #conteudo table.listagem tfoot td {
 body.sigaa-ux-pesquisa-active #conteudo table.listagem tfoot td {
   padding: 14px 12px !important;
   color: var(--sigaa-ux-muted) !important;
-  font-size: 13px !important;
+  font-size: var(--sigaa-ux-size-base)!important;
   font-weight: 600 !important;
   text-align: center !important;
   border-top: 1px solid var(--sigaa-ux-brand-100) !important;
@@ -834,10 +833,10 @@ body.sigaa-ux-pesquisa-active #conteudo table.listagem tbody td {
   padding: 10px 12px !important;
   border-bottom: 1px solid var(--sigaa-ux-line) !important;
   color: var(--sigaa-ux-ink) !important;
-  font-size: 13px !important;
+  font-size: var(--sigaa-ux-size-base)!important;
   line-height: 1.45 !important;
   vertical-align: middle !important;
-  overflow-wrap: anywhere !important;
+  overflow-wrap: break-word !important;
 }
 
 body.sigaa-ux-pesquisa-active #conteudo table.listagem tbody tr:last-child td {
@@ -869,7 +868,7 @@ body.sigaa-ux-pesquisa-active #conteudo table.listagem tbody td i {
   margin-top: 3px !important;
   color: var(--sigaa-ux-muted) !important;
   font-style: normal !important;
-  font-size: 12px !important;
+  font-size: var(--sigaa-ux-size-sm)!important;
   font-weight: 400 !important;
 }
 
@@ -929,7 +928,7 @@ body.sigaa-ux-pesquisa-active #container > div > a[href*="verPortalDiscente"] {
   border-radius: var(--sigaa-ux-radius-md) !important;
   background: var(--sigaa-ux-surface) !important;
   color: var(--sigaa-ux-brand-700) !important;
-  font-size: 13px !important;
+  font-size: var(--sigaa-ux-size-base)!important;
   font-weight: 700 !important;
   text-decoration: none !important;
 }
@@ -940,7 +939,7 @@ body.sigaa-ux-pesquisa-active #rodape.sigaa-ux-pesquisa-footer {
   border-top: 1px solid var(--sigaa-ux-line) !important;
   background: var(--sigaa-ux-surface) !important;
   color: var(--sigaa-ux-muted) !important;
-  font-size: 12px !important;
+  font-size: var(--sigaa-ux-size-sm)!important;
   text-align: center !important;
 }
 
@@ -948,7 +947,7 @@ body.sigaa-ux-pesquisa-active #rodape.sigaa-ux-pesquisa-footer p,
 body.sigaa-ux-pesquisa-active #rodape.sigaa-ux-pesquisa-footer a {
   margin: 0 !important;
   color: var(--sigaa-ux-muted) !important;
-  font-size: 12px !important;
+  font-size: var(--sigaa-ux-size-sm)!important;
 }
 
 /* ── 7. Responsividade: Tablet e Mobile ─────────────────────────────────────── */
@@ -1036,13 +1035,13 @@ body.sigaa-ux-pesquisa-active #rodape.sigaa-ux-pesquisa-footer a {
 
   body.sigaa-ux-pesquisa-active #conteudo > h2 {
     padding: 12px 14px !important;
-    font-size: 15px !important;
+    font-size: var(--sigaa-ux-size-md)!important;
     margin-bottom: 14px !important;
   }
 
   body.sigaa-ux-pesquisa-active form[name="projetoPesquisaForm"] table.formulario > caption.listagem {
     padding: 14px !important;
-    font-size: 14px !important;
+    font-size: var(--sigaa-ux-size-md)!important;
   }
 
   body.sigaa-ux-pesquisa-active form[name="projetoPesquisaForm"] table.formulario > tbody > tr {
@@ -1065,7 +1064,7 @@ body.sigaa-ux-pesquisa-active #rodape.sigaa-ux-pesquisa-footer a {
   body.sigaa-ux-pesquisa-active form[name="projetoPesquisaForm"] select {
     max-width: 100% !important;
     min-height: 44px !important;
-    font-size: 16px !important;
+    font-size: var(--sigaa-ux-size-lg)!important;
   }
 
   body.sigaa-ux-pesquisa-active form[name="projetoPesquisaForm"] input[type="checkbox"],
@@ -1076,7 +1075,7 @@ body.sigaa-ux-pesquisa-active #rodape.sigaa-ux-pesquisa-footer a {
 
   body.sigaa-ux-pesquisa-active form[name="projetoPesquisaForm"] label {
     min-height: 28px !important;
-    font-size: 14px !important;
+    font-size: var(--sigaa-ux-size-md)!important;
   }
 
   body.sigaa-ux-pesquisa-active form[name="projetoPesquisaForm"] table.formulario > tfoot td {
@@ -1088,7 +1087,7 @@ body.sigaa-ux-pesquisa-active #rodape.sigaa-ux-pesquisa-footer a {
   body.sigaa-ux-pesquisa-active form[name="projetoPesquisaForm"] table.formulario > tfoot input[type="submit"] {
     width: 100% !important;
     min-height: 46px !important;
-    font-size: 15px !important;
+    font-size: var(--sigaa-ux-size-md)!important;
   }
 
   /* Tabela acadêmica adaptada à largura no mobile (padrão turmas-table.css: sem cards, sem overflow-x) */
@@ -1106,7 +1105,7 @@ body.sigaa-ux-pesquisa-active #rodape.sigaa-ux-pesquisa-footer a {
   body.sigaa-ux-pesquisa-active #conteudo table.listagem > caption {
     display: table-caption !important;
     padding: 11px 12px !important;
-    font-size: 12px !important;
+    font-size: var(--sigaa-ux-size-sm)!important;
   }
 
   body.sigaa-ux-pesquisa-active #conteudo table.listagem thead {
@@ -1203,17 +1202,17 @@ body.sigaa-ux-pesquisa-active #rodape.sigaa-ux-pesquisa-footer a {
   }
 
   body.sigaa-ux-pesquisa-active #conteudo table.listagem thead th {
-    font-size: 10px !important;
+    font-size: var(--sigaa-ux-size-xs)!important;
     line-height: 1.25 !important;
   }
 
   body.sigaa-ux-pesquisa-active #conteudo table.listagem tbody td {
-    font-size: 12px !important;
+    font-size: var(--sigaa-ux-size-sm)!important;
   }
 
   body.sigaa-ux-pesquisa-active #conteudo table.listagem tbody td:nth-child(1),
   body.sigaa-ux-pesquisa-active #conteudo table.listagem tbody td:nth-child(5) {
-    font-size: 11px !important;
+    font-size: var(--sigaa-ux-size-sm)!important;
   }
 
   body.sigaa-ux-pesquisa-active .sigaa-ux-view-action {

@@ -12,7 +12,7 @@ body.sigaa-ux-pesquisa-view-active #conteudo h3.tituloTabela {
   background-image: none !important;
   color: #f8fbf9 !important;
   font-family: var(--sigaa-ux-font) !important;
-  font-size: 14px !important;
+  font-size: var(--sigaa-ux-size-md)!important;
   font-weight: 700 !important;
   font-variant: normal !important;
   letter-spacing: 0.04em !important;
@@ -48,7 +48,7 @@ body.sigaa-ux-pesquisa-view-active form#formPlanoTrabalho > table.formulario > t
   padding: 10px 14px !important;
   background: var(--sigaa-ux-surface-soft) !important;
   color: var(--sigaa-ux-ink) !important;
-  font-size: 13px !important;
+  font-size: var(--sigaa-ux-size-base)!important;
   font-weight: 700 !important;
   text-align: left !important;
   vertical-align: top !important;
@@ -62,7 +62,7 @@ body.sigaa-ux-pesquisa-view-active form#formPlanoTrabalho > table.formulario > t
   border-right: 0 !important;
   background: var(--sigaa-ux-surface-soft) !important;
   color: var(--sigaa-ux-brand-950) !important;
-  font-size: 13.5px !important;
+  font-size: var(--sigaa-ux-size-base)!important;
   padding: 12px 16px !important;
 }
 
@@ -71,7 +71,7 @@ body.sigaa-ux-pesquisa-view-active form#formPlanoTrabalho > table.formulario > t
   padding: 10px 14px !important;
   background: var(--sigaa-ux-surface) !important;
   color: var(--sigaa-ux-ink) !important;
-  font-size: 13px !important;
+  font-size: var(--sigaa-ux-size-base)!important;
   line-height: 1.5 !important;
   vertical-align: top !important;
   border-bottom: 1px solid var(--sigaa-ux-line) !important;
@@ -84,7 +84,7 @@ body.sigaa-ux-pesquisa-view-active form#formPlanoTrabalho > table.formulario > t
   background: var(--sigaa-ux-brand-50) !important;
   background-image: none !important;
   color: var(--sigaa-ux-brand-700) !important;
-  font-size: 12px !important;
+  font-size: var(--sigaa-ux-size-sm)!important;
   font-weight: 700 !important;
   letter-spacing: 0.05em !important;
   text-transform: uppercase !important;
@@ -97,13 +97,13 @@ body.sigaa-ux-pesquisa-view-active form#formPlanoTrabalho > table.formulario p {
   margin: 0 !important;
   padding: 4px 2px !important;
   line-height: 1.6 !important;
-  font-size: 13.5px !important;
+  font-size: var(--sigaa-ux-size-base)!important;
   color: var(--sigaa-ux-ink) !important;
-  overflow-wrap: anywhere !important;
+  overflow-wrap: break-word !important;
 }
 
 body.sigaa-ux-pesquisa-view-active table.visualizacao p.corpo span {
-  overflow-wrap: anywhere !important;
+  overflow-wrap: break-word !important;
   word-break: break-word !important;
 }
 
@@ -151,7 +151,7 @@ body.sigaa-ux-pesquisa-view-active table.visualizacao table.subFormulario > capt
   background: var(--sigaa-ux-brand-50) !important;
   background-image: none !important;
   color: var(--sigaa-ux-brand-700) !important;
-  font-size: 12px !important;
+  font-size: var(--sigaa-ux-size-sm)!important;
   font-weight: 700 !important;
   letter-spacing: 0.05em !important;
   text-transform: uppercase !important;
@@ -165,7 +165,7 @@ body.sigaa-ux-pesquisa-view-active table.visualizacao table.subFormulario thead 
   padding: 10px 12px !important;
   background: var(--sigaa-ux-surface-soft) !important;
   color: var(--sigaa-ux-ink) !important;
-  font-size: 12px !important;
+  font-size: var(--sigaa-ux-size-sm)!important;
   font-weight: 700 !important;
   text-transform: uppercase !important;
   letter-spacing: 0.02em !important;
@@ -176,7 +176,7 @@ body.sigaa-ux-pesquisa-view-active table.visualizacao table.subFormulario tbody 
 body.sigaa-ux-pesquisa-view-active table.visualizacao table.subFormulario tbody th {
   padding: 10px 12px !important;
   border-bottom: 1px solid var(--sigaa-ux-line) !important;
-  font-size: 13px !important;
+  font-size: var(--sigaa-ux-size-base)!important;
 }
 
 /* Cronograma: remove width: 984px inline e mantém scroll horizontal contido */
@@ -193,7 +193,7 @@ body.sigaa-ux-pesquisa-view-active #cronograma {
 
 body.sigaa-ux-pesquisa-view-active #cronograma tbody th {
   text-align: left !important;
-  font-size: 11.5px !important;
+  font-size: var(--sigaa-ux-size-sm)!important;
   font-weight: 600 !important;
   background: var(--sigaa-ux-surface) !important;
 }
@@ -233,7 +233,7 @@ body.sigaa-ux-pesquisa-view-active .voltar input[type="button"] {
   border-radius: var(--sigaa-ux-radius-md) !important;
   background: var(--sigaa-ux-surface) !important;
   color: var(--sigaa-ux-brand-700) !important;
-  font-size: 13px !important;
+  font-size: var(--sigaa-ux-size-base)!important;
   font-weight: 700 !important;
   text-decoration: none !important;
   box-shadow: var(--sigaa-ux-shadow-sm) !important;
@@ -250,7 +250,7 @@ body.sigaa-ux-pesquisa-view-active .voltar input[type="button"]:hover {
 @media (max-width: 768px) {
   body.sigaa-ux-pesquisa-view-active #conteudo h3.tituloTabela {
     padding: 12px 14px !important;
-    font-size: 13px !important;
+    font-size: var(--sigaa-ux-size-base)!important;
   }
 
   body.sigaa-ux-pesquisa-view-active table.visualizacao,
@@ -277,7 +277,7 @@ body.sigaa-ux-pesquisa-view-active .voltar input[type="button"]:hover {
   body.sigaa-ux-pesquisa-view-active table.visualizacao > tbody > tr > th,
   body.sigaa-ux-pesquisa-view-active form#formPlanoTrabalho > table.formulario > tbody > tr > th {
     padding: 10px 14px 4px !important;
-    font-size: 11.5px !important;
+    font-size: var(--sigaa-ux-size-sm)!important;
     text-transform: uppercase !important;
     letter-spacing: 0.03em !important;
     color: var(--sigaa-ux-muted) !important;
@@ -288,14 +288,14 @@ body.sigaa-ux-pesquisa-view-active .voltar input[type="button"]:hover {
   body.sigaa-ux-pesquisa-view-active form#formPlanoTrabalho > table.formulario > tbody > tr > th[colspan="2"] {
     padding: 12px 14px 6px !important;
     color: var(--sigaa-ux-brand-950) !important;
-    font-size: 13px !important;
+    font-size: var(--sigaa-ux-size-base)!important;
     text-transform: none !important;
   }
 
   body.sigaa-ux-pesquisa-view-active table.visualizacao > tbody > tr > td,
   body.sigaa-ux-pesquisa-view-active form#formPlanoTrabalho > table.formulario > tbody > tr > td {
     padding: 4px 14px 12px !important;
-    font-size: 13px !important;
+    font-size: var(--sigaa-ux-size-base)!important;
   }
 
   body.sigaa-ux-pesquisa-view-active table.visualizacao > tbody > tr > td[colspan="2"],
@@ -322,13 +322,13 @@ body.sigaa-ux-pesquisa-view-active .voltar input[type="button"]:hover {
   body.sigaa-ux-pesquisa-view-active table.visualizacao table.listagem td {
     display: table-cell !important;
     padding: 8px 6px !important;
-    font-size: 11.5px !important;
+    font-size: var(--sigaa-ux-size-sm)!important;
     overflow-wrap: break-word !important;
   }
 
   body.sigaa-ux-pesquisa-view-active table.visualizacao table.subFormulario:not(#cronograma) thead td,
   body.sigaa-ux-pesquisa-view-active table.visualizacao table.listagem thead th {
-    font-size: 10px !important;
+    font-size: var(--sigaa-ux-size-xs)!important;
   }
 
   body.sigaa-ux-pesquisa-view-active .sigaa-ux-planos-table td:last-child {

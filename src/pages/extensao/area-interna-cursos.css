@@ -94,7 +94,7 @@ body.sigaa-ux-extensao-area-interna-active #identificacao .ufrn {
   color: #fbfdfc !important;
   font-family: var(--sigaa-ux-font) !important;
   font-size: var(--sigaa-ux-size-lg) !important;
-  font-weight: 800 !important;
+  font-weight: 700 !important;
   line-height: 1.25 !important;
 }
 
@@ -103,8 +103,8 @@ body.sigaa-ux-extensao-area-interna-active #identificacao .data {
   display: block !important;
   color: rgba(245, 250, 247, .78) !important;
   font-family: var(--sigaa-ux-font) !important;
-  font-size: 12px !important;
-  font-weight: 500 !important;
+  font-size: var(--sigaa-ux-size-sm)!important;
+  font-weight: 600 !important;
 }
 
 body.sigaa-ux-extensao-area-interna-active #identificacao #home {
@@ -146,8 +146,8 @@ body.sigaa-ux-extensao-area-interna-active .sigaa-ux-public-tool-link {
   background: rgba(255, 255, 255, .1) !important;
   color: #ffffff !important;
   font-family: var(--sigaa-ux-font) !important;
-  font-size: 12px !important;
-  font-weight: 650 !important;
+  font-size: var(--sigaa-ux-size-sm)!important;
+  font-weight: 700 !important;
   text-decoration: none !important;
 }
 
@@ -170,8 +170,8 @@ body.sigaa-ux-extensao-area-interna-active #cabecalhoInternoCursosEventosExtensa
   background-image: none !important;
   color: var(--sigaa-ux-ink) !important;
   font-family: var(--sigaa-ux-font) !important;
-  font-size: 13px !important;
-  font-weight: 650 !important;
+  font-size: var(--sigaa-ux-size-base)!important;
+  font-weight: 700 !important;
   line-height: 1.4 !important;
   box-sizing: border-box !important;
 }
@@ -196,8 +196,8 @@ body.sigaa-ux-extensao-area-interna-active .sigaa-ux-participant-exit {
   background: var(--sigaa-ux-surface-soft) !important;
   color: var(--sigaa-ux-brand-950) !important;
   font-family: var(--sigaa-ux-font) !important;
-  font-size: 12px !important;
-  font-weight: 750 !important;
+  font-size: var(--sigaa-ux-size-sm)!important;
+  font-weight: 700 !important;
   text-decoration: none !important;
 }
 
@@ -243,8 +243,8 @@ body.sigaa-ux-extensao-area-interna-active #painelCentralAreaInterna1 > h2 {
   border-radius: var(--sigaa-ux-radius-md) !important;
   background: var(--sigaa-ux-surface) !important;
   color: var(--sigaa-ux-ink) !important;
-  font-size: clamp(15px, 1.8vw, 19px) !important;
-  font-weight: 750 !important;
+  font-size: var(--sigaa-ux-size-lg)!important;
+  font-weight: 700 !important;
   line-height: 1.35 !important;
   box-shadow: var(--sigaa-ux-shadow-sm) !important;
 }
@@ -253,12 +253,11 @@ body.sigaa-ux-extensao-area-interna-active .descricaoOperacao.sigaa-ux-operation
   margin: 0 0 18px !important;
   padding: 14px 16px !important;
   border: 1px solid var(--sigaa-ux-brand-200) !important;
-  border-left: 4px solid var(--sigaa-ux-brand-950) !important;
   border-radius: var(--sigaa-ux-radius-md) !important;
   background: var(--sigaa-ux-brand-50) !important;
   background-image: none !important;
   color: var(--sigaa-ux-ink) !important;
-  font-size: 13px !important;
+  font-size: var(--sigaa-ux-size-base)!important;
   line-height: 1.55 !important;
   text-align: left !important;
   box-shadow: var(--sigaa-ux-shadow-sm) !important;
@@ -294,7 +293,7 @@ body.sigaa-ux-extensao-area-interna-active table.formulario.sigaa-ux-search-form
   background: var(--sigaa-ux-brand-950) !important;
   background-image: none !important;
   color: #f8fbf9 !important;
-  font-size: 13px !important;
+  font-size: var(--sigaa-ux-size-base)!important;
   font-weight: 700 !important;
   letter-spacing: 0.03em !important;
   text-transform: uppercase !important;
@@ -306,12 +305,12 @@ body.sigaa-ux-extensao-area-interna-active table.formulario.sigaa-ux-search-form
   padding: 10px 12px !important;
   border-bottom: 1px solid var(--sigaa-ux-line) !important;
   color: var(--sigaa-ux-ink) !important;
-  font-size: 13px !important;
+  font-size: var(--sigaa-ux-size-base)!important;
   vertical-align: middle !important;
 }
 
 body.sigaa-ux-extensao-area-interna-active table.formulario.sigaa-ux-search-form tbody td.sigaa-ux-form-label {
-  font-weight: 650 !important;
+  font-weight: 700 !important;
   white-space: nowrap !important;
 }
 
@@ -323,7 +322,7 @@ body.sigaa-ux-extensao-area-interna-active table.formulario.sigaa-ux-search-form
   border-radius: var(--sigaa-ux-radius-md) !important;
   background: var(--sigaa-ux-surface) !important;
   color: var(--sigaa-ux-ink) !important;
-  font-size: 13px !important;
+  font-size: var(--sigaa-ux-size-base)!important;
   max-width: 100% !important;
   box-sizing: border-box !important;
 }
@@ -341,7 +340,7 @@ body.sigaa-ux-extensao-area-interna-active table.formulario.sigaa-ux-search-form
   border-radius: var(--sigaa-ux-radius-md) !important;
   background: var(--sigaa-ux-brand-950) !important;
   color: #ffffff !important;
-  font-size: 13px !important;
+  font-size: var(--sigaa-ux-size-base)!important;
   font-weight: 700 !important;
   cursor: pointer !important;
   transition: background var(--sigaa-ux-transition) !important;
@@ -365,7 +364,7 @@ body.sigaa-ux-extensao-area-interna-active #formListaCursosEventosExtensao .info
   border-radius: var(--sigaa-ux-radius-md) !important;
   background: var(--sigaa-ux-surface) !important;
   color: var(--sigaa-ux-muted) !important;
-  font-size: 12.5px !important;
+  font-size: var(--sigaa-ux-size-base)!important;
   font-weight: 600 !important;
   box-shadow: var(--sigaa-ux-shadow-sm) !important;
 }
@@ -401,7 +400,7 @@ body.sigaa-ux-extensao-area-interna-active table.listagem > caption {
   background: var(--sigaa-ux-brand-950) !important;
   background-image: none !important;
   color: #f8fbf9 !important;
-  font-size: 13px !important;
+  font-size: var(--sigaa-ux-size-base)!important;
   font-weight: 700 !important;
   letter-spacing: 0.03em !important;
   text-transform: uppercase !important;
@@ -413,7 +412,7 @@ body.sigaa-ux-extensao-area-interna-active table.listagem thead th {
   padding: 9px 10px !important;
   background: var(--sigaa-ux-surface-soft) !important;
   color: var(--sigaa-ux-ink) !important;
-  font-size: 11.5px !important;
+  font-size: var(--sigaa-ux-size-sm)!important;
   font-weight: 700 !important;
   letter-spacing: 0.02em !important;
   text-transform: uppercase !important;
@@ -425,7 +424,7 @@ body.sigaa-ux-extensao-area-interna-active table.listagem tbody tr.linhaPar td {
 }
 
 body.sigaa-ux-extensao-area-interna-active table.listagem tbody tr.linhaImpar td {
-  background: var(--sigaa-ux-surface-soft) !important;
+  background: var(--sigaa-ux-surface) !important;
 }
 
 @media (hover: hover) {
@@ -438,10 +437,10 @@ body.sigaa-ux-extensao-area-interna-active table.listagem tbody td {
   padding: 12px 10px !important;
   border-bottom: 1px solid var(--sigaa-ux-line) !important;
   color: var(--sigaa-ux-ink) !important;
-  font-size: 13px !important;
+  font-size: var(--sigaa-ux-size-base)!important;
   line-height: 1.45 !important;
   vertical-align: middle !important;
-  overflow-wrap: anywhere !important;
+  overflow-wrap: break-word !important;
 }
 
 body.sigaa-ux-extensao-area-interna-active table.listagem tbody tr:last-child td {
@@ -465,7 +464,7 @@ body.sigaa-ux-extensao-area-interna-active table.listagem tbody td.sigaa-ux-col-
   display: block !important;
   margin-top: 3px !important;
   color: var(--sigaa-ux-muted) !important;
-  font-size: 11.5px !important;
+  font-size: var(--sigaa-ux-size-sm)!important;
 }
 
 body.sigaa-ux-extensao-area-interna-active table.listagem tbody td.sigaa-ux-col-action {
@@ -545,7 +544,7 @@ body.sigaa-ux-extensao-area-interna-active .sigaa-ux-back-link {
   background: var(--sigaa-ux-surface) !important;
   color: var(--sigaa-ux-brand-700) !important;
   font-family: var(--sigaa-ux-font) !important;
-  font-size: 13px !important;
+  font-size: var(--sigaa-ux-size-base)!important;
   font-weight: 700 !important;
   text-decoration: none !important;
   box-shadow: var(--sigaa-ux-shadow-sm) !important;
@@ -564,20 +563,20 @@ body.sigaa-ux-extensao-area-interna-active #rodape.sigaa-ux-extensao-footer {
   background: var(--sigaa-ux-surface) !important;
   color: var(--sigaa-ux-muted) !important;
   font-family: var(--sigaa-ux-font) !important;
-  font-size: 12px !important;
+  font-size: var(--sigaa-ux-size-sm)!important;
   text-align: center !important;
 }
 
 body.sigaa-ux-extensao-area-interna-active #rodape.sigaa-ux-extensao-footer p {
   margin: 0 !important;
   color: var(--sigaa-ux-muted) !important;
-  font-size: 12px !important;
+  font-size: var(--sigaa-ux-size-sm)!important;
   line-height: 1.5 !important;
 }
 
 body.sigaa-ux-extensao-area-interna-active #rodape.sigaa-ux-extensao-footer a {
   color: var(--sigaa-ux-brand-700) !important;
-  font-weight: 650 !important;
+  font-weight: 700 !important;
   text-decoration: none !important;
 }
 
@@ -596,7 +595,7 @@ body.sigaa-ux-extensao-area-interna-active #rodape.sigaa-ux-extensao-footer a {
 
   body.sigaa-ux-extensao-area-interna-active #cabecalhoInternoCursosEventosExtensao.sigaa-ux-participant-bar {
     padding: 10px 14px !important;
-    font-size: 12px !important;
+    font-size: var(--sigaa-ux-size-sm)!important;
   }
 
   body.sigaa-ux-extensao-area-interna-active #painelCentralAreaInterna1.sigaa-ux-central-panel,
@@ -610,7 +609,7 @@ body.sigaa-ux-extensao-area-interna-active #rodape.sigaa-ux-extensao-footer a {
 
   body.sigaa-ux-extensao-area-interna-active #painelCentralAreaInterna1 > h2 {
     padding: 12px 14px !important;
-    font-size: 15px !important;
+    font-size: var(--sigaa-ux-size-md)!important;
   }
 
   /* Formulário empilhado no mobile */
@@ -690,7 +689,7 @@ body.sigaa-ux-extensao-area-interna-active #rodape.sigaa-ux-extensao-footer a {
     width: 100% !important;
     padding: 12px 14px !important;
     border-radius: var(--sigaa-ux-radius-md) !important;
-    font-size: 12px !important;
+    font-size: var(--sigaa-ux-size-sm)!important;
     box-sizing: border-box !important;
     margin-bottom: 10px !important;
   }
@@ -739,7 +738,7 @@ body.sigaa-ux-extensao-area-interna-active #rodape.sigaa-ux-extensao-footer a {
 
   body.sigaa-ux-extensao-area-interna-active table.listagem tbody td[data-label]:not(.sigaa-ux-col-action)::before {
     content: attr(data-label);
-    font-size: 11px !important;
+    font-size: var(--sigaa-ux-size-sm)!important;
     font-weight: 700 !important;
     text-transform: uppercase !important;
     letter-spacing: 0.03em !important;

@@ -6,9 +6,15 @@
   "use strict";
 
   const form = document.querySelector('form[name="formBuscaAtividade"], #formBuscaAtividade');
-  const viewTable = document.querySelector("#conteudo table.visualizacao");
+  const headingText = (document.querySelector("#conteudo > h2")?.textContent || "").trim();
+  const isExtensaoContext =
+    window.location.pathname.includes("/extensao/Atividade/") ||
+    Boolean(document.querySelector('#conteudo form[action*="/extensao/Atividade/"]')) ||
+    /a[çc][õo]es de extens[ãa]o|dados da a[çc][ãa]o/i.test(headingText);
+  const viewTable = isExtensaoContext ? document.querySelector("#conteudo table.visualizacao") : null;
   const isExtensaoView =
     window.location.pathname.includes("/extensao/Atividade/view.jsf") ||
+    Boolean(document.querySelector('#conteudo form[action*="/extensao/Atividade/view.jsf"]')) ||
     Boolean(viewTable);
   const isExtensaoBusca =
     window.location.pathname.includes("/extensao/Atividade/lista.jsf") ||

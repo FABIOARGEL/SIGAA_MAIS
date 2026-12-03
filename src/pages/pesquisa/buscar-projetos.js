@@ -5,16 +5,23 @@
 (() => {
   "use strict";
 
-  const isPesquisaView =
-    window.location.pathname.includes("/pesquisa/projetoPesquisa/criarProjetoPesquisa.do") ||
-    Boolean(document.querySelector("table.visualizacao")) ||
-    Boolean(document.querySelector("form#formPlanoTrabalho"));
-
   const hasOtherModuleForm = Boolean(
     document.querySelector(
       '#conteudo form[action*="/sae/"], #conteudo form[action*="/graduacao/"], #conteudo form[action*="/extensao/"], #conteudo form[action*="/monitoria/"], #conteudo form[action*="/biblioteca/"], #conteudo form[action*="/estagio/"], #conteudo form[action*="/ensino/"], #conteudo form[action*="/diplomas/"], #conteudo form[action*="/projetos/"]'
     )
   );
+
+  const headingText = (document.querySelector("#conteudo > h2")?.textContent || "").trim();
+  const isPesquisaContext =
+    window.location.pathname.includes("/pesquisa/") ||
+    Boolean(document.querySelector('form[action*="/pesquisa/"]')) ||
+    /projeto de pesquisa|plano de trabalho/i.test(headingText);
+
+  const isPesquisaView =
+    !hasOtherModuleForm &&
+    (window.location.pathname.includes("/pesquisa/projetoPesquisa/criarProjetoPesquisa.do") ||
+      Boolean(document.querySelector("form#formPlanoTrabalho")) ||
+      (isPesquisaContext && Boolean(document.querySelector("table.visualizacao"))));
 
   const isPlanosList =
     !isPesquisaView &&
