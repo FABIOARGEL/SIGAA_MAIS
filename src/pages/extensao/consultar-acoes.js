@@ -5,26 +5,34 @@
 (() => {
   "use strict";
 
+  if (
+    document.querySelector("#portal-docente") ||
+    document.querySelector("#baseLayout #formAva") ||
+    document.querySelector("#relatorio-container, #relatorio-paisagem-container")
+  ) {
+    return;
+  }
+
   const form = document.querySelector('form[name="formBuscaAtividade"], #formBuscaAtividade');
   const headingText = (document.querySelector("#conteudo > h2")?.textContent || "").trim();
   const isExtensaoContext =
-    window.location.pathname.includes("/extensao/Atividade/") ||
+    (window.location.pathname.includes("/extensao/Atividade/") && !document.querySelector("#conteudo form:not(#form_menu_discente)")) ||
     Boolean(document.querySelector('#conteudo form[action*="/extensao/Atividade/"]')) ||
     /a[çc][õo]es de extens[ãa]o|dados da a[çc][ãa]o/i.test(headingText);
   const viewTable = isExtensaoContext ? document.querySelector("#conteudo table.visualizacao") : null;
   const isExtensaoView =
-    window.location.pathname.includes("/extensao/Atividade/view.jsf") ||
+    (window.location.pathname.includes("/extensao/Atividade/view.jsf") && !document.querySelector("#conteudo form:not(#form_menu_discente)")) ||
     Boolean(document.querySelector('#conteudo form[action*="/extensao/Atividade/view.jsf"]')) ||
     Boolean(viewTable);
   const isExtensaoBusca =
-    window.location.pathname.includes("/extensao/Atividade/lista.jsf") ||
+    (window.location.pathname.includes("/extensao/Atividade/lista.jsf") && !document.querySelector("#conteudo form:not(#form_menu_discente)")) ||
     isExtensaoView ||
     Boolean(form);
 
   if (!isExtensaoBusca) return;
   if (document.querySelector("#portal-docente")) return;
   if (
-    window.location.pathname.includes("/biblioteca/") ||
+    (window.location.pathname.includes("/biblioteca/") && !document.querySelector("#conteudo form:not(#form_menu_discente)")) ||
     document.querySelector("#formBuscaInternaArtigos, #formBuscaInternaAcervoBiblioteca")
   ) {
     return;

@@ -5,10 +5,18 @@
 (() => {
   "use strict";
 
+  if (
+    document.querySelector("#portal-docente") ||
+    document.querySelector("#baseLayout #formAva") ||
+    document.querySelector("#relatorio-container, #relatorio-paisagem-container")
+  ) {
+    return;
+  }
+
   const viewForm = document.querySelector('form[action*="/extensao/viewDadosCursoEvento.jsf"]');
   const isViewCursoEvento =
-    window.location.pathname.includes("/extensao/viewDadosCursoEvento.jsf") ||
-    window.location.pathname.includes("/extensao/visualizacaoAcaoExtensao/") ||
+    (window.location.pathname.includes("/extensao/viewDadosCursoEvento.jsf") && !document.querySelector("#conteudo form:not(#form_menu_discente)")) ||
+    (window.location.pathname.includes("/extensao/visualizacaoAcaoExtensao/") && !document.querySelector("#conteudo form:not(#form_menu_discente)")) ||
     Boolean(viewForm);
 
   if (!isViewCursoEvento) return;

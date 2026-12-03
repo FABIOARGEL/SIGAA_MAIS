@@ -6,11 +6,19 @@
 (() => {
   "use strict";
 
+  if (
+    document.querySelector("#portal-docente") ||
+    document.querySelector("#baseLayout #formAva") ||
+    document.querySelector("#relatorio-container, #relatorio-paisagem-container")
+  ) {
+    return;
+  }
+
   const form = document.querySelector(
     '#conteudo form[action*="/projetos/MembroProjeto/projetos_que_participo.jsf"]'
   );
   const isProjetosParticipo =
-    window.location.pathname.includes("/projetos/MembroProjeto/projetos_que_participo.jsf") ||
+    (window.location.pathname.includes("/projetos/MembroProjeto/projetos_que_participo.jsf") && !document.querySelector("#conteudo form:not(#form_menu_discente)")) ||
     Boolean(form);
 
   if (!isProjetosParticipo) return;

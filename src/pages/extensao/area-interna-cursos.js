@@ -5,6 +5,14 @@
 (() => {
   "use strict";
 
+  if (
+    document.querySelector("#portal-docente") ||
+    document.querySelector("#baseLayout #formAva") ||
+    document.querySelector("#relatorio-container, #relatorio-paisagem-container")
+  ) {
+    return;
+  }
+
   const isViewPage = Boolean(
     document.querySelector(
       '#conteudo table.visualizacao, #corpo table.visualizacao, form[action*="/extensao/Atividade/view.jsf"], form[action*="/extensao/viewDadosCursoEvento.jsf"]'
@@ -15,7 +23,7 @@
   );
   const isAreaInterna =
     !isViewPage &&
-    (window.location.pathname.includes("/extensao/areaInternaCursosEventosExtensao.jsf") ||
+    ((window.location.pathname.includes("/extensao/areaInternaCursosEventosExtensao.jsf") && !document.querySelector("#conteudo form:not(#form_menu_discente)")) ||
       Boolean(form));
 
   if (!isAreaInterna) return;

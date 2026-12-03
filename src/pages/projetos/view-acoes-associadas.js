@@ -5,11 +5,19 @@
 (() => {
   "use strict";
 
+  if (
+    document.querySelector("#portal-docente") ||
+    document.querySelector("#baseLayout #formAva") ||
+    document.querySelector("#relatorio-container, #relatorio-paisagem-container")
+  ) {
+    return;
+  }
+
   const form = document.querySelector(
     'form[action*="/projetos/ProjetoBase/tipos_projeto/view_acoes_associadas.jsf"]'
   );
   const isAcoesView =
-    window.location.pathname.includes("/projetos/ProjetoBase/tipos_projeto/view_acoes_associadas.jsf") ||
+    (window.location.pathname.includes("/projetos/ProjetoBase/tipos_projeto/view_acoes_associadas.jsf") && !document.querySelector("#conteudo form:not(#form_menu_discente)")) ||
     Boolean(form);
 
   if (!isAcoesView) return;

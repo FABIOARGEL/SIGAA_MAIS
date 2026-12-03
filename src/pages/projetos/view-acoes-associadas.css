@@ -410,7 +410,7 @@ body.sigaa-ux-acoes-view-active form.sigaa-ux-acoes-form > table.formulario > tb
   font-size: var(--sigaa-ux-size-base)!important;
   line-height: 1.6 !important;
   vertical-align: top !important;
-  border-bottom: 1px solid var(--sigaa-ux-line) !important;
+  border: 0 !important; border-bottom: 0 !important;
   overflow-wrap: break-word !important;
   text-align: left !important;
 }
@@ -423,7 +423,7 @@ body.sigaa-ux-acoes-view-active form.sigaa-ux-acoes-form > table.formulario > tb
   font-weight: 700 !important;
   text-transform: uppercase !important;
   letter-spacing: 0.03em !important;
-  border-bottom: 1px solid var(--sigaa-ux-line) !important;
+  border: 0 !important; border-bottom: 0 !important;
 }
 
 body.sigaa-ux-acoes-view-active form.sigaa-ux-acoes-form > table.formulario > tbody > tr > td.subFormulario {
@@ -436,7 +436,7 @@ body.sigaa-ux-acoes-view-active form.sigaa-ux-acoes-form > table.formulario > tb
   letter-spacing: 0.04em !important;
   text-transform: uppercase !important;
   border-top: 1px solid var(--sigaa-ux-line) !important;
-  border-bottom: 1px solid var(--sigaa-ux-brand-200) !important;
+  border: 0 !important; border-bottom: 0 !important;
 }
 
 body.sigaa-ux-acoes-view-active form.sigaa-ux-acoes-form h3.subtitulo {

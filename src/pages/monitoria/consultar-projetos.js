@@ -5,11 +5,19 @@
 (() => {
   "use strict";
 
+  if (
+    document.querySelector("#portal-docente") ||
+    document.querySelector("#baseLayout #formAva") ||
+    document.querySelector("#relatorio-container, #relatorio-paisagem-container")
+  ) {
+    return;
+  }
+
   const form = document.querySelector(
     'form#formBusca[action*="/monitoria/ProjetoMonitoria/consultar_projeto.jsf"], form[name="formBusca"][action*="/monitoria/ProjetoMonitoria/"]'
   );
   const isMonitoriaProjetos =
-    window.location.pathname.includes("/monitoria/ProjetoMonitoria/consultar_projeto.jsf") ||
+    (window.location.pathname.includes("/monitoria/ProjetoMonitoria/consultar_projeto.jsf") && !document.querySelector("#conteudo form:not(#form_menu_discente)")) ||
     Boolean(form);
 
   if (!isMonitoriaProjetos) return;

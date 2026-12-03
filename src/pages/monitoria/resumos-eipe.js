@@ -5,8 +5,16 @@
 (() => {
   "use strict";
 
+  if (
+    document.querySelector("#portal-docente") ||
+    document.querySelector("#baseLayout #formAva") ||
+    document.querySelector("#relatorio-container, #relatorio-paisagem-container")
+  ) {
+    return;
+  }
+
   const isResumosEipe =
-    window.location.pathname.includes("/monitoria/ResumoSid/lista_participacoes.jsf") ||
+    (window.location.pathname.includes("/monitoria/ResumoSid/lista_participacoes.jsf") && !document.querySelector("#conteudo form:not(#form_menu_discente)")) ||
     Boolean(document.querySelector('form[action*="/monitoria/ResumoSid/lista_participacoes.jsf"]'));
 
   if (!isResumosEipe) return;

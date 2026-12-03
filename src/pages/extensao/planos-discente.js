@@ -5,13 +5,21 @@
 (() => {
   "use strict";
 
+  if (
+    document.querySelector("#portal-docente") ||
+    document.querySelector("#baseLayout #formAva") ||
+    document.querySelector("#relatorio-container, #relatorio-paisagem-container")
+  ) {
+    return;
+  }
+
   const isViewPage = Boolean(
     document.querySelector('#conteudo table.visualizacao, form[action*="/extensao/Atividade/view.jsf"]')
   );
   const form = document.querySelector('form[action*="/extensao/PlanoTrabalho/planos_discente.jsf"]');
   const isPlanosDiscente =
     !isViewPage &&
-    (window.location.pathname.includes("/extensao/PlanoTrabalho/planos_discente.jsf") ||
+    ((window.location.pathname.includes("/extensao/PlanoTrabalho/planos_discente.jsf") && !document.querySelector("#conteudo form:not(#form_menu_discente)")) ||
       Boolean(form));
 
   if (!isPlanosDiscente) return;

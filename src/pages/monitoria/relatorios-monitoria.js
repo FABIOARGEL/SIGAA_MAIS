@@ -5,8 +5,16 @@
 (() => {
   "use strict";
 
+  if (
+    document.querySelector("#portal-docente") ||
+    document.querySelector("#baseLayout #formAva") ||
+    document.querySelector("#relatorio-container, #relatorio-paisagem-container")
+  ) {
+    return;
+  }
+
   const isRelatoriosMonitoria =
-    window.location.pathname.includes("/monitoria/RelatorioMonitor/lista.jsf") ||
+    (window.location.pathname.includes("/monitoria/RelatorioMonitor/lista.jsf") && !document.querySelector("#conteudo form:not(#form_menu_discente)")) ||
     Boolean(document.querySelector('form[action*="/monitoria/RelatorioMonitor/lista.jsf"]'));
 
   if (!isRelatoriosMonitoria) return;

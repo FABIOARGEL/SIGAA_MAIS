@@ -5,6 +5,14 @@
 (() => {
   "use strict";
 
+  if (
+    document.querySelector("#portal-docente") ||
+    document.querySelector("#baseLayout #formAva") ||
+    document.querySelector("#relatorio-container, #relatorio-paisagem-container")
+  ) {
+    return;
+  }
+
   const hasOtherModuleForm = Boolean(
     document.querySelector(
       '#conteudo form[action*="/sae/"], #conteudo form[action*="/graduacao/"], #conteudo form[action*="/extensao/"], #conteudo form[action*="/monitoria/"], #conteudo form[action*="/biblioteca/"], #conteudo form[action*="/estagio/"], #conteudo form[action*="/ensino/"], #conteudo form[action*="/diplomas/"], #conteudo form[action*="/projetos/"]'
@@ -13,27 +21,27 @@
 
   const headingText = (document.querySelector("#conteudo > h2")?.textContent || "").trim();
   const isPesquisaContext =
-    window.location.pathname.includes("/pesquisa/") ||
+    (window.location.pathname.includes("/pesquisa/") && !document.querySelector("#conteudo form:not(#form_menu_discente)")) ||
     Boolean(document.querySelector('form[action*="/pesquisa/"]')) ||
     /projeto de pesquisa|plano de trabalho/i.test(headingText);
 
   const isPesquisaView =
     !hasOtherModuleForm &&
-    (window.location.pathname.includes("/pesquisa/projetoPesquisa/criarProjetoPesquisa.do") ||
+    ((window.location.pathname.includes("/pesquisa/projetoPesquisa/criarProjetoPesquisa.do") && !document.querySelector("#conteudo form:not(#form_menu_discente)")) ||
       Boolean(document.querySelector("form#formPlanoTrabalho")) ||
       (isPesquisaContext && Boolean(document.querySelector("table.visualizacao"))));
 
   const isPlanosList =
     !isPesquisaView &&
     !hasOtherModuleForm &&
-    (window.location.pathname.includes("/pesquisa/planoTrabalho/wizard.do") ||
+    ((window.location.pathname.includes("/pesquisa/planoTrabalho/wizard.do") && !document.querySelector("#conteudo form:not(#form_menu_discente)")) ||
       Boolean(document.querySelector("#conteudo h2.tituloPagina"))) &&
     Boolean(document.querySelector("#conteudo table.listagem:not(.voltar table.listagem)"));
 
   const isPesquisaProjetos =
     isPesquisaView ||
     isPlanosList ||
-    window.location.pathname.includes("/pesquisa/projetoPesquisa/buscarProjetos.do") ||
+    (window.location.pathname.includes("/pesquisa/projetoPesquisa/buscarProjetos.do") && !document.querySelector("#conteudo form:not(#form_menu_discente)")) ||
     Boolean(document.querySelector('form[name="projetoPesquisaForm"]'));
 
   if (!isPesquisaProjetos) return;
