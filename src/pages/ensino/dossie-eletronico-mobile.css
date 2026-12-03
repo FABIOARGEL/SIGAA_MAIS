@@ -61,7 +61,7 @@
 
   body.sigaa-ux-ensino-dossie-active #conteudo > h2 {
     padding: 12px 14px !important;
-    font-size: 15px !important;
+    font-size: var(--sigaa-ux-size-md)!important;
     margin-bottom: 14px !important;
   }
 
@@ -119,7 +119,7 @@
 
   body.sigaa-ux-ensino-dossie-active #conteudo table.listagem tbody td[data-label]::before {
     content: attr(data-label) !important;
-    font-size: 11px !important;
+    font-size: var(--sigaa-ux-size-sm)!important;
     font-weight: 700 !important;
     text-transform: uppercase !important;
     letter-spacing: 0.03em !important;

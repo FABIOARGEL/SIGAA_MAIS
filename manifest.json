@@ -7,6 +7,7 @@
     {
       "matches": [
         "https://sigaa.ufopa.edu.br/sigaa/verTelaLogin.do*",
+        "https://sigaa.ufopa.edu.br/sigaa/logar.do*",
         "https://sigaa.ufopa.edu.br/sigaa/verMenuPrincipal.do*",
         "https://sigaa.ufopa.edu.br/sigaa/portais/discente/discente.jsf*",
         "https://sigaa.ufopa.edu.br/sigaa/portais/discente/perfil.jsf*",
@@ -67,6 +68,7 @@
         "https://sigaa.ufopa.edu.br/sigaa/cv/visualizar_comunidades.jsf*",
         "https://sigaa.ufopa.edu.br/sigaa/ensino/aviso_falta/discente/form.jsf*",
         "https://sigaa.ufopa.edu.br/sigaa/ensino/trancamento_matricula/solicitacao.jsf*",
+        "https://sigaa.ufopa.edu.br/sigaa/ensino/trancamento_programa/lista_trancamentos.jsf*",
         "https://sigaa.ufopa.edu.br/sigaa/ensino/discente/lista_documentos.jsf*",
         "https://sigaa.ufopa.edu.br/sigaa/graduacao/valida_email/lista_valida_email.jsf*",
         "https://sigaa.ufopa.edu.br/sigaa/geral/atendimento_aluno/form.jsf*",
@@ -119,7 +121,8 @@
     },
     {
       "matches": [
-        "https://sigaa.ufopa.edu.br/sigaa/verTelaLogin.do*"
+        "https://sigaa.ufopa.edu.br/sigaa/verTelaLogin.do*",
+        "https://sigaa.ufopa.edu.br/sigaa/logar.do*"
       ],
       "css": [
         "src/styles/tokens.css",
@@ -246,6 +249,7 @@
         "src/pages/ensino/aviso-falta-mobile.css",
         "src/pages/ensino/trancamento-solicitacao.css",
         "src/pages/ensino/trancamento-solicitacao-mobile.css",
+        "src/pages/ensino/trancamento-programa-lista.css",
         "src/pages/ensino/dossie-eletronico.css",
         "src/pages/ensino/dossie-eletronico-mobile.css",
         "src/pages/ensino/busca-turmas.css",
@@ -396,6 +400,7 @@
         "src/pages/cv/visualizar-comunidades.js",
         "src/pages/ensino/aviso-falta.js",
         "src/pages/ensino/trancamento-solicitacao.js",
+        "src/pages/ensino/trancamento-programa-lista.js",
         "src/pages/ensino/dossie-eletronico.js",
         "src/pages/ensino/busca-turmas.js",
         "src/pages/avaliacao/avaliacao-institucional.js",
@@ -612,6 +617,7 @@
         "https://sigaa.ufopa.edu.br/sigaa/cv/visualizar_comunidades.jsf*",
         "https://sigaa.ufopa.edu.br/sigaa/ensino/aviso_falta/discente/form.jsf*",
         "https://sigaa.ufopa.edu.br/sigaa/ensino/trancamento_matricula/solicitacao.jsf*",
+        "https://sigaa.ufopa.edu.br/sigaa/ensino/trancamento_programa/lista_trancamentos.jsf*",
         "https://sigaa.ufopa.edu.br/sigaa/ensino/discente/lista_documentos.jsf*",
         "https://sigaa.ufopa.edu.br/sigaa/graduacao/valida_email/lista_valida_email.jsf*",
         "https://sigaa.ufopa.edu.br/sigaa/geral/atendimento_aluno/form.jsf*",
@@ -719,6 +725,7 @@
         "https://sigaa.ufopa.edu.br/sigaa/cv/visualizar_comunidades.jsf*",
         "https://sigaa.ufopa.edu.br/sigaa/ensino/aviso_falta/discente/form.jsf*",
         "https://sigaa.ufopa.edu.br/sigaa/ensino/trancamento_matricula/solicitacao.jsf*",
+        "https://sigaa.ufopa.edu.br/sigaa/ensino/trancamento_programa/lista_trancamentos.jsf*",
         "https://sigaa.ufopa.edu.br/sigaa/ensino/discente/lista_documentos.jsf*",
         "https://sigaa.ufopa.edu.br/sigaa/graduacao/valida_email/lista_valida_email.jsf*",
         "https://sigaa.ufopa.edu.br/sigaa/geral/atendimento_aluno/form.jsf*",
@@ -1082,6 +1089,7 @@
         "src/pages/discente/discente-menu.css",
         "src/pages/ensino/trancamento-solicitacao.css",
         "src/pages/ensino/trancamento-solicitacao-mobile.css",
+        "src/pages/ensino/trancamento-programa-lista.css",
         "src/pages/discente/mobile-tabbar.css",
         "src/styles/themes.css"
       ],
@@ -1098,6 +1106,39 @@
         "src/pages/discente/menu/menu-search.js",
         "src/pages/discente/mobile-nav.js",
         "src/pages/ensino/trancamento-solicitacao.js",
+        "src/pages/discente/mobile-tabbar.js",
+        "src/pages/discente/menu/global-menu.js"
+      ],
+      "run_at": "document_idle"
+    },
+    {
+      "matches": [
+        "https://sigaa.ufopa.edu.br/sigaa/ensino/trancamento_programa/lista_trancamentos.jsf*"
+      ],
+      "css": [
+        "src/styles/tokens.css",
+        "src/styles/base.css",
+        "src/styles/accessibility.css",
+        "src/pages/discente/menu/global-menu.css",
+        "src/pages/discente/mobile-nav.css",
+        "src/pages/discente/discente-menu.css",
+        "src/pages/ensino/trancamento-programa-lista.css",
+        "src/pages/discente/mobile-tabbar.css",
+        "src/styles/themes.css"
+      ],
+      "js": [
+        "src/shared/dom.js",
+        "src/shared/icons.js",
+        "src/shared/preferences.js",
+        "src/pages/discente/mobile-width.js",
+        "src/pages/discente/menu/menu-cells.js",
+        "src/pages/discente/menu/menu-controls.js",
+        "src/pages/discente/menu/menu-hover.js",
+        "src/pages/discente/menu/menu-keyboard.js",
+        "src/pages/discente/menu/menu-observer.js",
+        "src/pages/discente/menu/menu-search.js",
+        "src/pages/discente/mobile-nav.js",
+        "src/pages/ensino/trancamento-programa-lista.js",
         "src/pages/discente/mobile-tabbar.js",
         "src/pages/discente/menu/global-menu.js"
       ],

@@ -29,7 +29,7 @@
 
   body.sigaa-ux-ensino-trancamento-solicitacao-active #conteudo > h2 {
     padding: 10px 12px !important;
-    font-size: 14.5px !important;
+    font-size: var(--sigaa-ux-size-md)!important;
     margin-bottom: 10px !important;
   }
 
@@ -40,7 +40,7 @@
 
   body.sigaa-ux-ensino-trancamento-solicitacao-active .sigaa-ux-operation-notice p {
     margin-bottom: 4px !important;
-    font-size: 12.5px !important;
+    font-size: var(--sigaa-ux-size-base)!important;
     line-height: 1.45 !important;
   }
 
@@ -66,7 +66,7 @@
     flex-direction: column !important;
     gap: 1px !important;
     padding: 7px 10px !important;
-    border-bottom: 1px solid var(--sigaa-ux-brand-100) !important;
+    border-bottom: 0 !important;
     box-sizing: border-box !important;
   }
 
@@ -89,14 +89,15 @@
   }
 
   body.sigaa-ux-ensino-trancamento-solicitacao-active table.visualizacao.sigaa-ux-student-card th {
-    color: var(--sigaa-ux-brand-950) !important;
-    font-size: 10px !important;
+    color: var(--sigaa-ux-muted) !important;
+    font-size: var(--sigaa-ux-size-xs) !important;
     text-transform: uppercase !important;
     letter-spacing: 0.03em !important;
+    text-align: left !important;
   }
 
   body.sigaa-ux-ensino-trancamento-solicitacao-active table.visualizacao.sigaa-ux-student-card td {
-    font-size: 12.5px !important;
+    font-size: var(--sigaa-ux-size-base)!important;
   }
 
   /* ── Listagem de componentes em cards compactos (eixo Y reduzido) ────────── */
@@ -111,7 +112,7 @@
 
   body.sigaa-ux-ensino-trancamento-solicitacao-active #conteudo table.listagem.sigaa-ux-trancamento-table > caption {
     padding: 10px 12px !important;
-    font-size: 12px !important;
+    font-size: var(--sigaa-ux-size-sm)!important;
   }
 
   body.sigaa-ux-ensino-trancamento-solicitacao-active #conteudo table.listagem.sigaa-ux-trancamento-table > thead,
@@ -174,8 +175,8 @@
     border-radius: var(--sigaa-ux-radius-sm) !important;
     background: var(--sigaa-ux-brand-50) !important;
     color: var(--sigaa-ux-brand-950) !important;
-    font-size: 11px !important;
-    font-weight: 750 !important;
+    font-size: var(--sigaa-ux-size-sm)!important;
+    font-weight: 700 !important;
     white-space: nowrap !important;
   }
 
@@ -191,7 +192,7 @@
     order: 3 !important;
     margin-left: auto !important;
     color: var(--sigaa-ux-brand-950) !important;
-    font-size: 11px !important;
+    font-size: var(--sigaa-ux-size-sm)!important;
     font-weight: 700 !important;
     white-space: nowrap !important;
   }
@@ -208,7 +209,7 @@
     order: 4 !important;
     flex: 1 0 100% !important;
     width: 100% !important;
-    font-size: 13px !important;
+    font-size: var(--sigaa-ux-size-base)!important;
     font-weight: 700 !important;
     color: var(--sigaa-ux-ink) !important;
   }
@@ -216,22 +217,22 @@
   /* Metadados compactos com quebra fluida */
   body.sigaa-ux-ensino-trancamento-solicitacao-active #conteudo table.listagem.sigaa-ux-trancamento-table > tbody > tr.sigaa-ux-component-row > td.sigaa-ux-cell-turma {
     order: 5 !important;
-    font-size: 11.5px !important;
+    font-size: var(--sigaa-ux-size-sm)!important;
     color: var(--sigaa-ux-ink) !important;
     white-space: nowrap !important;
   }
 
   body.sigaa-ux-ensino-trancamento-solicitacao-active #conteudo table.listagem.sigaa-ux-trancamento-table > tbody > tr.sigaa-ux-component-row > td.sigaa-ux-cell-dates {
     order: 6 !important;
-    font-size: 11.5px !important;
+    font-size: var(--sigaa-ux-size-sm)!important;
     color: var(--sigaa-ux-ink) !important;
     white-space: nowrap !important;
   }
 
   body.sigaa-ux-ensino-trancamento-solicitacao-active #conteudo table.listagem.sigaa-ux-trancamento-table > tbody > tr.sigaa-ux-component-row > td.sigaa-ux-cell-deadline {
     order: 7 !important;
-    font-size: 11.5px !important;
-    font-weight: 650 !important;
+    font-size: var(--sigaa-ux-size-sm)!important;
+    font-weight: 700 !important;
     color: var(--sigaa-ux-brand-950) !important;
     white-space: nowrap !important;
   }
@@ -242,7 +243,7 @@
     content: attr(data-label) ": " !important;
     display: inline !important;
     color: var(--sigaa-ux-brand-950) !important;
-    font-size: 10.5px !important;
+    font-size: var(--sigaa-ux-size-xs)!important;
     font-weight: 700 !important;
     text-transform: uppercase !important;
   }

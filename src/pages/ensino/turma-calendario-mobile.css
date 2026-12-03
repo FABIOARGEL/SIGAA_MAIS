@@ -77,7 +77,7 @@
   }
 
   body.sigaa-ux-turma-calendario-active .fc-event {
-    font-size: 10px !important;
+    font-size: var(--sigaa-ux-size-xs)!important;
     padding: 2px 3px !important;
     overflow: hidden !important;
   }

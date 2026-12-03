@@ -1,0 +1,864 @@
+/* SIGAA MAIS — Ensino · Solicitações de Suspensão de Programa
+   Escopo estrito: body.sigaa-ux-ensino-trancamento-programa-active */
+
+body.sigaa-ux-ensino-trancamento-programa-active {
+  min-height: 100vh !important;
+  background: var(--sigaa-ux-canvas) !important;
+  background-image: none !important;
+  color: var(--sigaa-ux-ink) !important;
+  font-family: var(--sigaa-ux-font) !important;
+  font-size: var(--sigaa-ux-size-base) !important;
+  line-height: 1.5 !important;
+  overflow-x: clip !important;
+}
+
+body.sigaa-ux-ensino-trancamento-programa-active #container {
+  display: flex !important;
+  flex-direction: column !important;
+  min-height: 100vh !important;
+  width: 100% !important;
+  max-width: none !important;
+  min-width: 0 !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  border: 0 !important;
+  background: transparent !important;
+  box-sizing: border-box !important;
+}
+
+body.sigaa-ux-ensino-trancamento-programa-active #container > br {
+  display: none !important;
+}
+
+body.sigaa-ux-ensino-trancamento-programa-active #cabecalho {
+  width: 100% !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  border: 0 !important;
+  background: transparent !important;
+}
+
+/* ── 1. Cabeçalho institucional ───────────────────────────────────────────── */
+body.sigaa-ux-ensino-trancamento-programa-active #info-sistema.sigaa-ux-system-header {
+  display: flex !important;
+  flex-wrap: wrap !important;
+  align-items: center !important;
+  gap: 12px 16px !important;
+  width: 100% !important;
+  min-height: 76px !important;
+  padding: 14px 20px !important;
+  background: var(--sigaa-ux-brand-950) !important;
+  color: #ffffff !important;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.14) !important;
+  box-shadow: var(--sigaa-ux-shadow-sm) !important;
+  box-sizing: border-box !important;
+}
+
+body.sigaa-ux-ensino-trancamento-programa-active .sigaa-ux-brand-mark {
+  display: grid !important;
+  place-items: center !important;
+  flex: 0 0 44px !important;
+  width: 44px !important;
+  height: 44px !important;
+  border-radius: var(--sigaa-ux-radius-md) !important;
+  background: rgba(255, 255, 255, 0.13) !important;
+  border: 1px solid rgba(255, 255, 255, 0.22) !important;
+  overflow: hidden !important;
+}
+
+body.sigaa-ux-ensino-trancamento-programa-active .sigaa-ux-brand-mark img {
+  display: block !important;
+  width: 30px !important;
+  height: 30px !important;
+  object-fit: contain !important;
+}
+
+body.sigaa-ux-ensino-trancamento-programa-active .sigaa-ux-brand-copy {
+  display: grid !important;
+  gap: 2px !important;
+  flex: 1 1 280px !important;
+  min-width: 0 !important;
+}
+
+body.sigaa-ux-ensino-trancamento-programa-active #info-sistema h1,
+body.sigaa-ux-ensino-trancamento-programa-active #info-sistema h1 span {
+  display: block !important;
+  position: static !important;
+  width: auto !important;
+  height: auto !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  background: transparent !important;
+  color: #ffffff !important;
+  font-size: var(--sigaa-ux-size-lg) !important;
+  font-weight: 700 !important;
+  letter-spacing: 0.03em !important;
+  line-height: 1.2 !important;
+  text-indent: 0 !important;
+  text-align: left !important;
+}
+
+body.sigaa-ux-ensino-trancamento-programa-active #info-sistema h3 {
+  display: block !important;
+  position: static !important;
+  width: auto !important;
+  height: auto !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  color: rgba(255, 255, 255, 0.86) !important;
+  font-size: var(--sigaa-ux-size-sm) !important;
+  font-weight: 400 !important;
+  line-height: 1.3 !important;
+  text-align: left !important;
+}
+
+body.sigaa-ux-ensino-trancamento-programa-active #info-sistema .dir.sigaa-ux-header-tools {
+  position: static !important;
+  display: flex !important;
+  flex-wrap: wrap !important;
+  align-items: center !important;
+  justify-content: flex-end !important;
+  gap: 8px !important;
+  width: auto !important;
+  height: auto !important;
+  margin: 0 0 0 auto !important;
+  padding: 0 !important;
+  color: #ffffff !important;
+}
+
+body.sigaa-ux-ensino-trancamento-programa-active #info-sistema .sigaa-ux-accessibility-tools {
+  display: inline-flex !important;
+  align-items: center !important;
+  gap: 6px !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  border: 0 !important;
+}
+
+body.sigaa-ux-ensino-trancamento-programa-active #info-sistema .sigaa-ux-accessibility-tools a {
+  display: inline-flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  min-width: 32px !important;
+  min-height: 32px !important;
+  padding: 5px 9px !important;
+  border-radius: var(--sigaa-ux-radius-md) !important;
+  background: rgba(255, 255, 255, 0.14) !important;
+  border: 1px solid rgba(255, 255, 255, 0.22) !important;
+  color: #ffffff !important;
+  font-size: var(--sigaa-ux-size-sm) !important;
+  font-weight: 700 !important;
+  text-decoration: none !important;
+}
+
+body.sigaa-ux-ensino-trancamento-programa-active #info-sistema #tempoSessao {
+  position: static !important;
+  padding: 5px 9px !important;
+  border-radius: var(--sigaa-ux-radius-md) !important;
+  background: rgba(255, 255, 255, 0.1) !important;
+  color: rgba(255, 255, 255, 0.88) !important;
+  font-size: var(--sigaa-ux-size-sm) !important;
+  font-weight: 600 !important;
+}
+
+body.sigaa-ux-ensino-trancamento-programa-active #info-sistema .sair-sistema a.sigaa-ux-exit-link {
+  display: inline-flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  min-height: 32px !important;
+  padding: 6px 12px !important;
+  border-radius: var(--sigaa-ux-radius-md) !important;
+  background: rgba(255, 255, 255, 0.16) !important;
+  border: 1px solid rgba(255, 255, 255, 0.28) !important;
+  color: #ffffff !important;
+  font-size: var(--sigaa-ux-size-sm) !important;
+  font-weight: 700 !important;
+  text-decoration: none !important;
+}
+
+/* ── 2. Faixa do usuário ──────────────────────────────────────────────────── */
+body.sigaa-ux-ensino-trancamento-programa-active #painel-usuario.sigaa-ux-user-panel {
+  display: grid !important;
+  grid-template-columns: minmax(260px, 1fr) auto !important;
+  grid-template-areas: "identity actions" !important;
+  align-items: center !important;
+  gap: 12px 24px !important;
+  width: 100% !important;
+  margin: 0 !important;
+  padding: 13px 20px !important;
+  background: var(--sigaa-ux-surface) !important;
+  border: 0 !important;
+  border-bottom: 1px solid var(--sigaa-ux-line) !important;
+  box-shadow: var(--sigaa-ux-shadow-sm) !important;
+  box-sizing: border-box !important;
+}
+
+body.sigaa-ux-ensino-trancamento-programa-active #info-usuario.sigaa-ux-user-info {
+  grid-area: identity !important;
+  display: grid !important;
+  grid-template-columns: minmax(0, 1fr) auto !important;
+  grid-template-areas: "name semester" "unit semester" !important;
+  align-items: center !important;
+  gap: 2px 14px !important;
+  width: 100% !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  background: transparent !important;
+  text-align: left !important;
+}
+
+body.sigaa-ux-ensino-trancamento-programa-active .sigaa-ux-user-name {
+  grid-area: name !important;
+  margin: 0 !important;
+  color: var(--sigaa-ux-ink) !important;
+  font-size: var(--sigaa-ux-size-base) !important;
+  font-weight: 700 !important;
+}
+
+body.sigaa-ux-ensino-trancamento-programa-active .sigaa-ux-user-unit {
+  grid-area: unit !important;
+  margin: 0 !important;
+  color: var(--sigaa-ux-muted) !important;
+  font-size: var(--sigaa-ux-size-sm) !important;
+}
+
+body.sigaa-ux-ensino-trancamento-programa-active .sigaa-ux-semester {
+  grid-area: semester !important;
+  justify-self: end !important;
+  margin: 0 !important;
+  padding: 7px 10px !important;
+  border: 1px solid var(--sigaa-ux-line) !important;
+  border-radius: var(--sigaa-ux-radius-md) !important;
+  background: var(--sigaa-ux-brand-50) !important;
+  color: var(--sigaa-ux-muted) !important;
+  font-size: var(--sigaa-ux-size-sm) !important;
+  white-space: nowrap !important;
+}
+
+body.sigaa-ux-ensino-trancamento-programa-active .sigaa-ux-semester strong {
+  color: var(--sigaa-ux-ink) !important;
+}
+
+body.sigaa-ux-ensino-trancamento-programa-active #menu-usuario.sigaa-ux-user-actions {
+  grid-area: actions !important;
+  display: block !important;
+  float: none !important;
+  min-width: 0 !important;
+  width: auto !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  background: transparent !important;
+}
+
+body.sigaa-ux-ensino-trancamento-programa-active .sigaa-ux-user-actions ul {
+  display: flex !important;
+  flex-direction: row !important;
+  flex-wrap: wrap !important;
+  align-items: center !important;
+  justify-content: flex-end !important;
+  gap: 7px !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  list-style: none !important;
+}
+
+body.sigaa-ux-ensino-trancamento-programa-active .sigaa-ux-user-action {
+  display: block !important;
+  float: none !important;
+  width: auto !important;
+  margin: 0 !important;
+  padding: 0 !important;
+}
+
+body.sigaa-ux-ensino-trancamento-programa-active .sigaa-ux-user-action-icon {
+  display: block !important;
+  width: 16px !important;
+  height: 16px !important;
+  margin-right: 6px !important;
+  color: var(--sigaa-ux-brand-500) !important;
+  stroke: currentColor !important;
+}
+
+body.sigaa-ux-ensino-trancamento-programa-active .sigaa-ux-user-action-link {
+  display: inline-flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  min-height: 36px !important;
+  padding: 8px 11px !important;
+  border: 1px solid var(--sigaa-ux-line) !important;
+  border-radius: var(--sigaa-ux-radius-md) !important;
+  background: var(--sigaa-ux-surface) !important;
+  color: var(--sigaa-ux-ink) !important;
+  font-size: var(--sigaa-ux-size-sm) !important;
+  font-weight: 600 !important;
+  text-decoration: none !important;
+  white-space: nowrap !important;
+  box-shadow: var(--sigaa-ux-shadow-sm) !important;
+}
+
+body.sigaa-ux-ensino-trancamento-programa-active .sigaa-ux-user-action-link:hover,
+body.sigaa-ux-ensino-trancamento-programa-active .sigaa-ux-user-action-link:focus-visible {
+  border-color: var(--sigaa-ux-brand-200) !important;
+  background: var(--sigaa-ux-brand-100) !important;
+  color: var(--sigaa-ux-brand-900) !important;
+}
+
+body.sigaa-ux-ensino-trancamento-programa-active .sigaa-ux-user-action-link font {
+  color: var(--sigaa-ux-error) !important;
+  margin-left: 3px !important;
+}
+
+/* ── 3. Área principal, Breadcrumb e Avisos ───────────────────────────────── */
+body.sigaa-ux-ensino-trancamento-programa-active #conteudo,
+body.sigaa-ux-ensino-trancamento-programa-active #conteudo * {
+  font-family: var(--sigaa-ux-font) !important;
+  font-variant: normal !important;
+}
+
+body.sigaa-ux-ensino-trancamento-programa-active #conteudo {
+  width: 100% !important;
+  max-width: 100% !important;
+  min-width: 0 !important;
+  margin: 0 !important;
+  padding: 22px 0 24px !important;
+  background: transparent !important;
+  border: 0 !important;
+  box-sizing: border-box !important;
+}
+
+body.sigaa-ux-ensino-trancamento-programa-active #painel-erros.sigaa-ux-erros-panel,
+body.sigaa-ux-ensino-trancamento-programa-active .sigaa-ux-trancamento-programa-form > h2,
+body.sigaa-ux-ensino-trancamento-programa-active .sigaa-ux-trancamento-programa-form > table.visualizacao.sigaa-ux-student-card,
+body.sigaa-ux-ensino-trancamento-programa-active .sigaa-ux-trancamento-programa-form > .sigaa-ux-empty-state,
+body.sigaa-ux-ensino-trancamento-programa-active .sigaa-ux-trancamento-programa-form > table.listagem,
+body.sigaa-ux-ensino-trancamento-programa-active .sigaa-ux-back-bar {
+  width: calc(100% - 2 * clamp(18px, 2.4vw, 38px)) !important;
+  max-width: 1200px !important;
+  margin-left: auto !important;
+  margin-right: auto !important;
+  box-sizing: border-box !important;
+}
+
+body.sigaa-ux-ensino-trancamento-programa-active #painel-erros.sigaa-ux-erros-panel {
+  display: flex !important;
+  align-items: center !important;
+  justify-content: space-between !important;
+  gap: 12px !important;
+  margin-top: 0 !important;
+  margin-bottom: 16px !important;
+  padding: 12px 16px !important;
+  border: 1px solid var(--sigaa-ux-error) !important;
+  border-radius: var(--sigaa-ux-radius-md) !important;
+  background: var(--sigaa-ux-surface) !important;
+  box-shadow: var(--sigaa-ux-shadow-sm) !important;
+}
+
+body.sigaa-ux-ensino-trancamento-programa-active #painel-erros.sigaa-ux-erros-panel ul {
+  margin: 0 !important;
+  padding: 0 !important;
+  list-style: none !important;
+  background: transparent !important;
+}
+
+body.sigaa-ux-ensino-trancamento-programa-active #painel-erros.sigaa-ux-erros-panel li {
+  margin: 0 !important;
+  padding: 0 !important;
+  background: transparent !important;
+  color: var(--sigaa-ux-error) !important;
+  font-size: var(--sigaa-ux-size-base) !important;
+  font-weight: 600 !important;
+}
+
+body.sigaa-ux-ensino-trancamento-programa-active #fechar-painel-erros a {
+  color: var(--sigaa-ux-muted) !important;
+  font-size: var(--sigaa-ux-size-sm) !important;
+  font-weight: 600 !important;
+  text-decoration: none !important;
+  white-space: nowrap !important;
+}
+
+body.sigaa-ux-ensino-trancamento-programa-active .sigaa-ux-trancamento-programa-form > h2 {
+  display: flex !important;
+  flex-wrap: wrap !important;
+  align-items: center !important;
+  gap: 8px !important;
+  margin-top: 0 !important;
+  margin-bottom: 18px !important;
+  padding: 12px 16px !important;
+  border: 1px solid var(--sigaa-ux-line) !important;
+  border-radius: var(--sigaa-ux-radius-md) !important;
+  background: var(--sigaa-ux-surface) !important;
+  color: var(--sigaa-ux-ink) !important;
+  font-size: var(--sigaa-ux-size-lg) !important;
+  font-weight: 700 !important;
+  line-height: 1.35 !important;
+  box-shadow: var(--sigaa-ux-shadow-sm) !important;
+}
+
+body.sigaa-ux-ensino-trancamento-programa-active .sigaa-ux-trancamento-programa-form > h2 a {
+  color: var(--sigaa-ux-brand-700) !important;
+  font-size: inherit !important;
+  font-weight: 700 !important;
+  text-decoration: none !important;
+}
+
+body.sigaa-ux-ensino-trancamento-programa-active .sigaa-ux-trancamento-programa-form > h2 a:hover {
+  text-decoration: underline !important;
+}
+
+body.sigaa-ux-ensino-trancamento-programa-active .sigaa-ux-trancamento-programa-form > br {
+  display: none !important;
+}
+
+/* ── 4. Card de resumo do discente ────────────────────────────────────────── */
+body.sigaa-ux-ensino-trancamento-programa-active table.visualizacao.sigaa-ux-student-card {
+  margin-top: 0 !important;
+  margin-bottom: 18px !important;
+  border: 1px solid var(--sigaa-ux-line) !important;
+  border-radius: var(--sigaa-ux-radius-lg) !important;
+  background: var(--sigaa-ux-surface) !important;
+  border-collapse: separate !important;
+  border-spacing: 0 !important;
+  overflow: hidden !important;
+  box-shadow: var(--sigaa-ux-shadow-sm) !important;
+}
+
+body.sigaa-ux-ensino-trancamento-programa-active table.visualizacao.sigaa-ux-student-card td.sigaa-ux-spacer-cell {
+  display: none !important;
+}
+
+body.sigaa-ux-ensino-trancamento-programa-active table.visualizacao.sigaa-ux-student-card th {
+  width: 140px !important;
+  padding: 7px 14px !important;
+  border: 0 !important;
+  background: transparent !important;
+  color: var(--sigaa-ux-muted) !important;
+  font-size: var(--sigaa-ux-size-sm) !important;
+  font-weight: 700 !important;
+  text-transform: uppercase !important;
+  letter-spacing: 0.03em !important;
+  text-align: right !important;
+  vertical-align: middle !important;
+}
+
+body.sigaa-ux-ensino-trancamento-programa-active table.visualizacao.sigaa-ux-student-card td {
+  padding: 7px 16px !important;
+  border: 0 !important;
+  background: transparent !important;
+  color: var(--sigaa-ux-ink) !important;
+  font-size: var(--sigaa-ux-size-base) !important;
+  font-weight: 400 !important;
+  text-align: left !important;
+  vertical-align: middle !important;
+}
+
+body.sigaa-ux-ensino-trancamento-programa-active table.visualizacao.sigaa-ux-student-card tr:first-child th,
+body.sigaa-ux-ensino-trancamento-programa-active table.visualizacao.sigaa-ux-student-card tr:first-child td {
+  padding-top: 12px !important;
+}
+
+body.sigaa-ux-ensino-trancamento-programa-active table.visualizacao.sigaa-ux-student-card tr:last-child th,
+body.sigaa-ux-ensino-trancamento-programa-active table.visualizacao.sigaa-ux-student-card tr:last-child td {
+  padding-bottom: 12px !important;
+}
+
+/* ── 5. Estado vazio e listagem ───────────────────────────────────────────── */
+body.sigaa-ux-ensino-trancamento-programa-active .sigaa-ux-empty-state {
+  display: flex !important;
+  flex-direction: column !important;
+  align-items: center !important;
+  justify-content: center !important;
+  gap: 10px !important;
+  margin-top: 0 !important;
+  margin-bottom: 18px !important;
+  padding: 28px 20px !important;
+  border: 1px solid var(--sigaa-ux-line) !important;
+  border-radius: var(--sigaa-ux-radius-lg) !important;
+  background: var(--sigaa-ux-surface) !important;
+  box-shadow: var(--sigaa-ux-shadow-sm) !important;
+  color: var(--sigaa-ux-muted) !important;
+  font-size: var(--sigaa-ux-size-base) !important;
+  font-weight: 600 !important;
+  font-style: normal !important;
+  text-align: center !important;
+}
+
+body.sigaa-ux-ensino-trancamento-programa-active .sigaa-ux-empty-icon {
+  display: inline-flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  width: 44px !important;
+  height: 44px !important;
+  border-radius: 999px !important;
+  background: var(--sigaa-ux-brand-50) !important;
+  color: var(--sigaa-ux-brand-950) !important;
+}
+
+body.sigaa-ux-ensino-trancamento-programa-active .sigaa-ux-empty-icon svg {
+  width: 22px !important;
+  height: 22px !important;
+  stroke: currentColor !important;
+}
+
+body.sigaa-ux-ensino-trancamento-programa-active table.listagem {
+  border-collapse: separate !important;
+  border-spacing: 0 !important;
+  border: 1px solid var(--sigaa-ux-line) !important;
+  border-radius: var(--sigaa-ux-radius-lg) !important;
+  background: var(--sigaa-ux-surface) !important;
+  box-shadow: var(--sigaa-ux-shadow-sm) !important;
+  overflow: hidden !important;
+}
+
+body.sigaa-ux-ensino-trancamento-programa-active table.listagem caption {
+  padding: 12px 16px !important;
+  background: var(--sigaa-ux-brand-950) !important;
+  color: #ffffff !important;
+  font-size: var(--sigaa-ux-size-base) !important;
+  font-weight: 700 !important;
+  letter-spacing: 0.03em !important;
+  text-transform: uppercase !important;
+  text-align: left !important;
+}
+
+body.sigaa-ux-ensino-trancamento-programa-active table.listagem thead th {
+  padding: 10px 14px !important;
+  background: var(--sigaa-ux-surface-soft) !important;
+  border-bottom: 1px solid var(--sigaa-ux-line) !important;
+  color: var(--sigaa-ux-muted) !important;
+  font-size: var(--sigaa-ux-size-sm) !important;
+  font-weight: 700 !important;
+  letter-spacing: 0.03em !important;
+  text-transform: uppercase !important;
+  text-align: left !important;
+}
+
+body.sigaa-ux-ensino-trancamento-programa-active table.listagem tbody td {
+  padding: 11px 14px !important;
+  border-bottom: 1px solid var(--sigaa-ux-line) !important;
+  background: var(--sigaa-ux-surface) !important;
+  color: var(--sigaa-ux-ink) !important;
+  font-size: var(--sigaa-ux-size-base) !important;
+  font-weight: 400 !important;
+}
+
+body.sigaa-ux-ensino-trancamento-programa-active table.listagem tbody tr:last-child td {
+  border-bottom: 0 !important;
+}
+
+/* ── 6. Barra de retorno e rodapé ─────────────────────────────────────────── */
+body.sigaa-ux-ensino-trancamento-programa-active .sigaa-ux-back-bar {
+  margin-top: 0 !important;
+  margin-bottom: 24px !important;
+  padding: 0 !important;
+  text-align: center !important;
+}
+
+body.sigaa-ux-ensino-trancamento-programa-active .sigaa-ux-back-link {
+  display: inline-flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  gap: 8px !important;
+  min-height: 40px !important;
+  padding: 8px 18px !important;
+  border: 1px solid var(--sigaa-ux-line) !important;
+  border-radius: var(--sigaa-ux-radius-md) !important;
+  background: var(--sigaa-ux-surface) !important;
+  color: var(--sigaa-ux-brand-700) !important;
+  font-family: var(--sigaa-ux-font) !important;
+  font-size: var(--sigaa-ux-size-base) !important;
+  font-weight: 700 !important;
+  text-decoration: none !important;
+  box-shadow: var(--sigaa-ux-shadow-sm) !important;
+}
+
+body.sigaa-ux-ensino-trancamento-programa-active .sigaa-ux-back-link:hover,
+body.sigaa-ux-ensino-trancamento-programa-active .sigaa-ux-back-link:focus-visible {
+  background: var(--sigaa-ux-brand-100) !important;
+  border-color: var(--sigaa-ux-brand-200) !important;
+}
+
+body.sigaa-ux-ensino-trancamento-programa-active .sigaa-ux-back-icon {
+  display: inline-flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  color: var(--sigaa-ux-brand-700) !important;
+}
+
+body.sigaa-ux-ensino-trancamento-programa-active .sigaa-ux-back-icon svg {
+  width: 18px !important;
+  height: 18px !important;
+  fill: none !important;
+  stroke: currentColor !important;
+  stroke-width: 1.9 !important;
+  stroke-linecap: round !important;
+  stroke-linejoin: round !important;
+}
+
+body.sigaa-ux-ensino-trancamento-programa-active #rodape.sigaa-ux-ensino-footer {
+  margin-top: auto !important;
+  padding: 16px clamp(18px, 2.4vw, 38px) !important;
+  border-top: 1px solid var(--sigaa-ux-line) !important;
+  background: var(--sigaa-ux-surface) !important;
+  color: var(--sigaa-ux-muted) !important;
+  font-family: var(--sigaa-ux-font) !important;
+  font-size: var(--sigaa-ux-size-sm) !important;
+  text-align: center !important;
+}
+
+body.sigaa-ux-ensino-trancamento-programa-active #rodape.sigaa-ux-ensino-footer p {
+  margin: 0 !important;
+  color: var(--sigaa-ux-muted) !important;
+  font-size: var(--sigaa-ux-size-sm) !important;
+  line-height: 1.5 !important;
+}
+
+body.sigaa-ux-ensino-trancamento-programa-active #rodape.sigaa-ux-ensino-footer a {
+  color: var(--sigaa-ux-brand-700) !important;
+  font-weight: 700 !important;
+  text-decoration: none !important;
+}
+
+/* ── 7. Responsividade ────────────────────────────────────────────────────── */
+@media (max-width: 1120px) {
+  body.sigaa-ux-ensino-trancamento-programa-active #painel-usuario.sigaa-ux-user-panel {
+    grid-template-columns: minmax(0, 1fr) !important;
+    grid-template-areas: "identity" "actions" !important;
+    gap: 10px !important;
+  }
+
+  body.sigaa-ux-ensino-trancamento-programa-active .sigaa-ux-user-actions ul {
+    justify-content: flex-start !important;
+  }
+}
+
+@media (max-width: 768px) {
+  body.sigaa-ux-ensino-trancamento-programa-active #conteudo {
+    padding: 14px 0 20px !important;
+  }
+
+  body.sigaa-ux-ensino-trancamento-programa-active #painel-erros.sigaa-ux-erros-panel,
+  body.sigaa-ux-ensino-trancamento-programa-active .sigaa-ux-trancamento-programa-form > h2,
+  body.sigaa-ux-ensino-trancamento-programa-active .sigaa-ux-trancamento-programa-form > table.visualizacao.sigaa-ux-student-card,
+  body.sigaa-ux-ensino-trancamento-programa-active .sigaa-ux-trancamento-programa-form > .sigaa-ux-empty-state,
+  body.sigaa-ux-ensino-trancamento-programa-active .sigaa-ux-trancamento-programa-form > table.listagem,
+  body.sigaa-ux-ensino-trancamento-programa-active .sigaa-ux-back-bar {
+    width: calc(100% - 20px) !important;
+    max-width: none !important;
+  }
+
+  body.sigaa-ux-ensino-trancamento-programa-active #painel-erros.sigaa-ux-erros-panel {
+    flex-direction: column !important;
+    align-items: flex-start !important;
+  }
+
+  body.sigaa-ux-ensino-trancamento-programa-active table.visualizacao.sigaa-ux-student-card,
+  body.sigaa-ux-ensino-trancamento-programa-active table.visualizacao.sigaa-ux-student-card > tbody {
+    display: block !important;
+    width: 100% !important;
+  }
+
+  body.sigaa-ux-ensino-trancamento-programa-active table.visualizacao.sigaa-ux-student-card > tbody {
+    display: grid !important;
+    grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+  }
+
+  body.sigaa-ux-ensino-trancamento-programa-active table.visualizacao.sigaa-ux-student-card > tbody > tr {
+    display: flex !important;
+    flex-direction: column !important;
+    gap: 2px !important;
+    padding: 8px 12px !important;
+    box-sizing: border-box !important;
+  }
+
+  body.sigaa-ux-ensino-trancamento-programa-active table.visualizacao.sigaa-ux-student-card > tbody > tr:nth-child(1),
+  body.sigaa-ux-ensino-trancamento-programa-active table.visualizacao.sigaa-ux-student-card > tbody > tr:nth-child(2),
+  body.sigaa-ux-ensino-trancamento-programa-active table.visualizacao.sigaa-ux-student-card > tbody > tr:nth-child(3) {
+    grid-column: 1 / -1 !important;
+  }
+
+  body.sigaa-ux-ensino-trancamento-programa-active table.visualizacao.sigaa-ux-student-card th,
+  body.sigaa-ux-ensino-trancamento-programa-active table.visualizacao.sigaa-ux-student-card td {
+    width: 100% !important;
+    padding: 0 !important;
+    text-align: left !important;
+  }
+
+  body.sigaa-ux-ensino-trancamento-programa-active table.visualizacao.sigaa-ux-student-card th {
+    font-size: var(--sigaa-ux-size-xs) !important;
+  }
+
+  body.sigaa-ux-ensino-trancamento-programa-active table.listagem thead {
+    display: none !important;
+  }
+
+  body.sigaa-ux-ensino-trancamento-programa-active table.listagem,
+  body.sigaa-ux-ensino-trancamento-programa-active table.listagem caption,
+  body.sigaa-ux-ensino-trancamento-programa-active table.listagem tbody {
+    display: block !important;
+    width: 100% !important;
+    box-sizing: border-box !important;
+  }
+
+  body.sigaa-ux-ensino-trancamento-programa-active table.listagem tbody {
+    display: flex !important;
+    flex-direction: column !important;
+    gap: 10px !important;
+    padding: 10px !important;
+    background: transparent !important;
+  }
+
+  body.sigaa-ux-ensino-trancamento-programa-active table.listagem tbody tr {
+    display: grid !important;
+    grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+    gap: 8px 12px !important;
+    padding: 12px 14px !important;
+    border: 1px solid var(--sigaa-ux-line) !important;
+    border-radius: var(--sigaa-ux-radius-md) !important;
+    background: var(--sigaa-ux-surface) !important;
+  }
+
+  body.sigaa-ux-ensino-trancamento-programa-active table.listagem tbody td {
+    display: flex !important;
+    flex-direction: column !important;
+    align-items: flex-start !important;
+    padding: 2px 0 !important;
+    border: 0 !important;
+    background: transparent !important;
+  }
+
+  body.sigaa-ux-ensino-trancamento-programa-active table.listagem tbody td[data-label]::before {
+    content: attr(data-label) !important;
+    font-size: var(--sigaa-ux-size-xs) !important;
+    font-weight: 700 !important;
+    text-transform: uppercase !important;
+    letter-spacing: 0.03em !important;
+    color: var(--sigaa-ux-muted) !important;
+    margin-bottom: 2px !important;
+  }
+
+  body.sigaa-ux-ensino-trancamento-programa-active .sigaa-ux-back-link {
+    width: 100% !important;
+    min-height: 44px !important;
+    box-sizing: border-box !important;
+  }
+}
+
+/* ── 8. Modo Escuro ───────────────────────────────────────────────────────── */
+html[data-sigaa-ux-theme="dark"] body.sigaa-ux-ensino-trancamento-programa-active,
+html[data-sigaa-ux-theme="dark"] body.sigaa-ux-ensino-trancamento-programa-active #container {
+  background: var(--sigaa-ux-canvas) !important;
+  color: var(--sigaa-ux-ink) !important;
+}
+
+html[data-sigaa-ux-theme="dark"] body.sigaa-ux-ensino-trancamento-programa-active #info-sistema.sigaa-ux-system-header,
+html[data-sigaa-ux-theme="dark"] body.sigaa-ux-ensino-trancamento-programa-active table.listagem caption {
+  background: var(--sigaa-ux-brand-950) !important;
+  border-color: var(--sigaa-ux-line) !important;
+  color: #ffffff !important;
+}
+
+html[data-sigaa-ux-theme="dark"] body.sigaa-ux-ensino-trancamento-programa-active :is(
+  #info-sistema h1,
+  #info-sistema h3,
+  #info-sistema .sigaa-ux-accessibility-tools a,
+  #info-sistema .sair-sistema a.sigaa-ux-exit-link,
+  .sigaa-ux-user-action-link,
+  .sigaa-ux-user-action-link:hover,
+  .sigaa-ux-trancamento-programa-form > h2 a,
+  .sigaa-ux-back-link,
+  .sigaa-ux-back-link:hover,
+  #rodape.sigaa-ux-ensino-footer a
+) {
+  color: #ffffff !important;
+}
+
+html[data-sigaa-ux-theme="dark"] body.sigaa-ux-ensino-trancamento-programa-active :is(
+  #painel-usuario.sigaa-ux-user-panel,
+  #painel-erros.sigaa-ux-erros-panel,
+  .sigaa-ux-trancamento-programa-form > h2,
+  table.visualizacao.sigaa-ux-student-card,
+  table.visualizacao.sigaa-ux-student-card tbody,
+  table.visualizacao.sigaa-ux-student-card tr,
+  table.visualizacao.sigaa-ux-student-card th,
+  table.visualizacao.sigaa-ux-student-card td,
+  .sigaa-ux-empty-state,
+  table.listagem,
+  table.listagem tbody tr,
+  table.listagem tbody td,
+  .sigaa-ux-back-link,
+  #rodape.sigaa-ux-ensino-footer
+) {
+  background: var(--sigaa-ux-surface) !important;
+  border-color: var(--sigaa-ux-line) !important;
+  color: var(--sigaa-ux-ink) !important;
+}
+
+html[data-sigaa-ux-theme="dark"] body.sigaa-ux-ensino-trancamento-programa-active :is(
+  .sigaa-ux-semester,
+  .sigaa-ux-empty-icon,
+  table.listagem thead th
+) {
+  background: var(--sigaa-ux-surface-soft) !important;
+  border-color: var(--sigaa-ux-line) !important;
+  color: var(--sigaa-ux-ink) !important;
+}
+
+html[data-sigaa-ux-theme="dark"] body.sigaa-ux-ensino-trancamento-programa-active svg {
+  color: #ffffff !important;
+}
+
+/* ── 9. Alto Contraste ────────────────────────────────────────────────────── */
+html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-ensino-trancamento-programa-active,
+html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-ensino-trancamento-programa-active #container,
+html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-ensino-trancamento-programa-active :is(
+  #info-sistema.sigaa-ux-system-header,
+  #painel-usuario.sigaa-ux-user-panel,
+  #painel-erros.sigaa-ux-erros-panel,
+  .sigaa-ux-trancamento-programa-form > h2,
+  table.visualizacao.sigaa-ux-student-card,
+  table.visualizacao.sigaa-ux-student-card tbody,
+  table.visualizacao.sigaa-ux-student-card tr,
+  table.visualizacao.sigaa-ux-student-card th,
+  table.visualizacao.sigaa-ux-student-card td,
+  .sigaa-ux-empty-state,
+  .sigaa-ux-empty-icon,
+  .sigaa-ux-semester,
+  .sigaa-ux-user-action-link,
+  table.listagem,
+  table.listagem caption,
+  table.listagem thead th,
+  table.listagem tbody,
+  table.listagem tbody tr,
+  table.listagem tbody td,
+  .sigaa-ux-back-link,
+  #rodape.sigaa-ux-ensino-footer
+) {
+  background: #000000 !important;
+  color: #ffffff !important;
+  border-color: #ffffff !important;
+  box-shadow: none !important;
+}
+
+html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-ensino-trancamento-programa-active table.listagem {
+  overflow: visible !important;
+}
+
+html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-ensino-trancamento-programa-active table.listagem caption {
+  border: 1px solid #ffffff !important;
+}
+
+html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-ensino-trancamento-programa-active :is(
+  a,
+  #info-sistema .sair-sistema a.sigaa-ux-exit-link,
+  .sigaa-ux-user-action-link,
+  .sigaa-ux-trancamento-programa-form > h2 a,
+  .sigaa-ux-back-link,
+  #rodape.sigaa-ux-ensino-footer a
+) {
+  color: #ffd60a !important;
+}
+
+html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-ensino-trancamento-programa-active svg {
+  color: #ffffff !important;
+}
