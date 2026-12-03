@@ -6,11 +6,19 @@
 (() => {
   "use strict";
 
+  if (
+    document.querySelector("#portal-docente") ||
+    document.querySelector("#baseLayout #formAva") ||
+    document.querySelector("#relatorio-container, #relatorio-paisagem-container")
+  ) {
+    return;
+  }
+
   const searchForm =
     document.querySelector('form#formulario[action*="/ensino/inscricao_atividade_campo/filtro_atividade.jsf"]') ||
     document.querySelector('form[action*="/ensino/inscricao_atividade_campo/filtro_atividade.jsf"]#formulario');
   const isTargetPage =
-    window.location.pathname.includes("/ensino/inscricao_atividade_campo/filtro_atividade.jsf") ||
+    (window.location.pathname.includes("/ensino/inscricao_atividade_campo/filtro_atividade.jsf") && !document.querySelector("#conteudo form:not(#form_menu_discente)")) ||
     Boolean(document.querySelector('form[action*="/ensino/inscricao_atividade_campo/filtro_atividade.jsf"]:not(#form_menu_discente)'));
 
   if (!isTargetPage) return;
@@ -133,6 +141,26 @@
     const publicoCheckbox = safeQuery("#formulario\\:checkfiltroPublicoGeral", searchForm);
     const abertasCheckbox = safeQuery("#formulario\\:checkfiltroApenasInscricoesAbertas", searchForm);
 
+    const bindCheckboxLabel = (checkbox) => {
+      if (!checkbox || !checkbox.id) return;
+      const row = checkbox.closest("tr");
+      if (!row) return;
+      const labelCell = row.children[1];
+      if (!labelCell || labelCell.querySelector("label")) return;
+      const text = clean(labelCell.textContent);
+      if (!text) return;
+      const label = document.createElement("label");
+      label.setAttribute("for", checkbox.id);
+      label.className = "sigaa-ux-field-label";
+      label.textContent = text;
+      labelCell.textContent = "";
+      labelCell.appendChild(label);
+    };
+
+    [titleCheckbox, periodCheckbox, turmaCheckbox, publicoCheckbox, abertasCheckbox].forEach(
+      bindCheckboxLabel
+    );
+
     if (titleCheckbox && !titleCheckbox.getAttribute("aria-label")) {
       titleCheckbox.setAttribute("aria-label", "Filtrar por título da atividade");
     }
@@ -237,6 +265,24 @@
   }
 
   // ── 4. Tabela de Atividades e Estado Vazio ─────────────────────────────────
+  const resolveActionIcon = (img, link) => {
+    const src = (img.getAttribute("src") || "").toLowerCase();
+    const label = clean(link?.getAttribute("title") || img.getAttribute("title") || img.getAttribute("alt") || "").toLowerCase();
+    if (src.includes("view") || src.includes("buscar") || label.includes("visualizar") || label.includes("detalhe")) return "research";
+    if (src.includes("delete") || label.includes("excluir") || label.includes("cancelar")) return "trash";
+    if (src.includes("seta") || src.includes("avancar") || label.includes("inscrever")) return "chevron";
+    if (src.includes("report") || label.includes("relat")) return "file";
+    return "check";
+  };
+
+  safeQueryAll(".infoAltRem img").forEach((img) => {
+    if (img.dataset.sigaaUxSvgReplaced === "1") return;
+    img.dataset.sigaaUxSvgReplaced = "1";
+    const iconKey = resolveActionIcon(img, null);
+    img.style.display = "none";
+    img.after(makeIcon(iconKey, "sigaa-ux-legend-icon"));
+  });
+
   safeQueryAll('form[action*="/ensino/inscricao_atividade_campo/filtro_atividade.jsf"]:not(#formulario):not(#form_menu_discente)').forEach((resForm) => {
     resForm.classList.add("sigaa-ux-results-form");
     resForm.querySelectorAll("table.listagem").forEach((table) => {
@@ -255,6 +301,49 @@
         emptyP.parentNode.insertBefore(emptyBox, emptyP);
         emptyBox.append(icon, emptyP);
       }
+
+      const headers = Array.from(table.querySelectorAll("thead th")).map((th) => clean(th.textContent));
+      table.querySelectorAll("tbody tr").forEach((row) => {
+        if (row.querySelector("p.vazio, .sigaa-ux-empty-state")) {
+          row.classList.add("sigaa-ux-empty-row");
+          return;
+        }
+        const cells = Array.from(row.children).filter((el) => el.tagName === "TD");
+        cells.forEach((td, idx) => {
+          if (!td.hasAttribute("data-label") && headers[idx]) {
+            td.setAttribute("data-label", headers[idx]);
+          } else if (!td.hasAttribute("data-label") && td.classList.contains("colIcone")) {
+            td.setAttribute("data-label", "Ações");
+          }
+        });
+
+        row.querySelectorAll(".colIcone a, td a").forEach((link) => {
+          const img = link.querySelector("img");
+          if (!img || img.dataset.sigaaUxSvgReplaced === "1") return;
+          img.dataset.sigaaUxSvgReplaced = "1";
+          const actionLabel = clean(link.getAttribute("title") || img.getAttribute("title") || img.getAttribute("alt") || "Abrir");
+          link.classList.add("sigaa-ux-view-action");
+          if (!link.getAttribute("aria-label")) link.setAttribute("aria-label", actionLabel);
+          if (!link.getAttribute("title")) link.setAttribute("title", actionLabel);
+          img.style.display = "none";
+          link.prepend(makeIcon(resolveActionIcon(img, link), "sigaa-ux-action-icon"));
+        });
+
+        const primaryAction = row.querySelector(".colIcone a.sigaa-ux-view-action") || row.querySelector("a.sigaa-ux-view-action");
+        const titleCell = cells[0];
+        if (primaryAction && titleCell && !titleCell.querySelector("a, button, .sigaa-ux-title-link")) {
+          const titleText = clean(titleCell.textContent);
+          if (titleText) {
+            const titleBtn = document.createElement("button");
+            titleBtn.type = "button";
+            titleBtn.className = "sigaa-ux-title-link";
+            titleBtn.textContent = titleText;
+            titleBtn.addEventListener("click", () => primaryAction.click());
+            titleCell.textContent = "";
+            titleCell.appendChild(titleBtn);
+          }
+        }
+      });
     });
   });
 

@@ -110,9 +110,9 @@ body.sigaa-ux-atividade-campo-active #info-sistema.sigaa-ux-system-header h3 {
 }
 
 body.sigaa-ux-atividade-campo-active #info-sistema.sigaa-ux-system-header h1 {
-  font-size: var(--sigaa-ux-size-lg)!important;
+  font-size: var(--sigaa-ux-size-lg) !important;
   font-weight: 700 !important;
-  letter-spacing: 0.02em !important;
+  letter-spacing: normal !important;
   line-height: 1.2 !important;
 }
 
@@ -399,10 +399,11 @@ body.sigaa-ux-atividade-campo-active form.sigaa-ux-search-form table.formulario 
   border-bottom: 2px solid var(--sigaa-ux-brand-200) !important;
 }
 
-body.sigaa-ux-atividade-campo-active form.sigaa-ux-search-form table.formulario > tbody > tr > td {
-  padding: 12px 14px !important;
-  border-bottom: 1px solid var(--sigaa-ux-line) !important;
-  font-size: var(--sigaa-ux-size-base)!important;
+html.sigaa-ux-document body.sigaa-ux-atividade-campo-active form.sigaa-ux-search-form table.formulario > tbody > tr > td {
+  padding: 10px 14px !important;
+  border: 0 !important;
+  background: var(--sigaa-ux-surface) !important;
+  font-size: var(--sigaa-ux-size-base) !important;
   vertical-align: middle !important;
   color: var(--sigaa-ux-ink) !important;
 }
@@ -413,7 +414,17 @@ body.sigaa-ux-atividade-campo-active form.sigaa-ux-search-form table.formulario 
 }
 
 body.sigaa-ux-atividade-campo-active form.sigaa-ux-search-form table.formulario > tbody > tr > td:nth-child(2) {
-  font-weight: 700 !important;
+  font-weight: 600 !important;
+}
+
+body.sigaa-ux-atividade-campo-active form.sigaa-ux-search-form .sigaa-ux-field-label {
+  display: inline-flex !important;
+  align-items: center !important;
+  gap: 8px !important;
+  margin: 0 !important;
+  font-weight: 600 !important;
+  color: var(--sigaa-ux-ink) !important;
+  cursor: pointer !important;
 }
 
 body.sigaa-ux-atividade-campo-active form.sigaa-ux-search-form input[type="text"],
@@ -488,6 +499,7 @@ body.sigaa-ux-atividade-campo-active form.sigaa-ux-search-form input[type="check
 
 body.sigaa-ux-atividade-campo-active form.sigaa-ux-search-form table.formulario tfoot td {
   padding: 14px 18px !important;
+  border-top: 1px solid var(--sigaa-ux-line) !important;
   background: var(--sigaa-ux-surface-soft) !important;
   text-align: center !important;
 }
@@ -548,11 +560,113 @@ body.sigaa-ux-atividade-campo-active table.listagem > caption {
   padding: 13px 18px !important;
   background: var(--sigaa-ux-brand-950) !important;
   color: #f8fbf9 !important;
-  font-size: var(--sigaa-ux-size-base)!important;
+  font-size: var(--sigaa-ux-size-base) !important;
   font-weight: 700 !important;
   letter-spacing: 0.03em !important;
   text-transform: uppercase !important;
   text-align: left !important;
+}
+
+body.sigaa-ux-atividade-campo-active table.listagem thead th {
+  padding: 11px 14px !important;
+  border-bottom: 1px solid var(--sigaa-ux-line) !important;
+  background: var(--sigaa-ux-surface-soft) !important;
+  color: var(--sigaa-ux-ink) !important;
+  font-size: var(--sigaa-ux-size-sm) !important;
+  font-weight: 700 !important;
+  text-align: left !important;
+}
+
+body.sigaa-ux-atividade-campo-active table.listagem tbody tr,
+body.sigaa-ux-atividade-campo-active table.listagem tbody tr.linhaPar,
+body.sigaa-ux-atividade-campo-active table.listagem tbody tr.linhaImpar {
+  background: var(--sigaa-ux-surface) !important;
+}
+
+body.sigaa-ux-atividade-campo-active table.listagem tbody tr:not(.sigaa-ux-empty-row):hover {
+  background: var(--sigaa-ux-surface-soft) !important;
+}
+
+body.sigaa-ux-atividade-campo-active table.listagem tbody td {
+  padding: 12px 14px !important;
+  border-bottom: 1px solid var(--sigaa-ux-line) !important;
+  background: transparent !important;
+  color: var(--sigaa-ux-ink) !important;
+  font-size: var(--sigaa-ux-size-base) !important;
+  vertical-align: middle !important;
+}
+
+body.sigaa-ux-atividade-campo-active table.listagem tbody tr:last-child td {
+  border-bottom: 0 !important;
+}
+
+body.sigaa-ux-atividade-campo-active table.listagem .colIcone {
+  min-width: 84px !important;
+  text-align: right !important;
+  white-space: nowrap !important;
+}
+
+body.sigaa-ux-atividade-campo-active .sigaa-ux-view-action {
+  display: inline-flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  gap: 8px !important;
+  min-width: 36px !important;
+  min-height: 36px !important;
+  padding: 6px 8px !important;
+  margin: 0 2px !important;
+  border: 1px solid var(--sigaa-ux-line) !important;
+  border-radius: var(--sigaa-ux-radius-md) !important;
+  background: var(--sigaa-ux-surface-soft) !important;
+  color: var(--sigaa-ux-brand-950) !important;
+  text-decoration: none !important;
+}
+
+body.sigaa-ux-atividade-campo-active .sigaa-ux-view-action:hover {
+  background: var(--sigaa-ux-brand-50) !important;
+  border-color: var(--sigaa-ux-brand-200) !important;
+}
+
+body.sigaa-ux-atividade-campo-active .sigaa-ux-action-icon svg,
+body.sigaa-ux-atividade-campo-active .sigaa-ux-legend-icon svg {
+  width: 16px !important;
+  height: 16px !important;
+}
+
+body.sigaa-ux-atividade-campo-active .sigaa-ux-title-link {
+  display: inline-flex !important;
+  align-items: center !important;
+  padding: 0 !important;
+  border: 0 !important;
+  background: transparent !important;
+  color: var(--sigaa-ux-brand-950) !important;
+  font-family: var(--sigaa-ux-font) !important;
+  font-size: var(--sigaa-ux-size-base) !important;
+  font-weight: 600 !important;
+  text-align: left !important;
+  cursor: pointer !important;
+}
+
+body.sigaa-ux-atividade-campo-active .sigaa-ux-title-link:hover {
+  text-decoration: underline !important;
+}
+
+body.sigaa-ux-atividade-campo-active .infoAltRem {
+  display: flex !important;
+  flex-wrap: wrap !important;
+  align-items: center !important;
+  justify-content: center !important;
+  gap: 8px 16px !important;
+  width: calc(100% - 2 * clamp(18px, 2.4vw, 38px)) !important;
+  max-width: 1200px !important;
+  margin: 0 auto 12px !important;
+  padding: 10px 14px !important;
+  border: 1px solid var(--sigaa-ux-line) !important;
+  border-radius: var(--sigaa-ux-radius-md) !important;
+  background: var(--sigaa-ux-surface) !important;
+  font-size: var(--sigaa-ux-size-sm) !important;
+  color: var(--sigaa-ux-muted) !important;
+  box-sizing: border-box !important;
 }
 
 body.sigaa-ux-atividade-campo-active table.listagem .sigaa-ux-empty-state {

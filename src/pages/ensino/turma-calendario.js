@@ -6,12 +6,21 @@
 (() => {
   "use strict";
 
+  if (
+    document.querySelector("#portal-docente") ||
+    document.querySelector("#baseLayout #formAva") ||
+    document.querySelector("#relatorio-container, #relatorio-paisagem-container")
+  ) {
+    return;
+  }
+
   const form =
     document.querySelector('form[action*="/ensino/turma/view_calendario.jsf"]') ||
     document.querySelector('form [id$=":scheduleAgenda"]')?.closest("form");
   const isTargetPage =
-    window.location.pathname.includes("/ensino/turma/view_calendario.jsf") ||
-    Boolean(form);
+    Boolean(form) ||
+    (window.location.pathname.includes("/ensino/turma/view_calendario.jsf") &&
+      !document.querySelector("#conteudo form:not(#form_menu_discente)"));
 
   if (!isTargetPage) return;
   if (document.querySelector("#portal-docente")) return;

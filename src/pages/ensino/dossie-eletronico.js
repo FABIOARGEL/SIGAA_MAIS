@@ -5,11 +5,19 @@
 (() => {
   "use strict";
 
+  if (
+    document.querySelector("#portal-docente") ||
+    document.querySelector("#baseLayout #formAva") ||
+    document.querySelector("#relatorio-container, #relatorio-paisagem-container")
+  ) {
+    return;
+  }
+
   const form = document.querySelector(
     'form[action*="/ensino/discente/lista_documentos.jsf"]'
   );
   const isDossiePage =
-    window.location.pathname.includes("/ensino/discente/lista_documentos.jsf") ||
+    (window.location.pathname.includes("/ensino/discente/lista_documentos.jsf") && !document.querySelector("#conteudo form:not(#form_menu_discente)")) ||
     Boolean(form);
 
   if (!isDossiePage) return;

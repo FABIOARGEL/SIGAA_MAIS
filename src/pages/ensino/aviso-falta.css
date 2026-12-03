@@ -432,7 +432,7 @@ body.sigaa-ux-ensino-aviso-falta-active #conteudo table.formulario > tbody > tr 
   width: 210px !important;
   min-width: 170px !important;
   padding: 12px 14px !important;
-  border-bottom: 1px solid var(--sigaa-ux-line) !important;
+  border: 0 !important; border-bottom: 0 !important;
   background: var(--sigaa-ux-surface) !important;
   background-image: none !important;
   color: var(--sigaa-ux-ink) !important;
@@ -444,7 +444,7 @@ body.sigaa-ux-ensino-aviso-falta-active #conteudo table.formulario > tbody > tr 
 
 body.sigaa-ux-ensino-aviso-falta-active #conteudo table.formulario > tbody > tr > td {
   padding: 12px 14px !important;
-  border-bottom: 1px solid var(--sigaa-ux-line) !important;
+  border: 0 !important; border-bottom: 0 !important;
   background: var(--sigaa-ux-surface) !important;
   color: var(--sigaa-ux-ink) !important;
   font-size: var(--sigaa-ux-size-base)!important;

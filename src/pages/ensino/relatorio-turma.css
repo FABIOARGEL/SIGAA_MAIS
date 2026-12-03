@@ -1,0 +1,298 @@
+/* =============================================================================
+   SIGAA UX — Relatório de Dados da Turma (Visualizar Turma)
+   Escopo estrito: body.sigaa-ux-relatorio-turma-active
+   ============================================================================= */
+
+body.sigaa-ux-relatorio-turma-active {
+  background: var(--sigaa-ux-canvas) !important;
+  color: var(--sigaa-ux-ink) !important;
+  font-family: var(--sigaa-ux-font) !important;
+  font-size: var(--sigaa-ux-size-base) !important;
+  line-height: 1.5 !important;
+  overflow-x: clip !important;
+}
+
+body.sigaa-ux-relatorio-turma-active #relatorio-container {
+  width: 100% !important;
+  max-width: 1060px !important;
+  min-width: 0 !important;
+  margin: 0 auto !important;
+  padding: var(--sigaa-ux-space-4) var(--sigaa-ux-space-4) var(--sigaa-ux-space-6) !important;
+  background: transparent !important;
+  border: 0 !important;
+  box-shadow: none !important;
+  box-sizing: border-box !important;
+}
+
+/* Cabeçalho institucional */
+body.sigaa-ux-relatorio-turma-active #relatorio-cabecalho {
+  display: flex !important;
+  flex-wrap: wrap !important;
+  align-items: center !important;
+  justify-content: space-between !important;
+  gap: var(--sigaa-ux-space-3) !important;
+  margin: 0 0 var(--sigaa-ux-space-4) !important;
+  padding: var(--sigaa-ux-space-4) var(--sigaa-ux-space-5) !important;
+  background: var(--sigaa-ux-brand-950) !important;
+  color: #ffffff !important;
+  border: 0 !important;
+  border-radius: var(--sigaa-ux-radius-lg) !important;
+  box-shadow: var(--sigaa-ux-shadow-sm) !important;
+}
+
+body.sigaa-ux-relatorio-turma-active #relatorio-cabecalho #ufrn,
+body.sigaa-ux-relatorio-turma-active #relatorio-cabecalho #sinfo,
+body.sigaa-ux-relatorio-turma-active #relatorio-cabecalho #texto {
+  display: none !important;
+}
+
+body.sigaa-ux-relatorio-turma-active .sigaa-ux-relturma-header-brand {
+  display: flex !important;
+  align-items: center !important;
+  gap: var(--sigaa-ux-space-3) !important;
+  min-width: 0 !important;
+  flex: 1 1 240px !important;
+}
+
+body.sigaa-ux-relatorio-turma-active .sigaa-ux-relturma-logo {
+  display: inline-flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  width: 42px !important;
+  height: 42px !important;
+  border-radius: var(--sigaa-ux-radius-md) !important;
+  background: rgba(255, 255, 255, 0.14) !important;
+  flex-shrink: 0 !important;
+}
+
+body.sigaa-ux-relatorio-turma-active .sigaa-ux-relturma-logo img {
+  width: 28px !important;
+  height: 28px !important;
+  object-fit: contain !important;
+  display: block !important;
+}
+
+body.sigaa-ux-relatorio-turma-active .sigaa-ux-relturma-brand-text {
+  display: flex !important;
+  flex-direction: column !important;
+  gap: 2px !important;
+  min-width: 0 !important;
+}
+
+body.sigaa-ux-relatorio-turma-active .sigaa-ux-relturma-title {
+  margin: 0 !important;
+  font-family: var(--sigaa-ux-font) !important;
+  font-size: var(--sigaa-ux-size-lg) !important;
+  font-weight: 700 !important;
+  letter-spacing: normal !important;
+  color: #ffffff !important;
+  line-height: 1.25 !important;
+}
+
+body.sigaa-ux-relatorio-turma-active .sigaa-ux-relturma-subtitle {
+  margin: 0 !important;
+  font-family: var(--sigaa-ux-font) !important;
+  font-size: var(--sigaa-ux-size-sm) !important;
+  font-weight: 400 !important;
+  letter-spacing: normal !important;
+  color: rgba(255, 255, 255, 0.86) !important;
+  line-height: 1.3 !important;
+}
+
+body.sigaa-ux-relatorio-turma-active .sigaa-ux-relturma-actions {
+  display: flex !important;
+  flex-wrap: wrap !important;
+  align-items: center !important;
+  gap: 8px !important;
+}
+
+body.sigaa-ux-relatorio-turma-active .sigaa-ux-relturma-btn {
+  display: inline-flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  gap: 8px !important;
+  min-height: 40px !important;
+  padding: 8px 14px !important;
+  border-radius: var(--sigaa-ux-radius-md) !important;
+  border: 1px solid rgba(255, 255, 255, 0.25) !important;
+  background: rgba(255, 255, 255, 0.12) !important;
+  color: #ffffff !important;
+  font-family: var(--sigaa-ux-font) !important;
+  font-size: var(--sigaa-ux-size-sm) !important;
+  font-weight: 600 !important;
+  text-decoration: none !important;
+  cursor: pointer !important;
+  box-sizing: border-box !important;
+}
+
+body.sigaa-ux-relatorio-turma-active .sigaa-ux-relturma-btn:hover {
+  background: rgba(255, 255, 255, 0.22) !important;
+  border-color: rgba(255, 255, 255, 0.45) !important;
+}
+
+body.sigaa-ux-relatorio-turma-active .sigaa-ux-relturma-btn svg {
+  width: 16px !important;
+  height: 16px !important;
+  flex-shrink: 0 !important;
+}
+
+/* Tabela principal Dados da Turma */
+body.sigaa-ux-relatorio-turma-active table.tabelaRelatorio {
+  width: 100% !important;
+  border-collapse: separate !important;
+  border-spacing: 0 !important;
+  background: var(--sigaa-ux-surface) !important;
+  border: 1px solid var(--sigaa-ux-line) !important;
+  border-radius: var(--sigaa-ux-radius-lg) !important;
+  overflow: hidden !important;
+  box-shadow: var(--sigaa-ux-shadow-sm) !important;
+  margin: 0 0 var(--sigaa-ux-space-4) !important;
+}
+
+body.sigaa-ux-relatorio-turma-active table.tabelaRelatorio > caption {
+  display: block !important;
+  width: 100% !important;
+  box-sizing: border-box !important;
+  padding: var(--sigaa-ux-space-3) var(--sigaa-ux-space-4) !important;
+  background: var(--sigaa-ux-surface-soft) !important;
+  border: 0 !important;
+  border-bottom: 1px solid var(--sigaa-ux-line) !important;
+  color: var(--sigaa-ux-brand-950) !important;
+  font-family: var(--sigaa-ux-font) !important;
+  font-size: var(--sigaa-ux-size-md) !important;
+  font-weight: 700 !important;
+  text-align: left !important;
+}
+
+body.sigaa-ux-relatorio-turma-active table.tabelaRelatorio > tbody > tr > th,
+body.sigaa-ux-relatorio-turma-active table.tabelaRelatorio > tbody > tr > td {
+  padding: 10px 14px !important;
+  border-bottom: 1px solid var(--sigaa-ux-line) !important;
+  font-family: var(--sigaa-ux-font) !important;
+  font-size: var(--sigaa-ux-size-base) !important;
+  vertical-align: top !important;
+  background: var(--sigaa-ux-surface) !important;
+  color: var(--sigaa-ux-ink) !important;
+}
+
+body.sigaa-ux-relatorio-turma-active table.tabelaRelatorio > tbody > tr > th {
+  width: 240px !important;
+  font-weight: 600 !important;
+  color: var(--sigaa-ux-muted) !important;
+  text-align: right !important;
+}
+
+body.sigaa-ux-relatorio-turma-active table.tabelaRelatorio > tbody > tr:last-child > th,
+body.sigaa-ux-relatorio-turma-active table.tabelaRelatorio > tbody > tr:last-child > td {
+  border-bottom: 0 !important;
+}
+
+body.sigaa-ux-relatorio-turma-active table.tabelaRelatorio table {
+  width: 100% !important;
+  border-collapse: collapse !important;
+  margin: 4px 0 !important;
+  border: 1px solid var(--sigaa-ux-line) !important;
+  border-radius: var(--sigaa-ux-radius-md) !important;
+  overflow: hidden !important;
+}
+
+body.sigaa-ux-relatorio-turma-active table.tabelaRelatorio table th {
+  background: var(--sigaa-ux-surface-soft) !important;
+  color: var(--sigaa-ux-ink) !important;
+  font-size: var(--sigaa-ux-size-sm) !important;
+  font-weight: 700 !important;
+  padding: 8px 10px !important;
+  text-align: left !important;
+  border-bottom: 1px solid var(--sigaa-ux-line) !important;
+}
+
+body.sigaa-ux-relatorio-turma-active table.tabelaRelatorio table td {
+  background: var(--sigaa-ux-surface) !important;
+  color: var(--sigaa-ux-ink) !important;
+  font-size: var(--sigaa-ux-size-sm) !important;
+  padding: 8px 10px !important;
+  border-bottom: 1px solid var(--sigaa-ux-line) !important;
+}
+
+body.sigaa-ux-relatorio-turma-active table.tabelaRelatorio table tr:last-child td {
+  border-bottom: 0 !important;
+}
+
+body.sigaa-ux-relatorio-turma-active #relatorio-rodape {
+  text-align: center !important;
+  color: var(--sigaa-ux-muted) !important;
+  font-family: var(--sigaa-ux-font) !important;
+  font-size: var(--sigaa-ux-size-sm) !important;
+  padding: var(--sigaa-ux-space-3) 0 !important;
+  border: 0 !important;
+  background: transparent !important;
+}
+
+/* Mobile */
+@media (max-width: 768px) {
+  body.sigaa-ux-relatorio-turma-active #relatorio-container {
+    padding: var(--sigaa-ux-space-3) var(--sigaa-ux-space-2) var(--sigaa-ux-space-5) !important;
+  }
+
+  body.sigaa-ux-relatorio-turma-active #relatorio-cabecalho {
+    padding: var(--sigaa-ux-space-3) !important;
+  }
+
+  body.sigaa-ux-relatorio-turma-active .sigaa-ux-relturma-actions {
+    width: 100% !important;
+  }
+
+  body.sigaa-ux-relatorio-turma-active .sigaa-ux-relturma-btn {
+    flex: 1 1 auto !important;
+    min-height: 40px !important;
+  }
+
+  body.sigaa-ux-relatorio-turma-active table.tabelaRelatorio,
+  body.sigaa-ux-relatorio-turma-active table.tabelaRelatorio > caption,
+  body.sigaa-ux-relatorio-turma-active table.tabelaRelatorio > tbody,
+  body.sigaa-ux-relatorio-turma-active table.tabelaRelatorio > tbody > tr,
+  body.sigaa-ux-relatorio-turma-active table.tabelaRelatorio > tbody > tr > th,
+  body.sigaa-ux-relatorio-turma-active table.tabelaRelatorio > tbody > tr > td {
+    display: block !important;
+    width: 100% !important;
+    box-sizing: border-box !important;
+    text-align: left !important;
+  }
+
+  body.sigaa-ux-relatorio-turma-active table.tabelaRelatorio > tbody > tr > th {
+    padding: 10px 12px 2px !important;
+    border-bottom: 0 !important;
+    font-size: var(--sigaa-ux-size-sm) !important;
+  }
+
+  body.sigaa-ux-relatorio-turma-active table.tabelaRelatorio > tbody > tr > td {
+    padding: 2px 12px 10px !important;
+  }
+}
+
+/* Dark & High Contrast */
+html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-relatorio-turma-active #relatorio-cabecalho {
+  background: #000000 !important;
+  border: 1px solid #ffffff !important;
+}
+
+html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-relatorio-turma-active .sigaa-ux-relturma-btn {
+  background: #000000 !important;
+  color: #ffffff !important;
+  border-color: #ffffff !important;
+}
+
+html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-relatorio-turma-active table.tabelaRelatorio,
+html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-relatorio-turma-active table.tabelaRelatorio > caption,
+html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-relatorio-turma-active table.tabelaRelatorio > tbody > tr > th,
+html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-relatorio-turma-active table.tabelaRelatorio > tbody > tr > td {
+  background: #000000 !important;
+  color: #ffffff !important;
+  border-color: #ffffff !important;
+}
+
+@media print {
+  body.sigaa-ux-relatorio-turma-active .sigaa-ux-relturma-actions {
+    display: none !important;
+  }
+}

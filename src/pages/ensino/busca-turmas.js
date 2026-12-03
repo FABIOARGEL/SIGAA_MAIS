@@ -6,12 +6,21 @@
 (() => {
   "use strict";
 
+  if (
+    document.querySelector("#portal-docente") ||
+    document.querySelector("#baseLayout #formAva") ||
+    document.querySelector("#relatorio-container, #relatorio-paisagem-container")
+  ) {
+    return;
+  }
+
   const form =
     document.querySelector('form#form[action*="/ensino/turma/busca_turma.jsf"]') ||
     document.querySelector('form[action*="/ensino/turma/busca_turma.jsf"]:not(#form_menu_discente)');
   const isTargetPage =
-    window.location.pathname.includes("/ensino/turma/busca_turma.jsf") ||
-    Boolean(form);
+    Boolean(form) ||
+    (window.location.pathname.includes("/ensino/turma/busca_turma.jsf") &&
+      !document.querySelector("#conteudo form:not(#form_menu_discente)"));
 
   if (!isTargetPage) return;
   if (document.querySelector("#portal-docente")) return;
@@ -192,6 +201,45 @@
     });
 
     const turmasTable = form.querySelector("table#lista-turmas");
+    const searchTable = form.querySelector("table.formulario");
+    if (turmasTable && searchTable && !form.querySelector(".sigaa-ux-filter-toggle")) {
+      const filterWrap = document.createElement("div");
+      filterWrap.id = "sigaa-ux-turmas-filters";
+      filterWrap.className = "sigaa-ux-filter-collapse";
+      filterWrap.hidden = true;
+
+      const toggleBtn = document.createElement("button");
+      toggleBtn.type = "button";
+      toggleBtn.className = "sigaa-ux-filter-toggle";
+      toggleBtn.setAttribute("aria-expanded", "false");
+      toggleBtn.setAttribute("aria-controls", filterWrap.id);
+
+      const left = document.createElement("span");
+      left.className = "sigaa-ux-filter-toggle-left";
+      left.append(
+        makeIcon("research", "sigaa-ux-filter-toggle-icon"),
+        document.createTextNode("Filtros de pesquisa")
+      );
+      const right = document.createElement("span");
+      right.className = "sigaa-ux-filter-toggle-right";
+      const hint = document.createElement("span");
+      hint.className = "sigaa-ux-filter-toggle-hint";
+      hint.textContent = "Mostrar filtros";
+      right.append(hint, makeIcon("chevronDown", "sigaa-ux-filter-toggle-chevron"));
+
+      toggleBtn.append(left, right);
+      toggleBtn.addEventListener("click", () => {
+        const expanded = toggleBtn.getAttribute("aria-expanded") === "true";
+        toggleBtn.setAttribute("aria-expanded", String(!expanded));
+        filterWrap.hidden = expanded;
+        hint.textContent = expanded ? "Mostrar filtros" : "Ocultar filtros";
+      });
+
+      searchTable.parentNode.insertBefore(toggleBtn, searchTable);
+      searchTable.parentNode.insertBefore(filterWrap, searchTable);
+      filterWrap.appendChild(searchTable);
+    }
+
     if (turmasTable) {
       if (!turmasTable.closest(".sigaa-ux-table-scroll")) {
         const wrapper = document.createElement("div");
@@ -229,6 +277,9 @@
           if (headers[idx] && !cell.getAttribute("data-label")) {
             cell.setAttribute("data-label", headers[idx]);
           }
+          if (headers[idx] && !clean(cell.textContent) && !cell.querySelector("a, button, img, svg")) {
+            cell.textContent = "—";
+          }
 
           if (idx === 1) {
             const turmaLink = cell.querySelector("a");
@@ -248,6 +299,197 @@
           }
         });
       });
+
+      // Cards mobile compactos (espelham a tabela sem alterar o desktop)
+      if (!turmasTable.parentNode.querySelector(".sigaa-ux-mobile-cards")) {
+        const cardsWrap = document.createElement("div");
+        cardsWrap.className = "sigaa-ux-mobile-cards";
+        cardsWrap.setAttribute("aria-label", "Lista de turmas encontradas");
+
+        let currentComp = { code: "", title: "" };
+        let cardIdx = 0;
+
+        Array.from(turmasTable.querySelectorAll("tbody > tr")).forEach((row) => {
+          if (row.classList.contains("destaque")) {
+            const raw = clean(row.textContent).replace(/\s*\([^)]*\)\s*$/, "");
+            const parts = raw.split(/\s+-\s+/);
+            currentComp = {
+              code: parts.length > 1 ? clean(parts[0]) : "",
+              title: parts.length > 1 ? clean(parts.slice(1).join(" - ")) : raw
+            };
+            return;
+          }
+          if (row.id && row.id.startsWith("trOpcoes")) return;
+          const cells = Array.from(row.children).filter((el) => el.tagName === "TD");
+          if (cells.length < 9) return;
+
+          cardIdx += 1;
+          const card = document.createElement("article");
+          card.className = "sigaa-ux-turma-card";
+
+          const anoPeriodo = clean(cells[0].textContent);
+          const turmaLink = cells[1].querySelector("a");
+          const turmaText = clean(cells[1].textContent);
+          const docenteText = clean(cells[2].textContent).replace(/\s*\((\d+h)\)\s*$/i, " · $1");
+          const tipoText = clean(cells[3].textContent);
+          const modalidadeText = clean(cells[4].textContent);
+          const statusBadge = cells[5].querySelector(".sigaa-ux-status-badge");
+          const statusText = clean(cells[5].textContent);
+          const horarioText = clean(cells[6].textContent);
+          const localText = clean(cells[7].textContent);
+          const matCapText = clean(cells[8].textContent);
+          const actionBtn = cells[9]?.querySelector("button.sigaa-ux-action-icon-link");
+          const opcoesRow = row.nextElementSibling && row.nextElementSibling.id?.startsWith("trOpcoes")
+            ? row.nextElementSibling
+            : null;
+
+          // 1. Topo: código + turma + status
+          const top = document.createElement("div");
+          top.className = "sigaa-ux-turma-card-top";
+          const badges = document.createElement("div");
+          badges.className = "sigaa-ux-turma-card-badges";
+          if (currentComp.code) {
+            const codeEl = document.createElement("span");
+            codeEl.className = "sigaa-ux-turma-card-code";
+            codeEl.textContent = currentComp.code;
+            badges.appendChild(codeEl);
+          }
+          const turmaBtn = document.createElement("button");
+          turmaBtn.type = "button";
+          turmaBtn.className = "sigaa-ux-turma-card-turma";
+          turmaBtn.textContent = turmaText;
+          if (turmaLink) {
+            turmaBtn.setAttribute("title", turmaLink.getAttribute("title") || "Ver detalhes dessa turma");
+            turmaBtn.addEventListener("click", () => turmaLink.click());
+          }
+          badges.appendChild(turmaBtn);
+          top.appendChild(badges);
+
+          const statusEl = document.createElement("span");
+          statusEl.className = statusBadge ? statusBadge.className : "sigaa-ux-status-badge";
+          statusEl.classList.add("sigaa-ux-turma-card-status");
+          statusEl.appendChild(
+            makeIcon(/consolidada/i.test(statusText) ? "check" : "clock", "sigaa-ux-turma-card-status-icon")
+          );
+          const statusTxtNode = document.createElement("span");
+          statusTxtNode.textContent = statusText;
+          statusEl.appendChild(statusTxtNode);
+          top.appendChild(statusEl);
+          card.appendChild(top);
+
+          // 2. Título e docente
+          const titleEl = document.createElement("h3");
+          titleEl.className = "sigaa-ux-turma-card-title";
+          titleEl.textContent = currentComp.title || turmaText;
+          card.appendChild(titleEl);
+
+          if (docenteText && docenteText !== "—") {
+            const teacherEl = document.createElement("p");
+            teacherEl.className = "sigaa-ux-turma-card-teacher";
+            teacherEl.textContent = docenteText;
+            card.appendChild(teacherEl);
+          }
+
+          // 3. Faixa resumida (modalidade · local | mat./cap.)
+          const meta = document.createElement("div");
+          meta.className = "sigaa-ux-turma-card-meta";
+          const metaLeft = document.createElement("span");
+          metaLeft.className = "sigaa-ux-turma-card-meta-item";
+          metaLeft.append(
+            makeIcon("globe", "sigaa-ux-turma-card-meta-icon"),
+            document.createTextNode([modalidadeText, localText].filter((v) => v && v !== "—").join(" · "))
+          );
+          const metaRight = document.createElement("span");
+          metaRight.className = "sigaa-ux-turma-card-meta-item sigaa-ux-turma-card-meta-right";
+          metaRight.append(
+            makeIcon("users", "sigaa-ux-turma-card-meta-icon"),
+            document.createTextNode(matCapText)
+          );
+          meta.append(metaLeft, metaRight);
+          card.appendChild(meta);
+
+          // 4. Rodapé: Mais detalhes + botão ...
+          const detailsId = `sigaa-ux-turma-details-${cardIdx}`;
+          const detailsEl = document.createElement("div");
+          detailsEl.id = detailsId;
+          detailsEl.className = "sigaa-ux-turma-card-details";
+          detailsEl.hidden = true;
+          [
+            ["Ano/Período", anoPeriodo],
+            ["Tipo", tipoText],
+            ["Horário", horarioText]
+          ].forEach(([lbl, val]) => {
+            if (!val) return;
+            const dRow = document.createElement("div");
+            dRow.className = "sigaa-ux-turma-card-detail-row";
+            const dLbl = document.createElement("span");
+            dLbl.textContent = lbl;
+            const dVal = document.createElement("span");
+            dVal.textContent = val;
+            dRow.append(dLbl, dVal);
+            detailsEl.appendChild(dRow);
+          });
+
+          const footer = document.createElement("div");
+          footer.className = "sigaa-ux-turma-card-footer";
+
+          const detailsBtn = document.createElement("button");
+          detailsBtn.type = "button";
+          detailsBtn.className = "sigaa-ux-turma-card-details-btn";
+          detailsBtn.setAttribute("aria-expanded", "false");
+          detailsBtn.setAttribute("aria-controls", detailsId);
+          detailsBtn.append(
+            document.createTextNode("Mais detalhes"),
+            makeIcon("chevronDown", "sigaa-ux-turma-card-chevron")
+          );
+          detailsBtn.addEventListener("click", () => {
+            const expanded = detailsBtn.getAttribute("aria-expanded") === "true";
+            detailsBtn.setAttribute("aria-expanded", String(!expanded));
+            detailsEl.hidden = expanded;
+          });
+          footer.appendChild(detailsBtn);
+
+          let actionsBox = null;
+          if (opcoesRow) {
+            actionsBox = document.createElement("div");
+            actionsBox.className = "sigaa-ux-turma-card-actions";
+            actionsBox.hidden = true;
+            opcoesRow.querySelectorAll("ul.listaOpcoes a").forEach((origLink) => {
+              const btn = document.createElement("button");
+              btn.type = "button";
+              btn.className = "sigaa-ux-turma-card-action-btn";
+              btn.textContent = clean(origLink.textContent);
+              btn.addEventListener("click", () => origLink.click());
+              actionsBox.appendChild(btn);
+            });
+          }
+
+          if (actionBtn) {
+            const menuBtn = document.createElement("button");
+            menuBtn.type = "button";
+            menuBtn.className = "sigaa-ux-turma-card-menu-btn";
+            menuBtn.setAttribute("aria-label", actionBtn.getAttribute("aria-label") || "Visualizar menu");
+            menuBtn.setAttribute("aria-expanded", "false");
+            menuBtn.appendChild(makeIcon("more", "sigaa-ux-action-svg"));
+            menuBtn.addEventListener("click", () => {
+              if (!actionsBox) {
+                actionBtn.click();
+                return;
+              }
+              const expanded = menuBtn.getAttribute("aria-expanded") === "true";
+              menuBtn.setAttribute("aria-expanded", String(!expanded));
+              actionsBox.hidden = expanded;
+            });
+            footer.appendChild(menuBtn);
+          }
+
+          card.append(footer, detailsEl);
+          if (actionsBox) card.appendChild(actionsBox);
+          cardsWrap.appendChild(card);
+        });
+
+        turmasTable.parentNode.appendChild(cardsWrap);
+      }
     }
   }
 

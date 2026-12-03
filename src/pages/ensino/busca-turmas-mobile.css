@@ -45,14 +45,15 @@
     grid-template-columns: 28px minmax(0, 1fr) !important;
     gap: 8px !important;
     align-items: center !important;
-    padding: 12px 14px !important;
-    border-bottom: 1px solid var(--sigaa-ux-line) !important;
+    padding: 10px 14px !important;
+    border-bottom: 0 !important;
   }
 
-  body.sigaa-ux-ensino-turmas-active form.sigaa-ux-search-form table.formulario tbody td {
+  html.sigaa-ux-document body.sigaa-ux-ensino-turmas-active form.sigaa-ux-search-form table.formulario tbody td {
     width: auto !important;
     padding: 0 !important;
     border: 0 !important;
+    border-bottom: 0 !important;
   }
 
   body.sigaa-ux-ensino-turmas-active form.sigaa-ux-search-form table.formulario tbody tr.sigaa-ux-filter-row td:nth-child(2) {
@@ -86,104 +87,318 @@
     box-sizing: border-box !important;
   }
 
-  /* Listagem de turmas em cards */
+  /* Listagem de turmas em cards modernos */
   body.sigaa-ux-ensino-turmas-active .sigaa-ux-table-scroll {
     overflow-x: visible !important;
+    border: 0 !important;
+    background: transparent !important;
+    box-shadow: none !important;
   }
 
-  body.sigaa-ux-ensino-turmas-active table#lista-turmas thead {
+  body.sigaa-ux-ensino-turmas-active table#lista-turmas > thead,
+  body.sigaa-ux-ensino-turmas-active table#lista-turmas > tbody {
     display: none !important;
   }
 
   body.sigaa-ux-ensino-turmas-active table#lista-turmas,
-  body.sigaa-ux-ensino-turmas-active table#lista-turmas tbody {
-    display: block !important;
-    width: 100% !important;
-  }
-
   body.sigaa-ux-ensino-turmas-active table#lista-turmas > caption {
     display: block !important;
     width: 100% !important;
     box-sizing: border-box !important;
   }
 
-  body.sigaa-ux-ensino-turmas-active table#lista-turmas tbody tr.destaque,
-  body.sigaa-ux-ensino-turmas-active table#lista-turmas tbody tr.linhaPar,
-  body.sigaa-ux-ensino-turmas-active table#lista-turmas tbody tr.linhaImpar {
+  body.sigaa-ux-ensino-turmas-active table#lista-turmas > caption {
+    border-radius: var(--sigaa-ux-radius-lg) !important;
+    margin-bottom: 10px !important;
+  }
+
+  body.sigaa-ux-ensino-turmas-active .sigaa-ux-mobile-cards {
     display: flex !important;
     flex-direction: column !important;
+    gap: 10px !important;
     width: 100% !important;
+  }
+
+  body.sigaa-ux-ensino-turmas-active .sigaa-ux-turma-card {
+    display: flex !important;
+    flex-direction: column !important;
+    gap: 8px !important;
+    padding: 14px !important;
+    border: 1px solid var(--sigaa-ux-line) !important;
+    border-radius: var(--sigaa-ux-radius-lg) !important;
+    background: var(--sigaa-ux-surface) !important;
+    box-shadow: var(--sigaa-ux-shadow-sm) !important;
     box-sizing: border-box !important;
   }
 
-  body.sigaa-ux-ensino-turmas-active table#lista-turmas tbody tr.linhaPar:not([id^="trOpcoes"]),
-  body.sigaa-ux-ensino-turmas-active table#lista-turmas tbody tr.linhaImpar:not([id^="trOpcoes"]) {
-    padding: 12px 14px !important;
-    gap: 4px !important;
-    border-bottom: 1px solid var(--sigaa-ux-line) !important;
-  }
-
-  body.sigaa-ux-ensino-turmas-active table#lista-turmas tbody tr[id^="trOpcoes"][style*="display: none"] {
-    display: none !important;
-  }
-
-  body.sigaa-ux-ensino-turmas-active table#lista-turmas tbody td[data-label] {
+  body.sigaa-ux-ensino-turmas-active .sigaa-ux-turma-card-top {
     display: flex !important;
     align-items: center !important;
     justify-content: space-between !important;
-    gap: 12px !important;
-    width: 100% !important;
+    gap: 8px !important;
+    flex-wrap: wrap !important;
+  }
+
+  body.sigaa-ux-ensino-turmas-active .sigaa-ux-turma-card-badges {
+    display: inline-flex !important;
+    align-items: center !important;
+    gap: 6px !important;
+    flex-wrap: wrap !important;
+  }
+
+  body.sigaa-ux-ensino-turmas-active .sigaa-ux-turma-card-code,
+  body.sigaa-ux-ensino-turmas-active .sigaa-ux-turma-card-turma {
+    display: inline-flex !important;
+    align-items: center !important;
+    min-height: 26px !important;
+    padding: 2px 8px !important;
+    border-radius: var(--sigaa-ux-radius-sm) !important;
+    font-family: var(--sigaa-ux-font) !important;
+    font-size: var(--sigaa-ux-size-sm) !important;
+    font-weight: 700 !important;
+    line-height: 1.2 !important;
+  }
+
+  body.sigaa-ux-ensino-turmas-active .sigaa-ux-turma-card-code {
+    background: var(--sigaa-ux-brand-100) !important;
+    color: var(--sigaa-ux-brand-950) !important;
+  }
+
+  body.sigaa-ux-ensino-turmas-active .sigaa-ux-turma-card-turma {
+    border: 1px solid var(--sigaa-ux-line) !important;
+    background: var(--sigaa-ux-surface-soft) !important;
+    color: var(--sigaa-ux-ink) !important;
+    font-weight: 600 !important;
+    cursor: pointer !important;
+  }
+
+  body.sigaa-ux-ensino-turmas-active .sigaa-ux-turma-card-status {
+    gap: 4px !important;
+    padding: 3px 10px !important;
+    font-size: var(--sigaa-ux-size-xs) !important;
+  }
+
+  body.sigaa-ux-ensino-turmas-active .sigaa-ux-turma-card-status-icon svg {
+    display: block !important;
+    width: 13px !important;
+    height: 13px !important;
+  }
+
+  body.sigaa-ux-ensino-turmas-active .sigaa-ux-turma-card-title {
+    margin: 0 !important;
+    font-family: var(--sigaa-ux-font) !important;
+    font-size: var(--sigaa-ux-size-md) !important;
+    font-weight: 700 !important;
+    color: var(--sigaa-ux-ink) !important;
+    line-height: 1.3 !important;
+  }
+
+  body.sigaa-ux-ensino-turmas-active .sigaa-ux-turma-card-teacher {
+    margin: 0 !important;
+    font-size: var(--sigaa-ux-size-sm) !important;
+    color: var(--sigaa-ux-muted) !important;
+    line-height: 1.3 !important;
+  }
+
+  body.sigaa-ux-ensino-turmas-active .sigaa-ux-turma-card-meta {
+    display: flex !important;
+    align-items: center !important;
+    justify-content: space-between !important;
+    gap: 8px !important;
+    flex-wrap: wrap !important;
+    padding: 8px 12px !important;
+    border-radius: var(--sigaa-ux-radius-md) !important;
+    background: var(--sigaa-ux-surface-soft) !important;
+    color: var(--sigaa-ux-muted) !important;
+    font-size: var(--sigaa-ux-size-sm) !important;
+  }
+
+  body.sigaa-ux-ensino-turmas-active .sigaa-ux-turma-card-meta-item {
+    display: inline-flex !important;
+    align-items: center !important;
+    gap: 6px !important;
+    min-width: 0 !important;
+  }
+
+  body.sigaa-ux-ensino-turmas-active .sigaa-ux-turma-card-meta-icon svg {
+    display: block !important;
+    width: 14px !important;
+    height: 14px !important;
+    flex-shrink: 0 !important;
+  }
+
+  body.sigaa-ux-ensino-turmas-active .sigaa-ux-turma-card-footer {
+    display: flex !important;
+    align-items: center !important;
+    justify-content: space-between !important;
+    gap: 8px !important;
+  }
+
+  body.sigaa-ux-ensino-turmas-active .sigaa-ux-turma-card-details-btn {
+    display: inline-flex !important;
+    align-items: center !important;
+    gap: 6px !important;
+    min-height: 38px !important;
     padding: 4px 0 !important;
     border: 0 !important;
-    text-align: right !important;
-    box-sizing: border-box !important;
+    background: transparent !important;
+    color: var(--sigaa-ux-brand-950) !important;
+    font-family: var(--sigaa-ux-font) !important;
+    font-size: var(--sigaa-ux-size-sm) !important;
+    font-weight: 600 !important;
+    cursor: pointer !important;
   }
 
-  body.sigaa-ux-ensino-turmas-active table#lista-turmas tbody td[data-label]::before {
-    content: attr(data-label) !important;
-    flex-shrink: 0 !important;
-    font-size: var(--sigaa-ux-size-sm)!important;
-    font-weight: 700 !important;
-    color: var(--sigaa-ux-muted) !important;
-    text-align: left !important;
+  body.sigaa-ux-ensino-turmas-active .sigaa-ux-turma-card-chevron svg {
+    display: block !important;
+    width: 15px !important;
+    height: 15px !important;
+    transition: transform 0.15s ease !important;
   }
 
-  body.sigaa-ux-ensino-turmas-active table#lista-turmas tbody td.sigaa-ux-action-cell {
-    display: flex !important;
-    justify-content: flex-end !important;
-    padding: 6px 0 0 !important;
-    border: 0 !important;
+  body.sigaa-ux-ensino-turmas-active .sigaa-ux-turma-card-details-btn[aria-expanded="true"] .sigaa-ux-turma-card-chevron svg {
+    transform: rotate(180deg) !important;
   }
 
-  body.sigaa-ux-ensino-turmas-active .sigaa-ux-action-icon-link {
-    width: 44px !important;
-    height: 44px !important;
-  }
-
-  body.sigaa-ux-ensino-turmas-active ul.listaOpcoes > li,
-  body.sigaa-ux-ensino-turmas-active ul.listaOpcoes > li > a {
-    width: 100% !important;
-    min-height: 44px !important;
+  body.sigaa-ux-ensino-turmas-active .sigaa-ux-turma-card-menu-btn {
+    display: inline-flex !important;
+    align-items: center !important;
     justify-content: center !important;
-    box-sizing: border-box !important;
+    width: 38px !important;
+    height: 38px !important;
+    border: 1px solid var(--sigaa-ux-line) !important;
+    border-radius: 999px !important;
+    background: var(--sigaa-ux-surface-soft) !important;
+    color: var(--sigaa-ux-ink) !important;
+    cursor: pointer !important;
   }
 
-  /* Modal PainelTurma responsivo */
+  body.sigaa-ux-ensino-turmas-active .sigaa-ux-turma-card-details[hidden],
+  body.sigaa-ux-ensino-turmas-active .sigaa-ux-turma-card-actions[hidden] {
+    display: none !important;
+  }
+
+  body.sigaa-ux-ensino-turmas-active .sigaa-ux-turma-card-details {
+    display: flex !important;
+    flex-direction: column !important;
+    gap: 4px !important;
+    padding-top: 8px !important;
+    border-top: 1px solid var(--sigaa-ux-line) !important;
+    font-size: var(--sigaa-ux-size-sm) !important;
+  }
+
+  body.sigaa-ux-ensino-turmas-active .sigaa-ux-turma-card-detail-row {
+    display: flex !important;
+    justify-content: space-between !important;
+    gap: 10px !important;
+    color: var(--sigaa-ux-ink) !important;
+  }
+
+  body.sigaa-ux-ensino-turmas-active .sigaa-ux-turma-card-detail-row > span:first-child {
+    color: var(--sigaa-ux-muted) !important;
+    font-weight: 600 !important;
+  }
+
+  body.sigaa-ux-ensino-turmas-active .sigaa-ux-turma-card-actions {
+    display: flex !important;
+    flex-direction: column !important;
+    gap: 6px !important;
+    padding-top: 8px !important;
+    border-top: 1px solid var(--sigaa-ux-line) !important;
+  }
+
+  body.sigaa-ux-ensino-turmas-active .sigaa-ux-turma-card-action-btn {
+    width: 100% !important;
+    min-height: 40px !important;
+    padding: 8px 12px !important;
+    border: 1px solid var(--sigaa-ux-line) !important;
+    border-radius: var(--sigaa-ux-radius-md) !important;
+    background: var(--sigaa-ux-surface-soft) !important;
+    color: var(--sigaa-ux-brand-950) !important;
+    font-family: var(--sigaa-ux-font) !important;
+    font-size: var(--sigaa-ux-size-base) !important;
+    font-weight: 600 !important;
+    text-align: left !important;
+    cursor: pointer !important;
+  }
+
+  /* Modal PainelTurma responsivo (padrão Matrículas Submetidas) */
   body.sigaa-ux-ensino-turmas-active #painel-detalhar.ydlg {
     position: fixed !important;
-    top: 5vh !important;
+    top: 12px !important;
     left: 12px !important;
     right: 12px !important;
+    display: flex !important;
+    flex-direction: column !important;
     width: calc(100vw - 24px) !important;
     max-width: calc(100vw - 24px) !important;
+    height: calc(100dvh - 24px) !important;
+    max-height: calc(100dvh - 24px) !important;
+    margin: 0 !important;
+    overflow: hidden !important;
+  }
+
+  body.sigaa-ux-ensino-turmas-active #painel-detalhar .ydlg-hd {
+    flex: 0 0 auto !important;
+  }
+
+  body.sigaa-ux-ensino-turmas-active #painel-detalhar .ydlg-dlg-body,
+  body.sigaa-ux-ensino-turmas-active #painel-detalhar .ydlg-bd-left,
+  body.sigaa-ux-ensino-turmas-active #painel-detalhar .ydlg-bd-right {
+    display: flex !important;
+    flex-direction: column !important;
+    flex: 1 1 auto !important;
+    min-height: 0 !important;
     height: auto !important;
-    max-height: 90vh !important;
+    width: 100% !important;
+  }
+
+  body.sigaa-ux-ensino-turmas-active #painel-detalhar .ydlg-close {
+    top: 6px !important;
+    right: 8px !important;
+    width: 36px !important;
+    height: 36px !important;
   }
 
   body.sigaa-ux-ensino-turmas-active #painel-detalhar .ydlg-bd {
+    flex: 1 1 auto !important;
+    min-height: 0 !important;
+    padding: 12px 12px 24px !important;
     width: 100% !important;
+    max-width: 100% !important;
     height: auto !important;
-    max-height: calc(90vh - 54px) !important;
-    padding: 12px !important;
+    max-height: none !important;
+    overflow-x: hidden !important;
+    overflow-y: auto !important;
+    -webkit-overflow-scrolling: touch !important;
+    box-sizing: border-box !important;
+  }
+
+  body.sigaa-ux-ensino-turmas-active #painel-detalhar .ydlg-bd :is(table, caption, tbody, tr, th, td) {
+    display: block !important;
+    width: 100% !important;
+    min-width: 0 !important;
+    max-width: 100% !important;
+    text-align: left !important;
+    white-space: normal !important;
+    box-sizing: border-box !important;
+  }
+
+  body.sigaa-ux-ensino-turmas-active #painel-detalhar .ydlg-bd th {
+    border-bottom: 0 !important;
+    padding: 8px 10px 2px !important;
+    color: var(--sigaa-ux-muted) !important;
+    font-size: var(--sigaa-ux-size-sm) !important;
+    font-weight: 700 !important;
+    text-transform: uppercase !important;
+  }
+
+  body.sigaa-ux-ensino-turmas-active #painel-detalhar .ydlg-bd td {
+    padding: 2px 10px 8px !important;
+  }
+
+  body.sigaa-ux-ensino-turmas-active #painel-detalhar .ydlg-bd table table td:last-child:not(:first-child) {
+    width: 100% !important;
+    white-space: normal !important;
   }
 }

@@ -6,11 +6,19 @@
 (() => {
   "use strict";
 
+  if (
+    document.querySelector("#portal-docente") ||
+    document.querySelector("#baseLayout #formAva") ||
+    document.querySelector("#relatorio-container, #relatorio-paisagem-container")
+  ) {
+    return;
+  }
+
   const form = document.querySelector(
     'form#formDenuncia, form[action*="/ensino/aviso_falta/discente/form.jsf"]'
   );
   const isAvisoFalta =
-    window.location.pathname.includes("/ensino/aviso_falta/discente/form.jsf") ||
+    (window.location.pathname.includes("/ensino/aviso_falta/discente/form.jsf") && !document.querySelector("#conteudo form:not(#form_menu_discente)")) ||
     Boolean(form);
 
   if (!isAvisoFalta) return;

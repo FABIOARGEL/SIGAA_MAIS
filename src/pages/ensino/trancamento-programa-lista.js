@@ -5,15 +5,23 @@
 (() => {
   "use strict";
 
+  if (
+    document.querySelector("#portal-docente") ||
+    document.querySelector("#baseLayout #formAva") ||
+    document.querySelector("#relatorio-container, #relatorio-paisagem-container")
+  ) {
+    return;
+  }
+
   const form = document.querySelector(
     '#conteudo form[action*="/ensino/trancamento_programa/lista_trancamentos.jsf"]:not([id*="form_menu_discente"]):not([name*="form_menu_discente"])'
   );
   const isTargetPage =
-    window.location.pathname.includes("/ensino/trancamento_programa/lista_trancamentos.jsf") ||
+    (window.location.pathname.includes("/ensino/trancamento_programa/lista_trancamentos.jsf") && !document.querySelector("#conteudo form:not(#form_menu_discente)")) ||
     Boolean(form);
 
   if (!isTargetPage) return;
-  if (document.querySelector("#portal-docente") || window.location.pathname.includes("/portais/docente/")) return;
+  if (document.querySelector("#portal-docente") || (window.location.pathname.includes("/portais/docente/") && !document.querySelector("#conteudo form:not(#form_menu_discente)"))) return;
   if (!document.body || document.body.classList.contains("sigaa-ux-ensino-trancamento-programa-active")) {
     return;
   }
