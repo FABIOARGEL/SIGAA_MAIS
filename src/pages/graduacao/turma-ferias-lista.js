@@ -6,6 +6,14 @@
 (() => {
   "use strict";
 
+  if (
+    document.querySelector("#portal-docente") ||
+    document.querySelector("#baseLayout #formAva") ||
+    document.querySelector("#relatorio-container, #relatorio-paisagem-container")
+  ) {
+    return;
+  }
+
   const dom = window.SigaaUX && window.SigaaUX.DOM;
   const icons = window.SigaaUX && window.SigaaUX.Icons;
   const safeQuery = dom && dom.safeQuery ? dom.safeQuery : (s, r) => (r || document).querySelector(s);
@@ -14,12 +22,12 @@
   const makeIcon = icons && icons.makeIcon ? icons.makeIcon : null;
 
   function isTurmaFeriasListaPage() {
-    if (safeQuery("#baseLayout #formAva") || safeQuery("#portal-docente") || window.location.pathname.includes("/portais/docente/")) {
+    if (safeQuery("#baseLayout #formAva") || safeQuery("#portal-docente") || (window.location.pathname.includes("/portais/docente/") && !document.querySelector("#conteudo form:not(#form_menu_discente)"))) {
       return false;
     }
     const heading = (safeQuery("#conteudo > h2")?.textContent || "").trim();
     return Boolean(
-      window.location.pathname.includes("/graduacao/solicitacao_ensino_individual/lista.jsf") ||
+      (window.location.pathname.includes("/graduacao/solicitacao_ensino_individual/lista.jsf") && !document.querySelector("#conteudo form:not(#form_menu_discente)")) ||
       safeQuery('form[action*="/graduacao/solicitacao_ensino_individual/lista.jsf"]') ||
       /solicita[çc][õo]es de turma de f[ée]rias/i.test(heading)
     );

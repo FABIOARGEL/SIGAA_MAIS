@@ -6,11 +6,19 @@
 (() => {
   "use strict";
 
+  if (
+    document.querySelector("#portal-docente") ||
+    document.querySelector("#baseLayout #formAva") ||
+    document.querySelector("#relatorio-container, #relatorio-paisagem-container")
+  ) {
+    return;
+  }
+
   const form = document.querySelector(
     '#formDiscente, form[action*="/graduacao/discente/dados_discente.jsf"]'
   );
   const isDadosDiscentePage =
-    window.location.pathname.includes("/graduacao/discente/dados_discente.jsf") ||
+    (window.location.pathname.includes("/graduacao/discente/dados_discente.jsf") && !document.querySelector("#conteudo form:not(#form_menu_discente)")) ||
     Boolean(form);
 
   if (!isDadosDiscentePage) return;

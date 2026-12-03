@@ -6,8 +6,16 @@
 (() => {
   "use strict";
 
+  if (
+    document.querySelector("#portal-docente") ||
+    document.querySelector("#baseLayout #formAva") ||
+    document.querySelector("#relatorio-container, #relatorio-paisagem-container")
+  ) {
+    return;
+  }
+
   const isResumoView =
-    window.location.pathname.includes("/graduacao/componente_graduacao/view.jsf") ||
+    (window.location.pathname.includes("/graduacao/componente_graduacao/view.jsf") && !document.querySelector("#conteudo form:not(#form_menu_discente)")) ||
     Boolean(document.querySelector('form[action*="/graduacao/componente_graduacao/view.jsf"]')) ||
     Boolean(document.querySelector("#conteudo table.visualizacao"));
 
@@ -17,7 +25,7 @@
     document.querySelector('form#formBusca[action*="/graduacao/componente/lista.jsf"]') ||
     document.querySelector('form[action*="/graduacao/componente/lista.jsf"]:not(#form_menu_discente)');
   const isTargetPage =
-    window.location.pathname.includes("/graduacao/componente/lista.jsf") ||
+    (window.location.pathname.includes("/graduacao/componente/lista.jsf") && !document.querySelector("#conteudo form:not(#form_menu_discente)")) ||
     Boolean(form);
 
   if (!isTargetPage) return;

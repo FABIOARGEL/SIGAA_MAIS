@@ -431,14 +431,14 @@ body.sigaa-ux-graduacao-valida-email-active #conteudo table.formulario > tbody >
   letter-spacing: 0.02em !important;
   text-transform: uppercase !important;
   border-top: 1px solid var(--sigaa-ux-line) !important;
-  border-bottom: 1px solid var(--sigaa-ux-line) !important;
+  border: 0 !important; border-bottom: 0 !important;
 }
 
 body.sigaa-ux-graduacao-valida-email-active #conteudo table.formulario > tbody > tr > th {
   width: 240px !important;
   min-width: 200px !important;
   padding: 11px 16px !important;
-  border-bottom: 1px solid var(--sigaa-ux-line) !important;
+  border: 0 !important; border-bottom: 0 !important;
   background: var(--sigaa-ux-surface) !important;
   color: var(--sigaa-ux-muted) !important;
   font-size: var(--sigaa-ux-size-base)!important;
@@ -449,7 +449,7 @@ body.sigaa-ux-graduacao-valida-email-active #conteudo table.formulario > tbody >
 
 body.sigaa-ux-graduacao-valida-email-active #conteudo table.formulario > tbody > tr > td:not(.subFormulario):not(.sigaa-ux-info-banner-cell) {
   padding: 11px 16px !important;
-  border-bottom: 1px solid var(--sigaa-ux-line) !important;
+  border: 0 !important; border-bottom: 0 !important;
   background: var(--sigaa-ux-surface) !important;
   color: var(--sigaa-ux-ink) !important;
   font-size: var(--sigaa-ux-size-base)!important;

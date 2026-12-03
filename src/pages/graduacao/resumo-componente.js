@@ -6,9 +6,17 @@
 (() => {
   "use strict";
 
+  if (
+    document.querySelector("#portal-docente") ||
+    document.querySelector("#baseLayout #formAva") ||
+    document.querySelector("#relatorio-container, #relatorio-paisagem-container")
+  ) {
+    return;
+  }
+
   const viewCaption = document.querySelector("#conteudo table.visualizacao caption");
   const isResumoView =
-    window.location.pathname.includes("/graduacao/componente_graduacao/view.jsf") ||
+    (window.location.pathname.includes("/graduacao/componente_graduacao/view.jsf") && !document.querySelector("#conteudo form:not(#form_menu_discente)")) ||
     Boolean(document.querySelector('form[action*="/graduacao/componente_graduacao/view.jsf"]')) ||
     Boolean(viewCaption && /componente\s+curricular/i.test(viewCaption.textContent || ""));
 

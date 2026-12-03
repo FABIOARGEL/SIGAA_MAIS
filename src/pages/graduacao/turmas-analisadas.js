@@ -6,11 +6,19 @@
 (() => {
   "use strict";
 
+  if (
+    document.querySelector("#portal-docente") ||
+    document.querySelector("#baseLayout #formAva") ||
+    document.querySelector("#relatorio-container, #relatorio-paisagem-container")
+  ) {
+    return;
+  }
+
   const forms = Array.from(
     document.querySelectorAll('form[action*="/graduacao/matricula/turmas_analisadas.jsf"]')
   );
   const isTurmasAnalisadasPage =
-    window.location.pathname.includes("/graduacao/matricula/turmas_analisadas.jsf") ||
+    (window.location.pathname.includes("/graduacao/matricula/turmas_analisadas.jsf") && !document.querySelector("#conteudo form:not(#form_menu_discente)")) ||
     forms.length > 0;
 
   if (!isTurmasAnalisadasPage) return;

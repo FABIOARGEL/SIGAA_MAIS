@@ -5,6 +5,14 @@
 (() => {
   "use strict";
 
+  if (
+    document.querySelector("#portal-docente") ||
+    document.querySelector("#baseLayout #formAva") ||
+    document.querySelector("#relatorio-container, #relatorio-paisagem-container")
+  ) {
+    return;
+  }
+
   const isAcoesView = Boolean(
     document.querySelector('form[action*="/projetos/ProjetoBase/tipos_projeto/view_acoes_associadas.jsf"]')
   );
@@ -13,7 +21,7 @@
   );
   const isAgregadorBolsas =
     !isAcoesView &&
-    (window.location.pathname.includes("/graduacao/agregador_bolsa/busca.jsf") ||
+    ((window.location.pathname.includes("/graduacao/agregador_bolsa/busca.jsf") && !document.querySelector("#conteudo form:not(#form_menu_discente)")) ||
       Boolean(form));
 
   if (!isAgregadorBolsas) return;

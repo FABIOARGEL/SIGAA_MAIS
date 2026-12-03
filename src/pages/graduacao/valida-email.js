@@ -6,11 +6,19 @@
 (() => {
   "use strict";
 
+  if (
+    document.querySelector("#portal-docente") ||
+    document.querySelector("#baseLayout #formAva") ||
+    document.querySelector("#relatorio-container, #relatorio-paisagem-container")
+  ) {
+    return;
+  }
+
   const form = document.querySelector(
     'form#formValidaEmail, form[action*="/graduacao/valida_email/lista_valida_email.jsf"]'
   );
   const isValidaEmail =
-    window.location.pathname.includes("/graduacao/valida_email/lista_valida_email.jsf") ||
+    (window.location.pathname.includes("/graduacao/valida_email/lista_valida_email.jsf") && !document.querySelector("#conteudo form:not(#form_menu_discente)")) ||
     Boolean(form);
 
   if (!isValidaEmail) return;
