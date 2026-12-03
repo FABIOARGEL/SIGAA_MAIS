@@ -30,7 +30,7 @@
 
   body.sigaa-ux-geral-atendimento-active #conteudo > h2 {
     padding: 12px 14px !important;
-    font-size: 15px !important;
+    font-size: var(--sigaa-ux-size-md)!important;
     margin-bottom: 14px !important;
   }
 
@@ -41,7 +41,7 @@
 
   body.sigaa-ux-geral-atendimento-active .sigaa-ux-recipient-banner {
     padding: 10px 12px !important;
-    font-size: 12.5px !important;
+    font-size: var(--sigaa-ux-size-base)!important;
   }
 
   body.sigaa-ux-geral-atendimento-active #conteudo table.formulario,

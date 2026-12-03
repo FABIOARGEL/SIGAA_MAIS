@@ -46,7 +46,7 @@
   body.sigaa-ux-geral-estruturas-active #conteudo > h2.sigaa-ux-breadcrumb {
     margin: 14px auto !important;
     padding: 12px 14px !important;
-    font-size: 15px !important;
+    font-size: var(--sigaa-ux-size-md)!important;
   }
 
   /* Formulário empilhado */
@@ -156,7 +156,7 @@
   body.sigaa-ux-geral-estruturas-active table.listagem tbody td[data-label]::before {
     content: attr(data-label) !important;
     flex-shrink: 0 !important;
-    font-size: 12px !important;
+    font-size: var(--sigaa-ux-size-sm)!important;
     font-weight: 700 !important;
     color: var(--sigaa-ux-muted) !important;
     text-align: left !important;
@@ -173,7 +173,7 @@
     align-items: center !important;
     min-height: 44px !important;
     padding: 6px 0 !important;
-    font-size: 14px !important;
+    font-size: var(--sigaa-ux-size-md)!important;
   }
 
   body.sigaa-ux-geral-estruturas-active table.listagem tbody td.sigaa-ux-action-cell {

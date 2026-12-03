@@ -24,7 +24,7 @@
   body.sigaa-ux-geral-cursos-active #conteudo > h2.sigaa-ux-breadcrumb {
     margin: 14px auto !important;
     padding: 12px 14px !important;
-    font-size: 15px !important;
+    font-size: var(--sigaa-ux-size-md)!important;
   }
 
   body.sigaa-ux-geral-cursos-active form.sigaa-ux-search-form table.formulario,

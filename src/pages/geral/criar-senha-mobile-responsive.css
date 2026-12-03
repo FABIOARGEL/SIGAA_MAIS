@@ -62,7 +62,7 @@
 
   body.sigaa-ux-geral-senha-mobile-active #conteudo > h2 {
     padding: 12px 14px !important;
-    font-size: 15px !important;
+    font-size: var(--sigaa-ux-size-md)!important;
     margin-bottom: 14px !important;
   }
 

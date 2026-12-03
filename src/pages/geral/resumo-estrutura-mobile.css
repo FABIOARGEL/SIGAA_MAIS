@@ -44,7 +44,7 @@
   body.sigaa-ux-geral-estrutura-resumo-active #conteudo > h2.sigaa-ux-breadcrumb {
     margin: 14px auto !important;
     padding: 12px 14px !important;
-    font-size: 15px !important;
+    font-size: var(--sigaa-ux-size-md)!important;
   }
 
   /* Dados Gerais e Prazos empilhados */
@@ -82,7 +82,7 @@
   body.sigaa-ux-geral-estrutura-resumo-active table.formulario th.rotulo {
     padding: 10px 14px 4px !important;
     border-bottom: 0 !important;
-    font-size: 12px !important;
+    font-size: var(--sigaa-ux-size-sm)!important;
   }
 
   body.sigaa-ux-geral-estrutura-resumo-active table.formulario > tbody > tr > td,
@@ -195,7 +195,7 @@
   body.sigaa-ux-geral-estrutura-resumo-active #painel-detalhar table.visualizacao > tbody > tr > th {
     padding: 8px 12px 2px !important;
     border-bottom: 0 !important;
-    font-size: 12px !important;
+    font-size: var(--sigaa-ux-size-sm)!important;
   }
 
   body.sigaa-ux-geral-estrutura-resumo-active #painel-detalhar table.visualizacao > tbody > tr > td {
