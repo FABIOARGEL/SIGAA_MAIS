@@ -368,14 +368,14 @@ html[data-sigaa-ux-theme="high-contrast"] body[class*="sigaa-ux-"] :is(table.for
 }
 
 /* Botões primários (Buscar/Confirmar) vs secundários (Cancelar/Fechar) */
-html[data-sigaa-ux-theme="high-contrast"] body[class*="sigaa-ux-"] :is(table.formulario, form, #conteudo) :is(input[type="submit"], button[type="submit"], .sigaa-ux-btn-primary) {
+html[data-sigaa-ux-theme="high-contrast"] body[class*="sigaa-ux-"] :is(table.formulario, form, #conteudo) :is(input[type="submit"]:not(.sigaa-ux-btn--secondary):not(.sigaa-ux-btn-secondary), button[type="submit"]:not(.sigaa-ux-btn--secondary):not(.sigaa-ux-btn-secondary), .sigaa-ux-btn-primary, .sigaa-ux-btn--primary) {
   background-color: #ffd60a !important;
   color: #000000 !important;
   border: 2px solid #ffffff !important;
   font-weight: 700 !important;
 }
 
-html[data-sigaa-ux-theme="high-contrast"] body[class*="sigaa-ux-"] :is(table.formulario, form, #conteudo) :is(input[type="button"], input[type="reset"], button[type="button"]:not(.sigaa-ux-theme-btn):not(.sigaa-ux-theme-option), .sigaa-ux-btn-secondary) {
+html[data-sigaa-ux-theme="high-contrast"] body[class*="sigaa-ux-"] :is(table.formulario, form, #conteudo) :is(input[type="button"], input[type="reset"], button[type="button"]:not(.sigaa-ux-theme-btn):not(.sigaa-ux-theme-option), .sigaa-ux-btn-secondary, .sigaa-ux-btn--secondary) {
   background-color: #000000 !important;
   color: #ffffff !important;
   border: 1.5px solid #ffffff !important;
@@ -388,7 +388,13 @@ html[data-sigaa-ux-theme="high-contrast"] body[class*="sigaa-ux-"] :is(table.for
   border: 1.5px solid #ffffff !important;
 }
 
-html[data-sigaa-ux-theme="high-contrast"] body[class*="sigaa-ux-"] :is(table.formulario, table.listagem, table.visualizacao, table.formulario th, table.listagem th, table.visualizacao th, table.formulario td, table.listagem td, table.visualizacao td, .sigaa-ux-table thead th, .sigaa-ux-table tbody td, .sigaa-ux-table tbody tr.sigaa-ux-row-group td, .sigaa-ux-classes-table th, .sigaa-ux-turmas-panel table.sigaa-ux-classes-table th, td[colspan]) {
+html[data-sigaa-ux-theme="high-contrast"] body[class*="sigaa-ux-"] :is(table.formulario th, table.formulario td) {
+  background-color: #000000 !important;
+  color: #ffffff !important;
+  border: 0 !important;
+}
+
+html[data-sigaa-ux-theme="high-contrast"] body[class*="sigaa-ux-"] :is(table.formulario, table.listagem, table.visualizacao, table.listagem th, table.visualizacao th, table.listagem td, table.visualizacao td, .sigaa-ux-table thead th, .sigaa-ux-table tbody td, .sigaa-ux-table tbody tr.sigaa-ux-row-group td, .sigaa-ux-classes-table th, .sigaa-ux-turmas-panel table.sigaa-ux-classes-table th, td[colspan]) {
   background-color: #000000 !important;
   color: #ffffff !important;
   border-top: 0 !important;
@@ -493,6 +499,31 @@ html[data-sigaa-ux-theme="high-contrast"] body[class*="sigaa-ux-"] :is(#menu-dro
 html[data-sigaa-ux-theme="high-contrast"] body[class*="sigaa-ux-"] :is(input[type="submit"], button[type="submit"], .sigaa-ux-btn-primary, .sigaa-ux-theme-option[aria-checked="true"]) svg {
   color: #000000 !important;
   stroke: #000000 !important;
+}
+
+html[data-sigaa-ux-theme="high-contrast"] body[class*="sigaa-ux-"] .sigaa-ux-filter-toggle {
+  background: #000000 !important;
+  color: #ffffff !important;
+  border: 1.5px solid #ffffff !important;
+}
+
+html[data-sigaa-ux-theme="high-contrast"] body[class*="sigaa-ux-"] .sigaa-ux-filter-toggle:hover {
+  border-color: #ffd60a !important;
+}
+
+html[data-sigaa-ux-theme="high-contrast"] body[class*="sigaa-ux-"] .sigaa-ux-filter-toggle-hint {
+  color: #ffd60a !important;
+}
+
+html[data-sigaa-ux-theme="high-contrast"] body[class*="sigaa-ux-"] :is(.sigaa-ux-filter-toggle-icon svg, .sigaa-ux-filter-toggle-chevron svg) {
+  color: #ffffff !important;
+  stroke: #ffffff !important;
+}
+
+@media (max-width: 768px) {
+  html[data-sigaa-ux-theme="high-contrast"] body[class*="sigaa-ux-"] :is(table.listagem td[data-label], table.visualizacao td[data-label]) {
+    border-bottom: 0 !important;
+  }
 }
 
 html[data-sigaa-ux-theme="high-contrast"] body[class*="sigaa-ux-"] .sigaa-ux-theme-option[aria-checked="true"] {

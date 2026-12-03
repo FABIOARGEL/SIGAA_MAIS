@@ -506,3 +506,71 @@ body.sigaa-ux-discente-active #portal-docente > #painel-erros.sigaa-ux-alert {
 :is(body.sigaa-ux-discente-active, body.sigaa-ux-ava-active, body.sigaa-ux-active) .sigaa-ux-drawer-a11y .sigaa-ux-theme-btn {
   width: 100% !important;
 }
+
+/* ── Filtro recolhível compartilhado (páginas de busca com resultados) ────── */
+:is(body.sigaa-ux-discente-active, body.sigaa-ux-ava-active, body.sigaa-ux-active) .sigaa-ux-filter-toggle {
+  display: flex !important;
+  align-items: center !important;
+  justify-content: space-between !important;
+  gap: 12px !important;
+  width: 100% !important;
+  max-width: 1200px !important;
+  min-height: 46px !important;
+  margin: 0 auto 14px !important;
+  padding: 10px 16px !important;
+  border: 1px solid var(--sigaa-ux-line) !important;
+  border-radius: var(--sigaa-ux-radius-lg) !important;
+  background: var(--sigaa-ux-surface) !important;
+  color: var(--sigaa-ux-ink) !important;
+  font-family: var(--sigaa-ux-font) !important;
+  font-size: var(--sigaa-ux-size-base) !important;
+  font-weight: 700 !important;
+  box-shadow: var(--sigaa-ux-shadow-sm) !important;
+  cursor: pointer !important;
+  box-sizing: border-box !important;
+}
+
+:is(body.sigaa-ux-discente-active, body.sigaa-ux-ava-active, body.sigaa-ux-active) .sigaa-ux-filter-toggle:hover {
+  background: var(--sigaa-ux-surface-soft) !important;
+  border-color: var(--sigaa-ux-brand-200) !important;
+}
+
+:is(body.sigaa-ux-discente-active, body.sigaa-ux-ava-active, body.sigaa-ux-active) .sigaa-ux-filter-toggle-left,
+:is(body.sigaa-ux-discente-active, body.sigaa-ux-ava-active, body.sigaa-ux-active) .sigaa-ux-filter-toggle-right {
+  display: inline-flex !important;
+  align-items: center !important;
+  gap: 8px !important;
+}
+
+:is(body.sigaa-ux-discente-active, body.sigaa-ux-ava-active, body.sigaa-ux-active) .sigaa-ux-filter-toggle-icon svg {
+  display: block !important;
+  width: 17px !important;
+  height: 17px !important;
+  color: var(--sigaa-ux-brand-950) !important;
+}
+
+:is(body.sigaa-ux-discente-active, body.sigaa-ux-ava-active, body.sigaa-ux-active) .sigaa-ux-filter-toggle-hint {
+  font-size: var(--sigaa-ux-size-sm) !important;
+  font-weight: 600 !important;
+  color: var(--sigaa-ux-brand-950) !important;
+}
+
+:is(body.sigaa-ux-discente-active, body.sigaa-ux-ava-active, body.sigaa-ux-active) .sigaa-ux-filter-toggle-chevron svg {
+  display: block !important;
+  width: 16px !important;
+  height: 16px !important;
+  color: var(--sigaa-ux-muted) !important;
+  transition: transform 0.15s ease !important;
+}
+
+:is(body.sigaa-ux-discente-active, body.sigaa-ux-ava-active, body.sigaa-ux-active) .sigaa-ux-filter-toggle[aria-expanded="true"] .sigaa-ux-filter-toggle-chevron svg {
+  transform: rotate(180deg) !important;
+}
+
+:is(body.sigaa-ux-discente-active, body.sigaa-ux-ava-active, body.sigaa-ux-active) .sigaa-ux-filter-collapse {
+  margin-bottom: 16px !important;
+}
+
+:is(body.sigaa-ux-discente-active, body.sigaa-ux-ava-active, body.sigaa-ux-active) .sigaa-ux-filter-collapse[hidden] {
+  display: none !important;
+}
