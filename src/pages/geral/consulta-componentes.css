@@ -472,10 +472,12 @@ body.sigaa-ux-geral-componentes-active form.sigaa-ux-search-form table.formulari
   border-bottom: 2px solid var(--sigaa-ux-brand-200) !important;
 }
 
-body.sigaa-ux-geral-componentes-active form.sigaa-ux-search-form table.formulario tbody td {
-  padding: 12px 14px !important;
-  border-bottom: 1px solid var(--sigaa-ux-line) !important;
-  font-size: var(--sigaa-ux-size-base)!important;
+html.sigaa-ux-document body.sigaa-ux-geral-componentes-active form.sigaa-ux-search-form table.formulario tbody td {
+  padding: 10px 14px !important;
+  border: 0 !important;
+  border-bottom: 0 !important;
+  background: var(--sigaa-ux-surface) !important;
+  font-size: var(--sigaa-ux-size-base) !important;
   vertical-align: middle !important;
 }
 
@@ -548,6 +550,7 @@ body.sigaa-ux-geral-componentes-active .sigaa-ux-inline-svg svg {
 
 body.sigaa-ux-geral-componentes-active form.sigaa-ux-search-form table.formulario tfoot td {
   padding: 14px 18px !important;
+  border-top: 1px solid var(--sigaa-ux-line) !important;
   background: var(--sigaa-ux-surface-soft) !important;
   text-align: center !important;
 }
@@ -601,7 +604,7 @@ body.sigaa-ux-geral-componentes-active .sigaa-ux-table-scroll {
   box-sizing: border-box !important;
 }
 
-body.sigaa-ux-geral-componentes-active table.listagem {
+html.sigaa-ux-document body.sigaa-ux-geral-componentes-active table.listagem {
   width: 100% !important;
   margin: 0 !important;
   border: 0 !important;
@@ -613,11 +616,22 @@ body.sigaa-ux-geral-componentes-active table.listagem > caption {
   padding: 13px 18px !important;
   background: var(--sigaa-ux-brand-950) !important;
   color: #f8fbf9 !important;
-  font-size: var(--sigaa-ux-size-base)!important;
+  font-size: var(--sigaa-ux-size-base) !important;
   font-weight: 700 !important;
+  letter-spacing: 0.03em !important;
   text-transform: uppercase !important;
   text-align: left !important;
   border-bottom: 2px solid var(--sigaa-ux-brand-200) !important;
+}
+
+body.sigaa-ux-geral-componentes-active table.listagem tbody tr,
+body.sigaa-ux-geral-componentes-active table.listagem tbody tr.linhaPar,
+body.sigaa-ux-geral-componentes-active table.listagem tbody tr.linhaImpar {
+  background: var(--sigaa-ux-surface) !important;
+}
+
+body.sigaa-ux-geral-componentes-active table.listagem tbody tr:hover {
+  background: var(--sigaa-ux-surface-soft) !important;
 }
 
 body.sigaa-ux-geral-componentes-active table.listagem thead th {

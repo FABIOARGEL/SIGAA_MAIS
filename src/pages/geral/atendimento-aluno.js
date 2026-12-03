@@ -6,11 +6,19 @@
 (() => {
   "use strict";
 
+  if (
+    document.querySelector("#portal-docente") ||
+    document.querySelector("#baseLayout #formAva") ||
+    document.querySelector("#relatorio-container, #relatorio-paisagem-container")
+  ) {
+    return;
+  }
+
   const form = document.querySelector(
     'form#novaPergunta, form[action*="/geral/atendimento_aluno/form.jsf"]'
   );
   const isAtendimentoAluno =
-    window.location.pathname.includes("/geral/atendimento_aluno/form.jsf") ||
+    (window.location.pathname.includes("/geral/atendimento_aluno/form.jsf") && !document.querySelector("#conteudo form:not(#form_menu_discente)")) ||
     Boolean(form);
 
   if (!isAtendimentoAluno) return;

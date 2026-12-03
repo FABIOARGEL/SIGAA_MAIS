@@ -6,6 +6,14 @@
 (() => {
   "use strict";
 
+  if (
+    document.querySelector("#portal-docente") ||
+    document.querySelector("#baseLayout #formAva") ||
+    document.querySelector("#relatorio-container, #relatorio-paisagem-container")
+  ) {
+    return;
+  }
+
   const searchForm =
     document.querySelector('form#formBuscaUnidade[action*="/geral/unidade/busca_geral.jsf"]') ||
     document.querySelector('form[action*="/geral/unidade/busca_geral.jsf"]:not(#form_menu_discente)');
@@ -13,9 +21,10 @@
     document.querySelector('form[action*="/geral/unidade/resumo.jsf"]:not(#form_menu_discente)');
   const form = searchForm || detailForm;
   const isTargetPage =
-    window.location.pathname.includes("/geral/unidade/busca_geral.jsf") ||
-    window.location.pathname.includes("/geral/unidade/resumo.jsf") ||
-    Boolean(form);
+    Boolean(form) ||
+    ((window.location.pathname.includes("/geral/unidade/busca_geral.jsf") ||
+      window.location.pathname.includes("/geral/unidade/resumo.jsf")) &&
+      !document.querySelector("#conteudo form:not(#form_menu_discente)"));
 
   if (!isTargetPage) return;
   if (document.querySelector("#portal-docente")) return;
@@ -154,6 +163,21 @@
       checkAtivo.setAttribute("aria-label", "Filtrar por situação ativa");
     }
 
+    const bindRowLabel = (input, targetId) => {
+      if (!input || !targetId) return;
+      const th = input.closest("tr")?.querySelector("th");
+      if (!th || th.querySelector("label")) return;
+      const text = clean(th.textContent);
+      if (!text) return;
+      const label = document.createElement("label");
+      label.setAttribute("for", targetId);
+      label.textContent = text;
+      th.replaceChildren(label);
+    };
+    bindRowLabel(paramNome, "paramNome");
+    bindRowLabel(tipoSelect, "tipo");
+    bindRowLabel(checkAtivo, "checkAtivo");
+
     searchForm.querySelectorAll("table.formulario table").forEach((nested) => {
       nested.classList.add("sigaa-ux-inline-radio-table");
     });
@@ -206,6 +230,10 @@
       clean(cell.textContent)
     );
 
+    const mobileCards = document.createElement("div");
+    mobileCards.className = "sigaa-ux-mobile-cards";
+    mobileCards.setAttribute("aria-label", "Lista de unidades acadêmicas");
+
     table.querySelectorAll("tbody > tr").forEach((row) => {
       const cells = Array.from(row.children).filter((el) => el.tagName === "TD");
       if (cells.length === 1 && cells[0].hasAttribute("colspan")) {
@@ -232,14 +260,18 @@
         });
       });
 
+      const codigoText = clean(cells[0]?.textContent);
+      const unidadeText = clean(cells[1]?.textContent);
+      const siglaText = clean(cells[2]?.textContent);
+      const tipoText = clean(cells[3]?.textContent);
+
       const unidadeCell = cells[1];
       if (unidadeCell && rowActionLink && !unidadeCell.querySelector(".sigaa-ux-title-link")) {
-        const text = clean(unidadeCell.textContent);
-        if (text) {
+        if (unidadeText) {
           const link = document.createElement("a");
           link.href = "#";
           link.className = "sigaa-ux-title-link";
-          link.textContent = text;
+          link.textContent = unidadeText;
           link.addEventListener("click", (event) => {
             event.preventDefault();
             rowActionLink.click();
@@ -247,7 +279,65 @@
           unidadeCell.replaceChildren(link);
         }
       }
+
+      if (unidadeText) {
+        const card = document.createElement("article");
+        card.className = "sigaa-ux-unidade-card";
+
+        if (tipoText) {
+          const pill = document.createElement("span");
+          pill.className = "sigaa-ux-unidade-pill";
+          pill.append(makeIcon("graduation", "sigaa-ux-unidade-pill-icon"));
+          const pillText = document.createElement("span");
+          pillText.textContent = tipoText;
+          pill.appendChild(pillText);
+          card.appendChild(pill);
+        }
+
+        const titleEl = document.createElement("h3");
+        titleEl.className = "sigaa-ux-unidade-title";
+        titleEl.textContent = unidadeText;
+        card.appendChild(titleEl);
+
+        const stats = document.createElement("div");
+        stats.className = "sigaa-ux-unidade-stats";
+
+        const makeStat = (label, value) => {
+          const box = document.createElement("div");
+          box.className = "sigaa-ux-unidade-stat";
+          const lbl = document.createElement("span");
+          lbl.className = "sigaa-ux-unidade-stat-label";
+          lbl.textContent = label;
+          const val = document.createElement("span");
+          val.className = "sigaa-ux-unidade-stat-value";
+          val.textContent = value || "—";
+          box.append(lbl, val);
+          return box;
+        };
+
+        stats.append(makeStat("Código", codigoText), makeStat("Sigla", siglaText));
+        card.appendChild(stats);
+
+        if (rowActionLink) {
+          const actionBtn = document.createElement("button");
+          actionBtn.type = "button";
+          actionBtn.className = "sigaa-ux-unidade-action";
+          actionBtn.setAttribute("aria-label", `Ver detalhes de ${unidadeText}`);
+          actionBtn.append(makeIcon("find", "sigaa-ux-unidade-action-icon"));
+          const btnText = document.createElement("span");
+          btnText.textContent = "Ver detalhes";
+          actionBtn.appendChild(btnText);
+          actionBtn.addEventListener("click", () => rowActionLink.click());
+          card.appendChild(actionBtn);
+        }
+
+        mobileCards.appendChild(card);
+      }
     });
+
+    if (mobileCards.children.length && table.parentNode) {
+      table.parentNode.appendChild(mobileCards);
+    }
   });
 
   // ── 5. Retorno ao Portal do Discente, Voltar, Rodapé e Navegação Mobile ───

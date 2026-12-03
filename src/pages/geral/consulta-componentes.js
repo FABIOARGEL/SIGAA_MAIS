@@ -6,12 +6,21 @@
 (() => {
   "use strict";
 
+  if (
+    document.querySelector("#portal-docente") ||
+    document.querySelector("#baseLayout #formAva") ||
+    document.querySelector("#relatorio-container, #relatorio-paisagem-container")
+  ) {
+    return;
+  }
+
   const form =
     document.querySelector('form#formBusca[action*="/geral/componente_curricular/busca_geral.jsf"]') ||
     document.querySelector('form[action*="/geral/componente_curricular/busca_geral.jsf"]:not(#form_menu_discente)');
   const isTargetPage =
-    window.location.pathname.includes("/geral/componente_curricular/busca_geral.jsf") ||
-    Boolean(form);
+    Boolean(form) ||
+    (window.location.pathname.includes("/geral/componente_curricular/busca_geral.jsf") &&
+      !document.querySelector("#conteudo form:not(#form_menu_discente)"));
 
   if (!isTargetPage) return;
   if (document.querySelector("#portal-docente")) return;

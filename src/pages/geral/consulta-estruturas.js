@@ -7,6 +7,9 @@
   "use strict";
 
   if (
+    document.querySelector("#portal-docente") ||
+    document.querySelector("#baseLayout #formAva") ||
+    document.querySelector("#relatorio-container, #relatorio-paisagem-container") ||
     document.querySelector("#conteudo table.visualizacao") ||
     document.querySelector('form#formulario[action*="/geral/estrutura_curricular/resumo.jsf"]') ||
     document.querySelector('form[action*="/ensino/inscricao_atividade_campo/"]') ||
@@ -20,9 +23,10 @@
     document.querySelector('form[action*="/graduacao/curriculo/lista.jsf"]:not(#form_menu_discente):has(table.formulario)') ||
     (document.querySelector("form#busca") && /estrutura\s+curricular/i.test(document.querySelector("#conteudo h2.tituloPagina, form#busca table.formulario caption")?.textContent || ""));
   const isTargetPage =
-    window.location.pathname.includes("/geral/estrutura_curricular/busca_geral.jsf") ||
-    window.location.pathname.includes("/graduacao/curriculo/lista.jsf") ||
-    Boolean(form);
+    Boolean(form) ||
+    ((window.location.pathname.includes("/geral/estrutura_curricular/busca_geral.jsf") ||
+      window.location.pathname.includes("/graduacao/curriculo/lista.jsf")) &&
+      !document.querySelector("#conteudo form:not(#form_menu_discente)"));
 
   if (!isTargetPage) return;
   if (document.querySelector("#portal-docente")) return;

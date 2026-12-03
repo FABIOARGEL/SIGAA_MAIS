@@ -5,11 +5,19 @@
 (() => {
   "use strict";
 
+  if (
+    document.querySelector("#portal-docente") ||
+    document.querySelector("#baseLayout #formAva") ||
+    document.querySelector("#relatorio-container, #relatorio-paisagem-container")
+  ) {
+    return;
+  }
+
   const form = document.querySelector(
     'form[action*="/geral/discente/criar_senha_mobile.jsf"]'
   );
   const isCriarSenhaMobilePage =
-    window.location.pathname.includes("/geral/discente/criar_senha_mobile.jsf") ||
+    (window.location.pathname.includes("/geral/discente/criar_senha_mobile.jsf") && !document.querySelector("#conteudo form:not(#form_menu_discente)")) ||
     Boolean(form);
 
   if (!isCriarSenhaMobilePage) return;

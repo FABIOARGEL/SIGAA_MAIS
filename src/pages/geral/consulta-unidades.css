@@ -531,10 +531,11 @@ body.sigaa-ux-geral-unidades-active form.sigaa-ux-detail-form table.formulario >
   border-bottom: 0 !important;
 }
 
-body.sigaa-ux-geral-unidades-active form.sigaa-ux-search-form table.formulario > tbody > tr > th,
-body.sigaa-ux-geral-unidades-active form.sigaa-ux-search-form table.formulario > tbody > tr > td {
-  padding: 12px 14px !important;
-  border-bottom: 1px solid var(--sigaa-ux-line) !important;
+html.sigaa-ux-document body.sigaa-ux-geral-unidades-active form.sigaa-ux-search-form table.formulario > tbody > tr > th,
+html.sigaa-ux-document body.sigaa-ux-geral-unidades-active form.sigaa-ux-search-form table.formulario > tbody > tr > td {
+  padding: 10px 14px !important;
+  border: 0 !important;
+  border-bottom: 0 !important;
   font-size: var(--sigaa-ux-size-base)!important;
   vertical-align: middle !important;
   background: transparent !important;
@@ -542,7 +543,7 @@ body.sigaa-ux-geral-unidades-active form.sigaa-ux-search-form table.formulario >
 
 body.sigaa-ux-geral-unidades-active form.sigaa-ux-search-form table.formulario > tbody > tr > th {
   width: 80px !important;
-  font-weight: 700 !important;
+  font-weight: 600 !important;
   color: var(--sigaa-ux-ink) !important;
   text-align: left !important;
 }
@@ -613,7 +614,7 @@ body.sigaa-ux-geral-unidades-active .sigaa-ux-btn {
   border-radius: var(--sigaa-ux-radius-md) !important;
   font-family: var(--sigaa-ux-font) !important;
   font-size: var(--sigaa-ux-size-base)!important;
-  font-weight: 700 !important;
+  font-weight: 600 !important;
   cursor: pointer !important;
 }
 
@@ -675,6 +676,12 @@ body.sigaa-ux-geral-unidades-active .sigaa-ux-table-scroll {
   overflow: hidden !important;
 }
 
+html.sigaa-ux-document body.sigaa-ux-geral-unidades-active .sigaa-ux-table-scroll > table.listagem {
+  border: 0 !important;
+  border-radius: 0 !important;
+  box-shadow: none !important;
+}
+
 body.sigaa-ux-geral-unidades-active table.listagem {
   width: 100% !important;
   margin: 0 !important;
@@ -709,14 +716,12 @@ body.sigaa-ux-geral-unidades-active table.listagem thead td p {
   margin: 0 !important;
 }
 
-body.sigaa-ux-geral-unidades-active table.listagem tbody tr {
+body.sigaa-ux-geral-unidades-active table.listagem tbody tr,
+body.sigaa-ux-geral-unidades-active table.listagem tbody tr.linhaPar,
+body.sigaa-ux-geral-unidades-active table.listagem tbody tr.linhaImpar {
   font-size: var(--sigaa-ux-size-base)!important;
   background: var(--sigaa-ux-surface) !important;
   transition: background-color var(--sigaa-ux-transition) !important;
-}
-
-body.sigaa-ux-geral-unidades-active table.listagem tbody tr.linhaImpar {
-  background: var(--sigaa-ux-surface) !important;
 }
 
 body.sigaa-ux-geral-unidades-active table.listagem tbody tr:hover {
@@ -729,6 +734,10 @@ body.sigaa-ux-geral-unidades-active table.listagem tbody td {
   color: var(--sigaa-ux-ink) !important;
   font-size: var(--sigaa-ux-size-base)!important;
   vertical-align: middle !important;
+}
+
+body.sigaa-ux-geral-unidades-active table.listagem tbody tr:last-child td {
+  border-bottom: 0 !important;
 }
 
 body.sigaa-ux-geral-unidades-active .sigaa-ux-title-link {
@@ -761,6 +770,10 @@ body.sigaa-ux-geral-unidades-active .sigaa-ux-action-icon-link:hover {
 body.sigaa-ux-geral-unidades-active .sigaa-ux-action-svg svg {
   width: 16px !important;
   height: 16px !important;
+}
+
+body.sigaa-ux-geral-unidades-active .sigaa-ux-mobile-cards {
+  display: none !important;
 }
 
 /* ── 6. Barra de retorno e Rodapé ─────────────────────────────────────────── */

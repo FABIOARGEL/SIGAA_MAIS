@@ -6,9 +6,18 @@
 (() => {
   "use strict";
 
+  if (
+    document.querySelector("#portal-docente") ||
+    document.querySelector("#baseLayout #formAva") ||
+    document.querySelector("#relatorio-container, #relatorio-paisagem-container")
+  ) {
+    return;
+  }
+
   const isEstruturaResumo =
-    window.location.pathname.includes("/geral/estrutura_curricular/resumo.jsf") ||
-    Boolean(document.querySelector('form#formulario[action*="/geral/estrutura_curricular/resumo.jsf"]'));
+    Boolean(document.querySelector('form#formulario[action*="/geral/estrutura_curricular/resumo.jsf"]')) ||
+    (window.location.pathname.includes("/geral/estrutura_curricular/resumo.jsf") &&
+      !document.querySelector("#conteudo form:not(#form_menu_discente)"));
 
   if (!isEstruturaResumo) return;
   if (document.querySelector("#portal-docente")) return;

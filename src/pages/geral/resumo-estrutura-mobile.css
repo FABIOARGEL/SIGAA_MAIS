@@ -207,3 +207,12 @@
     height: 36px !important;
   }
 }
+
+/* Padrao mobile: caption 100% */
+@media (max-width: 768px) {
+  body.sigaa-ux-geral-estrutura-resumo-active table.listagem > caption {
+    display: block !important;
+    width: 100% !important;
+    box-sizing: border-box !important;
+  }
+}

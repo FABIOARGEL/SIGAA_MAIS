@@ -472,10 +472,12 @@ body.sigaa-ux-geral-cursos-active form.sigaa-ux-search-form table.formulario > c
   border-bottom: 2px solid var(--sigaa-ux-brand-200) !important;
 }
 
-body.sigaa-ux-geral-cursos-active form.sigaa-ux-search-form table.formulario tbody td {
-  padding: 12px 14px !important;
-  border-bottom: 1px solid var(--sigaa-ux-line) !important;
-  font-size: var(--sigaa-ux-size-base)!important;
+html.sigaa-ux-document body.sigaa-ux-geral-cursos-active form.sigaa-ux-search-form table.formulario tbody td {
+  padding: 10px 14px !important;
+  border: 0 !important;
+  border-bottom: 0 !important;
+  background: var(--sigaa-ux-surface) !important;
+  font-size: var(--sigaa-ux-size-base) !important;
   vertical-align: middle !important;
 }
 
@@ -562,7 +564,7 @@ body.sigaa-ux-geral-cursos-active .sigaa-ux-table-scroll {
   box-sizing: border-box !important;
 }
 
-body.sigaa-ux-geral-cursos-active table.listagem {
+html.sigaa-ux-document body.sigaa-ux-geral-cursos-active table.listagem {
   width: 100% !important;
   margin: 0 !important;
   border: 0 !important;
@@ -574,8 +576,9 @@ body.sigaa-ux-geral-cursos-active table.listagem > caption {
   padding: 13px 18px !important;
   background: var(--sigaa-ux-brand-950) !important;
   color: #f8fbf9 !important;
-  font-size: var(--sigaa-ux-size-base)!important;
+  font-size: var(--sigaa-ux-size-base) !important;
   font-weight: 700 !important;
+  letter-spacing: 0.03em !important;
   text-transform: uppercase !important;
   text-align: left !important;
   border-bottom: 2px solid var(--sigaa-ux-brand-200) !important;
@@ -585,15 +588,31 @@ body.sigaa-ux-geral-cursos-active table.listagem thead th {
   padding: 10px 14px !important;
   background: var(--sigaa-ux-surface-soft) !important;
   border-bottom: 1px solid var(--sigaa-ux-line) !important;
-  font-size: var(--sigaa-ux-size-sm)!important;
+  font-size: var(--sigaa-ux-size-sm) !important;
   font-weight: 700 !important;
   text-align: left !important;
+}
+
+body.sigaa-ux-geral-cursos-active table.listagem tbody tr,
+body.sigaa-ux-geral-cursos-active table.listagem tbody tr.linhaPar,
+body.sigaa-ux-geral-cursos-active table.listagem tbody tr.linhaImpar {
+  background: var(--sigaa-ux-surface) !important;
+}
+
+body.sigaa-ux-geral-cursos-active table.listagem tbody tr:hover {
+  background: var(--sigaa-ux-surface-soft) !important;
 }
 
 body.sigaa-ux-geral-cursos-active table.listagem tbody td {
   padding: 11px 14px !important;
   border-bottom: 1px solid var(--sigaa-ux-line) !important;
-  font-size: var(--sigaa-ux-size-base)!important;
+  background: transparent !important;
+  color: var(--sigaa-ux-ink) !important;
+  font-size: var(--sigaa-ux-size-base) !important;
+}
+
+body.sigaa-ux-geral-cursos-active table.listagem tbody tr:last-child td {
+  border-bottom: 0 !important;
 }
 
 body.sigaa-ux-geral-cursos-active .sigaa-ux-action-icon-link {

@@ -5,12 +5,21 @@
 (() => {
   "use strict";
 
+  if (
+    document.querySelector("#portal-docente") ||
+    document.querySelector("#baseLayout #formAva") ||
+    document.querySelector("#relatorio-container, #relatorio-paisagem-container")
+  ) {
+    return;
+  }
+
   const form =
-    document.querySelector("form#busca") ||
+    document.querySelector('form#busca[action*="/geral/curso/busca_geral.jsf"]') ||
     document.querySelector('form[action*="/geral/curso/busca_geral.jsf"]:not(#form_menu_discente)');
   const isConsultaCursos =
-    window.location.pathname.includes("/geral/curso/busca_geral.jsf") ||
-    Boolean(form);
+    Boolean(form) ||
+    (window.location.pathname.includes("/geral/curso/busca_geral.jsf") &&
+      !document.querySelector('#conteudo form:not(#form_menu_discente)'));
 
   if (!isConsultaCursos) return;
   if (document.querySelector("#portal-docente")) return;
@@ -191,6 +200,8 @@
         }
         if (!headers[idx] && !cell.textContent.trim() && !cell.querySelector("a, button, img, svg")) {
           cell.classList.add("sigaa-ux-empty-action-cell");
+        } else if (headers[idx] && !cell.textContent.trim() && !cell.querySelector("a, button, img, svg")) {
+          cell.textContent = "—";
         }
         cell.querySelectorAll("a img, input[type='image']").forEach((img) => {
           const parent = img.parentElement;

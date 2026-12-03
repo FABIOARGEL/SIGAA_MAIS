@@ -44,8 +44,8 @@
     display: flex !important;
     flex-direction: column !important;
     gap: 6px !important;
-    padding: 12px 14px !important;
-    border-bottom: 1px solid var(--sigaa-ux-line) !important;
+    padding: 10px 14px !important;
+    border-bottom: 0 !important;
   }
 
   body.sigaa-ux-geral-componentes-active form.sigaa-ux-search-form table.formulario tbody tr.sigaa-ux-select-row td:first-child:empty {
@@ -57,8 +57,8 @@
     grid-template-columns: 28px minmax(0, 1fr) !important;
     gap: 6px 8px !important;
     align-items: center !important;
-    padding: 12px 14px !important;
-    border-bottom: 1px solid var(--sigaa-ux-line) !important;
+    padding: 10px 14px !important;
+    border-bottom: 0 !important;
   }
 
   body.sigaa-ux-geral-componentes-active form.sigaa-ux-search-form table.formulario tbody tr.sigaa-ux-filter-row[style*="display: none"] {
@@ -85,10 +85,11 @@
     height: 40px !important;
   }
 
-  body.sigaa-ux-geral-componentes-active form.sigaa-ux-search-form table.formulario tbody td {
+  html.sigaa-ux-document body.sigaa-ux-geral-componentes-active form.sigaa-ux-search-form table.formulario tbody td {
     width: auto !important;
     padding: 0 !important;
     border: 0 !important;
+    border-bottom: 0 !important;
   }
 
   body.sigaa-ux-geral-componentes-active form.sigaa-ux-search-form select,
@@ -119,9 +120,11 @@
   }
 
   body.sigaa-ux-geral-componentes-active table.listagem,
+  body.sigaa-ux-geral-componentes-active table.listagem > caption,
   body.sigaa-ux-geral-componentes-active table.listagem tbody {
     display: block !important;
     width: 100% !important;
+    box-sizing: border-box !important;
   }
 
   body.sigaa-ux-geral-componentes-active table.listagem tbody tr {
@@ -131,12 +134,14 @@
     border-bottom: 1px solid var(--sigaa-ux-line) !important;
   }
 
-  body.sigaa-ux-geral-componentes-active table.listagem tbody td[data-label] {
+  html.sigaa-ux-document body.sigaa-ux-geral-componentes-active table.listagem tbody td[data-label] {
     display: flex !important;
     justify-content: space-between !important;
     gap: 10px !important;
     padding: 4px 0 !important;
     border: 0 !important;
+    border-bottom: 0 !important;
+    background: transparent !important;
     text-align: right !important;
   }
 
