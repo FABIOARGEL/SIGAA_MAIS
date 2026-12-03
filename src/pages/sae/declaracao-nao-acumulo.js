@@ -5,11 +5,19 @@
 (() => {
   "use strict";
 
+  if (
+    document.querySelector("#portal-docente") ||
+    document.querySelector("#baseLayout #formAva") ||
+    document.querySelector("#relatorio-container, #relatorio-paisagem-container")
+  ) {
+    return;
+  }
+
   const form = document.querySelector(
     'form#formConfirmacaoMatricula[action*="/sae/DeclaracaoNaoAcumuloBolsas/declaracao.jsf"], form[action*="/sae/DeclaracaoNaoAcumuloBolsas/declaracao.jsf"]'
   );
   const isDeclaracao =
-    window.location.pathname.includes("/sae/DeclaracaoNaoAcumuloBolsas/declaracao.jsf") ||
+    (window.location.pathname.includes("/sae/DeclaracaoNaoAcumuloBolsas/declaracao.jsf") && !document.querySelector("#conteudo form:not(#form_menu_discente)")) ||
     Boolean(form);
 
   if (!isDeclaracao) return;

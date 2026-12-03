@@ -6,11 +6,19 @@
 (() => {
   "use strict";
 
+  if (
+    document.querySelector("#portal-docente") ||
+    document.querySelector("#baseLayout #formAva") ||
+    document.querySelector("#relatorio-container, #relatorio-paisagem-container")
+  ) {
+    return;
+  }
+
   const form = document.querySelector(
     'form#form[action*="/sae/atendimentoMedico/discenteMedicoSolicitacao/form.jsf"], form[action*="/sae/atendimentoMedico/discenteMedicoSolicitacao/form.jsf"]'
   );
   const isSaeMedica =
-    window.location.pathname.includes("/sae/atendimentoMedico/discenteMedicoSolicitacao/form.jsf") ||
+    (window.location.pathname.includes("/sae/atendimentoMedico/discenteMedicoSolicitacao/form.jsf") && !document.querySelector("#conteudo form:not(#form_menu_discente)")) ||
     Boolean(form);
 
   if (!isSaeMedica) return;

@@ -5,11 +5,19 @@
 (() => {
   "use strict";
 
+  if (
+    document.querySelector("#portal-docente") ||
+    document.querySelector("#baseLayout #formAva") ||
+    document.querySelector("#relatorio-container, #relatorio-paisagem-container")
+  ) {
+    return;
+  }
+
   const form = document.querySelector(
     'form#form[action*="/sae/cadastro_unico/adesao/aprensentacao_programa.jsf"], form[action*="/sae/cadastro_unico/adesao/aprensentacao_programa.jsf"]'
   );
   const isSaeApresentacao =
-    window.location.pathname.includes("/sae/cadastro_unico/adesao/aprensentacao_programa.jsf") ||
+    (window.location.pathname.includes("/sae/cadastro_unico/adesao/aprensentacao_programa.jsf") && !document.querySelector("#conteudo form:not(#form_menu_discente)")) ||
     Boolean(form);
 
   if (!isSaeApresentacao) return;

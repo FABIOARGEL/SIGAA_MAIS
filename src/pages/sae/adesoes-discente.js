@@ -5,11 +5,19 @@
 (() => {
   "use strict";
 
+  if (
+    document.querySelector("#portal-docente") ||
+    document.querySelector("#baseLayout #formAva") ||
+    document.querySelector("#relatorio-container, #relatorio-paisagem-container")
+  ) {
+    return;
+  }
+
   const form = document.querySelector(
     'form[action*="/sae/cadastro_unico/adesao/adesoes_discente.jsf"]'
   );
   const isAdesoesDiscente =
-    window.location.pathname.includes("/sae/cadastro_unico/adesao/adesoes_discente.jsf") ||
+    (window.location.pathname.includes("/sae/cadastro_unico/adesao/adesoes_discente.jsf") && !document.querySelector("#conteudo form:not(#form_menu_discente)")) ||
     Boolean(form);
 
   if (!isAdesoesDiscente) return;

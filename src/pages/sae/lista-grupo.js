@@ -5,6 +5,14 @@
 (() => {
   "use strict";
 
+  if (
+    document.querySelector("#portal-docente") ||
+    document.querySelector("#baseLayout #formAva") ||
+    document.querySelector("#relatorio-container, #relatorio-paisagem-container")
+  ) {
+    return;
+  }
+
   const form = document.querySelector(
     'form[action*="/sae/psicologia/requisicao/lista_grupo.jsf"]'
   );
@@ -15,9 +23,9 @@
     'form#visualizar[action*="/sae/psicologia/requisicao/confirmar.jsf"], form[action*="/sae/psicologia/requisicao/confirmar.jsf"]'
   );
   const isSaeListaGrupo =
-    window.location.pathname.includes("/sae/psicologia/requisicao/lista_grupo.jsf") ||
-    window.location.pathname.includes("/sae/psicologia/processo_formacao/view.jsf") ||
-    window.location.pathname.includes("/sae/psicologia/requisicao/confirmar.jsf") ||
+    (window.location.pathname.includes("/sae/psicologia/requisicao/lista_grupo.jsf") && !document.querySelector("#conteudo form:not(#form_menu_discente)")) ||
+    (window.location.pathname.includes("/sae/psicologia/processo_formacao/view.jsf") && !document.querySelector("#conteudo form:not(#form_menu_discente)")) ||
+    (window.location.pathname.includes("/sae/psicologia/requisicao/confirmar.jsf") && !document.querySelector("#conteudo form:not(#form_menu_discente)")) ||
     Boolean(form) ||
     Boolean(viewForm) ||
     Boolean(confirmForm);

@@ -6,11 +6,19 @@
 (() => {
   "use strict";
 
+  if (
+    document.querySelector("#portal-docente") ||
+    document.querySelector("#baseLayout #formAva") ||
+    document.querySelector("#relatorio-container, #relatorio-paisagem-container")
+  ) {
+    return;
+  }
+
   const form = document.querySelector(
     'form[action*="/sae/BolsaAuxilio/acompanhamento.jsf"]'
   );
   const isBolsaAcompanhamento =
-    window.location.pathname.includes("/sae/BolsaAuxilio/acompanhamento.jsf") ||
+    (window.location.pathname.includes("/sae/BolsaAuxilio/acompanhamento.jsf") && !document.querySelector("#conteudo form:not(#form_menu_discente)")) ||
     Boolean(form);
 
   if (!isBolsaAcompanhamento) return;

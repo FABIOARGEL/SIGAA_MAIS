@@ -5,11 +5,19 @@
 (() => {
   "use strict";
 
+  if (
+    document.querySelector("#portal-docente") ||
+    document.querySelector("#baseLayout #formAva") ||
+    document.querySelector("#relatorio-container, #relatorio-paisagem-container")
+  ) {
+    return;
+  }
+
   const form = document.querySelector(
     'form#formAviso[action*="/sae/BolsaAuxilio/solicitacao.jsf"], form[action*="/sae/BolsaAuxilio/solicitacao.jsf"]'
   );
   const isBolsaSolicitacao =
-    window.location.pathname.includes("/sae/BolsaAuxilio/solicitacao.jsf") ||
+    (window.location.pathname.includes("/sae/BolsaAuxilio/solicitacao.jsf") && !document.querySelector("#conteudo form:not(#form_menu_discente)")) ||
     Boolean(form);
 
   if (!isBolsaSolicitacao) return;
