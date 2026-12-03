@@ -31,7 +31,7 @@
   body.sigaa-ux-sae-grupos-active #conteudo > h2,
   body.sigaa-ux-sae-grupos-active .sigaa-ux-sae-view-form > h2 {
     padding: 12px 14px !important;
-    font-size: 15px !important;
+    font-size: var(--sigaa-ux-size-md)!important;
     margin-bottom: 14px !important;
   }
 
@@ -156,7 +156,7 @@
   body.sigaa-ux-sae-grupos-active #conteudo table.visualizacao tr > th {
     border-bottom: 0 !important;
     padding-bottom: 4px !important;
-    font-size: 12px !important;
+    font-size: var(--sigaa-ux-size-sm)!important;
     text-transform: uppercase !important;
     letter-spacing: 0.03em !important;
     color: var(--sigaa-ux-muted) !important;

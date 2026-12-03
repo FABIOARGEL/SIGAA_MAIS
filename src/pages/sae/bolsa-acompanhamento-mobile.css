@@ -52,7 +52,7 @@
 
   body.sigaa-ux-sae-bolsa-acompanhamento-active #conteudo > h2.tituloPagina {
     padding: 12px 14px !important;
-    font-size: 15px !important;
+    font-size: var(--sigaa-ux-size-md)!important;
     margin-bottom: 12px !important;
   }
 
@@ -68,7 +68,7 @@
     justify-content: flex-start !important;
     gap: 8px 14px !important;
     padding: 10px 12px !important;
-    font-size: 12px !important;
+    font-size: var(--sigaa-ux-size-sm)!important;
   }
 
   /* ── Tabelas em cards no mobile ──────────────────────────────────────────── */
@@ -147,7 +147,7 @@
   body.sigaa-ux-sae-bolsa-acompanhamento-active table.sigaa-ux-periods-table tbody > tr > td[data-label]::before,
   body.sigaa-ux-sae-bolsa-acompanhamento-active table.sigaa-ux-requests-table tbody > tr > td[data-label]::before {
     content: attr(data-label) !important;
-    font-size: 11px !important;
+    font-size: var(--sigaa-ux-size-sm)!important;
     font-weight: 700 !important;
     text-transform: uppercase !important;
     letter-spacing: 0.03em !important;

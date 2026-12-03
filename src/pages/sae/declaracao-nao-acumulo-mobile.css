@@ -52,7 +52,7 @@
 
   body.sigaa-ux-sae-declaracao-active #conteudo > h2 {
     padding: 12px 14px !important;
-    font-size: 15px !important;
+    font-size: var(--sigaa-ux-size-md)!important;
     margin-bottom: 12px !important;
   }
 
@@ -76,7 +76,7 @@
     align-items: center !important;
     gap: 10px !important;
     padding: 16px 14px 12px !important;
-    font-size: 14.5px !important;
+    font-size: var(--sigaa-ux-size-md)!important;
   }
 
   body.sigaa-ux-sae-declaracao-active td.corpoDecl {
@@ -85,7 +85,7 @@
 
   body.sigaa-ux-sae-declaracao-active td.corpoDecl > .sigaa-ux-declaracao-text {
     padding: 14px !important;
-    font-size: 13.5px !important;
+    font-size: var(--sigaa-ux-size-base)!important;
     line-height: 1.65 !important;
     text-align: left !important;
   }

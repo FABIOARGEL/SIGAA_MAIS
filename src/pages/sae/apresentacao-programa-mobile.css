@@ -53,7 +53,7 @@
 
   body.sigaa-ux-sae-apresentacao-active #conteudo > h2 {
     padding: 12px 14px !important;
-    font-size: 15px !important;
+    font-size: var(--sigaa-ux-size-md)!important;
     margin-bottom: 12px !important;
   }
 

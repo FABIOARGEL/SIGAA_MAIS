@@ -51,7 +51,7 @@
 
   body.sigaa-ux-sae-bolsa-solicitacao-active #conteudo h2.tituloPagina {
     padding: 12px 14px !important;
-    font-size: 15px !important;
+    font-size: var(--sigaa-ux-size-md)!important;
     margin-bottom: 12px !important;
   }
 
@@ -124,7 +124,7 @@
 
   body.sigaa-ux-sae-bolsa-solicitacao-active table.sigaa-ux-periods-table tbody > tr > td[data-label]::before {
     content: attr(data-label) !important;
-    font-size: 11px !important;
+    font-size: var(--sigaa-ux-size-sm)!important;
     font-weight: 700 !important;
     text-transform: uppercase !important;
     letter-spacing: 0.03em !important;
@@ -161,7 +161,7 @@
   body.sigaa-ux-sae-bolsa-solicitacao-active select.sigaa-ux-select {
     max-width: 100% !important;
     min-height: 44px !important;
-    font-size: 16px !important;
+    font-size: var(--sigaa-ux-size-lg)!important;
   }
 
   body.sigaa-ux-sae-bolsa-solicitacao-active tr.sigaa-ux-terms-row {

@@ -91,7 +91,7 @@ body.sigaa-ux-sae-grupos-active #info-sistema h1 {
   color: #fbfdfc !important;
   font-size: var(--sigaa-ux-size-lg) !important;
   line-height: 1.2 !important;
-  font-weight: 800 !important;
+  font-weight: 700 !important;
   letter-spacing: .025em !important;
   text-align: left !important;
 }
@@ -104,9 +104,9 @@ body.sigaa-ux-sae-grupos-active #info-sistema h3 {
   margin: 0 !important;
   padding: 0 !important;
   color: rgba(245, 250, 247, .78) !important;
-  font-size: 11px !important;
+  font-size: var(--sigaa-ux-size-sm)!important;
   line-height: 1.35 !important;
-  font-weight: 450 !important;
+  font-weight: 400 !important;
   text-align: left !important;
 }
 
@@ -142,7 +142,7 @@ body.sigaa-ux-sae-grupos-active .sigaa-ux-accessibility-tools a,
 body.sigaa-ux-sae-grupos-active #info-sistema .dir > span > a:not(.sigaa-ux-exit-link) {
   color: #f8fbf9 !important;
   font-size: var(--sigaa-ux-size-sm) !important;
-  font-weight: 650 !important;
+  font-weight: 700 !important;
   text-decoration: none !important;
 }
 
@@ -163,7 +163,7 @@ body.sigaa-ux-sae-grupos-active .sigaa-ux-exit-link {
   background: rgba(255, 255, 255, .1) !important;
   color: var(--sigaa-ux-surface) !important;
   font-size: var(--sigaa-ux-size-sm) !important;
-  font-weight: 750 !important;
+  font-weight: 700 !important;
   text-decoration: none !important;
 }
 
@@ -221,14 +221,14 @@ body.sigaa-ux-sae-grupos-active #info-usuario .sigaa-ux-user-name {
   color: var(--sigaa-ux-ink) !important;
   font-size: var(--sigaa-ux-size-base) !important;
   line-height: 1.35 !important;
-  font-weight: 800 !important;
+  font-weight: 700 !important;
 }
 
 body.sigaa-ux-sae-grupos-active #info-usuario .sigaa-ux-user-unit {
   grid-area: unit !important;
   color: var(--sigaa-ux-muted) !important;
-  font-size: 11px !important;
-  font-weight: 500 !important;
+  font-size: var(--sigaa-ux-size-sm)!important;
+  font-weight: 600 !important;
 }
 
 body.sigaa-ux-sae-grupos-active #info-usuario .sigaa-ux-semester {
@@ -239,7 +239,7 @@ body.sigaa-ux-sae-grupos-active #info-usuario .sigaa-ux-semester {
   border-radius: var(--sigaa-ux-radius-md) !important;
   background: var(--sigaa-ux-brand-50) !important;
   color: var(--sigaa-ux-muted) !important;
-  font-size: 11px !important;
+  font-size: var(--sigaa-ux-size-sm)!important;
   font-weight: 600 !important;
   white-space: nowrap !important;
 }
@@ -295,7 +295,7 @@ body.sigaa-ux-sae-grupos-active .sigaa-ux-user-action-link {
   background: var(--sigaa-ux-surface) !important;
   color: var(--sigaa-ux-ink) !important;
   font-size: var(--sigaa-ux-size-sm) !important;
-  font-weight: 650 !important;
+  font-weight: 700 !important;
   text-decoration: none !important;
   white-space: nowrap !important;
   box-shadow: var(--sigaa-ux-shadow-sm) !important;
@@ -326,7 +326,7 @@ body.sigaa-ux-sae-grupos-active .sigaa-ux-user-action-icon svg {
 body.sigaa-ux-sae-grupos-active .sigaa-ux-user-action-link font {
   color: var(--sigaa-ux-error) !important;
   margin-left: 3px !important;
-  font-size: 11px !important;
+  font-size: var(--sigaa-ux-size-sm)!important;
   font-weight: 700 !important;
 }
 
@@ -382,8 +382,8 @@ body.sigaa-ux-sae-grupos-active .sigaa-ux-sae-view-form > h2 {
   border-radius: var(--sigaa-ux-radius-md) !important;
   background: var(--sigaa-ux-surface) !important;
   color: var(--sigaa-ux-ink) !important;
-  font-size: clamp(15px, 1.8vw, 19px) !important;
-  font-weight: 750 !important;
+  font-size: var(--sigaa-ux-size-lg)!important;
+  font-weight: 700 !important;
   line-height: 1.35 !important;
   box-shadow: var(--sigaa-ux-shadow-sm) !important;
 }
@@ -407,7 +407,6 @@ body.sigaa-ux-sae-grupos-active #conteudo .descricaoOperacao.sigaa-ux-operation-
   margin: 0 auto 18px !important;
   padding: 16px 20px !important;
   border: 1px solid var(--sigaa-ux-line) !important;
-  border-left: 4px solid var(--sigaa-ux-brand-950) !important;
   border-radius: var(--sigaa-ux-radius-md) !important;
   background: var(--sigaa-ux-surface) !important;
   background-image: none !important;
@@ -434,7 +433,7 @@ body.sigaa-ux-sae-grupos-active .sigaa-ux-notice-icon svg {
 
 body.sigaa-ux-sae-grupos-active .sigaa-ux-notice-body p {
   margin: 0 0 6px !important;
-  font-size: 13.5px !important;
+  font-size: var(--sigaa-ux-size-base)!important;
   line-height: 1.55 !important;
   color: var(--sigaa-ux-ink) !important;
 }
@@ -457,7 +456,7 @@ body.sigaa-ux-sae-grupos-active .sigaa-ux-legend-bar {
   border-radius: var(--sigaa-ux-radius-md) !important;
   background: var(--sigaa-ux-surface) !important;
   color: var(--sigaa-ux-muted) !important;
-  font-size: 12px !important;
+  font-size: var(--sigaa-ux-size-sm)!important;
   font-weight: 600 !important;
   box-shadow: var(--sigaa-ux-shadow-sm) !important;
   box-sizing: border-box !important;
@@ -505,7 +504,7 @@ body.sigaa-ux-sae-grupos-active #conteudo table.listagem > caption {
   background: var(--sigaa-ux-brand-950) !important;
   background-image: none !important;
   border-bottom: 2px solid var(--sigaa-ux-brand-200) !important;
-  font-size: 13px !important;
+  font-size: var(--sigaa-ux-size-base)!important;
   font-weight: 700 !important;
   letter-spacing: 0.04em !important;
   text-transform: uppercase !important;
@@ -517,7 +516,7 @@ body.sigaa-ux-sae-grupos-active #conteudo table.listagem thead td {
   padding: 10px 12px !important;
   background: var(--sigaa-ux-surface-soft) !important;
   border-bottom: 1px solid var(--sigaa-ux-line) !important;
-  font-size: 12px !important;
+  font-size: var(--sigaa-ux-size-sm)!important;
   font-weight: 700 !important;
   text-transform: uppercase !important;
   letter-spacing: 0.02em !important;
@@ -529,11 +528,11 @@ body.sigaa-ux-sae-grupos-active #conteudo table.listagem thead td {
 body.sigaa-ux-sae-grupos-active #conteudo table.listagem tbody > tr > td {
   padding: 12px 14px !important;
   border-bottom: 1px solid var(--sigaa-ux-line) !important;
-  font-size: 13px !important;
+  font-size: var(--sigaa-ux-size-base)!important;
   color: var(--sigaa-ux-ink) !important;
   vertical-align: middle !important;
   line-height: 1.45 !important;
-  overflow-wrap: anywhere !important;
+  overflow-wrap: break-word !important;
 }
 
 body.sigaa-ux-sae-grupos-active #conteudo table.listagem tbody > tr:last-child > td {
@@ -545,7 +544,7 @@ body.sigaa-ux-sae-grupos-active #conteudo table.listagem tbody > tr.linhaPar > t
 }
 
 body.sigaa-ux-sae-grupos-active #conteudo table.listagem tbody > tr.linhaImpar > td {
-  background: var(--sigaa-ux-surface-soft) !important;
+  background: var(--sigaa-ux-surface) !important;
 }
 
 @media (hover: hover) {
@@ -556,7 +555,7 @@ body.sigaa-ux-sae-grupos-active #conteudo table.listagem tbody > tr.linhaImpar >
 
 body.sigaa-ux-sae-grupos-active .sigaa-ux-title-link {
   color: var(--sigaa-ux-brand-900) !important;
-  font-weight: 650 !important;
+  font-weight: 700 !important;
   text-decoration: none !important;
 }
 
@@ -631,7 +630,7 @@ body.sigaa-ux-sae-grupos-active #conteudo table.visualizacao > caption {
   background: var(--sigaa-ux-brand-950) !important;
   background-image: none !important;
   color: #f8fbf9 !important;
-  font-size: 13px !important;
+  font-size: var(--sigaa-ux-size-base)!important;
   font-weight: 700 !important;
   letter-spacing: 0.03em !important;
   text-transform: uppercase !important;
@@ -645,8 +644,8 @@ body.sigaa-ux-sae-grupos-active #conteudo table.visualizacao tr > th {
   border-bottom: 1px solid var(--sigaa-ux-line) !important;
   background: var(--sigaa-ux-surface-soft) !important;
   color: var(--sigaa-ux-ink) !important;
-  font-size: 13px !important;
-  font-weight: 650 !important;
+  font-size: var(--sigaa-ux-size-base)!important;
+  font-weight: 700 !important;
   text-align: left !important;
   vertical-align: top !important;
 }
@@ -656,9 +655,9 @@ body.sigaa-ux-sae-grupos-active #conteudo table.visualizacao tr > td {
   border-bottom: 1px solid var(--sigaa-ux-line) !important;
   background: var(--sigaa-ux-surface) !important;
   color: var(--sigaa-ux-ink) !important;
-  font-size: 13px !important;
+  font-size: var(--sigaa-ux-size-base)!important;
   line-height: 1.55 !important;
-  overflow-wrap: anywhere !important;
+  overflow-wrap: break-word !important;
 }
 
 body.sigaa-ux-sae-grupos-active #conteudo table.visualizacao tr > td.periodo {
@@ -672,7 +671,7 @@ body.sigaa-ux-sae-grupos-active #conteudo table.visualizacao tr.sigaa-ux-section
   border-top: 1px solid var(--sigaa-ux-line) !important;
   border-bottom: 1px solid var(--sigaa-ux-line) !important;
   color: var(--sigaa-ux-brand-700) !important;
-  font-size: 12px !important;
+  font-size: var(--sigaa-ux-size-sm)!important;
   font-weight: 700 !important;
   letter-spacing: 0.04em !important;
   text-transform: uppercase !important;
@@ -687,15 +686,15 @@ body.sigaa-ux-sae-grupos-active #conteudo table.visualizacao td.texto p,
 body.sigaa-ux-sae-grupos-active #conteudo table.visualizacao td.texto span,
 body.sigaa-ux-sae-grupos-active #conteudo table.visualizacao td.texto h3 {
   font-family: var(--sigaa-ux-font) !important;
-  font-size: 14px !important;
+  font-size: var(--sigaa-ux-size-md)!important;
   line-height: 1.65 !important;
   color: var(--sigaa-ux-ink) !important;
   text-align: left !important;
 }
 
 body.sigaa-ux-sae-grupos-active #conteudo table.visualizacao td.texto h3 {
-  font-size: 15px !important;
-  font-weight: 750 !important;
+  font-size: var(--sigaa-ux-size-md)!important;
+  font-weight: 700 !important;
   margin: 14px 0 6px !important;
   color: var(--sigaa-ux-brand-900) !important;
 }
@@ -703,7 +702,7 @@ body.sigaa-ux-sae-grupos-active #conteudo table.visualizacao td.texto h3 {
 body.sigaa-ux-sae-grupos-active #conteudo table.visualizacao td.texto a {
   color: var(--sigaa-ux-brand-700) !important;
   font-weight: 600 !important;
-  overflow-wrap: anywhere !important;
+  overflow-wrap: break-word !important;
   word-break: break-word !important;
 }
 
@@ -739,7 +738,7 @@ body.sigaa-ux-sae-grupos-active .sigaa-ux-sae-confirm-form table.subFormulario >
   background-image: none !important;
   border-bottom: 1px solid var(--sigaa-ux-line) !important;
   color: var(--sigaa-ux-brand-700) !important;
-  font-size: 12px !important;
+  font-size: var(--sigaa-ux-size-sm)!important;
   font-weight: 700 !important;
   letter-spacing: 0.04em !important;
   text-transform: uppercase !important;
@@ -759,7 +758,7 @@ body.sigaa-ux-sae-grupos-active .sigaa-ux-sae-confirm-form table.subFormulario t
 
 body.sigaa-ux-sae-grupos-active .sigaa-ux-sae-confirm-form td.obrigatorio {
   width: 180px !important;
-  font-weight: 650 !important;
+  font-weight: 700 !important;
   color: var(--sigaa-ux-ink) !important;
   background: var(--sigaa-ux-surface-soft) !important;
 }
@@ -779,7 +778,7 @@ body.sigaa-ux-sae-grupos-active .sigaa-ux-sae-confirm-form input[type="text"] {
   border-radius: var(--sigaa-ux-radius-md) !important;
   background: var(--sigaa-ux-surface) !important;
   color: var(--sigaa-ux-ink) !important;
-  font-size: 13px !important;
+  font-size: var(--sigaa-ux-size-base)!important;
   box-sizing: border-box !important;
 }
 
@@ -828,7 +827,7 @@ body.sigaa-ux-sae-grupos-active .sigaa-ux-btn-primary {
   border-radius: var(--sigaa-ux-radius-md) !important;
   background: var(--sigaa-ux-brand-950) !important;
   color: #ffffff !important;
-  font-size: 13px !important;
+  font-size: var(--sigaa-ux-size-base)!important;
   font-weight: 700 !important;
   cursor: pointer !important;
   box-shadow: var(--sigaa-ux-shadow-sm) !important;
@@ -849,7 +848,7 @@ body.sigaa-ux-sae-grupos-active .sigaa-ux-btn-secondary {
   border-radius: var(--sigaa-ux-radius-md) !important;
   background: var(--sigaa-ux-surface) !important;
   color: var(--sigaa-ux-ink) !important;
-  font-size: 13px !important;
+  font-size: var(--sigaa-ux-size-base)!important;
   font-weight: 700 !important;
   cursor: pointer !important;
   box-shadow: var(--sigaa-ux-shadow-sm) !important;
@@ -867,7 +866,7 @@ body.sigaa-ux-sae-grupos-active .sigaa-ux-required-note {
   gap: 8px !important;
   margin: 0 auto 16px !important;
   color: var(--sigaa-ux-muted) !important;
-  font-size: 12px !important;
+  font-size: var(--sigaa-ux-size-sm)!important;
   font-weight: 600 !important;
 }
 
@@ -904,7 +903,7 @@ body.sigaa-ux-sae-grupos-active .sigaa-ux-back-link {
   background: var(--sigaa-ux-surface) !important;
   color: var(--sigaa-ux-brand-700) !important;
   font-family: var(--sigaa-ux-font) !important;
-  font-size: 13px !important;
+  font-size: var(--sigaa-ux-size-base)!important;
   font-weight: 700 !important;
   text-decoration: none !important;
   box-shadow: var(--sigaa-ux-shadow-sm) !important;
@@ -934,19 +933,19 @@ body.sigaa-ux-sae-grupos-active #rodape.sigaa-ux-sae-footer {
   background: var(--sigaa-ux-surface) !important;
   color: var(--sigaa-ux-muted) !important;
   font-family: var(--sigaa-ux-font) !important;
-  font-size: 12px !important;
+  font-size: var(--sigaa-ux-size-sm)!important;
   text-align: center !important;
 }
 
 body.sigaa-ux-sae-grupos-active #rodape.sigaa-ux-sae-footer p {
   margin: 0 !important;
   color: var(--sigaa-ux-muted) !important;
-  font-size: 12px !important;
+  font-size: var(--sigaa-ux-size-sm)!important;
   line-height: 1.5 !important;
 }
 
 body.sigaa-ux-sae-grupos-active #rodape.sigaa-ux-sae-footer a {
   color: var(--sigaa-ux-brand-700) !important;
-  font-weight: 650 !important;
+  font-weight: 700 !important;
   text-decoration: none !important;
 }
