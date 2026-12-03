@@ -135,8 +135,8 @@ body.sigaa-ux-ava-active .sigaa-ux-ava-drawer-head {
   color: var(--sigaa-ux-brand-900) !important;
   border-bottom: 1px solid var(--sigaa-ux-line) !important;
   background: var(--sigaa-ux-surface) !important;
-  font-size: 13px !important;
-  font-weight: 750 !important;
+  font-size: var(--sigaa-ux-size-base)!important;
+  font-weight: 700 !important;
 }
 
 body.sigaa-ux-ava-active .sigaa-ux-ava-drawer-close {
@@ -275,13 +275,13 @@ body.sigaa-ux-ava-active .sigaa-ux-ava-backdrop {
 
   body.sigaa-ux-ava-active #info-sistema h1 {
     margin: 0 !important;
-    font-size: 13px !important;
+    font-size: var(--sigaa-ux-size-base)!important;
   }
 
   body.sigaa-ux-ava-active #info-sistema h3 {
     display: block !important;
     color: rgba(255,255,255,.68) !important;
-    font-size: 9px !important;
+    font-size: var(--sigaa-ux-size-xs)!important;
   }
 
   body.sigaa-ux-ava-active .sigaa-ux-ava-brand-mark {
@@ -301,7 +301,7 @@ body.sigaa-ux-ava-active .sigaa-ux-ava-backdrop {
     flex: 0 0 auto !important;
     gap: 5px !important;
     margin-left: auto !important;
-    font-size: 10px !important;
+    font-size: var(--sigaa-ux-size-xs)!important;
   }
 
   body.sigaa-ux-ava-active #info-sistema .ajuda-link {
@@ -369,12 +369,12 @@ body.sigaa-ux-ava-active .sigaa-ux-ava-backdrop {
   }
 
   body.sigaa-ux-ava-active .sigaa-ux-ava-user-name {
-    font-size: 10px !important;
+    font-size: var(--sigaa-ux-size-xs)!important;
   }
 
   body.sigaa-ux-ava-active .sigaa-ux-ava-user-meta p,
   body.sigaa-ux-ava-active .sigaa-ux-ava-user-meta div {
-    font-size: 9px !important;
+    font-size: var(--sigaa-ux-size-xs)!important;
     line-height: 1.35 !important;
   }
 
@@ -385,12 +385,12 @@ body.sigaa-ux-ava-active .sigaa-ux-ava-backdrop {
     justify-content: center !important;
     text-align: center !important;
     gap: 2px 5px !important;
-    font-size: 12px !important;
-    overflow-wrap: anywhere !important;
+    font-size: var(--sigaa-ux-size-sm)!important;
+    overflow-wrap: break-word !important;
   }
 
   body.sigaa-ux-ava-active .sigaa-ux-ava-course-title {
-    font-size: 13px !important;
+    font-size: var(--sigaa-ux-size-base)!important;
   }
 
   body.sigaa-ux-ava-active .sigaa-ux-ava-course-actions {
@@ -574,7 +574,7 @@ body.sigaa-ux-ava-active .sigaa-ux-ava-backdrop {
     margin: 0 0 12px !important;
     padding: 14px !important;
     box-sizing: border-box !important;
-    overflow-wrap: anywhere !important;
+    overflow-wrap: break-word !important;
   }
 
   body.sigaa-ux-ava-active .sigaa-ux-ava-topic {
@@ -586,14 +586,14 @@ body.sigaa-ux-ava-active .sigaa-ux-ava-backdrop {
 
   body.sigaa-ux-ava-active .sigaa-ux-ava-topic-title {
     padding: 12px 13px !important;
-    font-size: 13px !important;
-    overflow-wrap: anywhere !important;
+    font-size: var(--sigaa-ux-size-base)!important;
+    overflow-wrap: break-word !important;
   }
 
   body.sigaa-ux-ava-active .sigaa-ux-ava-topic-content {
     padding: 12px 13px 14px !important;
-    font-size: 13px !important;
-    overflow-wrap: anywhere !important;
+    font-size: var(--sigaa-ux-size-base)!important;
+    overflow-wrap: break-word !important;
   }
 
   body.sigaa-ux-ava-active #formAva table {
@@ -636,7 +636,7 @@ body.sigaa-ux-ava-active .sigaa-ux-ava-backdrop {
 
   body.sigaa-ux-ava-active .sigaa-ux-ava-header-tools {
     gap: 4px !important;
-    font-size: 9px !important;
+    font-size: var(--sigaa-ux-size-xs)!important;
   }
 
   body.sigaa-ux-ava-active .sigaa-ux-ava-toolbar-button {
@@ -650,11 +650,11 @@ body.sigaa-ux-ava-active .sigaa-ux-ava-backdrop {
   }
 
   body.sigaa-ux-ava-active .sigaa-ux-ava-course {
-    font-size: 11px !important;
+    font-size: var(--sigaa-ux-size-sm)!important;
   }
 
   body.sigaa-ux-ava-active .sigaa-ux-ava-course-title {
-    font-size: 12px !important;
+    font-size: var(--sigaa-ux-size-sm)!important;
   }
 
   body.sigaa-ux-ava-active #conteudo {

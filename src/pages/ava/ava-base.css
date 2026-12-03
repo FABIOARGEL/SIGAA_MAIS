@@ -104,7 +104,7 @@ body.sigaa-ux-ava-active #info-sistema h1 {
   padding: 0 !important;
   color: #fbfdfc !important;
   font-size: var(--sigaa-ux-size-lg) !important;
-  font-weight: 800 !important;
+  font-weight: 700 !important;
   letter-spacing: .025em !important;
   line-height: 1.2 !important;
 }
@@ -114,8 +114,8 @@ body.sigaa-ux-ava-active #info-sistema h3 {
   margin: 0 !important;
   padding: 0 !important;
   color: rgba(245,250,247,.78) !important;
-  font-size: 11px !important;
-  font-weight: 450 !important;
+  font-size: var(--sigaa-ux-size-sm)!important;
+  font-weight: 400 !important;
   line-height: 1.35 !important;
 }
 
@@ -146,7 +146,7 @@ body.sigaa-ux-ava-active #info-sistema .sair-sistema a {
   border-radius: var(--sigaa-ux-radius-md) !important;
   background: rgba(255,255,255,.08) !important;
   font-size: var(--sigaa-ux-size-sm) !important;
-  font-weight: 650 !important;
+  font-weight: 700 !important;
   text-decoration: none !important;
 }
 
@@ -182,19 +182,19 @@ body.sigaa-ux-ava-active .sigaa-ux-ava-user-meta p,
 body.sigaa-ux-ava-active .sigaa-ux-ava-user-meta div {
   margin: 0 !important;
   color: inherit !important;
-  font-size: 8px !important;
+  font-size: var(--sigaa-ux-size-xs)!important;
   line-height: 1.1 !important;
 }
 
 body.sigaa-ux-ava-active .sigaa-ux-ava-user-name {
   color: var(--sigaa-ux-ink) !important;
-  font-size: 10px !important;
+  font-size: var(--sigaa-ux-size-xs)!important;
   font-weight: 700 !important;
 }
 
 body.sigaa-ux-ava-active .sigaa-ux-ava-semester {
   color: var(--sigaa-ux-brand-700) !important;
-  font-weight: 750 !important;
+  font-weight: 700 !important;
 }
 
 body.sigaa-ux-ava-active .sigaa-ux-ava-course {
@@ -207,7 +207,7 @@ body.sigaa-ux-ava-active .sigaa-ux-ava-course {
   padding: 0 !important;
   margin: 0 !important;
   color: var(--sigaa-ux-ink) !important;
-  font-size: 12px !important;
+  font-size: var(--sigaa-ux-size-sm)!important;
   line-height: 1.4 !important;
 }
 
@@ -220,14 +220,14 @@ body.sigaa-ux-ava-active .sigaa-ux-ava-course p {
 
 body.sigaa-ux-ava-active .sigaa-ux-ava-course-title {
   color: var(--sigaa-ux-brand-900) !important;
-  font-size: 12px !important;
-  font-weight: 750 !important;
+  font-size: var(--sigaa-ux-size-sm)!important;
+  font-weight: 700 !important;
 }
 
 body.sigaa-ux-ava-active .sigaa-ux-ava-course-detail {
   color: var(--sigaa-ux-muted) !important;
-  font-size: 9px !important;
-  font-weight: 550 !important;
+  font-size: var(--sigaa-ux-size-xs)!important;
+  font-weight: 600 !important;
 }
 
 body.sigaa-ux-ava-active .sigaa-ux-ava-course-actions {
@@ -423,7 +423,7 @@ body.sigaa-ux-ava-active #formMenu .itemMenu {
   color: inherit !important;
   font-family: var(--sigaa-ux-font) !important;
   font-size: var(--sigaa-ux-size-sm) !important;
-  font-weight: 500 !important;
+  font-weight: 600 !important;
   line-height: 1.4 !important;
 }
 
@@ -462,14 +462,14 @@ body.sigaa-ux-ava-active #ultimaNoticia {
 body.sigaa-ux-ava-active #ultimaNoticia h4 {
   margin: 0 0 9px !important;
   color: var(--sigaa-ux-brand-900) !important;
-  font-size: 14px !important;
-  font-weight: 750 !important;
+  font-size: var(--sigaa-ux-size-md)!important;
+  font-weight: 700 !important;
   line-height: 1.45 !important;
 }
 
 body.sigaa-ux-ava-active #ultimaNoticia .conteudoNoticia {
   color: var(--sigaa-ux-ink) !important;
-  font-size: 13px !important;
+  font-size: var(--sigaa-ux-size-base)!important;
   line-height: 1.7 !important;
 }
 
@@ -495,8 +495,8 @@ body.sigaa-ux-ava-active .sigaa-ux-ava-topic-title {
   color: var(--sigaa-ux-brand-900) !important;
   background: var(--sigaa-ux-surface-soft) !important;
   border-bottom: 1px solid var(--sigaa-ux-line) !important;
-  font-size: 14px !important;
-  font-weight: 750 !important;
+  font-size: var(--sigaa-ux-size-md)!important;
+  font-weight: 700 !important;
   line-height: 1.45 !important;
 }
 
@@ -509,9 +509,9 @@ body.sigaa-ux-ava-active .sigaa-ux-ava-topic-content {
   min-width: 0 !important;
   padding: 14px 17px 16px !important;
   color: var(--sigaa-ux-ink) !important;
-  font-size: 13px !important;
+  font-size: var(--sigaa-ux-size-base)!important;
   line-height: 1.7 !important;
-  overflow-wrap: anywhere !important;
+  overflow-wrap: break-word !important;
 }
 
 body.sigaa-ux-ava-active .sigaa-ux-ava-topic-content p {
@@ -540,9 +540,9 @@ body.sigaa-ux-ava-active .sigaa-ux-ava-material img {
 
 body.sigaa-ux-ava-active .sigaa-ux-ava-material a {
   color: var(--sigaa-ux-brand-700) !important;
-  font-weight: 650 !important;
+  font-weight: 700 !important;
   text-decoration: none !important;
-  overflow-wrap: anywhere !important;
+  overflow-wrap: break-word !important;
 }
 
 body.sigaa-ux-ava-active .sigaa-ux-ava-material a:hover {
@@ -555,7 +555,7 @@ body.sigaa-ux-ava-active .sigaa-ux-ava-material-description {
   margin: 0 !important;
   padding-left: 29px !important;
   color: var(--sigaa-ux-muted) !important;
-  font-size: 11px !important;
+  font-size: var(--sigaa-ux-size-sm)!important;
 }
 
 /* PainÃ©is do lado direito: estatÃ­sticas, avisos, enquetes e avaliaÃ§Ãµes. */
@@ -593,8 +593,8 @@ body.sigaa-ux-ava-active .sigaa-ux-ava-side-panel-heading {
   border: 0 !important;
   background: var(--sigaa-ux-brand-50) !important;
   font-family: var(--sigaa-ux-font) !important;
-  font-size: 12px !important;
-  font-weight: 750 !important;
+  font-size: var(--sigaa-ux-size-sm)!important;
+  font-weight: 700 !important;
   cursor: pointer !important;
 }
 
@@ -627,7 +627,7 @@ body.sigaa-ux-ava-active #barraDireita .rich-stglpanel-body {
   padding: 10px !important;
   color: var(--sigaa-ux-ink) !important;
   background: var(--sigaa-ux-surface) !important;
-  font-size: 12px !important;
+  font-size: var(--sigaa-ux-size-sm)!important;
   line-height: 1.6 !important;
 }
 
@@ -650,7 +650,7 @@ body.sigaa-ux-ava-active #barraDireita .progress-bar {
   border: 0 !important;
   border-radius: 9999px !important;
   background: var(--sigaa-ux-brand-700) !important;
-  font-size: 10px !important;
+  font-size: var(--sigaa-ux-size-xs)!important;
   font-weight: 700 !important;
   line-height: 12px !important;
   text-align: center !important;
@@ -718,7 +718,7 @@ body.sigaa-ux-ava-active #rodape {
   padding: 7px 14px !important;
   color: rgba(255,255,255,.78) !important;
   background: var(--sigaa-ux-brand-950) !important;
-  font-size: 10px !important;
+  font-size: var(--sigaa-ux-size-xs)!important;
   text-align: center !important;
 }
 

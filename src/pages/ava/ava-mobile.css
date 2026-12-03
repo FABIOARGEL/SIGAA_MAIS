@@ -74,7 +74,7 @@
     -webkit-tap-highlight-color: transparent !important;
     touch-action: manipulation !important;
     user-select: none !important;
-    font-size: 13px !important;
+    font-size: var(--sigaa-ux-size-base)!important;
     font-weight: 700 !important;
     letter-spacing: 0.04em !important;
     text-transform: uppercase !important;
@@ -139,7 +139,7 @@
   body.sigaa-ux-ava-active .sigaa-ux-ava-section-heading h2 {
     margin: 0 !important;
     color: var(--sigaa-ux-muted) !important;
-    font-size: 11px !important;
+    font-size: var(--sigaa-ux-size-sm)!important;
     font-weight: 700 !important;
     letter-spacing: 0.08em !important;
     text-transform: uppercase !important;
@@ -167,8 +167,8 @@ body.sigaa-ux-ava-active .sigaa-ux-ava-drawer-head {
 body.sigaa-ux-ava-active .sigaa-ux-ava-drawer-head strong {
   flex: 1 1 auto !important;
   color: var(--sigaa-ux-ink) !important;
-  font-size: 17px !important;
-  font-weight: 750 !important;
+  font-size: var(--sigaa-ux-size-lg)!important;
+  font-weight: 700 !important;
   line-height: 1.3 !important;
 }
 
@@ -192,14 +192,14 @@ body.sigaa-ux-ava-active .sigaa-ux-ava-drawer-close > span:not(.sigaa-ux-ava-clo
 @media (max-width: 980px) {
   /* Nome da disciplina com melhor hierarquia */
   body.sigaa-ux-ava-active .sigaa-ux-ava-course-title {
-    font-size: 14px !important;
-    font-weight: 750 !important;
+    font-size: var(--sigaa-ux-size-md)!important;
+    font-weight: 700 !important;
     color: var(--sigaa-ux-brand-900) !important;
     line-height: 1.35 !important;
   }
 
   body.sigaa-ux-ava-active .sigaa-ux-ava-course-detail {
-    font-size: 10px !important;
+    font-size: var(--sigaa-ux-size-xs)!important;
     color: var(--sigaa-ux-muted) !important;
   }
 
@@ -207,7 +207,7 @@ body.sigaa-ux-ava-active .sigaa-ux-ava-drawer-close > span:not(.sigaa-ux-ava-clo
   body.sigaa-ux-ava-active .sigaa-ux-ava-toolbar-button {
     gap: 7px !important;
     padding: 0 13px !important;
-    font-size: 12px !important;
+    font-size: var(--sigaa-ux-size-sm)!important;
     letter-spacing: 0.01em !important;
   }
 }
@@ -416,7 +416,7 @@ body.sigaa-ux-ava-active .sigaa-ux-ava-mobile-brand {
     min-width: 0 !important;
     overflow: hidden !important;
     color: #fff !important;
-    font-size: 14px !important;
+    font-size: var(--sigaa-ux-size-md)!important;
     font-weight: 700 !important;
     line-height: 1.25 !important;
     text-overflow: ellipsis !important;
@@ -519,8 +519,8 @@ body.sigaa-ux-ava-active .sigaa-ux-ava-mobile-brand {
     background: transparent !important;
     box-shadow: none !important;
     color: var(--sigaa-ux-brand-950, #173b32) !important;
-    font-size: 15px !important;
-    font-weight: 750 !important;
+    font-size: var(--sigaa-ux-size-md)!important;
+    font-weight: 700 !important;
     letter-spacing: .04em !important;
     line-height: 1.2 !important;
     text-transform: uppercase !important;
@@ -602,8 +602,8 @@ body.sigaa-ux-ava-active .sigaa-ux-ava-mobile-brand {
     border-radius: 9px !important;
     background: transparent !important;
     color: var(--sigaa-ux-ink, #17221d) !important;
-    font-size: 14px !important;
-    font-weight: 650 !important;
+    font-size: var(--sigaa-ux-size-md)!important;
+    font-weight: 700 !important;
     line-height: 1.35 !important;
     text-align: start !important;
     -webkit-tap-highlight-color: transparent !important;
@@ -677,8 +677,8 @@ body.sigaa-ux-ava-active .sigaa-ux-ava-mobile-brand {
     border-radius: 8px !important;
     background: transparent !important;
     color: var(--sigaa-ux-ink, #27332c) !important;
-    font-size: 13.5px !important;
-    font-weight: 500 !important;
+    font-size: var(--sigaa-ux-size-base)!important;
+    font-weight: 600 !important;
     line-height: 1.4 !important;
     text-decoration: none !important;
     box-sizing: border-box !important;
@@ -770,7 +770,7 @@ body.sigaa-ux-ava-active .sigaa-ux-ava-mobile-brand {
 
   body.sigaa-ux-ava-active #barraEsquerda .sigaa-ux-drawer-account-title {
     padding: 0 12px 8px !important;
-    font-size: 11px !important;
+    font-size: var(--sigaa-ux-size-sm)!important;
     font-weight: 700 !important;
     letter-spacing: 0.05em !important;
     text-transform: uppercase !important;
@@ -795,7 +795,7 @@ body.sigaa-ux-ava-active .sigaa-ux-ava-mobile-brand {
     background: var(--sigaa-ux-surface, #ffffff) !important;
     color: var(--sigaa-ux-ink, #1c1c1c) !important;
     font-family: var(--sigaa-ux-font) !important;
-    font-size: 13.5px !important;
+    font-size: var(--sigaa-ux-size-base)!important;
     font-weight: 600 !important;
     text-align: left !important;
     cursor: pointer !important;

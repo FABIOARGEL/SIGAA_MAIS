@@ -96,7 +96,7 @@
     padding: 5px 12px 5px 8px !important;
     font-family: var(--sigaa-ux-font) !important;
     font-size: var(--sigaa-ux-size-sm) !important;
-    font-weight: 650 !important;
+    font-weight: 700 !important;
     letter-spacing: -.01em !important;
     line-height: 1.2 !important;
     white-space: nowrap !important;
@@ -155,7 +155,7 @@
     box-shadow: var(--sigaa-ux-shadow-sm) !important;
     font-family: var(--sigaa-ux-font) !important;
     font-size: var(--sigaa-ux-size-sm) !important;
-    font-weight: 650 !important;
+    font-weight: 700 !important;
     letter-spacing: -.01em !important;
     line-height: 1.2 !important;
     white-space: nowrap !important;
@@ -287,7 +287,7 @@
     color: var(--sigaa-ux-ink) !important;
     font-family: var(--sigaa-ux-font) !important;
     font-size: var(--sigaa-ux-size-base) !important;
-    font-weight: 500 !important;
+    font-weight: 600 !important;
     line-height: 1.35 !important;
     text-align: left !important;
     white-space: normal !important;
@@ -409,7 +409,7 @@
     background: transparent !important;
     color: #ffffff !important;
     font-family: var(--sigaa-ux-font) !important;
-    font-size: 13px !important;
+    font-size: var(--sigaa-ux-size-base)!important;
     line-height: 1.4 !important;
     padding: 6px 0 !important;
     outline: none !important;
@@ -549,9 +549,9 @@
     background: var(--sigaa-ux-surface) !important;
     color: var(--sigaa-ux-ink) !important;
     font-family: var(--sigaa-ux-font) !important;
-    font-size: 11px !important;
+    font-size: var(--sigaa-ux-size-sm)!important;
     line-height: 1.25 !important;
-    font-weight: 650 !important;
+    font-weight: 700 !important;
     white-space: nowrap !important;
     box-shadow: var(--sigaa-ux-shadow-sm) !important;
     cursor: pointer !important;
