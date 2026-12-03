@@ -480,7 +480,7 @@ body.sigaa-ux-biblioteca-politicas-active #conteudo table.formulario th[style*="
 body.sigaa-ux-biblioteca-politicas-active #conteudo table.formulario > tbody > tr > th,
 body.sigaa-ux-biblioteca-politicas-active #conteudo table.formulario > tbody > tr > td {
   padding: 11px 16px !important;
-  border-bottom: 1px solid var(--sigaa-ux-line) !important;
+  border: 0 !important; border-bottom: 0 !important;
   font-size: var(--sigaa-ux-size-base)!important;
   vertical-align: middle !important;
 }

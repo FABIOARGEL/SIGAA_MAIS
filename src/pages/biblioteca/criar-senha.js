@@ -5,11 +5,19 @@
 (() => {
   "use strict";
 
+  if (
+    document.querySelector("#portal-docente") ||
+    document.querySelector("#baseLayout #formAva") ||
+    document.querySelector("#relatorio-container, #relatorio-paisagem-container")
+  ) {
+    return;
+  }
+
   const form = document.querySelector(
     'form[action*="/biblioteca/circulacao/criarSenhaUsuarioBiblioteca.jsf"]'
   );
   const isBibliotecaSenhaPage =
-    window.location.pathname.includes("/biblioteca/circulacao/criarSenhaUsuarioBiblioteca.jsf") ||
+    (window.location.pathname.includes("/biblioteca/circulacao/criarSenhaUsuarioBiblioteca.jsf") && !document.querySelector("#conteudo form:not(#form_menu_discente)")) ||
     Boolean(form);
 
   if (!isBibliotecaSenhaPage) return;

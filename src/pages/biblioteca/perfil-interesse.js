@@ -5,6 +5,14 @@
 (() => {
   "use strict";
 
+  if (
+    document.querySelector("#portal-docente") ||
+    document.querySelector("#baseLayout #formAva") ||
+    document.querySelector("#relatorio-container, #relatorio-paisagem-container")
+  ) {
+    return;
+  }
+
   const form = document.querySelector(
     '#formMeuPerfilDeInteresse, form[action*="/biblioteca/disseminacao_seletiva_informacao/listaMeuPerfilDeInteresse.jsf"]'
   );

@@ -5,11 +5,19 @@
 (() => {
   "use strict";
 
+  if (
+    document.querySelector("#portal-docente") ||
+    document.querySelector("#baseLayout #formAva") ||
+    document.querySelector("#relatorio-container, #relatorio-paisagem-container")
+  ) {
+    return;
+  }
+
   const form = document.querySelector(
     'form[action*="/biblioteca/circulacao/visualizaMeusEmprestimos.jsf"]'
   );
   const isMeusEmprestimosPage =
-    window.location.pathname.includes("/biblioteca/circulacao/visualizaMeusEmprestimos.jsf") ||
+    (window.location.pathname.includes("/biblioteca/circulacao/visualizaMeusEmprestimos.jsf") && !document.querySelector("#conteudo form:not(#form_menu_discente)")) ||
     Boolean(form);
 
   if (!isMeusEmprestimosPage) return;

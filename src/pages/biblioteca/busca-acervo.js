@@ -5,6 +5,14 @@
 (() => {
   "use strict";
 
+  if (
+    document.querySelector("#portal-docente") ||
+    document.querySelector("#baseLayout #formAva") ||
+    document.querySelector("#relatorio-container, #relatorio-paisagem-container")
+  ) {
+    return;
+  }
+
   const isDetalhesPage = Boolean(
     document.querySelector(
       '#formDetalhesMateriaisInterno, form[action*="/paginaDetalhesMateriaisInterna.jsf"]'
