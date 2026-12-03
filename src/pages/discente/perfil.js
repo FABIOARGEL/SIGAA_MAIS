@@ -5,11 +5,19 @@
 (() => {
   "use strict";
 
+  if (
+    document.querySelector("#portal-docente") ||
+    document.querySelector("#baseLayout #formAva") ||
+    document.querySelector("#relatorio-container, #relatorio-paisagem-container")
+  ) {
+    return;
+  }
+
   const form = document.querySelector(
     'form[action*="/portais/discente/perfil.jsf"]'
   );
   const isPerfilPage =
-    window.location.pathname.includes("/portais/discente/perfil.jsf") ||
+    (window.location.pathname.includes("/portais/discente/perfil.jsf") && !document.querySelector("#conteudo form:not(#form_menu_discente)")) ||
     Boolean(form);
 
   if (!isPerfilPage) return;

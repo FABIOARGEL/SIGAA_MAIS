@@ -34,6 +34,7 @@
     if (EXCLUDED_BODY_CLASSES.some((cls) => document.body.classList.contains(cls))) return true;
     if (EXCLUDED_PATHS.some((part) => window.location.pathname.includes(part))) return true;
     if (document.querySelector("#relatorio-paisagem-container, #relatorio-container, #relatorio")) return true;
+    if (document.querySelector("#baseLayout #formAva, #menuTurmaVirtual, #formAcoesTurma")) return true;
     if (!document.querySelector("#cabecalho") || !document.querySelector("#info-sistema") || !document.querySelector("#painel-usuario")) {
       return true;
     }

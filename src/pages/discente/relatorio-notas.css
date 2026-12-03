@@ -200,6 +200,10 @@ body.sigaa-ux-relatorio-notas-active #identificacao img[src*="celular.jpg"] {
   display: none !important;
 }
 
+body.sigaa-ux-relatorio-notas-active #identificacao tr {
+  border: 0 !important;
+}
+
 body.sigaa-ux-relatorio-notas-active #identificacao th,
 body.sigaa-ux-relatorio-notas-active #identificacao td {
   padding: 4px 10px 4px 0 !important;
@@ -266,6 +270,11 @@ body.sigaa-ux-relatorio-notas-active table.tabelaRelatorio caption {
   display: none !important;
 }
 
+body.sigaa-ux-relatorio-notas-active table.tabelaRelatorio thead tr,
+body.sigaa-ux-relatorio-notas-active table.tabelaRelatorio tfoot tr {
+  border: 0 !important;
+}
+
 body.sigaa-ux-relatorio-notas-active table.tabelaRelatorio thead th {
   padding: 10px 10px !important;
   background: var(--sigaa-ux-surface-soft) !important;
@@ -280,6 +289,7 @@ body.sigaa-ux-relatorio-notas-active table.tabelaRelatorio thead th {
 }
 
 body.sigaa-ux-relatorio-notas-active table.tabelaRelatorio tbody tr {
+  border: 0 !important;
   background: var(--sigaa-ux-surface) !important;
   transition: background var(--sigaa-ux-transition) !important;
 }
@@ -364,9 +374,15 @@ body.sigaa-ux-relatorio-notas-active #relatorio-rodape {
 body.sigaa-ux-relatorio-notas-active #relatorio-rodape table {
   width: 100% !important;
   border-collapse: collapse !important;
+  border: 0 !important;
+}
+
+body.sigaa-ux-relatorio-notas-active #relatorio-rodape tr {
+  border: 0 !important;
 }
 
 body.sigaa-ux-relatorio-notas-active #relatorio-rodape td {
+  border: 0 !important;
   font-family: var(--sigaa-ux-font) !important;
   font-size: var(--sigaa-ux-size-xs) !important;
   color: var(--sigaa-ux-muted) !important;
@@ -409,7 +425,11 @@ body.sigaa-ux-relatorio-notas-active #relatorio-rodape td {
   body.sigaa-ux-relatorio-notas-active #identificacao table,
   body.sigaa-ux-relatorio-notas-active #identificacao tbody,
   body.sigaa-ux-relatorio-notas-active #identificacao tr,
-  body.sigaa-ux-relatorio-notas-active #identificacao th,
+  body.sigaa-ux-relatorio-notas-active #identificacao tr {
+  border: 0 !important;
+}
+
+body.sigaa-ux-relatorio-notas-active #identificacao th,
   body.sigaa-ux-relatorio-notas-active #identificacao td {
     display: block !important;
     width: 100% !important;

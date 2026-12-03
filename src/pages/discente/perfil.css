@@ -450,7 +450,7 @@ body.sigaa-ux-discente-perfil-active #conteudo table.formulario > tbody > tr > t
   padding: 14px 18px !important;
   background: transparent !important;
   border: 0 !important;
-  border-bottom: 1px solid var(--sigaa-ux-line) !important;
+  border: 0 !important; border-bottom: 0 !important;
   color: var(--sigaa-ux-ink) !important;
   font-size: var(--sigaa-ux-size-base)!important;
   line-height: 1.5 !important;
