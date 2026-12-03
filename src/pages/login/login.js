@@ -17,8 +17,12 @@
     viewportMeta.content = "width=device-width, initial-scale=1, minimum-scale=1, viewport-fit=cover";
   }
 
-  // Guarda de execução única
+  // Guarda de página de login e execução única (evita vazar caso logar.do redirecione)
+  if (!document.querySelector('form[name="loginForm"]') && !window.location.pathname.includes("/verTelaLogin.do")) {
+    return;
+  }
   if (!document.body || document.body.classList.contains("sigaa-ux-active")) return;
+  document.documentElement.classList.add("sigaa-ux-document");
   document.body.classList.add("sigaa-ux-active");
 
   const { safeQuery, safeQueryAll, addClass } = SigaaUX.DOM;
@@ -31,6 +35,14 @@
   // Preserva o conteúdo textual original; apenas acrescenta ícone da marca.
   const systemHeader = safeQuery("#info-sistema");
   if (systemHeader && !systemHeader.querySelector(".sigaa-ux-brand-mark")) {
+    const title = systemHeader.querySelector("h1");
+    const subtitle = systemHeader.querySelector("h3");
+    if (title && subtitle && !systemHeader.querySelector(".sigaa-ux-brand-copy")) {
+      const brandCopy = document.createElement("div");
+      brandCopy.className = "sigaa-ux-brand-copy";
+      brandCopy.append(title, subtitle);
+      systemHeader.prepend(brandCopy);
+    }
     systemHeader.prepend(makeIcon("brand", "sigaa-ux-brand-mark"));
     systemHeader.setAttribute(
       "aria-label",

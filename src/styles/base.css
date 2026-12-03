@@ -151,7 +151,7 @@ body.sigaa-ux-discente-active #portal-docente > #painel-erros.sigaa-ux-alert {
   background-image: none !important;
   list-style: none !important;
   color: currentColor !important;
-  font-size: 13px !important;
+  font-size: var(--sigaa-ux-size-base)!important;
   font-weight: 600 !important;
   line-height: 1.45 !important;
 }
@@ -355,7 +355,7 @@ body.sigaa-ux-discente-active #portal-docente > #painel-erros.sigaa-ux-alert {
   color: #f8fbf9 !important;
   font-family: var(--sigaa-ux-font) !important;
   font-size: var(--sigaa-ux-size-sm) !important;
-  font-weight: 650 !important;
+  font-weight: 700 !important;
   line-height: 1.2 !important;
   cursor: pointer !important;
   transition: background var(--sigaa-ux-transition), border-color var(--sigaa-ux-transition) !important;

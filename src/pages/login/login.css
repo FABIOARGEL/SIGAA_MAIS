@@ -20,7 +20,7 @@ body.sigaa-ux-active {
 
 body.sigaa-ux-active a {
   color: var(--sigaa-ux-brand-700) !important;
-  font-weight: 650 !important;
+  font-weight: 700 !important;
   text-decoration: none !important;
   text-underline-offset: 3px !important;
 }
@@ -37,7 +37,7 @@ body.sigaa-ux-active #container {
   display: flex !important;
   flex-direction: column !important;
   width: min(1080px, 100%) !important;
-  max-width: 1080px !important;
+  max-width: 1200px !important;
   min-height: calc(100vh - 68px) !important;
   margin: 0 auto !important;
   padding: 0 !important;
@@ -111,21 +111,28 @@ body.sigaa-ux-active .sigaa-ux-brand-mark img {
   object-fit: contain !important;
 }
 
+body.sigaa-ux-active .sigaa-ux-brand-copy {
+  display: flex !important;
+  flex-direction: column !important;
+  flex: 1 1 auto !important;
+  min-width: 0 !important;
+}
+
 body.sigaa-ux-active #info-sistema h1 {
   margin: 0 !important;
   padding: 0 !important;
   color: #fff !important;
-  font-size: 17px !important;
+  font-size: var(--sigaa-ux-size-lg)!important;
   line-height: 1.25 !important;
-  letter-spacing: .035em !important;
-  font-weight: 800 !important;
+  letter-spacing: 0.03em !important;
+  font-weight: 700 !important;
 }
 
 body.sigaa-ux-active #info-sistema h3 {
   margin: 4px 0 0 !important;
   padding: 0 !important;
   color: rgba(255, 255, 255, .82) !important;
-  font-size: 13px !important;
+  font-size: var(--sigaa-ux-size-base)!important;
   line-height: 1.4 !important;
   font-weight: 400 !important;
 }
@@ -135,6 +142,12 @@ body.sigaa-ux-active #painel-usuario { display: none !important; }
 /* ═══════════════════════════════════════════════════════════════
    CONTEÚDO
    ═══════════════════════════════════════════════════════════════ */
+
+body.sigaa-ux-active #conteudo,
+body.sigaa-ux-active #conteudo * {
+  font-family: var(--sigaa-ux-font) !important;
+  font-variant: normal !important;
+}
 
 body.sigaa-ux-active #conteudo {
   flex: 1 0 auto !important;
@@ -187,11 +200,11 @@ body.sigaa-ux-active .sigaa-ux-warning p {
   width: auto !important;
   margin: 0 !important;
   color: inherit !important;
-  font-size: 13px !important;
+  font-size: var(--sigaa-ux-size-base)!important;
 }
 body.sigaa-ux-active .sigaa-ux-warning p:first-child {
   flex: 0 0 auto !important;
-  font-weight: 800 !important;
+  font-weight: 700 !important;
 }
 
 /* ═══════════════════════════════════════════════════════════════
@@ -288,15 +301,15 @@ body.sigaa-ux-active .sigaa-ux-system-copy {
   width: auto !important;
   min-width: 0 !important;
   max-width: 100% !important;
-  overflow-wrap: anywhere !important;
+  overflow-wrap: break-word !important;
   word-break: normal !important;
 }
 
 body.sigaa-ux-active .sigaa-ux-system-link {
   display: inline-block !important;
-  font-size: 15px !important;
+  font-size: var(--sigaa-ux-size-md)!important;
   line-height: 1.35 !important;
-  font-weight: 750 !important;
+  font-weight: 700 !important;
   white-space: normal !important;
   word-break: normal !important;
 }
@@ -305,7 +318,7 @@ body.sigaa-ux-active .sigaa-ux-system-copy small {
   display: block !important;
   max-width: 100% !important;
   color: var(--sigaa-ux-muted) !important;
-  font-size: 12px !important;
+  font-size: var(--sigaa-ux-size-sm)!important;
   line-height: 1.45 !important;
   overflow-wrap: break-word !important;
 }
@@ -328,7 +341,7 @@ body.sigaa-ux-active .sigaa-ux-recovery {
   border: 1px solid var(--sigaa-ux-line) !important;
   border-radius: var(--sigaa-ux-radius-md) !important;
   color: var(--sigaa-ux-muted) !important;
-  font-size: 12px !important;
+  font-size: var(--sigaa-ux-size-sm)!important;
   line-height: 1.55 !important;
   text-align: center !important;
 }
@@ -352,21 +365,39 @@ body.sigaa-ux-active .sigaa-ux-login-panel {
 }
 
 body.sigaa-ux-active .sigaa-ux-login-panel h3 {
+  display: block !important;
+  float: none !important;
+  width: auto !important;
+  max-width: none !important;
   margin: 0 -27px 20px !important;
   padding: 17px 27px !important;
   background: var(--sigaa-ux-surface-soft) !important;
+  border: 0 !important;
   border-bottom: 1px solid var(--sigaa-ux-line) !important;
+  border-radius: 0 !important;
   color: var(--sigaa-ux-ink) !important;
-  font-size: 18px !important;
+  font-size: var(--sigaa-ux-size-lg)!important;
   line-height: 1.35 !important;
-  font-weight: 760 !important;
+  font-weight: 700 !important;
+  text-align: left !important;
 }
 
-body.sigaa-ux-active .sigaa-ux-login-form { width: 100% !important; margin: 0 !important; }
-
-body.sigaa-ux-active .sigaa-ux-login-form table {
+body.sigaa-ux-active .sigaa-ux-login-form {
   width: 100% !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  background: transparent !important;
   border: 0 !important;
+  box-shadow: none !important;
+}
+
+body.sigaa-ux-active .sigaa-ux-login-form table,
+body.sigaa-ux-active .sigaa-ux-login-form tbody,
+body.sigaa-ux-active .sigaa-ux-login-form tfoot {
+  width: 100% !important;
+  background: transparent !important;
+  border: 0 !important;
+  box-shadow: none !important;
   border-spacing: 0 12px !important;
   border-collapse: separate !important;
 }
@@ -376,15 +407,19 @@ body.sigaa-ux-active .sigaa-ux-login-form tr { background: transparent !importan
 body.sigaa-ux-active .sigaa-ux-login-form th {
   width: 104px !important;
   padding: 5px 13px 5px 0 !important;
+  background: transparent !important;
+  border: 0 !important;
   color: var(--sigaa-ux-ink) !important;
-  font-size: 13px !important;
-  font-weight: 680 !important;
+  font-size: var(--sigaa-ux-size-base)!important;
+  font-weight: 700 !important;
   text-align: left !important;
   vertical-align: middle !important;
 }
 
 body.sigaa-ux-active .sigaa-ux-login-form td {
   padding: 5px 0 !important;
+  background: transparent !important;
+  border: 0 !important;
   text-align: left !important;
 }
 
@@ -398,7 +433,7 @@ body.sigaa-ux-active .sigaa-ux-login-form input[type="password"] {
   border-radius: var(--sigaa-ux-radius-md) !important;
   color: var(--sigaa-ux-ink) !important;
   font-family: inherit !important;
-  font-size: 14px !important;
+  font-size: var(--sigaa-ux-size-md)!important;
   box-shadow: none !important;
   transition: border-color var(--sigaa-ux-transition), box-shadow var(--sigaa-ux-transition) !important;
 }
@@ -429,8 +464,8 @@ body.sigaa-ux-active .sigaa-ux-submit {
   border-radius: var(--sigaa-ux-radius-md) !important;
   color: #fff !important;
   font-family: inherit !important;
-  font-size: 14px !important;
-  font-weight: 750 !important;
+  font-size: var(--sigaa-ux-size-md)!important;
+  font-weight: 700 !important;
   cursor: pointer !important;
   box-shadow: var(--sigaa-ux-shadow-sm) !important;
   transition: background var(--sigaa-ux-transition), transform var(--sigaa-ux-transition), box-shadow var(--sigaa-ux-transition) !important;
@@ -524,19 +559,19 @@ body.sigaa-ux-active .sigaa-ux-registration-copy {
   width: auto !important;
   min-width: 0 !important;
   max-width: 100% !important;
-  overflow-wrap: anywhere !important;
+  overflow-wrap: break-word !important;
   word-break: normal !important;
 }
 
 body.sigaa-ux-active .sigaa-ux-registration-copy strong {
   color: var(--sigaa-ux-ink) !important;
-  font-size: 14px !important;
+  font-size: var(--sigaa-ux-size-md)!important;
   line-height: 1.35 !important;
 }
 
 body.sigaa-ux-active .sigaa-ux-registration-description {
   color: var(--sigaa-ux-muted) !important;
-  font-size: 12px !important;
+  font-size: var(--sigaa-ux-size-sm)!important;
   line-height: 1.45 !important;
   overflow-wrap: break-word !important;
   word-break: normal !important;
@@ -547,7 +582,7 @@ body.sigaa-ux-active .sigaa-ux-registration-link {
   align-items: center !important;
   min-height: 30px !important;
   margin-top: 2px !important;
-  font-size: 12px !important;
+  font-size: var(--sigaa-ux-size-sm)!important;
 }
 
 /* ═══════════════════════════════════════════════════════════════
@@ -566,9 +601,9 @@ body.sigaa-ux-active .sigaa-ux-footer {
 body.sigaa-ux-active .sigaa-ux-footer p {
   margin: 0 !important;
   color: inherit !important;
-  font-size: 11px !important;
+  font-size: var(--sigaa-ux-size-sm)!important;
   line-height: 1.6 !important;
-  overflow-wrap: anywhere !important;
+  overflow-wrap: break-word !important;
 }
 
 body.sigaa-ux-active .sigaa-ux-footer a { color: #fff !important; }
@@ -668,8 +703,15 @@ body.sigaa-ux-active .sigaa-ux-footer a { color: #fff !important; }
     width: 26px !important;
     height: 26px !important;
   }
-  body.sigaa-ux-active #info-sistema h1 { font-size: 14px !important; }
-  body.sigaa-ux-active #info-sistema h3 { font-size: 10px !important; }
+  body.sigaa-ux-active .sigaa-ux-brand-copy {
+  display: flex !important;
+  flex-direction: column !important;
+  flex: 1 1 auto !important;
+  min-width: 0 !important;
+}
+
+body.sigaa-ux-active #info-sistema h1 { font-size: var(--sigaa-ux-size-md)!important; }
+  body.sigaa-ux-active #info-sistema h3 { font-size: var(--sigaa-ux-size-sm)!important; }
   body.sigaa-ux-active #conteudo {
     padding: 18px 14px 26px !important;
     min-height: 0 !important;
@@ -681,7 +723,7 @@ body.sigaa-ux-active .sigaa-ux-footer a { color: #fff !important; }
     margin-bottom: 17px !important;
     padding: 12px !important;
   }
-  body.sigaa-ux-active .sigaa-ux-warning p { font-size: 11px !important; white-space: normal !important; }
+  body.sigaa-ux-active .sigaa-ux-warning p { font-size: var(--sigaa-ux-size-sm)!important; white-space: normal !important; }
   body.sigaa-ux-active .sigaa-ux-systems-table tr {
     grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
     gap: 9px !important;
@@ -700,8 +742,8 @@ body.sigaa-ux-active .sigaa-ux-footer a { color: #fff !important; }
     height: 30px !important;
   }
   body.sigaa-ux-active .sigaa-ux-system-icon svg { width: 18px !important; height: 18px !important; }
-  body.sigaa-ux-active .sigaa-ux-system-link { font-size: 12px !important; }
-  body.sigaa-ux-active .sigaa-ux-system-copy small { font-size: 10px !important; }
+  body.sigaa-ux-active .sigaa-ux-system-link { font-size: var(--sigaa-ux-size-sm)!important; }
+  body.sigaa-ux-active .sigaa-ux-system-copy small { font-size: var(--sigaa-ux-size-sm)!important; }
   body.sigaa-ux-active .sigaa-ux-recovery {
     width: 100% !important;
     display: flex !important;
@@ -720,7 +762,7 @@ body.sigaa-ux-active .sigaa-ux-footer a { color: #fff !important; }
   body.sigaa-ux-active .sigaa-ux-login-panel h3 {
     margin: 0 -16px 13px !important;
     padding: 14px 16px !important;
-    font-size: 16px !important;
+    font-size: var(--sigaa-ux-size-lg)!important;
   }
   body.sigaa-ux-active .sigaa-ux-login-form tr { display: block !important; margin-bottom: 7px !important; }
   body.sigaa-ux-active .sigaa-ux-login-form th,
@@ -729,11 +771,11 @@ body.sigaa-ux-active .sigaa-ux-footer a { color: #fff !important; }
     width: 100% !important;
     padding: 3px 0 !important;
   }
-  body.sigaa-ux-active .sigaa-ux-login-form th { font-size: 12px !important; }
+  body.sigaa-ux-active .sigaa-ux-login-form th { font-size: var(--sigaa-ux-size-sm)!important; }
   body.sigaa-ux-active .sigaa-ux-login-form input[type="text"],
   body.sigaa-ux-active .sigaa-ux-login-form input[type="password"] {
     min-height: 46px !important;
-    font-size: 16px !important;
+    font-size: var(--sigaa-ux-size-md)!important;
   }
   body.sigaa-ux-active .sigaa-ux-submit { min-height: 46px !important; }
   body.sigaa-ux-active .sigaa-ux-registration-table tr {
@@ -745,9 +787,9 @@ body.sigaa-ux-active .sigaa-ux-footer a { color: #fff !important; }
     align-items: center !important;
     padding: 13px !important;
   }
-  body.sigaa-ux-active .sigaa-ux-registration-description { font-size: 11px !important; }
+  body.sigaa-ux-active .sigaa-ux-registration-description { font-size: var(--sigaa-ux-size-sm)!important; }
   body.sigaa-ux-active .sigaa-ux-footer { padding: 12px 14px !important; }
-  body.sigaa-ux-active .sigaa-ux-footer p { font-size: 9px !important; }
+  body.sigaa-ux-active .sigaa-ux-footer p { font-size: var(--sigaa-ux-size-sm)!important; }
 }
 
 /* ═══════════════════════════════════════════════════════════════
@@ -781,14 +823,21 @@ body.sigaa-ux-active .sigaa-ux-footer a { color: #fff !important; }
     width: 24px !important;
     height: 24px !important;
   }
-  body.sigaa-ux-active #info-sistema h1 { font-size: 13px !important; }
-  body.sigaa-ux-active #info-sistema h3 { font-size: 9px !important; }
+  body.sigaa-ux-active .sigaa-ux-brand-copy {
+  display: flex !important;
+  flex-direction: column !important;
+  flex: 1 1 auto !important;
+  min-width: 0 !important;
+}
+
+body.sigaa-ux-active #info-sistema h1 { font-size: var(--sigaa-ux-size-base)!important; }
+  body.sigaa-ux-active #info-sistema h3 { font-size: var(--sigaa-ux-size-sm)!important; }
   body.sigaa-ux-active #conteudo { padding: 14px 12px 22px !important; }
   body.sigaa-ux-active .sigaa-ux-warning {
     align-items: flex-start !important;
     padding: 10px !important;
   }
-  body.sigaa-ux-active .sigaa-ux-warning p { font-size: 10px !important; white-space: normal !important; }
+  body.sigaa-ux-active .sigaa-ux-warning p { font-size: var(--sigaa-ux-size-sm)!important; white-space: normal !important; }
   body.sigaa-ux-active .sigaa-ux-systems-table tr {
     grid-template-columns: 1fr !important;
     gap: 8px !important;
@@ -812,7 +861,7 @@ body.sigaa-ux-active .sigaa-ux-footer a { color: #fff !important; }
   body.sigaa-ux-active .sigaa-ux-login-panel h3 {
     margin: 0 -13px 12px !important;
     padding: 13px !important;
-    font-size: 15px !important;
+    font-size: var(--sigaa-ux-size-md)!important;
   }
   body.sigaa-ux-active .sigaa-ux-login-form tr { display: block !important; margin-bottom: 7px !important; }
   body.sigaa-ux-active .sigaa-ux-login-form th,
@@ -824,7 +873,7 @@ body.sigaa-ux-active .sigaa-ux-footer a { color: #fff !important; }
   body.sigaa-ux-active .sigaa-ux-login-form input[type="text"],
   body.sigaa-ux-active .sigaa-ux-login-form input[type="password"] {
     min-height: 45px !important;
-    font-size: 16px !important;
+    font-size: var(--sigaa-ux-size-md)!important;
   }
   body.sigaa-ux-active .sigaa-ux-registration-table tr {
     grid-template-columns: 1fr !important;
