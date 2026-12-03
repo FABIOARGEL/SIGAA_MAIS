@@ -23,6 +23,8 @@
     const header = safeQuery("#relatorio-cabecalho");
     if (!header || header.dataset.sigaaUxReady === "1") return;
     header.dataset.sigaaUxReady = "1";
+    header.setAttribute("role", "banner");
+    header.setAttribute("aria-label", "Cabeçalho do atestado de matrícula");
 
     const backLink = safeQuery("#ufrn a", header);
     const backHref = (backLink && backLink.getAttribute("href")) || "/sigaa/verPortalDiscente.do";
@@ -93,6 +95,11 @@
   }
 
   function enhanceMatriculas() {
+    const ident = safeQuery("#identificacao");
+    if (ident) {
+      ident.setAttribute("aria-label", "Identificação do discente");
+    }
+
     const table = safeQuery("#matriculas");
     if (!table || table.dataset.sigaaUxReady === "1") return;
     table.dataset.sigaaUxReady = "1";
@@ -119,6 +126,7 @@
     const horario = safeQuery("#horario");
     if (!horario || horario.dataset.sigaaUxReady === "1") return;
     horario.dataset.sigaaUxReady = "1";
+    horario.setAttribute("aria-label", "Tabela de horários");
 
     const wrap = document.createElement("div");
     wrap.className = "sigaa-ux-atestado-horario-wrap";
@@ -159,6 +167,7 @@
 
     const mobileSchedule = document.createElement("div");
     mobileSchedule.className = "sigaa-ux-atestado-horario-mobile";
+    mobileSchedule.setAttribute("aria-label", "Tabela de horários");
 
     dayBuckets.forEach((bucket) => {
       if (!bucket.slots.length) return;
@@ -213,6 +222,8 @@
     const footer = safeQuery("#relatorio-rodape");
     if (!footer || footer.dataset.sigaaUxReady === "1") return;
     footer.dataset.sigaaUxReady = "1";
+    footer.setAttribute("role", "contentinfo");
+    footer.setAttribute("aria-label", "Rodapé do atestado de matrícula");
 
     const backLink = safeQuery(".voltar a", footer);
     if (backLink) {

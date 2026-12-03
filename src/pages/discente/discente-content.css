@@ -257,7 +257,7 @@ body.sigaa-ux-discente-active .sigaa-ux-updates-rotator a:hover {
 body.sigaa-ux-discente-active .sigaa-ux-turmas-panel div[class*="controles"],
 body.sigaa-ux-discente-active .sigaa-ux-turmas-panel .rotator-controls {
   padding: 6px 16px !important;
-  font-size: 0.75rem !important;
+  font-size: var(--sigaa-ux-size-sm)!important;
   color: var(--sigaa-ux-muted) !important;
   background: var(--sigaa-ux-surface) !important;
 }
@@ -279,7 +279,7 @@ body.sigaa-ux-discente-active .sigaa-ux-turmas-panel .rotator-controls a:hover {
 body.sigaa-ux-discente-active .sigaa-ux-comunidades-panel .simple-panel > div,
 body.sigaa-ux-discente-active .sigaa-ux-comunidades-panel > div:not([class*="heading"]):not(h4) {
   padding: 14px 16px !important;
-  font-size: 0.875rem !important;
+  font-size: var(--sigaa-ux-size-md)!important;
   color: #374151 !important;
   font-style: italic !important;
 }
@@ -299,7 +299,7 @@ body.sigaa-ux-discente-active .sigaa-ux-atividades-panel .sigaa-ux-table td img[
 body.sigaa-ux-discente-active .sigaa-ux-forum-panel > .simple-panel > a,
 body.sigaa-ux-discente-active .sigaa-ux-forum-panel a[href*="forum"] {
   display: inline-block !important;
-  font-size: 0.8rem !important;
+  font-size: var(--sigaa-ux-size-sm)!important;
   font-weight: 600 !important;
   color: var(--sigaa-ux-brand-950) !important;
   padding: 5px 12px !important;
@@ -328,7 +328,7 @@ body.sigaa-ux-discente-active .sigaa-ux-forum-panel a[href*="forum"]:hover {
   body.sigaa-ux-discente-active .sigaa-ux-table thead th,
   body.sigaa-ux-discente-active .sigaa-ux-table tbody td {
     padding: 8px 10px !important;
-    font-size: 0.8rem !important;
+    font-size: var(--sigaa-ux-size-sm)!important;
   }
 
   body.sigaa-ux-discente-active .sigaa-ux-btn,
@@ -501,7 +501,7 @@ body.sigaa-ux-discente-active .sigaa-ux-turmas-panel a.rotator-continue {
   min-width: 58px !important;
   padding: 0 10px !important;
   color: var(--sigaa-ux-brand-950) !important;
-  font-size: 0.75rem !important;
+  font-size: var(--sigaa-ux-size-sm)!important;
   font-weight: 600 !important;
   text-decoration: none !important;
   text-transform: none !important;
@@ -697,7 +697,7 @@ body.sigaa-ux-discente-active .sigaa-ux-news-btn-group {
   display: inline-flex !important;
   align-items: center !important;
   gap: 4px !important;
-  font-size: 0.75rem !important;
+  font-size: var(--sigaa-ux-size-sm)!important;
 }
 
 /* Controles modernos de notícias: botões padronizados idênticos ao rotator de turmas */

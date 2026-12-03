@@ -94,7 +94,7 @@ body.sigaa-ux-discente-active .sigaa-ux-collapse-toggle {
   body.sigaa-ux-discente-active .sigaa-ux-collapse-head .sigaa-ux-collapse-label {
     flex: 1 1 auto !important;
     min-width: 0 !important;
-    font-size: 14px !important;
+    font-size: var(--sigaa-ux-size-md)!important;
     font-weight: 700 !important;
     letter-spacing: 0.05em !important;
     line-height: 1.3 !important;
@@ -246,7 +246,7 @@ body.sigaa-ux-discente-active .sigaa-ux-collapse-toggle {
     max-height: none !important;
     box-sizing: border-box !important;
     padding: 16px var(--pad-card) 18px !important;
-    font-size: 14px !important;
+    font-size: var(--sigaa-ux-size-md)!important;
     line-height: 1.55 !important;
     color: var(--sigaa-ux-ink) !important;
     background: transparent !important;
@@ -255,7 +255,7 @@ body.sigaa-ux-discente-active .sigaa-ux-collapse-toggle {
     text-align: left !important;
     white-space: normal !important;
     overflow: visible !important;
-    overflow-wrap: anywhere !important;
+    overflow-wrap: break-word !important;
   }
   /* Qualquer wrapper interno do SIGAA (altura fixa, faixa cinza, overflow) não pode cortar o texto. */
   body.sigaa-ux-discente-active .sigaa-ux-updates-box tr:not(.sigaa-ux-updates-head) *,
@@ -297,7 +297,7 @@ body.sigaa-ux-discente-active .sigaa-ux-collapse-toggle {
     width: 100% !important;
     margin: 0 0 6px !important;
     padding: 0 !important;
-    font-size: 14px !important;
+    font-size: var(--sigaa-ux-size-md)!important;
     line-height: 1.45 !important;
   }
   body.sigaa-ux-discente-active .sigaa-ux-updates-box legend + * { clear: both !important; }
@@ -305,7 +305,7 @@ body.sigaa-ux-discente-active .sigaa-ux-collapse-toggle {
     text-transform: none !important;
     letter-spacing: normal !important;
     font-weight: 400 !important;
-    font-size: 14px !important;
+    font-size: var(--sigaa-ux-size-md)!important;
     line-height: 1.5 !important;
   }
   body.sigaa-ux-discente-active .sigaa-ux-updates-box tr:not(.sigaa-ux-updates-head) legend,
@@ -342,7 +342,7 @@ body.sigaa-ux-discente-active .sigaa-ux-collapse-toggle {
     box-shadow: var(--sigaa-ux-shadow-sm) !important;
     color: var(--sigaa-ux-ink) !important;
     font-family: var(--sigaa-ux-font) !important;
-    font-size: 14px !important;
+    font-size: var(--sigaa-ux-size-md)!important;
     font-weight: 600 !important;
     text-decoration: none !important;
     text-transform: none !important;

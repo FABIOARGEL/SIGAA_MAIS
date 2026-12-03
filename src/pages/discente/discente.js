@@ -114,6 +114,8 @@
       window.location.pathname.includes("/ensino/aviso_falta/discente/form.jsf") ||
       Boolean(document.querySelector('#conteudo form[action*="/ensino/trancamento_matricula/solicitacao.jsf"]:not([id*="form_menu_discente"]):not([name*="form_menu_discente"])')) ||
       window.location.pathname.includes("/ensino/trancamento_matricula/solicitacao.jsf") ||
+      Boolean(document.querySelector('#conteudo form[action*="/ensino/trancamento_programa/lista_trancamentos.jsf"]:not([id*="form_menu_discente"]):not([name*="form_menu_discente"])')) ||
+      window.location.pathname.includes("/ensino/trancamento_programa/lista_trancamentos.jsf") ||
       Boolean(document.querySelector('form#formValidaEmail, form[action*="/graduacao/valida_email/lista_valida_email.jsf"]')) ||
       window.location.pathname.includes("/graduacao/valida_email/lista_valida_email.jsf") ||
       Boolean(document.querySelector('form#novaPergunta, form[action*="/geral/atendimento_aluno/form.jsf"]')) ||

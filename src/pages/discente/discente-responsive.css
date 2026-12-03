@@ -86,7 +86,7 @@
   body.sigaa-ux-discente-active .sigaa-ux-table thead th,
   body.sigaa-ux-discente-active .sigaa-ux-table tbody td {
     padding: 8px 10px !important;
-    font-size: 0.8rem !important;
+    font-size: var(--sigaa-ux-size-sm)!important;
   }
 
   /* Indices acadêmicos: 2 colunas */
@@ -132,7 +132,7 @@
 
   /* Links de ação: área de toque mínima 44px (WCAG 2.5.5) */
   body.sigaa-ux-discente-active .pessoal-docente ul li a {
-    font-size: 0.8rem !important;
+    font-size: var(--sigaa-ux-size-sm)!important;
     padding: 8px 10px !important;
     min-height: 44px !important;
     display: flex !important;
@@ -155,7 +155,7 @@
   }
 
   body.sigaa-ux-discente-active .sigaa-ux-news-title {
-    font-size: 0.7rem !important;
+    font-size: var(--sigaa-ux-size-sm)!important;
     white-space: nowrap !important;
     overflow: hidden !important;
     text-overflow: ellipsis !important;
@@ -168,7 +168,7 @@
     min-height: 44px !important;
     min-width: 44px !important;
     padding: 0 8px !important;
-    font-size: 0.75rem !important;
+    font-size: var(--sigaa-ux-size-sm)!important;
   }
 
   body.sigaa-ux-discente-active .sigaa-ux-news-btn-all {
@@ -186,19 +186,19 @@
   body.sigaa-ux-discente-active .sigaa-ux-table thead th,
   body.sigaa-ux-discente-active .sigaa-ux-table tbody td {
     padding: 6px 8px !important;
-    font-size: 0.75rem !important;
+    font-size: var(--sigaa-ux-size-sm)!important;
     white-space: nowrap !important;
   }
 
   /* ─── Dados Institucionais ─── */
   body.sigaa-ux-discente-active .sigaa-ux-institutional-panel td {
     padding: 6px 10px !important;
-    font-size: 0.75rem !important;
+    font-size: var(--sigaa-ux-size-sm)!important;
   }
 
   body.sigaa-ux-discente-active .sigaa-ux-institutional-panel table table td {
     padding: 4px 6px !important;
-    font-size: 0.7rem !important;
+    font-size: var(--sigaa-ux-size-sm)!important;
   }
 
   /* ─── Quicklinks: 2 colunas ─── */
@@ -217,7 +217,7 @@
 
   /* ─── Cabeçalho "Turmas do Semestre" ─── */
   body.sigaa-ux-discente-active .sigaa-ux-turmas-panel > table > thead th {
-    font-size: 0.75rem !important;
+    font-size: var(--sigaa-ux-size-sm)!important;
     padding: 6px 8px !important;
   }
 
@@ -239,11 +239,11 @@
   }
 
   body.sigaa-ux-discente-active .sigaa-ux-bio-name {
-    font-size: 0.95rem !important;
+    font-size: var(--sigaa-ux-size-md)!important;
   }
 
   body.sigaa-ux-discente-active .sigaa-ux-bio-text {
-    font-size: 0.8rem !important;
+    font-size: var(--sigaa-ux-size-sm)!important;
     line-height: 1.5 !important;
   }
 
@@ -258,11 +258,11 @@
   }
 
   body.sigaa-ux-discente-active .sigaa-ux-indices-value {
-    font-size: 1.1rem !important;
+    font-size: var(--sigaa-ux-size-lg)!important;
   }
 
   body.sigaa-ux-discente-active .sigaa-ux-indices-label {
-    font-size: 0.65rem !important;
+    font-size: var(--sigaa-ux-size-xs)!important;
   }
 }
 

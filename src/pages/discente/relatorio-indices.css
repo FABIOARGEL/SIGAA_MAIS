@@ -14,7 +14,7 @@ body.sigaa-ux-relatorio-indices-active {
 
 body.sigaa-ux-relatorio-indices-active #relatorio-container {
   width: 100% !important;
-  max-width: 1120px !important;
+  max-width: 1200px !important;
   min-width: 0 !important;
   margin: 0 auto !important;
   padding: 20px 16px 40px !important;
@@ -34,7 +34,7 @@ body.sigaa-ux-relatorio-indices-active #relatorio-cabecalho {
   margin: 0 0 18px !important;
   padding: 16px 20px !important;
   background: var(--sigaa-ux-brand-950) !important;
-  color: var(--sigaa-ux-surface) !important;
+  color: #ffffff !important;
   border: 0 !important;
   border-radius: var(--sigaa-ux-radius-lg) !important;
   box-shadow: var(--sigaa-ux-shadow-sm) !important;
@@ -83,7 +83,7 @@ body.sigaa-ux-relatorio-indices-active .sigaa-ux-indices-brand-title {
   margin: 0 !important;
   font-size: var(--sigaa-ux-size-lg) !important;
   font-weight: 700 !important;
-  color: var(--sigaa-ux-surface) !important;
+  color: #ffffff !important;
   line-height: 1.25 !important;
 }
 
@@ -120,7 +120,7 @@ body.sigaa-ux-relatorio-indices-active .sigaa-ux-indices-btn {
 body.sigaa-ux-relatorio-indices-active .sigaa-ux-indices-btn.is-header {
   border: 1px solid rgba(255, 255, 255, 0.25) !important;
   background: rgba(255, 255, 255, 0.12) !important;
-  color: var(--sigaa-ux-surface) !important;
+  color: #ffffff !important;
 }
 
 body.sigaa-ux-relatorio-indices-active .sigaa-ux-indices-btn.is-header:hover {
@@ -146,7 +146,7 @@ body.sigaa-ux-relatorio-indices-active .sigaa-ux-indices-btn:focus-visible {
 }
 
 body.sigaa-ux-relatorio-indices-active .sigaa-ux-indices-btn.is-header:focus-visible {
-  outline: 2px solid var(--sigaa-ux-surface) !important;
+  outline: 2px solid #ffffff !important;
   outline-offset: 2px !important;
 }
 
@@ -207,7 +207,7 @@ body.sigaa-ux-relatorio-indices-active #relatorio > h2 {
   border: 0 !important;
   border-radius: var(--sigaa-ux-radius-md) !important;
   background: var(--sigaa-ux-brand-950) !important;
-  color: var(--sigaa-ux-surface) !important;
+  color: #ffffff !important;
   font-family: var(--sigaa-ux-font) !important;
   font-size: var(--sigaa-ux-size-md) !important;
   font-weight: 700 !important;
@@ -234,7 +234,7 @@ body.sigaa-ux-relatorio-indices-active table.tabelaRelatorio thead th {
   border: 0 !important;
   border-bottom: 1px solid var(--sigaa-ux-line) !important;
   font-family: var(--sigaa-ux-font) !important;
-  font-size: 11px !important;
+  font-size: var(--sigaa-ux-size-xs) !important;
   font-weight: 700 !important;
   text-transform: uppercase !important;
   letter-spacing: 0.03em !important;
@@ -360,7 +360,7 @@ body.sigaa-ux-relatorio-indices-active #panelHeader {
   padding: 12px 44px 12px 16px !important;
   background: var(--sigaa-ux-brand-950) !important;
   background-image: none !important;
-  color: var(--sigaa-ux-surface) !important;
+  color: #ffffff !important;
   font-family: var(--sigaa-ux-font) !important;
   font-size: var(--sigaa-ux-size-sm) !important;
   font-weight: 700 !important;
@@ -433,7 +433,7 @@ body.sigaa-ux-relatorio-indices-active #relatorio-rodape td {
 
   body.sigaa-ux-relatorio-indices-active #identificacao th {
     margin-top: 6px !important;
-    font-size: 11px !important;
+    font-size: var(--sigaa-ux-size-xs) !important;
   }
 
   body.sigaa-ux-relatorio-indices-active .sigaa-ux-indices-chart-table,
@@ -491,4 +491,105 @@ body.sigaa-ux-relatorio-indices-active #relatorio-rodape td {
   body.sigaa-ux-relatorio-indices-active #relatorio-rodape .naoImprimir {
     display: none !important;
   }
+}
+
+/* ── Modo Escuro ─────────────────────────────────────────────────────────── */
+html[data-sigaa-ux-theme="dark"] body.sigaa-ux-relatorio-indices-active .sigaa-ux-indices-btn.is-surface:hover {
+  color: #ffffff !important;
+  border-color: var(--sigaa-ux-brand-500) !important;
+}
+
+html[data-sigaa-ux-theme="dark"] body.sigaa-ux-relatorio-indices-active .sigaa-ux-indices-btn svg {
+  color: #ffffff !important;
+  stroke: #ffffff !important;
+}
+
+html[data-sigaa-ux-theme="dark"] body.sigaa-ux-relatorio-indices-active :is(
+  table.tabelaRelatorio:not(#tabelaDescricao) tbody td:first-child,
+  #tabelaDescricao tbody td:first-child,
+  table.tabelaRelatorio:not(#tabelaDescricao) tbody td:last-child,
+  #autenticacao h4,
+  #autenticacao .autenticacao
+) {
+  color: #f2f3f5 !important;
+}
+
+html[data-sigaa-ux-theme="dark"] body.sigaa-ux-relatorio-indices-active :is(#panelContentDiv, #panelContentDiv p, #panelContentDiv td) {
+  color: var(--sigaa-ux-ink) !important;
+}
+
+/* ── Alto Contraste ──────────────────────────────────────────────────────── */
+html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-relatorio-indices-active,
+html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-relatorio-indices-active #relatorio-container {
+  background: #000000 !important;
+  color: #ffffff !important;
+}
+
+html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-relatorio-indices-active :is(
+  #relatorio-cabecalho,
+  #identificacao,
+  #relatorio > h2,
+  table.tabelaRelatorio,
+  .sigaa-ux-indices-chart-table,
+  #autenticacao,
+  #panelContentDiv,
+  #relatorio-rodape
+) {
+  background: #000000 !important;
+  color: #ffffff !important;
+  border: 1.5px solid #ffffff !important;
+  box-shadow: none !important;
+}
+
+html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-relatorio-indices-active #panelHeader {
+  background: #000000 !important;
+  color: #ffffff !important;
+  border-bottom: 1.5px solid #ffffff !important;
+}
+
+html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-relatorio-indices-active :is(
+  .sigaa-ux-indices-brand-title,
+  .sigaa-ux-indices-brand-sub,
+  #identificacao th,
+  #identificacao td,
+  table.tabelaRelatorio tbody td,
+  table.tabelaRelatorio:not(#tabelaDescricao) tbody td:first-child,
+  #tabelaDescricao tbody td:first-child,
+  table.tabelaRelatorio:not(#tabelaDescricao) tbody td:last-child,
+  .sigaa-ux-indices-chart-table td,
+  .sigaa-ux-indices-chart-table center,
+  #autenticacao h4,
+  #autenticacao p,
+  #panelContentDiv p,
+  #panelContentDiv td,
+  #relatorio-rodape td
+) {
+  color: #ffffff !important;
+}
+
+html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-relatorio-indices-active #autenticacao .autenticacao {
+  color: #ffd60a !important;
+}
+
+html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-relatorio-indices-active :is(table.tabelaRelatorio thead th, table.tabelaRelatorio tbody tr, table.tabelaRelatorio tbody td, .sigaa-ux-indices-chart-table table td) {
+  background: #000000 !important;
+  color: #ffffff !important;
+  border-color: rgba(255, 255, 255, 0.45) !important;
+}
+
+html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-relatorio-indices-active .sigaa-ux-indices-btn {
+  background: #000000 !important;
+  color: #ffd60a !important;
+  border: 1.5px solid #ffffff !important;
+}
+
+html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-relatorio-indices-active .sigaa-ux-indices-btn:hover {
+  background: #1a1a1a !important;
+  border-color: #ffd60a !important;
+  color: #ffd60a !important;
+}
+
+html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-relatorio-indices-active .sigaa-ux-indices-btn svg {
+  color: #ffffff !important;
+  stroke: #ffffff !important;
 }

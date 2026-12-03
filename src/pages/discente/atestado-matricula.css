@@ -14,7 +14,7 @@ body.sigaa-ux-atestado-matricula-active {
 
 body.sigaa-ux-atestado-matricula-active #relatorio-container {
   width: 100% !important;
-  max-width: 1120px !important;
+  max-width: 1200px !important;
   min-width: 0 !important;
   margin: 0 auto !important;
   padding: 20px 16px 40px !important;
@@ -34,7 +34,7 @@ body.sigaa-ux-atestado-matricula-active #relatorio-cabecalho {
   margin: 0 0 18px !important;
   padding: 16px 20px !important;
   background: var(--sigaa-ux-brand-950) !important;
-  color: var(--sigaa-ux-surface) !important;
+  color: #ffffff !important;
   border: 0 !important;
   border-radius: var(--sigaa-ux-radius-lg) !important;
   box-shadow: var(--sigaa-ux-shadow-sm) !important;
@@ -83,7 +83,7 @@ body.sigaa-ux-atestado-matricula-active .sigaa-ux-atestado-brand-title {
   margin: 0 !important;
   font-size: var(--sigaa-ux-size-lg) !important;
   font-weight: 700 !important;
-  color: var(--sigaa-ux-surface) !important;
+  color: #ffffff !important;
   line-height: 1.25 !important;
 }
 
@@ -120,7 +120,7 @@ body.sigaa-ux-atestado-matricula-active .sigaa-ux-atestado-btn {
 body.sigaa-ux-atestado-matricula-active .sigaa-ux-atestado-btn.is-header {
   border: 1px solid rgba(255, 255, 255, 0.25) !important;
   background: rgba(255, 255, 255, 0.12) !important;
-  color: var(--sigaa-ux-surface) !important;
+  color: #ffffff !important;
 }
 
 body.sigaa-ux-atestado-matricula-active .sigaa-ux-atestado-btn.is-header:hover {
@@ -146,7 +146,7 @@ body.sigaa-ux-atestado-matricula-active .sigaa-ux-atestado-btn:focus-visible {
 }
 
 body.sigaa-ux-atestado-matricula-active .sigaa-ux-atestado-btn.is-header:focus-visible {
-  outline: 2px solid var(--sigaa-ux-surface) !important;
+  outline: 2px solid #ffffff !important;
   outline-offset: 2px !important;
 }
 
@@ -175,7 +175,7 @@ body.sigaa-ux-atestado-matricula-active #relatorio > h3 {
   border: 0 !important;
   background: transparent !important;
   font-family: var(--sigaa-ux-font) !important;
-  font-size: 20px !important;
+  font-size: var(--sigaa-ux-size-lg) !important;
   font-weight: 700 !important;
   font-variant: normal !important;
   text-transform: none !important;
@@ -209,7 +209,7 @@ body.sigaa-ux-atestado-matricula-active #relatorio > h4 {
   border: 0 !important;
   border-radius: var(--sigaa-ux-radius-md) !important;
   background: var(--sigaa-ux-brand-950) !important;
-  color: var(--sigaa-ux-surface) !important;
+  color: #ffffff !important;
   font-family: var(--sigaa-ux-font) !important;
   font-size: var(--sigaa-ux-size-md) !important;
   font-weight: 700 !important;
@@ -237,7 +237,7 @@ body.sigaa-ux-atestado-matricula-active #matriculas thead th {
   border: 0 !important;
   border-bottom: 1px solid var(--sigaa-ux-line) !important;
   font-family: var(--sigaa-ux-font) !important;
-  font-size: 11px !important;
+  font-size: var(--sigaa-ux-size-xs) !important;
   font-weight: 700 !important;
   text-transform: uppercase !important;
   letter-spacing: 0.03em !important;
@@ -303,9 +303,9 @@ body.sigaa-ux-atestado-matricula-active .sigaa-ux-status-pill {
   justify-content: center !important;
   padding: 3px 10px !important;
   border-radius: 9999px !important;
-  font-size: 11px !important;
+  font-size: var(--sigaa-ux-size-xs) !important;
   font-weight: 700 !important;
-  letter-spacing: 0.02em !important;
+  letter-spacing: normal !important;
   white-space: nowrap !important;
 }
 
@@ -352,7 +352,7 @@ body.sigaa-ux-atestado-matricula-active #horario tr.titulo td {
   background: var(--sigaa-ux-surface-soft) !important;
   color: var(--sigaa-ux-muted) !important;
   font-family: var(--sigaa-ux-font) !important;
-  font-size: 11px !important;
+  font-size: var(--sigaa-ux-size-xs) !important;
   font-weight: 700 !important;
   text-transform: uppercase !important;
   padding: 10px 8px !important;
@@ -392,7 +392,7 @@ body.sigaa-ux-atestado-matricula-active .sigaa-ux-horario-slot-info span.sigaa-u
   color: var(--sigaa-ux-brand-950) !important;
   border: 1px solid var(--sigaa-ux-brand-200) !important;
   font-weight: 700 !important;
-  font-size: 11px !important;
+  font-size: var(--sigaa-ux-size-xs) !important;
 }
 
 /* Autenticação e Rodapé */
@@ -426,7 +426,7 @@ body.sigaa-ux-atestado-matricula-active #autenticacao p {
 body.sigaa-ux-atestado-matricula-active #autenticacao p span {
   color: var(--sigaa-ux-brand-950) !important;
   font-weight: 700 !important;
-  overflow-wrap: anywhere !important;
+  overflow-wrap: break-word !important;
 }
 
 body.sigaa-ux-atestado-matricula-active #relatorio-rodape {
@@ -574,7 +574,7 @@ body.sigaa-ux-atestado-matricula-active #relatorio-rodape td {
 
   body.sigaa-ux-atestado-matricula-active #matriculas tbody td.horario {
     border-right: 0 !important;
-    font-size: 11px !important;
+    font-size: var(--sigaa-ux-size-xs) !important;
   }
 
   body.sigaa-ux-atestado-matricula-active #matriculas tbody td.turma::before,
@@ -582,7 +582,7 @@ body.sigaa-ux-atestado-matricula-active #relatorio-rodape td {
     content: attr(data-label) !important;
     display: block !important;
     margin-bottom: 2px !important;
-    font-size: 10px !important;
+    font-size: var(--sigaa-ux-size-xs) !important;
     font-weight: 700 !important;
     color: var(--sigaa-ux-muted) !important;
     text-transform: uppercase !important;
@@ -634,7 +634,7 @@ body.sigaa-ux-atestado-matricula-active #relatorio-rodape td {
 
   body.sigaa-ux-atestado-matricula-active .sigaa-ux-horario-slot-time {
     flex: 0 0 auto !important;
-    font-size: 11.5px !important;
+    font-size: var(--sigaa-ux-size-sm) !important;
     font-weight: 700 !important;
     color: var(--sigaa-ux-ink) !important;
     font-variant-numeric: tabular-nums !important;
@@ -651,7 +651,7 @@ body.sigaa-ux-atestado-matricula-active #relatorio-rodape td {
   }
 
   body.sigaa-ux-atestado-matricula-active .sigaa-ux-horario-slot-name {
-    font-size: 11.5px !important;
+    font-size: var(--sigaa-ux-size-sm) !important;
     font-weight: 600 !important;
     color: var(--sigaa-ux-muted) !important;
     line-height: 1.3 !important;
@@ -690,5 +690,154 @@ body.sigaa-ux-atestado-matricula-active #relatorio-rodape td {
   body.sigaa-ux-atestado-matricula-active #relatorio-rodape .voltar,
   body.sigaa-ux-atestado-matricula-active #relatorio-rodape .naoImprimir {
     display: none !important;
+  }
+}
+
+/* ── Modo Escuro ─────────────────────────────────────────────────────────── */
+html[data-sigaa-ux-theme="dark"] body.sigaa-ux-atestado-matricula-active .sigaa-ux-atestado-btn.is-surface:hover {
+  color: #ffffff !important;
+  border-color: var(--sigaa-ux-brand-500) !important;
+}
+
+html[data-sigaa-ux-theme="dark"] body.sigaa-ux-atestado-matricula-active .sigaa-ux-atestado-btn svg {
+  color: #ffffff !important;
+  stroke: #ffffff !important;
+}
+
+html[data-sigaa-ux-theme="dark"] body.sigaa-ux-atestado-matricula-active :is(
+  #matriculas td.codigo,
+  #autenticacao h4,
+  #autenticacao p span,
+  .sigaa-ux-horario-day-head
+) {
+  color: #f2f3f5 !important;
+}
+
+html[data-sigaa-ux-theme="dark"] body.sigaa-ux-atestado-matricula-active :is(
+  .sigaa-ux-status-pill.is-enrolled,
+  #horario span.sigaa-ux-horario-filled,
+  .sigaa-ux-horario-slot-info span.sigaa-ux-horario-filled
+) {
+  background: rgba(27, 158, 151, 0.18) !important;
+  color: #f2f3f5 !important;
+  border-color: var(--sigaa-ux-brand-500) !important;
+}
+
+html[data-sigaa-ux-theme="dark"] body.sigaa-ux-atestado-matricula-active .sigaa-ux-status-pill.is-rejected {
+  background: rgba(242, 63, 67, 0.16) !important;
+  color: #fecaca !important;
+  border-color: var(--sigaa-ux-error) !important;
+}
+
+/* ── Alto Contraste ──────────────────────────────────────────────────────── */
+html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-atestado-matricula-active,
+html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-atestado-matricula-active #relatorio-container {
+  background: #000000 !important;
+  color: #ffffff !important;
+}
+
+html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-atestado-matricula-active :is(
+  #relatorio-cabecalho,
+  #identificacao,
+  #relatorio > h4,
+  #matriculas,
+  .sigaa-ux-atestado-horario-wrap,
+  .sigaa-ux-horario-day-card,
+  #autenticacao,
+  #relatorio-rodape
+) {
+  background: #000000 !important;
+  color: #ffffff !important;
+  border: 1.5px solid #ffffff !important;
+  box-shadow: none !important;
+}
+
+html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-atestado-matricula-active :is(
+  .sigaa-ux-atestado-brand-title,
+  .sigaa-ux-atestado-brand-sub,
+  #relatorio > h3,
+  #identificacao td,
+  #matriculas td.codigo,
+  #matriculas .componente,
+  #matriculas .docente,
+  #matriculas .tipoComponente,
+  #matriculas .local,
+  #horario td:first-child,
+  .sigaa-ux-horario-day-head,
+  .sigaa-ux-horario-slot-time,
+  .sigaa-ux-horario-slot-name,
+  #autenticacao h4,
+  #autenticacao p,
+  #relatorio-rodape td
+) {
+  color: #ffffff !important;
+}
+
+html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-atestado-matricula-active #autenticacao p span {
+  color: #ffd60a !important;
+}
+
+html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-atestado-matricula-active :is(
+  #matriculas thead th,
+  #matriculas tbody tr,
+  #matriculas tbody td,
+  #horario,
+  #horario tr.titulo td,
+  #horario td,
+  .sigaa-ux-horario-day-head,
+  .sigaa-ux-horario-slot
+) {
+  background: #000000 !important;
+  color: #ffffff !important;
+  border-color: rgba(255, 255, 255, 0.45) !important;
+}
+
+html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-atestado-matricula-active .sigaa-ux-atestado-btn {
+  background: #000000 !important;
+  color: #ffd60a !important;
+  border: 1.5px solid #ffffff !important;
+}
+
+html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-atestado-matricula-active .sigaa-ux-atestado-btn:hover {
+  background: #1a1a1a !important;
+  border-color: #ffd60a !important;
+  color: #ffd60a !important;
+}
+
+html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-atestado-matricula-active .sigaa-ux-atestado-btn svg {
+  color: #ffffff !important;
+  stroke: #ffffff !important;
+}
+
+html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-atestado-matricula-active :is(
+  .sigaa-ux-status-pill,
+  #horario span.sigaa-ux-horario-filled,
+  .sigaa-ux-horario-slot-info span.sigaa-ux-horario-filled
+) {
+  background: #000000 !important;
+  color: #ffffff !important;
+  border: 1.5px solid #ffffff !important;
+}
+
+html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-atestado-matricula-active .sigaa-ux-status-pill.is-rejected {
+  color: #ff6b6b !important;
+  border-color: #ff6b6b !important;
+}
+
+@media (max-width: 768px) {
+  html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-atestado-matricula-active #matriculas {
+    border: 0 !important;
+  }
+
+  html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-atestado-matricula-active #matriculas tbody tr {
+    border: 1.5px solid #ffffff !important;
+  }
+
+  html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-atestado-matricula-active #matriculas tbody td.codigo,
+  html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-atestado-matricula-active #matriculas tbody td.status,
+  html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-atestado-matricula-active #matriculas tbody td.turma::before,
+  html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-atestado-matricula-active #matriculas tbody td.horario::before {
+    background: #000000 !important;
+    color: #ffffff !important;
   }
 }

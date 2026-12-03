@@ -95,7 +95,7 @@
     overflow: hidden !important;
     color: #fff !important;
     font-family: var(--sigaa-ux-font, 'Poppins', system-ui, sans-serif) !important;
-    font-size: 14px !important;
+    font-size: var(--sigaa-ux-size-md)!important;
     font-weight: 700 !important;
     line-height: 1.25 !important;
     text-overflow: ellipsis !important;
@@ -245,8 +245,8 @@
     margin: 0 !important;
     color: var(--sigaa-ux-ink, #17221d) !important;
     font-family: var(--sigaa-ux-font, 'Poppins', system-ui, sans-serif) !important;
-    font-size: 17px !important;
-    font-weight: 750 !important;
+    font-size: var(--sigaa-ux-size-lg)!important;
+    font-weight: 700 !important;
     line-height: 1.3 !important;
   }
 
@@ -312,7 +312,7 @@
     background: var(--sigaa-ux-canvas, #f6f8f6) !important;
     color: var(--sigaa-ux-ink, #17221d) !important;
     font-family: var(--sigaa-ux-font, 'Poppins', system-ui, sans-serif) !important;
-    font-size: 14px !important;
+    font-size: var(--sigaa-ux-size-md)!important;
   }
 
   :is(body.sigaa-ux-active[data-sigaa-ux-mobile-nav-ready="1"], body.sigaa-ux-discente-active, body.sigaa-ux-extensao-planos-active, body.sigaa-ux-extensao-atividades-active, body.sigaa-ux-extensao-relatorios-active, body.sigaa-ux-extensao-documentos-active, body.sigaa-ux-extensao-area-interna-active, body.sigaa-ux-extensao-view-curso-active, body.sigaa-ux-monitoria-projetos-active, body.sigaa-ux-monitoria-meus-projetos-active, body.sigaa-ux-monitoria-relatorios-active, body.sigaa-ux-monitoria-documentos-active, body.sigaa-ux-monitoria-eipe-active, body.sigaa-ux-acoes-view-active, body.sigaa-ux-projetos-planos-active, body.sigaa-ux-projetos-certificados-active, body.sigaa-ux-biblioteca-senha-active, body.sigaa-ux-biblioteca-acervo-active, body.sigaa-ux-biblioteca-detalhes-active, body.sigaa-ux-estagio-mural-active, body.sigaa-ux-estagio-convenios-active, body.sigaa-ux-relacoes-editais-active, body.sigaa-ux-relacoes-inscricoes-active, body.sigaa-ux-cv-buscar-active, body.sigaa-ux-cv-visualizar-active, body.sigaa-ux-ensino-aviso-falta-active, body.sigaa-ux-graduacao-valida-email-active, body.sigaa-ux-geral-atendimento-active, body.sigaa-ux-graduacao-forum-active, body.sigaa-ux-graduacao-forum-mostrar-active, body.sigaa-ux-prodocente-acervo-active, body.sigaa-ux-stricto-defesas-active, body.sigaa-ux-sae-grupos-active, body.sigaa-ux-sae-medica-active, body.sigaa-ux-sae-adesoes-active, body.sigaa-ux-sae-apresentacao-active, body.sigaa-ux-extrator-lista-active, body.sigaa-ux-geral-cursos-active, body.sigaa-ux-geral-unidades-active, body.sigaa-ux-calendario-academico-active, body.sigaa-ux-atividade-campo-active, body.sigaa-ux-geral-componentes-active, body.sigaa-ux-graduacao-componentes-active, body.sigaa-ux-graduacao-componente-view-active, body.sigaa-ux-geral-estruturas-active, body.sigaa-ux-geral-estrutura-resumo-active, body.sigaa-ux-ensino-turmas-active) .sigaa-ux-drawer-search-input:focus {
@@ -344,7 +344,7 @@
     border-radius: 10px !important;
     background: var(--sigaa-ux-surface-soft, #f5f7f5) !important;
     color: var(--sigaa-ux-muted, #66736c) !important;
-    font-size: 13px !important;
+    font-size: var(--sigaa-ux-size-base)!important;
     line-height: 1.5 !important;
   }
 
@@ -368,8 +368,8 @@
     background: transparent !important;
     color: var(--sigaa-ux-ink, #17221d) !important;
     font-family: var(--sigaa-ux-font, 'Poppins', system-ui, sans-serif) !important;
-    font-size: 14px !important;
-    font-weight: 650 !important;
+    font-size: var(--sigaa-ux-size-md)!important;
+    font-weight: 700 !important;
     line-height: 1.35 !important;
     text-align: start !important;
     cursor: pointer !important;
@@ -457,8 +457,8 @@
     background: transparent !important;
     color: var(--sigaa-ux-ink, #27332c) !important;
     font-family: var(--sigaa-ux-font, 'Poppins', system-ui, sans-serif) !important;
-    font-size: 13.5px !important;
-    font-weight: 500 !important;
+    font-size: var(--sigaa-ux-size-base)!important;
+    font-weight: 600 !important;
     line-height: 1.4 !important;
     text-align: start !important;
     text-decoration: none !important;
@@ -483,14 +483,14 @@
   :is(body.sigaa-ux-active[data-sigaa-ux-mobile-nav-ready="1"], body.sigaa-ux-discente-active, body.sigaa-ux-extensao-planos-active, body.sigaa-ux-extensao-atividades-active, body.sigaa-ux-extensao-relatorios-active, body.sigaa-ux-extensao-documentos-active, body.sigaa-ux-extensao-area-interna-active, body.sigaa-ux-extensao-view-curso-active, body.sigaa-ux-monitoria-projetos-active, body.sigaa-ux-monitoria-meus-projetos-active, body.sigaa-ux-monitoria-relatorios-active, body.sigaa-ux-monitoria-documentos-active, body.sigaa-ux-monitoria-eipe-active, body.sigaa-ux-acoes-view-active, body.sigaa-ux-projetos-planos-active, body.sigaa-ux-projetos-certificados-active, body.sigaa-ux-biblioteca-senha-active, body.sigaa-ux-biblioteca-acervo-active, body.sigaa-ux-biblioteca-detalhes-active, body.sigaa-ux-estagio-mural-active, body.sigaa-ux-estagio-convenios-active, body.sigaa-ux-relacoes-editais-active, body.sigaa-ux-relacoes-inscricoes-active, body.sigaa-ux-cv-buscar-active, body.sigaa-ux-cv-visualizar-active, body.sigaa-ux-ensino-aviso-falta-active, body.sigaa-ux-graduacao-valida-email-active, body.sigaa-ux-geral-atendimento-active, body.sigaa-ux-graduacao-forum-active, body.sigaa-ux-graduacao-forum-mostrar-active, body.sigaa-ux-prodocente-acervo-active, body.sigaa-ux-stricto-defesas-active, body.sigaa-ux-sae-grupos-active, body.sigaa-ux-sae-medica-active, body.sigaa-ux-sae-adesoes-active, body.sigaa-ux-sae-apresentacao-active, body.sigaa-ux-extrator-lista-active, body.sigaa-ux-geral-cursos-active, body.sigaa-ux-geral-unidades-active, body.sigaa-ux-calendario-academico-active, body.sigaa-ux-atividade-campo-active, body.sigaa-ux-geral-componentes-active, body.sigaa-ux-graduacao-componentes-active, body.sigaa-ux-graduacao-componente-view-active, body.sigaa-ux-geral-estruturas-active, body.sigaa-ux-geral-estrutura-resumo-active, body.sigaa-ux-ensino-turmas-active) .sigaa-ux-drawer-submenu-label {
     flex: 1 1 auto !important;
     min-width: 0 !important;
-    overflow-wrap: anywhere !important;
+    overflow-wrap: break-word !important;
   }
 
   :is(body.sigaa-ux-active[data-sigaa-ux-mobile-nav-ready="1"], body.sigaa-ux-discente-active, body.sigaa-ux-extensao-planos-active, body.sigaa-ux-extensao-atividades-active, body.sigaa-ux-extensao-relatorios-active, body.sigaa-ux-extensao-documentos-active, body.sigaa-ux-extensao-area-interna-active, body.sigaa-ux-extensao-view-curso-active, body.sigaa-ux-monitoria-projetos-active, body.sigaa-ux-monitoria-meus-projetos-active, body.sigaa-ux-monitoria-relatorios-active, body.sigaa-ux-monitoria-documentos-active, body.sigaa-ux-monitoria-eipe-active, body.sigaa-ux-acoes-view-active, body.sigaa-ux-projetos-planos-active, body.sigaa-ux-projetos-certificados-active, body.sigaa-ux-biblioteca-senha-active, body.sigaa-ux-biblioteca-acervo-active, body.sigaa-ux-biblioteca-detalhes-active, body.sigaa-ux-estagio-mural-active, body.sigaa-ux-estagio-convenios-active, body.sigaa-ux-relacoes-editais-active, body.sigaa-ux-relacoes-inscricoes-active, body.sigaa-ux-cv-buscar-active, body.sigaa-ux-cv-visualizar-active, body.sigaa-ux-ensino-aviso-falta-active, body.sigaa-ux-graduacao-valida-email-active, body.sigaa-ux-geral-atendimento-active, body.sigaa-ux-graduacao-forum-active, body.sigaa-ux-graduacao-forum-mostrar-active, body.sigaa-ux-prodocente-acervo-active, body.sigaa-ux-stricto-defesas-active, body.sigaa-ux-sae-grupos-active, body.sigaa-ux-sae-medica-active, body.sigaa-ux-sae-adesoes-active, body.sigaa-ux-sae-apresentacao-active, body.sigaa-ux-extrator-lista-active, body.sigaa-ux-geral-cursos-active, body.sigaa-ux-geral-unidades-active, body.sigaa-ux-calendario-academico-active, body.sigaa-ux-atividade-campo-active, body.sigaa-ux-geral-componentes-active, body.sigaa-ux-graduacao-componentes-active, body.sigaa-ux-graduacao-componente-view-active, body.sigaa-ux-geral-estruturas-active, body.sigaa-ux-geral-estrutura-resumo-active, body.sigaa-ux-ensino-turmas-active) .sigaa-ux-drawer-submenu-chevron {
     flex: 0 0 auto !important;
     margin-inline-start: auto !important;
     color: var(--sigaa-ux-muted, #66736c) !important;
-    font-size: 20px !important;
+    font-size: var(--sigaa-ux-size-lg)!important;
     line-height: 1 !important;
     transition: transform 180ms ease !important;
   }
@@ -508,7 +508,7 @@
   :is(body.sigaa-ux-active[data-sigaa-ux-mobile-nav-ready="1"], body.sigaa-ux-discente-active, body.sigaa-ux-extensao-planos-active, body.sigaa-ux-extensao-atividades-active, body.sigaa-ux-extensao-relatorios-active, body.sigaa-ux-extensao-documentos-active, body.sigaa-ux-extensao-area-interna-active, body.sigaa-ux-extensao-view-curso-active, body.sigaa-ux-monitoria-projetos-active, body.sigaa-ux-monitoria-meus-projetos-active, body.sigaa-ux-monitoria-relatorios-active, body.sigaa-ux-monitoria-documentos-active, body.sigaa-ux-monitoria-eipe-active, body.sigaa-ux-acoes-view-active, body.sigaa-ux-projetos-planos-active, body.sigaa-ux-projetos-certificados-active, body.sigaa-ux-biblioteca-senha-active, body.sigaa-ux-biblioteca-acervo-active, body.sigaa-ux-biblioteca-detalhes-active, body.sigaa-ux-estagio-mural-active, body.sigaa-ux-estagio-convenios-active, body.sigaa-ux-relacoes-editais-active, body.sigaa-ux-relacoes-inscricoes-active, body.sigaa-ux-cv-buscar-active, body.sigaa-ux-cv-visualizar-active, body.sigaa-ux-ensino-aviso-falta-active, body.sigaa-ux-graduacao-valida-email-active, body.sigaa-ux-geral-atendimento-active, body.sigaa-ux-graduacao-forum-active, body.sigaa-ux-graduacao-forum-mostrar-active, body.sigaa-ux-prodocente-acervo-active, body.sigaa-ux-stricto-defesas-active, body.sigaa-ux-sae-grupos-active, body.sigaa-ux-sae-medica-active, body.sigaa-ux-sae-adesoes-active, body.sigaa-ux-sae-apresentacao-active, body.sigaa-ux-extrator-lista-active, body.sigaa-ux-geral-cursos-active, body.sigaa-ux-geral-unidades-active, body.sigaa-ux-calendario-academico-active, body.sigaa-ux-atividade-campo-active, body.sigaa-ux-geral-componentes-active, body.sigaa-ux-graduacao-componentes-active, body.sigaa-ux-graduacao-componente-view-active, body.sigaa-ux-geral-estruturas-active, body.sigaa-ux-geral-estrutura-resumo-active, body.sigaa-ux-ensino-turmas-active) .sigaa-ux-drawer-submenu-loading {
     padding: 10px 9px !important;
     color: var(--sigaa-ux-muted, #66736c) !important;
-    font-size: 12px !important;
+    font-size: var(--sigaa-ux-size-sm)!important;
     line-height: 1.5 !important;
   }
 
@@ -591,8 +591,8 @@
     background: transparent !important;
     box-shadow: none !important;
     color: var(--sigaa-ux-brand-950, #173b32) !important;
-    font-size: 15px !important;
-    font-weight: 750 !important;
+    font-size: var(--sigaa-ux-size-md)!important;
+    font-weight: 700 !important;
     letter-spacing: .04em !important;
     line-height: 1.2 !important;
     text-transform: uppercase !important;
@@ -660,7 +660,7 @@
     background: var(--sigaa-ux-canvas, #f6f8f6) !important;
     color: var(--sigaa-ux-ink, #17221d) !important;
     font-family: var(--sigaa-ux-font, 'Poppins', system-ui, sans-serif) !important;
-    font-size: 14px !important;
+    font-size: var(--sigaa-ux-size-md)!important;
   }
 
   :is(body.sigaa-ux-active[data-sigaa-ux-mobile-nav-ready="1"], body.sigaa-ux-discente-active, body.sigaa-ux-extensao-planos-active, body.sigaa-ux-extensao-atividades-active, body.sigaa-ux-extensao-relatorios-active, body.sigaa-ux-extensao-documentos-active, body.sigaa-ux-extensao-area-interna-active, body.sigaa-ux-extensao-view-curso-active, body.sigaa-ux-monitoria-projetos-active, body.sigaa-ux-monitoria-meus-projetos-active, body.sigaa-ux-monitoria-relatorios-active, body.sigaa-ux-monitoria-documentos-active, body.sigaa-ux-monitoria-eipe-active, body.sigaa-ux-acoes-view-active, body.sigaa-ux-projetos-planos-active, body.sigaa-ux-projetos-certificados-active, body.sigaa-ux-biblioteca-senha-active, body.sigaa-ux-biblioteca-acervo-active, body.sigaa-ux-biblioteca-detalhes-active, body.sigaa-ux-estagio-mural-active, body.sigaa-ux-estagio-convenios-active, body.sigaa-ux-relacoes-editais-active, body.sigaa-ux-relacoes-inscricoes-active, body.sigaa-ux-cv-buscar-active, body.sigaa-ux-cv-visualizar-active, body.sigaa-ux-ensino-aviso-falta-active, body.sigaa-ux-graduacao-valida-email-active, body.sigaa-ux-geral-atendimento-active, body.sigaa-ux-graduacao-forum-active, body.sigaa-ux-graduacao-forum-mostrar-active, body.sigaa-ux-prodocente-acervo-active, body.sigaa-ux-stricto-defesas-active, body.sigaa-ux-sae-grupos-active, body.sigaa-ux-sae-medica-active, body.sigaa-ux-sae-adesoes-active, body.sigaa-ux-sae-apresentacao-active, body.sigaa-ux-extrator-lista-active, body.sigaa-ux-geral-cursos-active, body.sigaa-ux-geral-unidades-active, body.sigaa-ux-calendario-academico-active, body.sigaa-ux-atividade-campo-active, body.sigaa-ux-geral-componentes-active, body.sigaa-ux-graduacao-componentes-active, body.sigaa-ux-graduacao-componente-view-active, body.sigaa-ux-geral-estruturas-active, body.sigaa-ux-geral-estrutura-resumo-active, body.sigaa-ux-ensino-turmas-active) .sigaa-ux-drawer-search-input:focus {
@@ -703,8 +703,8 @@
     background: transparent !important;
     color: var(--sigaa-ux-ink, #17221d) !important;
     font-family: var(--sigaa-ux-font, 'Poppins', system-ui, sans-serif) !important;
-    font-size: 14px !important;
-    font-weight: 650 !important;
+    font-size: var(--sigaa-ux-size-md)!important;
+    font-weight: 700 !important;
     line-height: 1.35 !important;
     text-align: start !important;
     cursor: pointer !important;
@@ -774,8 +774,8 @@
     background: transparent !important;
     color: var(--sigaa-ux-ink, #27332c) !important;
     font-family: var(--sigaa-ux-font, 'Poppins', system-ui, sans-serif) !important;
-    font-size: 13.5px !important;
-    font-weight: 500 !important;
+    font-size: var(--sigaa-ux-size-base)!important;
+    font-weight: 600 !important;
     line-height: 1.4 !important;
     text-align: start !important;
     text-decoration: none !important;
@@ -802,14 +802,14 @@
   :is(body.sigaa-ux-active[data-sigaa-ux-mobile-nav-ready="1"], body.sigaa-ux-discente-active, body.sigaa-ux-extensao-planos-active, body.sigaa-ux-extensao-atividades-active, body.sigaa-ux-extensao-relatorios-active, body.sigaa-ux-extensao-documentos-active, body.sigaa-ux-extensao-area-interna-active, body.sigaa-ux-extensao-view-curso-active, body.sigaa-ux-monitoria-projetos-active, body.sigaa-ux-monitoria-meus-projetos-active, body.sigaa-ux-monitoria-relatorios-active, body.sigaa-ux-monitoria-documentos-active, body.sigaa-ux-monitoria-eipe-active, body.sigaa-ux-acoes-view-active, body.sigaa-ux-projetos-planos-active, body.sigaa-ux-projetos-certificados-active, body.sigaa-ux-biblioteca-senha-active, body.sigaa-ux-biblioteca-acervo-active, body.sigaa-ux-biblioteca-detalhes-active, body.sigaa-ux-estagio-mural-active, body.sigaa-ux-estagio-convenios-active, body.sigaa-ux-relacoes-editais-active, body.sigaa-ux-relacoes-inscricoes-active, body.sigaa-ux-cv-buscar-active, body.sigaa-ux-cv-visualizar-active, body.sigaa-ux-ensino-aviso-falta-active, body.sigaa-ux-graduacao-valida-email-active, body.sigaa-ux-geral-atendimento-active, body.sigaa-ux-graduacao-forum-active, body.sigaa-ux-graduacao-forum-mostrar-active, body.sigaa-ux-prodocente-acervo-active, body.sigaa-ux-stricto-defesas-active, body.sigaa-ux-sae-grupos-active, body.sigaa-ux-sae-medica-active, body.sigaa-ux-sae-adesoes-active, body.sigaa-ux-sae-apresentacao-active, body.sigaa-ux-extrator-lista-active, body.sigaa-ux-geral-cursos-active, body.sigaa-ux-geral-unidades-active, body.sigaa-ux-calendario-academico-active, body.sigaa-ux-atividade-campo-active, body.sigaa-ux-geral-componentes-active, body.sigaa-ux-graduacao-componentes-active, body.sigaa-ux-graduacao-componente-view-active, body.sigaa-ux-geral-estruturas-active, body.sigaa-ux-geral-estrutura-resumo-active, body.sigaa-ux-ensino-turmas-active) .sigaa-ux-drawer-submenu-label {
     flex: 1 1 auto !important;
     min-width: 0 !important;
-    overflow-wrap: anywhere !important;
+    overflow-wrap: break-word !important;
   }
 
   :is(body.sigaa-ux-active[data-sigaa-ux-mobile-nav-ready="1"], body.sigaa-ux-discente-active, body.sigaa-ux-extensao-planos-active, body.sigaa-ux-extensao-atividades-active, body.sigaa-ux-extensao-relatorios-active, body.sigaa-ux-extensao-documentos-active, body.sigaa-ux-extensao-area-interna-active, body.sigaa-ux-extensao-view-curso-active, body.sigaa-ux-monitoria-projetos-active, body.sigaa-ux-monitoria-meus-projetos-active, body.sigaa-ux-monitoria-relatorios-active, body.sigaa-ux-monitoria-documentos-active, body.sigaa-ux-monitoria-eipe-active, body.sigaa-ux-acoes-view-active, body.sigaa-ux-projetos-planos-active, body.sigaa-ux-projetos-certificados-active, body.sigaa-ux-biblioteca-senha-active, body.sigaa-ux-biblioteca-acervo-active, body.sigaa-ux-biblioteca-detalhes-active, body.sigaa-ux-estagio-mural-active, body.sigaa-ux-estagio-convenios-active, body.sigaa-ux-relacoes-editais-active, body.sigaa-ux-relacoes-inscricoes-active, body.sigaa-ux-cv-buscar-active, body.sigaa-ux-cv-visualizar-active, body.sigaa-ux-ensino-aviso-falta-active, body.sigaa-ux-graduacao-valida-email-active, body.sigaa-ux-geral-atendimento-active, body.sigaa-ux-graduacao-forum-active, body.sigaa-ux-graduacao-forum-mostrar-active, body.sigaa-ux-prodocente-acervo-active, body.sigaa-ux-stricto-defesas-active, body.sigaa-ux-sae-grupos-active, body.sigaa-ux-sae-medica-active, body.sigaa-ux-sae-adesoes-active, body.sigaa-ux-sae-apresentacao-active, body.sigaa-ux-extrator-lista-active, body.sigaa-ux-geral-cursos-active, body.sigaa-ux-geral-unidades-active, body.sigaa-ux-calendario-academico-active, body.sigaa-ux-atividade-campo-active, body.sigaa-ux-geral-componentes-active, body.sigaa-ux-graduacao-componentes-active, body.sigaa-ux-graduacao-componente-view-active, body.sigaa-ux-geral-estruturas-active, body.sigaa-ux-geral-estrutura-resumo-active, body.sigaa-ux-ensino-turmas-active) .sigaa-ux-drawer-submenu-chevron {
     flex: 0 0 auto !important;
     margin-inline-start: auto !important;
     color: var(--sigaa-ux-muted, #66736c) !important;
-    font-size: 20px !important;
+    font-size: var(--sigaa-ux-size-lg)!important;
     line-height: 1 !important;
     transition: transform 180ms ease !important;
   }
@@ -838,7 +838,7 @@
 
   html.sigaa-ux-document body[data-sigaa-ux-mobile-nav-ready="1"] .sigaa-ux-drawer-account-title {
     padding: 0 12px 8px !important;
-    font-size: 11px !important;
+    font-size: var(--sigaa-ux-size-sm)!important;
     font-weight: 700 !important;
     letter-spacing: 0.05em !important;
     text-transform: uppercase !important;
@@ -863,7 +863,7 @@
     background: var(--sigaa-ux-surface, #ffffff) !important;
     color: var(--sigaa-ux-ink, #1c1c1c) !important;
     font-family: var(--sigaa-ux-font) !important;
-    font-size: 13.5px !important;
+    font-size: var(--sigaa-ux-size-base)!important;
     font-weight: 600 !important;
     text-align: left !important;
     cursor: pointer !important;

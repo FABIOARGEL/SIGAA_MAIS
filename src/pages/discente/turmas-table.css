@@ -6,7 +6,7 @@
    • Até 1024px a tabela usa `table-layout: fixed` + <colgroup> proporcional
      (44% · 24% · 32%): as três colunas SEMPRE cabem na largura disponível.
    • NÃO há rolagem horizontal (nem `overflow-x`, nem `transform: scale`): o texto
-     quebra dentro das células (`overflow-wrap: anywhere`) e nada é escondido.
+     quebra dentro das células (`overflow-wrap: break-word`) e nada é escondido.
    • Acima de 1024px (desktop) o dimensionamento original é preservado.
    ============================================================================= */
 
@@ -31,7 +31,7 @@ body.sigaa-ux-discente-active table.sigaa-ux-classes-table tbody tr.sigaa-ux-row
 body.sigaa-ux-discente-active table.sigaa-ux-classes-table tbody tr.sigaa-ux-row-group td {
   background: var(--sigaa-ux-brand-50) !important;
   color: var(--sigaa-ux-brand-700) !important;
-  font-size: 12px !important;
+  font-size: var(--sigaa-ux-size-sm)!important;
   font-weight: 700 !important;
   letter-spacing: 0.05em !important;
   text-transform: uppercase !important;
@@ -99,7 +99,7 @@ body.sigaa-ux-discente-active table.sigaa-ux-classes-table tbody tr.sigaa-ux-row
     vertical-align: middle !important;
     white-space: normal !important;
     overflow: visible !important;
-    overflow-wrap: anywhere !important;
+    overflow-wrap: break-word !important;
     word-break: normal !important;
     hyphens: auto;
     border-left: 0 !important;
@@ -113,7 +113,7 @@ body.sigaa-ux-discente-active table.sigaa-ux-classes-table tbody tr.sigaa-ux-row
   }
   body.sigaa-ux-discente-active .sigaa-ux-turmas-panel table.sigaa-ux-classes-table th {
     padding: 11px 8px !important;
-    font-size: 12px !important;
+    font-size: var(--sigaa-ux-size-sm)!important;
     font-weight: 700 !important;
     letter-spacing: 0.02em !important;
     line-height: 1.3 !important;
@@ -125,7 +125,7 @@ body.sigaa-ux-discente-active table.sigaa-ux-classes-table tbody tr.sigaa-ux-row
 
   /* Dados */
   body.sigaa-ux-discente-active .sigaa-ux-turmas-panel table.sigaa-ux-classes-table td {
-    font-size: 13px !important;
+    font-size: var(--sigaa-ux-size-base)!important;
     font-weight: 400 !important;
     line-height: 1.4 !important;
     color: var(--sigaa-ux-ink) !important;
@@ -160,14 +160,14 @@ body.sigaa-ux-discente-active table.sigaa-ux-classes-table tbody tr.sigaa-ux-row
     text-decoration-color: var(--sigaa-ux-brand-200) !important;
     text-decoration-thickness: 1px !important;
     text-underline-offset: 3px !important;
-    overflow-wrap: anywhere !important;
+    overflow-wrap: break-word !important;
   }
 
   /* Linha de semestre ocupa toda a largura da tabela. */
   body.sigaa-ux-discente-active .sigaa-ux-turmas-panel table.sigaa-ux-classes-table tr.sigaa-ux-row-group td {
     width: auto !important;
     padding: 8px !important;
-    font-size: 12px !important;
+    font-size: var(--sigaa-ux-size-sm)!important;
   }
 }
 
@@ -190,7 +190,7 @@ body.sigaa-ux-discente-active table.sigaa-ux-classes-table tbody tr.sigaa-ux-row
     padding-right: 7px !important;
   }
   body.sigaa-ux-discente-active .sigaa-ux-turmas-panel table.sigaa-ux-classes-table td {
-    font-size: 12px !important;
+    font-size: var(--sigaa-ux-size-sm)!important;
   }
 }
 
@@ -201,6 +201,6 @@ body.sigaa-ux-discente-active table.sigaa-ux-classes-table tbody tr.sigaa-ux-row
     padding: 11px 12px !important;
   }
   body.sigaa-ux-discente-active .sigaa-ux-turmas-panel table.sigaa-ux-classes-table td {
-    font-size: 13.5px !important;
+    font-size: var(--sigaa-ux-size-base)!important;
   }
 }

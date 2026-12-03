@@ -118,7 +118,7 @@ body.sigaa-ux-discente-active #info-sistema h1 {
   color: #fbfdfc !important;
   font-size: var(--sigaa-ux-size-lg) !important;
   line-height: 1.2 !important;
-  font-weight: 800 !important;
+  font-weight: 700 !important;
   letter-spacing: .025em !important;
   text-align: left !important;
 }
@@ -129,9 +129,9 @@ body.sigaa-ux-discente-active #info-sistema h3 {
   margin: 0 !important;
   padding: 0 !important;
   color: rgba(245,250,247,.78) !important;
-  font-size: 11px !important;
+  font-size: var(--sigaa-ux-size-sm)!important;
   line-height: 1.35 !important;
-  font-weight: 450 !important;
+  font-weight: 400 !important;
   text-align: left !important;
 }
 
@@ -368,7 +368,7 @@ body.sigaa-ux-discente-active #rodape {
   color: var(--sigaa-ux-muted) !important;
   padding: 14px 16px !important;
   text-align: center !important;
-  font-size: 12px !important;
+  font-size: var(--sigaa-ux-size-sm)!important;
   line-height: 1.5 !important;
 }
 

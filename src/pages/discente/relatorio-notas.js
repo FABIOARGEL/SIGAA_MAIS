@@ -27,6 +27,8 @@
     const header = safeQuery("#relatorio-cabecalho");
     if (!header || header.dataset.sigaaUxReady === "1") return;
     header.dataset.sigaaUxReady = "1";
+    header.setAttribute("role", "banner");
+    header.setAttribute("aria-label", "Cabeçalho do relatório de notas");
 
     const backLink = safeQuery("#ufrn a", header);
     const backHref = (backLink && backLink.getAttribute("href")) || "/sigaa/verPortalDiscente.do";
@@ -82,7 +84,12 @@
   }
 
   function enhanceTables() {
-    safeQueryAll("#relatorio table.tabelaRelatorio").forEach((table) => {
+    const ident = safeQuery("#identificacao");
+    if (ident) {
+      ident.setAttribute("aria-label", "Identificação do discente");
+    }
+
+    safeQueryAll("#relatorio table.tabelaRelatorio").forEach((table, tableIdx) => {
       if (table.dataset.sigaaUxReady === "1") return;
       table.dataset.sigaaUxReady = "1";
 
@@ -95,7 +102,9 @@
       if (periodText) {
         const periodHead = document.createElement("div");
         periodHead.className = "sigaa-ux-notas-period-head";
+        periodHead.id = `sigaa-ux-notas-period-${tableIdx + 1}`;
         periodHead.textContent = `Período ${periodText}`;
+        card.setAttribute("aria-labelledby", periodHead.id);
         card.appendChild(periodHead);
       }
 
@@ -147,6 +156,8 @@
     const footer = safeQuery("#relatorio-rodape");
     if (!footer || footer.dataset.sigaaUxReady === "1") return;
     footer.dataset.sigaaUxReady = "1";
+    footer.setAttribute("role", "contentinfo");
+    footer.setAttribute("aria-label", "Rodapé do relatório de notas");
 
     const backLink = safeQuery(".voltar a", footer);
     if (backLink) {

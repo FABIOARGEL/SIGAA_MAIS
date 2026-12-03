@@ -196,8 +196,27 @@ window.SigaaUX.MenuSearch = (() => {
     return cachedTree;
   }
 
+  let isSubmittingAction = false;
+
+  function submitHiddenMenuForm(formAction, fields) {
+    const tempForm = document.createElement("form");
+    tempForm.method = "post";
+    tempForm.action = formAction || "/sigaa/portais/discente/discente.jsf";
+    tempForm.style.display = "none";
+
+    Object.entries(fields).forEach(([name, value]) => {
+      const input = document.createElement("input");
+      input.type = "hidden";
+      input.name = name;
+      input.value = value;
+      tempForm.appendChild(input);
+    });
+    document.body.appendChild(tempForm);
+    tempForm.submit();
+  }
+
   function triggerAction(action, formName) {
-    if (!action) return false;
+    if (!action || isSubmittingAction) return false;
 
     const directMatch = action.match(/menu_form_menu_discente_discente_menu:A](https?:\/\/.+|\/.+)$/);
     if (directMatch && !directMatch[1].startsWith("#{")) {
@@ -223,31 +242,45 @@ window.SigaaUX.MenuSearch = (() => {
       return true;
     }
 
-    const cached = readCachedMenu();
-    const viewState =
-      document.querySelector('input[name="javax.faces.ViewState"]')?.value ||
-      (cached && cached.viewState) ||
-      "j_id1";
-    const tempForm = document.createElement("form");
-    tempForm.method = "post";
-    tempForm.action = "/sigaa/portais/discente/discente.jsf";
-    tempForm.style.display = "none";
+    isSubmittingAction = true;
+    fetch("/sigaa/verPortalDiscente.do", { credentials: "same-origin" })
+      .then((res) => {
+        if (!res.ok) throw new Error(`HTTP ${res.status}`);
+        return res.text();
+      })
+      .then((html) => {
+        const doc = new DOMParser().parseFromString(html, "text/html");
+        const freshForm =
+          (formName && doc.querySelector(`form[name="${formName}"], form[id="${formName}"]`)) ||
+          doc.querySelector('form[name="menu:form_menu_discente"], form[id="menu:form_menu_discente"]');
+        if (!freshForm) throw new Error("Menu form not found");
 
-    const fields = {
-      "menu:form_menu_discente": "menu:form_menu_discente",
-      id: (cached && cached.id) || "",
-      jscook_action: action,
-      "javax.faces.ViewState": viewState
-    };
-    Object.entries(fields).forEach(([name, value]) => {
-      const input = document.createElement("input");
-      input.type = "hidden";
-      input.name = name;
-      input.value = value;
-      tempForm.appendChild(input);
-    });
-    document.body.appendChild(tempForm);
-    tempForm.submit();
+        const fields = {};
+        freshForm.querySelectorAll('input[type="hidden"]').forEach((input) => {
+          if (input.name) fields[input.name] = input.value;
+        });
+        fields.jscook_action = action;
+
+        submitHiddenMenuForm(
+          freshForm.getAttribute("action") || "/sigaa/portais/discente/discente.jsf",
+          fields
+        );
+      })
+      .catch(() => {
+        isSubmittingAction = false;
+        const cached = readCachedMenu();
+        const viewState =
+          document.querySelector('input[name="javax.faces.ViewState"]')?.value ||
+          (cached && cached.viewState) ||
+          "j_id1";
+        submitHiddenMenuForm("/sigaa/portais/discente/discente.jsf", {
+          "menu:form_menu_discente": "menu:form_menu_discente",
+          id: (cached && cached.id) || "",
+          jscook_action: action,
+          "javax.faces.ViewState": viewState
+        });
+      });
+
     return true;
   }
 

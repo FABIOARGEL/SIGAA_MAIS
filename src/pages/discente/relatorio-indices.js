@@ -26,6 +26,8 @@
     const header = safeQuery("#relatorio-cabecalho");
     if (!header || header.dataset.sigaaUxReady === "1") return;
     header.dataset.sigaaUxReady = "1";
+    header.setAttribute("role", "banner");
+    header.setAttribute("aria-label", "Cabeçalho do relatório de índices acadêmicos");
 
     const backLink = safeQuery("#ufrn a", header);
     const backHref = (backLink && backLink.getAttribute("href")) || "/sigaa/verPortalDiscente.do";
@@ -81,6 +83,11 @@
   }
 
   function enhanceChartsAndFormulaLink() {
+    const ident = safeQuery("#identificacao");
+    if (ident) {
+      ident.setAttribute("aria-label", "Identificação do discente");
+    }
+
     safeQueryAll("#relatorio > table").forEach((tbl) => {
       if (tbl.id === "identificacao" || tbl.id === "tabelaDescricao" || tbl.classList.contains("tabelaRelatorio")) {
         return;
@@ -108,6 +115,8 @@
     const footer = safeQuery("#relatorio-rodape");
     if (!footer || footer.dataset.sigaaUxReady === "1") return;
     footer.dataset.sigaaUxReady = "1";
+    footer.setAttribute("role", "contentinfo");
+    footer.setAttribute("aria-label", "Rodapé do relatório de índices acadêmicos");
 
     const backLink = safeQuery(".voltar a", footer);
     if (backLink) {

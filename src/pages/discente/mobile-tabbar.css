@@ -83,7 +83,7 @@ body.sigaa-ux-active .sigaa-ux-tabbar-sheet {
     background: transparent !important;
     color: var(--sigaa-ux-muted) !important;
     font-family: var(--sigaa-ux-font) !important;
-    font-size: 10.5px !important;
+    font-size: var(--sigaa-ux-size-xs)!important;
     font-weight: 600 !important;
     line-height: 1.15 !important;
     text-decoration: none !important;
