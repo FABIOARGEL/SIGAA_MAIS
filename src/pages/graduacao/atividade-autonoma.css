@@ -91,7 +91,7 @@ body.sigaa-ux-graduacao-atividade-autonoma-active #info-sistema h1 {
   color: #fbfdfc !important;
   font-size: var(--sigaa-ux-size-lg) !important;
   line-height: 1.2 !important;
-  font-weight: 800 !important;
+  font-weight: 700 !important;
   letter-spacing: .025em !important;
   text-align: left !important;
 }
@@ -104,9 +104,9 @@ body.sigaa-ux-graduacao-atividade-autonoma-active #info-sistema h3 {
   margin: 0 !important;
   padding: 0 !important;
   color: rgba(245, 250, 247, .78) !important;
-  font-size: 11px !important;
+  font-size: var(--sigaa-ux-size-sm)!important;
   line-height: 1.35 !important;
-  font-weight: 450 !important;
+  font-weight: 400 !important;
   text-align: left !important;
 }
 
@@ -142,7 +142,7 @@ body.sigaa-ux-graduacao-atividade-autonoma-active .sigaa-ux-accessibility-tools 
 body.sigaa-ux-graduacao-atividade-autonoma-active #info-sistema .dir > span > a:not(.sigaa-ux-exit-link) {
   color: #f8fbf9 !important;
   font-size: var(--sigaa-ux-size-sm) !important;
-  font-weight: 650 !important;
+  font-weight: 700 !important;
   text-decoration: none !important;
 }
 
@@ -163,7 +163,7 @@ body.sigaa-ux-graduacao-atividade-autonoma-active .sigaa-ux-exit-link {
   background: rgba(255, 255, 255, .1) !important;
   color: var(--sigaa-ux-surface) !important;
   font-size: var(--sigaa-ux-size-sm) !important;
-  font-weight: 750 !important;
+  font-weight: 700 !important;
   text-decoration: none !important;
 }
 
@@ -210,7 +210,7 @@ body.sigaa-ux-graduacao-atividade-autonoma-active .sigaa-ux-user-name {
   color: var(--sigaa-ux-ink) !important;
   font-size: var(--sigaa-ux-size-base) !important;
   line-height: 1.35 !important;
-  font-weight: 800 !important;
+  font-weight: 700 !important;
   text-align: left !important;
 }
 
@@ -218,7 +218,7 @@ body.sigaa-ux-graduacao-atividade-autonoma-active .sigaa-ux-user-unit {
   grid-area: unit !important;
   margin: 0 !important;
   color: var(--sigaa-ux-muted) !important;
-  font-size: 11px !important;
+  font-size: var(--sigaa-ux-size-sm)!important;
   line-height: 1.4 !important;
   text-align: left !important;
 }
@@ -232,7 +232,7 @@ body.sigaa-ux-graduacao-atividade-autonoma-active .sigaa-ux-semester {
   border-radius: var(--sigaa-ux-radius-md) !important;
   background: var(--sigaa-ux-brand-50) !important;
   color: var(--sigaa-ux-muted) !important;
-  font-size: 11px !important;
+  font-size: var(--sigaa-ux-size-sm)!important;
   white-space: nowrap !important;
 }
 
@@ -295,9 +295,9 @@ body.sigaa-ux-graduacao-atividade-autonoma-active .sigaa-ux-user-action-link {
   border-radius: var(--sigaa-ux-radius-md) !important;
   background: var(--sigaa-ux-surface) !important;
   color: var(--sigaa-ux-ink) !important;
-  font-size: 11px !important;
+  font-size: var(--sigaa-ux-size-sm)!important;
   line-height: 1.25 !important;
-  font-weight: 650 !important;
+  font-weight: 700 !important;
   text-decoration: none !important;
   white-space: nowrap !important;
   box-shadow: var(--sigaa-ux-shadow-sm) !important;
@@ -322,12 +322,8 @@ body.sigaa-ux-graduacao-atividade-autonoma-active #conteudo h2,
 body.sigaa-ux-graduacao-atividade-autonoma-active #conteudo p,
 body.sigaa-ux-graduacao-atividade-autonoma-active #conteudo caption,
 body.sigaa-ux-graduacao-atividade-autonoma-active #conteudo th,
-body.sigaa-ux-graduacao-atividade-autonoma-active #conteudo td,
-body.sigaa-ux-graduacao-atividade-autonoma-active #conteudo a,
-body.sigaa-ux-graduacao-atividade-autonoma-active #conteudo span,
-body.sigaa-ux-graduacao-atividade-autonoma-active #conteudo input,
-body.sigaa-ux-graduacao-atividade-autonoma-active #conteudo button,
-body.sigaa-ux-graduacao-atividade-autonoma-active #conteudo div {
+body.sigaa-ux-graduacao-atividade-autonoma-active #conteudo,
+body.sigaa-ux-graduacao-atividade-autonoma-active #conteudo * {
   font-family: var(--sigaa-ux-font) !important;
   font-variant: normal !important;
 }
@@ -339,6 +335,7 @@ body.sigaa-ux-graduacao-atividade-autonoma-active #conteudo {
   padding: 22px 0 24px !important;
 }
 
+body.sigaa-ux-graduacao-atividade-autonoma-active #painel-erros.sigaa-ux-erros-panel,
 body.sigaa-ux-graduacao-atividade-autonoma-active #conteudo > h2,
 body.sigaa-ux-graduacao-atividade-autonoma-active #conteudo > .descricaoOperacao.sigaa-ux-operation-notice,
 body.sigaa-ux-graduacao-atividade-autonoma-active .sigaa-ux-atividade-autonoma-form {
@@ -347,6 +344,44 @@ body.sigaa-ux-graduacao-atividade-autonoma-active .sigaa-ux-atividade-autonoma-f
   margin-left: auto !important;
   margin-right: auto !important;
   box-sizing: border-box !important;
+}
+
+body.sigaa-ux-graduacao-atividade-autonoma-active #painel-erros.sigaa-ux-erros-panel {
+  display: flex !important;
+  align-items: center !important;
+  justify-content: space-between !important;
+  gap: 12px !important;
+  margin-top: 0 !important;
+  margin-bottom: 16px !important;
+  padding: 12px 16px !important;
+  border: 1px solid var(--sigaa-ux-error) !important;
+  border-radius: var(--sigaa-ux-radius-md) !important;
+  background: var(--sigaa-ux-surface) !important;
+  box-shadow: var(--sigaa-ux-shadow-sm) !important;
+}
+
+body.sigaa-ux-graduacao-atividade-autonoma-active #painel-erros.sigaa-ux-erros-panel ul {
+  margin: 0 !important;
+  padding: 0 !important;
+  list-style: none !important;
+  background: transparent !important;
+}
+
+body.sigaa-ux-graduacao-atividade-autonoma-active #painel-erros.sigaa-ux-erros-panel li {
+  margin: 0 !important;
+  padding: 0 !important;
+  background: transparent !important;
+  color: var(--sigaa-ux-error) !important;
+  font-size: var(--sigaa-ux-size-base) !important;
+  font-weight: 600 !important;
+}
+
+body.sigaa-ux-graduacao-atividade-autonoma-active #fechar-painel-erros a {
+  color: var(--sigaa-ux-muted) !important;
+  font-size: var(--sigaa-ux-size-sm) !important;
+  font-weight: 600 !important;
+  text-decoration: none !important;
+  white-space: nowrap !important;
 }
 
 body.sigaa-ux-graduacao-atividade-autonoma-active #conteudo > h2 {
@@ -361,14 +396,15 @@ body.sigaa-ux-graduacao-atividade-autonoma-active #conteudo > h2 {
   border-radius: var(--sigaa-ux-radius-md) !important;
   background: var(--sigaa-ux-surface) !important;
   color: var(--sigaa-ux-ink) !important;
-  font-size: clamp(15px, 1.8vw, 19px) !important;
-  font-weight: 750 !important;
+  font-size: var(--sigaa-ux-size-lg)!important;
+  font-weight: 700 !important;
   line-height: 1.35 !important;
   box-shadow: var(--sigaa-ux-shadow-sm) !important;
 }
 
 body.sigaa-ux-graduacao-atividade-autonoma-active #conteudo > h2 a {
   color: var(--sigaa-ux-brand-700) !important;
+  font-size: inherit !important;
   text-decoration: none !important;
   font-weight: 700 !important;
 }
@@ -382,7 +418,6 @@ body.sigaa-ux-graduacao-atividade-autonoma-active .sigaa-ux-operation-notice {
   margin-bottom: 18px !important;
   padding: 16px 20px !important;
   border: 1px solid var(--sigaa-ux-line) !important;
-  border-left: 4px solid var(--sigaa-ux-brand-950) !important;
   border-radius: var(--sigaa-ux-radius-md) !important;
   background: var(--sigaa-ux-surface) !important;
   background-image: none !important;
@@ -392,7 +427,7 @@ body.sigaa-ux-graduacao-atividade-autonoma-active .sigaa-ux-operation-notice {
 
 body.sigaa-ux-graduacao-atividade-autonoma-active .sigaa-ux-operation-notice p {
   margin: 0 0 8px !important;
-  font-size: 13.5px !important;
+  font-size: var(--sigaa-ux-size-base)!important;
   line-height: 1.55 !important;
   color: var(--sigaa-ux-ink) !important;
 }
@@ -438,7 +473,7 @@ body.sigaa-ux-graduacao-atividade-autonoma-active .sigaa-ux-action-pill {
   border-radius: var(--sigaa-ux-radius-md) !important;
   background: var(--sigaa-ux-brand-950) !important;
   color: #ffffff !important;
-  font-size: 12.5px !important;
+  font-size: var(--sigaa-ux-size-base)!important;
   font-weight: 700 !important;
   text-decoration: none !important;
   transition: background var(--sigaa-ux-transition) !important;
@@ -471,7 +506,7 @@ body.sigaa-ux-graduacao-atividade-autonoma-active .sigaa-ux-legend-item {
   align-items: center !important;
   gap: 6px !important;
   color: var(--sigaa-ux-ink) !important;
-  font-size: 12.5px !important;
+  font-size: var(--sigaa-ux-size-base)!important;
   font-weight: 600 !important;
 }
 
@@ -527,8 +562,8 @@ body.sigaa-ux-graduacao-atividade-autonoma-active .sigaa-ux-empty-state {
   gap: 10px !important;
   width: 100% !important;
   color: var(--sigaa-ux-muted) !important;
-  font-size: 14px !important;
-  font-weight: 650 !important;
+  font-size: var(--sigaa-ux-size-md)!important;
+  font-weight: 700 !important;
   text-align: center !important;
 }
 
@@ -573,7 +608,7 @@ body.sigaa-ux-graduacao-atividade-autonoma-active #conteudo table.listagem > cap
   background: var(--sigaa-ux-brand-950) !important;
   background-image: none !important;
   color: #f8fbf9 !important;
-  font-size: 13px !important;
+  font-size: var(--sigaa-ux-size-base)!important;
   font-weight: 700 !important;
   letter-spacing: 0.03em !important;
   text-transform: uppercase !important;
@@ -585,7 +620,7 @@ body.sigaa-ux-graduacao-atividade-autonoma-active #conteudo table.listagem thead
   padding: 10px 14px !important;
   background: var(--sigaa-ux-surface-soft) !important;
   color: var(--sigaa-ux-ink) !important;
-  font-size: 12px !important;
+  font-size: var(--sigaa-ux-size-sm)!important;
   font-weight: 700 !important;
   letter-spacing: 0.02em !important;
   text-transform: uppercase !important;
@@ -597,10 +632,10 @@ body.sigaa-ux-graduacao-atividade-autonoma-active #conteudo table.listagem tbody
   padding: 11px 14px !important;
   border-bottom: 1px solid var(--sigaa-ux-line) !important;
   color: var(--sigaa-ux-ink) !important;
-  font-size: 13.5px !important;
+  font-size: var(--sigaa-ux-size-base)!important;
   line-height: 1.45 !important;
   vertical-align: middle !important;
-  overflow-wrap: anywhere !important;
+  overflow-wrap: break-word !important;
 }
 
 body.sigaa-ux-graduacao-atividade-autonoma-active .sigaa-ux-title-link {
@@ -609,7 +644,7 @@ body.sigaa-ux-graduacao-atividade-autonoma-active .sigaa-ux-title-link {
   border: 0 !important;
   background: transparent !important;
   color: var(--sigaa-ux-brand-700) !important;
-  font-size: 13.5px !important;
+  font-size: var(--sigaa-ux-size-base)!important;
   font-weight: 700 !important;
   text-align: left !important;
   cursor: pointer !important;
@@ -662,7 +697,7 @@ body.sigaa-ux-graduacao-atividade-autonoma-active .sigaa-ux-back-link {
   background: var(--sigaa-ux-surface) !important;
   color: var(--sigaa-ux-brand-700) !important;
   font-family: var(--sigaa-ux-font) !important;
-  font-size: 13px !important;
+  font-size: var(--sigaa-ux-size-base)!important;
   font-weight: 700 !important;
   text-decoration: none !important;
   box-shadow: var(--sigaa-ux-shadow-sm) !important;
@@ -698,19 +733,151 @@ body.sigaa-ux-graduacao-atividade-autonoma-active #rodape.sigaa-ux-graduacao-foo
   background: var(--sigaa-ux-surface) !important;
   color: var(--sigaa-ux-muted) !important;
   font-family: var(--sigaa-ux-font) !important;
-  font-size: 12px !important;
+  font-size: var(--sigaa-ux-size-sm)!important;
   text-align: center !important;
 }
 
 body.sigaa-ux-graduacao-atividade-autonoma-active #rodape.sigaa-ux-graduacao-footer p {
   margin: 0 !important;
   color: var(--sigaa-ux-muted) !important;
-  font-size: 12px !important;
+  font-size: var(--sigaa-ux-size-sm)!important;
   line-height: 1.5 !important;
 }
 
 body.sigaa-ux-graduacao-atividade-autonoma-active #rodape.sigaa-ux-graduacao-footer a {
   color: var(--sigaa-ux-brand-700) !important;
-  font-weight: 650 !important;
+  font-weight: 700 !important;
   text-decoration: none !important;
+}
+
+/* ── 7. Modo Escuro ─────────────────────────────────────────────────────────── */
+html[data-sigaa-ux-theme="dark"] body.sigaa-ux-graduacao-atividade-autonoma-active,
+html[data-sigaa-ux-theme="dark"] body.sigaa-ux-graduacao-atividade-autonoma-active #container {
+  background: var(--sigaa-ux-canvas) !important;
+  color: var(--sigaa-ux-ink) !important;
+}
+
+html[data-sigaa-ux-theme="dark"] body.sigaa-ux-graduacao-atividade-autonoma-active #info-sistema,
+html[data-sigaa-ux-theme="dark"] body.sigaa-ux-graduacao-atividade-autonoma-active table.listagem caption {
+  background: var(--sigaa-ux-brand-950) !important;
+  border-color: var(--sigaa-ux-line) !important;
+  color: #ffffff !important;
+}
+
+html[data-sigaa-ux-theme="dark"] body.sigaa-ux-graduacao-atividade-autonoma-active :is(
+  #info-sistema h1,
+  #info-sistema h3,
+  .sigaa-ux-accessibility-tools a,
+  .sigaa-ux-exit-link,
+  .sigaa-ux-exit-link:hover,
+  .sigaa-ux-user-action-link,
+  .sigaa-ux-user-action-link:hover,
+  #conteudo > h2 a,
+  .sigaa-ux-action-pill,
+  .sigaa-ux-title-link,
+  .sigaa-ux-back-link,
+  .sigaa-ux-back-link:hover,
+  #rodape.sigaa-ux-graduacao-footer a
+) {
+  color: #ffffff !important;
+}
+
+html[data-sigaa-ux-theme="dark"] body.sigaa-ux-graduacao-atividade-autonoma-active :is(
+  #painel-usuario.sigaa-ux-user-panel,
+  #painel-erros.sigaa-ux-erros-panel,
+  #conteudo > h2,
+  .sigaa-ux-operation-notice,
+  .sigaa-ux-action-legend,
+  .sigaa-ux-empty-state,
+  table.listagem,
+  table.listagem tbody tr,
+  table.listagem tbody td,
+  .sigaa-ux-back-link,
+  #rodape.sigaa-ux-graduacao-footer
+) {
+  background: var(--sigaa-ux-surface) !important;
+  border-color: var(--sigaa-ux-line) !important;
+  color: var(--sigaa-ux-ink) !important;
+}
+
+html[data-sigaa-ux-theme="dark"] body.sigaa-ux-graduacao-atividade-autonoma-active :is(
+  .sigaa-ux-semester,
+  .sigaa-ux-empty-icon,
+  table.listagem thead th
+) {
+  background: var(--sigaa-ux-surface-soft) !important;
+  border-color: var(--sigaa-ux-line) !important;
+  color: var(--sigaa-ux-ink) !important;
+}
+
+html[data-sigaa-ux-theme="dark"] body.sigaa-ux-graduacao-atividade-autonoma-active .sigaa-ux-action-pill {
+  background: var(--sigaa-ux-brand-950) !important;
+  border-color: var(--sigaa-ux-brand-500) !important;
+  color: #ffffff !important;
+}
+
+html[data-sigaa-ux-theme="dark"] body.sigaa-ux-graduacao-atividade-autonoma-active .sigaa-ux-action-pill:hover,
+html[data-sigaa-ux-theme="dark"] body.sigaa-ux-graduacao-atividade-autonoma-active .sigaa-ux-action-pill:focus-visible {
+  background: var(--sigaa-ux-brand-900) !important;
+  border-color: #ffffff !important;
+  color: #ffffff !important;
+}
+
+html[data-sigaa-ux-theme="dark"] body.sigaa-ux-graduacao-atividade-autonoma-active svg {
+  color: #ffffff !important;
+}
+
+/* ── 8. Alto Contraste ──────────────────────────────────────────────────────── */
+html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-graduacao-atividade-autonoma-active,
+html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-graduacao-atividade-autonoma-active #container,
+html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-graduacao-atividade-autonoma-active :is(
+  #info-sistema,
+  #painel-usuario.sigaa-ux-user-panel,
+  #painel-erros.sigaa-ux-erros-panel,
+  #conteudo > h2,
+  .sigaa-ux-operation-notice,
+  .sigaa-ux-action-legend,
+  .sigaa-ux-empty-state,
+  .sigaa-ux-empty-icon,
+  .sigaa-ux-semester,
+  .sigaa-ux-user-action-link,
+  .sigaa-ux-action-pill,
+  table.listagem,
+  table.listagem caption,
+  table.listagem thead th,
+  table.listagem tbody,
+  table.listagem tbody tr,
+  table.listagem tbody td,
+  .sigaa-ux-back-link,
+  #rodape.sigaa-ux-graduacao-footer
+) {
+  background: #000000 !important;
+  color: #ffffff !important;
+  border-color: #ffffff !important;
+  box-shadow: none !important;
+}
+
+html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-graduacao-atividade-autonoma-active table.listagem {
+  overflow: visible !important;
+}
+
+html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-graduacao-atividade-autonoma-active table.listagem caption {
+  border: 1px solid #ffffff !important;
+}
+
+html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-graduacao-atividade-autonoma-active :is(
+  a,
+  .sigaa-ux-exit-link,
+  .sigaa-ux-user-action-link,
+  #conteudo > h2 a,
+  .sigaa-ux-action-pill,
+  .sigaa-ux-title-link,
+  .sigaa-ux-back-link,
+  #rodape.sigaa-ux-graduacao-footer a
+) {
+  color: #ffd60a !important;
+}
+
+html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-graduacao-atividade-autonoma-active svg {
+  color: #ffffff !important;
 }

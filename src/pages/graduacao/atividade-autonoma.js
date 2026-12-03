@@ -112,7 +112,24 @@
     }
   }
 
-  // ── 3. Instruções (.descricaoOperacao) ─────────────────────────────────────
+  // ── 3. Painel de avisos/erros e Instruções (.descricaoOperacao) ────────────
+  const errorPanel = safeQuery("#conteudo #painel-erros");
+  if (errorPanel) {
+    errorPanel.classList.add("sigaa-ux-erros-panel");
+    errorPanel.removeAttribute("style");
+    const hasError = Boolean(errorPanel.querySelector("ul.erros, ul.error"));
+    errorPanel.setAttribute("role", hasError ? "alert" : "status");
+    const closeWrap = errorPanel.querySelector("#fechar-painel-erros");
+    if (closeWrap) {
+      closeWrap.removeAttribute("style");
+      const closeLink = closeWrap.querySelector("a");
+      if (closeLink) {
+        closeLink.removeAttribute("style");
+        closeLink.setAttribute("aria-label", "Fechar mensagens");
+      }
+    }
+  }
+
   const notice = safeQuery("#conteudo .descricaoOperacao");
   if (notice) {
     notice.classList.add("sigaa-ux-operation-notice");
@@ -190,6 +207,7 @@
       }
       const text = (div.textContent || "").replace(/\s+/g, " ").trim();
       if (/n[aã]o h[aá] registro/i.test(text)) {
+        div.removeAttribute("style");
         div.classList.add("sigaa-ux-empty-card");
         if (!div.querySelector(".sigaa-ux-empty-state")) {
           const box = document.createElement("div");

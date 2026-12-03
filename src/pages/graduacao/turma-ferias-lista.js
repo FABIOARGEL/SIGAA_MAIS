@@ -29,6 +29,7 @@
     const systemHeader = safeQuery("#info-sistema");
     if (systemHeader) {
       systemHeader.classList.add("sigaa-ux-system-header");
+      systemHeader.setAttribute("aria-label", "UFOPA — Sistema Integrado de Gestão de Atividades Acadêmicas");
       const title = safeQuery("h1", systemHeader);
       const subtitle = safeQuery("h3", systemHeader);
       if (title && subtitle && !safeQuery(".sigaa-ux-brand-copy", systemHeader)) {
@@ -89,6 +90,11 @@
 
     const backLink = safeQuery('#container > div[style*="text-align: center"] a[href*="verPortalDiscente"]');
     if (backLink && !backLink.classList.contains("sigaa-ux-turma-ferias-back-btn")) {
+      const backBar = backLink.parentElement;
+      if (backBar) {
+        backBar.removeAttribute("style");
+        backBar.classList.add("sigaa-ux-back-bar");
+      }
       backLink.classList.add("sigaa-ux-turma-ferias-back-btn");
       if (makeIcon) backLink.prepend(makeIcon("arrowLeft"));
     }
@@ -141,11 +147,24 @@
     });
   }
 
+  function ensureViewportMeta() {
+    let viewport = document.querySelector('meta[name="viewport"]');
+    if (!viewport && document.head) {
+      viewport = document.createElement("meta");
+      viewport.name = "viewport";
+      document.head.appendChild(viewport);
+    }
+    if (viewport) {
+      viewport.content = "width=device-width, initial-scale=1, minimum-scale=1, viewport-fit=cover";
+    }
+  }
+
   function init() {
     if (!document.body || !isTurmaFeriasListaPage()) return;
     if (document.body.dataset.sigaaUxTurmaFeriasReady === "1") return;
     document.body.dataset.sigaaUxTurmaFeriasReady = "1";
 
+    ensureViewportMeta();
     document.documentElement.classList.add("sigaa-ux-document");
     document.body.classList.add("sigaa-ux-active", "sigaa-ux-turma-ferias-active");
 

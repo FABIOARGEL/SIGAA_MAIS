@@ -84,7 +84,7 @@ body.sigaa-ux-turma-ferias-active #info-sistema h1 span {
   background: transparent !important;
   color: #ffffff !important;
   font-size: var(--sigaa-ux-size-lg) !important;
-  font-weight: 800 !important;
+  font-weight: 700 !important;
   line-height: 1.2 !important;
   text-indent: 0 !important;
 }
@@ -97,8 +97,8 @@ body.sigaa-ux-turma-ferias-active #info-sistema h3 {
   margin: 0 !important;
   padding: 0 !important;
   color: rgba(255, 255, 255, 0.86) !important;
-  font-size: 12px !important;
-  font-weight: 500 !important;
+  font-size: var(--sigaa-ux-size-sm)!important;
+  font-weight: 600 !important;
   line-height: 1.3 !important;
 }
 
@@ -137,7 +137,7 @@ body.sigaa-ux-turma-ferias-active #info-sistema .sigaa-ux-accessibility-tools a 
   background: rgba(255, 255, 255, 0.14) !important;
   border: 1px solid rgba(255, 255, 255, 0.22) !important;
   color: #ffffff !important;
-  font-size: 11px !important;
+  font-size: var(--sigaa-ux-size-sm)!important;
   font-weight: 700 !important;
   text-decoration: none !important;
 }
@@ -148,7 +148,7 @@ body.sigaa-ux-turma-ferias-active #info-sistema #tempoSessao {
   border-radius: var(--sigaa-ux-radius-md) !important;
   background: rgba(255, 255, 255, 0.1) !important;
   color: rgba(255, 255, 255, 0.88) !important;
-  font-size: 11px !important;
+  font-size: var(--sigaa-ux-size-sm)!important;
   font-weight: 600 !important;
 }
 
@@ -162,8 +162,8 @@ body.sigaa-ux-turma-ferias-active #info-sistema .sair-sistema a.sigaa-ux-exit-li
   background: rgba(255, 255, 255, 0.16) !important;
   border: 1px solid rgba(255, 255, 255, 0.28) !important;
   color: #ffffff !important;
-  font-size: 11px !important;
-  font-weight: 800 !important;
+  font-size: var(--sigaa-ux-size-sm)!important;
+  font-weight: 700 !important;
   text-decoration: none !important;
 }
 
@@ -203,14 +203,14 @@ body.sigaa-ux-turma-ferias-active .sigaa-ux-user-name {
   margin: 0 !important;
   color: var(--sigaa-ux-ink) !important;
   font-size: var(--sigaa-ux-size-base) !important;
-  font-weight: 800 !important;
+  font-weight: 700 !important;
 }
 
 body.sigaa-ux-turma-ferias-active .sigaa-ux-user-unit {
   grid-area: unit !important;
   margin: 0 !important;
   color: var(--sigaa-ux-muted) !important;
-  font-size: 11px !important;
+  font-size: var(--sigaa-ux-size-sm)!important;
 }
 
 body.sigaa-ux-turma-ferias-active .sigaa-ux-semester {
@@ -222,7 +222,7 @@ body.sigaa-ux-turma-ferias-active .sigaa-ux-semester {
   border-radius: var(--sigaa-ux-radius-md) !important;
   background: var(--sigaa-ux-brand-50) !important;
   color: var(--sigaa-ux-muted) !important;
-  font-size: 11px !important;
+  font-size: var(--sigaa-ux-size-sm)!important;
   white-space: nowrap !important;
 }
 
@@ -280,8 +280,8 @@ body.sigaa-ux-turma-ferias-active .sigaa-ux-user-action-link {
   border-radius: var(--sigaa-ux-radius-md) !important;
   background: var(--sigaa-ux-surface) !important;
   color: var(--sigaa-ux-ink) !important;
-  font-size: 11px !important;
-  font-weight: 650 !important;
+  font-size: var(--sigaa-ux-size-sm)!important;
+  font-weight: 700 !important;
   text-decoration: none !important;
   white-space: nowrap !important;
   box-shadow: var(--sigaa-ux-shadow-sm) !important;
@@ -305,31 +305,57 @@ body.sigaa-ux-turma-ferias-active #menu-dropdown {
 }
 
 /* Conteúdo */
+body.sigaa-ux-turma-ferias-active #conteudo,
+body.sigaa-ux-turma-ferias-active #conteudo * {
+  font-family: var(--sigaa-ux-font) !important;
+  font-variant: normal !important;
+}
+
 body.sigaa-ux-turma-ferias-active #conteudo {
   width: 100% !important;
-  max-width: 1120px !important;
+  max-width: 100% !important;
   min-width: 0 !important;
-  margin: 20px auto 32px !important;
-  padding: 0 16px !important;
+  margin: 0 !important;
+  padding: 22px 0 24px !important;
   background: transparent !important;
   border: 0 !important;
   box-sizing: border-box !important;
 }
 
+body.sigaa-ux-turma-ferias-active #conteudo > h2,
+body.sigaa-ux-turma-ferias-active .descricaoOperacao,
+body.sigaa-ux-turma-ferias-active .infoAltRem,
+body.sigaa-ux-turma-ferias-active .sigaa-ux-turma-ferias-empty,
+body.sigaa-ux-turma-ferias-active table.listagem {
+  width: calc(100% - 2 * clamp(18px, 2.4vw, 38px)) !important;
+  max-width: 1200px !important;
+  margin-left: auto !important;
+  margin-right: auto !important;
+  box-sizing: border-box !important;
+}
+
 body.sigaa-ux-turma-ferias-active #conteudo > h2 {
-  margin: 0 0 16px !important;
-  padding: 14px 18px !important;
+  display: flex !important;
+  flex-wrap: wrap !important;
+  align-items: center !important;
+  gap: 8px !important;
+  margin-top: 0 !important;
+  margin-bottom: 18px !important;
+  padding: 12px 16px !important;
   border: 1px solid var(--sigaa-ux-line) !important;
-  border-radius: var(--sigaa-ux-radius-lg) !important;
+  border-radius: var(--sigaa-ux-radius-md) !important;
   background: var(--sigaa-ux-surface) !important;
   box-shadow: var(--sigaa-ux-shadow-sm) !important;
-  font-size: var(--sigaa-ux-size-md) !important;
+  font-size: var(--sigaa-ux-size-lg) !important;
   font-weight: 700 !important;
+  line-height: 1.35 !important;
   color: var(--sigaa-ux-ink) !important;
   text-align: left !important;
 }
 
 body.sigaa-ux-turma-ferias-active #conteudo > h2 a {
+  font-size: inherit !important;
+  font-weight: 700 !important;
   color: var(--sigaa-ux-brand-950) !important;
   text-decoration: none !important;
 }
@@ -340,23 +366,26 @@ body.sigaa-ux-turma-ferias-active #conteudo > h2 a:hover {
 
 /* Descrição da operação */
 body.sigaa-ux-turma-ferias-active .descricaoOperacao {
-  width: 100% !important;
-  margin: 0 0 16px !important;
-  padding: 16px 18px !important;
+  margin-top: 0 !important;
+  margin-bottom: 18px !important;
+  padding: 16px 20px !important;
   border: 1px solid var(--sigaa-ux-line) !important;
-  border-left: 4px solid var(--sigaa-ux-brand-950) !important;
-  border-radius: var(--sigaa-ux-radius-lg) !important;
+  border-radius: var(--sigaa-ux-radius-md) !important;
   background: var(--sigaa-ux-surface) !important;
   box-shadow: var(--sigaa-ux-shadow-sm) !important;
   color: var(--sigaa-ux-ink) !important;
-  font-size: var(--sigaa-ux-size-sm) !important;
+  font-size: var(--sigaa-ux-size-base) !important;
+  font-weight: 400 !important;
   line-height: 1.55 !important;
   text-align: left !important;
-  box-sizing: border-box !important;
 }
 
 body.sigaa-ux-turma-ferias-active .descricaoOperacao p {
   margin: 0 0 8px !important;
+  color: var(--sigaa-ux-ink) !important;
+  font-size: var(--sigaa-ux-size-base) !important;
+  font-weight: 400 !important;
+  line-height: 1.55 !important;
 }
 
 body.sigaa-ux-turma-ferias-active .descricaoOperacao p:last-child {
@@ -384,15 +413,18 @@ body.sigaa-ux-turma-ferias-active .descricaoOperacao li {
   border: 1px solid var(--sigaa-ux-line) !important;
   border-radius: var(--sigaa-ux-radius-md) !important;
   background: var(--sigaa-ux-surface-soft) !important;
-  font-size: var(--sigaa-ux-size-xs) !important;
-  color: var(--sigaa-ux-muted) !important;
+  font-size: var(--sigaa-ux-size-base) !important;
+  font-weight: 400 !important;
+  line-height: 1.45 !important;
+  color: var(--sigaa-ux-ink) !important;
 }
 
 body.sigaa-ux-turma-ferias-active .descricaoOperacao li b {
   display: block !important;
   margin-bottom: 2px !important;
   color: var(--sigaa-ux-brand-950) !important;
-  font-size: var(--sigaa-ux-size-sm) !important;
+  font-size: var(--sigaa-ux-size-base) !important;
+  font-weight: 700 !important;
 }
 
 /* Legenda .infoAltRem */
@@ -400,16 +432,15 @@ body.sigaa-ux-turma-ferias-active .infoAltRem {
   display: flex !important;
   align-items: center !important;
   gap: 8px !important;
-  width: 100% !important;
-  margin: 0 0 12px !important;
+  margin-top: 0 !important;
+  margin-bottom: 14px !important;
   padding: 10px 14px !important;
   border: 1px solid var(--sigaa-ux-line) !important;
   border-radius: var(--sigaa-ux-radius-md) !important;
   background: var(--sigaa-ux-surface) !important;
   color: var(--sigaa-ux-muted) !important;
-  font-size: var(--sigaa-ux-size-sm) !important;
+  font-size: var(--sigaa-ux-size-base) !important;
   font-weight: 600 !important;
-  box-sizing: border-box !important;
 }
 
 body.sigaa-ux-turma-ferias-active .infoAltRem .sigaa-ux-icon {
@@ -436,7 +467,7 @@ body.sigaa-ux-turma-ferias-active .sigaa-ux-turma-ferias-empty {
   background: var(--sigaa-ux-surface) !important;
   box-shadow: var(--sigaa-ux-shadow-sm) !important;
   color: var(--sigaa-ux-muted) !important;
-  font-size: var(--sigaa-ux-size-sm) !important;
+  font-size: var(--sigaa-ux-size-base) !important;
   font-style: normal !important;
   font-weight: 600 !important;
   text-align: center !important;
@@ -475,9 +506,11 @@ body.sigaa-ux-turma-ferias-active table.listagem {
 body.sigaa-ux-turma-ferias-active table.listagem caption {
   padding: 12px 16px !important;
   background: var(--sigaa-ux-brand-950) !important;
-  color: var(--sigaa-ux-surface) !important;
-  font-size: var(--sigaa-ux-size-md) !important;
+  color: #ffffff !important;
+  font-size: var(--sigaa-ux-size-base) !important;
   font-weight: 700 !important;
+  letter-spacing: 0.03em !important;
+  text-transform: uppercase !important;
   text-align: left !important;
 }
 
@@ -486,8 +519,9 @@ body.sigaa-ux-turma-ferias-active table.listagem thead th {
   background: var(--sigaa-ux-surface-soft) !important;
   border-bottom: 1px solid var(--sigaa-ux-line) !important;
   color: var(--sigaa-ux-muted) !important;
-  font-size: var(--sigaa-ux-size-xs) !important;
+  font-size: var(--sigaa-ux-size-sm) !important;
   font-weight: 700 !important;
+  letter-spacing: 0.03em !important;
   text-transform: uppercase !important;
   text-align: left !important;
 }
@@ -500,7 +534,8 @@ body.sigaa-ux-turma-ferias-active table.listagem tbody td {
   padding: 11px 14px !important;
   border-bottom: 1px solid var(--sigaa-ux-line) !important;
   background: transparent !important;
-  font-size: var(--sigaa-ux-size-sm) !important;
+  font-size: var(--sigaa-ux-size-base) !important;
+  font-weight: 400 !important;
   color: var(--sigaa-ux-ink) !important;
   vertical-align: middle !important;
 }
@@ -525,20 +560,36 @@ body.sigaa-ux-turma-ferias-active .sigaa-ux-action-icon-btn:hover {
 }
 
 /* Botão voltar + Rodapé */
+body.sigaa-ux-turma-ferias-active .sigaa-ux-back-bar {
+  width: calc(100% - 2 * clamp(18px, 2.4vw, 38px)) !important;
+  max-width: 1200px !important;
+  margin: 0 auto 24px !important;
+  padding: 0 !important;
+  text-align: center !important;
+  box-sizing: border-box !important;
+}
+
 body.sigaa-ux-turma-ferias-active .sigaa-ux-turma-ferias-back-btn {
   display: inline-flex !important;
   align-items: center !important;
+  justify-content: center !important;
   gap: 8px !important;
   min-height: 40px !important;
-  padding: 8px 16px !important;
+  padding: 8px 18px !important;
   border: 1px solid var(--sigaa-ux-line) !important;
   border-radius: var(--sigaa-ux-radius-md) !important;
   background: var(--sigaa-ux-surface) !important;
-  color: var(--sigaa-ux-ink) !important;
-  font-size: var(--sigaa-ux-size-sm) !important;
-  font-weight: 600 !important;
+  color: var(--sigaa-ux-brand-700) !important;
+  font-size: var(--sigaa-ux-size-base) !important;
+  font-weight: 700 !important;
   text-decoration: none !important;
   box-shadow: var(--sigaa-ux-shadow-sm) !important;
+}
+
+body.sigaa-ux-turma-ferias-active .sigaa-ux-turma-ferias-back-btn:hover,
+body.sigaa-ux-turma-ferias-active .sigaa-ux-turma-ferias-back-btn:focus-visible {
+  background: var(--sigaa-ux-brand-100) !important;
+  border-color: var(--sigaa-ux-brand-200) !important;
 }
 
 body.sigaa-ux-turma-ferias-active .sigaa-ux-turma-ferias-back-btn svg {
@@ -555,7 +606,7 @@ body.sigaa-ux-turma-ferias-active #rodape {
   border-top: 1px solid var(--sigaa-ux-line) !important;
   background: var(--sigaa-ux-surface) !important;
   color: var(--sigaa-ux-muted) !important;
-  font-size: var(--sigaa-ux-size-xs) !important;
+  font-size: var(--sigaa-ux-size-sm) !important;
   text-align: center !important;
 }
 
@@ -578,8 +629,18 @@ body.sigaa-ux-turma-ferias-active #rodape a {
 
 @media (max-width: 768px) {
   body.sigaa-ux-turma-ferias-active #conteudo {
-    margin: 12px auto 24px !important;
-    padding: 0 10px !important;
+    margin: 0 !important;
+    padding: 14px 0 20px !important;
+  }
+
+  body.sigaa-ux-turma-ferias-active #conteudo > h2,
+  body.sigaa-ux-turma-ferias-active .descricaoOperacao,
+  body.sigaa-ux-turma-ferias-active .infoAltRem,
+  body.sigaa-ux-turma-ferias-active .sigaa-ux-turma-ferias-empty,
+  body.sigaa-ux-turma-ferias-active table.listagem,
+  body.sigaa-ux-turma-ferias-active .sigaa-ux-back-bar {
+    width: calc(100% - 20px) !important;
+    max-width: none !important;
   }
 
   body.sigaa-ux-turma-ferias-active .descricaoOperacao ul {
@@ -627,7 +688,7 @@ body.sigaa-ux-turma-ferias-active #rodape a {
 
   body.sigaa-ux-turma-ferias-active table.listagem tbody td[data-label]::before {
     content: attr(data-label) !important;
-    font-size: 10.5px !important;
+    font-size: var(--sigaa-ux-size-xs)!important;
     font-weight: 700 !important;
     text-transform: uppercase !important;
     color: var(--sigaa-ux-muted) !important;
@@ -638,4 +699,128 @@ body.sigaa-ux-turma-ferias-active #rodape a {
     min-width: 44px !important;
     min-height: 44px !important;
   }
+
+  body.sigaa-ux-turma-ferias-active .sigaa-ux-back-bar {
+    padding: 0 10px !important;
+  }
+
+  body.sigaa-ux-turma-ferias-active .sigaa-ux-turma-ferias-back-btn {
+    width: 100% !important;
+    min-height: 44px !important;
+    box-sizing: border-box !important;
+  }
+}
+
+/* ── Modo Escuro ────────────────────────────────────────────────────────────── */
+html[data-sigaa-ux-theme="dark"] body.sigaa-ux-turma-ferias-active,
+html[data-sigaa-ux-theme="dark"] body.sigaa-ux-turma-ferias-active #container {
+  background: var(--sigaa-ux-canvas) !important;
+  color: var(--sigaa-ux-ink) !important;
+}
+
+html[data-sigaa-ux-theme="dark"] body.sigaa-ux-turma-ferias-active #info-sistema.sigaa-ux-system-header,
+html[data-sigaa-ux-theme="dark"] body.sigaa-ux-turma-ferias-active table.listagem caption {
+  background: var(--sigaa-ux-brand-950) !important;
+  border-color: var(--sigaa-ux-line) !important;
+  color: #ffffff !important;
+}
+
+html[data-sigaa-ux-theme="dark"] body.sigaa-ux-turma-ferias-active :is(
+  #info-sistema h1,
+  #info-sistema h3,
+  #info-sistema .sigaa-ux-accessibility-tools a,
+  #info-sistema .sair-sistema a.sigaa-ux-exit-link,
+  .sigaa-ux-user-action-link,
+  .sigaa-ux-user-action-link:hover,
+  #conteudo > h2 a,
+  .descricaoOperacao li b,
+  .sigaa-ux-turma-ferias-back-btn,
+  .sigaa-ux-turma-ferias-back-btn:hover,
+  #rodape a
+) {
+  color: #ffffff !important;
+}
+
+html[data-sigaa-ux-theme="dark"] body.sigaa-ux-turma-ferias-active :is(
+  #painel-usuario.sigaa-ux-user-panel,
+  #conteudo > h2,
+  .descricaoOperacao,
+  .infoAltRem,
+  .sigaa-ux-turma-ferias-empty,
+  table.listagem,
+  table.listagem tbody tr,
+  .sigaa-ux-turma-ferias-back-btn,
+  #rodape
+) {
+  background: var(--sigaa-ux-surface) !important;
+  border-color: var(--sigaa-ux-line) !important;
+  color: var(--sigaa-ux-ink) !important;
+}
+
+html[data-sigaa-ux-theme="dark"] body.sigaa-ux-turma-ferias-active :is(
+  .sigaa-ux-semester,
+  .descricaoOperacao li,
+  .sigaa-ux-turma-ferias-empty .sigaa-ux-icon,
+  table.listagem thead th
+) {
+  background: var(--sigaa-ux-surface-soft) !important;
+  border-color: var(--sigaa-ux-line) !important;
+  color: var(--sigaa-ux-ink) !important;
+}
+
+html[data-sigaa-ux-theme="dark"] body.sigaa-ux-turma-ferias-active svg {
+  color: #ffffff !important;
+}
+
+/* ── Alto Contraste ─────────────────────────────────────────────────────────── */
+html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-turma-ferias-active,
+html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-turma-ferias-active #container,
+html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-turma-ferias-active :is(
+  #info-sistema.sigaa-ux-system-header,
+  #painel-usuario.sigaa-ux-user-panel,
+  #conteudo > h2,
+  .descricaoOperacao,
+  .descricaoOperacao li,
+  .infoAltRem,
+  .sigaa-ux-turma-ferias-empty,
+  .sigaa-ux-turma-ferias-empty .sigaa-ux-icon,
+  .sigaa-ux-semester,
+  .sigaa-ux-user-action-link,
+  table.listagem,
+  table.listagem caption,
+  table.listagem thead th,
+  table.listagem tbody,
+  table.listagem tbody tr,
+  table.listagem tbody td,
+  .sigaa-ux-turma-ferias-back-btn,
+  #rodape
+) {
+  background: #000000 !important;
+  color: #ffffff !important;
+  border-color: #ffffff !important;
+  box-shadow: none !important;
+}
+
+html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-turma-ferias-active table.listagem {
+  overflow: visible !important;
+}
+
+html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-turma-ferias-active table.listagem caption {
+  border: 1px solid #ffffff !important;
+}
+
+html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-turma-ferias-active :is(
+  a,
+  #info-sistema .sair-sistema a.sigaa-ux-exit-link,
+  .sigaa-ux-user-action-link,
+  #conteudo > h2 a,
+  .sigaa-ux-action-icon-btn,
+  .sigaa-ux-turma-ferias-back-btn,
+  #rodape a
+) {
+  color: #ffd60a !important;
+}
+
+html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-turma-ferias-active svg {
+  color: #ffffff !important;
 }

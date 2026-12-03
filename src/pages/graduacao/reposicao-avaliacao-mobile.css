@@ -62,7 +62,7 @@
 
   body.sigaa-ux-graduacao-reposicao-active #conteudo > h2 {
     padding: 12px 14px !important;
-    font-size: 15px !important;
+    font-size: var(--sigaa-ux-size-md)!important;
     margin-bottom: 14px !important;
   }
 
@@ -168,7 +168,7 @@
 
   body.sigaa-ux-graduacao-reposicao-active #conteudo table.sigaa-ux-turmas-table td[data-label]::before {
     content: attr(data-label);
-    font-size: 11px !important;
+    font-size: var(--sigaa-ux-size-sm)!important;
     font-weight: 700 !important;
     text-transform: uppercase !important;
     letter-spacing: 0.03em !important;
@@ -195,5 +195,22 @@
     width: 100% !important;
     min-height: 44px !important;
     box-sizing: border-box !important;
+  }
+
+  html[data-sigaa-ux-theme="dark"] body.sigaa-ux-graduacao-reposicao-active #conteudo table.sigaa-ux-turmas-table > tbody > tr.sigaa-ux-turma-row {
+    background: var(--sigaa-ux-surface-soft) !important;
+    border-color: var(--sigaa-ux-line) !important;
+  }
+
+  html[data-sigaa-ux-theme="dark"] body.sigaa-ux-graduacao-reposicao-active #conteudo table.sigaa-ux-eval-table > tbody > tr {
+    background: var(--sigaa-ux-surface) !important;
+    border-color: var(--sigaa-ux-line) !important;
+  }
+
+  html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-graduacao-reposicao-active #conteudo table.sigaa-ux-turmas-table > tbody > tr.sigaa-ux-turma-row,
+  html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-graduacao-reposicao-active #conteudo table.sigaa-ux-eval-table > tbody > tr {
+    background: #000000 !important;
+    border-color: #ffffff !important;
+    box-shadow: none !important;
   }
 }

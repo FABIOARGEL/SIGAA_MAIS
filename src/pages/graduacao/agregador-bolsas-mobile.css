@@ -60,13 +60,13 @@
 
   body.sigaa-ux-agregador-bolsas-active #conteudo > h2 {
     padding: 12px 14px !important;
-    font-size: 15px !important;
+    font-size: var(--sigaa-ux-size-md)!important;
     margin-bottom: 14px !important;
   }
 
   body.sigaa-ux-agregador-bolsas-active #busca > table.formulario > caption {
     padding: 14px !important;
-    font-size: 14px !important;
+    font-size: var(--sigaa-ux-size-md)!important;
   }
 
   body.sigaa-ux-agregador-bolsas-active #busca > table.formulario > tbody > tr {
@@ -95,7 +95,7 @@
   body.sigaa-ux-agregador-bolsas-active #busca select {
     max-width: 100% !important;
     min-height: 44px !important;
-    font-size: 16px !important;
+    font-size: var(--sigaa-ux-size-lg)!important;
   }
 
   body.sigaa-ux-agregador-bolsas-active #busca input[type="checkbox"] {
@@ -111,14 +111,14 @@
   body.sigaa-ux-agregador-bolsas-active #busca > table.formulario > tfoot input[type="submit"] {
     width: 100% !important;
     min-height: 44px !important;
-    font-size: 15px !important;
+    font-size: var(--sigaa-ux-size-md)!important;
   }
 
   body.sigaa-ux-agregador-bolsas-active #conteudo .infoAltRem {
     justify-content: flex-start !important;
     gap: 8px 14px !important;
     padding: 10px 12px !important;
-    font-size: 12px !important;
+    font-size: var(--sigaa-ux-size-sm)!important;
   }
 
   /* Tabela de resultados em cards empilhados no mobile (zero overflow horizontal) */
@@ -139,7 +139,7 @@
     width: 100% !important;
     padding: 12px 14px !important;
     border-radius: var(--sigaa-ux-radius-md) !important;
-    font-size: 12px !important;
+    font-size: var(--sigaa-ux-size-sm)!important;
     box-sizing: border-box !important;
     margin-bottom: 10px !important;
   }
@@ -199,7 +199,7 @@
 
   body.sigaa-ux-agregador-bolsas-active #conteudo table.listagem tbody td[data-label]::before {
     content: attr(data-label);
-    font-size: 11px !important;
+    font-size: var(--sigaa-ux-size-sm)!important;
     font-weight: 700 !important;
     text-transform: uppercase !important;
     letter-spacing: 0.03em !important;

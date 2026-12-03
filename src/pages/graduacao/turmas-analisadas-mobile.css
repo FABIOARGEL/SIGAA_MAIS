@@ -61,7 +61,7 @@
 
   body.sigaa-ux-graduacao-turmas-analisadas-active #conteudo > h2 {
     padding: 12px 14px !important;
-    font-size: 15px !important;
+    font-size: var(--sigaa-ux-size-md) !important;
     margin-bottom: 14px !important;
   }
 
@@ -78,7 +78,7 @@
 
   body.sigaa-ux-graduacao-turmas-analisadas-active dl.dl-horizontal dt {
     text-align: left !important;
-    font-size: 11px !important;
+    font-size: var(--sigaa-ux-size-xs) !important;
     margin-top: 8px !important;
   }
 
@@ -111,6 +111,7 @@
     flex-direction: column !important;
     gap: 10px !important;
     padding: 10px !important;
+    background: transparent !important;
     box-sizing: border-box !important;
   }
 
@@ -129,16 +130,18 @@
 
   body.sigaa-ux-graduacao-turmas-analisadas-active table.listagem > tbody > tr > td,
   body.sigaa-ux-graduacao-turmas-analisadas-active table.listagem tbody tr.linhaPar > td,
-  body.sigaa-ux-graduacao-turmas-analisadas-active table.listagem tbody tr.linhaImpar > td {
+  body.sigaa-ux-graduacao-turmas-analisadas-active table.listagem tbody tr.linhaImpar > td,
+  html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-graduacao-turmas-analisadas-active table.listagem > tbody > tr > td {
     display: flex !important;
     flex-direction: column !important;
     align-items: flex-start !important;
     width: 100% !important;
     min-width: 0 !important;
     padding: 2px 0 !important;
+    border: 0 !important;
     border-bottom: 0 !important;
     background: transparent !important;
-    font-size: 13px !important;
+    font-size: var(--sigaa-ux-size-base) !important;
     text-align: left !important;
   }
 
@@ -162,7 +165,7 @@
 
   body.sigaa-ux-graduacao-turmas-analisadas-active table.listagem > tbody > tr > td[data-label]::before {
     content: attr(data-label);
-    font-size: 10.5px !important;
+    font-size: var(--sigaa-ux-size-xs) !important;
     font-weight: 700 !important;
     text-transform: uppercase !important;
     letter-spacing: 0.03em !important;
@@ -189,15 +192,43 @@
     top: 12px !important;
     left: 12px !important;
     right: 12px !important;
+    display: flex !important;
+    flex-direction: column !important;
     width: calc(100vw - 24px) !important;
     max-width: calc(100vw - 24px) !important;
+    height: calc(100dvh - 24px) !important;
     max-height: calc(100dvh - 24px) !important;
     margin: 0 !important;
+    overflow: hidden !important;
   }
 
   body.sigaa-ux-graduacao-turmas-analisadas-active .yui-panel {
+    display: flex !important;
+    flex-direction: column !important;
     width: 100% !important;
     max-width: 100% !important;
+    height: 100% !important;
+    min-height: 0 !important;
+  }
+
+  body.sigaa-ux-graduacao-turmas-analisadas-active .ydlg .ydlg-hd,
+  body.sigaa-ux-graduacao-turmas-analisadas-active .yui-panel .hd,
+  body.sigaa-ux-graduacao-turmas-analisadas-active .x-dlg .x-dlg-hd {
+    flex: 0 0 auto !important;
+  }
+
+  body.sigaa-ux-graduacao-turmas-analisadas-active .ydlg .ydlg-dlg-body,
+  body.sigaa-ux-graduacao-turmas-analisadas-active .ydlg .ydlg-bd-left,
+  body.sigaa-ux-graduacao-turmas-analisadas-active .ydlg .ydlg-bd-right,
+  body.sigaa-ux-graduacao-turmas-analisadas-active .x-dlg .x-dlg-dlg-body,
+  body.sigaa-ux-graduacao-turmas-analisadas-active .x-dlg .x-dlg-bd-left,
+  body.sigaa-ux-graduacao-turmas-analisadas-active .x-dlg .x-dlg-bd-right {
+    display: flex !important;
+    flex-direction: column !important;
+    flex: 1 1 auto !important;
+    min-height: 0 !important;
+    height: auto !important;
+    width: 100% !important;
   }
 
   body.sigaa-ux-graduacao-turmas-analisadas-active .yui-panel .container-close,
@@ -209,13 +240,23 @@
     height: 36px !important;
   }
 
-  body.sigaa-ux-graduacao-turmas-analisadas-active .yui-panel .bd,
-  body.sigaa-ux-graduacao-turmas-analisadas-active .ydlg .ydlg-bd,
-  body.sigaa-ux-graduacao-turmas-analisadas-active .x-dlg .x-dlg-bd {
-    padding: 12px !important;
+  body.sigaa-ux-graduacao-turmas-analisadas-active .ydlg .ydlg-handle,
+  body.sigaa-ux-graduacao-turmas-analisadas-active .x-dlg .x-resizable-handle {
+    display: none !important;
+  }
+
+  body.sigaa-ux-graduacao-turmas-analisadas-active :is(.yui-panel .bd, .ydlg .ydlg-bd, .x-dlg .x-dlg-bd) {
+    flex: 1 1 auto !important;
+    min-height: 0 !important;
+    padding: 12px 12px 24px !important;
     width: 100% !important;
-    height: calc(100dvh - 88px) !important;
-    max-height: calc(100dvh - 88px) !important;
+    max-width: 100% !important;
+    height: auto !important;
+    max-height: none !important;
+    overflow-x: hidden !important;
+    overflow-y: auto !important;
+    -webkit-overflow-scrolling: touch !important;
+    box-sizing: border-box !important;
   }
 
   body.sigaa-ux-graduacao-turmas-analisadas-active .ydlg .ydlg-bd:has(> iframe),
@@ -228,21 +269,49 @@
     height: 100% !important;
   }
 
-  body.sigaa-ux-graduacao-turmas-analisadas-active .yui-panel .bd table,
-  body.sigaa-ux-graduacao-turmas-analisadas-active .yui-panel .bd tbody,
-  body.sigaa-ux-graduacao-turmas-analisadas-active .yui-panel .bd tr,
-  body.sigaa-ux-graduacao-turmas-analisadas-active .yui-panel .bd th,
-  body.sigaa-ux-graduacao-turmas-analisadas-active .yui-panel .bd td {
+  body.sigaa-ux-graduacao-turmas-analisadas-active :is(.yui-panel .bd, .ydlg .ydlg-bd, .x-dlg .x-dlg-bd) :is(table, caption, tbody, tr, th, td) {
     display: block !important;
     width: 100% !important;
+    min-width: 0 !important;
+    max-width: 100% !important;
     text-align: left !important;
+    white-space: normal !important;
     box-sizing: border-box !important;
   }
 
-  body.sigaa-ux-graduacao-turmas-analisadas-active .yui-panel .bd th {
+  body.sigaa-ux-graduacao-turmas-analisadas-active :is(.yui-panel .bd, .ydlg .ydlg-bd, .x-dlg .x-dlg-bd) th {
     border-bottom: 0 !important;
-    padding-bottom: 2px !important;
+    padding: 8px 10px 2px !important;
     color: var(--sigaa-ux-muted) !important;
-    font-size: 11.5px !important;
+    font-size: var(--sigaa-ux-size-sm) !important;
+    font-weight: 700 !important;
+    text-transform: uppercase !important;
+  }
+
+  body.sigaa-ux-graduacao-turmas-analisadas-active :is(.yui-panel .bd, .ydlg .ydlg-bd, .x-dlg .x-dlg-bd) td {
+    padding: 2px 10px 8px !important;
+  }
+
+  body.sigaa-ux-graduacao-turmas-analisadas-active :is(.yui-panel .bd, .ydlg .ydlg-bd, .x-dlg .x-dlg-bd) table table td:last-child:not(:first-child) {
+    width: 100% !important;
+    white-space: normal !important;
+  }
+}
+
+@media (max-width: 768px) {
+  html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-graduacao-turmas-analisadas-active .sigaa-ux-table-scroll,
+  html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-graduacao-turmas-analisadas-active table.listagem,
+  html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-graduacao-turmas-analisadas-active table.listagem > tbody {
+    background: #000000 !important;
+  }
+
+  html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-graduacao-turmas-analisadas-active table.listagem > tbody > tr {
+    background: #000000 !important;
+    border: 1.5px solid #ffffff !important;
+    box-shadow: none !important;
+  }
+
+  html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-graduacao-turmas-analisadas-active table.listagem > tbody > tr > td[data-label]::before {
+    color: #ffffff !important;
   }
 }

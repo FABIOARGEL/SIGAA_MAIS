@@ -24,7 +24,7 @@
   body.sigaa-ux-graduacao-componente-view-active #conteudo > h2.sigaa-ux-breadcrumb {
     margin: 14px auto !important;
     padding: 12px 14px !important;
-    font-size: 15px !important;
+    font-size: var(--sigaa-ux-size-md)!important;
   }
 
   /* Dados Gerais empilhados */
@@ -58,7 +58,7 @@
   body.sigaa-ux-graduacao-componente-view-active table.visualizacao > tbody > tr > th {
     padding: 10px 14px 4px !important;
     border-bottom: 0 !important;
-    font-size: 12px !important;
+    font-size: var(--sigaa-ux-size-sm)!important;
   }
 
   body.sigaa-ux-graduacao-componente-view-active table.visualizacao > tbody > tr > td {
@@ -118,7 +118,7 @@
   body.sigaa-ux-graduacao-componente-view-active #listaCurriculosComponente tbody td[data-label]::before {
     content: attr(data-label) !important;
     flex-shrink: 0 !important;
-    font-size: 12px !important;
+    font-size: var(--sigaa-ux-size-sm)!important;
     font-weight: 700 !important;
     color: var(--sigaa-ux-muted) !important;
     text-align: left !important;

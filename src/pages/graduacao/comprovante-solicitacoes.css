@@ -14,7 +14,7 @@ body.sigaa-ux-comprovante-solicitacoes-active {
 
 body.sigaa-ux-comprovante-solicitacoes-active #relatorio-container {
   width: 100% !important;
-  max-width: 1120px !important;
+  max-width: 1200px !important;
   min-width: 0 !important;
   margin: 0 auto !important;
   padding: 20px 16px 40px !important;
@@ -34,7 +34,7 @@ body.sigaa-ux-comprovante-solicitacoes-active #relatorio-cabecalho {
   margin: 0 0 18px !important;
   padding: 16px 20px !important;
   background: var(--sigaa-ux-brand-950) !important;
-  color: var(--sigaa-ux-surface) !important;
+  color: #ffffff !important;
   border: 0 !important;
   border-radius: var(--sigaa-ux-radius-lg) !important;
   box-shadow: var(--sigaa-ux-shadow-sm) !important;
@@ -84,7 +84,7 @@ body.sigaa-ux-comprovante-solicitacoes-active .sigaa-ux-comprovante-brand-title 
   margin: 0 !important;
   font-size: var(--sigaa-ux-size-lg) !important;
   font-weight: 700 !important;
-  color: var(--sigaa-ux-surface) !important;
+  color: #ffffff !important;
   line-height: 1.25 !important;
 }
 
@@ -122,7 +122,7 @@ body.sigaa-ux-comprovante-solicitacoes-active .sigaa-ux-comprovante-btn {
 body.sigaa-ux-comprovante-solicitacoes-active .sigaa-ux-comprovante-btn.is-header {
   border: 1px solid rgba(255, 255, 255, 0.28) !important;
   background: rgba(255, 255, 255, 0.14) !important;
-  color: var(--sigaa-ux-surface) !important;
+  color: #ffffff !important;
 }
 
 body.sigaa-ux-comprovante-solicitacoes-active .sigaa-ux-comprovante-btn.is-header:hover {
@@ -158,11 +158,17 @@ body.sigaa-ux-comprovante-solicitacoes-active .sigaa-ux-comprovante-btn svg {
 body.sigaa-ux-comprovante-solicitacoes-active #relatorio {
   width: 100% !important;
   min-width: 0 !important;
+  font-family: var(--sigaa-ux-font) !important;
+}
+
+body.sigaa-ux-comprovante-solicitacoes-active #relatorio * {
+  font-family: var(--sigaa-ux-font) !important;
+  letter-spacing: normal !important;
 }
 
 body.sigaa-ux-comprovante-solicitacoes-active #relatorio > h3 {
   margin: 0 0 4px !important;
-  font-size: 20px !important;
+  font-size: var(--sigaa-ux-size-lg) !important;
   font-weight: 700 !important;
   font-variant: normal !important;
   color: var(--sigaa-ux-ink) !important;
@@ -208,7 +214,7 @@ body.sigaa-ux-comprovante-solicitacoes-active #relatorio table.visualizacao td {
   padding: 6px 10px 6px 0 !important;
   border: 0 !important;
   background: transparent !important;
-  font-size: var(--sigaa-ux-size-sm) !important;
+  font-size: var(--sigaa-ux-size-base) !important;
   text-align: left !important;
   vertical-align: top !important;
 }
@@ -240,7 +246,7 @@ body.sigaa-ux-comprovante-solicitacoes-active #relatorio table.listagem {
 body.sigaa-ux-comprovante-solicitacoes-active #relatorio table.listagem caption {
   padding: 12px 16px !important;
   background: var(--sigaa-ux-brand-950) !important;
-  color: var(--sigaa-ux-surface) !important;
+  color: #ffffff !important;
   font-size: var(--sigaa-ux-size-md) !important;
   font-weight: 700 !important;
   text-align: left !important;
@@ -259,7 +265,7 @@ body.sigaa-ux-comprovante-solicitacoes-active #relatorio table.listagem thead th
 
 body.sigaa-ux-comprovante-solicitacoes-active #relatorio table.listagem tbody tr {
   background: var(--sigaa-ux-surface) !important;
-  font-size: var(--sigaa-ux-size-sm) !important;
+  font-size: var(--sigaa-ux-size-base) !important;
   border: 0 !important;
 }
 
@@ -271,7 +277,7 @@ body.sigaa-ux-comprovante-solicitacoes-active #relatorio table.listagem tbody td
   padding: 12px 14px !important;
   border: 0 !important;
   border-bottom: 1px solid var(--sigaa-ux-line) !important;
-  font-size: var(--sigaa-ux-size-sm) !important;
+  font-size: var(--sigaa-ux-size-base) !important;
   color: var(--sigaa-ux-ink) !important;
   vertical-align: middle !important;
 }
@@ -291,7 +297,7 @@ body.sigaa-ux-comprovante-solicitacoes-active .sigaa-ux-status-pill {
   font-size: var(--sigaa-ux-size-xs) !important;
   font-weight: 700 !important;
   text-decoration: none !important;
-  letter-spacing: 0.02em !important;
+  letter-spacing: normal !important;
   border: 1px solid transparent !important;
 }
 
@@ -339,7 +345,7 @@ body.sigaa-ux-comprovante-solicitacoes-active .sigaa-ux-comprovante-horario-wrap
 body.sigaa-ux-comprovante-solicitacoes-active .sigaa-ux-comprovante-horario-wrap tr.titulo td {
   padding: 10px 8px !important;
   background: var(--sigaa-ux-brand-950) !important;
-  color: var(--sigaa-ux-surface) !important;
+  color: #ffffff !important;
   font-size: var(--sigaa-ux-size-xs) !important;
   font-weight: 700 !important;
   text-transform: uppercase !important;
@@ -348,7 +354,7 @@ body.sigaa-ux-comprovante-solicitacoes-active .sigaa-ux-comprovante-horario-wrap
 body.sigaa-ux-comprovante-solicitacoes-active .sigaa-ux-comprovante-horario-wrap tr:not(.titulo) td {
   padding: 7px 6px !important;
   border-bottom: 1px solid var(--sigaa-ux-line) !important;
-  font-size: 11px !important;
+  font-size: var(--sigaa-ux-size-xs) !important;
   color: var(--sigaa-ux-muted) !important;
 }
 
@@ -366,7 +372,7 @@ body.sigaa-ux-comprovante-solicitacoes-active .sigaa-ux-horario-filled {
   background: var(--sigaa-ux-brand-50) !important;
   border: 1px solid var(--sigaa-ux-brand-200) !important;
   color: var(--sigaa-ux-brand-950) !important;
-  font-size: 11px !important;
+  font-size: var(--sigaa-ux-size-xs) !important;
   font-weight: 700 !important;
 }
 
@@ -383,7 +389,8 @@ body.sigaa-ux-comprovante-solicitacoes-active .sigaa-ux-comprovante-auth {
   background: var(--sigaa-ux-surface) !important;
   box-shadow: var(--sigaa-ux-shadow-sm) !important;
   color: var(--sigaa-ux-muted) !important;
-  font-size: var(--sigaa-ux-size-xs) !important;
+  font-family: var(--sigaa-ux-font) !important;
+  font-size: var(--sigaa-ux-size-sm) !important;
   line-height: 1.6 !important;
   text-align: center !important;
 }
@@ -397,7 +404,8 @@ body.sigaa-ux-comprovante-solicitacoes-active #relatorio-rodape {
   background: var(--sigaa-ux-surface) !important;
   box-shadow: var(--sigaa-ux-shadow-sm) !important;
   color: var(--sigaa-ux-muted) !important;
-  font-size: var(--sigaa-ux-size-xs) !important;
+  font-family: var(--sigaa-ux-font) !important;
+  font-size: var(--sigaa-ux-size-sm) !important;
 }
 
 body.sigaa-ux-comprovante-solicitacoes-active #relatorio-rodape table {
@@ -446,7 +454,7 @@ body.sigaa-ux-comprovante-solicitacoes-active #relatorio-rodape table {
 
   body.sigaa-ux-comprovante-solicitacoes-active #relatorio table.visualizacao td {
     padding: 0 0 8px !important;
-    border-bottom: 1px solid var(--sigaa-ux-line) !important;
+    border-bottom: 0 !important;
   }
 
   body.sigaa-ux-comprovante-solicitacoes-active #relatorio table.visualizacao tr:last-child td {
@@ -496,7 +504,7 @@ body.sigaa-ux-comprovante-solicitacoes-active #relatorio-rodape table {
 
   body.sigaa-ux-comprovante-solicitacoes-active #relatorio table.listagem tbody td[data-label]:not(:first-child)::before {
     content: attr(data-label) !important;
-    font-size: var(--sigaa-ux-size-xs) !important;
+    font-size: var(--sigaa-ux-size-sm) !important;
     font-weight: 600 !important;
     color: var(--sigaa-ux-muted) !important;
     text-align: left !important;
@@ -550,7 +558,7 @@ body.sigaa-ux-comprovante-solicitacoes-active #relatorio-rodape table {
 
   body.sigaa-ux-comprovante-solicitacoes-active .sigaa-ux-horario-slot-time {
     flex: 0 0 auto !important;
-    font-size: 11.5px !important;
+    font-size: var(--sigaa-ux-size-sm) !important;
     font-weight: 700 !important;
     color: var(--sigaa-ux-ink) !important;
     font-variant-numeric: tabular-nums !important;
@@ -567,7 +575,7 @@ body.sigaa-ux-comprovante-solicitacoes-active #relatorio-rodape table {
   }
 
   body.sigaa-ux-comprovante-solicitacoes-active .sigaa-ux-horario-slot-name {
-    font-size: 11.5px !important;
+    font-size: var(--sigaa-ux-size-sm) !important;
     font-weight: 600 !important;
     color: var(--sigaa-ux-muted) !important;
     line-height: 1.3 !important;
@@ -607,4 +615,139 @@ body.sigaa-ux-comprovante-solicitacoes-active #relatorio-rodape table {
   body.sigaa-ux-comprovante-solicitacoes-active #relatorio-rodape .naoImprimir {
     display: none !important;
   }
+}
+
+/* ── Modo Escuro ─────────────────────────────────────────────────────────── */
+html[data-sigaa-ux-theme="dark"] body.sigaa-ux-comprovante-solicitacoes-active .sigaa-ux-comprovante-btn.is-surface:hover {
+  color: #ffffff !important;
+  border-color: var(--sigaa-ux-brand-500) !important;
+}
+
+html[data-sigaa-ux-theme="dark"] body.sigaa-ux-comprovante-solicitacoes-active .sigaa-ux-comprovante-btn svg {
+  color: #ffffff !important;
+  stroke: #ffffff !important;
+}
+
+html[data-sigaa-ux-theme="dark"] body.sigaa-ux-comprovante-solicitacoes-active .sigaa-ux-horario-day-head {
+  color: #f2f3f5 !important;
+}
+
+html[data-sigaa-ux-theme="dark"] body.sigaa-ux-comprovante-solicitacoes-active .sigaa-ux-horario-filled {
+  background: rgba(27, 158, 151, 0.18) !important;
+  color: #f2f3f5 !important;
+  border-color: var(--sigaa-ux-brand-500) !important;
+}
+
+html[data-sigaa-ux-theme="dark"] body.sigaa-ux-comprovante-solicitacoes-active .sigaa-ux-status-pill.is-enrolled {
+  background: rgba(35, 165, 90, 0.18) !important;
+  color: #bbf7d0 !important;
+  border-color: var(--sigaa-ux-success) !important;
+}
+
+html[data-sigaa-ux-theme="dark"] body.sigaa-ux-comprovante-solicitacoes-active .sigaa-ux-status-pill.is-rejected {
+  background: rgba(242, 63, 67, 0.16) !important;
+  color: #fecaca !important;
+  border-color: var(--sigaa-ux-error) !important;
+}
+
+/* ── Alto Contraste ──────────────────────────────────────────────────────── */
+html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-comprovante-solicitacoes-active,
+html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-comprovante-solicitacoes-active #relatorio-container {
+  background: #000000 !important;
+  color: #ffffff !important;
+}
+
+html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-comprovante-solicitacoes-active :is(
+  #relatorio-cabecalho,
+  #relatorio table.visualizacao,
+  #relatorio table.visualizacao.bg-claro,
+  .sigaa-ux-comprovante-horario-wrap,
+  .sigaa-ux-horario-day-card,
+  .sigaa-ux-comprovante-auth,
+  #relatorio-rodape
+) {
+  background: #000000 !important;
+  color: #ffffff !important;
+  border: 1.5px solid #ffffff !important;
+  box-shadow: none !important;
+}
+
+html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-comprovante-solicitacoes-active #relatorio table.listagem {
+  overflow: visible !important;
+  border: 1.5px solid #ffffff !important;
+  border-top-left-radius: 0 !important;
+  border-top-right-radius: 0 !important;
+  background: #000000 !important;
+  box-shadow: none !important;
+}
+
+html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-comprovante-solicitacoes-active #relatorio table.listagem caption {
+  background: #000000 !important;
+  color: #ffffff !important;
+  border: 1.5px solid #ffffff !important;
+  border-bottom: 0 !important;
+  border-top-left-radius: var(--sigaa-ux-radius-lg) !important;
+  border-top-right-radius: var(--sigaa-ux-radius-lg) !important;
+}
+
+html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-comprovante-solicitacoes-active #relatorio :is(
+  table.visualizacao th,
+  table.visualizacao td
+) {
+  background: #000000 !important;
+  color: #ffffff !important;
+  border: 0 !important;
+}
+
+html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-comprovante-solicitacoes-active :is(
+  #relatorio table.listagem thead th,
+  #relatorio table.listagem tbody tr,
+  #relatorio table.listagem tbody td,
+  .sigaa-ux-comprovante-horario-wrap tr.titulo td,
+  .sigaa-ux-comprovante-horario-wrap tr:not(.titulo) td,
+  .sigaa-ux-horario-day-head,
+  .sigaa-ux-horario-slot
+) {
+  background: #000000 !important;
+  color: #ffffff !important;
+  border-color: rgba(255, 255, 255, 0.45) !important;
+}
+
+html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-comprovante-solicitacoes-active :is(
+  .sigaa-ux-comprovante-brand-title,
+  .sigaa-ux-comprovante-brand-sub,
+  #relatorio > h3,
+  #relatorio > h4,
+  .sigaa-ux-horario-slot-time,
+  .sigaa-ux-horario-slot-name,
+  .sigaa-ux-comprovante-auth,
+  #relatorio-rodape td
+) {
+  color: #ffffff !important;
+}
+
+html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-comprovante-solicitacoes-active .sigaa-ux-comprovante-btn {
+  background: #000000 !important;
+  color: #ffd60a !important;
+  border: 1.5px solid #ffffff !important;
+  box-shadow: none !important;
+}
+
+html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-comprovante-solicitacoes-active .sigaa-ux-comprovante-btn svg {
+  color: #ffffff !important;
+  stroke: #ffffff !important;
+}
+
+html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-comprovante-solicitacoes-active :is(
+  .sigaa-ux-status-pill,
+  .sigaa-ux-horario-filled
+) {
+  background: #000000 !important;
+  color: #ffffff !important;
+  border: 1.5px solid #ffffff !important;
+}
+
+html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-comprovante-solicitacoes-active .sigaa-ux-status-pill.is-rejected {
+  color: #ff6b6b !important;
+  border-color: #ff6b6b !important;
 }

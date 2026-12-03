@@ -6,10 +6,11 @@
 (() => {
   "use strict";
 
+  const viewCaption = document.querySelector("#conteudo table.visualizacao caption");
   const isResumoView =
     window.location.pathname.includes("/graduacao/componente_graduacao/view.jsf") ||
     Boolean(document.querySelector('form[action*="/graduacao/componente_graduacao/view.jsf"]')) ||
-    Boolean(document.querySelector("#conteudo table.visualizacao"));
+    Boolean(viewCaption && /componente\s+curricular/i.test(viewCaption.textContent || ""));
 
   if (!isResumoView) return;
   if (document.querySelector("#portal-docente")) return;

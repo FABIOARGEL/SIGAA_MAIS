@@ -28,7 +28,7 @@
 
   body.sigaa-ux-graduacao-valida-email-active #conteudo > h2 {
     padding: 12px 14px !important;
-    font-size: 15px !important;
+    font-size: var(--sigaa-ux-size-md)!important;
     margin-bottom: 14px !important;
   }
 
@@ -67,7 +67,7 @@
   }
 
   body.sigaa-ux-graduacao-valida-email-active #conteudo table.formulario > tbody > tr > th {
-    font-size: 11.5px !important;
+    font-size: var(--sigaa-ux-size-sm)!important;
     text-transform: uppercase !important;
     letter-spacing: 0.02em !important;
   }

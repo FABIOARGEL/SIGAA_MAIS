@@ -100,7 +100,7 @@ body.sigaa-ux-agregador-bolsas-active #info-sistema h1 {
   color: #fbfdfc !important;
   font-size: var(--sigaa-ux-size-lg) !important;
   line-height: 1.2 !important;
-  font-weight: 800 !important;
+  font-weight: 700 !important;
   letter-spacing: .025em !important;
   text-align: left !important;
 }
@@ -113,9 +113,9 @@ body.sigaa-ux-agregador-bolsas-active #info-sistema h3 {
   margin: 0 !important;
   padding: 0 !important;
   color: rgba(245, 250, 247, .78) !important;
-  font-size: 11px !important;
+  font-size: var(--sigaa-ux-size-sm)!important;
   line-height: 1.35 !important;
-  font-weight: 450 !important;
+  font-weight: 400 !important;
   text-align: left !important;
 }
 
@@ -151,7 +151,7 @@ body.sigaa-ux-agregador-bolsas-active .sigaa-ux-accessibility-tools a,
 body.sigaa-ux-agregador-bolsas-active #info-sistema .dir > span > a:not(.sigaa-ux-exit-link) {
   color: #f8fbf9 !important;
   font-size: var(--sigaa-ux-size-sm) !important;
-  font-weight: 650 !important;
+  font-weight: 700 !important;
   text-decoration: none !important;
 }
 
@@ -172,7 +172,7 @@ body.sigaa-ux-agregador-bolsas-active .sigaa-ux-exit-link {
   background: rgba(255, 255, 255, .1) !important;
   color: var(--sigaa-ux-surface) !important;
   font-size: var(--sigaa-ux-size-sm) !important;
-  font-weight: 750 !important;
+  font-weight: 700 !important;
   text-decoration: none !important;
 }
 
@@ -219,7 +219,7 @@ body.sigaa-ux-agregador-bolsas-active .sigaa-ux-user-name {
   color: var(--sigaa-ux-ink) !important;
   font-size: var(--sigaa-ux-size-base) !important;
   line-height: 1.35 !important;
-  font-weight: 800 !important;
+  font-weight: 700 !important;
   text-align: left !important;
 }
 
@@ -227,7 +227,7 @@ body.sigaa-ux-agregador-bolsas-active .sigaa-ux-user-unit {
   grid-area: unit !important;
   margin: 0 !important;
   color: var(--sigaa-ux-muted) !important;
-  font-size: 11px !important;
+  font-size: var(--sigaa-ux-size-sm)!important;
   line-height: 1.4 !important;
   text-align: left !important;
 }
@@ -241,7 +241,7 @@ body.sigaa-ux-agregador-bolsas-active .sigaa-ux-semester {
   border-radius: var(--sigaa-ux-radius-md) !important;
   background: var(--sigaa-ux-brand-50) !important;
   color: var(--sigaa-ux-muted) !important;
-  font-size: 11px !important;
+  font-size: var(--sigaa-ux-size-sm)!important;
   white-space: nowrap !important;
 }
 
@@ -304,9 +304,9 @@ body.sigaa-ux-agregador-bolsas-active .sigaa-ux-user-action-link {
   border-radius: var(--sigaa-ux-radius-md) !important;
   background: var(--sigaa-ux-surface) !important;
   color: var(--sigaa-ux-ink) !important;
-  font-size: 11px !important;
+  font-size: var(--sigaa-ux-size-sm)!important;
   line-height: 1.25 !important;
-  font-weight: 650 !important;
+  font-weight: 700 !important;
   text-decoration: none !important;
   white-space: nowrap !important;
   box-shadow: var(--sigaa-ux-shadow-sm) !important;
@@ -356,7 +356,7 @@ body.sigaa-ux-agregador-bolsas-active #conteudo .infoAltRem,
 body.sigaa-ux-agregador-bolsas-active .sigaa-ux-table-scroll,
 body.sigaa-ux-agregador-bolsas-active .sigaa-ux-back-bar {
   width: calc(100% - 2 * clamp(18px, 2.4vw, 38px)) !important;
-  max-width: 1080px !important;
+  max-width: 1200px !important;
   margin-left: auto !important;
   margin-right: auto !important;
   box-sizing: border-box !important;
@@ -374,8 +374,8 @@ body.sigaa-ux-agregador-bolsas-active #conteudo > h2 {
   border-radius: var(--sigaa-ux-radius-md) !important;
   background: var(--sigaa-ux-surface) !important;
   color: var(--sigaa-ux-ink) !important;
-  font-size: clamp(15px, 1.8vw, 19px) !important;
-  font-weight: 750 !important;
+  font-size: var(--sigaa-ux-size-lg)!important;
+  font-weight: 700 !important;
   line-height: 1.35 !important;
   text-align: left !important;
   box-shadow: var(--sigaa-ux-shadow-sm) !important;
@@ -396,12 +396,11 @@ body.sigaa-ux-agregador-bolsas-active #conteudo .descricaoOperacao {
   margin-bottom: 18px !important;
   padding: 16px 20px !important;
   border: 1px solid var(--sigaa-ux-line) !important;
-  border-left: 4px solid var(--sigaa-ux-brand-700) !important;
   border-radius: var(--sigaa-ux-radius-md) !important;
   background: var(--sigaa-ux-surface) !important;
   background-image: none !important;
   color: var(--sigaa-ux-ink) !important;
-  font-size: 13px !important;
+  font-size: var(--sigaa-ux-size-base)!important;
   line-height: 1.55 !important;
   text-align: left !important;
   box-shadow: var(--sigaa-ux-shadow-sm) !important;
@@ -410,8 +409,8 @@ body.sigaa-ux-agregador-bolsas-active #conteudo .descricaoOperacao {
 body.sigaa-ux-agregador-bolsas-active #conteudo .descricaoOperacao h4 {
   margin: 0 0 8px !important;
   color: var(--sigaa-ux-brand-950) !important;
-  font-size: 15px !important;
-  font-weight: 800 !important;
+  font-size: var(--sigaa-ux-size-md)!important;
+  font-weight: 700 !important;
   text-align: left !important;
 }
 
@@ -439,8 +438,8 @@ body.sigaa-ux-agregador-bolsas-active #conteudo .descricaoOperacao li {
   border-radius: var(--sigaa-ux-radius-xl) !important;
   background: var(--sigaa-ux-brand-50) !important;
   color: var(--sigaa-ux-brand-900) !important;
-  font-size: 12px !important;
-  font-weight: 650 !important;
+  font-size: var(--sigaa-ux-size-sm)!important;
+  font-weight: 700 !important;
 }
 
 /* ── 4. Card do Formulário de Busca (#busca) ────────────────────────────────── */
@@ -476,8 +475,8 @@ body.sigaa-ux-agregador-bolsas-active #busca > table.formulario > caption {
   background: var(--sigaa-ux-brand-50) !important;
   background-image: none !important;
   color: var(--sigaa-ux-brand-900) !important;
-  font-size: 15px !important;
-  font-weight: 800 !important;
+  font-size: var(--sigaa-ux-size-md)!important;
+  font-weight: 700 !important;
   text-align: left !important;
   box-sizing: border-box !important;
 }
@@ -540,7 +539,7 @@ body.sigaa-ux-agregador-bolsas-active #busca > table.formulario > tbody > tr > t
 body.sigaa-ux-agregador-bolsas-active #busca > table.formulario > tbody > tr > th,
 body.sigaa-ux-agregador-bolsas-active #busca > table.formulario > tbody > tr > td:nth-child(2) {
   color: var(--sigaa-ux-ink) !important;
-  font-size: 13px !important;
+  font-size: var(--sigaa-ux-size-base)!important;
   font-weight: 700 !important;
   line-height: 1.4 !important;
 }
@@ -553,7 +552,7 @@ body.sigaa-ux-agregador-bolsas-active #busca > table.formulario > tbody > tr > t
 body.sigaa-ux-agregador-bolsas-active #busca th.obrigatorio::after {
   content: " *";
   color: var(--sigaa-ux-error) !important;
-  font-weight: 800 !important;
+  font-weight: 700 !important;
 }
 
 body.sigaa-ux-agregador-bolsas-active #busca th.obrigatorio span.required,
@@ -583,7 +582,7 @@ body.sigaa-ux-agregador-bolsas-active #busca select {
   background: #ffffff !important;
   color: var(--sigaa-ux-ink) !important;
   font-family: var(--sigaa-ux-font) !important;
-  font-size: 13.5px !important;
+  font-size: var(--sigaa-ux-size-base)!important;
   line-height: 1.4 !important;
   box-sizing: border-box !important;
   transition: border-color var(--sigaa-ux-transition), box-shadow var(--sigaa-ux-transition) !important;
@@ -645,7 +644,7 @@ body.sigaa-ux-agregador-bolsas-active #busca > table.formulario > tfoot input[ty
   padding: 10px 20px !important;
   border-radius: var(--sigaa-ux-radius-md) !important;
   font-family: var(--sigaa-ux-font) !important;
-  font-size: 13.5px !important;
+  font-size: var(--sigaa-ux-size-base)!important;
   font-weight: 700 !important;
   cursor: pointer !important;
   transition: background var(--sigaa-ux-transition), border-color var(--sigaa-ux-transition) !important;
@@ -680,13 +679,13 @@ body.sigaa-ux-agregador-bolsas-active .sigaa-ux-required-note {
   gap: 6px !important;
   margin-top: 12px !important;
   color: var(--sigaa-ux-muted) !important;
-  font-size: 12px !important;
+  font-size: var(--sigaa-ux-size-sm)!important;
   font-weight: 600 !important;
 }
 
 body.sigaa-ux-agregador-bolsas-active .sigaa-ux-required-star {
   color: var(--sigaa-ux-error) !important;
-  font-weight: 800 !important;
+  font-weight: 700 !important;
 }
 
 /* â”€â”€ 6. Legenda, Resultados (table.listagem), retorno e rodapÃ© â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€ */
@@ -700,7 +699,7 @@ body.sigaa-ux-agregador-bolsas-active .sigaa-ux-filters-toggle {
   background: var(--sigaa-ux-surface) !important;
   color: var(--sigaa-ux-brand-900) !important;
   font-family: var(--sigaa-ux-font) !important;
-  font-size: 12px !important;
+  font-size: var(--sigaa-ux-size-sm)!important;
   font-weight: 700 !important;
   cursor: pointer !important;
 }
@@ -732,7 +731,7 @@ body.sigaa-ux-agregador-bolsas-active #conteudo .infoAltRem {
   border-radius: var(--sigaa-ux-radius-md) !important;
   background: var(--sigaa-ux-surface) !important;
   color: var(--sigaa-ux-muted) !important;
-  font-size: 12.5px !important;
+  font-size: var(--sigaa-ux-size-base)!important;
   font-weight: 600 !important;
   box-sizing: border-box !important;
   box-shadow: var(--sigaa-ux-shadow-sm) !important;
@@ -789,7 +788,7 @@ body.sigaa-ux-agregador-bolsas-active #conteudo table.listagem > caption {
   background: var(--sigaa-ux-brand-950) !important;
   background-image: none !important;
   color: #f8fbf9 !important;
-  font-size: 13px !important;
+  font-size: var(--sigaa-ux-size-base)!important;
   font-weight: 700 !important;
   letter-spacing: 0.04em !important;
   text-transform: uppercase !important;
@@ -801,7 +800,7 @@ body.sigaa-ux-agregador-bolsas-active #conteudo table.listagem thead th {
   padding: 10px 12px !important;
   background: var(--sigaa-ux-surface-soft) !important;
   color: var(--sigaa-ux-ink) !important;
-  font-size: 12px !important;
+  font-size: var(--sigaa-ux-size-sm)!important;
   font-weight: 700 !important;
   text-transform: uppercase !important;
   text-align: left !important;
@@ -812,8 +811,8 @@ body.sigaa-ux-agregador-bolsas-active #conteudo table.listagem td.responsavelBol
   padding: 9px 14px !important;
   background: var(--sigaa-ux-brand-50) !important;
   color: var(--sigaa-ux-brand-900) !important;
-  font-size: 12px !important;
-  font-weight: 750 !important;
+  font-size: var(--sigaa-ux-size-sm)!important;
+  font-weight: 700 !important;
   font-variant: normal !important;
   letter-spacing: 0.04em !important;
   text-transform: uppercase !important;
@@ -825,10 +824,10 @@ body.sigaa-ux-agregador-bolsas-active #conteudo table.listagem tbody td {
   padding: 10px 12px !important;
   border-bottom: 1px solid var(--sigaa-ux-line) !important;
   color: var(--sigaa-ux-ink) !important;
-  font-size: 13px !important;
+  font-size: var(--sigaa-ux-size-base)!important;
   line-height: 1.45 !important;
   vertical-align: middle !important;
-  overflow-wrap: anywhere !important;
+  overflow-wrap: break-word !important;
 }
 
 body.sigaa-ux-agregador-bolsas-active #conteudo table.listagem tbody tr.linhaPar td {
@@ -836,7 +835,7 @@ body.sigaa-ux-agregador-bolsas-active #conteudo table.listagem tbody tr.linhaPar
 }
 
 body.sigaa-ux-agregador-bolsas-active #conteudo table.listagem tbody tr.linhaImpar td {
-  background: var(--sigaa-ux-surface-soft) !important;
+  background: var(--sigaa-ux-surface) !important;
 }
 
 @media (hover: hover) {
@@ -847,7 +846,7 @@ body.sigaa-ux-agregador-bolsas-active #conteudo table.listagem tbody tr.linhaImp
 
 body.sigaa-ux-agregador-bolsas-active #conteudo table.listagem tbody td.sigaa-ux-col-title .sigaa-ux-title-link {
   color: var(--sigaa-ux-brand-950) !important;
-  font-weight: 650 !important;
+  font-weight: 700 !important;
   text-decoration: underline !important;
   text-decoration-color: var(--sigaa-ux-brand-200) !important;
   text-decoration-thickness: 1px !important;
@@ -913,7 +912,7 @@ body.sigaa-ux-agregador-bolsas-active .sigaa-ux-back-link {
   background: var(--sigaa-ux-surface) !important;
   color: var(--sigaa-ux-brand-700) !important;
   font-family: var(--sigaa-ux-font) !important;
-  font-size: 13px !important;
+  font-size: var(--sigaa-ux-size-base)!important;
   font-weight: 700 !important;
   text-decoration: none !important;
   box-shadow: var(--sigaa-ux-shadow-sm) !important;
@@ -931,7 +930,7 @@ body.sigaa-ux-agregador-bolsas-active #rodape.sigaa-ux-agregador-footer {
   border-top: 1px solid var(--sigaa-ux-line) !important;
   background: var(--sigaa-ux-surface) !important;
   color: var(--sigaa-ux-muted) !important;
-  font-size: 12px !important;
+  font-size: var(--sigaa-ux-size-sm)!important;
   text-align: center !important;
 }
 
@@ -939,5 +938,5 @@ body.sigaa-ux-agregador-bolsas-active #rodape.sigaa-ux-agregador-footer p,
 body.sigaa-ux-agregador-bolsas-active #rodape.sigaa-ux-agregador-footer a {
   margin: 0 !important;
   color: var(--sigaa-ux-muted) !important;
-  font-size: 12px !important;
+  font-size: var(--sigaa-ux-size-sm)!important;
 }

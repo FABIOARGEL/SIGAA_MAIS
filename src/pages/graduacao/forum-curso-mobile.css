@@ -25,7 +25,7 @@
 
   body.sigaa-ux-graduacao-forum-active .sigaa-ux-forum-form > h2 {
     padding: 12px 14px !important;
-    font-size: 15px !important;
+    font-size: var(--sigaa-ux-size-md)!important;
     margin-bottom: 14px !important;
   }
 
@@ -82,7 +82,7 @@
     width: 100% !important;
     padding: 12px 14px !important;
     border-radius: var(--sigaa-ux-radius-md) !important;
-    font-size: 12px !important;
+    font-size: var(--sigaa-ux-size-sm)!important;
     box-sizing: border-box !important;
     margin-bottom: 10px !important;
   }
@@ -128,7 +128,7 @@
 
   body.sigaa-ux-graduacao-forum-active #conteudo table.listagem > tbody > tr > td[data-label]::before {
     content: attr(data-label) !important;
-    font-size: 11px !important;
+    font-size: var(--sigaa-ux-size-sm)!important;
     font-weight: 700 !important;
     text-transform: uppercase !important;
     letter-spacing: 0.03em !important;
