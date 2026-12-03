@@ -9,12 +9,13 @@ Para templates completos de código e passo a passo detalhado, consulte a skill
   - **Marca UFOPA**: `--sigaa-ux-brand-950` (`#0f6460`), `--sigaa-ux-brand-900` (`#0b4c49`), `--sigaa-ux-brand-200`, `--sigaa-ux-brand-100`, `--sigaa-ux-brand-50`.
   - **Superfícies e texto**: `--sigaa-ux-canvas` (`#f4f5f5`), `--sigaa-ux-surface` (`#ffffff`), `--sigaa-ux-surface-soft` (`#f7f8f8`), `--sigaa-ux-ink` (`#1c1c1c`), `--sigaa-ux-muted` (`#5f6368`), `--sigaa-ux-line` (`#e2e4e4`).
   - **Estados**: `--sigaa-ux-success`, `--sigaa-ux-warning-text` / `--sigaa-ux-warning-bg` / `--sigaa-ux-warning-line`, `--sigaa-ux-error`.
-  - **Tipografia**: `--sigaa-ux-font` (`"Rawline", "Open Sans", "Segoe UI", Roboto, ...`) e escalas `--sigaa-ux-size-xs` (10px) a `--sigaa-ux-size-lg` (17px).
+  - **Tipografia estrita**: `--sigaa-ux-font` (`Arial, sans-serif`) em 100% dos elementos. Use **apenas** os tokens `--sigaa-ux-size-xs` (`10px`), `--sigaa-ux-size-sm` (`12px`), `--sigaa-ux-size-base` (`13px`), `--sigaa-ux-size-md` (`14px`) e `--sigaa-ux-size-lg` (`17px`) — **proibido** usar `rem`, `em`/`%` legado ou `px` soltos (`11px`, `11.5px`, `13.5px`). Pesos permitidos: apenas `400` (texto comum), `600` (botões/links/rótulos) e `700` (títulos/`th`) — proibido `500`, `650`, `750`, `800`. `letter-spacing: normal` por padrão (`0.03em` apenas em títulos `uppercase`).
   - **Espaçamento, raios e sombras**: `--sigaa-ux-space-1..6`, `--sigaa-ux-radius-sm..xl`, `--sigaa-ux-shadow-sm..lg`.
 
 ## 2. UX/UI, Ícones SVG e Modularização
-- Mantenha a identidade visual das páginas já refatoradas (ex.: `src/pages/pesquisa/buscar-projetos.css` e `src/pages/extensao/consultar-acoes.css`): cabeçalho `#info-sistema`, faixa `#painel-usuario`, cards limpos com borda `--sigaa-ux-line` e hierarquia clara.
-- **Substitua ícones legados (`.gif`/`.png`) por SVGs de `SigaaUX.Icons`**: em legendas (`.infoAltRem`), botões de ação em tabelas (`view.gif`, `delete_old.gif`, `report`, `businessman_view`, etc.) e estados vazios, use `SigaaUX.Icons.makeIcon(...)` com `aria-label`/`title` e preserve o link/handler legado.
+- Mantenha a identidade visual das páginas já refatoradas (ex.: `src/pages/pesquisa/buscar-projetos.css` e `src/pages/extensao/consultar-acoes.css`): cabeçalho `#info-sistema`, faixa `#painel-usuario`, cards limpos com borda `--sigaa-ux-line` apenas no contorno externo e hierarquia clara.
+- **Limpeza visual (sem excesso de bordas, linhas ou cinza legado)**: não empilhe bordas (card + tabela + fieldset), remova divisórias horizontais desnecessárias entre campos simples e neutralize fundos cinzas herdados do SIGAA (`#eee`, `#eff3fa`, `#f1f1f1`, `linhaPar`/`linhaImpar`) usando `--sigaa-ux-surface`.
+- **Substitua ícones legados (`.gif`/`.png`) por SVGs de `SigaaUX.Icons`**: em legendas (`.infoAltRem`), botões de ação em tabelas (`view.gif`, `delete_old.gif`, `report`, `businessman_view`, etc.) e estados vazios, use `SigaaUX.Icons.makeIcon(...)` com `aria-label`/`title`, `gap: 8px` entre SVG e texto, e preserve o link/handler legado.
 - **Modularização (sem arquivos gigantes)**: não acumule muitas linhas ou responsabilidades em um único arquivo. Se uma página ou módulo for extenso, divida em arquivos menores por responsabilidade (como `discente-base.css`/`discente-menu.css` ou `ava-core.js`/`ava-forms.js`/`ava-mobile.css`) e registre todos em `manifest.json`.
 - **Nunca quebre scripts legados** (Struts, JSF/RichFaces, Prototype): preserve `id`, `name`, `onclick`, `onsubmit` e inputs ocultos. Enriqueça o DOM de forma não destrutiva com classes `sigaa-ux-*`.
 - **Escopo estrito e forwards JSF**:
@@ -32,7 +33,10 @@ Para templates completos de código e passo a passo detalhado, consulte a skill
 ## 4. Acessibilidade (Obrigatório)
 - **Teclado e foco**: preserve `:focus-visible` com `--sigaa-ux-focus-color` e `--sigaa-ux-focus-ring` (conforme [src/styles/accessibility.css](./src/styles/accessibility.css)); novos controles devem ser totalmente operáveis via teclado.
 - **Semântica e ARIA**: use `aria-label` em regiões e botões só de ícone, `aria-hidden="true"` em ícones decorativos, `<label for>` ou `aria-label` em campos, e `aria-expanded` / `aria-controls` sincronizados em elementos expansíveis.
-- **Contraste e preferências**: respeite contraste WCAG AA e não anule `prefers-reduced-motion: reduce` nem `forced-colors: active`.
+- **Contraste, temas (`dark` / `high-contrast`) e preferências**:
+  - Respeite contraste WCAG AA e não anule `prefers-reduced-motion: reduce` nem `forced-colors: active`.
+  - **Modo Escuro (`dark`)**: textos (inclusive hover/selecionado em menus e botão `SAIR`) sempre em branco (`#f2f3f5`/`#ffffff`, nunca texto verde); SVGs verdes (`--sigaa-ux-brand-500`) **apenas nos menus**, e brancos no restante da página.
+  - **Alto Contraste (`high-contrast`)**: cabeçalho (desktop e mobile), superfícies e menus em `#000000` com bordas `#ffffff`; textos em `#ffffff`; links/destaques em `#ffd60a`; SVGs **amarelos (`#ffd60a`) apenas nos menus** e **brancos (`#ffffff`)** no restante da página.
 
 ## 5. Manifesto e Validação
 - Ao adicionar ou alterar páginas/rotas, atualize [manifest.json](./manifest.json) (`document_start` para `viewport.js` e `document_idle` com `tokens.css`, `base.css`, `accessibility.css`, `dom.js`, `icons.js`).

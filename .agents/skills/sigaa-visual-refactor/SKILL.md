@@ -82,19 +82,24 @@ raios ou espaçamentos soltos:
   `--sigaa-ux-brand-50`.
 - **Estados semânticos**: `--sigaa-ux-success`, `--sigaa-ux-warning-text`,
   `--sigaa-ux-warning-bg`, `--sigaa-ux-warning-line`, `--sigaa-ux-error`.
-- **Tipografia, raios e sombras**: `--sigaa-ux-font`, `--sigaa-ux-size-*`,
-  `--sigaa-ux-space-*`, `--sigaa-ux-radius-*`, `--sigaa-ux-shadow-*`.
+- **Tipografia estrita (`tokens.css`)**: use `var(--sigaa-ux-font)` (`Arial, sans-serif`) em 100% dos elementos e **exclusivamente** `--sigaa-ux-size-xs` (`10px`), `--sigaa-ux-size-sm` (`12px`), `--sigaa-ux-size-base` (`13px`), `--sigaa-ux-size-md` (`14px`) e `--sigaa-ux-size-lg` (`17px`) — **proibido** `rem`, `em`/`%` legado ou `px` soltos. Pesos permitidos: `400` (texto comum), `600` (botões/links/rótulos) e `700` (títulos/`th`); `letter-spacing: normal` (`0.03em` só em títulos `uppercase`).
+- **Raios e sombras**: `--sigaa-ux-space-*`, `--sigaa-ux-radius-*`, `--sigaa-ux-shadow-*`.
 
 Siga o padrão visual das páginas já refatoradas (ex.: `src/pages/pesquisa/buscar-projetos.css`,
 `src/pages/extensao/consultar-acoes.css` e `src/pages/projetos/planos-discente.js`):
 cabeçalho institucional `#info-sistema`, faixa de usuário `#painel-usuario`, cards
-limpos com borda `--sigaa-ux-line`, espaçamento consistente com `--sigaa-ux-space-*`
-e botões com contraste claro.
+limpos com borda `--sigaa-ux-line` apenas no contorno externo, espaçamento
+consistente com `--sigaa-ux-space-*` e botões com contraste claro.
 
+- **Limpeza visual (sem excesso de bordas/linhas/cinza)**: remova bordas
+  duplicadas internas, divisórias horizontais desnecessárias entre campos simples
+  e fundos cinzas herdados do SIGAA dentro de painéis e tabelas, mantendo
+  `background: var(--sigaa-ux-surface)`.
 - **Ícones SVG no lugar de GIFs legados**: substitua ícones `.gif`/`.png` em
   `.infoAltRem`, ações de tabela (`view.gif`, `delete_old.gif`, `report`,
   `businessman_view`, etc.) e estados vazios por SVGs de `SigaaUX.Icons.makeIcon(...)`,
-  preservando o clique e a semântica (`aria-label`/`title`) dos links originais.
+  com `gap: 8px` entre ícone e texto, preservando o clique e a semântica
+  (`aria-label`/`title`) dos links originais.
 - **Listas em cards (`.descricaoOperacao`)**: ao estilizar `<li>` como cards,
   defina `display: block !important; list-style: none !important;` para evitar
   marcadores (`•`) fora das caixas.
@@ -146,9 +151,16 @@ e botões com contraste claro.
      campos criados ou reorganizados.
    - Em componentes expansíveis, mantenha `aria-expanded` e `aria-controls`
      sincronizados com o estado real.
-3. **Contraste e preferências do usuário**:
+3. **Contraste, temas (`dark` / `high-contrast`) e preferências do usuário**:
    - Mantenha contraste mínimo WCAG AA (4.5:1 para texto normal, 3:1 para texto
      grande/componentes UI).
+   - **Modo Escuro (`dark`)**: textos (inclusive hover/selecionado em menus e botão
+     `SAIR`) sempre brancos (`#f2f3f5`/`#ffffff`, nunca texto verde); SVGs verdes
+     (`--sigaa-ux-brand-500`) apenas nos menus e brancos no restante da página.
+   - **Alto Contraste (`high-contrast`)**: cabeçalho (desktop e mobile),
+     superfícies e menus em `#000000` com bordas `#ffffff`; textos em `#ffffff`;
+     links/destaques em `#ffd60a`; SVGs amarelos (`#ffd60a`) apenas nos menus e
+     brancos (`#ffffff`) no restante da página.
    - Não anule as regras globais de `prefers-reduced-motion: reduce` e
      `forced-colors: active` definidas em [base.css](../../../src/styles/base.css)
      e [accessibility.css](../../../src/styles/accessibility.css).

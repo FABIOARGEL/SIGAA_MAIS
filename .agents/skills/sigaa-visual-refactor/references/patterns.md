@@ -60,6 +60,13 @@ body.sigaa-ux-<pagina>-active {
   background: var(--sigaa-ux-canvas) !important;
   background-image: none !important;
   color: var(--sigaa-ux-ink) !important;
+  font-family: var(--sigaa-ux-font) !important;
+}
+
+body.sigaa-ux-<pagina>-active #conteudo,
+body.sigaa-ux-<pagina>-active #conteudo * {
+  font-family: var(--sigaa-ux-font) !important;
+  font-variant: normal !important;
 }
 
 body.sigaa-ux-<pagina>-active #container,
@@ -154,7 +161,7 @@ if (titleCell && viewLink && !titleCell.querySelector("a")) {
 - [ ] `manifest.json` inclui a rota em `viewport.js` (`document_start`) e no bloco `document_idle` (inclusive no bloco de `discente.jsf` quando houver forward JSF) com `tokens.css`, `base.css`, `accessibility.css`, `dom.js` e `icons.js`.
 - [ ] Arquivos divididos por responsabilidade quando a página/módulo for extenso (evitar arquivos monolíticos).
 - [ ] Todos os seletores CSS estão escopados sob `body.sigaa-ux-<pagina>-active`.
-- [ ] Tokens de `src/styles/tokens.css` usados para cores, fontes (`--sigaa-ux-font`), raios, espaçamentos e sombras.
+- [ ] Tokens de `src/styles/tokens.css` usados para cores, tipografia (`--sigaa-ux-font` em 100% dos elementos, apenas `--sigaa-ux-size-xs/sm/base/md/lg`, pesos `400`/`600`/`700` e `letter-spacing: normal` exceto `0.03em` em `uppercase`), raios, espaçamentos e sombras.
 - [ ] Ícones GIF/PNG legados (`.infoAltRem`, ações de tabela e estado vazio) substituídos por SVGs de `SigaaUX.Icons.makeIcon(...)`.
 - [ ] Nenhum `id`, `name` ou handler (`onclick`/`onsubmit`) legado do SIGAA foi quebrado.
 - [ ] Em listagens com ação de visualização, o título também é clicável (`.sigaa-ux-title-link`).
