@@ -465,7 +465,7 @@ body.sigaa-ux-extrator-lista-active #conteudo table.formulario > caption {
 body.sigaa-ux-extrator-lista-active #conteudo table.formulario > tbody > tr > th {
   width: 210px !important;
   padding: 12px 14px !important;
-  border-bottom: 1px solid var(--sigaa-ux-line) !important;
+  border: 0 !important; border-bottom: 0 !important;
   background: var(--sigaa-ux-surface-soft) !important;
   color: var(--sigaa-ux-ink) !important;
   font-size: var(--sigaa-ux-size-base)!important;
@@ -482,7 +482,7 @@ body.sigaa-ux-extrator-lista-active #conteudo table.formulario > tbody > tr > th
 
 body.sigaa-ux-extrator-lista-active #conteudo table.formulario > tbody > tr > td {
   padding: 12px 14px !important;
-  border-bottom: 1px solid var(--sigaa-ux-line) !important;
+  border: 0 !important; border-bottom: 0 !important;
   background: var(--sigaa-ux-surface) !important;
   color: var(--sigaa-ux-ink) !important;
   font-size: var(--sigaa-ux-size-base)!important;

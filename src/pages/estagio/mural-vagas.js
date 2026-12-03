@@ -5,11 +5,19 @@
 (() => {
   "use strict";
 
+  if (
+    document.querySelector("#portal-docente") ||
+    document.querySelector("#baseLayout #formAva") ||
+    document.querySelector("#relatorio-container, #relatorio-paisagem-container")
+  ) {
+    return;
+  }
+
   const form = document.querySelector(
     'form[action*="/estagio/oferta_estagio/lista.jsf"]'
   );
   const isMuralVagas =
-    window.location.pathname.includes("/estagio/oferta_estagio/lista.jsf") ||
+    (window.location.pathname.includes("/estagio/oferta_estagio/lista.jsf") && !document.querySelector("#conteudo form:not(#form_menu_discente)")) ||
     Boolean(form);
 
   if (!isMuralVagas) return;

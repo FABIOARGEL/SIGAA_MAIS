@@ -410,7 +410,7 @@ body.sigaa-ux-estagio-convenios-active #conteudo table.formulario > caption {
 body.sigaa-ux-estagio-convenios-active #conteudo table.formulario > tbody > tr > td,
 body.sigaa-ux-estagio-convenios-active #conteudo table.formulario > tbody > tr > th {
   padding: 10px 12px !important;
-  border-bottom: 1px solid var(--sigaa-ux-line) !important;
+  border: 0 !important; border-bottom: 0 !important;
   vertical-align: middle !important;
   color: var(--sigaa-ux-ink) !important;
   font-size: var(--sigaa-ux-size-base)!important;

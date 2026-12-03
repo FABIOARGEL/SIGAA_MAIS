@@ -6,6 +6,14 @@
 (() => {
   "use strict";
 
+  if (
+    document.querySelector("#portal-docente") ||
+    document.querySelector("#baseLayout #formAva") ||
+    document.querySelector("#relatorio-container, #relatorio-paisagem-container")
+  ) {
+    return;
+  }
+
   const listForm =
     document.querySelector('form#form[action*="/administracao/calendario_academico/consulta.jsf"]') ||
     document.querySelector('form[action*="/administracao/calendario_academico/consulta.jsf"]:not(#form_menu_discente)');
@@ -14,8 +22,8 @@
     document.querySelector('form[action*="/administracao/calendario_academico/view.jsf"]:not(#form_menu_discente)');
   const form = listForm || viewForm;
   const isTargetPage =
-    window.location.pathname.includes("/administracao/calendario_academico/consulta.jsf") ||
-    window.location.pathname.includes("/administracao/calendario_academico/view.jsf") ||
+    (window.location.pathname.includes("/administracao/calendario_academico/consulta.jsf") && !document.querySelector("#conteudo form:not(#form_menu_discente)")) ||
+    (window.location.pathname.includes("/administracao/calendario_academico/view.jsf") && !document.querySelector("#conteudo form:not(#form_menu_discente)")) ||
     Boolean(form);
 
   if (!isTargetPage) return;

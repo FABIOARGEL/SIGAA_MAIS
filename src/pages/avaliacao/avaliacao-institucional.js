@@ -5,6 +5,14 @@
 (() => {
   "use strict";
 
+  if (
+    document.querySelector("#portal-docente") ||
+    document.querySelector("#baseLayout #formAva") ||
+    document.querySelector("#relatorio-container, #relatorio-paisagem-container")
+  ) {
+    return;
+  }
+
   const form = document.querySelector(
     'form[action*="/avaliacao/calendario/lista.jsf"], ' +
     'form[action*="/avaliacao/calendario/lista_anterior.jsf"], ' +

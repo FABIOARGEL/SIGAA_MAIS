@@ -6,6 +6,14 @@
 (() => {
   "use strict";
 
+  if (
+    document.querySelector("#portal-docente") ||
+    document.querySelector("#baseLayout #formAva") ||
+    document.querySelector("#relatorio-container, #relatorio-paisagem-container")
+  ) {
+    return;
+  }
+
   const dom = window.SigaaUX && window.SigaaUX.DOM;
   const icons = window.SigaaUX && window.SigaaUX.Icons;
   const safeQuery = dom && dom.safeQuery ? dom.safeQuery : (s, r) => (r || document).querySelector(s);
@@ -13,11 +21,11 @@
   const makeIcon = icons && icons.makeIcon ? icons.makeIcon : null;
 
   function isDiplomaDigitalPage() {
-    if (safeQuery("#baseLayout #formAva") || window.location.pathname.includes("/portais/docente/")) {
+    if (safeQuery("#baseLayout #formAva") || (window.location.pathname.includes("/portais/docente/") && !document.querySelector("#conteudo form:not(#form_menu_discente)"))) {
       return false;
     }
     return Boolean(
-      window.location.pathname.includes("/diplomas/diploma_digital/lista.jsf") ||
+      (window.location.pathname.includes("/diplomas/diploma_digital/lista.jsf") && !document.querySelector("#conteudo form:not(#form_menu_discente)")) ||
       safeQuery('form[action*="/diplomas/diploma_digital/lista.jsf"]')
     );
   }

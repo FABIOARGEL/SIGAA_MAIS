@@ -432,7 +432,7 @@ body.sigaa-ux-stricto-defesas-active #conteudo table.formulario > caption {
 
 body.sigaa-ux-stricto-defesas-active #conteudo table.formulario > tbody > tr > td {
   padding: 11px 14px !important;
-  border-bottom: 1px solid var(--sigaa-ux-line) !important;
+  border: 0 !important; border-bottom: 0 !important;
   vertical-align: middle !important;
   color: var(--sigaa-ux-ink) !important;
   font-size: var(--sigaa-ux-size-base)!important;

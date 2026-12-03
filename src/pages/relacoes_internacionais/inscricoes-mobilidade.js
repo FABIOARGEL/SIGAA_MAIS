@@ -5,11 +5,19 @@
 (() => {
   "use strict";
 
+  if (
+    document.querySelector("#portal-docente") ||
+    document.querySelector("#baseLayout #formAva") ||
+    document.querySelector("#relatorio-container, #relatorio-paisagem-container")
+  ) {
+    return;
+  }
+
   const form = document.querySelector(
     'form#busca[action*="/relacoes_internacionais/inscricao_mobilidade/list.jsf"], form[action*="/relacoes_internacionais/inscricao_mobilidade/list.jsf"]'
   );
   const isInscricoesMobilidade =
-    window.location.pathname.includes("/relacoes_internacionais/inscricao_mobilidade/list.jsf") ||
+    (window.location.pathname.includes("/relacoes_internacionais/inscricao_mobilidade/list.jsf") && !document.querySelector("#conteudo form:not(#form_menu_discente)")) ||
     Boolean(form);
 
   if (!isInscricoesMobilidade) return;

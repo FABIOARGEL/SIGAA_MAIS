@@ -6,11 +6,19 @@
 (() => {
   "use strict";
 
+  if (
+    document.querySelector("#portal-docente") ||
+    document.querySelector("#baseLayout #formAva") ||
+    document.querySelector("#relatorio-container, #relatorio-paisagem-container")
+  ) {
+    return;
+  }
+
   const filterForm = document.querySelector(
     'form#formListaEditais, form[action*="/relacoes_internacionais/edital_mobilidade/lista.jsf"]'
   );
   const isEditaisMobilidade =
-    window.location.pathname.includes("/relacoes_internacionais/edital_mobilidade/lista.jsf") ||
+    (window.location.pathname.includes("/relacoes_internacionais/edital_mobilidade/lista.jsf") && !document.querySelector("#conteudo form:not(#form_menu_discente)")) ||
     Boolean(filterForm);
 
   if (!isEditaisMobilidade) return;

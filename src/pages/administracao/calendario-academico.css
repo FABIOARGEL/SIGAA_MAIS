@@ -308,6 +308,10 @@ body.sigaa-ux-calendario-academico-active #conteudo {
   padding: 0 0 24px !important;
 }
 
+body.sigaa-ux-calendario-academico-active #conteudo > br {
+  display: none !important;
+}
+
 body.sigaa-ux-calendario-academico-active #conteudo > h2.sigaa-ux-breadcrumb {
   display: flex !important;
   flex-wrap: wrap !important;
@@ -378,9 +382,9 @@ body.sigaa-ux-calendario-academico-active form.sigaa-ux-cal-view-form table.visu
   border-top: 1px solid var(--sigaa-ux-line) !important;
   border-bottom: 1px solid var(--sigaa-ux-line) !important;
   color: var(--sigaa-ux-brand-950) !important;
-  font-size: var(--sigaa-ux-size-base)!important;
+  font-size: var(--sigaa-ux-size-base) !important;
   font-weight: 700 !important;
-  letter-spacing: 0.02em !important;
+  letter-spacing: 0.03em !important;
   text-transform: uppercase !important;
   text-align: left !important;
 }
@@ -451,9 +455,10 @@ body.sigaa-ux-calendario-academico-active .sigaa-ux-table-scroll {
   overflow: hidden !important;
 }
 
-body.sigaa-ux-calendario-academico-active table.listagem {
+html.sigaa-ux-document body.sigaa-ux-calendario-academico-active table.listagem {
   width: 100% !important;
   margin: 0 !important;
+  border: 0 !important;
   border-collapse: collapse !important;
   font-family: var(--sigaa-ux-font) !important;
 }
@@ -475,9 +480,9 @@ body.sigaa-ux-calendario-academico-active table.listagem tr.secao td {
   border-top: 1px solid var(--sigaa-ux-line) !important;
   border-bottom: 1px solid var(--sigaa-ux-line) !important;
   color: var(--sigaa-ux-brand-950) !important;
-  font-size: var(--sigaa-ux-size-base)!important;
+  font-size: var(--sigaa-ux-size-base) !important;
   font-weight: 700 !important;
-  letter-spacing: 0.02em !important;
+  letter-spacing: 0.03em !important;
   text-transform: uppercase !important;
 }
 
@@ -497,8 +502,9 @@ body.sigaa-ux-calendario-academico-active table.listagem tbody tr:not(.secao):ho
 body.sigaa-ux-calendario-academico-active table.listagem tbody tr:not(.secao) td {
   padding: 12px 16px !important;
   border-bottom: 1px solid var(--sigaa-ux-line) !important;
+  background: transparent !important;
   color: var(--sigaa-ux-ink) !important;
-  font-size: var(--sigaa-ux-size-base)!important;
+  font-size: var(--sigaa-ux-size-base) !important;
   vertical-align: middle !important;
 }
 
@@ -541,6 +547,10 @@ body.sigaa-ux-calendario-academico-active .sigaa-ux-back-bar {
   width: calc(100% - 2 * clamp(18px, 2.4vw, 38px)) !important;
   max-width: 1200px !important;
   margin: 0 auto 24px !important;
+}
+
+body.sigaa-ux-calendario-academico-active #conteudo .sigaa-ux-back-bar {
+  margin: 18px auto 0 !important;
 }
 
 body.sigaa-ux-calendario-academico-active .sigaa-ux-back-link {

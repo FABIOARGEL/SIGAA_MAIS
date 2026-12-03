@@ -5,11 +5,19 @@
 (() => {
   "use strict";
 
+  if (
+    document.querySelector("#portal-docente") ||
+    document.querySelector("#baseLayout #formAva") ||
+    document.querySelector("#relatorio-container, #relatorio-paisagem-container")
+  ) {
+    return;
+  }
+
   const form = document.querySelector(
     'form#formulario[action*="/cv/buscar_comunidade.jsf"], form[action*="/cv/buscar_comunidade.jsf"]'
   );
   const isBuscarComunidade =
-    window.location.pathname.includes("/cv/buscar_comunidade.jsf") ||
+    (window.location.pathname.includes("/cv/buscar_comunidade.jsf") && !document.querySelector("#conteudo form:not(#form_menu_discente)")) ||
     Boolean(form);
 
   if (!isBuscarComunidade) return;

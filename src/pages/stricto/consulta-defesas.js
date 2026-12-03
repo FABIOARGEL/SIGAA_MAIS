@@ -6,6 +6,14 @@
 (() => {
   "use strict";
 
+  if (
+    document.querySelector("#portal-docente") ||
+    document.querySelector("#baseLayout #formAva") ||
+    document.querySelector("#relatorio-container, #relatorio-paisagem-container")
+  ) {
+    return;
+  }
+
   const form = document.querySelector(
     'form#formulario[action*="/stricto/banca_pos/consulta_defesas.jsf"], form[action*="/stricto/banca_pos/consulta_defesas.jsf"]'
   );
@@ -13,8 +21,8 @@
     'form#listagem[action*="/stricto/banca_pos/view_defesas.jsf"], form[action*="/stricto/banca_pos/view_defesas.jsf"]'
   );
   const isConsultaDefesas =
-    window.location.pathname.includes("/stricto/banca_pos/consulta_defesas.jsf") ||
-    window.location.pathname.includes("/stricto/banca_pos/view_defesas.jsf") ||
+    (window.location.pathname.includes("/stricto/banca_pos/consulta_defesas.jsf") && !document.querySelector("#conteudo form:not(#form_menu_discente)")) ||
+    (window.location.pathname.includes("/stricto/banca_pos/view_defesas.jsf") && !document.querySelector("#conteudo form:not(#form_menu_discente)")) ||
     Boolean(form) ||
     Boolean(viewForm);
 
