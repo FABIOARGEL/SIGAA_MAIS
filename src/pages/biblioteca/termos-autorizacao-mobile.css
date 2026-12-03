@@ -61,7 +61,7 @@
 
   body.sigaa-ux-biblioteca-termos-active #conteudo > h2 {
     padding: 12px 14px !important;
-    font-size: 15px !important;
+    font-size: var(--sigaa-ux-size-md)!important;
     margin-bottom: 14px !important;
   }
 
@@ -87,11 +87,14 @@
     box-shadow: none !important;
   }
 
-  body.sigaa-ux-biblioteca-termos-active #conteudo table.listagem {
+  body.sigaa-ux-biblioteca-termos-active #conteudo table.listagem,
+  html[data-sigaa-ux-theme="dark"] body.sigaa-ux-biblioteca-termos-active #conteudo table.listagem,
+  html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-biblioteca-termos-active #conteudo table.listagem {
     display: block !important;
     width: 100% !important;
     border: 0 !important;
     background: transparent !important;
+    box-shadow: none !important;
   }
 
   body.sigaa-ux-biblioteca-termos-active #conteudo table.listagem > caption {
@@ -99,7 +102,7 @@
     width: 100% !important;
     padding: 12px 14px !important;
     border-radius: var(--sigaa-ux-radius-md) !important;
-    font-size: 12px !important;
+    font-size: var(--sigaa-ux-size-sm)!important;
     box-sizing: border-box !important;
     margin-bottom: 10px !important;
   }
@@ -113,6 +116,7 @@
     flex-direction: column !important;
     gap: 10px !important;
     width: 100% !important;
+    background: transparent !important;
   }
 
   body.sigaa-ux-biblioteca-termos-active #conteudo table.listagem > tbody > tr {
@@ -154,7 +158,7 @@
 
   body.sigaa-ux-biblioteca-termos-active #conteudo table.listagem > tbody > tr > td[data-label]::before {
     content: attr(data-label);
-    font-size: 11px !important;
+    font-size: var(--sigaa-ux-size-sm)!important;
     font-weight: 700 !important;
     text-transform: uppercase !important;
     letter-spacing: 0.03em !important;
@@ -172,14 +176,22 @@
     background: var(--sigaa-ux-surface-soft) !important;
   }
 
-  body.sigaa-ux-biblioteca-termos-active #conteudo table.listagem > tfoot {
+  body.sigaa-ux-biblioteca-termos-active #conteudo table.listagem > tfoot,
+  html[data-sigaa-ux-theme="dark"] body.sigaa-ux-biblioteca-termos-active #conteudo table.listagem > tfoot,
+  html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-biblioteca-termos-active #conteudo table.listagem > tfoot {
     display: block !important;
     width: 100% !important;
     margin-top: 10px !important;
+    padding: 0 !important;
+    border: 0 !important;
+    background: transparent !important;
+    box-shadow: none !important;
   }
 
   body.sigaa-ux-biblioteca-termos-active #conteudo table.listagem > tfoot > tr,
-  body.sigaa-ux-biblioteca-termos-active #conteudo table.listagem > tfoot > tr > td {
+  body.sigaa-ux-biblioteca-termos-active #conteudo table.listagem > tfoot > tr > td,
+  html[data-sigaa-ux-theme="dark"] body.sigaa-ux-biblioteca-termos-active #conteudo table.listagem > tfoot > tr > td,
+  html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-biblioteca-termos-active #conteudo table.listagem > tfoot > tr > td {
     display: block !important;
     width: 100% !important;
     padding: 0 !important;
@@ -197,5 +209,11 @@
     width: 100% !important;
     min-height: 44px !important;
     box-sizing: border-box !important;
+  }
+
+  html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-biblioteca-termos-active #conteudo table.listagem > tbody > tr {
+    background: #000000 !important;
+    border-color: #ffffff !important;
+    box-shadow: none !important;
   }
 }

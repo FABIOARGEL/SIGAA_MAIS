@@ -92,7 +92,7 @@ body.sigaa-ux-biblioteca-historico-active #info-sistema h1 {
   color: #fbfdfc !important;
   font-size: var(--sigaa-ux-size-lg) !important;
   line-height: 1.2 !important;
-  font-weight: 800 !important;
+  font-weight: 700 !important;
   letter-spacing: .025em !important;
   text-align: left !important;
 }
@@ -105,9 +105,9 @@ body.sigaa-ux-biblioteca-historico-active #info-sistema h3 {
   margin: 0 !important;
   padding: 0 !important;
   color: rgba(245, 250, 247, .78) !important;
-  font-size: 11px !important;
+  font-size: var(--sigaa-ux-size-sm)!important;
   line-height: 1.35 !important;
-  font-weight: 450 !important;
+  font-weight: 400 !important;
   text-align: left !important;
 }
 
@@ -143,7 +143,7 @@ body.sigaa-ux-biblioteca-historico-active .sigaa-ux-accessibility-tools a,
 body.sigaa-ux-biblioteca-historico-active #info-sistema .dir > span > a:not(.sigaa-ux-exit-link) {
   color: #f8fbf9 !important;
   font-size: var(--sigaa-ux-size-sm) !important;
-  font-weight: 650 !important;
+  font-weight: 700 !important;
   text-decoration: none !important;
 }
 
@@ -164,7 +164,7 @@ body.sigaa-ux-biblioteca-historico-active .sigaa-ux-exit-link {
   background: rgba(255, 255, 255, .1) !important;
   color: var(--sigaa-ux-surface) !important;
   font-size: var(--sigaa-ux-size-sm) !important;
-  font-weight: 750 !important;
+  font-weight: 700 !important;
   text-decoration: none !important;
 }
 
@@ -211,7 +211,7 @@ body.sigaa-ux-biblioteca-historico-active .sigaa-ux-user-name {
   color: var(--sigaa-ux-ink) !important;
   font-size: var(--sigaa-ux-size-base) !important;
   line-height: 1.35 !important;
-  font-weight: 800 !important;
+  font-weight: 700 !important;
   text-align: left !important;
 }
 
@@ -219,7 +219,7 @@ body.sigaa-ux-biblioteca-historico-active .sigaa-ux-user-unit {
   grid-area: unit !important;
   margin: 0 !important;
   color: var(--sigaa-ux-muted) !important;
-  font-size: 11px !important;
+  font-size: var(--sigaa-ux-size-sm)!important;
   line-height: 1.4 !important;
   text-align: left !important;
 }
@@ -233,7 +233,7 @@ body.sigaa-ux-biblioteca-historico-active .sigaa-ux-semester {
   border-radius: var(--sigaa-ux-radius-md) !important;
   background: var(--sigaa-ux-brand-50) !important;
   color: var(--sigaa-ux-muted) !important;
-  font-size: 11px !important;
+  font-size: var(--sigaa-ux-size-sm)!important;
   white-space: nowrap !important;
 }
 
@@ -296,9 +296,9 @@ body.sigaa-ux-biblioteca-historico-active .sigaa-ux-user-action-link {
   border-radius: var(--sigaa-ux-radius-md) !important;
   background: var(--sigaa-ux-surface) !important;
   color: var(--sigaa-ux-ink) !important;
-  font-size: 11px !important;
+  font-size: var(--sigaa-ux-size-sm)!important;
   line-height: 1.25 !important;
-  font-weight: 650 !important;
+  font-weight: 700 !important;
   text-decoration: none !important;
   white-space: nowrap !important;
   box-shadow: var(--sigaa-ux-shadow-sm) !important;
@@ -351,8 +351,8 @@ body.sigaa-ux-biblioteca-historico-active #conteudo > h2 {
   border-radius: var(--sigaa-ux-radius-md) !important;
   background: var(--sigaa-ux-surface) !important;
   color: var(--sigaa-ux-ink) !important;
-  font-size: clamp(15px, 1.8vw, 19px) !important;
-  font-weight: 750 !important;
+  font-size: var(--sigaa-ux-size-lg)!important;
+  font-weight: 700 !important;
   line-height: 1.35 !important;
   box-shadow: var(--sigaa-ux-shadow-sm) !important;
   box-sizing: border-box !important;
@@ -374,11 +374,10 @@ body.sigaa-ux-biblioteca-historico-active #conteudo .descricaoOperacao.sigaa-ux-
   margin: 0 auto 18px !important;
   padding: 14px 18px !important;
   border: 1px solid var(--sigaa-ux-brand-200) !important;
-  border-left: 4px solid var(--sigaa-ux-brand-950) !important;
   border-radius: var(--sigaa-ux-radius-lg) !important;
   background: var(--sigaa-ux-surface) !important;
   color: var(--sigaa-ux-ink) !important;
-  font-size: 13.5px !important;
+  font-size: var(--sigaa-ux-size-base)!important;
   line-height: 1.55 !important;
   box-shadow: var(--sigaa-ux-shadow-sm) !important;
   box-sizing: border-box !important;
@@ -387,7 +386,7 @@ body.sigaa-ux-biblioteca-historico-active #conteudo .descricaoOperacao.sigaa-ux-
 body.sigaa-ux-biblioteca-historico-active #conteudo .descricaoOperacao p {
   margin: 0 !important;
   color: var(--sigaa-ux-ink) !important;
-  font-size: 13.5px !important;
+  font-size: var(--sigaa-ux-size-base)!important;
   line-height: 1.5 !important;
 }
 
@@ -454,11 +453,11 @@ body.sigaa-ux-biblioteca-historico-active .sigaa-ux-profile-data-cell td {
   padding: 6px 8px !important;
   background: var(--sigaa-ux-surface) !important;
   border-bottom: 1px solid var(--sigaa-ux-line) !important;
-  font-size: 13px !important;
+  font-size: var(--sigaa-ux-size-base)!important;
   line-height: 1.4 !important;
   text-align: left !important;
   vertical-align: top !important;
-  overflow-wrap: anywhere !important;
+  overflow-wrap: break-word !important;
 }
 
 body.sigaa-ux-biblioteca-historico-active .sigaa-ux-profile-data-cell tr:last-child th,
@@ -474,7 +473,7 @@ body.sigaa-ux-biblioteca-historico-active .sigaa-ux-profile-data-cell th {
 
 body.sigaa-ux-biblioteca-historico-active .sigaa-ux-profile-data-cell td {
   color: var(--sigaa-ux-ink) !important;
-  font-weight: 500 !important;
+  font-weight: 600 !important;
 }
 
 body.sigaa-ux-biblioteca-historico-active .sigaa-ux-historico-form table.formulario {
@@ -497,7 +496,7 @@ body.sigaa-ux-biblioteca-historico-active .sigaa-ux-historico-form table.formula
   background: var(--sigaa-ux-brand-950) !important;
   background-image: none !important;
   color: #f8fbf9 !important;
-  font-size: 13px !important;
+  font-size: var(--sigaa-ux-size-base)!important;
   font-weight: 700 !important;
   letter-spacing: 0.03em !important;
   text-transform: uppercase !important;
@@ -511,14 +510,14 @@ body.sigaa-ux-biblioteca-historico-active .sigaa-ux-historico-form table.formula
   border: 0 !important;
   background: transparent !important;
   color: var(--sigaa-ux-ink) !important;
-  font-size: 13.5px !important;
+  font-size: var(--sigaa-ux-size-base)!important;
   vertical-align: middle !important;
   box-sizing: border-box !important;
 }
 
 body.sigaa-ux-biblioteca-historico-active .sigaa-ux-historico-form table.formulario th {
   width: 120px !important;
-  font-weight: 650 !important;
+  font-weight: 700 !important;
   text-align: left !important;
   white-space: nowrap !important;
 }
@@ -545,7 +544,7 @@ body.sigaa-ux-biblioteca-historico-active .sigaa-ux-date-field input[type="text"
   border-radius: var(--sigaa-ux-radius-md) !important;
   background: var(--sigaa-ux-surface) !important;
   color: var(--sigaa-ux-ink) !important;
-  font-size: 13.5px !important;
+  font-size: var(--sigaa-ux-size-base)!important;
   box-sizing: border-box !important;
 }
 
@@ -641,7 +640,7 @@ body.sigaa-ux-biblioteca-historico-active .sigaa-ux-btn {
   padding: 9px 20px !important;
   margin: 0 5px 6px !important;
   border-radius: var(--sigaa-ux-radius-md) !important;
-  font-size: 13.5px !important;
+  font-size: var(--sigaa-ux-size-base)!important;
   font-weight: 700 !important;
   cursor: pointer !important;
   transition: background var(--sigaa-ux-transition), border-color var(--sigaa-ux-transition), color var(--sigaa-ux-transition) !important;
@@ -717,7 +716,7 @@ body.sigaa-ux-biblioteca-historico-active .sigaa-ux-historico-form table.formula
   align-items: center !important;
   gap: 3px !important;
   white-space: nowrap !important;
-  font-size: 11.5px !important;
+  font-size: var(--sigaa-ux-size-sm)!important;
 }
 
 body.sigaa-ux-biblioteca-historico-active .sigaa-ux-historico-form table.formulario .jscalendar-DB-div-style .jscalendar-DB-title-control-normal-style,
@@ -733,8 +732,8 @@ body.sigaa-ux-biblioteca-historico-active .sigaa-ux-historico-form table.formula
   border-radius: var(--sigaa-ux-radius-sm) !important;
   background: rgba(255, 255, 255, .12) !important;
   color: #ffffff !important;
-  font-size: 11.5px !important;
-  font-weight: 650 !important;
+  font-size: var(--sigaa-ux-size-sm)!important;
+  font-weight: 700 !important;
   white-space: nowrap !important;
   cursor: pointer !important;
   transition: background var(--sigaa-ux-transition) !important;
@@ -801,7 +800,7 @@ body.sigaa-ux-biblioteca-historico-active .sigaa-ux-historico-form table.formula
 body.sigaa-ux-biblioteca-historico-active .sigaa-ux-historico-form table.formulario .jscalendar-DB-div-style .jscalendar-DB-dropdown-style td {
   height: auto !important;
   padding: 4px 10px !important;
-  font-size: 12px !important;
+  font-size: var(--sigaa-ux-size-sm)!important;
   line-height: 1.35 !important;
   text-align: center !important;
   border-radius: var(--sigaa-ux-radius-sm) !important;
@@ -836,7 +835,7 @@ body.sigaa-ux-biblioteca-historico-active .sigaa-ux-historico-form table.formula
   border: 0 !important;
   background: transparent !important;
   color: var(--sigaa-ux-ink) !important;
-  font-size: 12.5px !important;
+  font-size: var(--sigaa-ux-size-base)!important;
   line-height: 1 !important;
   text-align: center !important;
   vertical-align: middle !important;
@@ -847,7 +846,7 @@ body.sigaa-ux-biblioteca-historico-active .sigaa-ux-historico-form table.formula
 body.sigaa-ux-biblioteca-historico-active .sigaa-ux-historico-form table.formulario .jscalendar-DB-div-style td.jscalendar-DB-body-style tr:first-child td {
   height: 30px !important;
   color: var(--sigaa-ux-brand-950) !important;
-  font-size: 11px !important;
+  font-size: var(--sigaa-ux-size-sm)!important;
   font-weight: 700 !important;
   letter-spacing: .03em !important;
   text-transform: uppercase !important;
@@ -882,14 +881,14 @@ body.sigaa-ux-biblioteca-historico-active .sigaa-ux-historico-form table.formula
   box-shadow: inset 0 0 0 1.5px var(--sigaa-ux-brand-950) !important;
   border-radius: var(--sigaa-ux-radius-sm) !important;
   color: var(--sigaa-ux-brand-950) !important;
-  font-weight: 800 !important;
+  font-weight: 700 !important;
 }
 
 body.sigaa-ux-biblioteca-historico-active .sigaa-ux-historico-form table.formulario .jscalendar-DB-div-style .jscalendar-DB-selected-day-style {
   background: var(--sigaa-ux-brand-950) !important;
   border-radius: var(--sigaa-ux-radius-sm) !important;
   color: #ffffff !important;
-  font-weight: 800 !important;
+  font-weight: 700 !important;
 }
 
 /* Rodapé "Hoje" */
@@ -900,8 +899,8 @@ body.sigaa-ux-biblioteca-historico-active .sigaa-ux-historico-form table.formula
   border-top: 1px solid var(--sigaa-ux-brand-100) !important;
   background: var(--sigaa-ux-surface) !important;
   color: var(--sigaa-ux-brand-950) !important;
-  font-size: 12px !important;
-  font-weight: 650 !important;
+  font-size: var(--sigaa-ux-size-sm)!important;
+  font-weight: 700 !important;
   text-align: center !important;
   vertical-align: middle !important;
 }
@@ -928,7 +927,7 @@ body.sigaa-ux-biblioteca-historico-active .sigaa-ux-back-link {
   background: var(--sigaa-ux-surface) !important;
   color: var(--sigaa-ux-brand-700) !important;
   font-family: var(--sigaa-ux-font) !important;
-  font-size: 13px !important;
+  font-size: var(--sigaa-ux-size-base)!important;
   font-weight: 700 !important;
   text-decoration: none !important;
   box-shadow: var(--sigaa-ux-shadow-sm) !important;
@@ -965,20 +964,20 @@ body.sigaa-ux-biblioteca-historico-active #rodape.sigaa-ux-biblioteca-footer {
   background: var(--sigaa-ux-surface) !important;
   color: var(--sigaa-ux-muted) !important;
   font-family: var(--sigaa-ux-font) !important;
-  font-size: 12px !important;
+  font-size: var(--sigaa-ux-size-sm)!important;
   text-align: center !important;
 }
 
 body.sigaa-ux-biblioteca-historico-active #rodape.sigaa-ux-biblioteca-footer p {
   margin: 0 !important;
   color: var(--sigaa-ux-muted) !important;
-  font-size: 12px !important;
+  font-size: var(--sigaa-ux-size-sm)!important;
   line-height: 1.5 !important;
 }
 
 body.sigaa-ux-biblioteca-historico-active #rodape.sigaa-ux-biblioteca-footer a {
   color: var(--sigaa-ux-brand-700) !important;
-  font-weight: 650 !important;
+  font-weight: 700 !important;
   text-decoration: none !important;
 }
 
@@ -1009,7 +1008,7 @@ body.sigaa-ux-biblioteca-historico-active #rodape.sigaa-ux-biblioteca-footer a {
 
   body.sigaa-ux-biblioteca-historico-active #conteudo > h2 {
     padding: 12px 14px !important;
-    font-size: 15px !important;
+    font-size: var(--sigaa-ux-size-md)!important;
     margin-bottom: 14px !important;
   }
 
@@ -1056,7 +1055,7 @@ body.sigaa-ux-biblioteca-historico-active #rodape.sigaa-ux-biblioteca-footer a {
   body.sigaa-ux-biblioteca-historico-active .sigaa-ux-profile-data-cell th {
     padding: 8px 0 2px !important;
     border-bottom: 0 !important;
-    font-size: 11px !important;
+    font-size: var(--sigaa-ux-size-sm)!important;
     text-transform: uppercase !important;
     letter-spacing: 0.03em !important;
   }
@@ -1149,7 +1148,7 @@ body.sigaa-ux-biblioteca-historico-active #rodape.sigaa-ux-biblioteca-footer a {
   body.sigaa-ux-biblioteca-historico-active .sigaa-ux-historico-form table.formulario .jscalendar-DB-div-style td.jscalendar-DB-body-style th,
   body.sigaa-ux-biblioteca-historico-active .sigaa-ux-historico-form table.formulario .jscalendar-DB-div-style td.jscalendar-DB-body-style td {
     height: 38px !important;
-    font-size: 13px !important;
+    font-size: var(--sigaa-ux-size-base)!important;
   }
 
   body.sigaa-ux-biblioteca-historico-active .sigaa-ux-historico-form table.formulario .jscalendar-DB-div-style .jscalendar-DB-title-control-normal-style,
