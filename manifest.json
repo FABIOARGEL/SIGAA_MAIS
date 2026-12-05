@@ -19,7 +19,11 @@
     {
       "matches": [
         "https://sigaa.ufopa.edu.br/sigaa/verTelaLogin.do*",
-        "https://sigaa.ufopa.edu.br/sigaa/logar.do*"
+        "https://sigaa.ufopa.edu.br/sigaa/logar.do*",
+        "https://sipac.ufopa.edu.br/sipac/logon.do*",
+        "https://sipac.ufopa.edu.br/sipac/verTelaLogin.do*",
+        "https://sipac.ufopa.edu.br/sipac/?*",
+        "https://sipac.ufopa.edu.br/sipac/"
       ],
       "css": [
         "src/styles/tokens.css",
@@ -88,33 +92,60 @@
         "src/pages/ava/ava-mobile.css",
         "src/pages/ava/ava-desktop-menu.css",
         "src/pages/pesquisa/buscar-projetos.css",
+        "src/pages/pesquisa/buscar-projetos-mobile.css",
         "src/pages/extensao/consultar-acoes.css",
+        "src/pages/extensao/consultar-acoes-mobile.css",
         "src/pages/extensao/planos-discente.css",
+        "src/pages/extensao/planos-discente-mobile.css",
         "src/pages/extensao/atividades-discente.css",
+        "src/pages/extensao/atividades-discente-mobile.css",
         "src/pages/extensao/relatorios-discente.css",
+        "src/pages/extensao/relatorios-discente-mobile.css",
         "src/pages/extensao/documentos-autenticados.css",
+        "src/pages/extensao/documentos-autenticados-mobile.css",
         "src/pages/extensao/area-interna-cursos.css",
+        "src/pages/extensao/area-interna-cursos-mobile.css",
         "src/pages/extensao/view-curso-evento.css",
+        "src/pages/extensao/inscricao-discente.css",
+        "src/pages/extensao/inscricao-discente-mobile.css",
+        "src/pages/extensao/form-contato.css",
+        "src/pages/extensao/form-contato-mobile.css",
         "src/pages/monitoria/consultar-projetos.css",
+        "src/pages/monitoria/consultar-projetos-mobile.css",
         "src/pages/monitoria/meus-projetos.css",
+        "src/pages/monitoria/meus-projetos-mobile.css",
         "src/pages/monitoria/relatorios-monitoria.css",
+        "src/pages/monitoria/relatorios-monitoria-mobile.css",
         "src/pages/monitoria/documentos-autenticados.css",
+        "src/pages/monitoria/documentos-autenticados-mobile.css",
         "src/pages/monitoria/resumos-eipe.css",
+        "src/pages/monitoria/resumos-eipe-mobile.css",
         "src/pages/graduacao/agregador-bolsas.css",
         "src/pages/graduacao/agregador-bolsas-mobile.css",
         "src/pages/projetos/view-acoes-associadas.css",
+        "src/pages/projetos/view-acoes-associadas-mobile.css",
         "src/pages/projetos/planos-discente.css",
+        "src/pages/projetos/planos-discente-mobile.css",
         "src/pages/projetos/projetos-participo.css",
         "src/pages/projetos/projetos-participo-mobile.css",
         "src/pages/projetos/certificados-declaracoes.css",
+        "src/pages/projetos/certificados-declaracoes-mobile.css",
         "src/pages/biblioteca/criar-senha.css",
+        "src/pages/biblioteca/criar-senha-mobile.css",
         "src/pages/biblioteca/meus-emprestimos.css",
+        "src/pages/biblioteca/meus-emprestimos-mobile.css",
         "src/pages/biblioteca/renovar-emprestimos.css",
+        "src/pages/biblioteca/renovar-emprestimos-mobile.css",
         "src/pages/biblioteca/emitir-historico.css",
+        "src/pages/biblioteca/emitir-historico-mobile.css",
         "src/pages/biblioteca/busca-acervo.css",
+        "src/pages/biblioteca/busca-acervo-mobile.css",
         "src/pages/biblioteca/busca-artigos.css",
+        "src/pages/biblioteca/busca-artigos-mobile.css",
         "src/pages/biblioteca/detalhes-materiais.css",
+        "src/pages/biblioteca/detalhes-materiais-mobile.css",
         "src/pages/biblioteca/meus-agendamentos.css",
+        "src/pages/biblioteca/meus-agendamentos-mobile.css",
         "src/pages/biblioteca/perfil-interesse.css",
         "src/pages/biblioteca/perfil-interesse-mobile.css",
         "src/pages/biblioteca/situacao-usuario.css",
@@ -125,6 +156,8 @@
         "src/pages/biblioteca/politicas-emprestimo-mobile.css",
         "src/pages/biblioteca/normalizacao-catalogacao.css",
         "src/pages/biblioteca/normalizacao-catalogacao-mobile.css",
+        "src/pages/biblioteca/nova-normalizacao.css",
+        "src/pages/biblioteca/nova-normalizacao-mobile.css",
         "src/pages/biblioteca/entre-bibliotecas.css",
         "src/pages/biblioteca/entre-bibliotecas-mobile.css",
         "src/pages/biblioteca/agendamentos-orientacao.css",
@@ -233,7 +266,9 @@
         "src/pages/ensino/turma-calendario-mobile.css",
         "src/pages/ensino/turma-calendario.css",
         "src/pages/ensino/relatorio-turma.css",
+        "src/pages/monitoria/visualizar-projeto.css",
         "src/pages/extensao/visualizar-acao.css",
+        "src/pages/extensao/view-participante.css",
         "src/pages/pesquisa/visualizar-projeto.css",
         "src/styles/themes.css"
       ],
@@ -270,6 +305,8 @@
         "src/pages/extensao/documentos-autenticados.js",
         "src/pages/extensao/area-interna-cursos.js",
         "src/pages/extensao/view-curso-evento.js",
+        "src/pages/extensao/inscricao-discente.js",
+        "src/pages/extensao/form-contato.js",
         "src/pages/monitoria/consultar-projetos.js",
         "src/pages/monitoria/meus-projetos.js",
         "src/pages/monitoria/relatorios-monitoria.js",
@@ -293,6 +330,7 @@
         "src/pages/biblioteca/vinculos-usuario.js",
         "src/pages/biblioteca/politicas-emprestimo.js",
         "src/pages/biblioteca/normalizacao-catalogacao.js",
+        "src/pages/biblioteca/nova-normalizacao.js",
         "src/pages/biblioteca/entre-bibliotecas.js",
         "src/pages/biblioteca/agendamentos-orientacao.js",
         "src/pages/biblioteca/termos-autorizacao.js",
@@ -351,6 +389,8 @@
         "src/pages/graduacao/turma-ferias-lista.js",
         "src/pages/ensino/turma-calendario.js",
         "src/pages/ensino/relatorio-turma.js",
+        "src/pages/monitoria/visualizar-projeto.js",
+        "src/pages/extensao/view-participante.js",
         "src/pages/discente/menu/global-menu.js"
       ],
       "run_at": "document_idle",
@@ -361,6 +401,55 @@
         "https://sigaa.ufopa.edu.br/sigaa/portais/docente/*",
         "https://sigaa.ufopa.edu.br/sigaa/ava/*"
       ]
+    },
+    {
+      "matches": [
+        "https://sigaa.ufopa.edu.br/sigaa/public/extensao/areaInternaCursosEventosExtensao.jsf*",
+        "https://sigaa.ufopa.edu.br/sigaa/public/extensao/viewDadosCursoEvento.jsf*"
+      ],
+      "css": [
+        "src/styles/tokens.css",
+        "src/styles/base.css",
+        "src/styles/accessibility.css",
+        "src/pages/extensao/area-interna-cursos.css",
+        "src/pages/extensao/area-interna-cursos-mobile.css",
+        "src/pages/extensao/view-curso-evento.css",
+        "src/pages/extensao/inscricao-discente.css",
+        "src/pages/extensao/inscricao-discente-mobile.css",
+        "src/pages/extensao/form-contato.css",
+        "src/pages/extensao/form-contato-mobile.css",
+        "src/styles/themes.css"
+      ],
+      "js": [
+        "src/shared/dom.js",
+        "src/shared/icons.js",
+        "src/shared/collapsible-filter.js",
+        "src/shared/preferences.js",
+        "src/pages/extensao/area-interna-cursos.js",
+        "src/pages/extensao/view-curso-evento.js"
+      ],
+      "run_at": "document_idle"
+    },
+    {
+      "matches": [
+        "https://sigaa.ufopa.edu.br/sigaa/public/biblioteca/paginaPublicaVisualizaFormatosBibliograficoTitulo.jsf*",
+        "https://sigaa.ufopa.edu.br/sigaa/public/biblioteca/informacoesMarcTitulo.jsf*"
+      ],
+      "css": [
+        "src/styles/tokens.css",
+        "src/styles/base.css",
+        "src/styles/accessibility.css",
+        "src/pages/biblioteca/popup-ficha-marc.css",
+        "src/pages/biblioteca/popup-ficha-marc-mobile.css",
+        "src/styles/themes.css"
+      ],
+      "js": [
+        "src/shared/dom.js",
+        "src/shared/icons.js",
+        "src/shared/preferences.js",
+        "src/pages/biblioteca/popup-ficha-marc.js"
+      ],
+      "run_at": "document_idle"
     },
     {
       "matches": [
@@ -379,6 +468,7 @@
         "src/pages/ava/ava-mobile.css",
         "src/pages/ava/ava-desktop-menu.css",
         "src/pages/pesquisa/buscar-projetos.css",
+        "src/pages/pesquisa/buscar-projetos-mobile.css",
         "src/pages/discente/mobile-nav.css",
         "src/pages/discente/mobile-tabbar.css",
         "src/styles/themes.css"
@@ -421,6 +511,79 @@
         "src/shared/collapsible-filter.js",
         "src/shared/preferences.js",
         "src/pages/sipac/saldo-cartao.js"
+      ],
+      "run_at": "document_idle"
+    },
+    {
+      "matches": [
+        "https://sipac.ufopa.edu.br/sipac/listaReqBiblioteca.do*",
+        "https://sipac.ufopa.edu.br/sipac/manipulaReqBiblioteca.do*"
+      ],
+      "css": [
+        "src/styles/tokens.css",
+        "src/styles/base.css",
+        "src/styles/accessibility.css",
+        "src/pages/sipac/lista-req-biblioteca.css",
+        "src/pages/sipac/lista-req-biblioteca-form.css",
+        "src/pages/sipac/lista-req-biblioteca-mobile.css",
+        "src/pages/sipac/sipac-mobile-nav.css",
+        "src/styles/themes.css"
+      ],
+      "js": [
+        "src/shared/dom.js",
+        "src/shared/icons.js",
+        "src/shared/collapsible-filter.js",
+        "src/shared/preferences.js",
+        "src/pages/sipac/lista-req-biblioteca.js",
+        "src/pages/sipac/sipac-mobile-nav.js"
+      ],
+      "run_at": "document_idle"
+    },
+    {
+      "matches": [
+        "https://sipac.ufopa.edu.br/sipac/portal_aluno/index.jsf*"
+      ],
+      "css": [
+        "src/styles/tokens.css",
+        "src/styles/base.css",
+        "src/styles/accessibility.css",
+        "src/pages/sipac/portal-aluno.css",
+        "src/pages/sipac/portal-aluno-mobile.css",
+        "src/pages/sipac/sipac-menu.css",
+        "src/pages/sipac/sipac-mobile-nav.css",
+        "src/styles/themes.css"
+      ],
+      "js": [
+        "src/shared/dom.js",
+        "src/shared/icons.js",
+        "src/shared/collapsible-filter.js",
+        "src/shared/preferences.js",
+        "src/pages/sipac/portal-aluno.js",
+        "src/pages/sipac/sipac-menu.js",
+        "src/pages/sipac/sipac-mobile-nav.js"
+      ],
+      "run_at": "document_idle"
+    },
+    {
+      "matches": [
+        "https://sipac.ufopa.edu.br/sipac/alteraUnidade.do*"
+      ],
+      "css": [
+        "src/styles/tokens.css",
+        "src/styles/base.css",
+        "src/styles/accessibility.css",
+        "src/pages/sipac/altera-unidade.css",
+        "src/pages/sipac/altera-unidade-mobile.css",
+        "src/pages/sipac/sipac-mobile-nav.css",
+        "src/styles/themes.css"
+      ],
+      "js": [
+        "src/shared/dom.js",
+        "src/shared/icons.js",
+        "src/shared/collapsible-filter.js",
+        "src/shared/preferences.js",
+        "src/pages/sipac/altera-unidade.js",
+        "src/pages/sipac/sipac-mobile-nav.js"
       ],
       "run_at": "document_idle"
     },
