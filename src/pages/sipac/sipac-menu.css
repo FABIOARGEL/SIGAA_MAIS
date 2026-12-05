@@ -1,0 +1,133 @@
+/* SIGAA MAIS — SIPAC · Ícones de submenu e grupos do drawer mobile */
+
+body.sigaa-ux-sipac-portal-aluno-active .sigaa-ux-submenu-text {
+  white-space: nowrap !important;
+}
+
+body.sigaa-ux-sipac-portal-aluno-active .sigaa-ux-submenu-icon {
+  display: inline-flex !important;
+  vertical-align: middle !important;
+  margin-right: 8px !important;
+  color: var(--sigaa-ux-brand-500) !important;
+}
+
+body.sigaa-ux-sipac-portal-aluno-active .sigaa-ux-submenu-icon svg {
+  width: 15px !important;
+  height: 15px !important;
+  fill: none !important;
+  stroke: currentColor !important;
+  stroke-width: 1.8 !important;
+}
+
+ body.sigaa-ux-sipac-portal-aluno-active .ThemeOfficeSubMenu .sigaa-ux-submenu-icon {
+  color: var(--sigaa-ux-brand-500) !important;
+}
+
+ body.sigaa-ux-sipac-portal-aluno-active .ThemeOfficeSubMenu .sigaa-ux-submenu-icon {
+  color: #ffd60a !important;
+}
+
+/* Grupos de menu no drawer mobile */
+body.sigaa-ux-sipac-portal-aluno-active .sigaa-ux-sipac-drawer-group {
+  border: 1px solid var(--sigaa-ux-line) !important;
+  border-radius: var(--sigaa-ux-radius-md) !important;
+  background: var(--sigaa-ux-surface) !important;
+  overflow: hidden !important;
+}
+
+body.sigaa-ux-sipac-portal-aluno-active .sigaa-ux-sipac-drawer-group > summary {
+  display: flex !important;
+  align-items: center !important;
+  gap: 10px !important;
+  min-height: 44px !important;
+  padding: 8px 12px !important;
+  color: var(--sigaa-ux-ink) !important;
+  font-family: var(--sigaa-ux-font) !important;
+  font-size: var(--sigaa-ux-size-base) !important;
+  font-weight: 600 !important;
+  list-style: none !important;
+  cursor: pointer !important;
+}
+
+body.sigaa-ux-sipac-portal-aluno-active .sigaa-ux-sipac-drawer-group > summary::-webkit-details-marker {
+  display: none !important;
+}
+
+body.sigaa-ux-sipac-portal-aluno-active .sigaa-ux-sipac-drawer-group > summary:focus-visible {
+  outline: 2px solid var(--sigaa-ux-focus-color, var(--sigaa-ux-brand-700)) !important;
+  outline-offset: -2px !important;
+}
+
+body.sigaa-ux-sipac-portal-aluno-active .sigaa-ux-sipac-drawer-group-caret {
+  display: inline-flex !important;
+  margin-left: auto !important;
+  transition: transform .15s ease !important;
+}
+
+body.sigaa-ux-sipac-portal-aluno-active .sigaa-ux-sipac-drawer-group[open] .sigaa-ux-sipac-drawer-group-caret {
+  transform: rotate(180deg) !important;
+}
+
+body.sigaa-ux-sipac-portal-aluno-active .sigaa-ux-sipac-drawer-group-caret svg {
+  width: 16px !important;
+  height: 16px !important;
+  fill: none !important;
+  stroke: currentColor !important;
+  stroke-width: 1.8 !important;
+}
+
+body.sigaa-ux-sipac-portal-aluno-active .sigaa-ux-sipac-drawer-sublist {
+  display: flex !important;
+  flex-direction: column !important;
+  padding: 0 6px 8px !important;
+}
+
+body.sigaa-ux-sipac-portal-aluno-active .sigaa-ux-sipac-drawer-sublink {
+  display: flex !important;
+  align-items: center !important;
+  gap: 10px !important;
+  min-height: 44px !important;
+  padding: 8px 10px !important;
+  border-radius: var(--sigaa-ux-radius-md) !important;
+  color: var(--sigaa-ux-ink) !important;
+  font-family: var(--sigaa-ux-font) !important;
+  font-size: var(--sigaa-ux-size-base) !important;
+  font-weight: 400 !important;
+  text-decoration: none !important;
+}
+
+body.sigaa-ux-sipac-portal-aluno-active .sigaa-ux-sipac-drawer-sublink:hover,
+body.sigaa-ux-sipac-portal-aluno-active .sigaa-ux-sipac-drawer-sublink:focus-visible {
+  background: var(--sigaa-ux-brand-50) !important;
+}
+
+body.sigaa-ux-sipac-portal-aluno-active .sigaa-ux-sipac-drawer-section {
+  margin: 6px 2px 0 !important;
+  color: var(--sigaa-ux-muted) !important;
+  font-size: var(--sigaa-ux-size-xs) !important;
+  font-weight: 700 !important;
+  letter-spacing: 0.03em !important;
+  text-transform: uppercase !important;
+}
+
+ body.sigaa-ux-sipac-portal-aluno-active .sigaa-ux-sipac-drawer-sublink:hover,
+ body.sigaa-ux-sipac-portal-aluno-active .sigaa-ux-sipac-drawer-sublink:focus-visible {
+  background: var(--sigaa-ux-surface-soft) !important;
+  color: #f2f3f5 !important;
+}
+
+ body.sigaa-ux-sipac-portal-aluno-active .sigaa-ux-sipac-drawer-group {
+  background: #000000 !important;
+  border-color: #ffffff !important;
+}
+
+ body.sigaa-ux-sipac-portal-aluno-active .sigaa-ux-sipac-drawer-group > summary,
+ body.sigaa-ux-sipac-portal-aluno-active .sigaa-ux-sipac-drawer-sublink {
+  color: #ffffff !important;
+}
+
+ body.sigaa-ux-sipac-portal-aluno-active .sigaa-ux-sipac-drawer-sublink:hover,
+ body.sigaa-ux-sipac-portal-aluno-active .sigaa-ux-sipac-drawer-sublink:focus-visible {
+  background: #000000 !important;
+  color: #ffd60a !important;
+}

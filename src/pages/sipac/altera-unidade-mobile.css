@@ -1,0 +1,95 @@
+/* SIGAA MAIS — SIPAC · Alterar Unidade (Tablet e Mobile)
+   Escopo: body.sigaa-ux-sipac-altera-unidade-active */
+
+@media (max-width: 1120px) {
+  body.sigaa-ux-sipac-altera-unidade-active #painel-usuario.sigaa-ux-user-panel {
+    grid-template-columns: minmax(0, 1fr) !important;
+    grid-template-areas: "identity" "actions" !important;
+    gap: 12px !important;
+  }
+
+  body.sigaa-ux-sipac-altera-unidade-active .sigaa-ux-user-actions ul {
+    justify-content: flex-start !important;
+  }
+}
+
+@media (max-width: 768px) {
+  body.sigaa-ux-sipac-altera-unidade-active #info-sistema.sigaa-ux-system-header {
+    padding: 12px !important;
+    gap: 10px !important;
+  }
+
+  body.sigaa-ux-sipac-altera-unidade-active .sigaa-ux-brand-copy {
+    flex: 1 1 calc(100% - 56px) !important;
+    min-width: 0 !important;
+  }
+
+  body.sigaa-ux-sipac-altera-unidade-active #info-sistema .sigaa-ux-header-tools {
+    width: 100% !important;
+    justify-content: space-between !important;
+    margin-left: 0 !important;
+  }
+
+  body.sigaa-ux-sipac-altera-unidade-active #painel-usuario.sigaa-ux-user-panel {
+    padding: 12px !important;
+  }
+
+  body.sigaa-ux-sipac-altera-unidade-active #info-usuario.sigaa-ux-user-info {
+    grid-template-columns: minmax(0, 1fr) !important;
+    grid-template-areas: "name" "unit" "budget" !important;
+    gap: 4px !important;
+  }
+
+  body.sigaa-ux-sipac-altera-unidade-active .sigaa-ux-budget {
+    justify-self: start !important;
+    margin-top: 4px !important;
+  }
+
+  body.sigaa-ux-sipac-altera-unidade-active .sigaa-ux-user-action-link {
+    min-height: 38px !important;
+  }
+
+  body.sigaa-ux-sipac-altera-unidade-active #conteudo {
+    padding: 14px 0 20px !important;
+  }
+
+  body.sigaa-ux-sipac-altera-unidade-active #conteudo > h2.title,
+  body.sigaa-ux-sipac-altera-unidade-active .sigaa-ux-altera-unidade-form,
+  body.sigaa-ux-sipac-altera-unidade-active .sigaa-ux-back-bar {
+    width: calc(100% - 24px) !important;
+  }
+
+  body.sigaa-ux-sipac-altera-unidade-active #conteudo > h2.title {
+    padding: 12px 14px !important;
+    font-size: var(--sigaa-ux-size-md) !important;
+    margin-bottom: 14px !important;
+  }
+
+  body.sigaa-ux-sipac-altera-unidade-active #conteudo table.formulario > tbody > tr {
+    grid-template-columns: minmax(0, 1fr) !important;
+  }
+
+  body.sigaa-ux-sipac-altera-unidade-active .sigaa-ux-field-label {
+    text-align: left !important;
+    padding: 12px 14px 4px !important;
+  }
+
+  body.sigaa-ux-sipac-altera-unidade-active .sigaa-ux-field-control {
+    padding: 4px 14px 14px !important;
+  }
+
+  body.sigaa-ux-sipac-altera-unidade-active .sigaa-ux-field-control select {
+    min-height: 44px !important;
+  }
+
+  body.sigaa-ux-sipac-altera-unidade-active #conteudo table.formulario > tfoot > tr > td {
+    flex-direction: column !important;
+    padding: 14px !important;
+  }
+
+  body.sigaa-ux-sipac-altera-unidade-active .sigaa-ux-btn,
+  body.sigaa-ux-sipac-altera-unidade-active .sigaa-ux-back-link {
+    width: 100% !important;
+    min-height: 44px !important;
+  }
+}

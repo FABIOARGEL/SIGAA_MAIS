@@ -1,0 +1,51 @@
+/* SIGAA MAIS — SIPAC · Portal do Aluno (Tablet e Mobile)
+   Escopo: body.sigaa-ux-sipac-portal-aluno-active */
+
+@media (max-width: 1024px) {
+  body.sigaa-ux-sipac-portal-aluno-active #painel-usuario.sigaa-ux-user-panel {
+    grid-template-columns: minmax(0, 1fr) !important;
+    grid-template-areas: "identity" "actions" !important;
+    gap: 12px !important;
+  }
+
+  body.sigaa-ux-sipac-portal-aluno-active .sigaa-ux-user-actions ul {
+    justify-content: flex-start !important;
+  }
+
+  body.sigaa-ux-sipac-portal-aluno-active #menus {
+    grid-template-columns: minmax(0, 1fr) !important;
+    grid-template-areas: "main" "profile" !important;
+    gap: 16px !important;
+  }
+}
+
+@media (max-width: 768px) {
+  body.sigaa-ux-sipac-portal-aluno-active #menu-dropdown.sigaa-ux-academic-nav {
+    display: none !important;
+  }
+
+  body.sigaa-ux-sipac-portal-aluno-active #conteudo {
+    padding: 14px 0 20px !important;
+  }
+
+  body.sigaa-ux-sipac-portal-aluno-active #menus {
+    width: 100% !important;
+    padding: 0 12px !important;
+    gap: 14px !important;
+  }
+
+  body.sigaa-ux-sipac-portal-aluno-active .sigaa-ux-profile-action {
+    min-height: 40px !important;
+  }
+}
+
+@media (max-width: 380px) {
+  body.sigaa-ux-sipac-portal-aluno-active .sigaa-ux-profile-top-card tr {
+    flex-direction: column !important;
+    align-items: center !important;
+  }
+
+  body.sigaa-ux-sipac-portal-aluno-active .sigaa-ux-profile-actions-cell {
+    width: 100% !important;
+  }
+}
