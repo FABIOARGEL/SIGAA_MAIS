@@ -60,6 +60,16 @@
     margin-bottom: 12px !important;
   }
 
+  body.sigaa-ux-projetos-participo-active .sigaa-ux-table-scroll,
+  body.sigaa-ux-projetos-participo-active #conteudo table.listagem.sigaa-ux-projetos-table,
+  body.sigaa-ux-projetos-participo-active #conteudo table.listagem.sigaa-ux-projetos-table > tbody {
+    overflow: visible !important;
+    border: 0 !important;
+    background: transparent !important;
+    background-color: transparent !important;
+    box-shadow: none !important;
+  }
+
   body.sigaa-ux-projetos-participo-active #conteudo table.listagem.sigaa-ux-projetos-table,
   body.sigaa-ux-projetos-participo-active #conteudo table.listagem.sigaa-ux-projetos-table > caption,
   body.sigaa-ux-projetos-participo-active #conteudo table.listagem.sigaa-ux-projetos-table > tbody {
@@ -112,7 +122,7 @@
 
   body.sigaa-ux-projetos-participo-active #conteudo table.listagem.sigaa-ux-projetos-table > tbody > tr.sigaa-ux-project-row > td[data-label]:not(.sigaa-ux-cell-title)::before {
     content: attr(data-label) ": " !important;
-    color: var(--sigaa-ux-brand-950) !important;
+    color: var(--sigaa-ux-muted) !important;
     font-size: var(--sigaa-ux-size-xs)!important;
     font-weight: 700 !important;
     text-transform: uppercase !important;

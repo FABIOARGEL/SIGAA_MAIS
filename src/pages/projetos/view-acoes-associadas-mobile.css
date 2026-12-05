@@ -1,0 +1,68 @@
+/* SIGAA MAIS — Ações Associadas · Visualizar Ação Integrada (Tablet e Mobile)
+   Escopo: body.sigaa-ux-acoes-view-active */
+
+@media (max-width: 1120px) {
+  body.sigaa-ux-acoes-view-active #painel-usuario.sigaa-ux-user-panel {
+    grid-template-columns: minmax(0, 1fr) !important;
+    grid-template-areas: "identity" "actions" !important;
+    gap: 12px !important;
+  }
+
+  body.sigaa-ux-acoes-view-active .sigaa-ux-user-actions ul {
+    justify-content: flex-start !important;
+  }
+}
+
+@media (max-width: 768px) {
+  body.sigaa-ux-acoes-view-active #conteudo {
+    padding: 14px 12px 24px !important;
+  }
+
+  body.sigaa-ux-acoes-view-active #conteudo > h2 {
+    padding: 12px 14px !important;
+    font-size: var(--sigaa-ux-size-md) !important;
+    margin: 0 0 14px !important;
+  }
+
+  body.sigaa-ux-acoes-view-active form.sigaa-ux-acoes-form > table.formulario,
+  body.sigaa-ux-acoes-view-active form.sigaa-ux-acoes-form > table.formulario > tbody,
+  body.sigaa-ux-acoes-view-active form.sigaa-ux-acoes-form > table.formulario > tbody > tr,
+  body.sigaa-ux-acoes-view-active form.sigaa-ux-acoes-form > table.formulario > tfoot,
+  body.sigaa-ux-acoes-view-active form.sigaa-ux-acoes-form > table.formulario > tfoot tr,
+  body.sigaa-ux-acoes-view-active form.sigaa-ux-acoes-form > table.formulario > tfoot td {
+    display: block !important;
+    width: 100% !important;
+    min-width: 0 !important;
+    box-sizing: border-box !important;
+  }
+
+  body.sigaa-ux-acoes-view-active form.sigaa-ux-acoes-form > table.formulario > caption {
+    display: block !important;
+    width: 100% !important;
+    box-sizing: border-box !important;
+    padding: 12px 14px !important;
+    font-size: var(--sigaa-ux-size-base) !important;
+  }
+
+  body.sigaa-ux-acoes-view-active form.sigaa-ux-acoes-form > table.formulario > tbody > tr > td {
+    display: block !important;
+    width: 100% !important;
+    min-width: 0 !important;
+    padding: 8px 14px !important;
+    box-sizing: border-box !important;
+  }
+
+  body.sigaa-ux-acoes-view-active form.sigaa-ux-acoes-form > table.formulario > tbody > tr > td[style*="padding: 0"] {
+    padding: 0 !important;
+  }
+
+  body.sigaa-ux-acoes-view-active form.sigaa-ux-acoes-form > table.formulario > tfoot input[type="button"],
+  body.sigaa-ux-acoes-view-active .sigaa-ux-back-link {
+    width: 100% !important;
+    min-height: 44px !important;
+  }
+
+  body.sigaa-ux-acoes-view-active .sigaa-ux-back-bar {
+    padding: 0 12px !important;
+  }
+}

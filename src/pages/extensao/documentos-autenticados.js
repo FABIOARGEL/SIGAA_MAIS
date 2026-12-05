@@ -198,7 +198,14 @@
       }
 
       const cells = Array.from(row.children).filter((el) => el.tagName === "TD");
-      if (cells.length === 0) return;
+      if (cells.length === 0) {
+        if (!row.querySelector("th, td, input, a, button")) {
+          row.remove();
+        } else {
+          row.classList.add("sigaa-ux-spacer-row");
+        }
+        return;
+      }
 
       // Linha de estado vazio (colspan)
       if (cells.length === 1 && cells[0].hasAttribute("colspan")) {

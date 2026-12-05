@@ -1,0 +1,82 @@
+/* SIGAA MAIS — Extensão · Confirmação de Inscrição para Seleção (Tablet e Mobile)
+   Escopo: body.sigaa-ux-extensao-inscricao-active */
+
+@media (max-width: 1120px) {
+  body.sigaa-ux-extensao-inscricao-active #painel-usuario.sigaa-ux-user-panel {
+    grid-template-columns: minmax(0, 1fr) !important;
+    grid-template-areas: "identity" "actions" !important;
+    gap: 12px !important;
+  }
+
+  body.sigaa-ux-extensao-inscricao-active .sigaa-ux-user-actions ul {
+    justify-content: flex-start !important;
+  }
+}
+
+@media (max-width: 768px) {
+  body.sigaa-ux-extensao-inscricao-active #conteudo {
+    padding: 14px 0 20px !important;
+  }
+
+  body.sigaa-ux-extensao-inscricao-active #conteudo > h2,
+  body.sigaa-ux-extensao-inscricao-active #conteudo > form,
+  body.sigaa-ux-extensao-inscricao-active #conteudo > .sigaa-ux-required-note,
+  body.sigaa-ux-extensao-inscricao-active .sigaa-ux-back-bar {
+    width: calc(100% - 24px) !important;
+  }
+
+  body.sigaa-ux-extensao-inscricao-active #conteudo > h2 {
+    padding: 12px 14px !important;
+    font-size: var(--sigaa-ux-size-md) !important;
+    margin: 0 auto 14px !important;
+  }
+
+  body.sigaa-ux-extensao-inscricao-active #conteudo table.formulario,
+  body.sigaa-ux-extensao-inscricao-active #conteudo table.formulario > caption,
+  body.sigaa-ux-extensao-inscricao-active #conteudo table.formulario > tbody,
+  body.sigaa-ux-extensao-inscricao-active #conteudo table.formulario > tbody > tr,
+  body.sigaa-ux-extensao-inscricao-active #conteudo table.formulario > tbody > tr > th,
+  body.sigaa-ux-extensao-inscricao-active #conteudo table.formulario > tbody > tr > td,
+  body.sigaa-ux-extensao-inscricao-active #conteudo table.formulario > tfoot,
+  body.sigaa-ux-extensao-inscricao-active #conteudo table.formulario > tfoot tr,
+  body.sigaa-ux-extensao-inscricao-active #conteudo table.formulario > tfoot td {
+    display: block !important;
+    width: 100% !important;
+    min-width: 0 !important;
+    box-sizing: border-box !important;
+    text-align: left !important;
+  }
+
+  body.sigaa-ux-extensao-inscricao-active #conteudo table.formulario > tbody > tr > th {
+    padding: 10px 14px 2px !important;
+    border-bottom: 0 !important;
+    font-size: var(--sigaa-ux-size-sm) !important;
+    text-transform: uppercase !important;
+  }
+
+  body.sigaa-ux-extensao-inscricao-active #conteudo table.formulario > tbody > tr > td {
+    padding: 2px 14px 10px !important;
+  }
+
+  body.sigaa-ux-extensao-inscricao-active #conteudo table.formulario input[type="text"] {
+    min-height: 44px !important;
+  }
+
+  body.sigaa-ux-extensao-inscricao-active #conteudo table.formulario tfoot td {
+    display: flex !important;
+    flex-direction: column !important;
+    gap: 8px !important;
+    padding: 12px 14px !important;
+  }
+
+  body.sigaa-ux-extensao-inscricao-active #conteudo table.formulario tfoot input[type="submit"] {
+    width: 100% !important;
+    min-height: 44px !important;
+    margin: 0 !important;
+  }
+
+  body.sigaa-ux-extensao-inscricao-active .sigaa-ux-back-link {
+    width: 100% !important;
+    min-height: 44px !important;
+  }
+}

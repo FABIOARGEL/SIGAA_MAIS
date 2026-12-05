@@ -185,11 +185,19 @@
   // ── 4. Resultados pós-busca: cards mobile, badges e toggle de filtros ──────
   const resultTables = document.querySelectorAll("#conteudo table.listagem:not(.voltar table.listagem)");
   if (resultTables.length > 0 && form) {
-    const caption = form.querySelector("table.formulario > caption.listagem");
+    const filterTable = form.querySelector("table.formulario");
+    const caption = filterTable && filterTable.querySelector(":scope > caption.listagem");
+    const filterBody = filterTable && filterTable.querySelector(":scope > tbody");
     if (caption && !caption.querySelector(".sigaa-ux-filters-toggle")) {
+      if (filterBody && !filterBody.id) {
+        filterBody.id = "sigaa-ux-pesquisa-filters-body";
+      }
       const toggleBtn = document.createElement("button");
       toggleBtn.type = "button";
       toggleBtn.className = "sigaa-ux-filters-toggle";
+      if (filterBody && filterBody.id) {
+        toggleBtn.setAttribute("aria-controls", filterBody.id);
+      }
 
       const syncCollapsed = (collapsed) => {
         form.classList.toggle("sigaa-ux-filters-collapsed", collapsed);
@@ -208,9 +216,13 @@
   // Substitui os GIFs da legenda (.infoAltRem) por ícones SVG do SIGAA MAIS
   document.querySelectorAll("#conteudo .infoAltRem img").forEach((img) => {
     if (img.previousElementSibling?.classList.contains("sigaa-ux-legend-icon")) return;
-    const src = img.getAttribute("src") || "";
-    const iconName = src.includes("seta") ? "chevronRight" : "research";
-    img.replaceWith(makeIcon(iconName, "sigaa-ux-legend-icon"));
+    const src = (img.getAttribute("src") || "").toLowerCase();
+    let iconName = "research";
+    if (src.includes("seta")) iconName = "chevronRight";
+    else if (src.includes("delete") || src.includes("excluir")) iconName = "trash";
+    const icon = makeIcon(iconName, "sigaa-ux-legend-icon");
+    icon.setAttribute("aria-hidden", "true");
+    img.replaceWith(icon);
   });
 
   resultTables.forEach((table) => {

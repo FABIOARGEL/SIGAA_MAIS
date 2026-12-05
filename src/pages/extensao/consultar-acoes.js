@@ -263,9 +263,17 @@
     // Toggle de filtros quando há resultados listados
     const resultTables = document.querySelectorAll("#conteudo table.listagem");
     if (resultTables.length > 0 && caption && !caption.querySelector(".sigaa-ux-filters-toggle")) {
+      const filterTable = form.querySelector("table.formulario");
+      const filterBody = filterTable && filterTable.querySelector(":scope > tbody");
+      if (filterBody && !filterBody.id) {
+        filterBody.id = "sigaa-ux-extensao-filters-body";
+      }
       const toggleBtn = document.createElement("button");
       toggleBtn.type = "button";
       toggleBtn.className = "sigaa-ux-filters-toggle";
+      if (filterBody && filterBody.id) {
+        toggleBtn.setAttribute("aria-controls", filterBody.id);
+      }
 
       const syncCollapsed = (collapsed) => {
         form.classList.toggle("sigaa-ux-filters-collapsed", collapsed);
@@ -292,7 +300,9 @@
 
     const item = document.createElement("span");
     item.className = "sigaa-ux-legend-item";
-    item.appendChild(makeIcon(iconName, "sigaa-ux-legend-icon"));
+    const legendIcon = makeIcon(iconName, "sigaa-ux-legend-icon");
+    legendIcon.setAttribute("aria-hidden", "true");
+    item.appendChild(legendIcon);
 
     const nextNode = img.nextSibling;
     img.parentNode.insertBefore(item, img);
@@ -379,6 +389,28 @@
     }
 
     viewTable.querySelectorAll("table.listagem, #tbAtividades").forEach((nestedTable) => {
+      const headers = Array.from(nestedTable.querySelectorAll("thead th")).map((th) =>
+        (th.textContent || "").replace(/\s+/g, " ").trim()
+      );
+      let visibleRows = 0;
+      nestedTable.querySelectorAll("tbody > tr").forEach((tr) => {
+        const text = (tr.textContent || "").replace(/\u00a0/g, " ").trim();
+        if (!text && !tr.querySelector("img, a, input, button")) {
+          tr.classList.add("sigaa-ux-empty-row");
+          return;
+        }
+        visibleRows += 1;
+        if (headers.length > 0) {
+          Array.from(tr.children).forEach((cell, idx) => {
+            if (cell.tagName === "TD" && headers[idx] && !cell.hasAttribute("data-label")) {
+              cell.setAttribute("data-label", headers[idx]);
+            }
+          });
+        }
+      });
+      if (visibleRows === 0 && nestedTable.classList.contains("listagem")) {
+        nestedTable.classList.add("sigaa-ux-empty-table");
+      }
       const parentCell = nestedTable.parentElement?.closest("td");
       if (parentCell && parentCell.closest("table.visualizacao") === viewTable) {
         parentCell.classList.add("sigaa-ux-nested-table-cell");

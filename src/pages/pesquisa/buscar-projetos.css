@@ -107,7 +107,7 @@ body.sigaa-ux-pesquisa-active #info-sistema h1 {
   font-size: var(--sigaa-ux-size-lg) !important;
   line-height: 1.2 !important;
   font-weight: 700 !important;
-  letter-spacing: .025em !important;
+  letter-spacing: normal !important;
   text-align: left !important;
 }
 
@@ -766,7 +766,7 @@ body.sigaa-ux-pesquisa-active #conteudo table.listagem > caption {
   color: #f8fbf9 !important;
   font-size: var(--sigaa-ux-size-base)!important;
   font-weight: 700 !important;
-  letter-spacing: 0.04em !important;
+  letter-spacing: 0.03em !important;
   text-transform: uppercase !important;
   text-align: left !important;
   border-bottom: 2px solid var(--sigaa-ux-brand-200) !important;
@@ -778,7 +778,7 @@ body.sigaa-ux-pesquisa-active #conteudo table.listagem thead th {
   color: var(--sigaa-ux-brand-950) !important;
   font-size: var(--sigaa-ux-size-sm)!important;
   font-weight: 700 !important;
-  letter-spacing: 0.02em !important;
+  letter-spacing: 0.03em !important;
   text-transform: uppercase !important;
   text-align: left !important;
   border-bottom: 1px solid var(--sigaa-ux-brand-200) !important;
@@ -793,7 +793,7 @@ body.sigaa-ux-pesquisa-active #conteudo table.listagem tbody tr.orientador td {
   font-weight: 700 !important;
   font-variant: normal !important;
   font-style: normal !important;
-  letter-spacing: 0.05em !important;
+  letter-spacing: 0.03em !important;
   text-transform: uppercase !important;
   border-top: 1px solid var(--sigaa-ux-line) !important;
   border-bottom: 1px solid var(--sigaa-ux-line) !important;
@@ -947,279 +947,5 @@ body.sigaa-ux-pesquisa-active #rodape.sigaa-ux-pesquisa-footer p,
 body.sigaa-ux-pesquisa-active #rodape.sigaa-ux-pesquisa-footer a {
   margin: 0 !important;
   color: var(--sigaa-ux-muted) !important;
-  font-size: var(--sigaa-ux-size-sm)!important;
-}
-
-/* ── 7. Responsividade: Tablet e Mobile ─────────────────────────────────────── */
-@media (max-width: 1120px) {
-  body.sigaa-ux-pesquisa-active #painel-usuario.sigaa-ux-user-panel {
-    grid-template-columns: minmax(0, 1fr) !important;
-    grid-template-areas: "identity" "actions" !important;
-    gap: 12px !important;
-  }
-
-  body.sigaa-ux-pesquisa-active .sigaa-ux-user-actions ul {
-    justify-content: flex-start !important;
-  }
-}
-
-@media (max-width: 768px) {
-  body.sigaa-ux-pesquisa-active #info-sistema.sigaa-ux-system-header {
-    align-items: flex-start !important;
-    gap: 10px !important;
-    padding: 12px 14px !important;
-  }
-
-  body.sigaa-ux-pesquisa-active .sigaa-ux-brand-mark {
-    flex-basis: 36px !important;
-    width: 36px !important;
-    height: 36px !important;
-  }
-
-  body.sigaa-ux-pesquisa-active .sigaa-ux-brand-copy {
-    flex-basis: calc(100% - 48px) !important;
-  }
-
-  body.sigaa-ux-pesquisa-active #info-sistema h1 {
-    font-size: var(--sigaa-ux-size-md) !important;
-  }
-
-  body.sigaa-ux-pesquisa-active #info-sistema h3 {
-    font-size: var(--sigaa-ux-size-xs) !important;
-  }
-
-  body.sigaa-ux-pesquisa-active #info-sistema .dir.sigaa-ux-header-tools {
-    flex: 1 0 100% !important;
-    justify-content: flex-start !important;
-    margin: 2px 0 0 !important;
-    gap: 6px !important;
-  }
-
-  body.sigaa-ux-pesquisa-active #tempoSessao {
-    display: none !important;
-  }
-
-  body.sigaa-ux-pesquisa-active #painel-usuario.sigaa-ux-user-panel {
-    padding: 12px 14px !important;
-  }
-
-  body.sigaa-ux-pesquisa-active #info-usuario.sigaa-ux-user-info {
-    grid-template-columns: minmax(0, 1fr) !important;
-    grid-template-areas: "name" "unit" "semester" !important;
-    gap: 4px !important;
-  }
-
-  body.sigaa-ux-pesquisa-active .sigaa-ux-semester {
-    justify-self: start !important;
-    margin-top: 4px !important;
-  }
-
-  body.sigaa-ux-pesquisa-active .sigaa-ux-user-actions ul {
-    display: grid !important;
-    grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
-    justify-content: start !important;
-    gap: 6px !important;
-  }
-
-  body.sigaa-ux-pesquisa-active .sigaa-ux-user-action-link {
-    width: 100% !important;
-    min-height: 40px !important;
-    padding: 8px !important;
-    white-space: normal !important;
-  }
-
-  /* Conteúdo e Formulário em cards verticais no mobile */
-  body.sigaa-ux-pesquisa-active #conteudo {
-    padding: 14px 12px 24px !important;
-  }
-
-  body.sigaa-ux-pesquisa-active #conteudo > h2 {
-    padding: 12px 14px !important;
-    font-size: var(--sigaa-ux-size-md)!important;
-    margin-bottom: 14px !important;
-  }
-
-  body.sigaa-ux-pesquisa-active form[name="projetoPesquisaForm"] table.formulario > caption.listagem {
-    padding: 14px !important;
-    font-size: var(--sigaa-ux-size-md)!important;
-  }
-
-  body.sigaa-ux-pesquisa-active form[name="projetoPesquisaForm"] table.formulario > tbody > tr {
-    grid-template-columns: 28px minmax(0, 1fr) !important;
-    gap: 8px 10px !important;
-    padding: 12px 14px !important;
-  }
-
-  /* A 3ª célula (campo/select) cai para a linha inteira abaixo */
-  body.sigaa-ux-pesquisa-active form[name="projetoPesquisaForm"] table.formulario > tbody > tr > td:nth-child(3) {
-    grid-column: 1 / -1 !important;
-  }
-
-  body.sigaa-ux-pesquisa-active form[name="projetoPesquisaForm"] table.formulario > tbody > tr > td[colspan="2"] {
-    grid-column: 2 / -1 !important;
-  }
-
-  /* Evita zoom no iOS/Android ao focar campos e garante área de toque >= 44px */
-  body.sigaa-ux-pesquisa-active form[name="projetoPesquisaForm"] input[type="text"],
-  body.sigaa-ux-pesquisa-active form[name="projetoPesquisaForm"] select {
-    max-width: 100% !important;
-    min-height: 44px !important;
-    font-size: var(--sigaa-ux-size-lg)!important;
-  }
-
-  body.sigaa-ux-pesquisa-active form[name="projetoPesquisaForm"] input[type="checkbox"],
-  body.sigaa-ux-pesquisa-active form[name="projetoPesquisaForm"] input[type="radio"] {
-    width: 20px !important;
-    height: 20px !important;
-  }
-
-  body.sigaa-ux-pesquisa-active form[name="projetoPesquisaForm"] label {
-    min-height: 28px !important;
-    font-size: var(--sigaa-ux-size-md)!important;
-  }
-
-  body.sigaa-ux-pesquisa-active form[name="projetoPesquisaForm"] table.formulario > tfoot td {
-    flex-direction: column !important;
-    padding: 14px !important;
-  }
-
-  body.sigaa-ux-pesquisa-active form[name="projetoPesquisaForm"] table.formulario > tfoot input[type="button"],
-  body.sigaa-ux-pesquisa-active form[name="projetoPesquisaForm"] table.formulario > tfoot input[type="submit"] {
-    width: 100% !important;
-    min-height: 46px !important;
-    font-size: var(--sigaa-ux-size-md)!important;
-  }
-
-  /* Tabela acadêmica adaptada à largura no mobile (padrão turmas-table.css: sem cards, sem overflow-x) */
-  body.sigaa-ux-pesquisa-active #conteudo table.listagem {
-    display: table !important;
-    width: 100% !important;
-    min-width: 0 !important;
-    max-width: 100% !important;
-    table-layout: fixed !important;
-    border-collapse: collapse !important;
-    background: var(--sigaa-ux-surface) !important;
-  }
-
-  body.sigaa-ux-pesquisa-active #conteudo table.listagem caption.listagem,
-  body.sigaa-ux-pesquisa-active #conteudo table.listagem > caption {
-    display: table-caption !important;
-    padding: 11px 12px !important;
-    font-size: var(--sigaa-ux-size-sm)!important;
-  }
-
-  body.sigaa-ux-pesquisa-active #conteudo table.listagem thead {
-    display: table-header-group !important;
-  }
-
-  body.sigaa-ux-pesquisa-active #conteudo table.listagem tbody {
-    display: table-row-group !important;
-  }
-
-  body.sigaa-ux-pesquisa-active #conteudo table.listagem tr {
-    display: table-row !important;
-  }
-
-  body.sigaa-ux-pesquisa-active #conteudo table.listagem th,
-  body.sigaa-ux-pesquisa-active #conteudo table.listagem td {
-    display: table-cell !important;
-    min-width: 0 !important;
-    max-width: 100% !important;
-    padding: 9px 5px !important;
-    white-space: normal !important;
-    overflow-wrap: break-word !important;
-    word-break: normal !important;
-  }
-
-  /* Oculta colunas secundárias no mobile para busca de projetos (8 colunas) */
-  body.sigaa-ux-pesquisa-active:not(.sigaa-ux-planos-list-active) #conteudo table.listagem th:nth-child(2),
-  body.sigaa-ux-pesquisa-active:not(.sigaa-ux-planos-list-active) #conteudo table.listagem td:nth-child(2),
-  body.sigaa-ux-pesquisa-active:not(.sigaa-ux-planos-list-active) #conteudo table.listagem th:nth-child(4),
-  body.sigaa-ux-pesquisa-active:not(.sigaa-ux-planos-list-active) #conteudo table.listagem td:nth-child(4),
-  body.sigaa-ux-pesquisa-active:not(.sigaa-ux-planos-list-active) #conteudo table.listagem th:nth-child(6),
-  body.sigaa-ux-pesquisa-active:not(.sigaa-ux-planos-list-active) #conteudo table.listagem td:nth-child(6),
-  body.sigaa-ux-pesquisa-active:not(.sigaa-ux-planos-list-active) #conteudo table.listagem th:nth-child(8) {
-    display: none !important;
-  }
-
-  body.sigaa-ux-pesquisa-active:not(.sigaa-ux-planos-list-active) #conteudo table.listagem th:nth-child(1),
-  body.sigaa-ux-pesquisa-active:not(.sigaa-ux-planos-list-active) #conteudo table.listagem td:nth-child(1) {
-    width: 22% !important;
-    padding: 8px 4px !important;
-  }
-
-  body.sigaa-ux-pesquisa-active:not(.sigaa-ux-planos-list-active) #conteudo table.listagem th:nth-child(3),
-  body.sigaa-ux-pesquisa-active:not(.sigaa-ux-planos-list-active) #conteudo table.listagem td:nth-child(3) {
-    width: 40% !important;
-    padding: 8px 6px !important;
-  }
-
-  body.sigaa-ux-pesquisa-active:not(.sigaa-ux-planos-list-active) #conteudo table.listagem th:nth-child(5),
-  body.sigaa-ux-pesquisa-active:not(.sigaa-ux-planos-list-active) #conteudo table.listagem td:nth-child(5) {
-    width: 25% !important;
-    padding: 8px 4px !important;
-  }
-
-  body.sigaa-ux-pesquisa-active:not(.sigaa-ux-planos-list-active) #conteudo table.listagem th:nth-child(7),
-  body.sigaa-ux-pesquisa-active:not(.sigaa-ux-planos-list-active) #conteudo table.listagem td:nth-child(7) {
-    width: 13% !important;
-    padding: 8px 2px !important;
-    text-align: center !important;
-  }
-
-  /* Meus Planos de Trabalho (5 colunas) no mobile */
-  body.sigaa-ux-pesquisa-active.sigaa-ux-planos-list-active #conteudo table.listagem th:nth-child(2),
-  body.sigaa-ux-pesquisa-active.sigaa-ux-planos-list-active #conteudo table.listagem td:nth-child(2) {
-    display: none !important;
-  }
-
-  body.sigaa-ux-pesquisa-active.sigaa-ux-planos-list-active #conteudo table.listagem th:nth-child(1),
-  body.sigaa-ux-pesquisa-active.sigaa-ux-planos-list-active #conteudo table.listagem td:nth-child(1) {
-    width: 40% !important;
-    padding: 8px 6px !important;
-  }
-
-  body.sigaa-ux-pesquisa-active.sigaa-ux-planos-list-active #conteudo table.listagem th:nth-child(3),
-  body.sigaa-ux-pesquisa-active.sigaa-ux-planos-list-active #conteudo table.listagem td:nth-child(3) {
-    width: 32% !important;
-    padding: 8px 4px !important;
-    overflow-wrap: normal !important;
-  }
-
-  body.sigaa-ux-pesquisa-active.sigaa-ux-planos-list-active #conteudo table.listagem th:nth-child(4),
-  body.sigaa-ux-pesquisa-active.sigaa-ux-planos-list-active #conteudo table.listagem td:nth-child(4) {
-    width: 20% !important;
-    padding: 8px 4px !important;
-  }
-
-  body.sigaa-ux-pesquisa-active.sigaa-ux-planos-list-active #conteudo table.listagem th:nth-child(5),
-  body.sigaa-ux-pesquisa-active.sigaa-ux-planos-list-active #conteudo table.listagem td:nth-child(5),
-  body.sigaa-ux-pesquisa-active.sigaa-ux-planos-list-active #conteudo table.listagem th:nth-child(6),
-  body.sigaa-ux-pesquisa-active.sigaa-ux-planos-list-active #conteudo table.listagem td:nth-child(6) {
-    width: 8% !important;
-    padding: 8px 2px !important;
-    text-align: center !important;
-  }
-
-  body.sigaa-ux-pesquisa-active #conteudo table.listagem thead th {
-    font-size: var(--sigaa-ux-size-xs)!important;
-    line-height: 1.25 !important;
-  }
-
-  body.sigaa-ux-pesquisa-active #conteudo table.listagem tbody td {
-    font-size: var(--sigaa-ux-size-sm)!important;
-  }
-
-  body.sigaa-ux-pesquisa-active #conteudo table.listagem tbody td:nth-child(1),
-  body.sigaa-ux-pesquisa-active #conteudo table.listagem tbody td:nth-child(5) {
-    font-size: var(--sigaa-ux-size-sm)!important;
-  }
-
-  body.sigaa-ux-pesquisa-active .sigaa-ux-view-action {
-    width: 30px !important;
-    height: 30px !important;
-    min-width: 30px !important;
-    min-height: 30px !important;
-    margin: 0 auto !important;
-  }
+  font-size: var(--sigaa-ux-size-sm) !important;
 }

@@ -172,11 +172,19 @@
   // ── 4. Resultados pós-busca ou estado vazio ────────────────────────────────
   const resultTables = document.querySelectorAll("#conteudo table.listagem");
   if (resultTables.length > 0 && form) {
-    const caption = form.querySelector("table.formulario > caption");
+    const filterTable = form.querySelector("table.formulario");
+    const caption = filterTable && filterTable.querySelector(":scope > caption");
+    const filterBody = filterTable && filterTable.querySelector(":scope > tbody");
     if (caption && !caption.querySelector(".sigaa-ux-filters-toggle")) {
+      if (filterBody && !filterBody.id) {
+        filterBody.id = "sigaa-ux-monitoria-filters-body";
+      }
       const toggleBtn = document.createElement("button");
       toggleBtn.type = "button";
       toggleBtn.className = "sigaa-ux-filters-toggle";
+      if (filterBody && filterBody.id) {
+        toggleBtn.setAttribute("aria-controls", filterBody.id);
+      }
 
       const syncCollapsed = (collapsed) => {
         form.classList.toggle("sigaa-ux-filters-collapsed", collapsed);
@@ -197,7 +205,9 @@
     if (img.previousElementSibling?.classList.contains("sigaa-ux-legend-icon")) return;
     const src = img.getAttribute("src") || "";
     const iconName = src.includes("seta") ? "chevronRight" : "research";
-    img.replaceWith(makeIcon(iconName, "sigaa-ux-legend-icon"));
+    const icon = makeIcon(iconName, "sigaa-ux-legend-icon");
+    icon.setAttribute("aria-hidden", "true");
+    img.replaceWith(icon);
   });
 
   // Envolve tabelas de resultados, substitui lupa por SVG, cria link no título e data-label mobile

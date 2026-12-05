@@ -1,0 +1,80 @@
+/* SIGAA MAIS — Extensão · Contato com Coordenador (Tablet e Mobile)
+   Escopo: body.sigaa-ux-extensao-contato-active */
+
+@media (max-width: 1120px) {
+  body.sigaa-ux-extensao-contato-active #painel-usuario.sigaa-ux-user-panel {
+    grid-template-columns: minmax(0, 1fr) !important;
+    grid-template-areas: "identity" "actions" !important;
+    gap: 12px !important;
+  }
+
+  body.sigaa-ux-extensao-contato-active .sigaa-ux-user-actions ul {
+    justify-content: flex-start !important;
+  }
+}
+
+@media (max-width: 768px) {
+  body.sigaa-ux-extensao-contato-active #conteudo {
+    padding: 14px 0 20px !important;
+  }
+
+  body.sigaa-ux-extensao-contato-active #conteudo > h2,
+  body.sigaa-ux-extensao-contato-active #conteudo > form,
+  body.sigaa-ux-extensao-contato-active .sigaa-ux-back-bar {
+    width: calc(100% - 24px) !important;
+  }
+
+  body.sigaa-ux-extensao-contato-active #conteudo > h2 {
+    padding: 12px 14px !important;
+    font-size: var(--sigaa-ux-size-md) !important;
+    margin: 0 auto 14px !important;
+  }
+
+  body.sigaa-ux-extensao-contato-active #conteudo table.subFormulario,
+  body.sigaa-ux-extensao-contato-active #conteudo table.subFormulario > caption,
+  body.sigaa-ux-extensao-contato-active #conteudo table.subFormulario > tbody,
+  body.sigaa-ux-extensao-contato-active #conteudo table.subFormulario > tbody > tr,
+  body.sigaa-ux-extensao-contato-active #conteudo table.subFormulario > tbody > tr > td,
+  body.sigaa-ux-extensao-contato-active #conteudo table.subFormulario > tfoot,
+  body.sigaa-ux-extensao-contato-active #conteudo table.subFormulario > tfoot tr,
+  body.sigaa-ux-extensao-contato-active #conteudo table.subFormulario > tfoot td {
+    display: block !important;
+    width: 100% !important;
+    min-width: 0 !important;
+    box-sizing: border-box !important;
+    text-align: left !important;
+  }
+
+  body.sigaa-ux-extensao-contato-active #conteudo table.subFormulario > tbody > tr > td.sigaa-ux-form-label {
+    padding: 10px 14px 2px !important;
+    border-bottom: 0 !important;
+    font-size: var(--sigaa-ux-size-sm) !important;
+    text-transform: uppercase !important;
+  }
+
+  body.sigaa-ux-extensao-contato-active #conteudo table.subFormulario > tbody > tr > td.sigaa-ux-form-field {
+    padding: 2px 14px 10px !important;
+  }
+
+  body.sigaa-ux-extensao-contato-active #conteudo table.subFormulario input[type="text"] {
+    min-height: 44px !important;
+  }
+
+  body.sigaa-ux-extensao-contato-active #conteudo table.subFormulario tfoot td {
+    display: flex !important;
+    flex-direction: column !important;
+    gap: 8px !important;
+    padding: 12px 14px !important;
+  }
+
+  body.sigaa-ux-extensao-contato-active #conteudo table.subFormulario tfoot input[type="submit"] {
+    width: 100% !important;
+    min-height: 44px !important;
+    margin: 0 !important;
+  }
+
+  body.sigaa-ux-extensao-contato-active .sigaa-ux-back-link {
+    width: 100% !important;
+    min-height: 44px !important;
+  }
+}

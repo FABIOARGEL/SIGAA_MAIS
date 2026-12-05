@@ -593,8 +593,8 @@ body.sigaa-ux-projetos-planos-active #conteudo > h2 {
   align-items: center !important;
   gap: 8px !important;
   width: calc(100% - 2 * clamp(18px, 2.4vw, 38px)) !important;
-  max-width: 1360px !important;
-  margin: 0 auto 18px !important;
+  max-width: none !important;
+  margin: 18px auto 18px !important;
   padding: 12px 16px !important;
   border: 1px solid var(--sigaa-ux-line) !important;
   border-radius: var(--sigaa-ux-radius-md) !important;
@@ -609,7 +609,7 @@ body.sigaa-ux-projetos-planos-active #conteudo > h2 {
 
 body.sigaa-ux-projetos-planos-active #conteudo > form {
   width: calc(100% - 2 * clamp(18px, 2.4vw, 38px)) !important;
-  max-width: 1360px !important;
+  max-width: none !important;
   margin: 0 auto !important;
   box-sizing: border-box !important;
 }
@@ -836,7 +836,7 @@ body.sigaa-ux-projetos-planos-active .sigaa-ux-view-action:focus-visible {
 /* ── 5. Barra de retorno e rodapé ───────────────────────────────────────────── */
 body.sigaa-ux-projetos-planos-active .sigaa-ux-back-bar {
   width: calc(100% - 2 * clamp(18px, 2.4vw, 38px)) !important;
-  max-width: 1360px !important;
+  max-width: none !important;
   margin: 0 auto 24px !important;
   padding: 0 !important;
   text-align: center !important;
@@ -892,150 +892,34 @@ body.sigaa-ux-projetos-planos-active #rodape.sigaa-ux-projetos-footer a {
   text-decoration: none !important;
 }
 
-/* ── 6. Responsivo (Tablet e Mobile) ────────────────────────────────────────── */
-@media (max-width: 1120px) {
-  body.sigaa-ux-projetos-planos-active #painel-usuario.sigaa-ux-user-panel {
-    grid-template-columns: minmax(0, 1fr) !important;
-    grid-template-areas: "identity" "actions" !important;
-    gap: 12px !important;
-  }
-
-  body.sigaa-ux-projetos-planos-active .sigaa-ux-user-actions ul {
-    justify-content: flex-start !important;
-  }
+/* ── 6. Temas (Modo Escuro e Alto Contraste) ────────────────────────────────── */
+html[data-sigaa-ux-theme="dark"] body.sigaa-ux-projetos-planos-active .sigaa-ux-back-link,
+html[data-sigaa-ux-theme="dark"] body.sigaa-ux-projetos-planos-active .sigaa-ux-view-action {
+  background: var(--sigaa-ux-surface-soft) !important;
+  border-color: var(--sigaa-ux-line) !important;
+  color: #ffffff !important;
 }
 
-@media (max-width: 768px) {
-  body.sigaa-ux-projetos-planos-active #conteudo {
-    padding: 14px 0 20px !important;
-  }
+html[data-sigaa-ux-theme="dark"] body.sigaa-ux-projetos-planos-active :is(.sigaa-ux-legend-icon, .sigaa-ux-view-icon, .sigaa-ux-back-icon),
+html[data-sigaa-ux-theme="dark"] body.sigaa-ux-projetos-planos-active #rodape.sigaa-ux-projetos-footer a {
+  color: #ffffff !important;
+}
 
-  body.sigaa-ux-projetos-planos-active #conteudo > h2,
-  body.sigaa-ux-projetos-planos-active #conteudo > form,
-  body.sigaa-ux-projetos-planos-active .sigaa-ux-back-bar {
-    width: calc(100% - 24px) !important;
-  }
+html[data-sigaa-ux-theme="dark"] body.sigaa-ux-projetos-planos-active #conteudo > h2 a {
+  color: #f2f3f5 !important;
+}
 
-  body.sigaa-ux-projetos-planos-active #conteudo > h2 {
-    padding: 12px 14px !important;
-    font-size: var(--sigaa-ux-size-md)!important;
-    margin-bottom: 14px !important;
-  }
+html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-projetos-planos-active .sigaa-ux-back-link,
+html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-projetos-planos-active .sigaa-ux-view-action {
+  background: #000000 !important;
+  border: 1.5px solid #ffffff !important;
+  color: #ffd60a !important;
+}
 
-  body.sigaa-ux-projetos-planos-active #conteudo .infoAltRem {
-    justify-content: flex-start !important;
-    gap: 8px 14px !important;
-    padding: 10px 12px !important;
-    font-size: var(--sigaa-ux-size-sm)!important;
-  }
+html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-projetos-planos-active :is(.sigaa-ux-legend-icon, .sigaa-ux-view-icon, .sigaa-ux-back-icon) {
+  color: #ffffff !important;
+}
 
-  /* Tabela em layout de cards no mobile (zero overflow horizontal) */
-  body.sigaa-ux-projetos-planos-active .sigaa-ux-table-scroll {
-    overflow: visible !important;
-    box-shadow: none !important;
-  }
-
-  body.sigaa-ux-projetos-planos-active #conteudo table.listagem {
-    display: block !important;
-    width: 100% !important;
-    border: 0 !important;
-    background: transparent !important;
-  }
-
-  body.sigaa-ux-projetos-planos-active #conteudo table.listagem > caption {
-    display: block !important;
-    width: 100% !important;
-    padding: 12px 14px !important;
-    border-radius: var(--sigaa-ux-radius-md) !important;
-    font-size: var(--sigaa-ux-size-sm)!important;
-    box-sizing: border-box !important;
-    margin-bottom: 10px !important;
-  }
-
-  body.sigaa-ux-projetos-planos-active #conteudo table.listagem thead {
-    display: none !important;
-  }
-
-  body.sigaa-ux-projetos-planos-active #conteudo table.listagem tbody {
-    display: flex !important;
-    flex-direction: column !important;
-    gap: 10px !important;
-    width: 100% !important;
-  }
-
-  body.sigaa-ux-projetos-planos-active #conteudo table.listagem tbody tr {
-    display: flex !important;
-    flex-wrap: wrap !important;
-    width: 100% !important;
-    padding: 12px 14px !important;
-    border: 1px solid var(--sigaa-ux-line) !important;
-    border-radius: var(--sigaa-ux-radius-md) !important;
-    background: var(--sigaa-ux-surface) !important;
-    box-shadow: var(--sigaa-ux-shadow-sm) !important;
-    box-sizing: border-box !important;
-    gap: 8px !important;
-  }
-
-  body.sigaa-ux-projetos-planos-active #conteudo table.listagem tbody td {
-    display: flex !important;
-    flex-direction: column !important;
-    flex: 1 1 100% !important;
-    width: 100% !important;
-    padding: 4px 0 !important;
-    border-bottom: 0 !important;
-    background: transparent !important;
-    text-align: left !important;
-  }
-
-  body.sigaa-ux-projetos-planos-active #conteudo table.listagem tbody td[data-label]:not(.sigaa-ux-col-action)::before {
-    content: attr(data-label);
-    font-size: var(--sigaa-ux-size-sm)!important;
-    font-weight: 700 !important;
-    text-transform: uppercase !important;
-    letter-spacing: 0.03em !important;
-    color: var(--sigaa-ux-muted) !important;
-    margin-bottom: 2px !important;
-  }
-
-  body.sigaa-ux-projetos-planos-active .sigaa-ux-title-link {
-    min-height: 44px !important;
-    padding: 4px 0 !important;
-  }
-
-  body.sigaa-ux-projetos-planos-active #conteudo table.listagem tbody td.sigaa-ux-col-action {
-    flex: 0 0 auto !important;
-    width: auto !important;
-    padding-top: 8px !important;
-  }
-
-  body.sigaa-ux-projetos-planos-active .sigaa-ux-view-action {
-    width: 42px !important;
-    height: 42px !important;
-  }
-
-  body.sigaa-ux-projetos-planos-active #conteudo table.listagem tbody tr.sigaa-ux-empty-row {
-    padding: 0 !important;
-    border: 0 !important;
-    background: transparent !important;
-    box-shadow: none !important;
-  }
-
-  body.sigaa-ux-projetos-planos-active #conteudo table.listagem tbody td.sigaa-ux-empty-cell {
-    padding: 0 !important;
-  }
-
-  body.sigaa-ux-projetos-planos-active .sigaa-ux-empty-state {
-    width: 100% !important;
-    text-align: left !important;
-    box-sizing: border-box !important;
-  }
-
-  body.sigaa-ux-projetos-planos-active .sigaa-ux-back-bar {
-    padding: 0 12px !important;
-  }
-
-  body.sigaa-ux-projetos-planos-active .sigaa-ux-back-link {
-    width: 100% !important;
-    min-height: 44px !important;
-  }
+html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-projetos-planos-active #rodape.sigaa-ux-projetos-footer a {
+  color: #ffd60a !important;
 }

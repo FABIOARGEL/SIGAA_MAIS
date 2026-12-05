@@ -15,7 +15,7 @@ body.sigaa-ux-pesquisa-view-active #conteudo h3.tituloTabela {
   font-size: var(--sigaa-ux-size-md)!important;
   font-weight: 700 !important;
   font-variant: normal !important;
-  letter-spacing: 0.04em !important;
+  letter-spacing: 0.03em !important;
   text-transform: uppercase !important;
   text-align: left !important;
 }
@@ -86,7 +86,7 @@ body.sigaa-ux-pesquisa-view-active form#formPlanoTrabalho > table.formulario > t
   color: var(--sigaa-ux-brand-700) !important;
   font-size: var(--sigaa-ux-size-sm)!important;
   font-weight: 700 !important;
-  letter-spacing: 0.05em !important;
+  letter-spacing: 0.03em !important;
   text-transform: uppercase !important;
   border-top: 1px solid var(--sigaa-ux-line) !important;
   border-bottom: 1px solid var(--sigaa-ux-line) !important;
@@ -153,7 +153,7 @@ body.sigaa-ux-pesquisa-view-active table.visualizacao table.subFormulario > capt
   color: var(--sigaa-ux-brand-700) !important;
   font-size: var(--sigaa-ux-size-sm)!important;
   font-weight: 700 !important;
-  letter-spacing: 0.05em !important;
+  letter-spacing: 0.03em !important;
   text-transform: uppercase !important;
   text-align: left !important;
   border-top: 1px solid var(--sigaa-ux-line) !important;
@@ -168,7 +168,7 @@ body.sigaa-ux-pesquisa-view-active table.visualizacao table.subFormulario thead 
   font-size: var(--sigaa-ux-size-sm)!important;
   font-weight: 700 !important;
   text-transform: uppercase !important;
-  letter-spacing: 0.02em !important;
+  letter-spacing: 0.03em !important;
   border-bottom: 1px solid var(--sigaa-ux-line) !important;
 }
 

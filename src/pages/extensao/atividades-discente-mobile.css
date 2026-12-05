@@ -1,0 +1,153 @@
+/* SIGAA MAIS — Extensão · Responsividade Mobile e Tablet
+   Extraído de atividades-discente.css para modularização. */
+
+/* ── 6. Responsivo (Tablet e Mobile) ────────────────────────────────────────── */
+@media (max-width: 1120px) {
+  body.sigaa-ux-extensao-atividades-active #painel-usuario.sigaa-ux-user-panel {
+    grid-template-columns: minmax(0, 1fr) !important;
+    grid-template-areas: "identity" "actions" !important;
+    gap: 12px !important;
+  }
+
+  body.sigaa-ux-extensao-atividades-active .sigaa-ux-user-actions ul {
+    justify-content: flex-start !important;
+  }
+}
+
+@media (max-width: 768px) {
+  body.sigaa-ux-extensao-atividades-active #conteudo {
+    padding: 14px 0 20px !important;
+  }
+
+  body.sigaa-ux-extensao-atividades-active #conteudo > h2,
+  body.sigaa-ux-extensao-atividades-active #conteudo > form,
+  body.sigaa-ux-extensao-atividades-active .sigaa-ux-back-bar {
+    width: calc(100% - 24px) !important;
+  }
+
+  body.sigaa-ux-extensao-atividades-active #conteudo > h2 {
+    padding: 12px 14px !important;
+    font-size: var(--sigaa-ux-size-md)!important;
+    margin-bottom: 14px !important;
+  }
+
+  body.sigaa-ux-extensao-atividades-active #conteudo .infoAltRem {
+    justify-content: flex-start !important;
+    gap: 8px 14px !important;
+    padding: 10px 12px !important;
+    font-size: var(--sigaa-ux-size-sm)!important;
+  }
+
+  /* Tabela em layout de cards no mobile (zero overflow horizontal) */
+  body.sigaa-ux-extensao-atividades-active .sigaa-ux-table-scroll {
+    overflow: visible !important;
+    box-shadow: none !important;
+  }
+
+  body.sigaa-ux-extensao-atividades-active #conteudo table.listagem {
+    display: block !important;
+    width: 100% !important;
+    border: 0 !important;
+    background: transparent !important;
+  }
+
+  body.sigaa-ux-extensao-atividades-active #conteudo table.listagem > caption {
+    display: block !important;
+    width: 100% !important;
+    padding: 12px 14px !important;
+    border-radius: var(--sigaa-ux-radius-md) !important;
+    font-size: var(--sigaa-ux-size-sm)!important;
+    box-sizing: border-box !important;
+    margin-bottom: 10px !important;
+  }
+
+  body.sigaa-ux-extensao-atividades-active #conteudo table.listagem thead {
+    display: none !important;
+  }
+
+  body.sigaa-ux-extensao-atividades-active #conteudo table.listagem tbody {
+    display: flex !important;
+    flex-direction: column !important;
+    gap: 10px !important;
+    width: 100% !important;
+  }
+
+  body.sigaa-ux-extensao-atividades-active #conteudo table.listagem tbody tr {
+    display: flex !important;
+    flex-wrap: wrap !important;
+    width: 100% !important;
+    padding: 12px 14px !important;
+    border: 1px solid var(--sigaa-ux-line) !important;
+    border-radius: var(--sigaa-ux-radius-md) !important;
+    background: var(--sigaa-ux-surface) !important;
+    box-shadow: var(--sigaa-ux-shadow-sm) !important;
+    box-sizing: border-box !important;
+    gap: 8px !important;
+  }
+
+  body.sigaa-ux-extensao-atividades-active #conteudo table.listagem tbody td {
+    display: flex !important;
+    flex-direction: column !important;
+    flex: 1 1 100% !important;
+    width: 100% !important;
+    padding: 4px 0 !important;
+    border-bottom: 0 !important;
+    background: transparent !important;
+    text-align: left !important;
+    white-space: normal !important;
+  }
+
+  body.sigaa-ux-extensao-atividades-active #conteudo table.listagem tbody td[data-label]:not(.sigaa-ux-col-action)::before {
+    content: attr(data-label);
+    font-size: var(--sigaa-ux-size-sm)!important;
+    font-weight: 700 !important;
+    text-transform: uppercase !important;
+    letter-spacing: 0.03em !important;
+    color: var(--sigaa-ux-muted) !important;
+    margin-bottom: 2px !important;
+  }
+
+  body.sigaa-ux-extensao-atividades-active #conteudo table.listagem tbody td.sigaa-ux-col-action {
+    flex: 0 0 auto !important;
+    width: auto !important;
+    padding-top: 8px !important;
+  }
+
+  body.sigaa-ux-extensao-atividades-active .sigaa-ux-view-action {
+    width: 42px !important;
+    height: 42px !important;
+  }
+
+  body.sigaa-ux-extensao-atividades-active #conteudo table.listagem tbody td.sigaa-ux-col-title a.sigaa-ux-title-link {
+    display: inline-flex !important;
+    align-items: center !important;
+    min-height: 38px !important;
+    padding: 4px 0 !important;
+  }
+
+  body.sigaa-ux-extensao-atividades-active #conteudo table.listagem tbody tr.sigaa-ux-empty-row {
+    padding: 0 !important;
+    border: 0 !important;
+    background: transparent !important;
+    box-shadow: none !important;
+  }
+
+  body.sigaa-ux-extensao-atividades-active #conteudo table.listagem tbody td.sigaa-ux-empty-cell {
+    padding: 0 !important;
+  }
+
+  body.sigaa-ux-extensao-atividades-active .sigaa-ux-empty-state {
+    width: 100% !important;
+    text-align: left !important;
+    box-sizing: border-box !important;
+  }
+
+  body.sigaa-ux-extensao-atividades-active .sigaa-ux-back-bar {
+    padding: 0 12px !important;
+  }
+
+  body.sigaa-ux-extensao-atividades-active .sigaa-ux-back-link {
+    width: 100% !important;
+    min-height: 44px !important;
+  }
+}
