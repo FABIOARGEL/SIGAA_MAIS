@@ -14,32 +14,6 @@
 }
 
 @media (max-width: 768px) {
-  body.sigaa-ux-agregador-bolsas-active #info-sistema.sigaa-ux-system-header {
-    padding: 12px 14px !important;
-    gap: 10px !important;
-  }
-
-  body.sigaa-ux-agregador-bolsas-active #info-sistema .dir.sigaa-ux-header-tools {
-    width: 100% !important;
-    margin: 0 !important;
-    justify-content: space-between !important;
-  }
-
-  body.sigaa-ux-agregador-bolsas-active #painel-usuario.sigaa-ux-user-panel {
-    padding: 12px 14px !important;
-  }
-
-  body.sigaa-ux-agregador-bolsas-active #info-usuario.sigaa-ux-user-info {
-    grid-template-columns: minmax(0, 1fr) !important;
-    grid-template-areas: "name" "unit" "semester" !important;
-    gap: 6px !important;
-  }
-
-  body.sigaa-ux-agregador-bolsas-active #info-usuario .sigaa-ux-semester {
-    justify-self: start !important;
-    margin-top: 2px !important;
-  }
-
   body.sigaa-ux-agregador-bolsas-active #conteudo {
     padding: 14px 0 24px !important;
   }
@@ -95,7 +69,7 @@
   body.sigaa-ux-agregador-bolsas-active #busca select {
     max-width: 100% !important;
     min-height: 44px !important;
-    font-size: var(--sigaa-ux-size-lg)!important;
+    font-size: var(--sigaa-ux-size-md) !important;
   }
 
   body.sigaa-ux-agregador-bolsas-active #busca input[type="checkbox"] {
@@ -287,10 +261,10 @@
   }
 
   body.sigaa-ux-agregador-bolsas-active .sigaa-ux-view-action {
-    width: 40px !important;
-    height: 40px !important;
-    min-width: 40px !important;
-    min-height: 40px !important;
+    width: 44px !important;
+    height: 44px !important;
+    min-width: 44px !important;
+    min-height: 44px !important;
   }
 
   html[data-sigaa-ux-theme="dark"] body.sigaa-ux-agregador-bolsas-active #conteudo table.listagem tbody td.sigaa-ux-col-unit {
