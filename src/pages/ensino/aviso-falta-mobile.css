@@ -14,10 +14,29 @@
 }
 
 @media (max-width: 768px) {
+  body.sigaa-ux-ensino-aviso-falta-active #cabecalho {
+    height: auto !important;
+    min-height: 0 !important;
+  }
+
+  body.sigaa-ux-ensino-aviso-falta-active #info-sistema,
+  body.sigaa-ux-ensino-aviso-falta-active #info-sistema.sigaa-ux-system-header,
+  body.sigaa-ux-ensino-aviso-falta-active #painel-usuario,
+  body.sigaa-ux-ensino-aviso-falta-active #painel-usuario.sigaa-ux-user-panel {
+    display: none !important;
+    min-height: 0 !important;
+    height: 0 !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    border: 0 !important;
+    overflow: hidden !important;
+  }
+
   body.sigaa-ux-ensino-aviso-falta-active #conteudo {
     padding: 14px 0 20px !important;
   }
 
+  body.sigaa-ux-ensino-aviso-falta-active #painel-erros.sigaa-ux-alert,
   body.sigaa-ux-ensino-aviso-falta-active #conteudo > h2,
   body.sigaa-ux-ensino-aviso-falta-active #conteudo > .descricaoOperacao.sigaa-ux-operation-notice,
   body.sigaa-ux-ensino-aviso-falta-active .sigaa-ux-aviso-falta-form,
@@ -52,8 +71,8 @@
     flex-direction: column !important;
     align-items: stretch !important;
     gap: 6px !important;
-    padding: 12px !important;
-    border-bottom: 1px solid var(--sigaa-ux-line) !important;
+    padding: 10px 14px !important;
+    border-bottom: 0 !important;
     box-sizing: border-box !important;
   }
 
@@ -64,6 +83,7 @@
     padding: 0 !important;
     border-bottom: 0 !important;
     background: transparent !important;
+    background-color: transparent !important;
   }
 
   body.sigaa-ux-ensino-aviso-falta-active #conteudo table.formulario select,

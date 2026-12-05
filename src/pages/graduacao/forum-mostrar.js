@@ -135,9 +135,8 @@
       legend.setAttribute("aria-label", "Ações e legenda");
 
       legend.querySelectorAll("a").forEach((actionLink) => {
-        const img = actionLink.querySelector("img");
+        actionLink.querySelectorAll("img, .sigaa-ux-legend-icon").forEach((el) => el.remove());
         const text = (actionLink.textContent || "").replace(/\s+/g, " ").trim();
-        if (img) img.remove();
         actionLink.classList.add("sigaa-ux-action-pill");
         actionLink.textContent = "";
         actionLink.append(
@@ -146,31 +145,35 @@
         );
       });
 
-      Array.from(legend.querySelectorAll(":scope > img")).forEach((img) => {
-        const src = (img.getAttribute("src") || "").toLowerCase();
+      Array.from(legend.querySelectorAll(":scope > img, :scope > .sigaa-ux-legend-icon")).forEach((iconNode) => {
+        const isImg = iconNode.tagName.toLowerCase() === "img";
+        const src = isImg ? (iconNode.getAttribute("src") || "").toLowerCase() : "";
+        const nextNode = iconNode.nextSibling;
+        const nextText = nextNode && nextNode.nodeType === Node.TEXT_NODE ? nextNode.textContent : "";
+        const cleanText = nextText.replace(/^\s*:\s*/, "").replace(/\s+/g, " ").trim();
+        const lowerText = cleanText.toLowerCase();
+
         let iconName = "info";
         let iconClass = "sigaa-ux-legend-icon";
 
-        if (src.includes("delete") || src.includes("bin")) {
+        if (src.includes("delete") || src.includes("bin") || lowerText.includes("remover")) {
           iconName = "close";
           iconClass = "sigaa-ux-legend-icon sigaa-ux-legend-icon-danger";
-        } else if (src.includes("despublicar")) {
+        } else if (src.includes("despublicar") || lowerText.includes("denunciar")) {
           iconName = "info";
           iconClass = "sigaa-ux-legend-icon sigaa-ux-legend-icon-warning";
-        } else if (src.includes("site_add")) {
-          iconName = "file";
+        } else if (src.includes("site_add") || lowerText.includes("download")) {
+          iconName = "download";
         }
 
         const item = document.createElement("span");
         item.className = "sigaa-ux-legend-item";
         item.appendChild(makeIcon(iconName, iconClass));
 
-        const nextNode = img.nextSibling;
-        img.parentNode.insertBefore(item, img);
-        img.remove();
+        iconNode.parentNode.insertBefore(item, iconNode);
+        iconNode.remove();
 
         if (nextNode && nextNode.nodeType === Node.TEXT_NODE) {
-          const cleanText = nextNode.textContent.replace(/^\s*:\s*/, "").trim();
           if (cleanText) {
             const textSpan = document.createElement("span");
             textSpan.textContent = cleanText;
@@ -181,50 +184,115 @@
       });
     }
 
-    // Postagens (table.formulario)
+    // Postagens (table.formulario com pares tr.bg-claro + tr de conteúdo)
     form.querySelectorAll("table.formulario").forEach((postTable) => {
-      postTable.classList.add("sigaa-ux-post-card");
-
-      const headerRow = postTable.querySelector("tr.bg-claro");
-      if (headerRow) {
-        const headerCells = Array.from(headerRow.children).filter((el) => el.tagName === "TD");
-        if (headerCells[0]) headerCells[0].classList.add("sigaa-ux-post-date");
-        if (headerCells[1]) headerCells[1].classList.add("sigaa-ux-post-author");
-        if (headerCells[2]) headerCells[2].classList.add("sigaa-ux-post-actions");
-      }
-
-      const bodyRow = postTable.querySelector("tr:not(.bg-claro)");
-      if (bodyRow) {
-        bodyRow.classList.add("sigaa-ux-post-body-row");
-        const avatarCell = bodyRow.querySelector("td.bg-super-claro");
-        if (avatarCell) {
-          avatarCell.classList.add("sigaa-ux-post-avatar-cell");
-          const avatarImg = avatarCell.querySelector("img");
-          if (avatarImg) avatarImg.classList.add("sigaa-ux-post-avatar");
-        }
-        const contentCell = bodyRow.querySelector('td[colspan="2"]');
-        if (contentCell) contentCell.classList.add("sigaa-ux-post-content");
-      }
+      if (postTable.dataset.sigaaUxPostsBuilt === "1") return;
+      const headerRows = Array.from(postTable.querySelectorAll("tr.bg-claro"));
+      if (headerRows.length === 0) return;
 
       const actionConfigs = [
         { selector: 'a:has(img[src*="despublicar"])', icon: "info", label: "Denunciar Mensagem", variant: "sigaa-ux-view-action-warning" },
         { selector: 'a:has(img[src*="delete"])', icon: "close", label: "Remover Mensagem", variant: "sigaa-ux-view-action-danger" },
-        { selector: 'a:has(img[src*="site_add"])', icon: "file", label: "Download", variant: "" }
+        { selector: 'a:has(img[src*="site_add"])', icon: "download", label: "Download", variant: "" }
       ];
 
-      actionConfigs.forEach(({ selector, icon, label, variant }) => {
-        postTable.querySelectorAll(selector).forEach((link) => {
-          if (!link.classList.contains("sigaa-ux-view-action")) {
-            link.classList.add("sigaa-ux-view-action");
-            if (variant) link.classList.add(variant);
-            const titleText = link.getAttribute("title") || label;
-            link.setAttribute("title", titleText);
-            link.setAttribute("aria-label", titleText);
-            link.textContent = "";
-            link.appendChild(makeIcon(icon, "sigaa-ux-view-icon"));
+      const postsList = document.createElement("div");
+      postsList.className = "sigaa-ux-posts-list";
+
+      headerRows.forEach((headerRow) => {
+        const headerCells = Array.from(headerRow.children).filter((el) => el.tagName === "TD");
+        const bodyRow = headerRow.nextElementSibling;
+        if (!bodyRow || bodyRow.tagName !== "TR" || bodyRow.classList.contains("bg-claro")) return;
+
+        const dateText = headerCells[0] ? headerCells[0].textContent.replace(/\s+/g, " ").trim() : "";
+        const rawAuthor = headerCells[1]
+          ? headerCells[1].textContent.replace(/postado por\s*:/i, "").replace(/\s+/g, " ").trim()
+          : "";
+        const authorParts = rawAuthor.split(/\s*-\s*/).map((p) => p.trim()).filter(Boolean);
+        const authorName = authorParts[0] || rawAuthor;
+        const authorRegistration = authorParts.length > 1 ? authorParts.slice(1).join(" - ") : "";
+        const subMetaText = [authorRegistration, dateText].filter(Boolean).join(" · ");
+
+        const article = document.createElement("article");
+        article.className = "sigaa-ux-post-item";
+
+        const head = document.createElement("header");
+        head.className = "sigaa-ux-post-head";
+
+        // Avatar circular (ou ícone SVG quando no_picture.png)
+        const avatarWrap = document.createElement("div");
+        avatarWrap.className = "sigaa-ux-post-avatar-wrap";
+        const avatarImg = bodyRow.querySelector("td.bg-super-claro img");
+        const avatarSrc = avatarImg ? (avatarImg.getAttribute("src") || "").toLowerCase() : "";
+        if (avatarImg && avatarSrc && !avatarSrc.includes("no_picture")) {
+          avatarImg.classList.add("sigaa-ux-post-avatar");
+          avatarImg.setAttribute("alt", authorName || "Foto do autor");
+          avatarWrap.appendChild(avatarImg);
+        } else {
+          avatarWrap.classList.add("is-placeholder");
+          avatarWrap.appendChild(makeIcon("user", "sigaa-ux-post-avatar-icon"));
+        }
+
+        const meta = document.createElement("div");
+        meta.className = "sigaa-ux-post-meta";
+
+        const nameEl = document.createElement("div");
+        nameEl.className = "sigaa-ux-post-author-name";
+        nameEl.textContent = authorName;
+        meta.appendChild(nameEl);
+
+        if (subMetaText) {
+          const subEl = document.createElement("div");
+          subEl.className = "sigaa-ux-post-submeta";
+          subEl.textContent = subMetaText;
+          meta.appendChild(subEl);
+        }
+
+        const actionsBar = document.createElement("div");
+        actionsBar.className = "sigaa-ux-post-actions-bar";
+        const actionCell = headerCells[2];
+        if (actionCell) {
+          actionConfigs.forEach(({ selector, icon, label, variant }) => {
+            actionCell.querySelectorAll(selector).forEach((link) => {
+              if (!link.classList.contains("sigaa-ux-view-action")) {
+                link.classList.add("sigaa-ux-view-action");
+                if (variant) link.classList.add(variant);
+                const titleText = link.getAttribute("title") || label;
+                link.setAttribute("title", titleText);
+                link.setAttribute("aria-label", titleText);
+                link.textContent = "";
+                link.appendChild(makeIcon(icon, "sigaa-ux-view-icon"));
+              }
+            });
+          });
+          Array.from(actionCell.querySelectorAll("a")).forEach((link) => {
+            actionsBar.appendChild(link);
+          });
+        }
+
+        head.append(avatarWrap, meta);
+        if (actionsBar.childElementCount > 0) {
+          head.appendChild(actionsBar);
+        }
+
+        const body = document.createElement("div");
+        body.className = "sigaa-ux-post-body";
+        const contentCell = bodyRow.querySelector('td[colspan="2"]') || bodyRow.lastElementChild;
+        if (contentCell) {
+          while (contentCell.firstChild) {
+            body.appendChild(contentCell.firstChild);
           }
-        });
+        }
+
+        article.append(head, body);
+        postsList.appendChild(article);
       });
+
+      if (postsList.childElementCount > 0) {
+        postTable.dataset.sigaaUxPostsBuilt = "1";
+        postTable.classList.add("sigaa-ux-legacy-posts-hidden");
+        postTable.parentNode.insertBefore(postsList, postTable);
+      }
     });
 
     // Paginação (<center> com pageFirst/Previous/Next/Last + Página X / Y)

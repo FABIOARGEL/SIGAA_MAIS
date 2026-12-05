@@ -340,7 +340,16 @@ body.sigaa-ux-graduacao-forum-active #conteudo {
   padding: 22px 0 24px !important;
 }
 
-body.sigaa-ux-graduacao-forum-active .sigaa-ux-forum-form {
+body.sigaa-ux-graduacao-forum-active #conteudo > br,
+body.sigaa-ux-graduacao-forum-active .sigaa-ux-forum-new-form > br {
+  display: none !important;
+}
+
+body.sigaa-ux-graduacao-forum-active #painel-erros.sigaa-ux-alert,
+body.sigaa-ux-graduacao-forum-active #conteudo > h2,
+body.sigaa-ux-graduacao-forum-active #conteudo > .descricaoOperacao.sigaa-ux-operation-notice,
+body.sigaa-ux-graduacao-forum-active .sigaa-ux-forum-form,
+body.sigaa-ux-graduacao-forum-active .sigaa-ux-forum-new-form {
   width: calc(100% - 2 * clamp(18px, 2.4vw, 38px)) !important;
   max-width: 1200px !important;
   margin-left: auto !important;
@@ -352,6 +361,7 @@ body.sigaa-ux-graduacao-forum-active .sigaa-ux-forum-form > br {
   display: none !important;
 }
 
+body.sigaa-ux-graduacao-forum-active #conteudo > h2,
 body.sigaa-ux-graduacao-forum-active .sigaa-ux-forum-form > h2 {
   display: flex !important;
   flex-wrap: wrap !important;
@@ -370,12 +380,14 @@ body.sigaa-ux-graduacao-forum-active .sigaa-ux-forum-form > h2 {
   box-shadow: var(--sigaa-ux-shadow-sm) !important;
 }
 
+body.sigaa-ux-graduacao-forum-active #conteudo > h2 a,
 body.sigaa-ux-graduacao-forum-active .sigaa-ux-forum-form > h2 a {
   color: var(--sigaa-ux-brand-700) !important;
   text-decoration: none !important;
   font-weight: 700 !important;
 }
 
+body.sigaa-ux-graduacao-forum-active #conteudo > h2 a:hover,
 body.sigaa-ux-graduacao-forum-active .sigaa-ux-forum-form > h2 a:hover {
   text-decoration: underline !important;
 }
@@ -401,7 +413,7 @@ body.sigaa-ux-graduacao-forum-active .sigaa-ux-operation-notice p {
 }
 
 /* ── 4. Ações, Legenda SVG e Busca ──────────────────────────────────────────── */
-body.sigaa-ux-graduacao-forum-active .sigaa-ux-action-legend {
+body.sigaa-ux-graduacao-forum-active #conteudo .sigaa-ux-action-legend {
   display: flex !important;
   flex-wrap: wrap !important;
   align-items: center !important;
@@ -415,6 +427,7 @@ body.sigaa-ux-graduacao-forum-active .sigaa-ux-action-legend {
   background: var(--sigaa-ux-surface) !important;
   box-shadow: var(--sigaa-ux-shadow-sm) !important;
   box-sizing: border-box !important;
+  text-align: left !important;
 }
 
 body.sigaa-ux-graduacao-forum-active .sigaa-ux-action-legend br {
@@ -650,6 +663,15 @@ body.sigaa-ux-graduacao-forum-active .sigaa-ux-topic-link:focus-visible {
   color: var(--sigaa-ux-brand-900) !important;
 }
 
+body.sigaa-ux-graduacao-forum-active .sigaa-ux-forum-replies-pill {
+  display: inline !important;
+}
+
+body.sigaa-ux-graduacao-forum-active .sigaa-ux-forum-replies-icon,
+body.sigaa-ux-graduacao-forum-active .sigaa-ux-forum-replies-label {
+  display: none !important;
+}
+
 body.sigaa-ux-graduacao-forum-active .sigaa-ux-view-action,
 body.sigaa-ux-graduacao-forum-active .sigaa-ux-topic-flag {
   display: inline-flex !important;
@@ -702,6 +724,110 @@ body.sigaa-ux-graduacao-forum-active .sigaa-ux-pagination em {
   font-size: var(--sigaa-ux-size-base)!important;
   font-style: normal !important;
   font-weight: 600 !important;
+}
+
+/* ── 5b. Formulário de Novo Tópico (/graduacao/ForumCurso/novo.jsf) ────────── */
+body.sigaa-ux-graduacao-forum-active .sigaa-ux-forum-new-form table.formulario {
+  width: 100% !important;
+  max-width: 100% !important;
+  margin: 0 0 16px !important;
+  border: 1px solid var(--sigaa-ux-line) !important;
+  border-radius: var(--sigaa-ux-radius-lg) !important;
+  background: var(--sigaa-ux-surface) !important;
+  border-collapse: collapse !important;
+  overflow: hidden !important;
+  box-shadow: var(--sigaa-ux-shadow-sm) !important;
+}
+
+body.sigaa-ux-graduacao-forum-active .sigaa-ux-forum-new-form table.formulario > caption {
+  padding: 12px 16px !important;
+  background: var(--sigaa-ux-brand-950) !important;
+  background-image: none !important;
+  color: #f8fbf9 !important;
+  font-size: var(--sigaa-ux-size-base) !important;
+  font-weight: 700 !important;
+  letter-spacing: 0.03em !important;
+  text-transform: uppercase !important;
+  text-align: left !important;
+  border-bottom: 2px solid var(--sigaa-ux-brand-200) !important;
+}
+
+body.sigaa-ux-graduacao-forum-active .sigaa-ux-forum-new-form table.formulario tbody > tr > th {
+  width: 180px !important;
+  min-width: 140px !important;
+  padding: 12px 14px !important;
+  border: 0 !important;
+  background: var(--sigaa-ux-surface) !important;
+  background-image: none !important;
+  color: var(--sigaa-ux-ink) !important;
+  font-size: var(--sigaa-ux-size-base) !important;
+  font-weight: 700 !important;
+  text-align: left !important;
+  vertical-align: top !important;
+}
+
+body.sigaa-ux-graduacao-forum-active .sigaa-ux-forum-new-form table.formulario tbody > tr > td {
+  padding: 12px 14px !important;
+  border: 0 !important;
+  background: var(--sigaa-ux-surface) !important;
+  color: var(--sigaa-ux-ink) !important;
+  font-size: var(--sigaa-ux-size-base) !important;
+  vertical-align: middle !important;
+}
+
+body.sigaa-ux-graduacao-forum-active .sigaa-ux-forum-new-form input[type="text"],
+body.sigaa-ux-graduacao-forum-active .sigaa-ux-forum-new-form textarea {
+  width: 100% !important;
+  max-width: 100% !important;
+  padding: 8px 12px !important;
+  border: 1px solid var(--sigaa-ux-line) !important;
+  border-radius: var(--sigaa-ux-radius-md) !important;
+  background: var(--sigaa-ux-surface) !important;
+  color: var(--sigaa-ux-ink) !important;
+  font-family: var(--sigaa-ux-font) !important;
+  font-size: var(--sigaa-ux-size-base) !important;
+  box-sizing: border-box !important;
+}
+
+body.sigaa-ux-graduacao-forum-active .sigaa-ux-forum-new-form input[type="text"] {
+  min-height: 40px !important;
+}
+
+body.sigaa-ux-graduacao-forum-active .sigaa-ux-forum-new-form textarea {
+  min-height: 180px !important;
+  line-height: 1.5 !important;
+  resize: vertical !important;
+}
+
+body.sigaa-ux-graduacao-forum-active .sigaa-ux-forum-new-form table.formulario tfoot td {
+  padding: 14px 16px !important;
+  background: var(--sigaa-ux-surface-soft) !important;
+  text-align: center !important;
+}
+
+body.sigaa-ux-graduacao-forum-active .sigaa-ux-forum-new-form table.formulario tfoot td > * + * {
+  margin-left: 10px !important;
+}
+
+body.sigaa-ux-graduacao-forum-active .sigaa-ux-required-mark {
+  display: inline-block !important;
+  margin-left: 4px !important;
+  color: var(--sigaa-ux-error) !important;
+  font-weight: 700 !important;
+}
+
+body.sigaa-ux-graduacao-forum-active .sigaa-ux-required-legend {
+  display: flex !important;
+  align-items: center !important;
+  justify-content: flex-start !important;
+  gap: 6px !important;
+  margin: 0 0 16px !important;
+  color: var(--sigaa-ux-muted) !important;
+  font-size: var(--sigaa-ux-size-sm) !important;
+}
+
+body.sigaa-ux-graduacao-forum-active .sigaa-ux-required-legend br {
+  display: none !important;
 }
 
 /* ── 6. Barra de retorno e rodapé ───────────────────────────────────────────── */

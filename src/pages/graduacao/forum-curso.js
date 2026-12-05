@@ -20,10 +20,15 @@
   const form = document.querySelector(
     'form#listagem[action*="/graduacao/ForumCurso/listar.jsf"], form[action*="/graduacao/ForumCurso/listar.jsf"]'
   );
+  const newTopicForm = document.querySelector(
+    'form[action*="/graduacao/ForumCurso/novo.jsf"]'
+  );
   const isForumCurso =
     !isForumMostrar &&
     ((window.location.pathname.includes("/graduacao/ForumCurso/listar.jsf") && !document.querySelector("#conteudo form:not(#form_menu_discente)")) ||
-      Boolean(form));
+      window.location.pathname.includes("/graduacao/ForumCurso/novo.jsf") ||
+      Boolean(form) ||
+      Boolean(newTopicForm));
 
   if (!isForumCurso) return;
   if (document.querySelector("#portal-docente")) return;
@@ -151,26 +156,31 @@
         }
       });
 
-      Array.from(legend.querySelectorAll(":scope > img")).forEach((img) => {
-        const src = (img.getAttribute("src") || "").toLowerCase();
-        if (src.includes("adicionar")) {
-          const nextNode = img.nextSibling;
+      Array.from(legend.querySelectorAll(":scope > img, :scope > .sigaa-ux-legend-icon")).forEach((iconNode) => {
+        const isImg = iconNode.tagName.toLowerCase() === "img";
+        const src = isImg ? (iconNode.getAttribute("src") || "").toLowerCase() : "";
+        const nextNode = iconNode.nextSibling;
+        const nextText = nextNode && nextNode.nodeType === Node.TEXT_NODE ? nextNode.textContent : "";
+
+        if (src.includes("adicionar") || /^\s*:?\s*$/.test(nextText)) {
           if (nextNode && nextNode.nodeType === Node.TEXT_NODE && /^\s*:?\s*$/.test(nextNode.textContent)) {
             nextNode.remove();
           }
-          img.remove();
+          iconNode.remove();
           return;
         }
 
+        const cleanText = nextText.replace(/^\s*:\s*/, "").replace(/\s+/g, " ").trim();
+        const lowerText = cleanText.toLowerCase();
         let iconName = "info";
         let iconClass = "sigaa-ux-legend-icon";
-        if (src.includes("bin") || src.includes("delete")) {
+        if (src.includes("bin") || src.includes("delete") || lowerText.includes("remover")) {
           iconName = "close";
           iconClass = "sigaa-ux-legend-icon sigaa-ux-legend-icon-danger";
-        } else if (src.includes("flag_green")) {
+        } else if (src.includes("flag_green") || lowerText.includes("seguindo")) {
           iconName = "check";
           iconClass = "sigaa-ux-legend-icon sigaa-ux-legend-icon-success";
-        } else if (src.includes("flag_grey")) {
+        } else if (src.includes("flag_grey") || lowerText.includes("não seguido")) {
           iconName = "info";
           iconClass = "sigaa-ux-legend-icon sigaa-ux-legend-icon-muted";
         }
@@ -179,12 +189,10 @@
         item.className = "sigaa-ux-legend-item";
         item.appendChild(makeIcon(iconName, iconClass));
 
-        const nextNode = img.nextSibling;
-        img.parentNode.insertBefore(item, img);
-        img.remove();
+        iconNode.parentNode.insertBefore(item, iconNode);
+        iconNode.remove();
 
         if (nextNode && nextNode.nodeType === Node.TEXT_NODE) {
-          const cleanText = nextNode.textContent.replace(/^\s*:\s*/, "").trim();
           if (cleanText) {
             const textSpan = document.createElement("span");
             textSpan.textContent = cleanText;
@@ -238,8 +246,35 @@
         if (cells.length === 0) return;
 
         cells.forEach((cell, idx) => {
-          if (headers[idx] && !cell.getAttribute("data-label")) {
-            cell.setAttribute("data-label", headers[idx]);
+          const header = headers[idx] || "";
+          if (header && !cell.getAttribute("data-label")) {
+            cell.setAttribute("data-label", header);
+          }
+          if (/título/i.test(header) || idx === 0) {
+            cell.classList.add("sigaa-ux-forum-cell-title");
+          } else if (/autor/i.test(header) || cell.classList.contains("nomeUsuario")) {
+            cell.classList.add("sigaa-ux-forum-cell-author");
+          } else if (/resposta/i.test(header)) {
+            cell.classList.add("sigaa-ux-forum-cell-replies");
+            if (!cell.querySelector(".sigaa-ux-forum-replies-pill")) {
+              const rawCount = (cell.textContent || "").trim();
+              const num = parseInt(rawCount, 10);
+              const label = Number.isNaN(num) ? "respostas" : num === 1 ? "resposta" : "respostas";
+              const pill = document.createElement("span");
+              pill.className = "sigaa-ux-forum-replies-pill";
+              pill.appendChild(makeIcon("mail", "sigaa-ux-forum-replies-icon"));
+              const countSpan = document.createElement("span");
+              countSpan.className = "sigaa-ux-forum-replies-count";
+              countSpan.textContent = rawCount || "0";
+              const labelSpan = document.createElement("span");
+              labelSpan.className = "sigaa-ux-forum-replies-label";
+              labelSpan.textContent = ` ${label}`;
+              pill.append(countSpan, labelSpan);
+              cell.textContent = "";
+              cell.appendChild(pill);
+            }
+          } else if (/última|postagem|data/i.test(header)) {
+            cell.classList.add("sigaa-ux-forum-cell-date");
           }
         });
 
@@ -248,9 +283,9 @@
 
         // Ícones de status/ação (seguindo, não seguido, remover)
         row.querySelectorAll("td.icon").forEach((iconCell) => {
-          iconCell.classList.add("sigaa-ux-cell-actions");
           const link = iconCell.querySelector("a");
           if (link) {
+            iconCell.classList.add("sigaa-ux-cell-actions");
             const img = link.querySelector("img");
             if (img && !link.classList.contains("sigaa-ux-view-action")) {
               const src = (img.getAttribute("src") || "").toLowerCase();
@@ -271,6 +306,7 @@
 
           const standaloneImg = iconCell.querySelector("img");
           if (standaloneImg) {
+            iconCell.classList.add("sigaa-ux-cell-actions");
             const src = (standaloneImg.getAttribute("src") || "").toLowerCase();
             const isGreen = src.includes("flag_green");
             const titleText = standaloneImg.getAttribute("title") || "";
@@ -281,6 +317,11 @@
             if (titleText) badge.setAttribute("title", titleText);
             badge.appendChild(makeIcon(isGreen ? "check" : "info", "sigaa-ux-view-icon"));
             standaloneImg.replaceWith(badge);
+            return;
+          }
+
+          if (!(iconCell.textContent || "").trim()) {
+            iconCell.classList.add("sigaa-ux-cell-empty");
           }
         });
       });
@@ -293,6 +334,58 @@
     form.querySelectorAll('div[style*="text-align: center"]').forEach((pager) => {
       if (!pager.querySelector("select, em")) return;
       pager.classList.add("sigaa-ux-pagination");
+    });
+  }
+
+  // ── 4b. Formulário de Novo Tópico (/graduacao/ForumCurso/novo.jsf) ─────────
+  if (newTopicForm) {
+    newTopicForm.classList.add("sigaa-ux-forum-new-form");
+
+    const topNotice = safeQuery("#conteudo > .descricaoOperacao");
+    if (topNotice) {
+      topNotice.classList.add("sigaa-ux-operation-notice");
+      topNotice.setAttribute("role", "note");
+    }
+
+    const formTable = newTopicForm.querySelector("table.formulario");
+    if (formTable) {
+      formTable.querySelectorAll("tbody > tr, :scope > tr").forEach((row) => {
+        const th = row.querySelector("th");
+        const labelText = th ? th.textContent.replace(/:\s*$/, "").trim() : "";
+
+        if (th && th.classList.contains("required") && !th.querySelector(".sigaa-ux-required-mark")) {
+          const mark = document.createElement("span");
+          mark.className = "sigaa-ux-required-mark";
+          mark.setAttribute("aria-hidden", "true");
+          mark.textContent = "*";
+          th.appendChild(mark);
+        }
+
+        row.querySelectorAll("input[type='text'], textarea, select").forEach((control) => {
+          if (!control.getAttribute("aria-label") && labelText) {
+            control.setAttribute("aria-label", labelText);
+          }
+          if (th && th.classList.contains("required")) {
+            control.setAttribute("aria-required", "true");
+          }
+        });
+      });
+
+      const saveBtn = formTable.querySelector('tfoot input[id*="cadTopicos"], tfoot input.btn-primary');
+      if (saveBtn) saveBtn.classList.add("sigaa-ux-btn-primary");
+
+      const backBtn = formTable.querySelector('tfoot input[id*="btnVolta"]');
+      if (backBtn) backBtn.classList.add("sigaa-ux-btn-secondary");
+    }
+
+    newTopicForm.querySelectorAll('center img[src*="required.gif"]').forEach((reqImg) => {
+      const center = reqImg.closest("center");
+      if (center) center.classList.add("sigaa-ux-required-legend");
+      const mark = document.createElement("span");
+      mark.className = "sigaa-ux-required-mark";
+      mark.setAttribute("aria-hidden", "true");
+      mark.textContent = "*";
+      reqImg.replaceWith(mark);
     });
   }
 

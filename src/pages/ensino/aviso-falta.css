@@ -340,6 +340,11 @@ body.sigaa-ux-ensino-aviso-falta-active #conteudo {
   padding: 22px 0 24px !important;
 }
 
+body.sigaa-ux-ensino-aviso-falta-active #conteudo > br {
+  display: none !important;
+}
+
+body.sigaa-ux-ensino-aviso-falta-active #painel-erros.sigaa-ux-alert,
 body.sigaa-ux-ensino-aviso-falta-active #conteudo > h2,
 body.sigaa-ux-ensino-aviso-falta-active #conteudo > .descricaoOperacao.sigaa-ux-operation-notice,
 body.sigaa-ux-ensino-aviso-falta-active .sigaa-ux-aviso-falta-form,
