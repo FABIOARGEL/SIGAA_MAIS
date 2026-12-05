@@ -228,14 +228,15 @@
 
   // ── 5. Estilização do conteúdo interno (iframe) do modal PainelTurma/Componente ──
   const MODAL_IFRAME_CSS = `
-    body { margin: 0 !important; padding: 14px 16px !important; background: #ffffff !important; color: #1c1c1c !important; font-family: "Rawline", "Open Sans", "Segoe UI", Roboto, sans-serif !important; font-size: 13px !important; line-height: 1.45 !important; box-sizing: border-box !important; }
+    body, body * { font-family: system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif !important; }
+    body { margin: 0 !important; padding: 14px 16px !important; background: #ffffff !important; color: #1c1c1c !important; font-size: 13px !important; line-height: 1.45 !important; box-sizing: border-box !important; }
     table { width: 100% !important; max-width: 100% !important; border-collapse: collapse !important; margin-bottom: 10px !important; }
-    caption, h3, h4 { font-size: 12.5px !important; font-weight: 700 !important; text-transform: uppercase !important; letter-spacing: 0.02em !important; color: #0b4c49 !important; background: #f2f7f6 !important; padding: 8px 10px !important; margin: 0 0 6px !important; border-bottom: 1px solid #e2e4e4 !important; text-align: left !important; }
+    caption, h3, h4 { font-size: 12px !important; font-weight: 700 !important; text-transform: uppercase !important; letter-spacing: 0.03em !important; color: #0b4c49 !important; background: #f2f7f6 !important; padding: 8px 10px !important; margin: 0 0 6px !important; border-bottom: 1px solid #e2e4e4 !important; text-align: left !important; }
     th, td { font-size: 13px !important; padding: 6px 8px !important; border-bottom: 1px solid #e2e4e4 !important; vertical-align: top !important; overflow-wrap: anywhere !important; }
     @media (max-width: 640px) {
       body { padding: 10px 12px !important; }
       table, tbody, tr, th, td { display: block !important; width: 100% !important; text-align: left !important; box-sizing: border-box !important; }
-      th { border-bottom: 0 !important; padding-bottom: 2px !important; color: #5f6368 !important; font-size: 11.5px !important; }
+      th { border-bottom: 0 !important; padding-bottom: 2px !important; color: #5f6368 !important; font-size: 12px !important; }
     }
   `;
 

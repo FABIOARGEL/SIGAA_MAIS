@@ -76,7 +76,7 @@
     user-select: none !important;
     font-size: var(--sigaa-ux-size-base)!important;
     font-weight: 700 !important;
-    letter-spacing: 0.04em !important;
+    letter-spacing: 0.03em !important;
     text-transform: uppercase !important;
     color: var(--sigaa-ux-brand-900) !important;
     border-bottom: 1px solid var(--sigaa-ux-line) !important;
@@ -116,7 +116,7 @@
   }
 
   /* Conteúdo da notícia recolhido */
-  body.sigaa-ux-ava-active #ultimaNoticia.sigaa-ux-ava-news-collapsed .conteudoNoticia {
+  body.sigaa-ux-ava-active #ultimaNoticia.sigaa-ux-ava-news-collapsed > :not(h4) {
     display: none !important;
   }
 
@@ -126,7 +126,18 @@
   }
 
   body.sigaa-ux-ava-active #ultimaNoticia .conteudoNoticia {
-    padding: 14px 16px 16px !important;
+    display: block !important;
+    padding: 14px 16px 8px !important;
+  }
+
+  body.sigaa-ux-ava-active #ultimaNoticia > br {
+    display: none !important;
+  }
+
+  body.sigaa-ux-ava-active #ultimaNoticia > small {
+    display: block !important;
+    padding: 0 16px 14px !important;
+    color: var(--sigaa-ux-muted) !important;
   }
 }
 
@@ -141,7 +152,7 @@
     color: var(--sigaa-ux-muted) !important;
     font-size: var(--sigaa-ux-size-sm)!important;
     font-weight: 700 !important;
-    letter-spacing: 0.08em !important;
+    letter-spacing: 0.03em !important;
     text-transform: uppercase !important;
   }
 
@@ -208,7 +219,7 @@ body.sigaa-ux-ava-active .sigaa-ux-ava-drawer-close > span:not(.sigaa-ux-ava-clo
     gap: 7px !important;
     padding: 0 13px !important;
     font-size: var(--sigaa-ux-size-sm)!important;
-    letter-spacing: 0.01em !important;
+    letter-spacing: normal !important;
   }
 }
 
@@ -521,7 +532,7 @@ body.sigaa-ux-ava-active .sigaa-ux-ava-mobile-brand {
     color: var(--sigaa-ux-brand-950, #173b32) !important;
     font-size: var(--sigaa-ux-size-md)!important;
     font-weight: 700 !important;
-    letter-spacing: .04em !important;
+    letter-spacing: 0.03em !important;
     line-height: 1.2 !important;
     text-transform: uppercase !important;
     box-sizing: border-box !important;
@@ -772,7 +783,7 @@ body.sigaa-ux-ava-active .sigaa-ux-ava-mobile-brand {
     padding: 0 12px 8px !important;
     font-size: var(--sigaa-ux-size-sm)!important;
     font-weight: 700 !important;
-    letter-spacing: 0.05em !important;
+    letter-spacing: 0.03em !important;
     text-transform: uppercase !important;
     color: var(--sigaa-ux-muted, #5f6368) !important;
   }

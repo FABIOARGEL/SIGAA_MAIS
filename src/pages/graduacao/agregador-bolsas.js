@@ -237,6 +237,8 @@
       (th.textContent || "").replace(/\u00a0/g, " ").replace(/\s+/g, " ").trim()
     );
 
+    let currentResp = "";
+
     table.querySelectorAll("tbody tr").forEach((row) => {
       const cells = Array.from(row.children).filter((el) => el.tagName === "TD");
       if (cells.length === 0) return;
@@ -244,6 +246,10 @@
       if (cells.length === 1 && cells[0].hasAttribute("colspan")) {
         if (cells[0].classList.contains("responsavelBolsa")) {
           row.classList.add("sigaa-ux-group-row");
+          currentResp = (cells[0].textContent || "")
+            .replace(/\s+/g, " ")
+            .replace(/^respons[áa]vel\s*:\s*/i, "")
+            .trim();
         }
         return;
       }
@@ -287,9 +293,12 @@
         }
       });
 
+      let rowResp = currentResp;
+
       cells.forEach((cell, idx) => {
         if (cell.classList.contains("sigaa-ux-col-action")) return;
 
+        const headerText = headers[idx] || "";
         if (idx === 0) {
           cell.classList.add("sigaa-ux-col-title");
           if (detailLink && !cell.querySelector(".sigaa-ux-title-link")) {
@@ -308,12 +317,28 @@
               cell.appendChild(titleLink);
             }
           }
+        } else if (/unidade/i.test(headerText) || (!headerText && idx === 1)) {
+          cell.classList.add("sigaa-ux-col-unit");
+        } else if (/respons[áa]vel|orientador|coordenador/i.test(headerText) || (!headerText && cells.length >= 5 && idx === 2)) {
+          cell.classList.add("sigaa-ux-col-resp");
+          const cellResp = (cell.textContent || "").replace(/\s+/g, " ").trim();
+          if (cellResp && !rowResp) rowResp = cellResp;
+        } else if (/vaga/i.test(headerText) || (!headerText && ((cells.length >= 5 && idx === 3) || (cells.length === 4 && idx === 2)))) {
+          cell.classList.add("sigaa-ux-col-vagas");
         }
 
         if (!cell.hasAttribute("data-label") && headers[idx]) {
           cell.setAttribute("data-label", headers[idx]);
         }
       });
+
+      const titleCell = row.querySelector("td.sigaa-ux-col-title");
+      if (titleCell && rowResp && !titleCell.querySelector(".sigaa-ux-mobile-resp")) {
+        const respEl = document.createElement("span");
+        respEl.className = "sigaa-ux-mobile-resp";
+        respEl.textContent = `Resp.: ${rowResp}`;
+        titleCell.appendChild(respEl);
+      }
     });
   });
 

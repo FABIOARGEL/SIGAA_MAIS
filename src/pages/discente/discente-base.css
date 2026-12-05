@@ -119,7 +119,7 @@ body.sigaa-ux-discente-active #info-sistema h1 {
   font-size: var(--sigaa-ux-size-lg) !important;
   line-height: 1.2 !important;
   font-weight: 700 !important;
-  letter-spacing: .025em !important;
+  letter-spacing: normal !important;
   text-align: left !important;
 }
 

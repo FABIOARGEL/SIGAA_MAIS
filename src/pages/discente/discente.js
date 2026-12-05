@@ -31,6 +31,8 @@
       Boolean(document.querySelector('form[action*="/extensao/areaInternaCursosEventosExtensao.jsf"], #formListaCursosEventosExtensao')) ||
       Boolean(document.querySelector('form[action*="/extensao/viewDadosCursoEvento.jsf"], #corpo table.visualizacao')) ||
       Boolean(document.querySelector('#conteudo table.visualizacao, form[action*="/extensao/Atividade/view.jsf"]')) ||
+      Boolean(document.querySelector('form[action*="/extensao/DiscenteExtensao/inscricao_discente.jsf"]')) ||
+      Boolean(document.querySelector('form[action*="/extensao/Atividade/form_contato.jsf"]')) ||
       Boolean(document.querySelector('form[action*="/monitoria/ProjetoMonitoria/consultar_projeto.jsf"]')) ||
       Boolean(document.querySelector('form[action*="/monitoria/DiscenteMonitoria/meus_projetos.jsf"]')) ||
       Boolean(document.querySelector('form[action*="/monitoria/RelatorioMonitor/lista.jsf"]')) ||
@@ -70,6 +72,12 @@
       window.location.pathname.includes("/biblioteca/circulacao/paginaMostraInformacoesPoliticasEmprestimos.jsf") ||
       Boolean(document.querySelector('form[action*="/biblioteca/informacao_referencia/normalizacao_catalogacao/minhasSolicitacoes.jsf"]')) ||
       window.location.pathname.includes("/biblioteca/informacao_referencia/normalizacao_catalogacao/minhasSolicitacoes.jsf") ||
+      Boolean(document.querySelector('#formSolicitaNormalizacao, form[action*="/biblioteca/informacao_referencia/normalizacao_catalogacao/novaSolicitacaoNormalizacao.jsf"]')) ||
+      window.location.pathname.includes("/biblioteca/informacao_referencia/normalizacao_catalogacao/novaSolicitacaoNormalizacao.jsf") ||
+      Boolean(document.querySelector('#formSolicitaCatalogacao, form[action*="/biblioteca/informacao_referencia/normalizacao_catalogacao/novaSolicitacaoCatalogacao.jsf"]')) ||
+      window.location.pathname.includes("/biblioteca/informacao_referencia/normalizacao_catalogacao/novaSolicitacaoCatalogacao.jsf") ||
+      Boolean(document.querySelector('#formSolicitaAgendamento, form[action*="/biblioteca/informacao_referencia/normalizacao_catalogacao/novaSolicitacaoOrientacao.jsf"]')) ||
+      window.location.pathname.includes("/biblioteca/informacao_referencia/normalizacao_catalogacao/novaSolicitacaoOrientacao.jsf") ||
       Boolean(document.querySelector('#formPesquisaMaterialMovimentacao, form[action*="/biblioteca/informacao_referencia/outras_operacoes/paginaListaMinhasSolicitacoesEmprestimosEntreBibliotecas.jsf"]')) ||
       window.location.pathname.includes("/biblioteca/informacao_referencia/outras_operacoes/paginaListaMinhasSolicitacoesEmprestimosEntreBibliotecas.jsf") ||
       Boolean(document.querySelector('form[action*="/biblioteca/informacao_referencia/normalizacao_catalogacao/minhasSolicitacoesOrientacao.jsf"]')) ||

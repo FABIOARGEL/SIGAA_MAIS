@@ -33,13 +33,13 @@
     --gap-title: 6px;                                    /* título → descrição */
     --gap-info: 10px;                                    /* entre informações */
 
-    --fs-body: 15px;
-    --fs-news-title: 16px;
-    --fs-news-text: 14.5px;
-    --fs-section: 16px;
-    --fs-card-title: 15.5px;
-    --fs-meta: 13px;
-    --fs-label: 11.5px;
+    --fs-body: var(--sigaa-ux-size-md);
+    --fs-news-title: var(--sigaa-ux-size-md);
+    --fs-news-text: var(--sigaa-ux-size-base);
+    --fs-section: var(--sigaa-ux-size-md);
+    --fs-card-title: var(--sigaa-ux-size-md);
+    --fs-meta: var(--sigaa-ux-size-base);
+    --fs-label: var(--sigaa-ux-size-sm);
   }
 }
 

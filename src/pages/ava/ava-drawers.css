@@ -117,11 +117,11 @@ body.sigaa-ux-ava-active .sigaa-ux-ava-side-panel {
 }
 
 body.sigaa-ux-ava-active .sigaa-ux-ava-topic {
-  box-shadow: 0 2px 7px rgba(17, 48, 42, .055) !important;
+  box-shadow: var(--sigaa-ux-shadow-sm) !important;
 }
 
 body.sigaa-ux-ava-active .sigaa-ux-ava-topic-title {
-  letter-spacing: .01em !important;
+  letter-spacing: normal !important;
 }
 
 body.sigaa-ux-ava-active .sigaa-ux-ava-drawer-head {
@@ -155,7 +155,10 @@ body.sigaa-ux-ava-active .sigaa-ux-ava-drawer-close {
 }
 
 body.sigaa-ux-ava-active .sigaa-ux-ava-drawer-close > span:not(.sigaa-ux-ava-close-icon) {
-  font: 650 11px/1.2 var(--sigaa-ux-font) !important;
+  font-family: var(--sigaa-ux-font) !important;
+  font-size: var(--sigaa-ux-size-sm) !important;
+  font-weight: 600 !important;
+  line-height: 1.2 !important;
 }
 
 body.sigaa-ux-ava-active .sigaa-ux-ava-backdrop {
@@ -344,7 +347,10 @@ body.sigaa-ux-ava-active .sigaa-ux-ava-backdrop {
     overflow: visible !important;
     clip: auto !important;
     color: inherit !important;
-    font: 650 11px/1.2 var(--sigaa-ux-font) !important;
+    font-family: var(--sigaa-ux-font) !important;
+  font-size: var(--sigaa-ux-size-sm) !important;
+  font-weight: 600 !important;
+  line-height: 1.2 !important;
     white-space: nowrap !important;
   }
 

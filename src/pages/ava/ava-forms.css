@@ -51,7 +51,7 @@ body.sigaa-ux-ava-active .sigaa-ux-ava-profile-title {
   font-weight: 700 !important;
   font-variant: normal !important;
   text-transform: none !important;
-  letter-spacing: 0 !important;
+  letter-spacing: normal !important;
   line-height: 1.3 !important;
   box-sizing: border-box !important;
 }
@@ -234,7 +234,7 @@ body.sigaa-ux-ava-active form.sigaa-ux-ava-attendance-form table.listing thead t
   border-bottom: 1px solid var(--sigaa-ux-line, #e2e4e4) !important;
   font-size: var(--sigaa-ux-size-sm)!important;
   font-weight: 700 !important;
-  letter-spacing: .04em !important;
+  letter-spacing: 0.03em !important;
   text-transform: uppercase !important;
 }
 
@@ -863,7 +863,7 @@ body.sigaa-ux-ava-active .sigaa-ux-ava-profile-title ~ .rich-panel {
 
 body.sigaa-ux-ava-active .sigaa-ux-ava-form-surface {
   color: var(--sigaa-ux-ink, #17221d) !important;
-  font-family: var(--sigaa-ux-font, 'Poppins', system-ui, sans-serif) !important;
+  font-family: var(--sigaa-ux-font) !important;
 }
 
 body.sigaa-ux-ava-active .sigaa-ux-ava-form-surface hr {
@@ -889,7 +889,7 @@ body.sigaa-ux-ava-active #formAva.sigaa-ux-ava-form-surface .tituloOperacao {
   font-weight: 700 !important;
   font-variant: normal !important;
   text-transform: none !important;
-  letter-spacing: -.02em !important;
+  letter-spacing: normal !important;
   line-height: 1.25 !important;
 }
 

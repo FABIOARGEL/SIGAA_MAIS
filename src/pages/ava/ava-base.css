@@ -4,7 +4,7 @@
 body.sigaa-ux-ava-active {
   --sigaa-ux-ava-sidebar-width: 218px;
   --sigaa-ux-ava-aside-width: 270px;
-  background: #ffffff !important;
+  background: var(--sigaa-ux-canvas) !important;
   color: var(--sigaa-ux-ink) !important;
 }
 
@@ -105,7 +105,7 @@ body.sigaa-ux-ava-active #info-sistema h1 {
   color: #fbfdfc !important;
   font-size: var(--sigaa-ux-size-lg) !important;
   font-weight: 700 !important;
-  letter-spacing: .025em !important;
+  letter-spacing: normal !important;
   line-height: 1.2 !important;
 }
 
@@ -240,9 +240,11 @@ body.sigaa-ux-ava-active .sigaa-ux-ava-course-actions {
 }
 
 body.sigaa-ux-ava-active #menuTurmaVirtual button {
-  min-height: 20px !important;
+  height: 32px !important;
+  min-height: 32px !important;
+  min-width: 32px !important;
   border: 1px solid var(--sigaa-ux-line) !important;
-  border-radius: 7px !important;
+  border-radius: var(--sigaa-ux-radius-sm) !important;
   color: var(--sigaa-ux-brand-900) !important;
   background-color: var(--sigaa-ux-surface-soft) !important;
   box-shadow: none !important;
@@ -313,7 +315,7 @@ body.sigaa-ux-ava-active .sigaa-ux-ava-menu-title td {
   font-family: var(--sigaa-ux-font) !important;
   font-size: var(--sigaa-ux-size-xs) !important;
   font-weight: 700 !important;
-  letter-spacing: 0.04em !important;
+  letter-spacing: 0.03em !important;
   text-transform: uppercase !important;
   text-align: left !important;
 }
@@ -633,14 +635,14 @@ body.sigaa-ux-ava-active #barraDireita .rich-stglpanel-body {
 
 body.sigaa-ux-ava-active #barraDireita .progress {
   display: block !important;
-  height: 12px !important;
-  margin: 8px 16px !important;
+  height: 16px !important;
+  margin: var(--sigaa-ux-space-2) 0 !important;
   padding: 0 !important;
   overflow: hidden !important;
   border: 0 !important;
   border-radius: 9999px !important;
   background: var(--sigaa-ux-line) !important;
-  box-shadow: inset 0 1px 2px rgba(0, 0, 0, .08) !important;
+  box-shadow: none !important;
 }
 
 body.sigaa-ux-ava-active #barraDireita .progress-bar {
@@ -652,10 +654,56 @@ body.sigaa-ux-ava-active #barraDireita .progress-bar {
   background: var(--sigaa-ux-brand-700) !important;
   font-size: var(--sigaa-ux-size-xs)!important;
   font-weight: 700 !important;
-  line-height: 12px !important;
+  line-height: 16px !important;
   text-align: center !important;
   white-space: nowrap !important;
   transition: width .4s ease !important;
+}
+
+body.sigaa-ux-ava-active #barraDireita ul.menu-direita {
+  display: flex !important;
+  flex-direction: column !important;
+  gap: var(--sigaa-ux-space-2) !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  list-style: none !important;
+}
+
+body.sigaa-ux-ava-active #barraDireita ul.menu-direita li {
+  display: flex !important;
+  flex-direction: column !important;
+  gap: 2px !important;
+  margin: 0 !important;
+  padding: 0 0 var(--sigaa-ux-space-2) !important;
+  border-bottom: 1px solid var(--sigaa-ux-line) !important;
+  text-align: left !important;
+}
+
+body.sigaa-ux-ava-active #barraDireita ul.menu-direita li:last-child {
+  padding-bottom: 0 !important;
+  border-bottom: 0 !important;
+}
+
+body.sigaa-ux-ava-active #barraDireita ul.menu-direita li br {
+  display: none !important;
+}
+
+body.sigaa-ux-ava-active #barraDireita ul.menu-direita .data {
+  color: var(--sigaa-ux-brand-950) !important;
+  font-size: var(--sigaa-ux-size-xs) !important;
+  font-weight: 700 !important;
+}
+
+body.sigaa-ux-ava-active #barraDireita ul.menu-direita .descricao {
+  color: var(--sigaa-ux-ink) !important;
+  font-size: var(--sigaa-ux-size-sm) !important;
+  line-height: 1.45 !important;
+}
+
+body.sigaa-ux-ava-active #barraDireita .rich-stglpanel-body center {
+  padding: var(--sigaa-ux-space-2) 0 !important;
+  color: var(--sigaa-ux-muted) !important;
+  font-size: var(--sigaa-ux-size-sm) !important;
 }
 
 body.sigaa-ux-ava-active #barraDireita a,
@@ -876,7 +924,10 @@ body.sigaa-ux-ava-active [role="button"]:focus-visible {
     border-radius: var(--sigaa-ux-radius-sm) !important;
     color: var(--sigaa-ux-brand-900) !important;
     background: var(--sigaa-ux-brand-50) !important;
-    font: 650 12px/1.3 var(--sigaa-ux-font) !important;
+    font-family: var(--sigaa-ux-font) !important;
+    font-size: var(--sigaa-ux-size-sm) !important;
+    font-weight: 600 !important;
+    line-height: 1.3 !important;
     cursor: pointer !important;
   }
 

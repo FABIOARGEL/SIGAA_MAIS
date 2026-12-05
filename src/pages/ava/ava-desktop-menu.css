@@ -97,7 +97,7 @@
     font-family: var(--sigaa-ux-font) !important;
     font-size: var(--sigaa-ux-size-sm) !important;
     font-weight: 700 !important;
-    letter-spacing: -.01em !important;
+    letter-spacing: normal !important;
     line-height: 1.2 !important;
     white-space: nowrap !important;
   }
@@ -156,7 +156,7 @@
     font-family: var(--sigaa-ux-font) !important;
     font-size: var(--sigaa-ux-size-sm) !important;
     font-weight: 700 !important;
-    letter-spacing: -.01em !important;
+    letter-spacing: normal !important;
     line-height: 1.2 !important;
     white-space: nowrap !important;
     cursor: pointer !important;

@@ -13,8 +13,7 @@
     "/relatorioNotas",
     "/indiceAcademico",
     "/atestadoMatricula",
-    "/comprovante_solicitacoes",
-    "/emiteHistoricoEmprestimos"
+    "/comprovante_solicitacoes"
   ];
 
   const EXCLUDED_BODY_CLASSES = [
@@ -22,8 +21,7 @@
     "sigaa-ux-relatorio-notas-active",
     "sigaa-ux-relatorio-indices-active",
     "sigaa-ux-atestado-matricula-active",
-    "sigaa-ux-comprovante-solicitacoes-active",
-    "sigaa-ux-biblioteca-historico-active"
+    "sigaa-ux-comprovante-solicitacoes-active"
   ];
 
   function shouldSkip() {
