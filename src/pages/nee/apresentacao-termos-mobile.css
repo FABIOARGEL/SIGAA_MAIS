@@ -1,0 +1,69 @@
+/* SIGAA MAIS — NEE / CAENE · Solicitar Apoio à CAENE (Tablet e Mobile)
+   Escopo: body.sigaa-ux-nee-termos-active */
+
+@media (max-width: 1120px) {
+  body.sigaa-ux-nee-termos-active #painel-usuario.sigaa-ux-user-panel {
+    grid-template-columns: minmax(0, 1fr) !important;
+    grid-template-areas: "identity" "actions" !important;
+    gap: 12px !important;
+  }
+
+  body.sigaa-ux-nee-termos-active .sigaa-ux-user-actions ul {
+    justify-content: flex-start !important;
+  }
+}
+
+@media (max-width: 768px) {
+  body.sigaa-ux-nee-termos-active #cabecalho {
+    height: auto !important;
+    min-height: 0 !important;
+  }
+
+  body.sigaa-ux-nee-termos-active #info-sistema,
+  body.sigaa-ux-nee-termos-active #info-sistema.sigaa-ux-system-header,
+  body.sigaa-ux-nee-termos-active #painel-usuario,
+  body.sigaa-ux-nee-termos-active #painel-usuario.sigaa-ux-user-panel {
+    display: none !important;
+    min-height: 0 !important;
+    height: 0 !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    border: 0 !important;
+    overflow: hidden !important;
+  }
+
+  body.sigaa-ux-nee-termos-active #conteudo {
+    padding: 14px 0 20px !important;
+  }
+
+  body.sigaa-ux-nee-termos-active #painel-erros.sigaa-ux-alert,
+  body.sigaa-ux-nee-termos-active #conteudo > h2,
+  body.sigaa-ux-nee-termos-active #conteudo > .descricaoOperacao.sigaa-ux-operation-notice,
+  body.sigaa-ux-nee-termos-active .sigaa-ux-nee-form,
+  body.sigaa-ux-nee-termos-active .sigaa-ux-back-bar {
+    width: calc(100% - 24px) !important;
+  }
+
+  body.sigaa-ux-nee-termos-active #conteudo > h2 {
+    padding: 12px 14px !important;
+    font-size: var(--sigaa-ux-size-md) !important;
+    margin-bottom: 12px !important;
+  }
+
+  body.sigaa-ux-nee-termos-active .sigaa-ux-operation-notice,
+  body.sigaa-ux-nee-termos-active table.sigaa-ux-nee-table tr.sigaa-ux-nee-term-row {
+    padding: 14px !important;
+  }
+
+  body.sigaa-ux-nee-termos-active input.sigaa-ux-nee-checkbox {
+    width: 22px !important;
+    height: 22px !important;
+  }
+
+  body.sigaa-ux-nee-termos-active .sigaa-ux-btn-primary,
+  body.sigaa-ux-nee-termos-active .sigaa-ux-back-link {
+    width: 100% !important;
+    min-height: 44px !important;
+    box-sizing: border-box !important;
+  }
+}

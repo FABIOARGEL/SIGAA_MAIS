@@ -1,0 +1,269 @@
+/* SIGAA MAIS — NEE / CAENE · Entrar em Contato (Tablet e Mobile)
+   Escopo: body.sigaa-ux-nee-contato-active */
+
+@media (max-width: 1120px) {
+  body.sigaa-ux-nee-contato-active #painel-usuario.sigaa-ux-user-panel {
+    grid-template-columns: minmax(0, 1fr) !important;
+    grid-template-areas: "identity" "actions" !important;
+    gap: 12px !important;
+  }
+
+  body.sigaa-ux-nee-contato-active .sigaa-ux-user-actions ul {
+    justify-content: flex-start !important;
+  }
+}
+
+@media (max-width: 768px) {
+  body.sigaa-ux-nee-contato-active #cabecalho {
+    height: auto !important;
+    min-height: 0 !important;
+  }
+
+  body.sigaa-ux-nee-contato-active #info-sistema,
+  body.sigaa-ux-nee-contato-active #info-sistema.sigaa-ux-system-header,
+  body.sigaa-ux-nee-contato-active #painel-usuario,
+  body.sigaa-ux-nee-contato-active #painel-usuario.sigaa-ux-user-panel {
+    display: none !important;
+    min-height: 0 !important;
+    height: 0 !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    border: 0 !important;
+    overflow: hidden !important;
+  }
+
+  body.sigaa-ux-nee-contato-active #conteudo {
+    padding: 14px 0 20px !important;
+  }
+
+  body.sigaa-ux-nee-contato-active #painel-erros.sigaa-ux-alert,
+  body.sigaa-ux-nee-contato-active #conteudo > h2,
+  body.sigaa-ux-nee-contato-active .sigaa-ux-nee-contato-form,
+  body.sigaa-ux-nee-contato-active .sigaa-ux-back-bar {
+    width: calc(100% - 24px) !important;
+  }
+
+  body.sigaa-ux-nee-contato-active #conteudo > h2 {
+    padding: 12px 14px !important;
+    font-size: var(--sigaa-ux-size-md) !important;
+    margin-bottom: 12px !important;
+  }
+
+  body.sigaa-ux-nee-contato-active table.sigaa-ux-nee-contato-card,
+  body.sigaa-ux-nee-contato-active table.sigaa-ux-nee-contato-card > tbody,
+  body.sigaa-ux-nee-contato-active table.sigaa-ux-nee-contato-card > tfoot {
+    display: block !important;
+    width: 100% !important;
+    box-sizing: border-box !important;
+  }
+
+  body.sigaa-ux-nee-contato-active table.sigaa-ux-nee-contato-card > caption {
+    display: flex !important;
+    width: 100% !important;
+    box-sizing: border-box !important;
+  }
+
+  body.sigaa-ux-nee-contato-active table.sigaa-ux-nee-contato-card > tbody > tr {
+    display: flex !important;
+    flex-direction: column !important;
+    align-items: stretch !important;
+    gap: 6px !important;
+    padding: 10px 14px !important;
+    box-sizing: border-box !important;
+  }
+
+  body.sigaa-ux-nee-contato-active table.sigaa-ux-nee-contato-card td.sigaa-ux-nee-field-label,
+  body.sigaa-ux-nee-contato-active table.sigaa-ux-nee-contato-card td.sigaa-ux-nee-field-control {
+    width: 100% !important;
+    min-width: 0 !important;
+    padding: 0 !important;
+    border: 0 !important;
+    background: transparent !important;
+    background-color: transparent !important;
+  }
+
+  body.sigaa-ux-nee-contato-active table.sigaa-ux-nee-contato-card > tfoot > tr,
+  body.sigaa-ux-nee-contato-active table.sigaa-ux-nee-contato-card > tfoot > tr > td {
+    display: flex !important;
+    flex-direction: column !important;
+    gap: 8px !important;
+    width: 100% !important;
+    box-sizing: border-box !important;
+  }
+
+  body.sigaa-ux-nee-contato-active table.sigaa-ux-nee-contato-card tfoot td > * + * {
+    margin-left: 0 !important;
+  }
+
+  body.sigaa-ux-nee-contato-active .sigaa-ux-btn-primary,
+  body.sigaa-ux-nee-contato-active .sigaa-ux-btn-secondary,
+  body.sigaa-ux-nee-contato-active .sigaa-ux-back-link {
+    width: 100% !important;
+    min-height: 44px !important;
+    box-sizing: border-box !important;
+  }
+}
+
+@media (max-width: 640px) {
+  body.sigaa-ux-nee-contato-active td.mceToolbar,
+  body.sigaa-ux-nee-contato-active table.mceLayout > tbody > tr > td.mceToolbar {
+    padding: 8px !important;
+  }
+
+  body.sigaa-ux-nee-contato-active td.mceToolbar table.mceToolbar + table.mceToolbar {
+    margin-top: 8px !important;
+    padding-top: 8px !important;
+  }
+
+  body.sigaa-ux-nee-contato-active td.mceToolbar table.mceToolbar > tbody > tr {
+    display: grid !important;
+    grid-template-columns: repeat(8, minmax(0, 1fr)) !important;
+    gap: 4px !important;
+    align-items: center !important;
+    justify-items: center !important;
+    width: 100% !important;
+  }
+
+  body.sigaa-ux-nee-contato-active td.mceToolbar table.mceToolbar > tbody > tr > td.mceToolbarStart,
+  body.sigaa-ux-nee-contato-active td.mceToolbar table.mceToolbar > tbody > tr > td.mceToolbarEnd,
+  body.sigaa-ux-nee-contato-active td.mceToolbar table.mceToolbar > tbody > tr > td:has(.mceSeparator),
+  body.sigaa-ux-nee-contato-active td.mceToolbar table.mceToolbar > tbody > tr > td:has(> .mceToolbarStart),
+  body.sigaa-ux-nee-contato-active td.mceToolbar table.mceToolbar > tbody > tr > td:has(> .mceToolbarEnd),
+  body.sigaa-ux-nee-contato-active td.mceToolbar table.mceToolbar > tbody > tr > td:empty,
+  body.sigaa-ux-nee-contato-active td.mceToolbar table.mceToolbar > tbody > tr > td:not(:has(a, .mceButton, .mceSplitButton, .mceListBox)) {
+    display: none !important;
+  }
+
+  body.sigaa-ux-nee-contato-active td.mceToolbar table.mceToolbar > tbody > tr > td:has(.mceButton, .mceButtonEnabled, .mceButtonDisabled, .mceSplitButton) {
+    display: flex !important;
+    width: 100% !important;
+    min-width: 0 !important;
+    box-sizing: border-box !important;
+    justify-content: center !important;
+  }
+
+  body.sigaa-ux-nee-contato-active td.mceToolbar table.mceToolbar > tbody > tr > td:has(.mceListBox) {
+    display: flex !important;
+    grid-column: span 4 !important;
+    justify-self: stretch !important;
+    width: 100% !important;
+    min-width: 0 !important;
+    box-sizing: border-box !important;
+  }
+
+  body.sigaa-ux-nee-contato-active .mceButton,
+  body.sigaa-ux-nee-contato-active .mceButtonEnabled,
+  body.sigaa-ux-nee-contato-active .mceButtonDisabled {
+    width: 100% !important;
+    max-width: 36px !important;
+    height: 36px !important;
+    box-sizing: border-box !important;
+  }
+
+  body.sigaa-ux-nee-contato-active .mceSplitButton {
+    position: relative !important;
+    display: inline-flex !important;
+    width: 100% !important;
+    max-width: 36px !important;
+    height: 36px !important;
+    min-width: 0 !important;
+    box-sizing: border-box !important;
+  }
+
+  body.sigaa-ux-nee-contato-active .mceSplitButton > tbody,
+  body.sigaa-ux-nee-contato-active .mceSplitButton > tbody > tr {
+    display: flex !important;
+    width: 100% !important;
+    height: 100% !important;
+    align-items: center !important;
+    justify-content: center !important;
+  }
+
+  body.sigaa-ux-nee-contato-active .mceSplitButton .mceAction {
+    flex: 1 1 100% !important;
+    width: 100% !important;
+    max-width: 36px !important;
+    min-width: 0 !important;
+    height: 36px !important;
+    box-sizing: border-box !important;
+  }
+
+  body.sigaa-ux-nee-contato-active .mceSplitButton .mceAction .sigaa-ux-ava-editor-icon,
+  body.sigaa-ux-nee-contato-active .mceSplitButton .mceAction .sigaa-ux-ava-editor-icon-host {
+    width: 20px !important;
+    height: 20px !important;
+    min-width: 20px !important;
+  }
+
+  body.sigaa-ux-nee-contato-active .mceSplitButton .mceOpen {
+    position: absolute !important;
+    inset: 0 !important;
+    width: 100% !important;
+    height: 100% !important;
+    min-width: 0 !important;
+    opacity: 0 !important;
+    z-index: 2 !important;
+  }
+
+  body.sigaa-ux-nee-contato-active .mceMenu,
+  body.sigaa-ux-nee-contato-active .mceSplitButtonMenu,
+  body.sigaa-ux-nee-contato-active .mceListBoxMenu {
+    position: fixed !important;
+    left: 50% !important;
+    top: 50% !important;
+    transform: translate(-50%, -50%) !important;
+    max-width: calc(100vw - 24px) !important;
+    max-height: 70vh !important;
+    overflow-y: auto !important;
+    border: 1px solid var(--sigaa-ux-line) !important;
+    border-radius: var(--sigaa-ux-radius-md) !important;
+    z-index: 200050 !important;
+    box-shadow: var(--sigaa-ux-shadow-lg) !important;
+  }
+
+  body.sigaa-ux-nee-contato-active table.mceColorSplitMenu td a {
+    width: 24px !important;
+    height: 24px !important;
+  }
+
+  body.sigaa-ux-nee-contato-active td.mceToolbar .mceListBox,
+  body.sigaa-ux-nee-contato-active td.mceToolbar .mceListBox > tbody,
+  body.sigaa-ux-nee-contato-active td.mceToolbar .mceListBox > tbody > tr {
+    display: flex !important;
+    flex: 1 1 100% !important;
+    width: 100% !important;
+    max-width: 100% !important;
+    min-width: 0 !important;
+    justify-content: space-between !important;
+    margin: 0 !important;
+    box-sizing: border-box !important;
+  }
+
+  body.sigaa-ux-nee-contato-active .mceListBox td {
+    min-width: 0 !important;
+  }
+
+  body.sigaa-ux-nee-contato-active .mceListBox td:first-child {
+    flex: 1 1 auto !important;
+    overflow: hidden !important;
+  }
+
+  body.sigaa-ux-nee-contato-active .mceListBox .mceText {
+    display: block !important;
+    width: 100% !important;
+    min-width: 0 !important;
+    max-width: 100% !important;
+    height: 36px !important;
+    line-height: 36px !important;
+    overflow: hidden !important;
+    text-overflow: ellipsis !important;
+    white-space: nowrap !important;
+    box-sizing: border-box !important;
+  }
+
+  body.sigaa-ux-nee-contato-active .mceListBox .mceOpen {
+    flex: 0 0 28px !important;
+    width: 28px !important;
+    height: 36px !important;
+  }
+}

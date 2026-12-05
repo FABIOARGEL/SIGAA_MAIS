@@ -1,0 +1,995 @@
+/* SIGAA MAIS — NEE / CAENE · Entrar em Contato (Base/Desktop)
+   Escopo: body.sigaa-ux-nee-contato-active */
+
+html.sigaa-ux-document,
+body.sigaa-ux-nee-contato-active {
+  min-height: 100vh !important;
+  background: var(--sigaa-ux-canvas) !important;
+  background-image: none !important;
+  color: var(--sigaa-ux-ink) !important;
+}
+
+body.sigaa-ux-nee-contato-active #container {
+  display: flex !important;
+  flex-direction: column !important;
+  min-height: 100vh !important;
+  overflow-x: clip !important;
+}
+
+body.sigaa-ux-nee-contato-active #container,
+body.sigaa-ux-nee-contato-active #cabecalho,
+body.sigaa-ux-nee-contato-active #conteudo,
+body.sigaa-ux-nee-contato-active #rodape {
+  width: 100% !important;
+  max-width: 100% !important;
+  min-width: 0 !important;
+  margin: 0 !important;
+  border: 0 !important;
+  border-radius: 0 !important;
+  box-shadow: none !important;
+  background: transparent !important;
+  box-sizing: border-box !important;
+}
+
+body.sigaa-ux-nee-contato-active #menu-principal {
+  display: none !important;
+}
+
+/* ── 1. Cabeçalho institucional ─────────────────────────────────────────────── */
+body.sigaa-ux-nee-contato-active #info-sistema.sigaa-ux-system-header {
+  position: relative !important;
+  inset: auto !important;
+  display: flex !important;
+  align-items: center !important;
+  justify-content: space-between !important;
+  gap: 18px !important;
+  flex-wrap: wrap !important;
+  width: 100% !important;
+  min-height: 72px !important;
+  height: auto !important;
+  margin: 0 !important;
+  padding: 13px clamp(18px, 2.4vw, 38px) !important;
+  border: 0 !important;
+  border-bottom: 3px solid var(--sigaa-ux-brand-200) !important;
+  background: var(--sigaa-ux-brand-950) !important;
+  color: #f8fbf9 !important;
+  text-align: left !important;
+  box-sizing: border-box !important;
+}
+
+body.sigaa-ux-nee-contato-active .sigaa-ux-brand-mark {
+  display: grid !important;
+  flex: 0 0 42px !important;
+  place-items: center !important;
+  width: 42px !important;
+  height: 42px !important;
+  margin: 0 !important;
+  border: 1px solid rgba(255, 255, 255, .16) !important;
+  border-radius: var(--sigaa-ux-radius-lg) !important;
+  background: rgba(255, 255, 255, .08) !important;
+  color: #e1f1e9 !important;
+}
+
+body.sigaa-ux-nee-contato-active .sigaa-ux-brand-mark img {
+  display: block !important;
+  width: 28px !important;
+  height: 28px !important;
+  object-fit: contain !important;
+}
+
+body.sigaa-ux-nee-contato-active .sigaa-ux-brand-copy {
+  display: flex !important;
+  flex: 1 1 300px !important;
+  min-width: 190px !important;
+  flex-direction: column !important;
+  gap: 3px !important;
+  margin: 0 !important;
+}
+
+body.sigaa-ux-nee-contato-active #info-sistema h1 {
+  margin: 0 !important;
+  padding: 0 !important;
+  color: #fbfdfc !important;
+  font-size: var(--sigaa-ux-size-lg) !important;
+  line-height: 1.2 !important;
+  font-weight: 700 !important;
+  letter-spacing: normal !important;
+  text-align: left !important;
+}
+
+body.sigaa-ux-nee-contato-active #info-sistema h1 span {
+  color: inherit !important;
+}
+
+body.sigaa-ux-nee-contato-active #info-sistema h3 {
+  margin: 0 !important;
+  padding: 0 !important;
+  color: rgba(245, 250, 247, .78) !important;
+  font-size: var(--sigaa-ux-size-sm) !important;
+  line-height: 1.35 !important;
+  font-weight: 400 !important;
+  text-align: left !important;
+}
+
+body.sigaa-ux-nee-contato-active #info-sistema .dir.sigaa-ux-header-tools {
+  position: static !important;
+  inset: auto !important;
+  display: flex !important;
+  flex: 0 1 auto !important;
+  align-items: center !important;
+  justify-content: flex-end !important;
+  flex-wrap: wrap !important;
+  gap: 8px !important;
+  width: auto !important;
+  height: auto !important;
+  margin: 0 0 0 auto !important;
+  padding: 0 !important;
+  color: #f8fbf9 !important;
+  text-align: right !important;
+}
+
+body.sigaa-ux-nee-contato-active .sigaa-ux-accessibility-tools {
+  display: inline-flex !important;
+  align-items: center !important;
+  gap: 7px !important;
+  margin: 0 !important;
+  padding: 6px 9px !important;
+  border: 1px solid rgba(255, 255, 255, .17) !important;
+  border-radius: var(--sigaa-ux-radius-md) !important;
+  background: rgba(255, 255, 255, .07) !important;
+}
+
+body.sigaa-ux-nee-contato-active .sigaa-ux-accessibility-tools a,
+body.sigaa-ux-nee-contato-active #info-sistema .dir > span > a:not(.sigaa-ux-exit-link) {
+  color: #f8fbf9 !important;
+  font-size: var(--sigaa-ux-size-sm) !important;
+  font-weight: 700 !important;
+  text-decoration: none !important;
+}
+
+body.sigaa-ux-nee-contato-active #tempoSessao {
+  color: rgba(245, 250, 247, .72) !important;
+  font-size: var(--sigaa-ux-size-xs) !important;
+  white-space: nowrap !important;
+}
+
+body.sigaa-ux-nee-contato-active .sigaa-ux-exit-link {
+  display: inline-flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  min-height: 34px !important;
+  padding: 7px 12px !important;
+  border: 1px solid rgba(255, 255, 255, .2) !important;
+  border-radius: var(--sigaa-ux-radius-md) !important;
+  background: rgba(255, 255, 255, .1) !important;
+  color: var(--sigaa-ux-surface) !important;
+  font-size: var(--sigaa-ux-size-sm) !important;
+  font-weight: 700 !important;
+  text-decoration: none !important;
+}
+
+body.sigaa-ux-nee-contato-active .sigaa-ux-exit-link:hover {
+  background: rgba(255, 255, 255, .18) !important;
+}
+
+/* ── 2. Faixa do usuário e ações rápidas ────────────────────────────────────── */
+body.sigaa-ux-nee-contato-active #painel-usuario.sigaa-ux-user-panel {
+  display: grid !important;
+  grid-template-columns: minmax(260px, 1fr) minmax(0, auto) !important;
+  grid-template-areas: "identity actions" !important;
+  align-items: center !important;
+  gap: 22px !important;
+  width: 100% !important;
+  min-height: 82px !important;
+  height: auto !important;
+  margin: 0 !important;
+  padding: 13px clamp(18px, 2.4vw, 38px) !important;
+  border: 0 !important;
+  border-bottom: 1px solid var(--sigaa-ux-line) !important;
+  background: var(--sigaa-ux-surface) !important;
+  box-sizing: border-box !important;
+}
+
+body.sigaa-ux-nee-contato-active #info-usuario.sigaa-ux-user-info {
+  grid-area: identity !important;
+  display: grid !important;
+  grid-template-columns: minmax(0, 1fr) auto !important;
+  grid-template-areas: "name semester" "unit semester" !important;
+  align-items: center !important;
+  justify-items: start !important;
+  gap: 3px 15px !important;
+  min-width: 0 !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  background: transparent !important;
+  color: var(--sigaa-ux-ink) !important;
+  text-align: left !important;
+}
+
+body.sigaa-ux-nee-contato-active .sigaa-ux-user-name {
+  grid-area: name !important;
+  margin: 0 !important;
+  color: var(--sigaa-ux-ink) !important;
+  font-size: var(--sigaa-ux-size-base) !important;
+  line-height: 1.35 !important;
+  font-weight: 700 !important;
+  text-align: left !important;
+}
+
+body.sigaa-ux-nee-contato-active .sigaa-ux-user-unit {
+  grid-area: unit !important;
+  margin: 0 !important;
+  color: var(--sigaa-ux-muted) !important;
+  font-size: var(--sigaa-ux-size-sm) !important;
+  line-height: 1.4 !important;
+  text-align: left !important;
+}
+
+body.sigaa-ux-nee-contato-active .sigaa-ux-semester {
+  grid-area: semester !important;
+  justify-self: end !important;
+  margin: 0 !important;
+  padding: 7px 10px !important;
+  border: 1px solid var(--sigaa-ux-line) !important;
+  border-radius: var(--sigaa-ux-radius-md) !important;
+  background: var(--sigaa-ux-brand-50) !important;
+  color: var(--sigaa-ux-muted) !important;
+  font-size: var(--sigaa-ux-size-sm) !important;
+  white-space: nowrap !important;
+}
+
+body.sigaa-ux-nee-contato-active .sigaa-ux-semester strong {
+  color: var(--sigaa-ux-ink) !important;
+}
+
+body.sigaa-ux-nee-contato-active #menu-usuario.sigaa-ux-user-actions {
+  grid-area: actions !important;
+  display: block !important;
+  float: none !important;
+  min-width: 0 !important;
+  width: auto !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  background: transparent !important;
+}
+
+body.sigaa-ux-nee-contato-active .sigaa-ux-user-actions ul {
+  display: flex !important;
+  flex-direction: row !important;
+  flex-wrap: wrap !important;
+  align-items: center !important;
+  justify-content: flex-end !important;
+  gap: 7px !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  list-style: none !important;
+}
+
+body.sigaa-ux-nee-contato-active .sigaa-ux-user-action {
+  display: block !important;
+  float: none !important;
+  width: auto !important;
+  margin: 0 !important;
+  padding: 0 !important;
+}
+
+body.sigaa-ux-nee-contato-active .sigaa-ux-user-action-icon {
+  display: inline-flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  width: 16px !important;
+  height: 16px !important;
+  flex: 0 0 16px !important;
+  margin-right: 6px !important;
+  color: var(--sigaa-ux-brand-500) !important;
+}
+
+body.sigaa-ux-nee-contato-active .sigaa-ux-user-action-icon svg {
+  width: 16px !important;
+  height: 16px !important;
+  display: block !important;
+}
+
+body.sigaa-ux-nee-contato-active .sigaa-ux-user-action-link {
+  display: inline-flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  min-height: 36px !important;
+  padding: 8px 11px !important;
+  border: 1px solid var(--sigaa-ux-line) !important;
+  border-radius: var(--sigaa-ux-radius-md) !important;
+  background: var(--sigaa-ux-surface) !important;
+  color: var(--sigaa-ux-ink) !important;
+  font-size: var(--sigaa-ux-size-sm) !important;
+  line-height: 1.25 !important;
+  font-weight: 700 !important;
+  text-decoration: none !important;
+  white-space: nowrap !important;
+  box-shadow: var(--sigaa-ux-shadow-sm) !important;
+  transition: background var(--sigaa-ux-transition), border-color var(--sigaa-ux-transition), color var(--sigaa-ux-transition) !important;
+}
+
+body.sigaa-ux-nee-contato-active .sigaa-ux-user-action-link:hover,
+body.sigaa-ux-nee-contato-active .sigaa-ux-user-action-link:focus-visible {
+  border-color: var(--sigaa-ux-brand-200) !important;
+  background: var(--sigaa-ux-brand-100) !important;
+  color: var(--sigaa-ux-brand-900) !important;
+}
+
+body.sigaa-ux-nee-contato-active .sigaa-ux-user-action-link font {
+  color: #b54747 !important;
+  margin-left: 3px !important;
+}
+
+/* ── 3. Área principal, Breadcrumb e Formulário de Contato ──────────────────── */
+body.sigaa-ux-nee-contato-active #conteudo,
+body.sigaa-ux-nee-contato-active #conteudo h2,
+body.sigaa-ux-nee-contato-active #conteudo caption,
+body.sigaa-ux-nee-contato-active #conteudo td,
+body.sigaa-ux-nee-contato-active #conteudo th,
+body.sigaa-ux-nee-contato-active #conteudo input,
+body.sigaa-ux-nee-contato-active #conteudo textarea,
+body.sigaa-ux-nee-contato-active #conteudo a,
+body.sigaa-ux-nee-contato-active #conteudo div {
+  font-family: var(--sigaa-ux-font) !important;
+  font-variant: normal !important;
+}
+
+body.sigaa-ux-nee-contato-active #conteudo {
+  padding: 22px 0 24px !important;
+}
+
+body.sigaa-ux-nee-contato-active #conteudo > br {
+  display: none !important;
+}
+
+body.sigaa-ux-nee-contato-active #painel-erros.sigaa-ux-alert,
+body.sigaa-ux-nee-contato-active #conteudo > h2,
+body.sigaa-ux-nee-contato-active .sigaa-ux-nee-contato-form,
+body.sigaa-ux-nee-contato-active .sigaa-ux-back-bar {
+  width: calc(100% - 2 * clamp(18px, 2.4vw, 38px)) !important;
+  max-width: 1040px !important;
+  margin-left: auto !important;
+  margin-right: auto !important;
+  box-sizing: border-box !important;
+}
+
+body.sigaa-ux-nee-contato-active #conteudo > h2 {
+  display: flex !important;
+  flex-wrap: wrap !important;
+  align-items: center !important;
+  gap: 8px !important;
+  margin-top: 0 !important;
+  margin-bottom: 16px !important;
+  padding: 12px 16px !important;
+  border: 1px solid var(--sigaa-ux-line) !important;
+  border-radius: var(--sigaa-ux-radius-md) !important;
+  background: var(--sigaa-ux-surface) !important;
+  color: var(--sigaa-ux-ink) !important;
+  font-size: var(--sigaa-ux-size-lg) !important;
+  font-weight: 700 !important;
+  line-height: 1.35 !important;
+  box-shadow: var(--sigaa-ux-shadow-sm) !important;
+}
+
+body.sigaa-ux-nee-contato-active #conteudo > h2 a {
+  color: var(--sigaa-ux-brand-700) !important;
+  text-decoration: none !important;
+  font-weight: 700 !important;
+}
+
+body.sigaa-ux-nee-contato-active #conteudo > h2 a:hover {
+  text-decoration: underline !important;
+}
+
+/* Remove borda/fundo duplicado da tabela externa */
+body.sigaa-ux-nee-contato-active table.sigaa-ux-nee-outer-table,
+body.sigaa-ux-nee-contato-active table.sigaa-ux-nee-outer-table > tbody,
+body.sigaa-ux-nee-contato-active table.sigaa-ux-nee-outer-table > tbody > tr,
+body.sigaa-ux-nee-contato-active table.sigaa-ux-nee-outer-table > tbody > tr > td {
+  display: block !important;
+  width: 100% !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  border: 0 !important;
+  background: transparent !important;
+  box-shadow: none !important;
+  box-sizing: border-box !important;
+}
+
+body.sigaa-ux-nee-contato-active table.sigaa-ux-nee-contato-card {
+  display: block !important;
+  width: 100% !important;
+  max-width: 100% !important;
+  margin: 0 0 14px !important;
+  border: 1px solid var(--sigaa-ux-line) !important;
+  border-radius: var(--sigaa-ux-radius-md) !important;
+  background: var(--sigaa-ux-surface) !important;
+  border-collapse: collapse !important;
+  overflow: hidden !important;
+  box-shadow: var(--sigaa-ux-shadow-sm) !important;
+  box-sizing: border-box !important;
+}
+
+body.sigaa-ux-nee-contato-active table.sigaa-ux-nee-contato-card > tbody,
+body.sigaa-ux-nee-contato-active table.sigaa-ux-nee-contato-card > tfoot {
+  display: table !important;
+  width: 100% !important;
+  box-sizing: border-box !important;
+}
+
+body.sigaa-ux-nee-contato-active table.sigaa-ux-nee-contato-card > caption {
+  display: flex !important;
+  align-items: center !important;
+  gap: 8px !important;
+  width: 100% !important;
+  box-sizing: border-box !important;
+  padding: 12px 16px !important;
+  background: var(--sigaa-ux-brand-950) !important;
+  background-image: none !important;
+  color: #f8fbf9 !important;
+  font-size: var(--sigaa-ux-size-base) !important;
+  font-weight: 700 !important;
+  letter-spacing: 0.03em !important;
+  text-transform: uppercase !important;
+  text-align: left !important;
+  border-bottom: 2px solid var(--sigaa-ux-brand-200) !important;
+}
+
+body.sigaa-ux-nee-contato-active .sigaa-ux-nee-caption-icon {
+  display: inline-flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  flex: 0 0 18px !important;
+  width: 18px !important;
+  height: 18px !important;
+  color: #f8fbf9 !important;
+}
+
+body.sigaa-ux-nee-contato-active .sigaa-ux-nee-caption-icon svg {
+  width: 18px !important;
+  height: 18px !important;
+  display: block !important;
+}
+
+body.sigaa-ux-nee-contato-active table.sigaa-ux-nee-contato-card td.sigaa-ux-nee-field-label {
+  width: 150px !important;
+  min-width: 120px !important;
+  padding: 12px 14px !important;
+  border: 0 !important;
+  background: var(--sigaa-ux-surface) !important;
+  background-image: none !important;
+  color: var(--sigaa-ux-ink) !important;
+  font-size: var(--sigaa-ux-size-base) !important;
+  font-weight: 700 !important;
+  text-align: left !important;
+  vertical-align: top !important;
+}
+
+body.sigaa-ux-nee-contato-active table.sigaa-ux-nee-contato-card td.sigaa-ux-nee-field-control {
+  padding: 12px 14px !important;
+  border: 0 !important;
+  background: var(--sigaa-ux-surface) !important;
+  color: var(--sigaa-ux-ink) !important;
+  font-size: var(--sigaa-ux-size-base) !important;
+  vertical-align: middle !important;
+  min-width: 0 !important;
+}
+
+body.sigaa-ux-nee-contato-active table.sigaa-ux-nee-contato-card input[type="text"],
+body.sigaa-ux-nee-contato-active table.sigaa-ux-nee-contato-card textarea {
+  width: 100% !important;
+  max-width: 100% !important;
+  padding: 8px 12px !important;
+  border: 1px solid var(--sigaa-ux-line) !important;
+  border-radius: var(--sigaa-ux-radius-md) !important;
+  background: var(--sigaa-ux-surface) !important;
+  color: var(--sigaa-ux-ink) !important;
+  font-size: var(--sigaa-ux-size-base) !important;
+  box-sizing: border-box !important;
+}
+
+body.sigaa-ux-nee-contato-active table.sigaa-ux-nee-contato-card input[type="text"] {
+  min-height: 40px !important;
+}
+
+body.sigaa-ux-nee-contato-active table.sigaa-ux-nee-contato-card textarea {
+  min-height: 160px !important;
+  line-height: 1.5 !important;
+  resize: vertical !important;
+}
+
+body.sigaa-ux-nee-contato-active table.sigaa-ux-nee-contato-card input[type="file"] {
+  width: 100% !important;
+  max-width: 100% !important;
+  padding: 10px 12px !important;
+  border: 1px dashed var(--sigaa-ux-line) !important;
+  border-radius: var(--sigaa-ux-radius-md) !important;
+  background: var(--sigaa-ux-surface-soft) !important;
+  color: var(--sigaa-ux-ink) !important;
+  font-size: var(--sigaa-ux-size-sm) !important;
+  box-sizing: border-box !important;
+}
+
+body.sigaa-ux-nee-contato-active table.sigaa-ux-nee-contato-card input[type="file"]::file-selector-button {
+  margin-right: 10px !important;
+  padding: 6px 12px !important;
+  border: 1px solid var(--sigaa-ux-line) !important;
+  border-radius: var(--sigaa-ux-radius-sm) !important;
+  background: var(--sigaa-ux-surface) !important;
+  color: var(--sigaa-ux-ink) !important;
+  font-family: var(--sigaa-ux-font) !important;
+  font-size: var(--sigaa-ux-size-sm) !important;
+  font-weight: 600 !important;
+  cursor: pointer !important;
+}
+
+/* TinyMCE moderno (mesmo padrão SVG do AVA, responsivo e compatível com temas) */
+body.sigaa-ux-nee-contato-active .mceEditor,
+body.sigaa-ux-nee-contato-active .mceLayout,
+body.sigaa-ux-nee-contato-active table.mceLayout {
+  display: block !important;
+  width: 100% !important;
+  max-width: 100% !important;
+  min-width: 0 !important;
+  height: auto !important;
+  min-height: 0 !important;
+  max-height: none !important;
+  border: 1px solid var(--sigaa-ux-line) !important;
+  border-radius: var(--sigaa-ux-radius-md) !important;
+  overflow: hidden !important;
+  background: var(--sigaa-ux-surface) !important;
+  box-shadow: var(--sigaa-ux-shadow-sm) !important;
+  box-sizing: border-box !important;
+}
+
+body.sigaa-ux-nee-contato-active table.mceLayout > tbody,
+body.sigaa-ux-nee-contato-active table.mceLayout > tbody > tr,
+body.sigaa-ux-nee-contato-active table.mceLayout > tbody > tr > td:not(.mceIframeContainer) {
+  display: block !important;
+  position: static !important;
+  width: 100% !important;
+  max-width: 100% !important;
+  height: auto !important;
+  min-height: 0 !important;
+  max-height: none !important;
+  box-sizing: border-box !important;
+}
+
+body.sigaa-ux-nee-contato-active td.mceToolbar,
+body.sigaa-ux-nee-contato-active table.mceLayout > tbody > tr > td.mceToolbar {
+  position: relative !important;
+  z-index: 2 !important;
+  height: auto !important;
+  min-height: 0 !important;
+  max-height: none !important;
+  overflow: visible !important;
+  padding: 8px 10px !important;
+  border: 0 !important;
+  border-bottom: 1px solid var(--sigaa-ux-line) !important;
+  background: var(--sigaa-ux-surface-soft) !important;
+  vertical-align: middle !important;
+  box-sizing: border-box !important;
+}
+
+body.sigaa-ux-nee-contato-active td.mceToolbar > span,
+body.sigaa-ux-nee-contato-active td.mceToolbar > div,
+body.sigaa-ux-nee-contato-active td.mceToolbar table.mceToolbar,
+body.sigaa-ux-nee-contato-active td.mceToolbar table.mceToolbar > tbody {
+  display: block !important;
+  position: static !important;
+  float: none !important;
+  width: 100% !important;
+  max-width: 100% !important;
+  height: auto !important;
+  min-height: 0 !important;
+  max-height: none !important;
+  overflow: visible !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  border: 0 !important;
+  background: transparent !important;
+  box-sizing: border-box !important;
+}
+
+body.sigaa-ux-nee-contato-active td.mceToolbar table.mceToolbar + table.mceToolbar {
+  margin-top: 6px !important;
+  padding-top: 6px !important;
+  border-top: 1px solid var(--sigaa-ux-line) !important;
+}
+
+body.sigaa-ux-nee-contato-active td.mceToolbar table.mceToolbar > tbody > tr {
+  display: flex !important;
+  flex-wrap: wrap !important;
+  align-items: center !important;
+  gap: 4px !important;
+  width: 100% !important;
+  max-width: 100% !important;
+  height: auto !important;
+  min-height: 0 !important;
+  max-height: none !important;
+}
+
+body.sigaa-ux-nee-contato-active td.mceToolbar table.mceToolbar > tbody > tr > td {
+  display: inline-flex !important;
+  align-items: center !important;
+  min-height: 0 !important;
+  height: auto !important;
+  width: auto !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  border: 0 !important;
+  background: transparent !important;
+}
+
+body.sigaa-ux-nee-contato-active td.mceToolbar .mceToolbarStart,
+body.sigaa-ux-nee-contato-active td.mceToolbar .mceToolbarEnd {
+  display: none !important;
+}
+
+body.sigaa-ux-nee-contato-active td.mceToolbar .mceSeparator {
+  display: inline-block !important;
+  width: 1px !important;
+  height: 18px !important;
+  margin: 0 4px !important;
+  background: var(--sigaa-ux-line) !important;
+  background-image: none !important;
+}
+
+body.sigaa-ux-nee-contato-active .mceButton,
+body.sigaa-ux-nee-contato-active .mceButtonEnabled,
+body.sigaa-ux-nee-contato-active .mceButtonDisabled,
+body.sigaa-ux-nee-contato-active .mceSplitButton .mceAction {
+  display: inline-flex !important;
+  width: 32px !important;
+  height: 32px !important;
+  align-items: center !important;
+  justify-content: center !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  border: 1px solid transparent !important;
+  border-radius: var(--sigaa-ux-radius-sm) !important;
+  background: transparent !important;
+  background-image: none !important;
+  color: var(--sigaa-ux-ink) !important;
+  cursor: pointer !important;
+  vertical-align: middle !important;
+  font-size: 0 !important;
+}
+
+body.sigaa-ux-nee-contato-active .mceButtonDisabled {
+  opacity: 0.38 !important;
+  cursor: default !important;
+}
+
+body.sigaa-ux-nee-contato-active .mceSplitButton {
+  position: relative !important;
+  display: inline-flex !important;
+  flex-wrap: nowrap !important;
+  width: 32px !important;
+  height: 32px !important;
+  align-items: center !important;
+  justify-content: center !important;
+  gap: 0 !important;
+}
+
+body.sigaa-ux-nee-contato-active .mceSplitButton > tbody,
+body.sigaa-ux-nee-contato-active .mceSplitButton > tbody > tr,
+body.sigaa-ux-nee-contato-active .mceListBox,
+body.sigaa-ux-nee-contato-active .mceListBox > tbody,
+body.sigaa-ux-nee-contato-active .mceListBox > tbody > tr {
+  display: inline-flex !important;
+  flex-wrap: nowrap !important;
+  width: auto !important;
+  max-width: none !important;
+  align-items: center !important;
+  gap: 0 !important;
+}
+
+body.sigaa-ux-nee-contato-active .mceSplitButton td,
+body.sigaa-ux-nee-contato-active .mceListBox td {
+  min-height: 0 !important;
+  height: auto !important;
+  width: auto !important;
+  padding: 0 !important;
+  border: 0 !important;
+  background: transparent !important;
+}
+
+body.sigaa-ux-nee-contato-active .mceSplitButton .mceColorPreview {
+  display: none !important;
+}
+
+body.sigaa-ux-nee-contato-active .mceSplitButton .mceOpen {
+  position: absolute !important;
+  inset: 0 !important;
+  display: block !important;
+  width: 100% !important;
+  height: 100% !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  border: 0 !important;
+  background: transparent !important;
+  background-image: none !important;
+  opacity: 0 !important;
+  font-size: 0 !important;
+  cursor: pointer !important;
+  z-index: 2 !important;
+}
+
+body.sigaa-ux-nee-contato-active .mceListBox .mceOpen {
+  position: static !important;
+  inset: auto !important;
+  display: inline-flex !important;
+  flex: 0 0 24px !important;
+  width: 24px !important;
+  height: 30px !important;
+  align-items: center !important;
+  justify-content: center !important;
+  border: 0 !important;
+  background: transparent !important;
+  background-image: none !important;
+  color: var(--sigaa-ux-muted) !important;
+  font-size: 0 !important;
+  cursor: pointer !important;
+}
+
+body.sigaa-ux-nee-contato-active .mceSplitButton .mceOpen > *,
+body.sigaa-ux-nee-contato-active .mceListBox .mceOpen > * {
+  display: none !important;
+}
+
+body.sigaa-ux-nee-contato-active .mceSplitButton .mceOpen::after {
+  display: none !important;
+  content: none !important;
+}
+
+body.sigaa-ux-nee-contato-active .mceListBox .mceOpen::after {
+  content: "" !important;
+  display: block !important;
+  width: 5px !important;
+  height: 5px !important;
+  margin-top: -2px !important;
+  border-right: 1.6px solid currentColor !important;
+  border-bottom: 1.6px solid currentColor !important;
+  transform: rotate(45deg) !important;
+}
+
+body.sigaa-ux-nee-contato-active .mceListBox {
+  margin: 0 3px !important;
+  border: 1px solid var(--sigaa-ux-line) !important;
+  border-radius: var(--sigaa-ux-radius-sm) !important;
+  background: var(--sigaa-ux-surface) !important;
+  overflow: hidden !important;
+}
+
+body.sigaa-ux-nee-contato-active .mceListBox .mceText {
+  display: inline-flex !important;
+  align-items: center !important;
+  flex: 1 0 auto !important;
+  width: auto !important;
+  min-width: max-content !important;
+  max-width: none !important;
+  height: 30px !important;
+  padding: 0 4px 0 10px !important;
+  border: 0 !important;
+  background: transparent !important;
+  color: var(--sigaa-ux-ink) !important;
+  font-family: var(--sigaa-ux-font) !important;
+  font-size: var(--sigaa-ux-size-sm) !important;
+  font-weight: 600 !important;
+  line-height: 30px !important;
+  white-space: nowrap !important;
+}
+
+body.sigaa-ux-nee-contato-active .mceIcon,
+body.sigaa-ux-nee-contato-active .mceIconDisabled,
+body.sigaa-ux-nee-contato-active .sigaa-ux-ava-editor-icon-host {
+  display: inline-flex !important;
+  width: 20px !important;
+  height: 20px !important;
+  align-items: center !important;
+  justify-content: center !important;
+  background: none !important;
+  background-image: none !important;
+  font-size: 0 !important;
+}
+
+body.sigaa-ux-nee-contato-active .mceButton img,
+body.sigaa-ux-nee-contato-active .mceButtonEnabled img,
+body.sigaa-ux-nee-contato-active .mceButtonDisabled img {
+  display: none !important;
+}
+
+body.sigaa-ux-nee-contato-active .mceButton:hover,
+body.sigaa-ux-nee-contato-active .mceButtonEnabled:hover,
+body.sigaa-ux-nee-contato-active .mceSplitButton .mceAction:hover,
+body.sigaa-ux-nee-contato-active .mceSplitButton .mceOpen:hover {
+  border-color: var(--sigaa-ux-brand-200) !important;
+  background: var(--sigaa-ux-brand-50) !important;
+  color: var(--sigaa-ux-brand-900) !important;
+}
+
+body.sigaa-ux-nee-contato-active .sigaa-ux-ava-editor-icon {
+  display: block !important;
+  width: 20px !important;
+  height: 20px !important;
+  fill: none !important;
+  stroke: currentColor !important;
+  stroke-width: 1.75 !important;
+  stroke-linecap: round !important;
+  stroke-linejoin: round !important;
+  pointer-events: none !important;
+}
+
+body.sigaa-ux-nee-contato-active .mceSplitButton .mceAction .sigaa-ux-ava-editor-icon,
+body.sigaa-ux-nee-contato-active .mceSplitButton .mceAction .sigaa-ux-ava-editor-icon-host {
+  width: 22px !important;
+  height: 22px !important;
+}
+
+body.sigaa-ux-nee-contato-active .sigaa-ux-ava-editor-icon.sigaa-ux-icon-filled,
+body.sigaa-ux-nee-contato-active .sigaa-ux-nee-caption-icon svg.sigaa-ux-icon-filled {
+  fill: currentColor !important;
+  stroke: none !important;
+}
+
+body.sigaa-ux-nee-contato-active table.mceLayout > tbody > tr > td.mceIframeContainer,
+body.sigaa-ux-nee-contato-active .mceIframeContainer,
+body.sigaa-ux-nee-contato-active .mceIframeContainer iframe,
+body.sigaa-ux-nee-contato-active iframe.sigaa-ux-ava-editor-frame {
+  display: block !important;
+  width: 100% !important;
+  max-width: 100% !important;
+  min-width: 0 !important;
+  min-height: 240px !important;
+  height: 240px !important;
+  border: 0 !important;
+  background: var(--sigaa-ux-surface) !important;
+  box-sizing: border-box !important;
+}
+
+body.sigaa-ux-nee-contato-active table.sigaa-ux-nee-contato-card tfoot td {
+  padding: 14px 16px !important;
+  background: var(--sigaa-ux-surface-soft) !important;
+  text-align: center !important;
+}
+
+body.sigaa-ux-nee-contato-active table.sigaa-ux-nee-contato-card tfoot td > * + * {
+  margin-left: 10px !important;
+}
+
+body.sigaa-ux-nee-contato-active .sigaa-ux-btn-primary {
+  display: inline-flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  min-height: 40px !important;
+  padding: 8px 22px !important;
+  border: 1px solid var(--sigaa-ux-brand-950) !important;
+  border-radius: var(--sigaa-ux-radius-md) !important;
+  background: var(--sigaa-ux-brand-950) !important;
+  color: #ffffff !important;
+  font-size: var(--sigaa-ux-size-base) !important;
+  font-weight: 700 !important;
+  cursor: pointer !important;
+  box-shadow: var(--sigaa-ux-shadow-sm) !important;
+}
+
+body.sigaa-ux-nee-contato-active .sigaa-ux-btn-primary:hover,
+body.sigaa-ux-nee-contato-active .sigaa-ux-btn-primary:focus-visible {
+  background: var(--sigaa-ux-brand-900) !important;
+}
+
+body.sigaa-ux-nee-contato-active .sigaa-ux-btn-secondary {
+  display: inline-flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  min-height: 40px !important;
+  padding: 8px 20px !important;
+  border: 1px solid var(--sigaa-ux-line) !important;
+  border-radius: var(--sigaa-ux-radius-md) !important;
+  background: var(--sigaa-ux-surface) !important;
+  color: var(--sigaa-ux-ink) !important;
+  font-size: var(--sigaa-ux-size-base) !important;
+  font-weight: 700 !important;
+  cursor: pointer !important;
+  box-shadow: var(--sigaa-ux-shadow-sm) !important;
+}
+
+body.sigaa-ux-nee-contato-active .sigaa-ux-btn-secondary:hover,
+body.sigaa-ux-nee-contato-active .sigaa-ux-btn-secondary:focus-visible {
+  background: var(--sigaa-ux-brand-50) !important;
+  border-color: var(--sigaa-ux-brand-200) !important;
+}
+
+body.sigaa-ux-nee-contato-active .sigaa-ux-required-mark {
+  display: inline-block !important;
+  margin-left: 4px !important;
+  color: var(--sigaa-ux-error) !important;
+  font-weight: 700 !important;
+}
+
+body.sigaa-ux-nee-contato-active .sigaa-ux-required-legend {
+  display: flex !important;
+  align-items: center !important;
+  justify-content: flex-start !important;
+  gap: 6px !important;
+  margin: 0 0 18px !important;
+  padding: 0 !important;
+  background: transparent !important;
+  background-image: none !important;
+  color: var(--sigaa-ux-muted) !important;
+  font-size: var(--sigaa-ux-size-sm) !important;
+}
+
+body.sigaa-ux-nee-contato-active .sigaa-ux-required-legend .sigaa-ux-required-mark {
+  margin-left: 0 !important;
+}
+
+/* ── 4. Barra de retorno e rodapé ───────────────────────────────────────────── */
+body.sigaa-ux-nee-contato-active .sigaa-ux-back-bar {
+  margin: 0 auto 24px !important;
+  padding: 0 !important;
+  text-align: center !important;
+}
+
+body.sigaa-ux-nee-contato-active .sigaa-ux-back-link {
+  display: inline-flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  gap: 8px !important;
+  min-height: 40px !important;
+  padding: 8px 18px !important;
+  border: 1px solid var(--sigaa-ux-line) !important;
+  border-radius: var(--sigaa-ux-radius-md) !important;
+  background: var(--sigaa-ux-surface) !important;
+  color: var(--sigaa-ux-brand-700) !important;
+  font-family: var(--sigaa-ux-font) !important;
+  font-size: var(--sigaa-ux-size-base) !important;
+  font-weight: 700 !important;
+  text-decoration: none !important;
+  box-shadow: var(--sigaa-ux-shadow-sm) !important;
+}
+
+body.sigaa-ux-nee-contato-active .sigaa-ux-back-link:hover,
+body.sigaa-ux-nee-contato-active .sigaa-ux-back-link:focus-visible {
+  background: var(--sigaa-ux-brand-100) !important;
+  border-color: var(--sigaa-ux-brand-200) !important;
+}
+
+body.sigaa-ux-nee-contato-active .sigaa-ux-back-icon {
+  display: inline-flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  color: var(--sigaa-ux-brand-700) !important;
+}
+
+body.sigaa-ux-nee-contato-active .sigaa-ux-back-icon svg {
+  width: 18px !important;
+  height: 18px !important;
+  display: block !important;
+}
+
+body.sigaa-ux-nee-contato-active #rodape.sigaa-ux-nee-footer {
+  margin-top: auto !important;
+  padding: 16px clamp(18px, 2.4vw, 38px) !important;
+  border-top: 1px solid var(--sigaa-ux-line) !important;
+  background: var(--sigaa-ux-surface) !important;
+  color: var(--sigaa-ux-muted) !important;
+  font-family: var(--sigaa-ux-font) !important;
+  font-size: var(--sigaa-ux-size-sm) !important;
+  text-align: center !important;
+}
+
+body.sigaa-ux-nee-contato-active #rodape.sigaa-ux-nee-footer p {
+  margin: 0 !important;
+  color: var(--sigaa-ux-muted) !important;
+  font-size: var(--sigaa-ux-size-sm) !important;
+  line-height: 1.5 !important;
+}
+
+body.sigaa-ux-nee-contato-active #rodape.sigaa-ux-nee-footer a {
+  color: var(--sigaa-ux-brand-700) !important;
+  font-weight: 700 !important;
+  text-decoration: none !important;
+}
