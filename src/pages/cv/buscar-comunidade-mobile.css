@@ -36,6 +36,7 @@
     padding: 14px 0 20px !important;
   }
 
+  body.sigaa-ux-cv-buscar-active #painel-erros.sigaa-ux-alert,
   body.sigaa-ux-cv-buscar-active #conteudo > h2.tituloPagina,
   body.sigaa-ux-cv-buscar-active .sigaa-ux-cv-form,
   body.sigaa-ux-cv-buscar-active .sigaa-ux-cv-results-form,
@@ -104,17 +105,42 @@
     min-height: 44px !important;
   }
 
-  /* ── Listagem em cards no mobile ─────────────────────────────────────────── */
+  /* ── Legenda empilhada no mobile ─────────────────────────────────────────── */
+  body.sigaa-ux-cv-buscar-active #conteudo .sigaa-ux-action-legend {
+    flex-direction: column !important;
+    align-items: flex-start !important;
+    justify-content: flex-start !important;
+    gap: 8px !important;
+    padding: 12px 14px !important;
+    text-align: left !important;
+  }
+
+  body.sigaa-ux-cv-buscar-active #conteudo .sigaa-ux-legend-item {
+    width: 100% !important;
+    align-items: flex-start !important;
+    line-height: 1.4 !important;
+  }
+
+  body.sigaa-ux-cv-buscar-active #conteudo .sigaa-ux-legend-icon {
+    margin-top: 2px !important;
+  }
+
+  /* ── Listagem em cards compactos no mobile ──────────────────────────────── */
   body.sigaa-ux-cv-buscar-active .sigaa-ux-table-scroll {
     overflow: visible !important;
+    border: 0 !important;
     box-shadow: none !important;
+    background: transparent !important;
+    background-color: transparent !important;
   }
 
   body.sigaa-ux-cv-buscar-active #conteudo table.listagem {
     display: block !important;
     width: 100% !important;
     border: 0 !important;
+    box-shadow: none !important;
     background: transparent !important;
+    background-color: transparent !important;
   }
 
   body.sigaa-ux-cv-buscar-active #conteudo table.listagem > caption {
@@ -136,33 +162,45 @@
     flex-direction: column !important;
     gap: 10px !important;
     width: 100% !important;
+    border: 0 !important;
+    box-shadow: none !important;
+    background: transparent !important;
+    background-color: transparent !important;
   }
 
   body.sigaa-ux-cv-buscar-active #conteudo table.listagem > tbody > tr {
     display: flex !important;
     flex-wrap: wrap !important;
+    align-items: stretch !important;
     width: 100% !important;
-    padding: 12px 14px !important;
+    padding: 14px !important;
     border: 1px solid var(--sigaa-ux-line) !important;
     border-radius: var(--sigaa-ux-radius-md) !important;
     background: var(--sigaa-ux-surface) !important;
     box-shadow: var(--sigaa-ux-shadow-sm) !important;
     box-sizing: border-box !important;
-    gap: 8px !important;
+    gap: 0 !important;
   }
 
-  body.sigaa-ux-cv-buscar-active #conteudo table.listagem > tbody > tr > td {
+  body.sigaa-ux-cv-buscar-active #conteudo table.listagem > tbody > tr > td,
+  body.sigaa-ux-cv-buscar-active #conteudo table.listagem > tbody > tr.linhaPar > td,
+  body.sigaa-ux-cv-buscar-active #conteudo table.listagem > tbody > tr.linhaImpar > td {
     display: flex !important;
     flex-direction: column !important;
     flex: 1 1 100% !important;
     width: 100% !important;
     padding: 4px 0 !important;
-    border-bottom: 0 !important;
+    border: 0 !important;
+    box-shadow: none !important;
     background: transparent !important;
+    background-color: transparent !important;
     text-align: left !important;
+    box-sizing: border-box !important;
   }
 
-  body.sigaa-ux-cv-buscar-active #conteudo table.listagem > tbody > tr > td:empty {
+  body.sigaa-ux-cv-buscar-active #conteudo table.listagem > tbody > tr > td:empty,
+  body.sigaa-ux-cv-buscar-active #conteudo table.listagem > tbody > tr > td.sigaa-ux-cell-empty,
+  body.sigaa-ux-cv-buscar-active #conteudo table.listagem > tbody > tr > td.sigaa-ux-cv-cell-type {
     display: none !important;
   }
 
@@ -176,30 +214,112 @@
     margin-bottom: 2px !important;
   }
 
-  body.sigaa-ux-cv-buscar-active #conteudo table.listagem > tbody > tr > td.sigaa-ux-cell-actions {
-    flex-direction: row !important;
-    flex: 0 0 auto !important;
-    width: auto !important;
-    align-items: center !important;
-    gap: 8px !important;
-    padding: 8px 6px 0 0 !important;
-    margin-top: 4px !important;
+  body.sigaa-ux-cv-buscar-active #conteudo table.listagem > tbody > tr > td.sigaa-ux-cv-cell-title {
+    padding: 0 0 8px 0 !important;
   }
 
+  body.sigaa-ux-cv-buscar-active #conteudo table.listagem > tbody > tr > td.sigaa-ux-cv-cell-title::before,
+  body.sigaa-ux-cv-buscar-active #conteudo table.listagem > tbody > tr > td.sigaa-ux-cv-cell-date::before,
   body.sigaa-ux-cv-buscar-active #conteudo table.listagem > tbody > tr > td.sigaa-ux-cell-actions::before {
     display: none !important;
+    content: none !important;
+  }
+
+  body.sigaa-ux-cv-buscar-active #conteudo table.listagem > tbody > tr > td.sigaa-ux-cv-cell-date {
+    display: flex !important;
+    flex-direction: row !important;
+    align-items: flex-start !important;
+    flex: 0 0 auto !important;
+    width: max-content !important;
+    min-width: 0 !important;
+    max-width: max-content !important;
+    padding: 0 0 12px 0 !important;
+    margin: 0 !important;
+    border-bottom: 1px solid var(--sigaa-ux-line) !important;
+    color: var(--sigaa-ux-muted) !important;
+    font-size: var(--sigaa-ux-size-sm) !important;
+    line-height: 1.4 !important;
+    white-space: nowrap !important;
+  }
+
+  body.sigaa-ux-cv-buscar-active #conteudo table.listagem > tbody > tr > td.sigaa-ux-cv-cell-author {
+    display: flex !important;
+    flex-direction: row !important;
+    align-items: flex-start !important;
+    flex: 1 0 calc(100% - 105px) !important;
+    min-width: 0 !important;
+    width: auto !important;
+    padding: 0 0 12px 0 !important;
+    margin: 0 !important;
+    border-bottom: 1px solid var(--sigaa-ux-line) !important;
+    color: var(--sigaa-ux-muted) !important;
+    font-size: var(--sigaa-ux-size-sm) !important;
+    line-height: 1.4 !important;
+  }
+
+  body.sigaa-ux-cv-buscar-active #conteudo table.listagem > tbody > tr > td.sigaa-ux-cv-cell-author::before {
+    content: "·" !important;
+    display: inline-block !important;
+    flex: 0 0 auto !important;
+    margin: 0 6px !important;
+    color: var(--sigaa-ux-muted) !important;
+    font-size: var(--sigaa-ux-size-sm) !important;
+    font-weight: 700 !important;
+    text-transform: none !important;
+    letter-spacing: normal !important;
+  }
+
+  body.sigaa-ux-cv-buscar-active #conteudo table.listagem > tbody > tr > td.sigaa-ux-cell-actions {
+    position: static !important;
+    inset: auto !important;
+    transform: none !important;
+    display: inline-flex !important;
+    flex-direction: row !important;
+    flex: 0 0 44px !important;
+    align-self: flex-start !important;
+    align-items: center !important;
+    justify-content: center !important;
+    width: 44px !important;
+    min-width: 44px !important;
+    max-width: 44px !important;
+    height: 44px !important;
+    min-height: 44px !important;
+    max-height: 44px !important;
+    gap: 0 !important;
+    padding: 0 !important;
+    margin: 12px 8px 0 0 !important;
+    vertical-align: top !important;
+    line-height: 1 !important;
+  }
+
+  body.sigaa-ux-cv-buscar-active #conteudo table.listagem > tbody > tr > td.sigaa-ux-cell-action-end {
+    margin: 12px 0 0 auto !important;
   }
 
   body.sigaa-ux-cv-buscar-active .sigaa-ux-view-action,
   body.sigaa-ux-cv-buscar-active .sigaa-ux-page-btn {
+    position: relative !important;
+    top: 0 !important;
+    left: 0 !important;
+    transform: none !important;
+    flex: 0 0 44px !important;
     width: 44px !important;
+    min-width: 44px !important;
+    max-width: 44px !important;
     height: 44px !important;
+    min-height: 44px !important;
+    max-height: 44px !important;
+    padding: 0 !important;
+    margin: 0 !important;
+    vertical-align: middle !important;
   }
 
   body.sigaa-ux-cv-buscar-active .sigaa-ux-title-link {
-    min-height: 38px !important;
-    display: inline-flex !important;
-    align-items: center !important;
+    display: inline !important;
+    min-height: 0 !important;
+    font-size: var(--sigaa-ux-size-md) !important;
+    line-height: 1.4 !important;
+    text-align: left !important;
   }
 
   body.sigaa-ux-cv-buscar-active .sigaa-ux-back-link {

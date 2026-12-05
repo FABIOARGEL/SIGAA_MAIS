@@ -154,9 +154,8 @@
       legend.setAttribute("aria-label", "Ações e legenda");
 
       legend.querySelectorAll("a").forEach((actionLink) => {
-        const img = actionLink.querySelector("img");
+        actionLink.querySelectorAll("img, .sigaa-ux-legend-icon").forEach((el) => el.remove());
         const text = (actionLink.textContent || "").replace(/^\s*:\s*/, "").replace(/\s+/g, " ").trim();
-        if (img) img.remove();
 
         actionLink.classList.add("sigaa-ux-action-pill");
         actionLink.textContent = "";

@@ -152,44 +152,89 @@
       legend.classList.add("sigaa-ux-action-legend");
       legend.setAttribute("aria-label", "Legenda de ações");
 
-      Array.from(legend.querySelectorAll(":scope > img")).forEach((img) => {
-        const src = (img.getAttribute("src") || "").toLowerCase();
-        let iconName = "research";
-        let iconClass = "sigaa-ux-legend-icon";
-
-        if (src.includes("outras_bolsas") || src.includes("adicionar") || src.includes("add")) {
-          iconName = "plus";
-          iconClass = "sigaa-ux-legend-icon sigaa-ux-legend-icon-success";
-        } else if (src.includes("indicar_bolsista")) {
-          iconName = "user";
-        } else if (src.includes("buscar") || src.includes("view")) {
-          iconName = "research";
-        } else if (src.includes("seta") || src.includes("check")) {
-          iconName = "check";
-          iconClass = "sigaa-ux-legend-icon sigaa-ux-legend-icon-success";
-        } else if (src.includes("cross") || src.includes("delete")) {
-          iconName = "close";
-          iconClass = "sigaa-ux-legend-icon sigaa-ux-legend-icon-danger";
+      const classifyLegendIcon = (el) => {
+        const src = (el.getAttribute("src") || "").toLowerCase();
+        const hint = `${src} ${(el.getAttribute("title") || "")} ${(el.getAttribute("alt") || "")}`.toLowerCase();
+        if (src.includes("outras_bolsas") || src.includes("adicionar") || src.includes("add") || hint.includes("entrar") || hint.includes("participar dessa")) {
+          return { iconName: "plus", iconClass: "sigaa-ux-legend-icon sigaa-ux-legend-icon-success" };
         }
+        if (src.includes("indicar_bolsista") || hint.includes("solicitar")) {
+          return { iconName: "user", iconClass: "sigaa-ux-legend-icon" };
+        }
+        if (src.includes("buscar") || src.includes("view") || hint.includes("visualizar")) {
+          return { iconName: "research", iconClass: "sigaa-ux-legend-icon" };
+        }
+        if (src.includes("seta") || src.includes("check") || hint.includes("ativar")) {
+          return { iconName: "check", iconClass: "sigaa-ux-legend-icon sigaa-ux-legend-icon-success" };
+        }
+        if (src.includes("cross") || src.includes("delete") || hint.includes("inativar")) {
+          return { iconName: "close", iconClass: "sigaa-ux-legend-icon sigaa-ux-legend-icon-danger" };
+        }
+        return { iconName: "research", iconClass: "sigaa-ux-legend-icon" };
+      };
 
-        const item = document.createElement("span");
-        item.className = "sigaa-ux-legend-item";
-        item.appendChild(makeIcon(iconName, iconClass));
-
-        const nextNode = img.nextSibling;
-        img.parentNode.insertBefore(item, img);
-        img.remove();
-
-        if (nextNode && nextNode.nodeType === Node.TEXT_NODE) {
-          const cleanText = nextNode.textContent.replace(/^\s*:\s*/, "").trim();
-          if (cleanText) {
-            const textSpan = document.createElement("span");
-            textSpan.textContent = cleanText;
-            item.appendChild(textSpan);
+      const entries = [];
+      let current = null;
+      Array.from(legend.childNodes).forEach((node) => {
+        if (node.nodeType === Node.ELEMENT_NODE) {
+          const tag = node.tagName.toLowerCase();
+          if (tag === "br") {
+            current = null;
+            return;
           }
-          nextNode.remove();
+          if (tag === "img" || node.classList.contains("sigaa-ux-legend-icon")) {
+            const info = tag === "img"
+              ? classifyLegendIcon(node)
+              : { iconName: null, iconClass: node.getAttribute("class") || "sigaa-ux-legend-icon", existingNode: node };
+            current = { info, texts: [] };
+            entries.push(current);
+            return;
+          }
+          if (node.classList.contains("sigaa-ux-legend-item")) {
+            current = null;
+            return;
+          }
+        }
+        if (node.nodeType === Node.TEXT_NODE && current) {
+          current.texts.push(node.textContent || "");
         }
       });
+
+      if (entries.length > 0) {
+        legend.textContent = "";
+        entries.forEach(({ info, texts }) => {
+          const cleanText = texts.join(" ").replace(/^\s*:\s*/, "").replace(/\s+/g, " ").trim();
+          if (!cleanText) return;
+
+          let iconName = info.iconName || "research";
+          let iconClass = info.iconClass || "sigaa-ux-legend-icon";
+          const lowerText = cleanText.toLowerCase();
+          if (lowerText.includes("participar dessa") || lowerText.includes("entrar na comunidade")) {
+            iconName = "plus";
+            iconClass = "sigaa-ux-legend-icon sigaa-ux-legend-icon-success";
+          } else if (lowerText.includes("solicitar")) {
+            iconName = "user";
+            iconClass = "sigaa-ux-legend-icon";
+          } else if (lowerText.includes("visualizar")) {
+            iconName = "research";
+            iconClass = "sigaa-ux-legend-icon";
+          } else if (lowerText.includes("inativar")) {
+            iconName = "close";
+            iconClass = "sigaa-ux-legend-icon sigaa-ux-legend-icon-danger";
+          } else if (lowerText.includes("ativar")) {
+            iconName = "check";
+            iconClass = "sigaa-ux-legend-icon sigaa-ux-legend-icon-success";
+          }
+
+          const item = document.createElement("span");
+          item.className = "sigaa-ux-legend-item";
+          item.appendChild(makeIcon(iconName, iconClass));
+          const textSpan = document.createElement("span");
+          textSpan.textContent = cleanText;
+          item.appendChild(textSpan);
+          legend.appendChild(item);
+        });
+      }
     }
 
     document.querySelectorAll('form[action*="/cv/buscar_comunidade.jsf"]').forEach((resForm) => {
@@ -229,8 +274,18 @@
         if (cells.length === 0) return;
 
         cells.forEach((cell, idx) => {
-          if (headers[idx] && !cell.getAttribute("data-label")) {
-            cell.setAttribute("data-label", headers[idx]);
+          const header = headers[idx] || "";
+          if (header && !cell.getAttribute("data-label")) {
+            cell.setAttribute("data-label", header);
+          }
+          if (/nome|comunidade|título/i.test(header) && !/tipo/i.test(header)) {
+            cell.classList.add("sigaa-ux-cv-cell-title");
+          } else if (/tipo/i.test(header)) {
+            cell.classList.add("sigaa-ux-cv-cell-type");
+          } else if (/criada em|data/i.test(header)) {
+            cell.classList.add("sigaa-ux-cv-cell-date");
+          } else if (/criada por|autor|responsável/i.test(header)) {
+            cell.classList.add("sigaa-ux-cv-cell-author");
           }
         });
 
@@ -253,17 +308,20 @@
 
         // Controles <a ...><img ... /></a> nas células de ação
         const actionConfigs = [
-          { selector: 'a:has(img[src*="view"]), a:has(img[src*="buscar"])', icon: "research", label: "Visualizar comunidade", variant: "", isView: true },
-          { selector: 'a:has(img[src*="seta"]), a:has(img[src*="check"])', icon: "check", label: "Ativar Comunidade Virtual", variant: "sigaa-ux-view-action-success", isView: false },
-          { selector: 'a:has(img[src*="adicionar"]), a:has(img[src*="outras_bolsas"])', icon: "plus", label: "Participar", variant: "sigaa-ux-view-action-success", isView: false },
-          { selector: 'a:has(img[src*="cross"]), a:has(img[src*="delete"])', icon: "close", label: "Inativar Comunidade Virtual", variant: "sigaa-ux-view-action-danger", isView: false }
+          { selector: 'a:has(img[src*="view"]), a:has(img[src*="buscar"])', icon: "research", label: "Visualizar comunidade", variant: "", isView: true, isEnd: false },
+          { selector: 'a:has(img[src*="seta"]), a:has(img[src*="check"])', icon: "check", label: "Ativar Comunidade Virtual", variant: "sigaa-ux-view-action-success", isView: false, isEnd: true },
+          { selector: 'a:has(img[src*="adicionar"]), a:has(img[src*="outras_bolsas"])', icon: "plus", label: "Participar", variant: "sigaa-ux-view-action-success", isView: false, isEnd: false },
+          { selector: 'a:has(img[src*="cross"]), a:has(img[src*="delete"])', icon: "close", label: "Inativar Comunidade Virtual", variant: "sigaa-ux-view-action-danger", isView: false, isEnd: true }
         ];
 
-        actionConfigs.forEach(({ selector, icon, label, variant, isView }) => {
+        actionConfigs.forEach(({ selector, icon, label, variant, isView, isEnd }) => {
           row.querySelectorAll(selector).forEach((link) => {
             if (isView && !primaryViewTrigger) primaryViewTrigger = link;
             const actionCell = link.closest("td");
-            if (actionCell) actionCell.classList.add("sigaa-ux-cell-actions");
+            if (actionCell) {
+              actionCell.classList.add("sigaa-ux-cell-actions");
+              if (isEnd) actionCell.classList.add("sigaa-ux-cell-action-end");
+            }
             if (!link.classList.contains("sigaa-ux-view-action")) {
               link.classList.add("sigaa-ux-view-action");
               if (variant) link.classList.add(variant);
@@ -274,6 +332,17 @@
               link.appendChild(makeIcon(icon, "sigaa-ux-view-icon"));
             }
           });
+        });
+
+        // Oculta células de ação vazias (ex.: botaoParticiparPublica com quebra de linha)
+        cells.forEach((cell) => {
+          if (
+            !cell.classList.contains("sigaa-ux-cell-actions") &&
+            !cell.querySelector("a, button, input, select, textarea, svg, img") &&
+            !(cell.textContent || "").trim()
+          ) {
+            cell.classList.add("sigaa-ux-cell-empty");
+          }
         });
 
         if (primaryViewTrigger) {

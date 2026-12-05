@@ -342,6 +342,7 @@ body.sigaa-ux-cv-visualizar-active #conteudo {
   padding: 22px 0 24px !important;
 }
 
+body.sigaa-ux-cv-visualizar-active #painel-erros.sigaa-ux-alert,
 body.sigaa-ux-cv-visualizar-active #conteudo > h2,
 body.sigaa-ux-cv-visualizar-active .sigaa-ux-cv-list-form,
 body.sigaa-ux-cv-visualizar-active .sigaa-ux-back-bar {
@@ -441,7 +442,7 @@ body.sigaa-ux-cv-visualizar-active .sigaa-ux-operation-notice dd {
 }
 
 /* ── 4. Barra de ação SVG e listagem ────────────────────────────────────────── */
-body.sigaa-ux-cv-visualizar-active .sigaa-ux-action-legend {
+body.sigaa-ux-cv-visualizar-active #conteudo .sigaa-ux-action-legend {
   display: flex !important;
   flex-wrap: wrap !important;
   align-items: center !important;
@@ -455,6 +456,7 @@ body.sigaa-ux-cv-visualizar-active .sigaa-ux-action-legend {
   background: var(--sigaa-ux-surface) !important;
   box-shadow: var(--sigaa-ux-shadow-sm) !important;
   box-sizing: border-box !important;
+  text-align: left !important;
 }
 
 body.sigaa-ux-cv-visualizar-active .sigaa-ux-action-pill {

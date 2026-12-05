@@ -1,0 +1,103 @@
+/* SIGAA MAIS — Comunidades Virtuais · Página Principal da Comunidade (Tablet e Mobile)
+   Escopo: body.sigaa-ux-cv-principal-active */
+
+@media (max-width: 1120px) {
+  body.sigaa-ux-cv-principal-active #painel-usuario.sigaa-ux-user-panel {
+    grid-template-columns: minmax(0, 1fr) !important;
+    grid-template-areas: "identity" "actions" !important;
+    gap: 12px !important;
+  }
+
+  body.sigaa-ux-cv-principal-active .sigaa-ux-user-actions ul {
+    justify-content: flex-start !important;
+  }
+
+  body.sigaa-ux-cv-principal-active #topicos {
+    grid-template-columns: minmax(0, 1fr) !important;
+  }
+}
+
+@media (max-width: 900px) {
+  body.sigaa-ux-cv-principal-active #conteudo > #wrapper {
+    grid-template-columns: minmax(0, 1fr) !important;
+  }
+}
+
+@media (max-width: 768px) {
+  body.sigaa-ux-cv-principal-active #cabecalho {
+    height: auto !important;
+    min-height: 0 !important;
+  }
+
+  body.sigaa-ux-cv-principal-active #info-sistema,
+  body.sigaa-ux-cv-principal-active #info-sistema.sigaa-ux-system-header,
+  body.sigaa-ux-cv-principal-active #painel-usuario,
+  body.sigaa-ux-cv-principal-active #painel-usuario.sigaa-ux-user-panel {
+    display: none !important;
+    min-height: 0 !important;
+    height: 0 !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    border: 0 !important;
+    overflow: hidden !important;
+  }
+
+  body.sigaa-ux-cv-principal-active #conteudo {
+    padding: 14px 0 20px !important;
+  }
+
+  body.sigaa-ux-cv-principal-active #painel-erros.sigaa-ux-alert,
+  body.sigaa-ux-cv-principal-active #conteudo > h2.sigaa-ux-cv-heading,
+  body.sigaa-ux-cv-principal-active #conteudo > #wrapper,
+  body.sigaa-ux-cv-principal-active .sigaa-ux-back-bar {
+    width: calc(100% - 24px) !important;
+  }
+
+  body.sigaa-ux-cv-principal-active #conteudo > h2.sigaa-ux-cv-heading {
+    padding: 12px 14px !important;
+    font-size: var(--sigaa-ux-size-md) !important;
+    margin-bottom: 12px !important;
+  }
+
+  body.sigaa-ux-cv-principal-active #conteudo > #wrapper {
+    gap: 14px !important;
+  }
+
+  /* ── Barra de navegação horizontal rolável no mobile ─────────────────────── */
+  body.sigaa-ux-cv-principal-active #menuComunidade.sigaa-ux-cv-toolbar-wrap {
+    padding: 10px !important;
+    overflow-x: auto !important;
+    -webkit-overflow-scrolling: touch !important;
+  }
+
+  body.sigaa-ux-cv-principal-active #menuComunidade table.rich-toolbar > tbody > tr {
+    flex-wrap: nowrap !important;
+    width: max-content !important;
+    min-width: 100% !important;
+    gap: 8px !important;
+  }
+
+  body.sigaa-ux-cv-principal-active #menuComunidade a.sigaa-ux-cv-nav-link {
+    min-height: 40px !important;
+    padding: 8px 12px !important;
+  }
+
+  body.sigaa-ux-cv-principal-active #infoComunidade,
+  body.sigaa-ux-cv-principal-active #listaParticipantes {
+    padding: 14px !important;
+  }
+
+  body.sigaa-ux-cv-principal-active #listaParticipantes a.sigaa-ux-cv-all-participants,
+  body.sigaa-ux-cv-principal-active #topicos a.sigaa-ux-cv-panel-link,
+  body.sigaa-ux-cv-principal-active .sigaa-ux-back-link {
+    width: 100% !important;
+    min-height: 44px !important;
+    box-sizing: border-box !important;
+  }
+}
+
+@media (max-width: 400px) {
+  body.sigaa-ux-cv-principal-active #listaParticipantes #fotos {
+    grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+  }
+}

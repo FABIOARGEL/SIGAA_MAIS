@@ -344,6 +344,11 @@ body.sigaa-ux-cv-buscar-active #conteudo {
   padding: 22px 0 24px !important;
 }
 
+body.sigaa-ux-cv-buscar-active #conteudo > br {
+  display: none !important;
+}
+
+body.sigaa-ux-cv-buscar-active #painel-erros.sigaa-ux-alert,
 body.sigaa-ux-cv-buscar-active #conteudo > h2.tituloPagina,
 body.sigaa-ux-cv-buscar-active .sigaa-ux-cv-form,
 body.sigaa-ux-cv-buscar-active .sigaa-ux-cv-results-form,
@@ -498,7 +503,7 @@ body.sigaa-ux-cv-buscar-active .sigaa-ux-btn-secondary:focus-visible {
 }
 
 /* ── 4. Legenda SVG e listagem de comunidades ───────────────────────────────── */
-body.sigaa-ux-cv-buscar-active .sigaa-ux-action-legend {
+body.sigaa-ux-cv-buscar-active #conteudo .sigaa-ux-action-legend {
   display: flex !important;
   flex-wrap: wrap !important;
   align-items: center !important;
@@ -512,6 +517,7 @@ body.sigaa-ux-cv-buscar-active .sigaa-ux-action-legend {
   background: var(--sigaa-ux-surface) !important;
   box-shadow: var(--sigaa-ux-shadow-sm) !important;
   box-sizing: border-box !important;
+  text-align: left !important;
 }
 
 body.sigaa-ux-cv-buscar-active .sigaa-ux-action-legend br {
@@ -521,10 +527,11 @@ body.sigaa-ux-cv-buscar-active .sigaa-ux-action-legend br {
 body.sigaa-ux-cv-buscar-active .sigaa-ux-legend-item {
   display: inline-flex !important;
   align-items: center !important;
-  gap: 6px !important;
+  gap: 8px !important;
   color: var(--sigaa-ux-ink) !important;
   font-size: var(--sigaa-ux-size-base)!important;
   font-weight: 600 !important;
+  text-align: left !important;
 }
 
 body.sigaa-ux-cv-buscar-active .sigaa-ux-legend-icon,
@@ -532,7 +539,14 @@ body.sigaa-ux-cv-buscar-active .sigaa-ux-view-icon {
   display: inline-flex !important;
   align-items: center !important;
   justify-content: center !important;
-  flex: 0 0 auto !important;
+  flex: 0 0 16px !important;
+  width: 16px !important;
+  height: 16px !important;
+  fill: none !important;
+  stroke: currentColor !important;
+  stroke-width: 1.9 !important;
+  stroke-linecap: round !important;
+  stroke-linejoin: round !important;
 }
 
 body.sigaa-ux-cv-buscar-active .sigaa-ux-legend-icon svg,
@@ -645,11 +659,16 @@ body.sigaa-ux-cv-buscar-active .sigaa-ux-view-action {
   justify-content: center !important;
   width: 36px !important;
   height: 36px !important;
+  margin: 0 !important;
+  padding: 0 !important;
   border: 1px solid var(--sigaa-ux-line) !important;
   border-radius: var(--sigaa-ux-radius-md) !important;
   background: var(--sigaa-ux-surface) !important;
   color: var(--sigaa-ux-brand-700) !important;
+  line-height: 1 !important;
+  vertical-align: middle !important;
   text-decoration: none !important;
+  box-sizing: border-box !important;
 }
 
 body.sigaa-ux-cv-buscar-active .sigaa-ux-view-action:hover,
@@ -710,10 +729,15 @@ body.sigaa-ux-cv-buscar-active .sigaa-ux-page-btn {
   justify-content: center !important;
   width: 36px !important;
   height: 36px !important;
+  margin: 0 !important;
+  padding: 0 !important;
   border: 1px solid var(--sigaa-ux-line) !important;
   border-radius: var(--sigaa-ux-radius-md) !important;
   background: var(--sigaa-ux-surface) !important;
   color: var(--sigaa-ux-brand-700) !important;
+  line-height: 1 !important;
+  vertical-align: middle !important;
+  box-sizing: border-box !important;
 }
 
 body.sigaa-ux-cv-buscar-active .sigaa-ux-pagination em {
