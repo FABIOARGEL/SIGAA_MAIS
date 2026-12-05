@@ -355,90 +355,7 @@ body.sigaa-ux-relacoes-editais-active .sigaa-ux-relacoes-results-form {
 }
 
 body.sigaa-ux-relacoes-editais-active #painel-erros.sigaa-ux-error-panel {
-  display: flex !important;
-  align-items: center !important;
-  justify-content: space-between !important;
-  gap: 12px !important;
-  flex-wrap: wrap !important;
   margin-bottom: 16px !important;
-  padding: 12px 16px !important;
-  border: 1px solid var(--sigaa-ux-warning-line) !important;
-  border-left: 4px solid var(--sigaa-ux-warning-text) !important;
-  border-radius: var(--sigaa-ux-radius-md) !important;
-  background: var(--sigaa-ux-warning-bg) !important;
-  color: var(--sigaa-ux-warning-text) !important;
-  box-shadow: var(--sigaa-ux-shadow-sm) !important;
-}
-
-body.sigaa-ux-relacoes-editais-active #painel-erros.sigaa-ux-error-panel ul.erros {
-  margin: 0 !important;
-  padding: 0 !important;
-  list-style: none !important;
-  list-style-type: none !important;
-  background: none !important;
-  background-image: none !important;
-}
-
-body.sigaa-ux-relacoes-editais-active #painel-erros.sigaa-ux-error-panel ul.erros li {
-  display: flex !important;
-  align-items: center !important;
-  gap: 8px !important;
-  margin: 0 !important;
-  padding: 0 !important;
-  list-style: none !important;
-  list-style-type: none !important;
-  color: var(--sigaa-ux-warning-text) !important;
-  font-size: var(--sigaa-ux-size-base)!important;
-  font-weight: 700 !important;
-  background: none !important;
-  background-image: none !important;
-}
-
-body.sigaa-ux-relacoes-editais-active .sigaa-ux-error-icon,
-body.sigaa-ux-relacoes-editais-active .sigaa-ux-error-close-icon {
-  display: inline-flex !important;
-  align-items: center !important;
-  justify-content: center !important;
-  flex: 0 0 auto !important;
-}
-
-body.sigaa-ux-relacoes-editais-active .sigaa-ux-error-icon svg {
-  width: 18px !important;
-  height: 18px !important;
-  fill: none !important;
-  stroke: currentColor !important;
-  stroke-width: 2 !important;
-  stroke-linecap: round !important;
-  stroke-linejoin: round !important;
-}
-
-body.sigaa-ux-relacoes-editais-active .sigaa-ux-error-close-icon svg {
-  width: 14px !important;
-  height: 14px !important;
-  fill: none !important;
-  stroke: currentColor !important;
-  stroke-width: 2 !important;
-  stroke-linecap: round !important;
-  stroke-linejoin: round !important;
-}
-
-body.sigaa-ux-relacoes-editais-active #painel-erros.sigaa-ux-error-panel #fechar-painel-erros {
-  position: static !important;
-}
-
-body.sigaa-ux-relacoes-editais-active #painel-erros.sigaa-ux-error-panel .sigaa-ux-error-close {
-  display: inline-flex !important;
-  align-items: center !important;
-  gap: 5px !important;
-  min-height: 32px !important;
-  padding: 4px 10px !important;
-  border: 1px solid var(--sigaa-ux-warning-line) !important;
-  border-radius: var(--sigaa-ux-radius-sm) !important;
-  background: rgba(255, 255, 255, 0.55) !important;
-  color: var(--sigaa-ux-warning-text) !important;
-  font-size: var(--sigaa-ux-size-sm)!important;
-  font-weight: 700 !important;
-  text-decoration: none !important;
 }
 
 body.sigaa-ux-relacoes-editais-active #conteudo > h2 {
@@ -574,9 +491,30 @@ body.sigaa-ux-relacoes-editais-active #conteudo table.formulario input[id*="filt
   max-width: 110px !important;
 }
 
+body.sigaa-ux-relacoes-editais-active #conteudo + br,
+body.sigaa-ux-relacoes-editais-active .sigaa-ux-relacoes-form > br,
+body.sigaa-ux-relacoes-editais-active .sigaa-ux-relacoes-results-form > br {
+  display: none !important;
+}
+
+body.sigaa-ux-relacoes-editais-active #conteudo table.formulario label {
+  width: auto !important;
+}
+
+body.sigaa-ux-relacoes-editais-active #conteudo table.formulario tfoot,
+body.sigaa-ux-relacoes-editais-active #conteudo table.formulario tfoot > tr {
+  background: var(--sigaa-ux-surface) !important;
+  background-color: var(--sigaa-ux-surface) !important;
+  background-image: none !important;
+  border: 0 !important;
+}
+
 body.sigaa-ux-relacoes-editais-active #conteudo table.formulario tfoot td {
   padding: 14px 16px !important;
-  background: var(--sigaa-ux-surface-soft) !important;
+  background: var(--sigaa-ux-surface) !important;
+  background-color: var(--sigaa-ux-surface) !important;
+  background-image: none !important;
+  border: 0 !important;
   text-align: center !important;
 }
 
@@ -647,9 +585,9 @@ body.sigaa-ux-relacoes-editais-active .sigaa-ux-action-legend {
 body.sigaa-ux-relacoes-editais-active .sigaa-ux-legend-item {
   display: inline-flex !important;
   align-items: center !important;
-  gap: 6px !important;
+  gap: 8px !important;
   color: var(--sigaa-ux-ink) !important;
-  font-size: var(--sigaa-ux-size-base)!important;
+  font-size: var(--sigaa-ux-size-base) !important;
   font-weight: 600 !important;
 }
 

@@ -125,23 +125,11 @@
     if (SigaaUX.MenuObserver) SigaaUX.MenuObserver.initObserver(menuDropdown);
   }
 
-  // ── 4. Painel de avisos/erros e instruções ─────────────────────────────────
+  // ── 4. Painel de avisos/erros (usa componente global de dom.js/base.css) ───
   const errorPanel = safeQuery("#painel-erros");
   if (errorPanel) {
     errorPanel.classList.add("sigaa-ux-error-panel");
-    errorPanel.setAttribute("role", "alert");
-    errorPanel.querySelectorAll("ul.erros li").forEach((li) => {
-      if (!li.querySelector(".sigaa-ux-error-icon")) {
-        li.prepend(makeIcon("info", "sigaa-ux-error-icon"));
-      }
-    });
-    const closeLink = errorPanel.querySelector("#fechar-painel-erros a");
-    if (closeLink) {
-      closeLink.classList.add("sigaa-ux-error-close");
-      closeLink.setAttribute("aria-label", "Fechar mensagens");
-      closeLink.textContent = "";
-      closeLink.append(makeIcon("close", "sigaa-ux-error-close-icon"), document.createTextNode("Fechar"));
-    }
+    if (SigaaUX.DOM.enhanceErrorPanels) SigaaUX.DOM.enhanceErrorPanels();
   }
 
   const notice = safeQuery("#conteudo .descricaoOperacao");

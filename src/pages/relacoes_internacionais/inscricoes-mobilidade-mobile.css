@@ -103,14 +103,19 @@
   /* ── Listagem em cards no mobile ─────────────────────────────────────────── */
   body.sigaa-ux-relacoes-inscricoes-active .sigaa-ux-table-scroll {
     overflow: visible !important;
+    border: 0 !important;
     box-shadow: none !important;
+    background: transparent !important;
+    background-color: transparent !important;
   }
 
   body.sigaa-ux-relacoes-inscricoes-active #conteudo table.listagem {
     display: block !important;
     width: 100% !important;
     border: 0 !important;
+    box-shadow: none !important;
     background: transparent !important;
+    background-color: transparent !important;
   }
 
   body.sigaa-ux-relacoes-inscricoes-active #conteudo table.listagem > caption {
@@ -132,6 +137,10 @@
     flex-direction: column !important;
     gap: 10px !important;
     width: 100% !important;
+    border: 0 !important;
+    box-shadow: none !important;
+    background: transparent !important;
+    background-color: transparent !important;
   }
 
   body.sigaa-ux-relacoes-inscricoes-active #conteudo table.listagem > tbody > tr {
@@ -147,14 +156,18 @@
     gap: 8px !important;
   }
 
-  body.sigaa-ux-relacoes-inscricoes-active #conteudo table.listagem > tbody > tr > td {
+  body.sigaa-ux-relacoes-inscricoes-active #conteudo table.listagem > tbody > tr > td,
+  body.sigaa-ux-relacoes-inscricoes-active #conteudo table.listagem > tbody > tr.linhaPar > td,
+  body.sigaa-ux-relacoes-inscricoes-active #conteudo table.listagem > tbody > tr.linhaImpar > td {
     display: flex !important;
     flex-direction: column !important;
     flex: 1 1 100% !important;
     width: 100% !important;
     padding: 4px 0 !important;
-    border-bottom: 0 !important;
+    border: 0 !important;
+    box-shadow: none !important;
     background: transparent !important;
+    background-color: transparent !important;
     text-align: left !important;
   }
 
