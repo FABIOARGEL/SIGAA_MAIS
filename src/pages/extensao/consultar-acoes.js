@@ -392,6 +392,13 @@
       const headers = Array.from(nestedTable.querySelectorAll("thead th")).map((th) =>
         (th.textContent || "").replace(/\s+/g, " ").trim()
       );
+      const isBudgetTable =
+        headers.some((h) => /valor\s+unit/i.test(h)) &&
+        headers.some((h) => /valor\s+total/i.test(h));
+      if (isBudgetTable) {
+        nestedTable.classList.add("sigaa-ux-budget-table");
+      }
+
       let visibleRows = 0;
       nestedTable.querySelectorAll("tbody > tr").forEach((tr) => {
         const text = (tr.textContent || "").replace(/\u00a0/g, " ").trim();
@@ -400,9 +407,32 @@
           return;
         }
         visibleRows += 1;
-        if (headers.length > 0) {
-          Array.from(tr.children).forEach((cell, idx) => {
-            if (cell.tagName === "TD" && headers[idx] && !cell.hasAttribute("data-label")) {
+
+        const rowCells = Array.from(tr.children).filter((el) => el.tagName === "TD");
+        if (isBudgetTable && headers.length > 0) {
+          // Corrige colspan excedente (ex.: colspan="5" em tabela de 4 colunas)
+          if (rowCells.length === 1 && Number(rowCells[0].getAttribute("colspan") || 0) > headers.length) {
+            rowCells[0].setAttribute("colspan", String(headers.length));
+          }
+          const styleAttr = (tr.getAttribute("style") || "").toLowerCase();
+          if (rowCells.length === 1 && rowCells[0].hasAttribute("colspan")) {
+            tr.classList.add("sigaa-ux-budget-category");
+          } else if (styleAttr.includes("#eee") || /sub-total|^total:/i.test(text)) {
+            tr.classList.add("sigaa-ux-budget-total");
+            // Mapeia rótulos de trás para frente nas linhas de subtotal/total com colspan
+            let colCursor = headers.length - 1;
+            for (let i = rowCells.length - 1; i >= 1; i -= 1) {
+              if (headers[colCursor]) {
+                rowCells[i].setAttribute("data-label", headers[colCursor]);
+              }
+              colCursor -= 1;
+            }
+          }
+        }
+
+        if (headers.length > 0 && !tr.classList.contains("sigaa-ux-budget-category") && !tr.classList.contains("sigaa-ux-budget-total")) {
+          rowCells.forEach((cell, idx) => {
+            if (headers[idx] && !cell.hasAttribute("data-label")) {
               cell.setAttribute("data-label", headers[idx]);
             }
           });
@@ -433,6 +463,19 @@
 
     viewTable.querySelectorAll('#tbArquivo img[src*="view.gif"]').forEach((img) => {
       wrapLegacyIconWithSvg(img, "fileText", "sigaa-ux-help-trigger", "Visualizar Arquivo");
+    });
+
+    viewTable.querySelectorAll('#tbDis a:has(img[src*="view2.gif"]), #tbDis a:has(img[src*="view.gif"])').forEach((link) => {
+      const actionCell = link.closest("td");
+      if (actionCell) actionCell.classList.add("sigaa-ux-col-action");
+      if (!link.classList.contains("sigaa-ux-view-action")) {
+        const label = link.getAttribute("title") || "Visualizar Plano de Trabalho";
+        link.classList.add("sigaa-ux-view-action");
+        link.setAttribute("title", label);
+        link.setAttribute("aria-label", label);
+        link.textContent = "";
+        link.appendChild(makeIcon("fileText", "sigaa-ux-view-icon"));
+      }
     });
 
     viewTable.querySelectorAll("tr").forEach((row) => {
