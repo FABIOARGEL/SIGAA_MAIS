@@ -120,6 +120,8 @@
       window.location.pathname.includes("/cv/buscar_comunidade.jsf") ||
       Boolean(document.querySelector('form[action*="/cv/visualizar_comunidades.jsf"]')) ||
       window.location.pathname.includes("/cv/visualizar_comunidades.jsf") ||
+      Boolean(document.querySelector('#conteudo #wrapper #menuComunidade, form[action*="/cv/principal.jsf"]')) ||
+      window.location.pathname.includes("/cv/principal.jsf") ||
       Boolean(document.querySelector('form#formDenuncia, form[action*="/ensino/aviso_falta/discente/form.jsf"]')) ||
       window.location.pathname.includes("/ensino/aviso_falta/discente/form.jsf") ||
       Boolean(document.querySelector('#conteudo form[action*="/ensino/trancamento_matricula/solicitacao.jsf"]:not([id*="form_menu_discente"]):not([name*="form_menu_discente"])')) ||
@@ -143,8 +145,14 @@
       window.location.pathname.includes("/ensino/discente/lista_documentos.jsf") ||
       Boolean(document.querySelector('form#listagem[action*="/graduacao/ForumCurso/listar.jsf"], form[action*="/graduacao/ForumCurso/listar.jsf"]')) ||
       window.location.pathname.includes("/graduacao/ForumCurso/listar.jsf") ||
+      Boolean(document.querySelector('form[action*="/graduacao/ForumCurso/novo.jsf"]')) ||
+      window.location.pathname.includes("/graduacao/ForumCurso/novo.jsf") ||
       Boolean(document.querySelector('form[action*="/graduacao/ForumCurso/mostrar.jsf"]')) ||
       window.location.pathname.includes("/graduacao/ForumCurso/mostrar.jsf") ||
+      Boolean(document.querySelector('form[action*="/nee/solicitacaoApoioNee/apresentacao_termos.jsf"]')) ||
+      window.location.pathname.includes("/nee/solicitacaoApoioNee/apresentacao_termos.jsf") ||
+      Boolean(document.querySelector('form[action*="/nee/solicitacaoApoioNee/form_contato.jsf"]')) ||
+      window.location.pathname.includes("/nee/solicitacaoApoioNee/form_contato.jsf") ||
       Boolean(document.querySelector('form#formBusca[action*="/prodocente/acervo_digital.jsf"], form[action*="/prodocente/acervo_digital.jsf"]')) ||
       window.location.pathname.includes("/prodocente/acervo_digital.jsf") ||
       Boolean(document.querySelector('form#formulario[action*="/stricto/banca_pos/consulta_defesas.jsf"], form[action*="/stricto/banca_pos/consulta_defesas.jsf"]')) ||
