@@ -7,6 +7,12 @@ body.sigaa-ux-estagio-mural-active {
   background: var(--sigaa-ux-canvas) !important;
   background-image: none !important;
   color: var(--sigaa-ux-ink) !important;
+  font-family: var(--sigaa-ux-font) !important;
+}
+
+body.sigaa-ux-estagio-mural-active #conteudo + br,
+body.sigaa-ux-estagio-mural-active .sigaa-ux-mural-form > br {
+  display: none !important;
 }
 
 body.sigaa-ux-estagio-mural-active #container {
@@ -92,7 +98,7 @@ body.sigaa-ux-estagio-mural-active #info-sistema h1 {
   font-size: var(--sigaa-ux-size-lg) !important;
   line-height: 1.2 !important;
   font-weight: 700 !important;
-  letter-spacing: .025em !important;
+  letter-spacing: 0.03em !important;
   text-align: left !important;
 }
 
@@ -312,23 +318,17 @@ body.sigaa-ux-estagio-mural-active .sigaa-ux-user-action-link:focus-visible {
 }
 
 body.sigaa-ux-estagio-mural-active .sigaa-ux-user-action-link font {
-  color: #b54747 !important;
+  color: var(--sigaa-ux-error) !important;
   margin-left: 3px !important;
 }
 
 /* ── 3. Área principal, Breadcrumb e Instruções ─────────────────────────────── */
+body.sigaa-ux-estagio-mural-active #cabecalho,
+body.sigaa-ux-estagio-mural-active #cabecalho *,
 body.sigaa-ux-estagio-mural-active #conteudo,
-body.sigaa-ux-estagio-mural-active #conteudo h2,
-body.sigaa-ux-estagio-mural-active #conteudo p,
-body.sigaa-ux-estagio-mural-active #conteudo li,
-body.sigaa-ux-estagio-mural-active #conteudo caption,
-body.sigaa-ux-estagio-mural-active #conteudo th,
-body.sigaa-ux-estagio-mural-active #conteudo td,
-body.sigaa-ux-estagio-mural-active #conteudo a,
-body.sigaa-ux-estagio-mural-active #conteudo span,
-body.sigaa-ux-estagio-mural-active #conteudo input,
-body.sigaa-ux-estagio-mural-active #conteudo button,
-body.sigaa-ux-estagio-mural-active #conteudo div {
+body.sigaa-ux-estagio-mural-active #conteudo *,
+body.sigaa-ux-estagio-mural-active #rodape,
+body.sigaa-ux-estagio-mural-active #rodape * {
   font-family: var(--sigaa-ux-font) !important;
   font-variant: normal !important;
 }
@@ -424,9 +424,9 @@ body.sigaa-ux-estagio-mural-active .sigaa-ux-action-legend {
 body.sigaa-ux-estagio-mural-active .sigaa-ux-legend-item {
   display: inline-flex !important;
   align-items: center !important;
-  gap: 6px !important;
+  gap: 8px !important;
   color: var(--sigaa-ux-ink) !important;
-  font-size: var(--sigaa-ux-size-base)!important;
+  font-size: var(--sigaa-ux-size-base) !important;
   font-weight: 600 !important;
 }
 
@@ -503,9 +503,9 @@ body.sigaa-ux-estagio-mural-active #conteudo table.listagem thead th {
   padding: 10px 14px !important;
   background: var(--sigaa-ux-surface-soft) !important;
   color: var(--sigaa-ux-ink) !important;
-  font-size: var(--sigaa-ux-size-sm)!important;
+  font-size: var(--sigaa-ux-size-sm) !important;
   font-weight: 700 !important;
-  letter-spacing: 0.02em !important;
+  letter-spacing: 0.03em !important;
   text-transform: uppercase !important;
   text-align: left !important;
   border-bottom: 1px solid var(--sigaa-ux-line) !important;
@@ -606,9 +606,20 @@ body.sigaa-ux-estagio-mural-active .sigaa-ux-view-action:focus-visible {
   border-color: var(--sigaa-ux-brand-200) !important;
 }
 
+body.sigaa-ux-estagio-mural-active #conteudo table.listagem tfoot,
+body.sigaa-ux-estagio-mural-active #conteudo table.listagem tfoot > tr {
+  background: var(--sigaa-ux-surface) !important;
+  background-color: var(--sigaa-ux-surface) !important;
+  background-image: none !important;
+  border: 0 !important;
+}
+
 body.sigaa-ux-estagio-mural-active #conteudo table.listagem tfoot td {
   padding: 14px 16px !important;
-  background: var(--sigaa-ux-surface-soft) !important;
+  background: var(--sigaa-ux-surface) !important;
+  background-color: var(--sigaa-ux-surface) !important;
+  background-image: none !important;
+  border: 0 !important;
   text-align: center !important;
 }
 

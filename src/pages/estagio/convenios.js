@@ -9,7 +9,8 @@
   if (
     document.querySelector("#portal-docente") ||
     document.querySelector("#baseLayout #formAva") ||
-    document.querySelector("#relatorio-container, #relatorio-paisagem-container")
+    document.querySelector("#relatorio-container, #relatorio-paisagem-container") ||
+    document.querySelector('form[action*="/estagio/estagio/form.jsf"]')
   ) {
     return;
   }
@@ -297,23 +298,50 @@
         }
 
         cells.forEach((cell, idx) => {
-          if (headers[idx] && !cell.getAttribute("data-label")) {
-            cell.setAttribute("data-label", headers[idx]);
+          const header = headers[idx] || "";
+          if (header && !cell.getAttribute("data-label")) {
+            cell.setAttribute("data-label", header);
           }
-          if (headers[idx] && /situa/i.test(headers[idx])) {
-            cell.classList.add("sigaa-ux-cell-status");
+          if (/n[º°o]\s*de\s*conv/i.test(header)) {
+            cell.classList.add("sigaa-ux-conv-num");
+          } else if (/concedente/i.test(header)) {
+            cell.classList.add("sigaa-ux-conv-concedente");
+          } else if (/t[íi]tulo/i.test(header)) {
+            cell.classList.add("sigaa-ux-conv-title");
+          } else if (/vig[êe]ncia/i.test(header)) {
+            cell.classList.add("sigaa-ux-conv-vigencia");
+            cell.setAttribute("data-label", "Vigência");
+          } else if (/tipo/i.test(header)) {
+            cell.classList.add("sigaa-ux-conv-tipo");
+          } else if (/solicitado\s*por/i.test(header)) {
+            cell.classList.add("sigaa-ux-conv-solicitante");
+          } else if (/data\s*solicita/i.test(header)) {
+            cell.classList.add("sigaa-ux-conv-data");
+            cell.setAttribute("data-label", "Solicitação");
+          } else if (/situa/i.test(header)) {
+            cell.classList.add("sigaa-ux-cell-status", "sigaa-ux-conv-status");
+            if (!cell.querySelector(".sigaa-ux-status-pill")) {
+              const statusText = (cell.textContent || "").replace(/\s+/g, " ").trim();
+              if (statusText) {
+                const pill = document.createElement("span");
+                pill.className = "sigaa-ux-status-pill";
+                pill.textContent = statusText;
+                cell.textContent = "";
+                cell.appendChild(pill);
+              }
+            }
           }
         });
 
         const actionConfigs = [
-          { selector: 'a:has(img[src*="seta"])', icon: "check", label: "Selecionar Convênio de Estágio", variant: "sigaa-ux-view-action-success", isPrimary: true },
-          { selector: 'a:has(img[src*="view"])', icon: "research", label: "Visualizar Convênio", variant: "", isPrimary: true },
-          { selector: 'a:has(img[src*="alterar"])', icon: "highlight", label: "Alterar", variant: "" },
-          { selector: 'a:has(img[src*="delete"])', icon: "close", label: "Remover", variant: "sigaa-ux-view-action-danger" }
+          { selector: 'a:has(img[src*="seta"])', icon: "check", label: "Selecionar Convênio de Estágio", shortLabel: "Selecionar", variant: "sigaa-ux-view-action-success", isPrimary: true },
+          { selector: 'a:has(img[src*="view"])', icon: "research", label: "Visualizar Convênio", shortLabel: "Visualizar", variant: "", isPrimary: true },
+          { selector: 'a:has(img[src*="alterar"])', icon: "highlight", label: "Alterar", shortLabel: "Alterar", variant: "" },
+          { selector: 'a:has(img[src*="delete"])', icon: "close", label: "Remover", shortLabel: "Remover", variant: "sigaa-ux-view-action-danger" }
         ];
 
         let primaryActionLink = null;
-        actionConfigs.forEach(({ selector, icon, label, variant, isPrimary }) => {
+        actionConfigs.forEach(({ selector, icon, label, shortLabel, variant, isPrimary }) => {
           row.querySelectorAll(selector).forEach((link) => {
             if (isPrimary && !primaryActionLink) primaryActionLink = link;
             const actionCell = link.closest("td");
@@ -326,6 +354,10 @@
               link.setAttribute("aria-label", titleText);
               link.textContent = "";
               link.appendChild(makeIcon(icon, "sigaa-ux-view-icon"));
+              const labelSpan = document.createElement("span");
+              labelSpan.className = "sigaa-ux-action-label";
+              labelSpan.textContent = shortLabel || label;
+              link.appendChild(labelSpan);
             }
           });
         });

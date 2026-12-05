@@ -159,7 +159,9 @@
     const box = document.createElement("div");
     box.className = "sigaa-ux-empty-state";
     box.setAttribute("role", "status");
-    box.appendChild(makeIcon("briefcase", "sigaa-ux-empty-icon"));
+    const emptyIcon = makeIcon("briefcase", "sigaa-ux-empty-icon");
+    emptyIcon.setAttribute("aria-hidden", "true");
+    box.appendChild(emptyIcon);
 
     const msg = document.createElement("span");
     msg.textContent = "Nenhuma oferta de estágio aberta disponível para o seu curso no momento.";
@@ -249,7 +251,9 @@
             const box = document.createElement("div");
             box.className = "sigaa-ux-empty-state";
             box.setAttribute("role", "status");
-            box.appendChild(makeIcon("briefcase", "sigaa-ux-empty-icon"));
+            const emptyIcon = makeIcon("briefcase", "sigaa-ux-empty-icon");
+            emptyIcon.setAttribute("aria-hidden", "true");
+            box.appendChild(emptyIcon);
             const msg = document.createElement("span");
             msg.textContent = firstText;
             box.appendChild(msg);
