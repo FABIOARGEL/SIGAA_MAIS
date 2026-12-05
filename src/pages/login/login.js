@@ -17,10 +17,16 @@
     viewportMeta.content = "width=device-width, initial-scale=1, minimum-scale=1, viewport-fit=cover";
   }
 
-  // Guarda de página de login e execução única (evita vazar caso logar.do redirecione)
-  if (!document.querySelector('form[name="loginForm"]') && !window.location.pathname.includes("/verTelaLogin.do")) {
+  // Guarda de página de login e execução única (evita vazar caso logar.do/logon.do redirecione)
+  if (
+    !document.querySelector('form[name="loginForm"], form[name="usuarioForm"]') &&
+    !window.location.pathname.includes("/verTelaLogin.do")
+  ) {
     return;
   }
+  const isSipacLogin =
+    window.location.hostname.includes("sipac") ||
+    Boolean(document.querySelector('form[name="usuarioForm"]'));
   if (!document.body || document.body.classList.contains("sigaa-ux-active")) return;
   document.documentElement.classList.add("sigaa-ux-document");
   document.body.classList.add("sigaa-ux-active");
@@ -46,7 +52,9 @@
     systemHeader.prepend(makeIcon("brand", "sigaa-ux-brand-mark"));
     systemHeader.setAttribute(
       "aria-label",
-      "UFOPA — Sistema Integrado de Gestão de Atividades Acadêmicas"
+      isSipacLogin
+        ? "UFOPA — Sistema Integrado de Patrimônio, Administração e Contratos"
+        : "UFOPA — Sistema Integrado de Gestão de Atividades Acadêmicas"
     );
   }
 
@@ -112,7 +120,7 @@
 
   // ── 4. Recuperação de acesso ──────────────────────────────────────────────
   // Links preservados; apresentados como ações independentes.
-  const recovery = [...content.querySelectorAll("div")].find(
+  const recovery = [...content.querySelectorAll("div, center")].find(
     (el) =>
       el.textContent.includes("Perdeu o e-mail de confirmação") &&
       el.querySelectorAll("a").length >= 3
@@ -130,24 +138,31 @@
   const registrationTable = registrationImages[0]?.closest("table");
   if (registrationTable) {
     registrationTable.classList.add("sigaa-ux-registration-table");
+    registrationTable.querySelectorAll("td.azulMedio").forEach((spacer) => {
+      const spacerRow = spacer.closest("tr");
+      if (spacerRow) spacerRow.hidden = true;
+    });
+
     registrationTable.querySelectorAll("td").forEach((cell) => {
-      cell.classList.add("sigaa-ux-registration-card");
       if (cell.querySelector(".sigaa-ux-registration-copy")) return;
 
       const titleElement = cell.querySelector("b");
       const link         = cell.querySelector("a");
       if (!titleElement || !link) return;
 
-      const title    = titleElement.textContent.trim();
+      cell.classList.add("sigaa-ux-registration-card");
+
+      const rawTitle = titleElement.textContent.trim();
+      const title    = rawTitle.replace(/,\s*$/, "").trim();
       const linkText = link.textContent.replace(/\s+/g, " ").trim();
       const description = cell.textContent
-        .replace(title, "")
+        .replace(rawTitle, "")
         .replace(linkText, "")
         .replace(/\s+/g, " ")
         .trim();
 
       let iconName = "student";
-      if (/professor|funcionário/i.test(title)) iconName = "professor";
+      if (/professor|funcionário|servidor/i.test(title)) iconName = "professor";
       if (/familiares/i.test(title))            iconName = "family";
 
       const copy    = document.createElement("span");
@@ -167,12 +182,16 @@
       copy.append(heading, paragraph, link);
       cell.replaceChildren(makeIcon(iconName, "sigaa-ux-registration-icon"), copy);
     });
+
+    if (registrationTable.querySelectorAll(".sigaa-ux-registration-card").length === 1) {
+      registrationTable.classList.add("sigaa-ux-registration-table--single");
+    }
   }
 
   // ── 6. Formulário de login ────────────────────────────────────────────────
   // action, method, nomes e campos ocultos não são modificados.
   const loginPanel = safeQuery(".logon", content);
-  const loginForm  = safeQuery('form[name="loginForm"]', content);
+  const loginForm  = safeQuery('form[name="loginForm"], form[name="usuarioForm"]', content);
   if (loginPanel) loginPanel.classList.add("sigaa-ux-login-panel");
 
   if (loginForm) {
@@ -181,14 +200,14 @@
 
     const fields = [
       {
-        selector:     'input[name="user.login"]',
+        selector:     'input[name="user.login"], input[name="login"]',
         id:           "sigaa-ux-user",
         autocomplete: "username",
         label:        "Usuário",
         placeholder:  "Digite seu usuário"
       },
       {
-        selector:     'input[name="user.senha"]',
+        selector:     'input[name="user.senha"], input[name="senha"]',
         id:           "sigaa-ux-password",
         autocomplete: "current-password",
         label:        "Senha",
@@ -221,7 +240,7 @@
     const submit = loginForm.querySelector('input[type="submit"]');
     if (submit) {
       submit.classList.add("sigaa-ux-submit");
-      submit.value = "Entrar no SIGAA";
+      submit.value = isSipacLogin ? "Entrar no SIPAC" : "Entrar no SIGAA";
     }
   }
 
