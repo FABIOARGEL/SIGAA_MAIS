@@ -110,6 +110,8 @@
       window.location.pathname.includes("/estagio/oferta_estagio/lista.jsf") ||
       Boolean(document.querySelector('form[action*="/estagio/convenio_estagio/lista.jsf"]')) ||
       window.location.pathname.includes("/estagio/convenio_estagio/lista.jsf") ||
+      Boolean(document.querySelector('form[action*="/estagio/estagio/form.jsf"]')) ||
+      window.location.pathname.includes("/estagio/estagio/form.jsf") ||
       Boolean(document.querySelector('form#formListaEditais, form[action*="/relacoes_internacionais/edital_mobilidade/lista.jsf"]')) ||
       window.location.pathname.includes("/relacoes_internacionais/edital_mobilidade/lista.jsf") ||
       Boolean(document.querySelector('form#busca[action*="/relacoes_internacionais/inscricao_mobilidade/list.jsf"], form[action*="/relacoes_internacionais/inscricao_mobilidade/list.jsf"]')) ||
@@ -158,6 +160,7 @@
       Boolean(document.querySelector('form#form[action*="/sae/atendimentoMedico/discenteMedicoSolicitacao/form.jsf"], form[action*="/sae/atendimentoMedico/discenteMedicoSolicitacao/form.jsf"]')) ||
       window.location.pathname.includes("/sae/atendimentoMedico/discenteMedicoSolicitacao/form.jsf") ||
       Boolean(document.querySelector('form[action*="/sae/cadastro_unico/adesao/adesoes_discente.jsf"]')) ||
+      Boolean(document.querySelector('#conteudo table[id$="dataTableQuestionario"], #conteudo table[id$="tabelaDocumentos"]')) ||
       window.location.pathname.includes("/sae/cadastro_unico/adesao/adesoes_discente.jsf") ||
       Boolean(document.querySelector('form[action*="/sae/cadastro_unico/adesao/aprensentacao_programa.jsf"]')) ||
       window.location.pathname.includes("/sae/cadastro_unico/adesao/aprensentacao_programa.jsf") ||
