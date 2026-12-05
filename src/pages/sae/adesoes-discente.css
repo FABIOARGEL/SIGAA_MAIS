@@ -92,7 +92,7 @@ body.sigaa-ux-sae-adesoes-active #info-sistema h1 {
   font-size: var(--sigaa-ux-size-lg) !important;
   line-height: 1.2 !important;
   font-weight: 700 !important;
-  letter-spacing: .025em !important;
+  letter-spacing: normal !important;
   text-align: left !important;
 }
 
@@ -411,7 +411,7 @@ body.sigaa-ux-sae-adesoes-active .sigaa-ux-legend-bar {
 body.sigaa-ux-sae-adesoes-active .sigaa-ux-legend-item {
   display: inline-flex !important;
   align-items: center !important;
-  gap: 6px !important;
+  gap: 8px !important;
 }
 
 body.sigaa-ux-sae-adesoes-active .sigaa-ux-legend-icon {
@@ -450,9 +450,9 @@ body.sigaa-ux-sae-adesoes-active #conteudo table.listagem > caption {
   background: var(--sigaa-ux-brand-950) !important;
   background-image: none !important;
   border-bottom: 2px solid var(--sigaa-ux-brand-200) !important;
-  font-size: var(--sigaa-ux-size-base)!important;
+  font-size: var(--sigaa-ux-size-base) !important;
   font-weight: 700 !important;
-  letter-spacing: 0.04em !important;
+  letter-spacing: 0.03em !important;
   text-transform: uppercase !important;
   color: #f8fbf9 !important;
 }
@@ -462,10 +462,10 @@ body.sigaa-ux-sae-adesoes-active #conteudo table.listagem thead td {
   padding: 10px 14px !important;
   background: var(--sigaa-ux-surface-soft) !important;
   border-bottom: 1px solid var(--sigaa-ux-line) !important;
-  font-size: var(--sigaa-ux-size-sm)!important;
+  font-size: var(--sigaa-ux-size-sm) !important;
   font-weight: 700 !important;
   text-transform: uppercase !important;
-  letter-spacing: 0.02em !important;
+  letter-spacing: 0.03em !important;
   color: var(--sigaa-ux-ink) !important;
   white-space: nowrap !important;
 }
@@ -602,6 +602,10 @@ body.sigaa-ux-sae-adesoes-active .sigaa-ux-action-label {
 }
 
 /* ── 5. Barra de retorno e rodapé ───────────────────────────────────────────── */
+body.sigaa-ux-sae-adesoes-active #conteudo + br {
+  display: none !important;
+}
+
 body.sigaa-ux-sae-adesoes-active .sigaa-ux-back-bar {
   width: calc(100% - 2 * clamp(18px, 2.4vw, 38px)) !important;
   max-width: 1200px !important;

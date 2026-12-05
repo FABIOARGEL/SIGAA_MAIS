@@ -138,6 +138,7 @@
         if (!titleCell.querySelector(".sigaa-ux-doc-badge")) {
           const badge = document.createElement("span");
           badge.className = "sigaa-ux-doc-badge";
+          badge.setAttribute("aria-hidden", "true");
           badge.appendChild(makeIcon("fileCheck"));
           titleCell.prepend(badge);
         }

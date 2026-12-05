@@ -1,0 +1,163 @@
+/* SIGAA MAIS — SAE · Cadastro Único (Detalhes da Adesão — Tablet e Mobile)
+   Escopo: body.sigaa-ux-sae-detalhes-active */
+
+@media (max-width: 1120px) {
+  body.sigaa-ux-sae-detalhes-active #painel-usuario.sigaa-ux-user-panel {
+    grid-template-columns: minmax(0, 1fr) !important;
+    grid-template-areas: "identity" "actions" !important;
+    gap: 12px !important;
+  }
+
+  body.sigaa-ux-sae-detalhes-active .sigaa-ux-user-actions ul {
+    justify-content: flex-start !important;
+  }
+}
+
+@media (max-width: 768px) {
+  body.sigaa-ux-sae-detalhes-active #conteudo {
+    padding: 14px 0 22px !important;
+  }
+
+  body.sigaa-ux-sae-detalhes-active #conteudo > h2,
+  body.sigaa-ux-sae-detalhes-active .sigaa-ux-sae-detalhes-form {
+    width: calc(100% - 24px) !important;
+  }
+
+  body.sigaa-ux-sae-detalhes-active #conteudo > h2 {
+    padding: 12px 14px !important;
+    font-size: var(--sigaa-ux-size-md) !important;
+    margin-bottom: 12px !important;
+  }
+
+  body.sigaa-ux-sae-detalhes-active table.sigaa-ux-detalhes-shell > tbody > tr.sigaa-ux-section-body-row > td {
+    padding: 12px !important;
+  }
+
+  body.sigaa-ux-sae-detalhes-active .sigaa-ux-questionario-toolbar {
+    flex-direction: column !important;
+    align-items: stretch !important;
+    padding: 10px 12px !important;
+  }
+
+  body.sigaa-ux-sae-detalhes-active .sigaa-ux-filter-marked-btn {
+    width: 100% !important;
+    min-height: 44px !important;
+  }
+
+  /* Conforto familiar em 1 coluna no mobile */
+  body.sigaa-ux-sae-detalhes-active table.sigaa-ux-conforto-table > tbody {
+    grid-template-columns: minmax(0, 1fr) !important;
+    gap: 8px !important;
+  }
+
+  /* Resumo financeiro em 1 coluna no mobile */
+  body.sigaa-ux-sae-detalhes-active table.sigaa-ux-family-summary tr.linhaCinza {
+    grid-template-columns: minmax(0, 1fr) !important;
+    gap: 8px !important;
+  }
+
+  /* Tabelas internas em cards no mobile (zero overflow e zero vazamento de fundo) */
+  body.sigaa-ux-sae-detalhes-active .sigaa-ux-table-scroll {
+    overflow-x: visible !important;
+    border: 0 !important;
+    box-shadow: none !important;
+    background: transparent !important;
+    background-color: transparent !important;
+  }
+
+  body.sigaa-ux-sae-detalhes-active table.sigaa-ux-family-table,
+  body.sigaa-ux-sae-detalhes-active table.sigaa-ux-family-table tbody,
+  body.sigaa-ux-sae-detalhes-active table.sigaa-ux-docs-table,
+  body.sigaa-ux-sae-detalhes-active table.sigaa-ux-docs-table tbody,
+  body.sigaa-ux-sae-detalhes-active table.sigaa-ux-history-table,
+  body.sigaa-ux-sae-detalhes-active table.sigaa-ux-history-table tbody {
+    display: block !important;
+    width: 100% !important;
+    border: 0 !important;
+    box-shadow: none !important;
+    background: transparent !important;
+    background-color: transparent !important;
+  }
+
+  body.sigaa-ux-sae-detalhes-active :is(table.sigaa-ux-family-table, table.sigaa-ux-docs-table, table.sigaa-ux-history-table) thead {
+    display: none !important;
+  }
+
+  body.sigaa-ux-sae-detalhes-active :is(table.sigaa-ux-family-table, table.sigaa-ux-docs-table, table.sigaa-ux-history-table) tbody > tr {
+    display: flex !important;
+    flex-direction: column !important;
+    gap: 8px !important;
+    padding: 12px 14px !important;
+    margin-bottom: 10px !important;
+    border: 1px solid var(--sigaa-ux-line) !important;
+    border-radius: var(--sigaa-ux-radius-md) !important;
+    background: var(--sigaa-ux-surface) !important;
+    box-shadow: var(--sigaa-ux-shadow-sm) !important;
+    box-sizing: border-box !important;
+  }
+
+  body.sigaa-ux-sae-detalhes-active :is(table.sigaa-ux-family-table, table.sigaa-ux-docs-table, table.sigaa-ux-history-table) tbody > tr:last-child {
+    margin-bottom: 0 !important;
+  }
+
+  body.sigaa-ux-sae-detalhes-active :is(table.sigaa-ux-family-table, table.sigaa-ux-docs-table, table.sigaa-ux-history-table) tbody > tr > td,
+  body.sigaa-ux-sae-detalhes-active :is(table.sigaa-ux-family-table, table.sigaa-ux-docs-table, table.sigaa-ux-history-table) tbody > tr.linhaPar > td,
+  body.sigaa-ux-sae-detalhes-active :is(table.sigaa-ux-family-table, table.sigaa-ux-docs-table, table.sigaa-ux-history-table) tbody > tr.linhaImpar > td {
+    display: flex !important;
+    flex-direction: column !important;
+    align-items: flex-start !important;
+    gap: 2px !important;
+    width: 100% !important;
+    padding: 0 !important;
+    border: 0 !important;
+    box-shadow: none !important;
+    background: transparent !important;
+    background-color: transparent !important;
+    text-align: left !important;
+    box-sizing: border-box !important;
+  }
+
+  body.sigaa-ux-sae-detalhes-active :is(table.sigaa-ux-family-table, table.sigaa-ux-docs-table, table.sigaa-ux-history-table) tbody > tr > td[data-label]::before {
+    content: attr(data-label) !important;
+    color: var(--sigaa-ux-muted) !important;
+    font-size: var(--sigaa-ux-size-xs) !important;
+    font-weight: 700 !important;
+    text-transform: uppercase !important;
+    letter-spacing: 0.03em !important;
+  }
+
+  /* Ação Visualizar em Documentos Anexados com toque 44px */
+  body.sigaa-ux-sae-detalhes-active table.sigaa-ux-docs-table tbody > tr > td.sigaa-ux-cell-actions {
+    width: 100% !important;
+    margin-top: 4px !important;
+    padding-top: 8px !important;
+    border-top: 1px solid var(--sigaa-ux-line) !important;
+  }
+
+  body.sigaa-ux-sae-detalhes-active table.sigaa-ux-docs-table .sigaa-ux-view-action {
+    width: 100% !important;
+    min-height: 44px !important;
+    gap: 8px !important;
+    padding: 0 14px !important;
+    background: var(--sigaa-ux-brand-50) !important;
+    border-color: var(--sigaa-ux-brand-200) !important;
+    color: var(--sigaa-ux-brand-900) !important;
+    font-size: var(--sigaa-ux-size-base) !important;
+    font-weight: 700 !important;
+  }
+
+  body.sigaa-ux-sae-detalhes-active .sigaa-ux-action-label {
+    display: inline !important;
+  }
+
+  body.sigaa-ux-sae-detalhes-active .sigaa-ux-status-badge {
+    white-space: normal !important;
+    text-align: left !important;
+  }
+
+  body.sigaa-ux-sae-detalhes-active .sigaa-ux-back-btn {
+    width: 100% !important;
+    min-height: 44px !important;
+    box-sizing: border-box !important;
+  }
+}

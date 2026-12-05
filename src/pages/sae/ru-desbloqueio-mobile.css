@@ -14,32 +14,6 @@
 }
 
 @media (max-width: 768px) {
-  body.sigaa-ux-sae-ru-desbloqueio-active #info-sistema.sigaa-ux-system-header {
-    padding: 12px 14px !important;
-    gap: 10px !important;
-  }
-
-  body.sigaa-ux-sae-ru-desbloqueio-active #info-sistema .dir.sigaa-ux-header-tools {
-    width: 100% !important;
-    margin: 0 !important;
-    justify-content: space-between !important;
-  }
-
-  body.sigaa-ux-sae-ru-desbloqueio-active #painel-usuario.sigaa-ux-user-panel {
-    padding: 12px 14px !important;
-  }
-
-  body.sigaa-ux-sae-ru-desbloqueio-active #info-usuario.sigaa-ux-user-info {
-    grid-template-columns: minmax(0, 1fr) !important;
-    grid-template-areas: "name" "unit" "semester" !important;
-    gap: 6px !important;
-  }
-
-  body.sigaa-ux-sae-ru-desbloqueio-active #info-usuario .sigaa-ux-semester {
-    justify-self: start !important;
-    margin-top: 2px !important;
-  }
-
   body.sigaa-ux-sae-ru-desbloqueio-active #conteudo {
     padding: 14px 0 20px !important;
   }
@@ -68,13 +42,17 @@
     border: 0 !important;
     box-shadow: none !important;
     background: transparent !important;
+    background-color: transparent !important;
   }
 
   body.sigaa-ux-sae-ru-desbloqueio-active table.sigaa-ux-ru-table,
   body.sigaa-ux-sae-ru-desbloqueio-active table.sigaa-ux-ru-table > tbody {
     display: block !important;
     width: 100% !important;
+    border: 0 !important;
+    box-shadow: none !important;
     background: transparent !important;
+    background-color: transparent !important;
   }
 
   body.sigaa-ux-sae-ru-desbloqueio-active table.sigaa-ux-ru-table > caption {
@@ -93,7 +71,7 @@
   body.sigaa-ux-sae-ru-desbloqueio-active table.sigaa-ux-ru-table tbody > tr {
     display: flex !important;
     flex-direction: column !important;
-    gap: 8px !important;
+    gap: 6px !important;
     padding: 14px !important;
     margin-bottom: 10px !important;
     border: 1px solid var(--sigaa-ux-line) !important;
@@ -102,23 +80,33 @@
     box-shadow: var(--sigaa-ux-shadow-sm) !important;
   }
 
-  body.sigaa-ux-sae-ru-desbloqueio-active table.sigaa-ux-ru-table tbody > tr:not(.sigaa-ux-empty-row) > td {
+  body.sigaa-ux-sae-ru-desbloqueio-active table.sigaa-ux-ru-table tbody > tr.sigaa-ux-empty-row > td {
+    display: block !important;
+    width: 100% !important;
+    padding: 12px 6px !important;
+    border: 0 !important;
+    box-shadow: none !important;
+    background: transparent !important;
+    background-color: transparent !important;
+    box-sizing: border-box !important;
+  }
+
+  body.sigaa-ux-sae-ru-desbloqueio-active table.sigaa-ux-ru-table tbody > tr:not(.sigaa-ux-empty-row) > td,
+  body.sigaa-ux-sae-ru-desbloqueio-active table.sigaa-ux-ru-table tbody > tr.linhaPar:not(.sigaa-ux-empty-row) > td,
+  body.sigaa-ux-sae-ru-desbloqueio-active table.sigaa-ux-ru-table tbody > tr.linhaImpar:not(.sigaa-ux-empty-row) > td {
     display: flex !important;
     flex-wrap: wrap !important;
     align-items: baseline !important;
     justify-content: space-between !important;
     gap: 4px 12px !important;
     width: 100% !important;
-    padding: 6px 0 !important;
-    border-bottom: 1px solid var(--sigaa-ux-line) !important;
+    padding: 4px 0 !important;
+    border: 0 !important;
+    box-shadow: none !important;
     background: transparent !important;
     background-color: transparent !important;
     text-align: right !important;
     box-sizing: border-box !important;
-  }
-
-  body.sigaa-ux-sae-ru-desbloqueio-active table.sigaa-ux-ru-table tbody > tr:not(.sigaa-ux-empty-row) > td:last-child {
-    border-bottom: 0 !important;
   }
 
   body.sigaa-ux-sae-ru-desbloqueio-active table.sigaa-ux-ru-table tbody > tr > td.sigaa-ux-cell-action.is-empty {

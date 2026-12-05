@@ -475,9 +475,9 @@ body.sigaa-ux-sae-bolsa-acompanhamento-active table.sigaa-ux-requests-table > ca
   background: var(--sigaa-ux-brand-950) !important;
   background-image: none !important;
   color: #f8fbf9 !important;
-  font-size: var(--sigaa-ux-size-base)!important;
+  font-size: var(--sigaa-ux-size-base) !important;
   font-weight: 700 !important;
-  letter-spacing: 0.04em !important;
+  letter-spacing: 0.03em !important;
   text-transform: uppercase !important;
   text-align: left !important;
   border-bottom: 2px solid var(--sigaa-ux-brand-200) !important;
@@ -547,7 +547,7 @@ body.sigaa-ux-sae-bolsa-acompanhamento-active .sigaa-ux-legend-bar {
 body.sigaa-ux-sae-bolsa-acompanhamento-active .sigaa-ux-legend-item {
   display: inline-flex !important;
   align-items: center !important;
-  gap: 6px !important;
+  gap: 8px !important;
 }
 
 body.sigaa-ux-sae-bolsa-acompanhamento-active .sigaa-ux-legend-icon,
@@ -571,9 +571,9 @@ body.sigaa-ux-sae-bolsa-acompanhamento-active .sigaa-ux-status-badge {
   justify-content: center !important;
   padding: 4px 10px !important;
   border-radius: var(--sigaa-ux-radius-xl) !important;
-  font-size: var(--sigaa-ux-size-sm)!important;
+  font-size: var(--sigaa-ux-size-sm) !important;
   font-weight: 700 !important;
-  letter-spacing: 0.02em !important;
+  letter-spacing: 0.03em !important;
   line-height: 1.3 !important;
   border: 1px solid var(--sigaa-ux-line) !important;
   background: var(--sigaa-ux-surface-soft) !important;
@@ -618,6 +618,11 @@ body.sigaa-ux-sae-bolsa-acompanhamento-active .sigaa-ux-view-action:hover {
 }
 
 /* ── 5. Barra de retorno e rodapé ───────────────────────────────────────────── */
+body.sigaa-ux-sae-bolsa-acompanhamento-active #conteudo + br,
+body.sigaa-ux-sae-bolsa-acompanhamento-active .sigaa-ux-sae-acompanhamento-form > br {
+  display: none !important;
+}
+
 body.sigaa-ux-sae-bolsa-acompanhamento-active .sigaa-ux-back-bar {
   width: calc(100% - 2 * clamp(18px, 2.4vw, 38px)) !important;
   max-width: 1200px !important;

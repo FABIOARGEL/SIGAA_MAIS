@@ -31,7 +31,8 @@ body.sigaa-ux-sae-declaracao-active #rodape {
   box-sizing: border-box !important;
 }
 
-body.sigaa-ux-sae-declaracao-active #menu-principal {
+body.sigaa-ux-sae-declaracao-active #menu-principal,
+body.sigaa-ux-sae-declaracao-active #conteudo + br {
   display: none !important;
 }
 
@@ -92,7 +93,7 @@ body.sigaa-ux-sae-declaracao-active #info-sistema h1 {
   font-size: var(--sigaa-ux-size-lg) !important;
   line-height: 1.2 !important;
   font-weight: 700 !important;
-  letter-spacing: .025em !important;
+  letter-spacing: normal !important;
   text-align: left !important;
 }
 
@@ -414,9 +415,9 @@ body.sigaa-ux-sae-declaracao-active table.sigaa-ux-declaracao-table > caption {
   background: var(--sigaa-ux-brand-950) !important;
   background-image: none !important;
   color: #f8fbf9 !important;
-  font-size: var(--sigaa-ux-size-base)!important;
+  font-size: var(--sigaa-ux-size-base) !important;
   font-weight: 700 !important;
-  letter-spacing: 0.04em !important;
+  letter-spacing: 0.03em !important;
   text-transform: uppercase !important;
   text-align: left !important;
   border-bottom: 2px solid var(--sigaa-ux-brand-200) !important;
@@ -438,9 +439,9 @@ body.sigaa-ux-sae-declaracao-active th.tituloDecl {
   border-bottom: 1px solid var(--sigaa-ux-line) !important;
   background: var(--sigaa-ux-surface) !important;
   color: var(--sigaa-ux-ink) !important;
-  font-size: var(--sigaa-ux-size-lg)!important;
+  font-size: var(--sigaa-ux-size-lg) !important;
   font-weight: 700 !important;
-  letter-spacing: 0.02em !important;
+  letter-spacing: 0.03em !important;
   text-align: center !important;
 }
 
@@ -478,11 +479,10 @@ body.sigaa-ux-sae-declaracao-active td.corpoDecl > .sigaa-ux-declaracao-text {
   margin: 0 !important;
   padding: 18px 22px !important;
   border: 1px solid var(--sigaa-ux-line) !important;
-  border-left: 4px solid var(--sigaa-ux-brand-950) !important;
   border-radius: var(--sigaa-ux-radius-md) !important;
   background: var(--sigaa-ux-surface-soft) !important;
   color: var(--sigaa-ux-ink) !important;
-  font-size: var(--sigaa-ux-size-md)!important;
+  font-size: var(--sigaa-ux-size-md) !important;
   line-height: 1.7 !important;
   text-align: justify !important;
   box-sizing: border-box !important;
@@ -525,9 +525,9 @@ body.sigaa-ux-sae-declaracao-active .confirmaSenha table.confirmacao > caption {
   background-image: none !important;
   border-bottom: 1px solid var(--sigaa-ux-line) !important;
   color: var(--sigaa-ux-brand-900) !important;
-  font-size: var(--sigaa-ux-size-sm)!important;
+  font-size: var(--sigaa-ux-size-sm) !important;
   font-weight: 700 !important;
-  letter-spacing: 0.04em !important;
+  letter-spacing: 0.03em !important;
   text-transform: uppercase !important;
   text-align: left !important;
 }
@@ -585,14 +585,27 @@ body.sigaa-ux-sae-declaracao-active .confirmaSenha input.sigaa-ux-input:focus-vi
 }
 
 /* Rodapé do card com botões de ação */
+body.sigaa-ux-sae-declaracao-active table.sigaa-ux-declaracao-table > tfoot,
+body.sigaa-ux-sae-declaracao-active table.sigaa-ux-declaracao-table > tfoot > tr {
+  background: var(--sigaa-ux-surface) !important;
+  background-color: var(--sigaa-ux-surface) !important;
+  background-image: none !important;
+  border: 0 !important;
+  padding: 0 !important;
+  margin: 0 !important;
+}
+
 body.sigaa-ux-sae-declaracao-active table.sigaa-ux-declaracao-table > tfoot td.sigaa-ux-declaracao-actions {
   display: flex !important;
   align-items: center !important;
   justify-content: flex-end !important;
   gap: 10px !important;
   padding: 16px 24px !important;
+  border: 0 !important;
   border-top: 1px solid var(--sigaa-ux-line) !important;
-  background: var(--sigaa-ux-surface-soft) !important;
+  background: var(--sigaa-ux-surface) !important;
+  background-color: var(--sigaa-ux-surface) !important;
+  background-image: none !important;
 }
 
 body.sigaa-ux-sae-declaracao-active input.sigaa-ux-btn-primary {

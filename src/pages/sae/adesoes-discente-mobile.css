@@ -41,16 +41,20 @@
   /* ── Listagem em cards no mobile ─────────────────────────────────────────── */
   body.sigaa-ux-sae-adesoes-active .sigaa-ux-table-scroll {
     overflow-x: visible !important;
-    border: none !important;
+    border: 0 !important;
     box-shadow: none !important;
     background: transparent !important;
+    background-color: transparent !important;
   }
 
   body.sigaa-ux-sae-adesoes-active #conteudo table.listagem,
   body.sigaa-ux-sae-adesoes-active #conteudo table.listagem tbody {
     display: block !important;
     width: 100% !important;
+    border: 0 !important;
+    box-shadow: none !important;
     background: transparent !important;
+    background-color: transparent !important;
   }
 
   body.sigaa-ux-sae-adesoes-active #conteudo table.listagem > caption {
@@ -83,8 +87,10 @@
   body.sigaa-ux-sae-adesoes-active #conteudo table.listagem tbody > tr.linhaPar > td,
   body.sigaa-ux-sae-adesoes-active #conteudo table.listagem tbody > tr.linhaImpar > td {
     padding: 0 !important;
-    border: none !important;
+    border: 0 !important;
+    box-shadow: none !important;
     background: transparent !important;
+    background-color: transparent !important;
     box-sizing: border-box !important;
   }
 

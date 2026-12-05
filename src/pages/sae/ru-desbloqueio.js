@@ -190,9 +190,14 @@
       }
       table.classList.add("sigaa-ux-ru-table");
 
-      const headerLabels = Array.from(
+      const headerCells = Array.from(
         table.querySelectorAll("thead tr:first-child > th, thead tr:first-child > td")
-      ).map(cleanText);
+      );
+      const headerLabels = headerCells.map(cleanText);
+      const totalHeaderCols = headerCells.reduce((sum, cell) => {
+        const span = parseInt(cell.getAttribute("colspan") || "1", 10);
+        return sum + (Number.isFinite(span) && span > 0 ? span : 1);
+      }, 0);
 
       table.querySelectorAll("tbody > tr").forEach((row) => {
         const cells = Array.from(row.children).filter((el) => el.tagName === "TD");
@@ -202,12 +207,16 @@
         if (cells.length === 1 && cells[0].hasAttribute("colspan")) {
           row.classList.add("sigaa-ux-empty-row");
           const cell = cells[0];
+          if (totalHeaderCols > 1) {
+            cell.setAttribute("colspan", String(totalHeaderCols));
+          }
           const msg = cleanText(cell);
           if (msg && !cell.querySelector(".sigaa-ux-empty-state")) {
             const box = document.createElement("div");
             box.className = "sigaa-ux-empty-state";
             const iconWrap = document.createElement("span");
             iconWrap.className = "sigaa-ux-empty-icon";
+            iconWrap.setAttribute("aria-hidden", "true");
             iconWrap.appendChild(makeIcon("utensils"));
             const textEl = document.createElement("span");
             textEl.className = "sigaa-ux-empty-text";

@@ -514,46 +514,70 @@ body.sigaa-ux-sae-bolsa-solicitacao-active table.sigaa-ux-periods-table tbody td
 
 /* ── 5. Formulário Dados da Solicitação ─────────────────────────────────────── */
 body.sigaa-ux-sae-bolsa-solicitacao-active table.sigaa-ux-solicitacao-subform {
-  display: table !important;
+  display: block !important;
   width: 100% !important;
   max-width: 100% !important;
   margin: 0 !important;
   border: 1px solid var(--sigaa-ux-line) !important;
   border-radius: var(--sigaa-ux-radius-lg) !important;
   background: var(--sigaa-ux-surface) !important;
-  border-collapse: separate !important;
-  border-spacing: 0 !important;
   overflow: hidden !important;
   box-shadow: var(--sigaa-ux-shadow-sm) !important;
+  box-sizing: border-box !important;
 }
 
 body.sigaa-ux-sae-bolsa-solicitacao-active table.sigaa-ux-solicitacao-subform > caption {
+  display: block !important;
+  width: 100% !important;
+  box-sizing: border-box !important;
   padding: 12px 18px !important;
   background: var(--sigaa-ux-brand-950) !important;
   background-image: none !important;
   color: #f8fbf9 !important;
-  font-size: var(--sigaa-ux-size-base)!important;
+  font-size: var(--sigaa-ux-size-base) !important;
   font-weight: 700 !important;
-  letter-spacing: 0.04em !important;
+  letter-spacing: 0.03em !important;
   text-transform: uppercase !important;
   text-align: left !important;
   border-bottom: 2px solid var(--sigaa-ux-brand-200) !important;
+}
+
+body.sigaa-ux-sae-bolsa-solicitacao-active table.sigaa-ux-solicitacao-subform > tbody,
+body.sigaa-ux-sae-bolsa-solicitacao-active table.sigaa-ux-solicitacao-subform > tfoot {
+  display: block !important;
+  width: 100% !important;
+  box-sizing: border-box !important;
+}
+
+body.sigaa-ux-sae-bolsa-solicitacao-active table.sigaa-ux-solicitacao-subform > tbody {
+  padding: 8px 0 !important;
 }
 
 body.sigaa-ux-sae-bolsa-solicitacao-active table.sigaa-ux-solicitacao-subform tr.sigaa-ux-spacer-row {
   display: none !important;
 }
 
+body.sigaa-ux-sae-bolsa-solicitacao-active table.sigaa-ux-solicitacao-subform tr.sigaa-ux-field-row {
+  display: grid !important;
+  grid-template-columns: 240px minmax(0, 1fr) !important;
+  align-items: center !important;
+  gap: 8px 16px !important;
+  width: 100% !important;
+  padding: 10px 20px !important;
+  background: var(--sigaa-ux-surface) !important;
+  box-sizing: border-box !important;
+}
+
 body.sigaa-ux-sae-bolsa-solicitacao-active table.sigaa-ux-solicitacao-subform tr.sigaa-ux-field-row > th {
-  width: 260px !important;
-  padding: 14px 18px !important;
-  border-bottom: 1px solid var(--sigaa-ux-line) !important;
-  background: var(--sigaa-ux-surface-soft) !important;
+  display: block !important;
+  width: 100% !important;
+  padding: 0 !important;
+  border: 0 !important;
+  background: transparent !important;
   color: var(--sigaa-ux-ink) !important;
-  font-size: var(--sigaa-ux-size-base)!important;
+  font-size: var(--sigaa-ux-size-base) !important;
   font-weight: 700 !important;
   text-align: left !important;
-  vertical-align: middle !important;
 }
 
 body.sigaa-ux-sae-bolsa-solicitacao-active table.sigaa-ux-solicitacao-subform th.obrigatorio::after {
@@ -563,10 +587,12 @@ body.sigaa-ux-sae-bolsa-solicitacao-active table.sigaa-ux-solicitacao-subform th
 }
 
 body.sigaa-ux-sae-bolsa-solicitacao-active table.sigaa-ux-solicitacao-subform tr.sigaa-ux-field-row > td {
-  padding: 12px 18px !important;
-  border-bottom: 1px solid var(--sigaa-ux-line) !important;
-  background: var(--sigaa-ux-surface) !important;
-  vertical-align: middle !important;
+  display: block !important;
+  width: 100% !important;
+  min-width: 0 !important;
+  padding: 0 !important;
+  border: 0 !important;
+  background: transparent !important;
   text-align: left !important;
 }
 
@@ -579,7 +605,7 @@ body.sigaa-ux-sae-bolsa-solicitacao-active select.sigaa-ux-select {
   border-radius: var(--sigaa-ux-radius-md) !important;
   background: var(--sigaa-ux-surface) !important;
   color: var(--sigaa-ux-ink) !important;
-  font-size: var(--sigaa-ux-size-base)!important;
+  font-size: var(--sigaa-ux-size-base) !important;
   font-weight: 600 !important;
   box-sizing: border-box !important;
   transition: border-color var(--sigaa-ux-transition), box-shadow var(--sigaa-ux-transition) !important;
@@ -592,29 +618,47 @@ body.sigaa-ux-sae-bolsa-solicitacao-active select.sigaa-ux-select:focus-visible 
 }
 
 /* Linha de termo de concordância */
-body.sigaa-ux-sae-bolsa-solicitacao-active tr.sigaa-ux-terms-row > th,
-body.sigaa-ux-sae-bolsa-solicitacao-active tr.sigaa-ux-terms-row > td {
-  padding: 16px 18px !important;
-  border-bottom: 1px solid var(--sigaa-ux-line) !important;
+body.sigaa-ux-sae-bolsa-solicitacao-active tr.sigaa-ux-terms-row {
+  display: flex !important;
+  align-items: center !important;
+  gap: 12px !important;
+  width: 100% !important;
+  margin-top: 8px !important;
+  padding: 14px 20px !important;
+  border-top: 1px solid var(--sigaa-ux-line) !important;
   background: var(--sigaa-ux-surface-soft) !important;
-  vertical-align: middle !important;
+  box-sizing: border-box !important;
   transition: background var(--sigaa-ux-transition) !important;
 }
 
-body.sigaa-ux-sae-bolsa-solicitacao-active tr.sigaa-ux-terms-row.is-checked > th,
-body.sigaa-ux-sae-bolsa-solicitacao-active tr.sigaa-ux-terms-row.is-checked > td {
+body.sigaa-ux-sae-bolsa-solicitacao-active tr.sigaa-ux-terms-row.is-checked {
   background: var(--sigaa-ux-brand-50) !important;
 }
 
+body.sigaa-ux-sae-bolsa-solicitacao-active tr.sigaa-ux-terms-row > th,
+body.sigaa-ux-sae-bolsa-solicitacao-active tr.sigaa-ux-terms-row > td {
+  display: block !important;
+  padding: 0 !important;
+  border: 0 !important;
+  background: transparent !important;
+}
+
 body.sigaa-ux-sae-bolsa-solicitacao-active tr.sigaa-ux-terms-row > th {
-  width: 52px !important;
-  text-align: center !important;
+  flex: 0 0 auto !important;
+  width: auto !important;
+  text-align: left !important;
+}
+
+body.sigaa-ux-sae-bolsa-solicitacao-active tr.sigaa-ux-terms-row > td {
+  flex: 1 1 auto !important;
+  min-width: 0 !important;
+  text-align: left !important;
 }
 
 body.sigaa-ux-sae-bolsa-solicitacao-active tr.sigaa-ux-terms-row > td label {
   display: block !important;
   color: var(--sigaa-ux-ink) !important;
-  font-size: var(--sigaa-ux-size-base)!important;
+  font-size: var(--sigaa-ux-size-base) !important;
   font-weight: 600 !important;
   line-height: 1.5 !important;
   cursor: pointer !important;
@@ -629,13 +673,23 @@ body.sigaa-ux-sae-bolsa-solicitacao-active input.sigaa-ux-terms-checkbox {
 }
 
 /* Rodapé do formulário com botões */
+body.sigaa-ux-sae-bolsa-solicitacao-active table.sigaa-ux-solicitacao-subform > tfoot > tr {
+  display: block !important;
+  width: 100% !important;
+  background: transparent !important;
+}
+
 body.sigaa-ux-sae-bolsa-solicitacao-active table.sigaa-ux-solicitacao-subform > tfoot td.sigaa-ux-solicitacao-actions {
   display: flex !important;
   align-items: center !important;
   justify-content: flex-end !important;
   gap: 10px !important;
-  padding: 16px 18px !important;
-  background: var(--sigaa-ux-surface-soft) !important;
+  width: 100% !important;
+  padding: 14px 20px !important;
+  border: 0 !important;
+  border-top: 1px solid var(--sigaa-ux-line) !important;
+  background: var(--sigaa-ux-surface) !important;
+  box-sizing: border-box !important;
 }
 
 body.sigaa-ux-sae-bolsa-solicitacao-active input.sigaa-ux-btn-primary {

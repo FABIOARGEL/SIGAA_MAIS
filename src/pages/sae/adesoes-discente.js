@@ -8,7 +8,8 @@
   if (
     document.querySelector("#portal-docente") ||
     document.querySelector("#baseLayout #formAva") ||
-    document.querySelector("#relatorio-container, #relatorio-paisagem-container")
+    document.querySelector("#relatorio-container, #relatorio-paisagem-container") ||
+    document.querySelector('#conteudo table[id$="dataTableQuestionario"], #conteudo #tableParticipantes, #conteudo table[id$="tabelaDocumentos"]')
   ) {
     return;
   }
@@ -250,6 +251,7 @@
         if (!span.classList.contains("sigaa-ux-view-action")) {
           const label = span.getAttribute("title") || "Edição de documentação indisponível";
           span.classList.add("sigaa-ux-view-action", "sigaa-ux-action-disabled");
+          span.setAttribute("role", "img");
           span.setAttribute("title", label);
           span.setAttribute("aria-label", label);
           span.setAttribute("aria-disabled", "true");

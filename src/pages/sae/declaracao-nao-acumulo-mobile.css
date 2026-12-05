@@ -14,32 +14,6 @@
 }
 
 @media (max-width: 768px) {
-  body.sigaa-ux-sae-declaracao-active #info-sistema.sigaa-ux-system-header {
-    padding: 12px 14px !important;
-    gap: 10px !important;
-  }
-
-  body.sigaa-ux-sae-declaracao-active #info-sistema .dir.sigaa-ux-header-tools {
-    width: 100% !important;
-    margin: 0 !important;
-    justify-content: space-between !important;
-  }
-
-  body.sigaa-ux-sae-declaracao-active #painel-usuario.sigaa-ux-user-panel {
-    padding: 12px 14px !important;
-  }
-
-  body.sigaa-ux-sae-declaracao-active #info-usuario.sigaa-ux-user-info {
-    grid-template-columns: minmax(0, 1fr) !important;
-    grid-template-areas: "name" "unit" "semester" !important;
-    gap: 6px !important;
-  }
-
-  body.sigaa-ux-sae-declaracao-active #info-usuario .sigaa-ux-semester {
-    justify-self: start !important;
-    margin-top: 2px !important;
-  }
-
   body.sigaa-ux-sae-declaracao-active #conteudo {
     padding: 14px 0 20px !important;
   }
@@ -119,12 +93,26 @@
     min-height: 44px !important;
   }
 
+  body.sigaa-ux-sae-declaracao-active table.sigaa-ux-declaracao-table > tfoot,
+  body.sigaa-ux-sae-declaracao-active table.sigaa-ux-declaracao-table > tfoot > tr {
+    padding: 0 !important;
+    margin: 0 !important;
+    border: 0 !important;
+    background: var(--sigaa-ux-surface) !important;
+    background-color: var(--sigaa-ux-surface) !important;
+    background-image: none !important;
+  }
+
   body.sigaa-ux-sae-declaracao-active table.sigaa-ux-declaracao-table > tfoot td.sigaa-ux-declaracao-actions {
     display: flex !important;
     flex-direction: column-reverse !important;
     align-items: stretch !important;
     gap: 10px !important;
     padding: 14px !important;
+    border: 0 !important;
+    border-top: 1px solid var(--sigaa-ux-line) !important;
+    background: var(--sigaa-ux-surface) !important;
+    background-color: var(--sigaa-ux-surface) !important;
   }
 
   body.sigaa-ux-sae-declaracao-active input.sigaa-ux-btn-primary,

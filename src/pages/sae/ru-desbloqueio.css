@@ -7,6 +7,12 @@ body.sigaa-ux-sae-ru-desbloqueio-active {
   background: var(--sigaa-ux-canvas) !important;
   background-image: none !important;
   color: var(--sigaa-ux-ink) !important;
+  font-family: var(--sigaa-ux-font) !important;
+}
+
+body.sigaa-ux-sae-ru-desbloqueio-active #conteudo + br,
+body.sigaa-ux-sae-ru-desbloqueio-active .sigaa-ux-sae-ru-form > br {
+  display: none !important;
 }
 
 body.sigaa-ux-sae-ru-desbloqueio-active #container {
@@ -92,7 +98,7 @@ body.sigaa-ux-sae-ru-desbloqueio-active #info-sistema h1 {
   font-size: var(--sigaa-ux-size-lg) !important;
   line-height: 1.2 !important;
   font-weight: 700 !important;
-  letter-spacing: .025em !important;
+  letter-spacing: 0.03em !important;
   text-align: left !important;
 }
 
@@ -331,14 +337,12 @@ body.sigaa-ux-sae-ru-desbloqueio-active .sigaa-ux-user-action-link font {
 }
 
 /* ── 3. Área principal, Breadcrumb e Legenda ────────────────────────────────── */
+body.sigaa-ux-sae-ru-desbloqueio-active #cabecalho,
+body.sigaa-ux-sae-ru-desbloqueio-active #cabecalho *,
 body.sigaa-ux-sae-ru-desbloqueio-active #conteudo,
-body.sigaa-ux-sae-ru-desbloqueio-active #conteudo h2,
-body.sigaa-ux-sae-ru-desbloqueio-active #conteudo caption,
-body.sigaa-ux-sae-ru-desbloqueio-active #conteudo th,
-body.sigaa-ux-sae-ru-desbloqueio-active #conteudo td,
-body.sigaa-ux-sae-ru-desbloqueio-active #conteudo a,
-body.sigaa-ux-sae-ru-desbloqueio-active #conteudo span,
-body.sigaa-ux-sae-ru-desbloqueio-active #conteudo div {
+body.sigaa-ux-sae-ru-desbloqueio-active #conteudo *,
+body.sigaa-ux-sae-ru-desbloqueio-active #rodape,
+body.sigaa-ux-sae-ru-desbloqueio-active #rodape * {
   font-family: var(--sigaa-ux-font) !important;
   font-variant: normal !important;
 }
@@ -408,7 +412,7 @@ body.sigaa-ux-sae-ru-desbloqueio-active .sigaa-ux-legend-bar {
 body.sigaa-ux-sae-ru-desbloqueio-active .sigaa-ux-legend-item {
   display: inline-flex !important;
   align-items: center !important;
-  gap: 6px !important;
+  gap: 8px !important;
 }
 
 body.sigaa-ux-sae-ru-desbloqueio-active .sigaa-ux-legend-icon,
@@ -451,9 +455,9 @@ body.sigaa-ux-sae-ru-desbloqueio-active table.sigaa-ux-ru-table > caption {
   background: var(--sigaa-ux-brand-950) !important;
   background-image: none !important;
   color: #f8fbf9 !important;
-  font-size: var(--sigaa-ux-size-base)!important;
+  font-size: var(--sigaa-ux-size-base) !important;
   font-weight: 700 !important;
-  letter-spacing: 0.04em !important;
+  letter-spacing: 0.03em !important;
   text-transform: uppercase !important;
   text-align: left !important;
   border-bottom: 2px solid var(--sigaa-ux-brand-200) !important;
@@ -478,6 +482,28 @@ body.sigaa-ux-sae-ru-desbloqueio-active table.sigaa-ux-ru-table tbody td {
   font-size: var(--sigaa-ux-size-base)!important;
   line-height: 1.45 !important;
   vertical-align: middle !important;
+}
+
+body.sigaa-ux-sae-ru-desbloqueio-active table.sigaa-ux-ru-table tbody tr.linhaPar,
+body.sigaa-ux-sae-ru-desbloqueio-active table.sigaa-ux-ru-table tbody tr.linhaImpar,
+body.sigaa-ux-sae-ru-desbloqueio-active table.sigaa-ux-ru-table tbody tr.linhaPar td,
+body.sigaa-ux-sae-ru-desbloqueio-active table.sigaa-ux-ru-table tbody tr.linhaImpar td {
+  background: var(--sigaa-ux-surface) !important;
+  background-color: var(--sigaa-ux-surface) !important;
+}
+
+body.sigaa-ux-sae-ru-desbloqueio-active table.sigaa-ux-ru-table .headerDocumentos {
+  margin: 0 !important;
+  padding: 8px 14px !important;
+  background: var(--sigaa-ux-surface-soft) !important;
+  background-image: none !important;
+  color: var(--sigaa-ux-ink) !important;
+  font-size: var(--sigaa-ux-size-sm) !important;
+  font-weight: 700 !important;
+  text-transform: uppercase !important;
+  letter-spacing: 0.03em !important;
+  border: 0 !important;
+  border-bottom: 1px solid var(--sigaa-ux-line) !important;
 }
 
 body.sigaa-ux-sae-ru-desbloqueio-active table.sigaa-ux-ru-table tbody tr:last-child td {

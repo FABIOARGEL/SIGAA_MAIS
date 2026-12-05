@@ -14,32 +14,6 @@
 }
 
 @media (max-width: 768px) {
-  body.sigaa-ux-sae-bolsa-solicitacao-active #info-sistema.sigaa-ux-system-header {
-    padding: 12px 14px !important;
-    gap: 10px !important;
-  }
-
-  body.sigaa-ux-sae-bolsa-solicitacao-active #info-sistema .dir.sigaa-ux-header-tools {
-    width: 100% !important;
-    margin: 0 !important;
-    justify-content: space-between !important;
-  }
-
-  body.sigaa-ux-sae-bolsa-solicitacao-active #painel-usuario.sigaa-ux-user-panel {
-    padding: 12px 14px !important;
-  }
-
-  body.sigaa-ux-sae-bolsa-solicitacao-active #info-usuario.sigaa-ux-user-info {
-    grid-template-columns: minmax(0, 1fr) !important;
-    grid-template-areas: "name" "unit" "semester" !important;
-    gap: 6px !important;
-  }
-
-  body.sigaa-ux-sae-bolsa-solicitacao-active #info-usuario .sigaa-ux-semester {
-    justify-self: start !important;
-    margin-top: 2px !important;
-  }
-
   body.sigaa-ux-sae-bolsa-solicitacao-active #conteudo {
     padding: 14px 0 20px !important;
   }
@@ -161,7 +135,7 @@
   body.sigaa-ux-sae-bolsa-solicitacao-active select.sigaa-ux-select {
     max-width: 100% !important;
     min-height: 44px !important;
-    font-size: var(--sigaa-ux-size-lg)!important;
+    font-size: var(--sigaa-ux-size-md) !important;
   }
 
   body.sigaa-ux-sae-bolsa-solicitacao-active tr.sigaa-ux-terms-row {
