@@ -117,6 +117,11 @@ consistente com `--sigaa-ux-space-*` e botões com contraste claro.
      contida quando houver muitas colunas).
    - Nunca deixe larguras fixas em `px` ou atributos `width="..."` (`width="600"`,
      `width="10%"`, `style="width: 800px"`) estourarem a tela ou comprimirem cards.
+   - Ao transformar `table.listagem` (ou subtabelas) em cards no mobile, **sempre**
+     force `background: transparent !important; background-color: transparent !important; border: 0 !important; box-shadow: none !important;`
+     em `.sigaa-ux-table-scroll`, `table.listagem`, `tbody` e em
+     `tr.linhaPar td` / `tr.linhaImpar td` internos, evitando caixas ou cantos
+     brancos/legados atrás ou dentro dos cards (especialmente no Modo Escuro).
 3. **Link no título e alvos de toque**:
    - Em tabelas de listagem que possuam ação principal de visualização (`view.gif`
      ou similar), transforme também o texto da coluna de **Título** em link

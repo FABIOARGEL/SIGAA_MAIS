@@ -130,8 +130,35 @@ function directorySafe(directoryPath) {
   }
 }
 
+function checkTypography(references) {
+  const cssFiles = [...new Set(references.filter((item) => item.kind === 'css').map((item) => item.path))];
+  const familyPattern = /font-family\s*:\s*([^;!}]+)/gi;
+  const badWeight = /font-weight\s*:\s*(300|500|650|750|800|900)\b/gi;
+  let checked = 0;
+
+  for (const filePath of cssFiles) {
+    if (relativeToRoot(filePath) === 'src/styles/tokens.css') continue;
+    checked += 1;
+    const content = readFileSync(filePath, 'utf8');
+    for (const match of content.matchAll(familyPattern)) {
+      const value = match[1].trim();
+      if (value !== 'var(--sigaa-ux-font)' && value !== 'inherit') {
+        errors.push(`Fonte fora do padrão em ${relativeToRoot(filePath)}: ${match[0].trim()}`);
+      }
+    }
+    for (const match of content.matchAll(badWeight)) {
+      errors.push(`Peso de fonte fora do padrão (use 400/600/700) em ${relativeToRoot(filePath)}: ${match[0].trim()}`);
+    }
+  }
+
+  console.log(`Tipografia: ${checked} arquivos CSS verificados.`);
+}
+
 const manifestReferences = checkManifest();
-if (manifestReferences.length > 0) checkJavaScript(manifestReferences);
+if (manifestReferences.length > 0) {
+  checkJavaScript(manifestReferences);
+  checkTypography(manifestReferences);
+}
 checkMarkdownLinks();
 
 for (const warning of warnings) console.warn(`AVISO: ${warning}`);
