@@ -49,7 +49,13 @@ window.SigaaUX.CollapsibleFilter = (() => {
 
     if (!searchTable || !searchTable.parentNode) return null;
     if (searchTable.closest(".sigaa-ux-filter-collapse")) return null;
-    if (form && form.querySelector(".sigaa-ux-filter-toggle")) return null;
+    if (
+      form &&
+      (form.querySelector(".sigaa-ux-filter-toggle, .sigaa-ux-filters-toggle") ||
+        form.classList.contains("sigaa-ux-filters-collapsed"))
+    ) {
+      return null;
+    }
     if (searchTable.previousElementSibling?.classList?.contains("sigaa-ux-filter-toggle")) {
       return null;
     }
@@ -116,7 +122,12 @@ window.SigaaUX.CollapsibleFilter = (() => {
 
       const form = searchTable.closest("form:not(#form_menu_discente)");
       if (!form) return;
-      if (form.querySelector(".sigaa-ux-filter-toggle")) return;
+      if (
+        form.querySelector(".sigaa-ux-filter-toggle, .sigaa-ux-filters-toggle") ||
+        form.classList.contains("sigaa-ux-filters-collapsed")
+      ) {
+        return;
+      }
 
       const submits = Array.from(
         searchTable.querySelectorAll('tfoot input[type="submit"], input[type="submit"], button[type="submit"]')

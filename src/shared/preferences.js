@@ -285,7 +285,7 @@ window.SigaaUX.Preferences = (() => {
     const header = document.querySelector("#info-sistema");
     if (!header) return;
 
-    const tools = header.querySelector(".dir, .sigaa-ux-ava-header-tools");
+    const tools = header.querySelector(".dir, .sigaa-ux-ava-header-tools, .sigaa-ux-header-tools");
     const controller = tools ? buildThemeControl(tools) : null;
     bindFontLinks(header, () => {
       if (controller) controller.syncUI();

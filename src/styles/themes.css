@@ -142,21 +142,27 @@ html[data-sigaa-ux-theme="dark"] body[class*="sigaa-ux-"] :is(table.formulario, 
   border: 1px solid var(--sigaa-ux-line) !important;
 }
 
-html[data-sigaa-ux-theme="dark"] body[class*="sigaa-ux-"] :is(table.formulario, table.listagem, table.visualizacao) {
+html[data-sigaa-ux-theme="dark"] body[class*="sigaa-ux-"] :is(table.formulario, table.listagem, table.visualizacao, #tbAtividades, table.visualizacao table, table.visualizacao table tbody) {
   background-color: var(--sigaa-ux-surface) !important;
   color: var(--sigaa-ux-ink) !important;
   border-color: var(--sigaa-ux-line) !important;
 }
 
-html[data-sigaa-ux-theme="dark"] body[class*="sigaa-ux-"] :is(table.formulario th, table.listagem th, table.visualizacao th) {
+html[data-sigaa-ux-theme="dark"] body[class*="sigaa-ux-"] :is(table.formulario th, table.listagem th, table.visualizacao th, #tbAtividades th) {
   background-color: var(--sigaa-ux-surface-soft) !important;
   color: #e8eded !important;
   border-color: var(--sigaa-ux-line) !important;
 }
 
-html[data-sigaa-ux-theme="dark"] body[class*="sigaa-ux-"] :is(table.formulario td, table.listagem td, table.visualizacao td) {
+html[data-sigaa-ux-theme="dark"] body[class*="sigaa-ux-"] :is(table.formulario td, table.listagem td, table.visualizacao td, #tbAtividades td, table.visualizacao :is(tr[bgcolor], td[bgcolor], tr[style*="background"], td[style*="background"])) {
+  background-color: var(--sigaa-ux-surface) !important;
   border-color: var(--sigaa-ux-line) !important;
   color: var(--sigaa-ux-ink) !important;
+}
+
+html[data-sigaa-ux-theme="dark"] body[class*="sigaa-ux-"] #conteudo table.listagem tbody td .sigaa-ux-title-link,
+html[data-sigaa-ux-theme="dark"] body[class*="sigaa-ux-"] .sigaa-ux-title-link {
+  color: #f2f3f5 !important;
 }
 
 html[data-sigaa-ux-theme="dark"] body[class*="sigaa-ux-"] :is(tr.linhaPar, tr.par) td {
@@ -174,13 +180,35 @@ html[data-sigaa-ux-theme="dark"] body[class*="sigaa-ux-"] :is(#formBusca, #formB
   color: #f2f3f5 !important;
 }
 
+html[data-sigaa-ux-theme="dark"] body.sigaa-ux-ava-active #formMenu :is(.rich-panelbar, .rich-panelbar-interior, .rich-panelbar-content-exterior, .rich-panelbar-content, .rich-panelbar-content table, .rich-panelbar-content tbody, .rich-panelbar-content tr, .rich-panelbar-content td) {
+  background: transparent !important;
+  background-color: transparent !important;
+}
+
 html[data-sigaa-ux-theme="dark"] body.sigaa-ux-ava-active #formMenu :is(.rich-panelbar-content a, .itemMenu) {
   border: 0 !important;
+  color: #f2f3f5 !important;
 }
 
 html[data-sigaa-ux-theme="dark"] body.sigaa-ux-ava-active #formMenu .rich-panelbar-content a:hover {
   background-color: #383a40 !important;
   color: #ffffff !important;
+}
+
+html[data-sigaa-ux-theme="dark"] body.sigaa-ux-ava-active #menuTurmaVirtual :is(button, a) {
+  background-color: #313338 !important;
+  color: #ffffff !important;
+  border: 1px solid #3f4147 !important;
+}
+
+html[data-sigaa-ux-theme="dark"] body.sigaa-ux-ava-active #menuTurmaVirtual :is(button, a):hover {
+  background-color: #383a40 !important;
+  border-color: #52555d !important;
+}
+
+html[data-sigaa-ux-theme="dark"] body.sigaa-ux-ava-active #menuTurmaVirtual :is(button, a) :is(span, svg, .ui-button-text, .sigaa-ux-ava-ui-icon) {
+  color: #ffffff !important;
+  stroke: #ffffff !important;
 }
 
 html[data-sigaa-ux-theme="dark"] body[class*="sigaa-ux-"] #menu-dropdown.sigaa-ux-global-menu :is(.sigaa-ux-global-menu-btn:hover, .sigaa-ux-global-menu-btn:focus-visible, .sigaa-ux-global-menu-item.is-open > .sigaa-ux-global-menu-btn, .sigaa-ux-global-submenu-btn:hover, .sigaa-ux-global-submenu-btn:focus-visible, .sigaa-ux-global-submenu-item.is-open > .sigaa-ux-global-submenu-btn),
@@ -215,8 +243,23 @@ html[data-sigaa-ux-theme="dark"] body.sigaa-ux-ava-active #ultimaNoticia {
   color: #f2f3f5 !important;
 }
 
-html[data-sigaa-ux-theme="dark"] body.sigaa-ux-ava-active :is(#ultimaNoticia h4, .sigaa-ux-ava-topic-title, .sigaa-ux-ava-course-title, #barraDireita .rich-stglpanel-header, #barraEsquerda .rich-panelbar-header) {
+html[data-sigaa-ux-theme="dark"] body.sigaa-ux-ava-active :is(#ultimaNoticia h4, .sigaa-ux-ava-topic-title, .sigaa-ux-ava-topic-title *, .sigaa-ux-ava-course-title, #barraDireita .rich-stglpanel-header, #barraEsquerda .rich-panelbar-header, #barraDireita ul.menu-direita .data, #barraDireita ul.menu-direita .descricao) {
   color: #f2f3f5 !important;
+}
+
+html[data-sigaa-ux-theme="dark"] body.sigaa-ux-ava-active .sigaa-ux-ava-topic-title {
+  background: var(--sigaa-ux-surface-soft) !important;
+  background-color: var(--sigaa-ux-surface-soft) !important;
+  border-bottom-color: var(--sigaa-ux-line) !important;
+}
+
+html[data-sigaa-ux-theme="dark"] body.sigaa-ux-ava-active :is(.sigaa-ux-ava-topic, .sigaa-ux-ava-topic-content) {
+  background-color: var(--sigaa-ux-surface) !important;
+  color: #f2f3f5 !important;
+}
+
+html[data-sigaa-ux-theme="dark"] body.sigaa-ux-ava-active .sigaa-ux-ava-course-detail {
+  color: #b5bac1 !important;
 }
 
 html[data-sigaa-ux-theme="dark"] body[class*="sigaa-ux-"] .sigaa-ux-drawer-title {
@@ -232,12 +275,12 @@ html[data-sigaa-ux-theme="dark"] body.sigaa-ux-ava-active #barraDireita .progres
   color: #ffffff !important;
 }
 
-html[data-sigaa-ux-theme="dark"] body[class*="sigaa-ux-"] :is(#conteudo a:not(.sigaa-ux-btn):not([class*="btn"]):not(.sigaa-ux-rotator-btn), .sigaa-ux-news-panel a, .sigaa-ux-updates-box a:not(.sigaa-ux-rotator-btn)) {
+html[data-sigaa-ux-theme="dark"] body[class*="sigaa-ux-"] :is(#conteudo a:not(.sigaa-ux-btn):not([class*="btn"]):not(.sigaa-ux-rotator-btn), #barraDireita a, .sigaa-ux-news-panel a, .sigaa-ux-updates-box a:not(.sigaa-ux-rotator-btn)) {
   color: #e5e7eb !important;
   text-decoration-color: rgba(229, 231, 235, 0.45) !important;
 }
 
-html[data-sigaa-ux-theme="dark"] body[class*="sigaa-ux-"] :is(#conteudo a:not(.sigaa-ux-btn):not([class*="btn"]):not(.sigaa-ux-rotator-btn):hover, .sigaa-ux-news-panel a:hover, .sigaa-ux-updates-box a:not(.sigaa-ux-rotator-btn):hover) {
+html[data-sigaa-ux-theme="dark"] body[class*="sigaa-ux-"] :is(#conteudo a:not(.sigaa-ux-btn):not([class*="btn"]):not(.sigaa-ux-rotator-btn):hover, #barraDireita a:hover, .sigaa-ux-news-panel a:hover, .sigaa-ux-updates-box a:not(.sigaa-ux-rotator-btn):hover) {
   color: #ffffff !important;
   text-decoration-color: #ffffff !important;
 }
@@ -308,7 +351,7 @@ html[data-sigaa-ux-theme="high-contrast"] body[class*="sigaa-ux-"] {
   color: #ffffff !important;
 }
 
-html[data-sigaa-ux-theme="high-contrast"] body[class*="sigaa-ux-"] :is(#container, #conteudo, #rodape, #cabecalho > div:not(#info-sistema), #noticias-portal, #noticias-portal > div:not(.sigaa-ux-news-header):not(#controls), #noticias-portal table, #noticias-portal tr, #noticias-portal td, #atualizacoes-turma, .pessoal-docente, .info-docente, .sigaa-ux-profile-card, .sigaa-ux-profile-bio, .descricaoOperacao, .sigaa-ux-card, .sigaa-ux-panel, #forum-portal, #avaliacao-portal, #turmas-portal, #participantes, #forum-portal table.listagem tbody, #avaliacao-portal table tbody, .simple-panel, .rich-stglpanel, .rich-stglpanel-body, .rich-panelbar, .rich-panelbar-content, .rich-panelbar-content-exterior) {
+html[data-sigaa-ux-theme="high-contrast"] body[class*="sigaa-ux-"] :is(#container, #conteudo, #rodape, #cabecalho > div:not(#info-sistema), #noticias-portal, #noticias-portal > div:not(.sigaa-ux-news-header):not(#controls), #noticias-portal table, #noticias-portal tr, #noticias-portal td, #atualizacoes-turma, .pessoal-docente, .info-docente, .sigaa-ux-profile-card, .sigaa-ux-profile-bio, .descricaoOperacao, .sigaa-ux-card, .sigaa-ux-panel, #forum-portal, #avaliacao-portal, #turmas-portal, #participantes, #forum-portal table.listagem tbody, #avaliacao-portal table tbody, .simple-panel, .rich-stglpanel, .rich-stglpanel-body, .rich-panelbar, .rich-panelbar-content, .rich-panelbar-content-exterior, .sigaa-ux-drawer-a11y) {
   background-color: #000000 !important;
   background-image: none !important;
   color: #ffffff !important;
@@ -375,6 +418,27 @@ html[data-sigaa-ux-theme="high-contrast"] body[class*="sigaa-ux-"] :is(table.for
   font-weight: 700 !important;
 }
 
+html[data-sigaa-ux-theme="high-contrast"] body[class*="sigaa-ux-"] :is(table.formulario, form, #conteudo) :is(button[type="submit"]:not(.sigaa-ux-btn--secondary):not(.sigaa-ux-btn-secondary), .sigaa-ux-btn-primary, .sigaa-ux-btn--primary) * {
+  color: #000000 !important;
+}
+
+html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-ava-active #menuTurmaVirtual :is(button, a) {
+  background-color: #000000 !important;
+  color: #ffffff !important;
+  border: 1.5px solid #ffffff !important;
+}
+
+html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-ava-active #menuTurmaVirtual :is(button, a):hover {
+  background-color: #1a1a1a !important;
+  border-color: #ffd60a !important;
+  color: #ffd60a !important;
+}
+
+html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-ava-active #menuTurmaVirtual :is(button, a) :is(span, svg, .ui-button-text, .sigaa-ux-ava-ui-icon) {
+  color: inherit !important;
+  stroke: currentColor !important;
+}
+
 html[data-sigaa-ux-theme="high-contrast"] body[class*="sigaa-ux-"] :is(table.formulario, form, #conteudo) :is(input[type="button"], input[type="reset"], button[type="button"]:not(.sigaa-ux-theme-btn):not(.sigaa-ux-theme-option), .sigaa-ux-btn-secondary, .sigaa-ux-btn--secondary) {
   background-color: #000000 !important;
   color: #ffffff !important;
@@ -394,13 +458,19 @@ html[data-sigaa-ux-theme="high-contrast"] body[class*="sigaa-ux-"] :is(table.for
   border: 0 !important;
 }
 
-html[data-sigaa-ux-theme="high-contrast"] body[class*="sigaa-ux-"] :is(table.formulario, table.listagem, table.visualizacao, table.listagem th, table.visualizacao th, table.listagem td, table.visualizacao td, .sigaa-ux-table thead th, .sigaa-ux-table tbody td, .sigaa-ux-table tbody tr.sigaa-ux-row-group td, .sigaa-ux-classes-table th, .sigaa-ux-turmas-panel table.sigaa-ux-classes-table th, td[colspan]) {
+html[data-sigaa-ux-theme="high-contrast"] body[class*="sigaa-ux-"] :is(table.formulario, table.listagem, table.listagem thead, table.listagem tbody, table.listagem tfoot, table.visualizacao, table.visualizacao table, table.visualizacao table tbody, #tbAtividades, #tbAtividades thead, #tbAtividades tbody, #tbAtividades tfoot, table.listagem th, table.visualizacao th, #tbAtividades th, table.listagem td, table.visualizacao td, #tbAtividades td, table.visualizacao :is(tr[bgcolor], td[bgcolor], tr[style*="background"], td[style*="background"]), .sigaa-ux-table thead th, .sigaa-ux-table tbody td, .sigaa-ux-table tbody tr.sigaa-ux-row-group td, .sigaa-ux-classes-table th, .sigaa-ux-turmas-panel table.sigaa-ux-classes-table th, td[colspan]) {
   background-color: #000000 !important;
   color: #ffffff !important;
   border-top: 0 !important;
   border-left: 0 !important;
   border-right: 0 !important;
   border-bottom: 1px solid rgba(255, 255, 255, 0.35) !important;
+}
+
+html[data-sigaa-ux-theme="high-contrast"] body[class*="sigaa-ux-"] #conteudo table.listagem tbody td .sigaa-ux-title-link,
+html[data-sigaa-ux-theme="high-contrast"] body[class*="sigaa-ux-"] .sigaa-ux-title-link {
+  color: #ffd60a !important;
+  text-decoration-color: #ffd60a !important;
 }
 
 html[data-sigaa-ux-theme="high-contrast"] body[class*="sigaa-ux-"] :is(table.formulario td > *, table.formulario th > *) {
@@ -423,6 +493,10 @@ html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-ava-active :is(.sigaa-ux
   background: #000000 !important;
   background-color: #000000 !important;
   color: #ffffff !important;
+}
+
+html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-ava-active #ultimaNoticia {
+  border-left: 4px solid #ffd60a !important;
 }
 
 html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-ava-active #sigaa-ux-ava-toolbar :is(a, button, .sigaa-ux-ava-toolbar-button) {
@@ -475,7 +549,7 @@ html[data-sigaa-ux-theme="high-contrast"] body[class*="sigaa-ux-"] :is(.sigaa-ux
   color: #ffffff !important;
 }
 
-html[data-sigaa-ux-theme="high-contrast"] body[class*="sigaa-ux-"] :is(#conteudo a:not(.sigaa-ux-rotator-btn):not(.sigaa-ux-btn-primary), #painel-usuario a, #menu-dropdown a, .sigaa-ux-news-panel a, .sigaa-ux-updates-box a:not(.sigaa-ux-rotator-btn), .sigaa-ux-table a) {
+html[data-sigaa-ux-theme="high-contrast"] body[class*="sigaa-ux-"] :is(#conteudo a:not(.sigaa-ux-rotator-btn):not(.sigaa-ux-btn-primary), #barraDireita a, #painel-usuario a, #menu-dropdown a, .sigaa-ux-news-panel a, .sigaa-ux-updates-box a:not(.sigaa-ux-rotator-btn), .sigaa-ux-table a) {
   color: #ffd60a !important;
   text-decoration: underline !important;
 }
@@ -523,6 +597,22 @@ html[data-sigaa-ux-theme="high-contrast"] body[class*="sigaa-ux-"] :is(.sigaa-ux
 @media (max-width: 768px) {
   html[data-sigaa-ux-theme="high-contrast"] body[class*="sigaa-ux-"] :is(table.listagem td[data-label], table.visualizacao td[data-label]) {
     border-bottom: 0 !important;
+  }
+
+  html[data-sigaa-ux-theme] body:is(.sigaa-ux-extensao-active:not(.sigaa-ux-extensao-view-active), .sigaa-ux-extensao-documentos-active, .sigaa-ux-monitoria-projetos-active) #conteudo .sigaa-ux-table-scroll,
+  html[data-sigaa-ux-theme] body:is(.sigaa-ux-extensao-active:not(.sigaa-ux-extensao-view-active), .sigaa-ux-extensao-documentos-active, .sigaa-ux-monitoria-projetos-active) #conteudo table.listagem,
+  html[data-sigaa-ux-theme] body:is(.sigaa-ux-extensao-active:not(.sigaa-ux-extensao-view-active), .sigaa-ux-extensao-documentos-active, .sigaa-ux-monitoria-projetos-active) #conteudo table.listagem thead,
+  html[data-sigaa-ux-theme] body:is(.sigaa-ux-extensao-active:not(.sigaa-ux-extensao-view-active), .sigaa-ux-extensao-documentos-active, .sigaa-ux-monitoria-projetos-active) #conteudo table.listagem tbody,
+  html[data-sigaa-ux-theme] body:is(.sigaa-ux-extensao-documentos-active, .sigaa-ux-monitoria-projetos-active) #conteudo table.listagem tr.sigaa-ux-group-row {
+    background: transparent !important;
+    background-color: transparent !important;
+    border: 0 !important;
+  }
+
+  html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-extensao-active:not(.sigaa-ux-extensao-view-active) #conteudo table.listagem tbody tr {
+    background: #000000 !important;
+    background-color: #000000 !important;
+    border: 1.5px solid #ffffff !important;
   }
 }
 

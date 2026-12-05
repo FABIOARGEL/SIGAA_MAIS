@@ -8,6 +8,7 @@ html.sigaa-ux-document {
   min-width: 0 !important;
   overflow-x: hidden !important;
   -webkit-text-size-adjust: 100% !important;
+  font-family: var(--sigaa-ux-font) !important;
 }
 
 body.sigaa-ux-discente-active,
@@ -25,18 +26,15 @@ body.sigaa-ux-active {
   line-height: 1.5 !important;
 }
 
-body.sigaa-ux-discente-active *,
-body.sigaa-ux-discente-active *::before,
-body.sigaa-ux-discente-active *::after,
-body.sigaa-ux-ava-active *,
-body.sigaa-ux-ava-active *::before,
-body.sigaa-ux-ava-active *::after,
-body.sigaa-ux-active *,
-body.sigaa-ux-active *::before,
-body.sigaa-ux-active *::after,
-html.sigaa-ux-document body.sigaa-ux-active #cabecalho,
-html.sigaa-ux-document body.sigaa-ux-active #info-sistema.sigaa-ux-system-header,
-html.sigaa-ux-document body.sigaa-ux-active #painel-usuario.sigaa-ux-user-panel {
+html.sigaa-ux-document body:is(.sigaa-ux-discente-active, .sigaa-ux-ava-active, .sigaa-ux-active) *,
+html.sigaa-ux-document body:is(.sigaa-ux-discente-active, .sigaa-ux-ava-active, .sigaa-ux-active) *::before,
+html.sigaa-ux-document body:is(.sigaa-ux-discente-active, .sigaa-ux-ava-active, .sigaa-ux-active) *::after,
+html.sigaa-ux-document body:is(.sigaa-ux-discente-active, .sigaa-ux-ava-active, .sigaa-ux-active) *::placeholder,
+html.sigaa-ux-document body:is(.sigaa-ux-discente-active, .sigaa-ux-ava-active, .sigaa-ux-active) :is(input, select, textarea, button, font[face], [style*="font-family"]),
+html.sigaa-ux-document body:is(.sigaa-ux-discente-active, .sigaa-ux-ava-active, .sigaa-ux-active) :is(#container, #cabecalho, #info-sistema, #painel-usuario, #menu-dropdown, #conteudo, #portal-docente, #main-docente, #perfil-docente, #rodape, #baseLayout, #barraEsquerda),
+html.sigaa-ux-document body:is(.sigaa-ux-discente-active, .sigaa-ux-ava-active, .sigaa-ux-active) :is(#container, #cabecalho, #info-sistema, #painel-usuario, #menu-dropdown, #conteudo, #portal-docente, #main-docente, #perfil-docente, #rodape, #baseLayout, #barraEsquerda) *,
+html.sigaa-ux-document body:is(.sigaa-ux-discente-active, .sigaa-ux-ava-active, .sigaa-ux-active) :is(#container, #cabecalho, #info-sistema, #painel-usuario, #menu-dropdown, #conteudo, #portal-docente, #main-docente, #perfil-docente, #rodape, #baseLayout, #barraEsquerda) *::before,
+html.sigaa-ux-document body:is(.sigaa-ux-discente-active, .sigaa-ux-ava-active, .sigaa-ux-active) :is(#container, #cabecalho, #info-sistema, #painel-usuario, #menu-dropdown, #conteudo, #portal-docente, #main-docente, #perfil-docente, #rodape, #baseLayout, #barraEsquerda) *::after {
   box-sizing: border-box !important;
   font-family: var(--sigaa-ux-font) !important;
   font-variant-caps: normal !important;
@@ -88,8 +86,8 @@ body.sigaa-ux-ava-active canvas {
   align-items: center !important;
   gap: 12px !important;
   width: calc(100% - 2 * clamp(18px, 2.4vw, 38px)) !important;
-  max-width: 1200px !important;
-  margin: 0 auto 16px !important;
+  max-width: none !important;
+  margin: 16px auto 16px !important;
   padding: 12px 14px !important;
   border-radius: var(--sigaa-ux-radius-md) !important;
   box-shadow: var(--sigaa-ux-shadow-sm) !important;
@@ -216,7 +214,7 @@ body.sigaa-ux-discente-active #portal-docente > #painel-erros.sigaa-ux-alert {
 @media (max-width: 768px) {
   :is(body.sigaa-ux-discente-active, body.sigaa-ux-ava-active, body.sigaa-ux-active) #painel-erros.sigaa-ux-alert {
     width: calc(100% - 20px) !important;
-    margin: 0 auto 12px !important;
+    margin: 12px auto 12px !important;
     padding: 10px 12px !important;
     gap: 10px !important;
   }
@@ -573,4 +571,59 @@ body.sigaa-ux-discente-active #portal-docente > #painel-erros.sigaa-ux-alert {
 
 :is(body.sigaa-ux-discente-active, body.sigaa-ux-ava-active, body.sigaa-ux-active) .sigaa-ux-filter-collapse[hidden] {
   display: none !important;
+}
+
+/* ── Relatórios de impressão (#relatorio-container) no mobile sem alterar desktop/print ── */
+@media screen and (max-width: 768px) {
+  html:has(#relatorio-container, #relatorio-paisagem-container),
+  body:has(#relatorio-container, #relatorio-paisagem-container) {
+    width: 100% !important;
+    max-width: 100% !important;
+    min-width: 0 !important;
+    overflow-x: hidden !important;
+  }
+
+  #relatorio-container,
+  #relatorio-paisagem-container {
+    width: 100% !important;
+    max-width: 100% !important;
+    min-width: 0 !important;
+    padding: 8px 10px !important;
+    box-sizing: border-box !important;
+  }
+
+  #relatorio-container #relatorio-cabecalho,
+  #relatorio-container #relatorio,
+  #relatorio-container #relatorio-rodape,
+  #relatorio-paisagem-container #relatorio-cabecalho,
+  #relatorio-paisagem-container #relatorio,
+  #relatorio-paisagem-container #relatorio-rodape {
+    width: 100% !important;
+    max-width: 100% !important;
+    min-width: 0 !important;
+    box-sizing: border-box !important;
+  }
+
+  #relatorio-container #relatorio-cabecalho #texto,
+  #relatorio-paisagem-container #relatorio-cabecalho #texto {
+    width: auto !important;
+    float: none !important;
+    text-align: center !important;
+  }
+
+  #relatorio-container table.tabelaRelatorio,
+  #relatorio-container table.listagem,
+  #relatorio-paisagem-container table.tabelaRelatorio,
+  #relatorio-paisagem-container table.listagem {
+    width: 100% !important;
+    max-width: 100% !important;
+    table-layout: fixed !important;
+  }
+
+  #relatorio-container :is(th, td, p, div, span, a),
+  #relatorio-paisagem-container :is(th, td, p, div, span, a) {
+    max-width: 100% !important;
+    overflow-wrap: break-word !important;
+    word-break: break-word !important;
+  }
 }

@@ -2,6 +2,7 @@
    Variáveis CSS compartilhadas entre login e portal do discente.
    Não aplicar estilos aqui; apenas definir tokens. */
 
+html.sigaa-ux-document,
 body.sigaa-ux-discente-active,
 body.sigaa-ux-ava-active,
 body.sigaa-ux-active {
@@ -32,7 +33,7 @@ body.sigaa-ux-active {
   --sigaa-ux-info:         #0f6460;
 
   /* ── Tipografia institucional UFOPA ──────────────── */
-  --sigaa-ux-font:         Arial, sans-serif;
+  --sigaa-ux-font:         system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
   --sigaa-ux-size-xs:      calc(10px * var(--sigaa-ux-font-scale, 1));
   --sigaa-ux-size-sm:      calc(12px * var(--sigaa-ux-font-scale, 1));
   --sigaa-ux-size-base:    calc(13px * var(--sigaa-ux-font-scale, 1));

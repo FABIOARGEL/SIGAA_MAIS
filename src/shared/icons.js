@@ -72,6 +72,7 @@ window.SigaaUX.Icons = (() => {
     undo:        '<path d="M9 14 4 9l5-5"/><path d="M4 9h9a7 7 0 0 1 7 7v1"/>',
     cut:         '<circle cx="6" cy="18" r="3"/><circle cx="6" cy="6" r="3"/><path d="m8.1 8.1 12.4 12.4M14 10l6.5-6.5M8.1 15.9l3.4-3.4"/>',
     arrowLeft:   '<path d="M19 12H5"/><path d="m12 19-7-7 7-7"/>',
+    download:    '<path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/>',
     find:        '<circle cx="10.5" cy="10.5" r="6.5"/><path d="m15.5 15.5 5 5"/>',
     highlight:   '<path d="m9 11-6 6v3h9l3-3"/><path d="m14 4 6 6-4.6 4.6a2 2 0 0 1-2.8 0l-5.2-5.2a2 2 0 0 1 0-2.8L14 4Z"/><path d="M3 21h18"/>',
     listBulleted:'<path d="M9 6h11M9 12h11M9 18h11"/><circle cx="4.5" cy="6" r="1"/><circle cx="4.5" cy="12" r="1"/><circle cx="4.5" cy="18" r="1"/>',
