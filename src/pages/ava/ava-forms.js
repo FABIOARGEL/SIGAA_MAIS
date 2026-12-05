@@ -13,6 +13,41 @@ window.SigaaUX.AvaForms = (() => {
   const { safeQuery, safeQueryAll } = dom;
   const { makeIcon, makeSvg } = icons;
 
+  // Mapeia a barra do TinyMCE para o conjunto de ícones SVG dedicado (mce*).
+  const MCE_ICON_RULES = [
+    [/removeformat|limpar formata|remover formata/, "mceRemoveFormat"],
+    [/mce_bold|bold|negrito/, "mceBold"],
+    [/mce_italic|italic|itálico|italico/, "mceItalic"],
+    [/mce_underline|underline|sublinhado/, "mceUnderline"],
+    [/strikethrough|strike|tachado/, "mceStrike"],
+    [/mce_cut|recortar|cortar|(^|[^a-z])cut([^a-z]|$)/, "mceCut"],
+    [/mce_copy|copiar/, "mceCopy"],
+    [/mce_paste|colar|paste/, "mcePaste"],
+    [/mce_replace|replace|substituir/, "mceReplace"],
+    [/mce_search|search|buscar|localizar|procurar|find/, "mceFind"],
+    [/backcolor|hilitecolor|highlight|marca-texto|marcador|cor de fundo|realce/, "mceHighlight"],
+    [/forecolor|cor do texto|(^|[^a-z])cor([^a-z]|$)/, "mceTextColor"],
+    [/undo|desfazer/, "mceUndo"],
+    [/redo|refazer/, "mceRedo"],
+    [/justify.?left|esquerda/, "mceAlignLeft"],
+    [/justify.?center|centraliz|centro/, "mceAlignCenter"],
+    [/justify.?right|direita/, "mceAlignRight"],
+    [/justify.?full|justificar/, "mceAlignJustify"],
+    [/bullist|bullet|marcadores|n[ãa]o ordenada/, "mceBullets"],
+    [/numlist|numerada|ordenada/, "mceNumbers"],
+    [/mce_image|imagem|(^|[^a-z])image([^a-z]|$)/, "mceImage"],
+    [/mce_link|(^|[^a-z])link([^a-z]|$)|vincular/, "mceLink"],
+    [/mce_sub(?![a-z])|subscript|subscrito/, "mceSub"],
+    [/mce_sup(?![a-z])|superscript|sobrescrito/, "mceSup"],
+    [/charmap|caracter|special/, "mceSigma"]
+  ];
+
+  function resolveMceKey(label) {
+    const text = String(label || "").toLowerCase();
+    const match = MCE_ICON_RULES.find(([pattern]) => pattern.test(text));
+    return match ? match[1] : null;
+  }
+
   function resolveEditorIcon(element) {
     if (typeof element === "string") {
       const label = element.toLowerCase();
@@ -26,6 +61,8 @@ window.SigaaUX.AvaForms = (() => {
       element.getAttribute("src"),
       element.parentElement && element.parentElement.getAttribute("title")
     ].filter(Boolean).join(" ").toLowerCase();
+    const mceKey = resolveMceKey(label);
+    if (mceKey) return mceKey;
     if (/mce_bold|bold|negrito/.test(label)) return "bold";
     if (/mce_italic|italic|itálico|italico/.test(label)) return "italic";
     if (/mce_underline|underline|sublinhado/.test(label)) return "underline";
@@ -49,12 +86,13 @@ window.SigaaUX.AvaForms = (() => {
     if (/mce_sub\b|subscript|subscrito/.test(label)) return "subscript";
     if (/mce_sup\b|superscript|sobrescrito/.test(label)) return "superscript";
     if (/charmap|caracter|special-character/.test(label)) return "specialCharacter";
+    if (/mce_image|\bimage\b|imagem/.test(label)) return "image";
     if (/chevron|arrow|dropdown/.test(label)) return "chevronDown";
     return null;
   }
 
   function setEditorButtonState(button, key) {
-    if (/bold|italic|underline|strikethrough/.test(key)) {
+    if (/bold|italic|underline|strike/.test(String(key).toLowerCase())) {
       button.setAttribute("aria-pressed", String(
         button.classList.contains("mceButtonActive") ||
         button.classList.contains("mceActive") ||
@@ -73,7 +111,7 @@ window.SigaaUX.AvaForms = (() => {
 
     safeQueryAll(".mceOpen svg.sigaa-ux-ava-editor-icon", form).forEach((stray) => stray.remove());
 
-    safeQueryAll(".mceButton, .mceButtonEnabled, .mceButtonDisabled, .mceSplitButton .mceAction", form).forEach((button) => {
+    safeQueryAll(".mceButton, .mceButtonEnabled, .mceButtonDisabled, .mceSplitButton a.mceAction", form).forEach((button) => {
       if (button.classList.contains("mceOpen") || button.closest(".mceOpen, .mceListBox")) return;
       const label = button.getAttribute("title") ||
         button.getAttribute("aria-label") ||
@@ -82,17 +120,16 @@ window.SigaaUX.AvaForms = (() => {
       if (label && !button.hasAttribute("aria-label")) button.setAttribute("aria-label", label);
       if (label && !button.hasAttribute("title")) button.setAttribute("title", label);
       button.classList.add("sigaa-ux-ava-editor-button");
+      if (safeQuery(".sigaa-ux-ava-editor-icon", button)) return;
       const legacyIcon = safeQuery(".mceIcon", button);
       if (legacyIcon) {
-        if (!safeQuery(":scope > .sigaa-ux-ava-editor-icon", legacyIcon)) {
-          const key = resolveEditorIcon(`${button.className} ${legacyIcon.className} ${label}`);
-          if (key) {
-            const svg = makeSvg(key, "sigaa-ux-ava-editor-icon");
-            svg.setAttribute("aria-hidden", "true");
-            legacyIcon.appendChild(svg);
-            legacyIcon.classList.add("sigaa-ux-ava-editor-icon-host");
-            setEditorButtonState(button, key);
-          }
+        const key = resolveEditorIcon(`${button.className} ${legacyIcon.className} ${label}`);
+        if (key) {
+          const svg = makeSvg(key, "sigaa-ux-ava-editor-icon");
+          svg.setAttribute("aria-hidden", "true");
+          legacyIcon.appendChild(svg);
+          legacyIcon.classList.add("sigaa-ux-ava-editor-icon-host");
+          setEditorButtonState(button, key);
         }
         safeQueryAll("img", button).forEach((image) => {
           image.setAttribute("aria-hidden", "true");
@@ -100,7 +137,6 @@ window.SigaaUX.AvaForms = (() => {
         });
         return;
       }
-      if (safeQuery(":scope > .sigaa-ux-ava-editor-icon", button)) return;
       const key = resolveEditorIcon(`${button.className} ${label}`);
       if (!key) return;
       const svg = makeSvg(key, "sigaa-ux-ava-editor-icon");
@@ -115,8 +151,8 @@ window.SigaaUX.AvaForms = (() => {
 
     safeQueryAll(".mceIcon", form).forEach((icon) => {
       if (icon.closest(".mceOpen, .mceListBox")) return;
-      const button = icon.closest(".mceButton, .mceButtonEnabled, .mceButtonDisabled, .mceSplitButton .mceAction");
-      if (!button || safeQuery(":scope > .sigaa-ux-ava-editor-icon", icon)) return;
+      const button = icon.closest(".mceButton, .mceButtonEnabled, .mceButtonDisabled, .mceSplitButton a.mceAction");
+      if (!button || safeQuery(".sigaa-ux-ava-editor-icon", button)) return;
       const key = resolveEditorIcon(`${button.className} ${icon.className} ${button.getAttribute("title") || ""}`);
       if (!key) return;
       const svg = makeSvg(key, "sigaa-ux-ava-editor-icon");
@@ -125,10 +161,43 @@ window.SigaaUX.AvaForms = (() => {
       icon.classList.add("sigaa-ux-ava-editor-icon-host");
     });
 
+    const syncIframeTheme = (iframe) => {
+      const theme = document.documentElement.getAttribute("data-sigaa-ux-theme") || "light";
+      const bg = theme === "high-contrast" ? "#000000" : theme === "dark" ? "#2b2d31" : "#ffffff";
+      const fg = theme === "high-contrast" ? "#ffffff" : theme === "dark" ? "#f2f3f5" : "#1c1c1c";
+      try {
+        const doc = iframe.contentDocument;
+        if (!doc || !doc.body) return;
+        doc.body.style.backgroundColor = bg;
+        doc.body.style.color = fg;
+        doc.body.style.fontFamily = 'system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif';
+        doc.body.style.fontSize = "13px";
+        doc.body.style.lineHeight = "1.55";
+        doc.body.style.padding = "10px 12px";
+      } catch (_) {
+        // Ignora caso o iframe ainda esteja carregando
+      }
+    };
+
     safeQueryAll(".mceIframeContainer iframe", form).forEach((iframe) => {
       iframe.classList.add("sigaa-ux-ava-editor-frame");
       if (!iframe.hasAttribute("title")) iframe.setAttribute("title", "Área de edição do perfil da turma");
+      syncIframeTheme(iframe);
+      if (iframe.dataset.sigaaUxThemeBound !== "1") {
+        iframe.dataset.sigaaUxThemeBound = "1";
+        iframe.addEventListener("load", () => syncIframeTheme(iframe));
+      }
     });
+
+    if (document.documentElement.dataset.sigaaUxMceThemeObs !== "1") {
+      document.documentElement.dataset.sigaaUxMceThemeObs = "1";
+      new MutationObserver(() => {
+        safeQueryAll(".mceIframeContainer iframe").forEach(syncIframeTheme);
+      }).observe(document.documentElement, {
+        attributes: true,
+        attributeFilter: ["data-sigaa-ux-theme"]
+      });
+    }
   }
 
   function decorateAttendanceMap(form, page) {
@@ -226,6 +295,7 @@ window.SigaaUX.AvaForms = (() => {
   }
 
   return {
-    decorateFormControls
+    decorateFormControls,
+    decorateTinyMce: decorateProfileEditor
   };
 })();
