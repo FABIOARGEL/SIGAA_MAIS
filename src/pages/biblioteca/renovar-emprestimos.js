@@ -164,7 +164,10 @@
       table.querySelectorAll("tbody tr").forEach((row) => {
         if (row.closest("table") !== table) return;
         const cells = Array.from(row.children).filter((el) => el.tagName === "TD");
-        if (cells.length === 0) return;
+        if (cells.length === 0) {
+          if (!row.querySelector("th, td, input, a, button")) row.remove();
+          return;
+        }
 
         cells.forEach((cell, idx) => {
           if (cell.querySelector('input[type="checkbox"]')) {

@@ -1,0 +1,364 @@
+/* SIGAA MAIS — Biblioteca · Busca de Artigos (Tablet e Mobile)
+   Extraído de busca-artigos.css para modularização. */
+
+/* ── 9. Responsivo (Tablet e Mobile) ────────────────────────────────────────── */
+@media (max-width: 1120px) {
+  body.sigaa-ux-biblioteca-artigos-active #painel-usuario.sigaa-ux-user-panel {
+    grid-template-columns: minmax(0, 1fr) !important;
+    grid-template-areas: "identity" "actions" !important;
+    gap: 12px !important;
+  }
+
+  body.sigaa-ux-biblioteca-artigos-active .sigaa-ux-user-actions ul {
+    justify-content: flex-start !important;
+  }
+}
+
+@media (max-width: 768px) {
+  body.sigaa-ux-biblioteca-artigos-active #conteudo {
+    padding: 14px 0 20px !important;
+  }
+
+  body.sigaa-ux-biblioteca-artigos-active #painel-erros,
+  body.sigaa-ux-biblioteca-artigos-active #conteudo > h2,
+  body.sigaa-ux-biblioteca-artigos-active #conteudo .descricaoOperacao.sigaa-ux-operation-notice,
+  body.sigaa-ux-biblioteca-artigos-active #formBuscaInternaArtigos.sigaa-ux-artigos-form,
+  body.sigaa-ux-biblioteca-artigos-active .sigaa-ux-back-bar {
+    width: calc(100% - 24px) !important;
+  }
+
+  body.sigaa-ux-biblioteca-artigos-active #conteudo > h2 {
+    padding: 12px 14px !important;
+    font-size: var(--sigaa-ux-size-md)!important;
+    margin-bottom: 14px !important;
+  }
+
+  body.sigaa-ux-biblioteca-artigos-active #painel-usuario.sigaa-ux-user-panel {
+    padding: 12px !important;
+  }
+
+  body.sigaa-ux-biblioteca-artigos-active .sigaa-ux-user-action-link {
+    min-height: 38px !important;
+  }
+
+  /* Formulário empilhado no mobile */
+  body.sigaa-ux-biblioteca-artigos-active #formBuscaInternaArtigos table.formulario,
+  body.sigaa-ux-biblioteca-artigos-active #formBuscaInternaArtigos table.formulario > tbody,
+  body.sigaa-ux-biblioteca-artigos-active #formBuscaInternaArtigos table.formulario > tfoot {
+    display: block !important;
+    width: 100% !important;
+  }
+
+  body.sigaa-ux-biblioteca-artigos-active #formBuscaInternaArtigos table.formulario > caption {
+    display: block !important;
+    width: 100% !important;
+    padding: 12px 14px !important;
+    box-sizing: border-box !important;
+  }
+
+  body.sigaa-ux-biblioteca-artigos-active #formBuscaInternaArtigos table.formulario > tbody > tr {
+    display: flex !important;
+    flex-wrap: wrap !important;
+    align-items: center !important;
+    width: 100% !important;
+    border-bottom: 1px solid var(--sigaa-ux-line) !important;
+    box-sizing: border-box !important;
+  }
+
+  body.sigaa-ux-biblioteca-artigos-active #formBuscaInternaArtigos table.formulario > tbody > tr:last-child {
+    border-bottom: 0 !important;
+  }
+
+  body.sigaa-ux-biblioteca-artigos-active #formBuscaInternaArtigos table.formulario th,
+  body.sigaa-ux-biblioteca-artigos-active #formBuscaInternaArtigos table.formulario td {
+    border-bottom: 0 !important;
+  }
+
+  body.sigaa-ux-biblioteca-artigos-active #formBuscaInternaArtigos td.sigaa-ux-check-cell {
+    flex: 0 0 auto !important;
+    width: auto !important;
+    padding: 10px 6px 4px 14px !important;
+  }
+
+  body.sigaa-ux-biblioteca-artigos-active #formBuscaInternaArtigos td.sigaa-ux-check-cell + th {
+    flex: 1 1 0 !important;
+    width: auto !important;
+    padding: 10px 14px 4px 4px !important;
+  }
+
+  body.sigaa-ux-biblioteca-artigos-active #formBuscaInternaArtigos table.formulario > tbody > tr > td:first-child:empty {
+    display: none !important;
+  }
+
+  body.sigaa-ux-biblioteca-artigos-active #formBuscaInternaArtigos table.formulario > tbody > tr > td:first-child:not(.sigaa-ux-check-cell) + th {
+    flex: 1 1 100% !important;
+    width: 100% !important;
+    padding: 10px 14px 4px !important;
+  }
+
+  body.sigaa-ux-biblioteca-artigos-active #formBuscaInternaArtigos table.formulario > tbody > tr > td:not(.sigaa-ux-check-cell) {
+    flex: 1 1 100% !important;
+    width: 100% !important;
+    padding: 4px 14px 12px !important;
+  }
+
+  body.sigaa-ux-biblioteca-artigos-active #formBuscaInternaArtigos input[type="text"],
+  body.sigaa-ux-biblioteca-artigos-active #formBuscaInternaArtigos select {
+    max-width: 100% !important;
+    min-height: 44px !important;
+  }
+
+  body.sigaa-ux-biblioteca-artigos-active #formBuscaInternaArtigos table.formulario tfoot tr {
+    display: block !important;
+    width: 100% !important;
+  }
+
+  body.sigaa-ux-biblioteca-artigos-active #formBuscaInternaArtigos table.formulario tfoot td {
+    display: flex !important;
+    flex-direction: column !important;
+    gap: 10px !important;
+    width: 100% !important;
+    padding: 14px !important;
+  }
+
+  body.sigaa-ux-biblioteca-artigos-active .sigaa-ux-btn {
+    width: 100% !important;
+    min-height: 44px !important;
+    margin: 0 !important;
+  }
+
+  /* Resultados em cards compactos no mobile */
+  body.sigaa-ux-biblioteca-artigos-active .sigaa-ux-table-scroll,
+  body.sigaa-ux-biblioteca-artigos-active #conteudo table.listagem,
+  body.sigaa-ux-biblioteca-artigos-active #conteudo table.listagem > tbody,
+  html[data-sigaa-ux-theme="dark"] body.sigaa-ux-biblioteca-artigos-active #conteudo table.listagem,
+  html[data-sigaa-ux-theme="dark"] body.sigaa-ux-biblioteca-artigos-active #conteudo table.listagem > tbody,
+  html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-biblioteca-artigos-active #conteudo table.listagem,
+  html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-biblioteca-artigos-active #conteudo table.listagem > tbody {
+    overflow: visible !important;
+    border: 0 !important;
+    border-radius: 0 !important;
+    background: transparent !important;
+    background-color: transparent !important;
+    box-shadow: none !important;
+  }
+
+  body.sigaa-ux-biblioteca-artigos-active #conteudo table.listagem {
+    display: block !important;
+    width: 100% !important;
+  }
+
+  body.sigaa-ux-biblioteca-artigos-active #conteudo table.listagem > caption {
+    display: block !important;
+    width: 100% !important;
+    padding: 12px 14px !important;
+    border-radius: var(--sigaa-ux-radius-md) !important;
+    font-size: var(--sigaa-ux-size-sm)!important;
+    box-sizing: border-box !important;
+    margin-bottom: 10px !important;
+  }
+
+  body.sigaa-ux-biblioteca-artigos-active #conteudo table.listagem thead {
+    display: none !important;
+  }
+
+  body.sigaa-ux-biblioteca-artigos-active #conteudo table.listagem > tbody {
+    display: flex !important;
+    flex-direction: column !important;
+    width: 100% !important;
+  }
+
+  body.sigaa-ux-biblioteca-artigos-active #conteudo table.listagem > tbody > tr.sigaa-ux-article-row {
+    display: grid !important;
+    grid-template-columns: minmax(0, 1fr) !important;
+    grid-template-areas:
+      "title"
+      "author"
+      "keywords"
+      "actions" !important;
+    width: 100% !important;
+    margin-bottom: 12px !important;
+    padding: 12px 14px !important;
+    border: 1px solid var(--sigaa-ux-line) !important;
+    border-radius: var(--sigaa-ux-radius-lg) !important;
+    background: var(--sigaa-ux-surface) !important;
+    box-shadow: var(--sigaa-ux-shadow-sm) !important;
+    box-sizing: border-box !important;
+    gap: 6px !important;
+  }
+
+  body.sigaa-ux-biblioteca-artigos-active #conteudo table.listagem > tbody > tr.sigaa-ux-article-row > td {
+    display: block !important;
+    width: auto !important;
+    min-width: 0 !important;
+    max-width: 100% !important;
+    padding: 0 !important;
+    border: 0 !important;
+    background: transparent !important;
+    background-color: transparent !important;
+    box-shadow: none !important;
+    text-align: left !important;
+    white-space: normal !important;
+    overflow-wrap: break-word !important;
+  }
+
+  body.sigaa-ux-biblioteca-artigos-active #conteudo table.listagem > tbody > tr.sigaa-ux-article-row > td.sigaa-ux-col-title {
+    grid-area: title !important;
+    font-size: var(--sigaa-ux-size-base)!important;
+    font-weight: 700 !important;
+    line-height: 1.35 !important;
+  }
+
+  body.sigaa-ux-biblioteca-artigos-active #conteudo table.listagem > tbody > tr.sigaa-ux-article-row > td.sigaa-ux-col-author {
+    grid-area: author !important;
+    display: flex !important;
+    flex-wrap: wrap !important;
+    gap: 4px !important;
+    font-size: var(--sigaa-ux-size-sm)!important;
+    color: var(--sigaa-ux-muted) !important;
+  }
+
+  body.sigaa-ux-biblioteca-artigos-active #conteudo table.listagem > tbody > tr.sigaa-ux-article-row > td.sigaa-ux-col-author::before {
+    content: "Autor:" !important;
+    font-weight: 600 !important;
+  }
+
+  body.sigaa-ux-biblioteca-artigos-active #conteudo table.listagem > tbody > tr.sigaa-ux-article-row > td.sigaa-ux-col-keywords {
+    grid-area: keywords !important;
+    display: flex !important;
+    flex-direction: row !important;
+    flex-wrap: wrap !important;
+    align-items: center !important;
+    gap: 6px !important;
+    padding-top: 4px !important;
+  }
+
+  body.sigaa-ux-biblioteca-artigos-active #conteudo table.listagem > tbody > tr.sigaa-ux-article-row > td.sigaa-ux-col-keywords span {
+    white-space: normal !important;
+    max-width: 100% !important;
+  }
+
+  body.sigaa-ux-biblioteca-artigos-active .sigaa-ux-title-link {
+    display: inline-block !important;
+    min-height: 0 !important;
+    padding: 0 !important;
+    font-size: var(--sigaa-ux-size-base)!important;
+    font-weight: 700 !important;
+    line-height: 1.35 !important;
+  }
+
+  body.sigaa-ux-biblioteca-artigos-active #conteudo table.listagem > tbody > tr.sigaa-ux-details-row {
+    display: block !important;
+    width: 100% !important;
+    margin-bottom: 12px !important;
+    border: 1px solid var(--sigaa-ux-line) !important;
+    border-top: 1px solid var(--sigaa-ux-line) !important;
+    border-radius: 0 0 var(--sigaa-ux-radius-lg) var(--sigaa-ux-radius-lg) !important;
+    background: var(--sigaa-ux-surface) !important;
+    box-shadow: var(--sigaa-ux-shadow-sm) !important;
+    box-sizing: border-box !important;
+  }
+
+  body.sigaa-ux-biblioteca-artigos-active #conteudo table.listagem > tbody > tr.sigaa-ux-details-row > td {
+    display: block !important;
+    width: 100% !important;
+    padding: 10px 14px !important;
+    border: 0 !important;
+    background: transparent !important;
+    box-sizing: border-box !important;
+  }
+
+  body.sigaa-ux-biblioteca-artigos-active #conteudo table.listagem > tbody > tr.sigaa-ux-article-row > td.sigaa-ux-col-action {
+    grid-area: actions !important;
+    width: 100% !important;
+    padding-top: 8px !important;
+    margin-top: 4px !important;
+    border-top: 1px solid var(--sigaa-ux-line) !important;
+    text-align: center !important;
+  }
+
+  body.sigaa-ux-biblioteca-artigos-active .sigaa-ux-details-link {
+    width: 100% !important;
+    min-height: 44px !important;
+    box-sizing: border-box !important;
+  }
+
+  body.sigaa-ux-biblioteca-artigos-active #conteudo table.listagem > tfoot,
+  body.sigaa-ux-biblioteca-artigos-active #conteudo table.listagem > tfoot > tr,
+  body.sigaa-ux-biblioteca-artigos-active #conteudo table.listagem > tfoot > tr > td {
+    display: block !important;
+    width: 100% !important;
+    box-sizing: border-box !important;
+  }
+
+  body.sigaa-ux-biblioteca-artigos-active #conteudo table.listagem > tfoot > tr > td {
+    border: 1px solid var(--sigaa-ux-line) !important;
+    border-radius: var(--sigaa-ux-radius-md) !important;
+  }
+
+  /* Modal empilhado e rolável acima da barra inferior no mobile */
+  body.sigaa-ux-biblioteca-artigos-active .ui-dialog {
+    top: 12px !important;
+    left: 12px !important;
+    right: 12px !important;
+    bottom: auto !important;
+    transform: none !important;
+    width: calc(100vw - 24px) !important;
+    max-width: calc(100vw - 24px) !important;
+    max-height: calc(100dvh - 92px) !important;
+    z-index: 12000 !important;
+  }
+
+  body.sigaa-ux-biblioteca-artigos-active .ui-dialog .ui-dialog-content {
+    width: 100% !important;
+    height: auto !important;
+    max-height: calc(100dvh - 156px) !important;
+    padding: 12px !important;
+    overflow-y: auto !important;
+    overflow-x: hidden !important;
+    box-sizing: border-box !important;
+  }
+
+  body.sigaa-ux-biblioteca-artigos-active .ui-dialog table.visualizacao,
+  body.sigaa-ux-biblioteca-artigos-active .ui-dialog table.visualizacao > tbody,
+  body.sigaa-ux-biblioteca-artigos-active .ui-dialog table.visualizacao > tbody > tr {
+    display: block !important;
+    width: 100% !important;
+    box-sizing: border-box !important;
+  }
+
+  body.sigaa-ux-biblioteca-artigos-active .ui-dialog table.visualizacao th,
+  body.sigaa-ux-biblioteca-artigos-active .ui-dialog table.visualizacao td {
+    display: block !important;
+    width: 100% !important;
+    box-sizing: border-box !important;
+  }
+
+  body.sigaa-ux-biblioteca-artigos-active .ui-dialog table.visualizacao th {
+    padding: 8px 12px 4px !important;
+    border-bottom: 0 !important;
+    font-size: var(--sigaa-ux-size-sm)!important;
+    text-transform: uppercase !important;
+    letter-spacing: 0.02em !important;
+  }
+
+  body.sigaa-ux-biblioteca-artigos-active .ui-dialog table.visualizacao td {
+    padding: 4px 12px 10px !important;
+  }
+
+  body.sigaa-ux-biblioteca-artigos-active .sigaa-ux-back-link {
+    width: 100% !important;
+    min-height: 44px !important;
+  }
+
+  body.sigaa-ux-biblioteca-artigos-active .sigaa-ux-table-scroll,
+  body.sigaa-ux-biblioteca-artigos-active #conteudo table.listagem,
+  body.sigaa-ux-biblioteca-artigos-active #conteudo table.listagem > tbody,
+  body.sigaa-ux-biblioteca-artigos-active #conteudo table.listagem > tbody > tr.linhaPar td,
+  body.sigaa-ux-biblioteca-artigos-active #conteudo table.listagem > tbody > tr.linhaImpar td {
+    background: transparent !important;
+    background-color: transparent !important;
+    border: 0 !important;
+    box-shadow: none !important;
+  }
+}

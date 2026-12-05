@@ -141,7 +141,35 @@
       btn.classList.add("sigaa-ux-btn", "sigaa-ux-btn-secondary");
     });
 
-    root.querySelectorAll("table.listagem, table.subFormulario").forEach((table) => {
+    root.querySelectorAll("table.formulario > tbody > tr").forEach((row) => {
+      if (row.closest("table")?.classList.contains("subFormulario")) return;
+      const th = row.querySelector(":scope > th:not([colspan='2'])");
+      const sel = row.querySelector(":scope > td select");
+      if (th && sel) {
+        row.classList.add("sigaa-ux-select-row");
+        if (!sel.getAttribute("aria-label")) {
+          const label = (th.textContent || "").replace(/\s+/g, " ").replace(/:\s*$/, "").trim();
+          if (label) sel.setAttribute("aria-label", label);
+        }
+      } else if (row.querySelector(":scope > td[colspan='2']")) {
+        row.classList.add("sigaa-ux-full-row");
+      } else if (row.querySelector(":scope > th[colspan='2']")) {
+        row.classList.add("sigaa-ux-banner-row");
+      }
+    });
+
+    const colClasses = [
+      "sigaa-ux-col-tipo-emp",
+      "sigaa-ux-col-status",
+      "sigaa-ux-col-tipo-mat",
+      "sigaa-ux-col-qtd",
+      "sigaa-ux-col-prazo",
+      "sigaa-ux-col-unidade",
+      "sigaa-ux-col-renov"
+    ];
+
+    root.querySelectorAll("tr.sigaa-ux-full-row table, table.listagem, table.subFormulario").forEach((table) => {
+      table.classList.add("sigaa-ux-politicas-table");
       if (!table.closest(".sigaa-ux-table-scroll")) {
         const wrapper = document.createElement("div");
         wrapper.className = "sigaa-ux-table-scroll";
@@ -149,17 +177,22 @@
         wrapper.appendChild(table);
       }
 
-      const headers = Array.from(table.querySelectorAll("thead th")).map((th) =>
+      const headers = Array.from(table.querySelectorAll("thead th, tbody > tr:first-child > th")).map((th) =>
         (th.textContent || "").replace(/\s+/g, " ").trim()
       );
 
       table.querySelectorAll("tbody tr").forEach((row) => {
         if (row.closest("table") !== table) return;
         const cells = Array.from(row.children).filter((el) => el.tagName === "TD");
+        if (cells.length === 0) {
+          if (!row.querySelector("th, td, input, a, button")) row.remove();
+          return;
+        }
         cells.forEach((cell, idx) => {
           if (headers[idx] && !cell.getAttribute("data-label")) {
             cell.setAttribute("data-label", headers[idx]);
           }
+          if (colClasses[idx]) cell.classList.add(colClasses[idx]);
         });
       });
     });

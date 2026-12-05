@@ -425,6 +425,24 @@ body.sigaa-ux-biblioteca-perfil-interesse-active .sigaa-ux-operation-notice tabl
   text-align: left !important;
 }
 
+html[data-sigaa-ux-theme="dark"] body.sigaa-ux-biblioteca-perfil-interesse-active .sigaa-ux-operation-notice table.sigaa-ux-info-box > caption,
+html[data-sigaa-ux-theme="dark"] body.sigaa-ux-biblioteca-perfil-interesse-active .ui-panel-titlebar,
+html[data-sigaa-ux-theme="dark"] body.sigaa-ux-biblioteca-perfil-interesse-active table.subFormulario > caption {
+  background: var(--sigaa-ux-surface-soft) !important;
+  background-color: var(--sigaa-ux-surface-soft) !important;
+  color: #f2f3f5 !important;
+  border-color: var(--sigaa-ux-line) !important;
+}
+
+html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-biblioteca-perfil-interesse-active .sigaa-ux-operation-notice table.sigaa-ux-info-box > caption,
+html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-biblioteca-perfil-interesse-active .ui-panel-titlebar,
+html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-biblioteca-perfil-interesse-active table.subFormulario > caption {
+  background: #000000 !important;
+  background-color: #000000 !important;
+  color: #ffd60a !important;
+  border-color: #ffffff !important;
+}
+
 body.sigaa-ux-biblioteca-perfil-interesse-active .sigaa-ux-operation-notice table.sigaa-ux-info-box td {
   padding: 12px 14px !important;
 }
@@ -590,6 +608,38 @@ body.sigaa-ux-biblioteca-perfil-interesse-active table.subFormulario > caption >
 body.sigaa-ux-biblioteca-perfil-interesse-active table.subFormulario > tbody > tr > td {
   padding: 14px !important;
   text-align: left !important;
+  background: transparent !important;
+  background-color: transparent !important;
+}
+
+body.sigaa-ux-biblioteca-perfil-interesse-active #tablePerfilInteresseUsuario table.subFormulario div[style*="color:red"],
+body.sigaa-ux-biblioteca-perfil-interesse-active #tablePerfilInteresseUsuario table.subFormulario div[style*="color: red"] {
+  color: var(--sigaa-ux-muted) !important;
+  font-size: var(--sigaa-ux-size-base)!important;
+  font-weight: 600 !important;
+  padding: 6px 0 !important;
+}
+
+body.sigaa-ux-biblioteca-perfil-interesse-active #tablePerfilInteresseUsuario.formulario > tfoot,
+body.sigaa-ux-biblioteca-perfil-interesse-active #tablePerfilInteresseUsuario.formulario > tfoot > tr,
+body.sigaa-ux-biblioteca-perfil-interesse-active #tablePerfilInteresseUsuario.formulario > tfoot > tr > td,
+html[data-sigaa-ux-theme="dark"] body.sigaa-ux-biblioteca-perfil-interesse-active #tablePerfilInteresseUsuario.formulario > tfoot,
+html[data-sigaa-ux-theme="dark"] body.sigaa-ux-biblioteca-perfil-interesse-active #tablePerfilInteresseUsuario.formulario > tfoot > tr,
+html[data-sigaa-ux-theme="dark"] body.sigaa-ux-biblioteca-perfil-interesse-active #tablePerfilInteresseUsuario.formulario > tfoot > tr > td {
+  background: var(--sigaa-ux-surface-soft) !important;
+  background-color: var(--sigaa-ux-surface-soft) !important;
+}
+
+body.sigaa-ux-biblioteca-perfil-interesse-active #tablePerfilInteresseUsuario.formulario > tfoot > tr > td {
+  padding: 14px 16px !important;
+  border-top: 1px solid var(--sigaa-ux-line) !important;
+}
+
+html[data-sigaa-ux-theme="dark"] body.sigaa-ux-biblioteca-perfil-interesse-active .sigaa-ux-help-icon,
+html[data-sigaa-ux-theme="dark"] body.sigaa-ux-biblioteca-perfil-interesse-active .sigaa-ux-back-icon,
+html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-biblioteca-perfil-interesse-active .sigaa-ux-help-icon,
+html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-biblioteca-perfil-interesse-active .sigaa-ux-back-icon {
+  color: #ffffff !important;
 }
 
 /* Campos de texto, select e checkboxes */

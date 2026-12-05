@@ -1,0 +1,183 @@
+/* SIGAA MAIS — Biblioteca · Meus Agendamentos (Tablet e Mobile)
+   Extraído de meus-agendamentos.css para modularização. */
+
+/* ── 6. Responsivo (Tablet e Mobile) ────────────────────────────────────────── */
+@media (max-width: 1120px) {
+  body.sigaa-ux-biblioteca-agendamentos-active #painel-usuario.sigaa-ux-user-panel {
+    grid-template-columns: minmax(0, 1fr) !important;
+    grid-template-areas: "identity" "actions" !important;
+    gap: 12px !important;
+  }
+
+  body.sigaa-ux-biblioteca-agendamentos-active .sigaa-ux-user-actions ul {
+    justify-content: flex-start !important;
+  }
+}
+
+@media (max-width: 768px) {
+  body.sigaa-ux-biblioteca-agendamentos-active #info-sistema.sigaa-ux-system-header {
+    padding: 12px !important;
+    gap: 10px !important;
+  }
+
+  body.sigaa-ux-biblioteca-agendamentos-active .sigaa-ux-brand-copy {
+    flex: 1 1 180px !important;
+    min-width: 0 !important;
+  }
+
+  body.sigaa-ux-biblioteca-agendamentos-active #info-sistema .dir.sigaa-ux-header-tools {
+    width: 100% !important;
+    justify-content: space-between !important;
+    margin-left: 0 !important;
+  }
+
+  body.sigaa-ux-biblioteca-agendamentos-active #conteudo {
+    padding: 14px 0 20px !important;
+  }
+
+  body.sigaa-ux-biblioteca-agendamentos-active #conteudo > h2,
+  body.sigaa-ux-biblioteca-agendamentos-active #conteudo > .descricaoOperacao.sigaa-ux-operation-notice,
+  body.sigaa-ux-biblioteca-agendamentos-active .sigaa-ux-agendamentos-form,
+  body.sigaa-ux-biblioteca-agendamentos-active .sigaa-ux-back-bar {
+    width: calc(100% - 24px) !important;
+  }
+
+  body.sigaa-ux-biblioteca-agendamentos-active #conteudo > h2 {
+    padding: 12px 14px !important;
+    font-size: var(--sigaa-ux-size-md)!important;
+    margin-bottom: 14px !important;
+  }
+
+  body.sigaa-ux-biblioteca-agendamentos-active #painel-usuario.sigaa-ux-user-panel {
+    padding: 12px !important;
+  }
+
+  body.sigaa-ux-biblioteca-agendamentos-active #info-usuario.sigaa-ux-user-info {
+    grid-template-columns: minmax(0, 1fr) !important;
+    grid-template-areas: "name" "unit" "semester" !important;
+    gap: 6px !important;
+  }
+
+  body.sigaa-ux-biblioteca-agendamentos-active .sigaa-ux-semester {
+    justify-self: start !important;
+  }
+
+  body.sigaa-ux-biblioteca-agendamentos-active .sigaa-ux-user-action-link {
+    min-height: 38px !important;
+  }
+
+  body.sigaa-ux-biblioteca-agendamentos-active .sigaa-ux-operation-notice {
+    padding: 14px !important;
+    margin-bottom: 14px !important;
+  }
+
+  body.sigaa-ux-biblioteca-agendamentos-active .sigaa-ux-operation-notice ul {
+    grid-template-columns: minmax(0, 1fr) !important;
+  }
+
+  body.sigaa-ux-biblioteca-agendamentos-active .sigaa-ux-action-legend {
+    justify-content: flex-start !important;
+    padding: 10px 12px !important;
+  }
+
+  body.sigaa-ux-biblioteca-agendamentos-active .sigaa-ux-table-scroll {
+    overflow: visible !important;
+    box-shadow: none !important;
+  }
+
+  body.sigaa-ux-biblioteca-agendamentos-active #conteudo table.listagem {
+    display: block !important;
+    width: 100% !important;
+    border: 0 !important;
+    background: transparent !important;
+  }
+
+  body.sigaa-ux-biblioteca-agendamentos-active #conteudo table.listagem > caption {
+    display: block !important;
+    width: 100% !important;
+    padding: 12px 14px !important;
+    border-radius: var(--sigaa-ux-radius-md) !important;
+    font-size: var(--sigaa-ux-size-sm)!important;
+    box-sizing: border-box !important;
+    margin-bottom: 10px !important;
+  }
+
+  body.sigaa-ux-biblioteca-agendamentos-active #conteudo table.listagem thead {
+    display: none !important;
+  }
+
+  body.sigaa-ux-biblioteca-agendamentos-active #conteudo table.listagem > tbody {
+    display: flex !important;
+    flex-direction: column !important;
+    gap: 10px !important;
+    width: 100% !important;
+  }
+
+  body.sigaa-ux-biblioteca-agendamentos-active #conteudo table.listagem > tbody > tr {
+    display: flex !important;
+    flex-wrap: wrap !important;
+    width: 100% !important;
+    padding: 12px 14px !important;
+    border: 1px solid var(--sigaa-ux-line) !important;
+    border-radius: var(--sigaa-ux-radius-md) !important;
+    background: var(--sigaa-ux-surface) !important;
+    box-shadow: var(--sigaa-ux-shadow-sm) !important;
+    box-sizing: border-box !important;
+    gap: 8px !important;
+  }
+
+  body.sigaa-ux-biblioteca-agendamentos-active #conteudo table.listagem > tbody > tr > td {
+    display: flex !important;
+    flex-direction: column !important;
+    flex: 1 1 100% !important;
+    width: 100% !important;
+    padding: 4px 0 !important;
+    border-bottom: 0 !important;
+    background: transparent !important;
+    text-align: left !important;
+  }
+
+  body.sigaa-ux-biblioteca-agendamentos-active #conteudo table.listagem > tbody > tr.sigaa-ux-empty-row > td.sigaa-ux-empty-cell {
+    text-align: center !important;
+    padding: 16px 8px !important;
+  }
+
+  body.sigaa-ux-biblioteca-agendamentos-active #conteudo table.listagem > tbody > tr > td[data-label]::before {
+    content: attr(data-label);
+    font-size: var(--sigaa-ux-size-sm)!important;
+    font-weight: 700 !important;
+    text-transform: uppercase !important;
+    letter-spacing: 0.03em !important;
+    color: var(--sigaa-ux-muted) !important;
+    margin-bottom: 2px !important;
+  }
+
+  body.sigaa-ux-biblioteca-agendamentos-active .sigaa-ux-cell-actions {
+    flex-direction: row !important;
+    flex-wrap: wrap !important;
+    gap: 8px !important;
+  }
+
+  body.sigaa-ux-biblioteca-agendamentos-active .sigaa-ux-view-action {
+    width: 44px !important;
+    height: 44px !important;
+    background: var(--sigaa-ux-surface-soft) !important;
+  }
+
+  body.sigaa-ux-biblioteca-agendamentos-active .sigaa-ux-btn,
+  body.sigaa-ux-biblioteca-agendamentos-active .sigaa-ux-back-link {
+    width: 100% !important;
+    min-height: 44px !important;
+  }
+
+  body.sigaa-ux-biblioteca-agendamentos-active .sigaa-ux-table-scroll,
+  body.sigaa-ux-biblioteca-agendamentos-active #conteudo table.listagem,
+  body.sigaa-ux-biblioteca-agendamentos-active #conteudo table.listagem > tbody,
+  body.sigaa-ux-biblioteca-agendamentos-active #conteudo table.listagem > tbody > tr.linhaPar td,
+  body.sigaa-ux-biblioteca-agendamentos-active #conteudo table.listagem > tbody > tr.linhaImpar td {
+    background: transparent !important;
+    background-color: transparent !important;
+    border: 0 !important;
+    box-shadow: none !important;
+  }
+}

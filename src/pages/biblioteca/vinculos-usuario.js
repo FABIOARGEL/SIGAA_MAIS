@@ -145,7 +145,17 @@
         if (!photo.getAttribute("alt")) photo.setAttribute("alt", "Foto do discente");
       }
       const detailsTable = profileTable.querySelector("td table");
-      if (detailsTable) detailsTable.classList.add("sigaa-ux-profile-details");
+      if (detailsTable) {
+        detailsTable.classList.add("sigaa-ux-profile-details");
+        detailsTable.querySelectorAll("td").forEach((td) => {
+          if (
+            !(td.textContent || "").replace(/\u00a0/g, "").trim() &&
+            !td.querySelector("input, select, a, button, img, svg")
+          ) {
+            td.dataset.empty = "true";
+          }
+        });
+      }
     }
 
     form.querySelectorAll("table.subFormulario").forEach((sub) => {
@@ -164,7 +174,10 @@
       sub.querySelectorAll("tbody tr").forEach((row) => {
         if (row.closest("table") !== sub) return;
         const cells = Array.from(row.children).filter((el) => el.tagName === "TD");
-        if (cells.length === 0) return;
+        if (cells.length === 0) {
+          if (!row.querySelector("th, td, input, a, button")) row.remove();
+          return;
+        }
 
         cells.forEach((cell, idx) => {
           const text = (cell.textContent || "").replace(/\s+/g, " ").trim();

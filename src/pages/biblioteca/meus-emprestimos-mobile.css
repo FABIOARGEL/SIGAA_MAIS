@@ -1,0 +1,129 @@
+/* SIGAA MAIS — Biblioteca · Meus Empréstimos (Tablet e Mobile)
+   Extraído de meus-emprestimos.css para modularização. */
+
+/* ── 6. Responsivo (Tablet e Mobile) ────────────────────────────────────────── */
+@media (max-width: 1120px) {
+  body.sigaa-ux-biblioteca-emprestimos-active #painel-usuario.sigaa-ux-user-panel {
+    grid-template-columns: minmax(0, 1fr) !important;
+    grid-template-areas: "identity" "actions" !important;
+    gap: 12px !important;
+  }
+
+  body.sigaa-ux-biblioteca-emprestimos-active .sigaa-ux-user-actions ul {
+    justify-content: flex-start !important;
+  }
+}
+
+@media (max-width: 768px) {
+  body.sigaa-ux-biblioteca-emprestimos-active #conteudo {
+    padding: 14px 0 20px !important;
+  }
+
+  body.sigaa-ux-biblioteca-emprestimos-active .sigaa-ux-emprestimos-form,
+  body.sigaa-ux-biblioteca-emprestimos-active .sigaa-ux-back-bar {
+    width: calc(100% - 24px) !important;
+  }
+
+  body.sigaa-ux-biblioteca-emprestimos-active #conteudo h2 {
+    padding: 12px 14px !important;
+    font-size: var(--sigaa-ux-size-md)!important;
+    margin-bottom: 14px !important;
+  }
+
+  body.sigaa-ux-biblioteca-emprestimos-active #painel-usuario.sigaa-ux-user-panel {
+    padding: 12px !important;
+  }
+
+  body.sigaa-ux-biblioteca-emprestimos-active .sigaa-ux-user-action-link {
+    min-height: 38px !important;
+  }
+
+  body.sigaa-ux-biblioteca-emprestimos-active .sigaa-ux-empty-state {
+    padding: 28px 16px !important;
+    font-size: var(--sigaa-ux-size-md)!important;
+  }
+
+  body.sigaa-ux-biblioteca-emprestimos-active .sigaa-ux-table-scroll {
+    overflow: visible !important;
+    box-shadow: none !important;
+  }
+
+  body.sigaa-ux-biblioteca-emprestimos-active #conteudo table.listagem {
+    display: block !important;
+    width: 100% !important;
+    border: 0 !important;
+    background: transparent !important;
+  }
+
+  body.sigaa-ux-biblioteca-emprestimos-active #conteudo table.listagem > caption {
+    display: block !important;
+    width: 100% !important;
+    padding: 12px 14px !important;
+    border-radius: var(--sigaa-ux-radius-md) !important;
+    font-size: var(--sigaa-ux-size-sm)!important;
+    box-sizing: border-box !important;
+    margin-bottom: 10px !important;
+  }
+
+  body.sigaa-ux-biblioteca-emprestimos-active #conteudo table.listagem thead {
+    display: none !important;
+  }
+
+  body.sigaa-ux-biblioteca-emprestimos-active #conteudo table.listagem > tbody {
+    display: flex !important;
+    flex-direction: column !important;
+    gap: 10px !important;
+    width: 100% !important;
+  }
+
+  body.sigaa-ux-biblioteca-emprestimos-active #conteudo table.listagem > tbody > tr {
+    display: flex !important;
+    flex-wrap: wrap !important;
+    width: 100% !important;
+    padding: 12px 14px !important;
+    border: 1px solid var(--sigaa-ux-line) !important;
+    border-radius: var(--sigaa-ux-radius-md) !important;
+    background: var(--sigaa-ux-surface) !important;
+    box-shadow: var(--sigaa-ux-shadow-sm) !important;
+    box-sizing: border-box !important;
+    gap: 8px !important;
+  }
+
+  body.sigaa-ux-biblioteca-emprestimos-active #conteudo table.listagem > tbody > tr > td {
+    display: flex !important;
+    flex-direction: column !important;
+    flex: 1 1 100% !important;
+    width: 100% !important;
+    padding: 4px 0 !important;
+    border-bottom: 0 !important;
+    background: transparent !important;
+    text-align: left !important;
+  }
+
+  body.sigaa-ux-biblioteca-emprestimos-active #conteudo table.listagem > tbody > tr > td[data-label]::before {
+    content: attr(data-label);
+    font-size: var(--sigaa-ux-size-sm)!important;
+    font-weight: 700 !important;
+    text-transform: uppercase !important;
+    letter-spacing: 0.03em !important;
+    color: var(--sigaa-ux-muted) !important;
+    margin-bottom: 2px !important;
+  }
+
+  body.sigaa-ux-biblioteca-emprestimos-active .sigaa-ux-btn,
+  body.sigaa-ux-biblioteca-emprestimos-active .sigaa-ux-back-link {
+    width: 100% !important;
+    min-height: 44px !important;
+  }
+
+  body.sigaa-ux-biblioteca-emprestimos-active .sigaa-ux-table-scroll,
+  body.sigaa-ux-biblioteca-emprestimos-active #conteudo table.listagem,
+  body.sigaa-ux-biblioteca-emprestimos-active #conteudo table.listagem > tbody,
+  body.sigaa-ux-biblioteca-emprestimos-active #conteudo table.listagem > tbody > tr.linhaPar td,
+  body.sigaa-ux-biblioteca-emprestimos-active #conteudo table.listagem > tbody > tr.linhaImpar td {
+    background: transparent !important;
+    background-color: transparent !important;
+    border: 0 !important;
+    box-shadow: none !important;
+  }
+}

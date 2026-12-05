@@ -433,19 +433,36 @@ body.sigaa-ux-biblioteca-vinculos-active #conteudo table.visualizacao > tbody > 
 }
 
 /* Ficha do usuário */
-body.sigaa-ux-biblioteca-vinculos-active table.sigaa-ux-profile-card {
-  width: 100% !important;
-  margin: 0 !important;
-  padding: 14px !important;
-  border: 1px solid var(--sigaa-ux-line) !important;
-  border-radius: var(--sigaa-ux-radius-md) !important;
-  background: var(--sigaa-ux-surface-soft) !important;
+body.sigaa-ux-biblioteca-vinculos-active #container #conteudo table.sigaa-ux-profile-card,
+body.sigaa-ux-biblioteca-vinculos-active #container #conteudo table.sigaa-ux-profile-card > tbody,
+body.sigaa-ux-biblioteca-vinculos-active #container #conteudo table.sigaa-ux-profile-card > tbody > tr,
+body.sigaa-ux-biblioteca-vinculos-active #container #conteudo table.sigaa-ux-profile-card > tbody > tr > td,
+body.sigaa-ux-biblioteca-vinculos-active #container #conteudo table.sigaa-ux-profile-details,
+body.sigaa-ux-biblioteca-vinculos-active #container #conteudo table.sigaa-ux-profile-details > tbody,
+body.sigaa-ux-biblioteca-vinculos-active #container #conteudo table.sigaa-ux-profile-details th,
+body.sigaa-ux-biblioteca-vinculos-active #container #conteudo table.sigaa-ux-profile-details td,
+html[data-sigaa-ux-theme="dark"] body.sigaa-ux-biblioteca-vinculos-active #container #conteudo table.sigaa-ux-profile-card,
+html[data-sigaa-ux-theme="dark"] body.sigaa-ux-biblioteca-vinculos-active #container #conteudo table.sigaa-ux-profile-card > tbody,
+html[data-sigaa-ux-theme="dark"] body.sigaa-ux-biblioteca-vinculos-active #container #conteudo table.sigaa-ux-profile-card > tbody > tr > td,
+html[data-sigaa-ux-theme="dark"] body.sigaa-ux-biblioteca-vinculos-active #container #conteudo table.sigaa-ux-profile-details th,
+html[data-sigaa-ux-theme="dark"] body.sigaa-ux-biblioteca-vinculos-active #container #conteudo table.sigaa-ux-profile-details td,
+html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-biblioteca-vinculos-active #container #conteudo table.sigaa-ux-profile-details th,
+html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-biblioteca-vinculos-active #container #conteudo table.sigaa-ux-profile-details td {
+  background: transparent !important;
+  background-color: transparent !important;
+  border: 0 !important;
 }
 
-body.sigaa-ux-biblioteca-vinculos-active table.sigaa-ux-profile-card > tbody > tr > td:first-child {
+body.sigaa-ux-biblioteca-vinculos-active #container #conteudo table.sigaa-ux-profile-card {
+  width: 100% !important;
+  margin: 0 !important;
+  padding: 0 !important;
+}
+
+body.sigaa-ux-biblioteca-vinculos-active #container #conteudo table.sigaa-ux-profile-card > tbody > tr > td:first-child {
   width: 120px !important;
   height: auto !important;
-  padding: 0 18px 0 0 !important;
+  padding: 0 20px 0 0 !important;
   text-align: center !important;
   vertical-align: middle !important;
 }
@@ -455,7 +472,7 @@ body.sigaa-ux-biblioteca-vinculos-active img.sigaa-ux-profile-photo {
   height: 120px !important;
   object-fit: cover !important;
   border-radius: var(--sigaa-ux-radius-md) !important;
-  border: 2px solid var(--sigaa-ux-surface) !important;
+  border: 1px solid var(--sigaa-ux-line) !important;
   box-shadow: var(--sigaa-ux-shadow-sm) !important;
 }
 
@@ -464,7 +481,7 @@ body.sigaa-ux-biblioteca-vinculos-active table.sigaa-ux-profile-details {
   border-collapse: collapse !important;
 }
 
-body.sigaa-ux-biblioteca-vinculos-active table.sigaa-ux-profile-details th {
+body.sigaa-ux-biblioteca-vinculos-active #container #conteudo table.sigaa-ux-profile-details th {
   width: 120px !important;
   padding: 5px 10px 5px 0 !important;
   color: var(--sigaa-ux-muted) !important;
@@ -474,11 +491,17 @@ body.sigaa-ux-biblioteca-vinculos-active table.sigaa-ux-profile-details th {
   vertical-align: top !important;
 }
 
-body.sigaa-ux-biblioteca-vinculos-active table.sigaa-ux-profile-details td {
+body.sigaa-ux-biblioteca-vinculos-active #container #conteudo table.sigaa-ux-profile-details td {
   padding: 5px 0 !important;
   color: var(--sigaa-ux-ink) !important;
   font-size: var(--sigaa-ux-size-base)!important;
   overflow-wrap: break-word !important;
+}
+
+body.sigaa-ux-biblioteca-vinculos-active table.sigaa-ux-profile-details td[data-empty="true"]::after,
+body.sigaa-ux-biblioteca-vinculos-active table.sigaa-ux-profile-details td:empty::after {
+  content: "—" !important;
+  color: var(--sigaa-ux-muted) !important;
 }
 
 /* Tabela de Vínculos */
@@ -511,6 +534,19 @@ body.sigaa-ux-biblioteca-vinculos-active table.sigaa-ux-vinculo-list > caption {
   text-align: left !important;
 }
 
+html[data-sigaa-ux-theme="dark"] body.sigaa-ux-biblioteca-vinculos-active table.sigaa-ux-vinculo-list > caption {
+  background: var(--sigaa-ux-surface-soft) !important;
+  background-color: var(--sigaa-ux-surface-soft) !important;
+  color: #f2f3f5 !important;
+}
+
+html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-biblioteca-vinculos-active table.sigaa-ux-vinculo-list > caption {
+  background: #000000 !important;
+  background-color: #000000 !important;
+  color: #ffd60a !important;
+  border-bottom-color: #ffffff !important;
+}
+
 body.sigaa-ux-biblioteca-vinculos-active table.sigaa-ux-vinculo-list thead th {
   padding: 10px 14px !important;
   background: var(--sigaa-ux-surface-soft) !important;
@@ -541,6 +577,14 @@ body.sigaa-ux-biblioteca-vinculos-active table.sigaa-ux-vinculo-list tbody tr.li
 body.sigaa-ux-biblioteca-vinculos-active td.sigaa-ux-perm-yes {
   color: var(--sigaa-ux-success) !important;
   font-weight: 700 !important;
+}
+
+html[data-sigaa-ux-theme="dark"] body.sigaa-ux-biblioteca-vinculos-active td.sigaa-ux-perm-yes {
+  color: #f2f3f5 !important;
+}
+
+html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-biblioteca-vinculos-active td.sigaa-ux-perm-yes {
+  color: #ffffff !important;
 }
 
 body.sigaa-ux-biblioteca-vinculos-active td.sigaa-ux-perm-no {
@@ -614,6 +658,21 @@ body.sigaa-ux-biblioteca-vinculos-active .sigaa-ux-back-icon {
   align-items: center !important;
   justify-content: center !important;
   color: var(--sigaa-ux-brand-700) !important;
+}
+
+html[data-sigaa-ux-theme="dark"] body.sigaa-ux-biblioteca-vinculos-active .sigaa-ux-back-link,
+html[data-sigaa-ux-theme="dark"] body.sigaa-ux-biblioteca-vinculos-active .sigaa-ux-back-icon {
+  color: #f2f3f5 !important;
+}
+
+html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-biblioteca-vinculos-active .sigaa-ux-back-link {
+  border-color: #ffffff !important;
+  background: #000000 !important;
+  color: #ffd60a !important;
+}
+
+html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-biblioteca-vinculos-active .sigaa-ux-back-icon {
+  color: #ffffff !important;
 }
 
 body.sigaa-ux-biblioteca-vinculos-active .sigaa-ux-back-icon svg {

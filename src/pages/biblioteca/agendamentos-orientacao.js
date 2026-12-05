@@ -8,7 +8,8 @@
   if (
     document.querySelector("#portal-docente") ||
     document.querySelector("#baseLayout #formAva") ||
-    document.querySelector("#relatorio-container, #relatorio-paisagem-container")
+    document.querySelector("#relatorio-container, #relatorio-paisagem-container") ||
+    document.querySelector("#formSolicitaAgendamento")
   ) {
     return;
   }
@@ -202,7 +203,10 @@
       table.querySelectorAll("tbody tr").forEach((row) => {
         if (row.closest("table") !== table) return;
         const cells = Array.from(row.children).filter((el) => el.tagName === "TD");
-        if (cells.length === 0) return;
+        if (cells.length === 0) {
+          if (!row.querySelector("th, td, input, a, button")) row.remove();
+          return;
+        }
 
         // Estado vazio
         const firstText = (cells[0].textContent || "").replace(/\s+/g, " ").trim();

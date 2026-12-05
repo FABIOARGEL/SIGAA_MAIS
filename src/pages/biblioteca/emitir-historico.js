@@ -128,6 +128,10 @@
     notice.classList.add("sigaa-ux-operation-notice");
     notice.setAttribute("role", "note");
     notice.setAttribute("aria-label", "Observação sobre emissão de histórico");
+    const firstP = notice.querySelector("p");
+    if (firstP && !notice.querySelector(".sigaa-ux-notice-icon")) {
+      firstP.prepend(makeIcon("info", "sigaa-ux-notice-icon"));
+    }
   }
 
   // ── 5. Cartão do usuário e formulário de período ───────────────────────────
@@ -139,7 +143,17 @@
       profileTable.classList.add("sigaa-ux-profile-card");
       const outerCells = profileTable.querySelectorAll(":scope > tbody > tr > td");
       if (outerCells[0]) outerCells[0].classList.add("sigaa-ux-profile-photo-cell");
-      if (outerCells[1]) outerCells[1].classList.add("sigaa-ux-profile-data-cell");
+      if (outerCells[1]) {
+        outerCells[1].classList.add("sigaa-ux-profile-data-cell");
+        outerCells[1].querySelectorAll("td").forEach((td) => {
+          if (
+            !(td.textContent || "").replace(/\u00a0/g, "").trim() &&
+            !td.querySelector("input, select, a, button, img, svg")
+          ) {
+            td.dataset.empty = "true";
+          }
+        });
+      }
       const photo = profileTable.querySelector("img");
       if (photo && !photo.getAttribute("alt")) {
         photo.setAttribute("alt", "Foto do discente");

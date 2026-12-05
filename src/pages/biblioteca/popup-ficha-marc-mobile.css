@@ -1,0 +1,70 @@
+/* SIGAA MAIS — Biblioteca · Popups Públicos (Mobile)
+   Escopo: body.sigaa-ux-biblioteca-popup-active */
+
+@media (max-width: 768px) {
+  body.sigaa-ux-biblioteca-popup-active #container-popup {
+    padding: 14px 12px !important;
+  }
+
+  body.sigaa-ux-biblioteca-popup-active #conteudo-popup > h2 {
+    padding: 12px 14px !important;
+    font-size: var(--sigaa-ux-size-md)!important;
+  }
+
+  body.sigaa-ux-biblioteca-popup-active .sigaa-ux-popup-catalog-card,
+  body.sigaa-ux-biblioteca-popup-active .sigaa-ux-popup-ref-box {
+    padding: 14px !important;
+  }
+
+  body.sigaa-ux-biblioteca-popup-active .sigaa-ux-popup-catalog-card table,
+  body.sigaa-ux-biblioteca-popup-active .sigaa-ux-popup-catalog-card tbody,
+  body.sigaa-ux-biblioteca-popup-active .sigaa-ux-popup-catalog-card tr,
+  body.sigaa-ux-biblioteca-popup-active .sigaa-ux-popup-catalog-card td {
+    display: block !important;
+    width: 100% !important;
+    padding: 2px 0 !important;
+    box-sizing: border-box !important;
+  }
+
+  body.sigaa-ux-biblioteca-popup-active #margin_esquerda_ficha,
+  body.sigaa-ux-biblioteca-popup-active #margin_separacao_classificacao_dados,
+  body.sigaa-ux-biblioteca-popup-active #margin_direita_ficha {
+    display: none !important;
+  }
+
+  body.sigaa-ux-biblioteca-popup-active .sigaa-ux-popup-marc-tabs a {
+    flex: 1 1 0% !important;
+    min-height: 44px !important;
+  }
+
+  body.sigaa-ux-biblioteca-popup-active table.sigaa-ux-popup-marc-table,
+  body.sigaa-ux-biblioteca-popup-active table.sigaa-ux-popup-marc-table tbody,
+  body.sigaa-ux-biblioteca-popup-active table.sigaa-ux-popup-marc-table tr {
+    display: block !important;
+    width: 100% !important;
+    box-sizing: border-box !important;
+  }
+
+  body.sigaa-ux-biblioteca-popup-active table.sigaa-ux-popup-marc-table tbody tr {
+    padding: 10px 14px !important;
+    border-bottom: 1px solid var(--sigaa-ux-line) !important;
+  }
+
+  body.sigaa-ux-biblioteca-popup-active table.sigaa-ux-popup-marc-table tbody tr:last-child {
+    border-bottom: 0 !important;
+  }
+
+  body.sigaa-ux-biblioteca-popup-active table.sigaa-ux-popup-marc-table tbody tr th,
+  body.sigaa-ux-biblioteca-popup-active table.sigaa-ux-popup-marc-table tbody tr td {
+    display: block !important;
+    width: 100% !important;
+    padding: 2px 0 !important;
+    border-bottom: 0 !important;
+  }
+
+  body.sigaa-ux-biblioteca-popup-active .sigaa-ux-popup-close-btn {
+    width: 100% !important;
+    min-height: 44px !important;
+    box-sizing: border-box !important;
+  }
+}

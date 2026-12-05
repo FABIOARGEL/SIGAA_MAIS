@@ -181,7 +181,10 @@
       table.querySelectorAll("tbody tr").forEach((row) => {
         if (row.closest("table") !== table) return;
         const cells = Array.from(row.children).filter((el) => el.tagName === "TD");
-        if (cells.length === 0) return;
+        if (cells.length === 0) {
+          if (!row.querySelector("th, td, input, a, button")) row.remove();
+          return;
+        }
 
         // Linha de estado vazio ("Não há solicitações cadastradas.")
         const firstText = (cells[0].textContent || "").replace(/\s+/g, " ").trim();

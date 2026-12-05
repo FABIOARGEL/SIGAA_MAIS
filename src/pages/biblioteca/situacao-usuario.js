@@ -145,7 +145,17 @@
         if (!photo.getAttribute("alt")) photo.setAttribute("alt", "Foto do discente");
       }
       const detailsTable = profileTable.querySelector("td table");
-      if (detailsTable) detailsTable.classList.add("sigaa-ux-profile-details");
+      if (detailsTable) {
+        detailsTable.classList.add("sigaa-ux-profile-details");
+        detailsTable.querySelectorAll("td").forEach((td) => {
+          if (
+            !(td.textContent || "").replace(/\u00a0/g, "").trim() &&
+            !td.querySelector("input, select, a, button, img, svg")
+          ) {
+            td.dataset.empty = "true";
+          }
+        });
+      }
     }
 
     // Banner de status ("Usuário Sem Pendências" ou pendência)

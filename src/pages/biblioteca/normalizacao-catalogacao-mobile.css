@@ -164,4 +164,22 @@
     width: 100% !important;
     min-height: 44px !important;
   }
+
+  body.sigaa-ux-biblioteca-normalizacao-active .sigaa-ux-table-scroll,
+  body.sigaa-ux-biblioteca-normalizacao-active #conteudo table.listagem,
+  body.sigaa-ux-biblioteca-normalizacao-active #conteudo table.listagem > tbody,
+  body.sigaa-ux-biblioteca-normalizacao-active #conteudo table.listagem > tbody > tr > td,
+  body.sigaa-ux-biblioteca-normalizacao-active #conteudo table.listagem > tbody > tr.linhaPar td,
+  body.sigaa-ux-biblioteca-normalizacao-active #conteudo table.listagem > tbody > tr.linhaImpar td,
+  html[data-sigaa-ux-theme="dark"] body.sigaa-ux-biblioteca-normalizacao-active #conteudo table.listagem,
+  html[data-sigaa-ux-theme="dark"] body.sigaa-ux-biblioteca-normalizacao-active #conteudo table.listagem > tbody,
+  html[data-sigaa-ux-theme="dark"] body.sigaa-ux-biblioteca-normalizacao-active #conteudo table.listagem > tbody > tr > td,
+  html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-biblioteca-normalizacao-active #conteudo table.listagem,
+  html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-biblioteca-normalizacao-active #conteudo table.listagem > tbody,
+  html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-biblioteca-normalizacao-active #conteudo table.listagem > tbody > tr > td {
+    background: transparent !important;
+    background-color: transparent !important;
+    border: 0 !important;
+    box-shadow: none !important;
+  }
 }

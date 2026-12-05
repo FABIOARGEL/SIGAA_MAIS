@@ -179,4 +179,15 @@
     width: 100% !important;
     min-height: 44px !important;
   }
+
+  body.sigaa-ux-biblioteca-entre-bibliotecas-active .sigaa-ux-table-scroll,
+  body.sigaa-ux-biblioteca-entre-bibliotecas-active #conteudo table.listagem,
+  body.sigaa-ux-biblioteca-entre-bibliotecas-active #conteudo table.listagem > tbody,
+  body.sigaa-ux-biblioteca-entre-bibliotecas-active #conteudo table.listagem > tbody > tr.linhaPar td,
+  body.sigaa-ux-biblioteca-entre-bibliotecas-active #conteudo table.listagem > tbody > tr.linhaImpar td {
+    background: transparent !important;
+    background-color: transparent !important;
+    border: 0 !important;
+    box-shadow: none !important;
+  }
 }

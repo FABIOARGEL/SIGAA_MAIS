@@ -1,0 +1,244 @@
+/* SIGAA MAIS — Biblioteca · Popups Públicos (Formatos Bibliográficos / MARC)
+   Escopo: body.sigaa-ux-biblioteca-popup-active */
+
+html.sigaa-ux-document body.sigaa-ux-biblioteca-popup-active {
+  margin: 0 !important;
+  padding: 0 !important;
+  background: var(--sigaa-ux-canvas) !important;
+  color: var(--sigaa-ux-ink) !important;
+  font-family: var(--sigaa-ux-font) !important;
+  font-size: var(--sigaa-ux-size-base)!important;
+  min-height: 100vh !important;
+  display: flex !important;
+  flex-direction: column !important;
+}
+
+body.sigaa-ux-biblioteca-popup-active #container-popup {
+  width: 100% !important;
+  max-width: 960px !important;
+  margin: 0 auto !important;
+  padding: 20px clamp(14px, 3vw, 28px) !important;
+  box-sizing: border-box !important;
+  flex: 1 0 auto !important;
+}
+
+body.sigaa-ux-biblioteca-popup-active #conteudo-popup {
+  width: 100% !important;
+  padding: 0 !important;
+  background: transparent !important;
+  box-sizing: border-box !important;
+}
+
+body.sigaa-ux-biblioteca-popup-active #conteudo-popup > h2 {
+  margin: 0 0 18px !important;
+  padding: 14px 18px !important;
+  border: 1px solid var(--sigaa-ux-line) !important;
+  border-radius: var(--sigaa-ux-radius-lg) !important;
+  background: var(--sigaa-ux-surface) !important;
+  color: var(--sigaa-ux-brand-950) !important;
+  font-family: var(--sigaa-ux-font) !important;
+  font-size: var(--sigaa-ux-size-lg)!important;
+  font-weight: 700 !important;
+  text-align: left !important;
+  box-shadow: var(--sigaa-ux-shadow-sm) !important;
+}
+
+html[data-sigaa-ux-theme="dark"] body.sigaa-ux-biblioteca-popup-active #conteudo-popup > h2 {
+  color: #f2f3f5 !important;
+}
+
+html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-biblioteca-popup-active #conteudo-popup > h2 {
+  border-color: #ffffff !important;
+  background: #000000 !important;
+  color: #ffd60a !important;
+}
+
+/* ── Formatos Bibliográficos e Ficha Catalográfica ──────────────────────────── */
+body.sigaa-ux-biblioteca-popup-active .sigaa-ux-popup-ref-box {
+  width: 100% !important;
+  margin: 0 0 18px !important;
+  padding: 16px 18px !important;
+  border: 1px solid var(--sigaa-ux-line) !important;
+  border-radius: var(--sigaa-ux-radius-lg) !important;
+  background: var(--sigaa-ux-surface) !important;
+  color: var(--sigaa-ux-ink) !important;
+  font-family: var(--sigaa-ux-font) !important;
+  font-size: var(--sigaa-ux-size-base)!important;
+  line-height: 1.55 !important;
+  text-align: left !important;
+  box-shadow: var(--sigaa-ux-shadow-sm) !important;
+  box-sizing: border-box !important;
+}
+
+body.sigaa-ux-biblioteca-popup-active .sigaa-ux-popup-ruler {
+  display: none !important;
+}
+
+body.sigaa-ux-biblioteca-popup-active .sigaa-ux-popup-catalog-card {
+  width: min(100%, 560px) !important;
+  min-height: 0 !important;
+  margin: 0 auto 20px !important;
+  padding: 18px 20px !important;
+  border: 1px solid var(--sigaa-ux-line) !important;
+  border-radius: var(--sigaa-ux-radius-lg) !important;
+  background: var(--sigaa-ux-surface) !important;
+  color: var(--sigaa-ux-ink) !important;
+  box-shadow: var(--sigaa-ux-shadow-sm) !important;
+  box-sizing: border-box !important;
+}
+
+body.sigaa-ux-biblioteca-popup-active .sigaa-ux-popup-catalog-card table {
+  width: 100% !important;
+  border: 0 !important;
+  font-family: var(--sigaa-ux-font) !important;
+  font-size: var(--sigaa-ux-size-base)!important;
+  line-height: 1.5 !important;
+}
+
+body.sigaa-ux-biblioteca-popup-active .sigaa-ux-popup-catalog-card td {
+  color: var(--sigaa-ux-ink) !important;
+  background: transparent !important;
+  vertical-align: top !important;
+  padding: 2px 6px !important;
+}
+
+/* ── Dados MARC do Título ───────────────────────────────────────────────────── */
+body.sigaa-ux-biblioteca-popup-active .sigaa-ux-popup-marc-tabs {
+  display: flex !important;
+  flex-wrap: wrap !important;
+  gap: 8px !important;
+  margin: 0 0 16px !important;
+  padding: 0 !important;
+}
+
+body.sigaa-ux-biblioteca-popup-active .sigaa-ux-popup-marc-tabs a {
+  display: inline-flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  min-height: 38px !important;
+  margin: 0 !important;
+  padding: 8px 16px !important;
+  border: 1px solid var(--sigaa-ux-line) !important;
+  border-radius: var(--sigaa-ux-radius-md) !important;
+  background: var(--sigaa-ux-surface) !important;
+  color: var(--sigaa-ux-ink) !important;
+  font-family: var(--sigaa-ux-font) !important;
+  font-size: var(--sigaa-ux-size-base)!important;
+  font-weight: 700 !important;
+  text-decoration: none !important;
+  box-shadow: var(--sigaa-ux-shadow-sm) !important;
+  transition: background var(--sigaa-ux-transition), border-color var(--sigaa-ux-transition) !important;
+}
+
+body.sigaa-ux-biblioteca-popup-active .sigaa-ux-popup-marc-tabs a:hover,
+body.sigaa-ux-biblioteca-popup-active .sigaa-ux-popup-marc-tabs a:focus-visible {
+  background: var(--sigaa-ux-brand-100) !important;
+  border-color: var(--sigaa-ux-brand-200) !important;
+}
+
+body.sigaa-ux-biblioteca-popup-active .sigaa-ux-popup-marc-tabs a.sigaa-ux-popup-tab-active {
+  border-color: var(--sigaa-ux-brand-950) !important;
+  background: var(--sigaa-ux-brand-950) !important;
+  color: #ffffff !important;
+}
+
+body.sigaa-ux-biblioteca-popup-active #conteudo-popup > hr {
+  display: none !important;
+}
+
+body.sigaa-ux-biblioteca-popup-active table.sigaa-ux-popup-marc-table {
+  width: 100% !important;
+  border: 1px solid var(--sigaa-ux-line) !important;
+  border-radius: var(--sigaa-ux-radius-lg) !important;
+  border-collapse: separate !important;
+  border-spacing: 0 !important;
+  background: var(--sigaa-ux-surface) !important;
+  box-shadow: var(--sigaa-ux-shadow-sm) !important;
+  overflow: hidden !important;
+}
+
+body.sigaa-ux-biblioteca-popup-active table.sigaa-ux-popup-marc-table tbody tr th,
+body.sigaa-ux-biblioteca-popup-active table.sigaa-ux-popup-marc-table tbody tr td {
+  padding: 10px 14px !important;
+  border-bottom: 1px solid var(--sigaa-ux-line) !important;
+  background: transparent !important;
+  font-family: var(--sigaa-ux-font) !important;
+  font-size: var(--sigaa-ux-size-base)!important;
+  line-height: 1.45 !important;
+  vertical-align: top !important;
+}
+
+body.sigaa-ux-biblioteca-popup-active table.sigaa-ux-popup-marc-table tbody tr:last-child th,
+body.sigaa-ux-biblioteca-popup-active table.sigaa-ux-popup-marc-table tbody tr:last-child td {
+  border-bottom: 0 !important;
+}
+
+body.sigaa-ux-biblioteca-popup-active table.sigaa-ux-popup-marc-table .sigaa-ux-marc-tag {
+  width: 34% !important;
+  color: var(--sigaa-ux-brand-900) !important;
+  font-weight: 700 !important;
+  white-space: normal !important;
+}
+
+body.sigaa-ux-biblioteca-popup-active table.sigaa-ux-popup-marc-table .sigaa-ux-marc-value {
+  color: var(--sigaa-ux-ink) !important;
+  overflow-wrap: break-word !important;
+}
+
+html[data-sigaa-ux-theme="dark"] body.sigaa-ux-biblioteca-popup-active table.sigaa-ux-popup-marc-table .sigaa-ux-marc-tag {
+  color: #f2f3f5 !important;
+}
+
+html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-biblioteca-popup-active table.sigaa-ux-popup-marc-table .sigaa-ux-marc-tag {
+  color: #ffd60a !important;
+}
+
+/* ── Botão Fechar e Rodapé ──────────────────────────────────────────────────── */
+body.sigaa-ux-biblioteca-popup-active .sigaa-ux-popup-close-btn {
+  display: inline-flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  gap: 8px !important;
+  min-height: 40px !important;
+  padding: 8px 20px !important;
+  border: 1px solid var(--sigaa-ux-line) !important;
+  border-radius: var(--sigaa-ux-radius-md) !important;
+  background: var(--sigaa-ux-surface) !important;
+  color: var(--sigaa-ux-brand-700) !important;
+  font-family: var(--sigaa-ux-font) !important;
+  font-size: var(--sigaa-ux-size-base)!important;
+  font-weight: 700 !important;
+  text-decoration: none !important;
+  box-shadow: var(--sigaa-ux-shadow-sm) !important;
+}
+
+html[data-sigaa-ux-theme="dark"] body.sigaa-ux-biblioteca-popup-active .sigaa-ux-popup-close-btn {
+  color: #f2f3f5 !important;
+}
+
+html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-biblioteca-popup-active .sigaa-ux-popup-close-btn {
+  border-color: #ffffff !important;
+  background: #000000 !important;
+  color: #ffd60a !important;
+}
+
+body.sigaa-ux-biblioteca-popup-active .sigaa-ux-close-icon svg {
+  width: 18px !important;
+  height: 18px !important;
+  fill: none !important;
+  stroke: currentColor !important;
+  stroke-width: 1.9 !important;
+  stroke-linecap: round !important;
+  stroke-linejoin: round !important;
+}
+
+body.sigaa-ux-biblioteca-popup-active #rodape.sigaa-ux-popup-footer {
+  margin-top: 20px !important;
+  padding: 14px 18px !important;
+  border-top: 1px solid var(--sigaa-ux-line) !important;
+  background: var(--sigaa-ux-surface) !important;
+  color: var(--sigaa-ux-muted) !important;
+  font-family: var(--sigaa-ux-font) !important;
+  font-size: var(--sigaa-ux-size-sm)!important;
+  text-align: center !important;
+}

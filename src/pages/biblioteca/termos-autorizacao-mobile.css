@@ -216,4 +216,15 @@
     border-color: #ffffff !important;
     box-shadow: none !important;
   }
+
+  body.sigaa-ux-biblioteca-termos-active .sigaa-ux-table-scroll,
+  body.sigaa-ux-biblioteca-termos-active #conteudo table.listagem,
+  body.sigaa-ux-biblioteca-termos-active #conteudo table.listagem > tbody,
+  body.sigaa-ux-biblioteca-termos-active #conteudo table.listagem > tbody > tr.linhaPar td,
+  body.sigaa-ux-biblioteca-termos-active #conteudo table.listagem > tbody > tr.linhaImpar td {
+    background: transparent !important;
+    background-color: transparent !important;
+    border: 0 !important;
+    box-shadow: none !important;
+  }
 }

@@ -116,10 +116,17 @@
     height: 44px !important;
   }
 
+  body.sigaa-ux-biblioteca-perfil-interesse-active #tablePerfilInteresseUsuario.formulario > tfoot > tr > td {
+    display: flex !important;
+    flex-direction: column !important;
+    gap: 10px !important;
+    padding: 14px !important;
+  }
+
   body.sigaa-ux-biblioteca-perfil-interesse-active .sigaa-ux-btn,
   body.sigaa-ux-biblioteca-perfil-interesse-active .sigaa-ux-back-link {
     width: 100% !important;
     min-height: 44px !important;
-    margin: 4px 0 !important;
+    margin: 0 !important;
   }
 }

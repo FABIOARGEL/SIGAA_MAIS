@@ -1,0 +1,232 @@
+/* SIGAA MAIS — Biblioteca · Emitir Histórico de Empréstimos (Tablet e Mobile)
+   Extraído de emitir-historico.css para modularização. */
+
+/* ── 6. Responsivo (Tablet e Mobile) ────────────────────────────────────────── */
+@media (max-width: 1120px) {
+  body.sigaa-ux-biblioteca-historico-active #painel-usuario.sigaa-ux-user-panel {
+    grid-template-columns: minmax(0, 1fr) !important;
+    grid-template-areas: "identity" "actions" !important;
+    gap: 12px !important;
+  }
+
+  body.sigaa-ux-biblioteca-historico-active .sigaa-ux-user-actions ul {
+    justify-content: flex-start !important;
+  }
+}
+
+@media (max-width: 768px) {
+  body.sigaa-ux-biblioteca-historico-active #conteudo {
+    padding: 14px 0 20px !important;
+  }
+
+  body.sigaa-ux-biblioteca-historico-active #conteudo > h2,
+  body.sigaa-ux-biblioteca-historico-active #conteudo .descricaoOperacao.sigaa-ux-operation-notice,
+  body.sigaa-ux-biblioteca-historico-active .sigaa-ux-historico-form,
+  body.sigaa-ux-biblioteca-historico-active .sigaa-ux-back-bar {
+    width: calc(100% - 24px) !important;
+  }
+
+  body.sigaa-ux-biblioteca-historico-active #conteudo > h2 {
+    padding: 12px 14px !important;
+    font-size: var(--sigaa-ux-size-md)!important;
+    margin-bottom: 14px !important;
+  }
+
+  body.sigaa-ux-biblioteca-historico-active #painel-usuario.sigaa-ux-user-panel {
+    padding: 12px !important;
+  }
+
+  body.sigaa-ux-biblioteca-historico-active .sigaa-ux-user-action-link {
+    min-height: 38px !important;
+  }
+
+  /* Cartão do discente empilhado no mobile */
+  body.sigaa-ux-biblioteca-historico-active table.sigaa-ux-profile-card,
+  body.sigaa-ux-biblioteca-historico-active table.sigaa-ux-profile-card > tbody,
+  body.sigaa-ux-biblioteca-historico-active table.sigaa-ux-profile-card > tbody > tr,
+  body.sigaa-ux-biblioteca-historico-active .sigaa-ux-profile-photo-cell,
+  body.sigaa-ux-biblioteca-historico-active .sigaa-ux-profile-data-cell {
+    display: block !important;
+    width: 100% !important;
+    box-sizing: border-box !important;
+  }
+
+  body.sigaa-ux-biblioteca-historico-active .sigaa-ux-profile-photo-cell {
+    height: auto !important;
+    border-right: 0 !important;
+    border-bottom: 1px solid var(--sigaa-ux-line) !important;
+    padding: 14px !important;
+  }
+
+  body.sigaa-ux-biblioteca-historico-active .sigaa-ux-profile-photo-cell img {
+    width: 76px !important;
+    height: 90px !important;
+  }
+
+  body.sigaa-ux-biblioteca-historico-active .sigaa-ux-profile-data-cell {
+    padding: 12px 14px !important;
+  }
+
+  body.sigaa-ux-biblioteca-historico-active .sigaa-ux-profile-data-cell tbody {
+    display: flex !important;
+    flex-direction: column !important;
+    gap: 8px !important;
+    width: 100% !important;
+  }
+
+  body.sigaa-ux-biblioteca-historico-active .sigaa-ux-profile-data-cell tr {
+    display: flex !important;
+    flex-direction: row !important;
+    justify-content: space-between !important;
+    align-items: baseline !important;
+    gap: 12px !important;
+    width: 100% !important;
+    box-sizing: border-box !important;
+  }
+
+  body.sigaa-ux-biblioteca-historico-active .sigaa-ux-profile-data-cell th {
+    flex: 0 0 auto !important;
+    width: auto !important;
+    max-width: 45% !important;
+    padding: 0 !important;
+    border-bottom: 0 !important;
+    font-size: var(--sigaa-ux-size-sm)!important;
+    text-transform: none !important;
+    letter-spacing: normal !important;
+  }
+
+  body.sigaa-ux-biblioteca-historico-active .sigaa-ux-profile-data-cell td {
+    flex: 1 1 0% !important;
+    width: auto !important;
+    min-width: 0 !important;
+    padding: 0 !important;
+    text-align: right !important;
+  }
+
+  /* Formulário de período empilhado no mobile */
+  body.sigaa-ux-biblioteca-historico-active .sigaa-ux-historico-form table.formulario,
+  body.sigaa-ux-biblioteca-historico-active .sigaa-ux-historico-form table.formulario > tbody,
+  body.sigaa-ux-biblioteca-historico-active .sigaa-ux-historico-form table.formulario > tfoot {
+    display: block !important;
+    width: 100% !important;
+  }
+
+  body.sigaa-ux-biblioteca-historico-active .sigaa-ux-historico-form table.formulario > caption {
+    display: block !important;
+    width: 100% !important;
+    padding: 12px 14px !important;
+    box-sizing: border-box !important;
+  }
+
+  body.sigaa-ux-biblioteca-historico-active .sigaa-ux-historico-form table.formulario > tbody > tr {
+    display: grid !important;
+    grid-template-columns: minmax(0, 1fr) !important;
+    gap: 6px !important;
+    padding: 14px 14px 8px !important;
+    width: 100% !important;
+    box-sizing: border-box !important;
+  }
+
+  body.sigaa-ux-biblioteca-historico-active .sigaa-ux-historico-form table.formulario > tbody > tr > th:nth-of-type(1) {
+    grid-column: 1 !important;
+    grid-row: 1 !important;
+  }
+
+  body.sigaa-ux-biblioteca-historico-active .sigaa-ux-historico-form table.formulario > tbody > tr > td:nth-of-type(1) {
+    grid-column: 1 !important;
+    grid-row: 2 !important;
+    margin-bottom: 6px !important;
+  }
+
+  body.sigaa-ux-biblioteca-historico-active .sigaa-ux-historico-form table.formulario > tbody > tr > th:nth-of-type(2) {
+    grid-column: 1 !important;
+    grid-row: 3 !important;
+  }
+
+  body.sigaa-ux-biblioteca-historico-active .sigaa-ux-historico-form table.formulario > tbody > tr > td:nth-of-type(2) {
+    grid-column: 1 !important;
+    grid-row: 4 !important;
+  }
+
+  body.sigaa-ux-biblioteca-historico-active .sigaa-ux-historico-form table.formulario th {
+    width: 100% !important;
+    padding: 0 !important;
+  }
+
+  body.sigaa-ux-biblioteca-historico-active .sigaa-ux-historico-form table.formulario td {
+    width: 100% !important;
+    padding: 0 !important;
+  }
+
+  body.sigaa-ux-biblioteca-historico-active .sigaa-ux-date-field {
+    max-width: 100% !important;
+  }
+
+  body.sigaa-ux-biblioteca-historico-active .sigaa-ux-date-field input[type="text"] {
+    min-height: 44px !important;
+  }
+
+  body.sigaa-ux-biblioteca-historico-active .sigaa-ux-cal-wrap {
+    flex: 0 0 44px !important;
+    width: 44px !important;
+    height: 44px !important;
+  }
+
+  body.sigaa-ux-biblioteca-historico-active .sigaa-ux-historico-form table.formulario tfoot tr {
+    display: block !important;
+    width: 100% !important;
+  }
+
+  body.sigaa-ux-biblioteca-historico-active .sigaa-ux-historico-form table.formulario tfoot td {
+    display: flex !important;
+    flex-direction: column !important;
+    gap: 10px !important;
+    width: 100% !important;
+    padding: 14px !important;
+  }
+
+  body.sigaa-ux-biblioteca-historico-active .sigaa-ux-btn-primary,
+  body.sigaa-ux-biblioteca-historico-active .sigaa-ux-btn-secondary {
+    flex: 0 0 auto !important;
+    width: 100% !important;
+    min-height: 44px !important;
+    margin: 0 !important;
+  }
+
+  body.sigaa-ux-biblioteca-historico-active .sigaa-ux-back-link {
+    width: 100% !important;
+    min-height: 44px !important;
+    margin: 0 !important;
+  }
+
+  body.sigaa-ux-biblioteca-historico-active .jscalendar-DB-div-style {
+    position: fixed !important;
+    top: 50% !important;
+    left: 50% !important;
+    transform: translate(-50%, -50%) !important;
+    width: min(320px, calc(100vw - 20px)) !important;
+    max-width: calc(100vw - 20px) !important;
+    max-height: calc(100dvh - 32px) !important;
+    overflow: hidden !important;
+  }
+
+  body.sigaa-ux-biblioteca-historico-active .sigaa-ux-historico-form table.formulario .jscalendar-DB-div-style tr {
+    display: table-row !important;
+  }
+
+  body.sigaa-ux-biblioteca-historico-active .sigaa-ux-historico-form table.formulario .jscalendar-DB-div-style td.jscalendar-DB-body-style th,
+  body.sigaa-ux-biblioteca-historico-active .sigaa-ux-historico-form table.formulario .jscalendar-DB-div-style td.jscalendar-DB-body-style td {
+    height: 38px !important;
+    font-size: var(--sigaa-ux-size-base)!important;
+  }
+
+  body.sigaa-ux-biblioteca-historico-active .sigaa-ux-historico-form table.formulario .jscalendar-DB-div-style .jscalendar-DB-title-control-normal-style,
+  body.sigaa-ux-biblioteca-historico-active .sigaa-ux-historico-form table.formulario .jscalendar-DB-div-style .jscalendar-DB-title-control-select-style {
+    min-height: 32px !important;
+  }
+
+  body.sigaa-ux-biblioteca-historico-active .sigaa-ux-historico-form table.formulario .jscalendar-DB-div-style .jscalendar-DB-cal-close-cell a {
+    width: 32px !important;
+    height: 32px !important;
+  }
+}

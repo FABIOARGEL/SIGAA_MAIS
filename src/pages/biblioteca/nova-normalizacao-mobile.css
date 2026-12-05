@@ -1,0 +1,129 @@
+/* SIGAA MAIS — Biblioteca · Solicitação de Normalização (Tablet e Mobile)
+   Escopo: body.sigaa-ux-biblioteca-nova-normalizacao-active */
+
+@media (max-width: 1120px) {
+  body.sigaa-ux-biblioteca-nova-normalizacao-active #painel-usuario.sigaa-ux-user-panel {
+    grid-template-columns: minmax(0, 1fr) !important;
+    grid-template-areas: "identity" "actions" !important;
+    gap: 12px !important;
+  }
+
+  body.sigaa-ux-biblioteca-nova-normalizacao-active .sigaa-ux-user-actions ul {
+    justify-content: flex-start !important;
+  }
+}
+
+@media (max-width: 768px) {
+  body.sigaa-ux-biblioteca-nova-normalizacao-active #info-sistema.sigaa-ux-system-header {
+    padding: 12px !important;
+    gap: 10px !important;
+  }
+
+  body.sigaa-ux-biblioteca-nova-normalizacao-active .sigaa-ux-brand-copy {
+    flex: 1 1 180px !important;
+    min-width: 0 !important;
+  }
+
+  body.sigaa-ux-biblioteca-nova-normalizacao-active #info-sistema .dir.sigaa-ux-header-tools {
+    width: 100% !important;
+    justify-content: space-between !important;
+    margin-left: 0 !important;
+  }
+
+  body.sigaa-ux-biblioteca-nova-normalizacao-active #painel-usuario.sigaa-ux-user-panel {
+    padding: 12px !important;
+  }
+
+  body.sigaa-ux-biblioteca-nova-normalizacao-active #info-usuario.sigaa-ux-user-info {
+    grid-template-columns: minmax(0, 1fr) !important;
+    grid-template-areas: "name" "unit" "semester" !important;
+    gap: 6px !important;
+  }
+
+  body.sigaa-ux-biblioteca-nova-normalizacao-active .sigaa-ux-semester {
+    justify-self: start !important;
+  }
+
+  body.sigaa-ux-biblioteca-nova-normalizacao-active .sigaa-ux-user-action-link {
+    min-height: 38px !important;
+  }
+
+  body.sigaa-ux-biblioteca-nova-normalizacao-active #conteudo {
+    padding: 14px 0 20px !important;
+  }
+
+  body.sigaa-ux-biblioteca-nova-normalizacao-active #conteudo > h2,
+  body.sigaa-ux-biblioteca-nova-normalizacao-active #conteudo > .descricaoOperacao.sigaa-ux-operation-notice,
+  body.sigaa-ux-biblioteca-nova-normalizacao-active .sigaa-ux-nova-normalizacao-form,
+  body.sigaa-ux-biblioteca-nova-normalizacao-active .sigaa-ux-back-bar {
+    width: calc(100% - 24px) !important;
+  }
+
+  body.sigaa-ux-biblioteca-nova-normalizacao-active #conteudo > h2 {
+    padding: 12px 14px !important;
+    font-size: var(--sigaa-ux-size-md) !important;
+    margin-bottom: 14px !important;
+  }
+
+  body.sigaa-ux-biblioteca-nova-normalizacao-active #conteudo table.formulario > tbody > tr,
+  body.sigaa-ux-biblioteca-nova-normalizacao-active #conteudo table.subFormulario > tbody > tr {
+    grid-template-columns: minmax(0, 1fr) !important;
+  }
+
+  body.sigaa-ux-biblioteca-nova-normalizacao-active #conteudo table.formulario > tbody > tr > th,
+  body.sigaa-ux-biblioteca-nova-normalizacao-active #conteudo table.subFormulario > tbody > tr > th {
+    text-align: left !important;
+    padding: 12px 14px 4px !important;
+  }
+
+  body.sigaa-ux-biblioteca-nova-normalizacao-active #conteudo table.formulario > tbody > tr > td,
+  body.sigaa-ux-biblioteca-nova-normalizacao-active #conteudo table.subFormulario > tbody > tr > td {
+    padding: 4px 14px 12px !important;
+  }
+
+  body.sigaa-ux-biblioteca-nova-normalizacao-active #conteudo table.formulario > tbody > tr.sigaa-ux-full-row > td[colspan="2"] {
+    padding: 0 !important;
+  }
+
+  body.sigaa-ux-biblioteca-nova-normalizacao-active .sigaa-ux-inline-action {
+    width: 44px !important;
+    height: 44px !important;
+  }
+
+  body.sigaa-ux-biblioteca-nova-normalizacao-active .sigaa-ux-inline-add {
+    width: 100% !important;
+    min-height: 44px !important;
+    justify-content: center !important;
+    box-sizing: border-box !important;
+  }
+
+  body.sigaa-ux-biblioteca-nova-normalizacao-active #conteudo table.formulario select,
+  body.sigaa-ux-biblioteca-nova-normalizacao-active #conteudo table.formulario input[type="text"],
+  body.sigaa-ux-biblioteca-nova-normalizacao-active #conteudo table.formulario input[type="file"] {
+    max-width: 100% !important;
+    min-height: 44px !important;
+  }
+
+  body.sigaa-ux-biblioteca-nova-normalizacao-active .sigaa-ux-checklist {
+    grid-template-columns: minmax(0, 1fr) !important;
+  }
+
+  body.sigaa-ux-biblioteca-nova-normalizacao-active .sigaa-ux-check-label {
+    min-height: 42px !important;
+  }
+
+  body.sigaa-ux-biblioteca-nova-normalizacao-active #conteudo table.formulario > tfoot > tr > td {
+    flex-direction: column !important;
+    padding: 14px !important;
+  }
+
+  body.sigaa-ux-biblioteca-nova-normalizacao-active .sigaa-ux-btn,
+  body.sigaa-ux-biblioteca-nova-normalizacao-active .sigaa-ux-back-link {
+    width: 100% !important;
+    min-height: 44px !important;
+  }
+
+  body.sigaa-ux-biblioteca-nova-normalizacao-active .sigaa-ux-back-bar {
+    padding: 0 12px !important;
+  }
+}

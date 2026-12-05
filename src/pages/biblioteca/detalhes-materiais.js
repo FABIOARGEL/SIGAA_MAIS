@@ -145,7 +145,7 @@
       legend.setAttribute("aria-label", "Legenda de ações");
       Array.from(legend.querySelectorAll("img")).forEach((img) => {
         const src = img.getAttribute("src") || "";
-        const iconName = src.includes("download") ? "download" : "arrowRight";
+        const iconName = src.includes("download") ? "download" : "chevronRight";
         const item = document.createElement("span");
         item.className = "sigaa-ux-legend-item";
         item.appendChild(makeIcon(iconName, "sigaa-ux-legend-icon"));
@@ -173,6 +173,15 @@
     const titleTable = form.querySelector("table.visualizacao:first-of-type");
     if (titleTable) {
       titleTable.classList.add("sigaa-ux-title-card");
+      titleTable.querySelectorAll(":scope > tbody > tr").forEach((row) => {
+        if (
+          !row.querySelector("th") &&
+          !(row.textContent || "").replace(/\u00a0/g, "").trim() &&
+          !row.querySelector("input, a, button, img, svg")
+        ) {
+          row.remove();
+        }
+      });
     }
 
     // Subtabela de Exemplares
@@ -207,13 +216,16 @@
           )
         : [];
 
+      let lastExemplarCells = null;
+
       exemplaresTable.querySelectorAll("tbody tr").forEach((row) => {
         if (row.classList.contains("biblioteca")) {
+          lastExemplarCells = null;
           const reserveLink = row.querySelector('a[id*="linkSolicitarReserva"]');
           if (reserveLink && !reserveLink.classList.contains("sigaa-ux-reserve-btn")) {
             reserveLink.classList.add("sigaa-ux-reserve-btn");
             reserveLink.textContent = "";
-            reserveLink.appendChild(makeIcon("arrowRight", "sigaa-ux-reserve-icon"));
+            reserveLink.appendChild(makeIcon("chevronRight", "sigaa-ux-reserve-icon"));
             const text = document.createElement("span");
             text.textContent = "Solicitar Reserva";
             reserveLink.appendChild(text);
@@ -224,14 +236,40 @@
 
         const cells = Array.from(row.children).filter((el) => el.tagName === "TD");
         if (cells.length === 1 && cells[0].hasAttribute("colspan")) {
-          row.classList.add("sigaa-ux-details-row");
           const detailsLink = cells[0].querySelector("a");
-          if (detailsLink) detailsLink.classList.add("sigaa-ux-details-link");
+          if (detailsLink) {
+            detailsLink.classList.add("sigaa-ux-details-link");
+            if (!detailsLink.querySelector(".sigaa-ux-details-icon")) {
+              detailsLink.prepend(makeIcon("research", "sigaa-ux-details-icon"));
+            }
+            if (lastExemplarCells && lastExemplarCells[5]) {
+              lastExemplarCells[5].textContent = "";
+              lastExemplarCells[5].appendChild(detailsLink);
+              row.remove();
+            } else {
+              row.classList.add("sigaa-ux-details-row");
+            }
+          } else {
+            row.remove();
+          }
+          lastExemplarCells = null;
           return;
         }
 
+        lastExemplarCells = cells;
+        const exemplarColClasses = [
+          "sigaa-ux-col-localizacao",
+          "sigaa-ux-col-tipo",
+          "sigaa-ux-col-colecao",
+          "sigaa-ux-col-status",
+          "sigaa-ux-col-situacao",
+          "sigaa-ux-col-details"
+        ];
         cells.forEach((cell, idx) => {
-          if (headers[idx]) {
+          if (exemplarColClasses[idx]) {
+            cell.classList.add(exemplarColClasses[idx]);
+          }
+          if (headers[idx] && idx !== 5) {
             cell.setAttribute("data-label", headers[idx]);
           }
         });

@@ -222,7 +222,11 @@
       });
       Array.from(legend.querySelectorAll("img")).forEach((img) => {
         const src = img.getAttribute("src") || "";
-        const iconName = src.includes("submenu") ? "menu" : "research";
+        const iconName = src.includes("submenu")
+          ? "menu"
+          : src.includes("seta")
+            ? "chevronRight"
+            : "research";
         const item = document.createElement("span");
         item.className = "sigaa-ux-legend-item";
         item.appendChild(makeIcon(iconName, "sigaa-ux-legend-icon"));
@@ -259,12 +263,18 @@
         (th.textContent || "").replace(/\s+/g, " ").trim()
       );
 
+      let lastMainCells = null;
+
       resultsTable.querySelectorAll("tbody tr").forEach((row) => {
         // Ignora linhas dentro da subtabela de Ano
         if (row.closest("table") !== resultsTable) return;
 
         const cells = Array.from(row.children).filter((el) => el.tagName === "TD");
-        if (cells.length === 0) return;
+        if (cells.length === 0) {
+          lastMainCells = null;
+          if (!row.querySelector("th, td, input, a, button")) row.remove();
+          return;
+        }
 
         // Linha secundária (colspan="8"): ou vazia, ou "Baixar Arquivos Associados"
         if (cells.length === 1 && cells[0].hasAttribute("colspan")) {
@@ -272,11 +282,43 @@
           if (!downloadLink) {
             row.classList.add("sigaa-ux-empty-subrow");
           } else {
-            row.classList.add("sigaa-ux-download-row");
             downloadLink.classList.add("sigaa-ux-download-link");
+            const downloadLabel =
+              (downloadLink.textContent || "").replace(/\s+/g, " ").trim() ||
+              "Baixar Arquivos Associados";
+            downloadLink.setAttribute("title", downloadLabel);
+            downloadLink.setAttribute("aria-label", downloadLabel);
+            cells[0].querySelectorAll("img").forEach((img) => img.remove());
+            downloadLink.textContent = "";
+            downloadLink.appendChild(makeIcon("download", "sigaa-ux-download-icon"));
+
+            const targetCell =
+              lastMainCells &&
+              lastMainCells[6] &&
+              !(lastMainCells[6].textContent || "").trim() &&
+              !lastMainCells[6].querySelector("a, button, input, img, svg")
+                ? lastMainCells[6]
+                : lastMainCells?.[5];
+
+            if (targetCell) {
+              if (targetCell === lastMainCells[6]) {
+                targetCell.textContent = "";
+                targetCell.classList.add("sigaa-ux-col-action", "sigaa-ux-col-download");
+                targetCell.setAttribute("data-label", "Baixar");
+              } else {
+                targetCell.classList.add("sigaa-ux-col-action-pair");
+              }
+              targetCell.appendChild(downloadLink);
+              row.classList.add("sigaa-ux-empty-subrow");
+            } else {
+              row.classList.add("sigaa-ux-download-row");
+            }
           }
+          lastMainCells = null;
           return;
         }
+
+        lastMainCells = cells;
 
         cells.forEach((cell, idx) => {
           if (headers[idx]) {
@@ -286,7 +328,24 @@
 
         if (cells[0]) cells[0].classList.add("sigaa-ux-col-author");
         if (cells[1]) cells[1].classList.add("sigaa-ux-col-title");
+        if (cells[2]) {
+          cells[2].classList.add("sigaa-ux-col-edition");
+          if (
+            !(cells[2].textContent || "").replace(/\u00a0/g, "").trim() &&
+            !cells[2].querySelector("a, button, input, img, svg")
+          ) {
+            cells[2].dataset.empty = "true";
+          }
+        }
+        if (cells[3]) cells[3].classList.add("sigaa-ux-col-year");
         if (cells[4]) cells[4].classList.add("sigaa-ux-col-qty");
+        if (
+          cells[7] &&
+          !cells[7].textContent.trim() &&
+          !cells[7].querySelector("a, button, input, img, svg")
+        ) {
+          cells[7].classList.add("sigaa-ux-col-empty");
+        }
 
         const viewLink = row.querySelector('a:has(img[src*="view.gif"])');
         if (
@@ -313,7 +372,7 @@
         if (viewLink) {
           const actionCell = viewLink.closest("td");
           if (actionCell) {
-            actionCell.classList.add("sigaa-ux-col-action");
+            actionCell.classList.add("sigaa-ux-col-action", "sigaa-ux-col-view");
             actionCell.setAttribute("data-label", "Visualizar");
           }
           if (!viewLink.classList.contains("sigaa-ux-view-action")) {
@@ -325,15 +384,135 @@
           }
         }
 
+        const selectLink = row.querySelector('a:has(img[src*="seta.gif"])');
+        if (selectLink) {
+          const selectCell = selectLink.closest("td");
+          if (selectCell) {
+            selectCell.classList.add("sigaa-ux-col-action", "sigaa-ux-col-select");
+            selectCell.setAttribute("data-label", "Selecionar");
+          }
+          if (!selectLink.classList.contains("sigaa-ux-select-action")) {
+            selectLink.classList.add("sigaa-ux-select-action");
+            selectLink.setAttribute("title", "Selecionar");
+            selectLink.setAttribute("aria-label", "Selecionar");
+            selectLink.textContent = "";
+            selectLink.appendChild(makeIcon("chevronRight", "sigaa-ux-select-icon"));
+          }
+        }
+
         const optionsDiv = row.querySelector('div[id*="divOpcoes"]');
         if (optionsDiv) {
           const optionsCell = optionsDiv.closest("td");
           if (optionsCell) {
-            optionsCell.classList.add("sigaa-ux-col-action");
+            optionsCell.classList.add("sigaa-ux-col-action", "sigaa-ux-col-options");
             optionsCell.setAttribute("data-label", "Opções");
           }
           optionsDiv.classList.add("sigaa-ux-options-trigger");
+          const subImg = optionsDiv.querySelector('img[src*="submenu"]');
+          if (subImg && !optionsDiv.querySelector(".sigaa-ux-options-btn")) {
+            const onmouseoverCode = subImg.getAttribute("onmouseover") || "";
+            const titleText = subImg.getAttribute("title") || "Opções";
+            const btn = document.createElement("button");
+            btn.type = "button";
+            btn.className = "sigaa-ux-options-btn";
+            btn.setAttribute("title", titleText);
+            btn.setAttribute("aria-label", titleText);
+            if (onmouseoverCode) {
+              btn.setAttribute("onmouseover", onmouseoverCode);
+              btn.addEventListener("click", (event) => {
+                event.preventDefault();
+                lastOptionsBtn = btn;
+                lastOptionsClickAt = Date.now();
+                const rect = btn.getBoundingClientRect();
+                btn.dispatchEvent(
+                  new MouseEvent("mouseover", {
+                    bubbles: true,
+                    cancelable: true,
+                    clientX: rect.left + rect.width / 2,
+                    clientY: rect.top + rect.height / 2,
+                  })
+                );
+                window.requestAnimationFrame(syncMenuPosition);
+                window.setTimeout(syncMenuPosition, 45);
+                window.setTimeout(syncMenuPosition, 120);
+              });
+            }
+            btn.appendChild(makeIcon("menu", "sigaa-ux-options-icon"));
+            subImg.replaceWith(btn);
+          }
         }
+      });
+    }
+
+    let lastOptionsBtn = null;
+    let lastOptionsClickAt = 0;
+
+    const syncMenuPosition = () => {
+      if (!lastOptionsBtn || Date.now() - lastOptionsClickAt > 800) return;
+      const menu = document.querySelector(
+        ".rich-menu-list-border[id*='menuOpcoesTitulosEncontrados_menu']"
+      );
+      if (!menu || menu.style.display === "none") return;
+      const rect = lastOptionsBtn.getBoundingClientRect();
+      const mRect = menu.getBoundingClientRect();
+      if (!mRect.width || !mRect.height) return;
+      const left = Math.max(
+        8,
+        Math.min(rect.right - mRect.width, window.innerWidth - mRect.width - 8)
+      );
+      const top =
+        rect.bottom + 6 + mRect.height <= window.innerHeight
+          ? rect.bottom + 6
+          : Math.max(8, rect.top - mRect.height - 6);
+      menu.style.setProperty("position", "fixed", "important");
+      menu.style.setProperty("left", `${Math.round(left)}px`, "important");
+      menu.style.setProperty("top", `${Math.round(top)}px`, "important");
+      menu.style.setProperty("right", "auto", "important");
+      menu.style.setProperty("bottom", "auto", "important");
+    };
+
+    const upgradeContextMenuIcons = (root) => {
+      if (!root || !root.querySelectorAll) return;
+      root.querySelectorAll(".rich-menu-list-border .rich-menu-item-icon img").forEach((img) => {
+        const src = (img.getAttribute("src") || "").toLowerCase();
+        let iconName = "file";
+        if (src.includes("book")) iconName = "bookOpen";
+        else if (src.includes("marc") || src.includes("visualizar")) iconName = "research";
+        else if (src.includes("export")) iconName = "send";
+        img.replaceWith(makeIcon(iconName, "sigaa-ux-menu-item-icon"));
+      });
+    };
+
+    upgradeContextMenuIcons(document);
+    if (typeof MutationObserver === "function") {
+      const menuObserver = new MutationObserver((mutations) => {
+        for (const mutation of mutations) {
+          if (
+            mutation.type === "attributes" &&
+            mutation.target.nodeType === Node.ELEMENT_NODE &&
+            mutation.target.classList?.contains("rich-menu-list-border")
+          ) {
+            upgradeContextMenuIcons(mutation.target);
+            syncMenuPosition();
+            continue;
+          }
+          mutation.addedNodes.forEach((node) => {
+            if (node.nodeType !== Node.ELEMENT_NODE) return;
+            if (
+              node.classList?.contains("rich-menu-list-border") ||
+              node.querySelector?.(".rich-menu-list-border")
+            ) {
+              upgradeContextMenuIcons(node);
+              syncMenuPosition();
+            }
+          });
+        }
+      });
+      menuObserver.observe(document.body, {
+        childList: true,
+        subtree: true,
+        attributes: true,
+        attributeFilter: ["style"],
       });
     }
   }

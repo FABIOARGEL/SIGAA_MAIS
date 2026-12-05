@@ -138,10 +138,14 @@
   }
 
   // ── 5. Formulário de busca de artigos (#formBuscaInternaArtigos) ───────────
-  if (form) {
-    form.classList.add("sigaa-ux-artigos-form");
+  function enhanceForm() {
+    const currentForm = safeQuery("#formBuscaInternaArtigos");
+    if (!currentForm) return;
+    currentForm.classList.add("sigaa-ux-artigos-form");
 
-    form.querySelectorAll("table.formulario").forEach((table) => {
+    currentForm.querySelectorAll("table.formulario").forEach((table) => {
+      if (table.dataset.sigaaUxFormDone === "1") return;
+      table.dataset.sigaaUxFormDone = "1";
       table.querySelectorAll("tbody tr").forEach((row) => {
         const firstTd = row.querySelector(":scope > td:first-child");
         const th = row.querySelector(":scope > th");
@@ -175,6 +179,8 @@
       });
     });
   }
+
+  enhanceForm();
 
   function closeArticleDialog(dialogEl) {
     if (!dialogEl) return;
@@ -270,6 +276,14 @@
         wrapper.appendChild(resultsTable);
       }
 
+      const headRow = resultsTable.querySelector("thead tr");
+      if (headRow && !headRow.querySelector("th.sigaa-ux-th-action")) {
+        const actionTh = document.createElement("th");
+        actionTh.className = "sigaa-ux-th-action";
+        actionTh.textContent = "Ações";
+        headRow.appendChild(actionTh);
+      }
+
       const headers = Array.from(resultsTable.querySelectorAll("thead th")).map((th) =>
         (th.textContent || "").replace(/\s+/g, " ").trim()
       );
@@ -277,17 +291,33 @@
       resultsTable.querySelectorAll("tbody tr").forEach((row) => {
         if (row.closest("table") !== resultsTable) return;
         const cells = Array.from(row.children).filter((el) => el.tagName === "TD");
-        if (cells.length === 0) return;
+        if (cells.length === 0) {
+          if (!row.querySelector("th, td, input, a, button")) row.remove();
+          return;
+        }
 
         // Sub-linha com link "Mostrar Detalhes"
         if (cells.length === 1 && cells[0].hasAttribute("colspan")) {
           const detailsLink = cells[0].querySelector("a");
           if (detailsLink) {
-            row.classList.add("sigaa-ux-details-row");
             if (!detailsLink.classList.contains("sigaa-ux-details-link")) {
               detailsLink.classList.add("sigaa-ux-details-link");
               detailsLink.prepend(makeIcon("research", "sigaa-ux-details-icon"));
             }
+            const prevRow = row.previousElementSibling;
+            if (prevRow && prevRow.classList.contains("sigaa-ux-article-row")) {
+              let actionTd = prevRow.querySelector("td.sigaa-ux-col-action");
+              if (!actionTd) {
+                actionTd = document.createElement("td");
+                actionTd.className = "sigaa-ux-col-action";
+                actionTd.setAttribute("data-label", "Ações");
+                prevRow.appendChild(actionTd);
+              }
+              actionTd.appendChild(detailsLink);
+              row.remove();
+              return;
+            }
+            row.classList.add("sigaa-ux-details-row");
           }
           return;
         }
@@ -336,11 +366,15 @@
 
   enhanceResults();
 
-  const bodyObserver = new MutationObserver(
-    debounce(() => {
+  let observerRaf = 0;
+  const bodyObserver = new MutationObserver(() => {
+    if (observerRaf) return;
+    observerRaf = window.requestAnimationFrame(() => {
+      observerRaf = 0;
+      enhanceForm();
       enhanceResults();
-    }, 60)
-  );
+    });
+  });
   bodyObserver.observe(document.body, { childList: true, subtree: true });
 
   document.addEventListener("keydown", (event) => {

@@ -1,0 +1,443 @@
+/* SIGAA MAIS — Biblioteca · Detalhes de Materiais (Tablet e Mobile)
+   Extraído de detalhes-materiais.css para modularização. */
+
+/* ── 8. Responsivo (Tablet e Mobile) ────────────────────────────────────────── */
+@media (max-width: 1120px) {
+  body.sigaa-ux-biblioteca-detalhes-active #painel-usuario.sigaa-ux-user-panel {
+    grid-template-columns: minmax(0, 1fr) !important;
+    grid-template-areas: "identity" "actions" !important;
+    gap: 12px !important;
+  }
+
+  body.sigaa-ux-biblioteca-detalhes-active .sigaa-ux-user-actions ul {
+    justify-content: flex-start !important;
+  }
+}
+
+@media (max-width: 768px) {
+  body.sigaa-ux-biblioteca-detalhes-active #conteudo {
+    padding: 14px 0 20px !important;
+  }
+
+  body.sigaa-ux-biblioteca-detalhes-active #conteudo > h2,
+  body.sigaa-ux-biblioteca-detalhes-active #formDetalhesMateriaisInterno,
+  body.sigaa-ux-biblioteca-detalhes-active .sigaa-ux-back-bar {
+    width: calc(100% - 24px) !important;
+  }
+
+  body.sigaa-ux-biblioteca-detalhes-active #conteudo > h2 {
+    padding: 12px 14px !important;
+    font-size: var(--sigaa-ux-size-md)!important;
+    margin-bottom: 14px !important;
+  }
+
+  body.sigaa-ux-biblioteca-detalhes-active #painel-usuario.sigaa-ux-user-panel {
+    padding: 12px !important;
+  }
+
+  body.sigaa-ux-biblioteca-detalhes-active .sigaa-ux-user-action-link {
+    min-height: 38px !important;
+  }
+
+  body.sigaa-ux-biblioteca-detalhes-active .sigaa-ux-pagination .button_pagination {
+    flex: 1 1 calc(50% - 6px) !important;
+    min-height: 40px !important;
+  }
+
+  /* Ficha do Título empilhada no mobile */
+  body.sigaa-ux-biblioteca-detalhes-active table.visualizacao.sigaa-ux-title-card,
+  body.sigaa-ux-biblioteca-detalhes-active table.visualizacao.sigaa-ux-title-card > tbody {
+    display: block !important;
+    width: 100% !important;
+    background: var(--sigaa-ux-surface) !important;
+    background-color: var(--sigaa-ux-surface) !important;
+  }
+
+  body.sigaa-ux-biblioteca-detalhes-active table.visualizacao.sigaa-ux-title-card > caption {
+    display: block !important;
+    width: 100% !important;
+    box-sizing: border-box !important;
+  }
+
+  body.sigaa-ux-biblioteca-detalhes-active table.visualizacao.sigaa-ux-title-card > tbody > tr {
+    display: flex !important;
+    flex-direction: column !important;
+    width: 100% !important;
+    margin: 0 !important;
+    border: 0 !important;
+  }
+
+  body.sigaa-ux-biblioteca-detalhes-active table.visualizacao.sigaa-ux-title-card > tbody > tr:last-child {
+    border-bottom: 0 !important;
+  }
+
+  body.sigaa-ux-biblioteca-detalhes-active table.visualizacao.sigaa-ux-title-card > tbody > tr > th,
+  body.sigaa-ux-biblioteca-detalhes-active table.visualizacao.sigaa-ux-title-card > tbody > tr > td {
+    display: block !important;
+    width: 100% !important;
+    border-bottom: 0 !important;
+    text-align: left !important;
+    box-sizing: border-box !important;
+  }
+
+  body.sigaa-ux-biblioteca-detalhes-active table.visualizacao.sigaa-ux-title-card > tbody > tr > th {
+    padding: 8px 14px 2px !important;
+    background: transparent !important;
+    color: var(--sigaa-ux-muted) !important;
+    font-size: var(--sigaa-ux-size-sm)!important;
+    text-transform: uppercase !important;
+  }
+
+  body.sigaa-ux-biblioteca-detalhes-active table.visualizacao.sigaa-ux-title-card > tbody > tr > td {
+    padding: 2px 14px 10px !important;
+  }
+
+  /* Exemplares em cards no mobile */
+  body.sigaa-ux-biblioteca-detalhes-active table.visualizacao:not(.sigaa-ux-title-card),
+  body.sigaa-ux-biblioteca-detalhes-active table.visualizacao:not(.sigaa-ux-title-card) > tbody,
+  body.sigaa-ux-biblioteca-detalhes-active table.visualizacao:not(.sigaa-ux-title-card) > tbody > tr,
+  body.sigaa-ux-biblioteca-detalhes-active table.visualizacao:not(.sigaa-ux-title-card) > tbody > tr > td {
+    display: block !important;
+    width: 100% !important;
+    min-width: 0 !important;
+    box-sizing: border-box !important;
+  }
+
+  body.sigaa-ux-biblioteca-detalhes-active .sigaa-ux-table-scroll {
+    overflow: visible !important;
+    box-shadow: none !important;
+  }
+
+  body.sigaa-ux-biblioteca-detalhes-active table.subFormulario.sigaa-ux-exemplares-table {
+    display: block !important;
+    width: 100% !important;
+    border: 0 !important;
+    background: transparent !important;
+  }
+
+  body.sigaa-ux-biblioteca-detalhes-active table.subFormulario.sigaa-ux-exemplares-table > caption {
+    display: block !important;
+    width: 100% !important;
+    border-radius: var(--sigaa-ux-radius-md) !important;
+    margin-bottom: 10px !important;
+    box-sizing: border-box !important;
+  }
+
+  body.sigaa-ux-biblioteca-detalhes-active table.subFormulario.sigaa-ux-exemplares-table > thead:first-of-type {
+    display: block !important;
+    width: 100% !important;
+    margin-bottom: 12px !important;
+    border: 1px solid var(--sigaa-ux-line) !important;
+    border-radius: var(--sigaa-ux-radius-md) !important;
+    background: var(--sigaa-ux-surface) !important;
+    overflow: hidden !important;
+  }
+
+  body.sigaa-ux-biblioteca-detalhes-active tr.sigaa-ux-filter-row {
+    display: flex !important;
+    flex-direction: column !important;
+    width: 100% !important;
+  }
+
+  body.sigaa-ux-biblioteca-detalhes-active tr.sigaa-ux-filter-row th,
+  body.sigaa-ux-biblioteca-detalhes-active tr.sigaa-ux-filter-row td {
+    display: block !important;
+    width: 100% !important;
+    border-bottom: 0 !important;
+    text-align: left !important;
+    box-sizing: border-box !important;
+  }
+
+  body.sigaa-ux-biblioteca-detalhes-active tr.sigaa-ux-filter-row th {
+    padding: 10px 14px 4px !important;
+  }
+
+  body.sigaa-ux-biblioteca-detalhes-active tr.sigaa-ux-filter-row td {
+    padding: 2px 14px 10px !important;
+  }
+
+  body.sigaa-ux-biblioteca-detalhes-active tr.sigaa-ux-filter-row select,
+  body.sigaa-ux-biblioteca-detalhes-active tr.sigaa-ux-filter-row input[type="text"] {
+    width: 100% !important;
+    min-height: 44px !important;
+  }
+
+  body.sigaa-ux-biblioteca-detalhes-active thead.sigaa-ux-columns-thead {
+    display: none !important;
+  }
+
+  body.sigaa-ux-biblioteca-detalhes-active table.subFormulario.sigaa-ux-exemplares-table tbody {
+    display: flex !important;
+    flex-direction: column !important;
+    gap: 10px !important;
+    width: 100% !important;
+  }
+
+  body.sigaa-ux-biblioteca-detalhes-active table.subFormulario.sigaa-ux-exemplares-table tbody tr {
+    display: flex !important;
+    flex-wrap: wrap !important;
+    width: 100% !important;
+    padding: 12px 14px !important;
+    border: 1px solid var(--sigaa-ux-line) !important;
+    border-radius: var(--sigaa-ux-radius-md) !important;
+    background: var(--sigaa-ux-surface) !important;
+    box-shadow: var(--sigaa-ux-shadow-sm) !important;
+    box-sizing: border-box !important;
+    gap: 8px !important;
+  }
+
+  body.sigaa-ux-biblioteca-detalhes-active table.subFormulario.sigaa-ux-exemplares-table tbody tr td {
+    display: flex !important;
+    flex-direction: column !important;
+    flex: 1 1 100% !important;
+    width: 100% !important;
+    padding: 4px 0 !important;
+    border-bottom: 0 !important;
+    background: transparent !important;
+    text-align: left !important;
+  }
+
+  body.sigaa-ux-biblioteca-detalhes-active table.subFormulario.sigaa-ux-exemplares-table tbody tr td[data-label]::before {
+    content: attr(data-label);
+    font-size: var(--sigaa-ux-size-sm)!important;
+    font-weight: 700 !important;
+    text-transform: uppercase !important;
+    letter-spacing: 0.03em !important;
+    color: var(--sigaa-ux-muted) !important;
+    margin-bottom: 2px !important;
+  }
+
+  body.sigaa-ux-biblioteca-detalhes-active .sigaa-ux-reserve-btn,
+  body.sigaa-ux-biblioteca-detalhes-active .sigaa-ux-details-link,
+  body.sigaa-ux-biblioteca-detalhes-active .sigaa-ux-btn,
+  body.sigaa-ux-biblioteca-detalhes-active .sigaa-ux-back-link {
+    width: 100% !important;
+    min-height: 44px !important;
+    justify-content: center !important;
+  }
+
+  body.sigaa-ux-biblioteca-detalhes-active .sigaa-ux-back-bar {
+    padding: 0 12px !important;
+  }
+
+  body.sigaa-ux-biblioteca-detalhes-active table.subFormulario.sigaa-ux-exemplares-table tbody tr.sigaa-ux-details-row-empty {
+    display: none !important;
+  }
+
+  body.sigaa-ux-biblioteca-detalhes-active .sigaa-ux-table-scroll,
+  body.sigaa-ux-biblioteca-detalhes-active table.visualizacao:not(.sigaa-ux-title-card),
+  body.sigaa-ux-biblioteca-detalhes-active table.visualizacao:not(.sigaa-ux-title-card) > tbody,
+  body.sigaa-ux-biblioteca-detalhes-active table.visualizacao:not(.sigaa-ux-title-card) > tbody > tr,
+  body.sigaa-ux-biblioteca-detalhes-active table.visualizacao:not(.sigaa-ux-title-card) > tbody > tr > td,
+  body.sigaa-ux-biblioteca-detalhes-active table.subFormulario.sigaa-ux-exemplares-table,
+  body.sigaa-ux-biblioteca-detalhes-active table.subFormulario.sigaa-ux-exemplares-table > tbody,
+  body.sigaa-ux-biblioteca-detalhes-active table.subFormulario.sigaa-ux-exemplares-table > tbody > tr > td,
+  body.sigaa-ux-biblioteca-detalhes-active table.subFormulario.sigaa-ux-exemplares-table > tbody > tr.linhaPar td,
+  body.sigaa-ux-biblioteca-detalhes-active table.subFormulario.sigaa-ux-exemplares-table > tbody > tr.linhaImpar td,
+  body.sigaa-ux-biblioteca-detalhes-active #conteudo table.listagem,
+  body.sigaa-ux-biblioteca-detalhes-active #conteudo table.listagem > tbody,
+  body.sigaa-ux-biblioteca-detalhes-active #conteudo table.listagem > tbody > tr > td,
+  body.sigaa-ux-biblioteca-detalhes-active #conteudo table.listagem > tbody > tr.linhaPar td,
+  body.sigaa-ux-biblioteca-detalhes-active #conteudo table.listagem > tbody > tr.linhaImpar td,
+  html[data-sigaa-ux-theme="dark"] body.sigaa-ux-biblioteca-detalhes-active table.visualizacao:not(.sigaa-ux-title-card),
+  html[data-sigaa-ux-theme="dark"] body.sigaa-ux-biblioteca-detalhes-active table.visualizacao:not(.sigaa-ux-title-card) > tbody,
+  html[data-sigaa-ux-theme="dark"] body.sigaa-ux-biblioteca-detalhes-active table.subFormulario.sigaa-ux-exemplares-table,
+  html[data-sigaa-ux-theme="dark"] body.sigaa-ux-biblioteca-detalhes-active table.subFormulario.sigaa-ux-exemplares-table > tbody,
+  html[data-sigaa-ux-theme="dark"] body.sigaa-ux-biblioteca-detalhes-active table.subFormulario.sigaa-ux-exemplares-table > tbody > tr > td,
+  html[data-sigaa-ux-theme="dark"] body.sigaa-ux-biblioteca-detalhes-active #conteudo table.listagem > tbody > tr > td,
+  html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-biblioteca-detalhes-active table.visualizacao:not(.sigaa-ux-title-card),
+  html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-biblioteca-detalhes-active table.visualizacao:not(.sigaa-ux-title-card) > tbody,
+  html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-biblioteca-detalhes-active table.subFormulario.sigaa-ux-exemplares-table,
+  html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-biblioteca-detalhes-active table.subFormulario.sigaa-ux-exemplares-table > tbody,
+  html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-biblioteca-detalhes-active table.subFormulario.sigaa-ux-exemplares-table > tbody > tr > td,
+  html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-biblioteca-detalhes-active #conteudo table.listagem > tbody > tr > td {
+    background: transparent !important;
+    background-color: transparent !important;
+    border: 0 !important;
+    box-shadow: none !important;
+  }
+
+  body.sigaa-ux-biblioteca-detalhes-active table.subFormulario.sigaa-ux-exemplares-table tbody tr:not(.biblioteca):not(.sigaa-ux-details-row-empty) {
+    display: grid !important;
+    grid-template-columns: auto minmax(0, 1fr) auto !important;
+    grid-template-areas:
+      "tipo colecao situacao"
+      "loc loc loc"
+      "status status details" !important;
+    align-items: center !important;
+    gap: 10px 0 !important;
+    padding: 12px 14px !important;
+  }
+
+  body.sigaa-ux-biblioteca-detalhes-active table.subFormulario.sigaa-ux-exemplares-table tbody tr:not(.biblioteca) td.sigaa-ux-col-tipo {
+    grid-area: tipo !important;
+    flex-direction: row !important;
+    width: auto !important;
+    padding: 0 6px 0 0 !important;
+    font-size: var(--sigaa-ux-size-sm) !important;
+    font-weight: 700 !important;
+    color: var(--sigaa-ux-ink) !important;
+  }
+
+  body.sigaa-ux-biblioteca-detalhes-active table.subFormulario.sigaa-ux-exemplares-table tbody tr:not(.biblioteca) td.sigaa-ux-col-colecao {
+    grid-area: colecao !important;
+    flex-direction: row !important;
+    align-items: center !important;
+    width: auto !important;
+    padding: 0 8px 0 0 !important;
+    font-size: var(--sigaa-ux-size-sm) !important;
+    color: var(--sigaa-ux-muted) !important;
+  }
+
+  body.sigaa-ux-biblioteca-detalhes-active table.subFormulario.sigaa-ux-exemplares-table tbody tr:not(.biblioteca) td.sigaa-ux-col-colecao::before {
+    content: "·" !important;
+    margin: 0 6px 0 0 !important;
+    font-size: var(--sigaa-ux-size-sm) !important;
+    text-transform: none !important;
+  }
+
+  body.sigaa-ux-biblioteca-detalhes-active table.subFormulario.sigaa-ux-exemplares-table tbody tr:not(.biblioteca) td.sigaa-ux-col-tipo::before,
+  body.sigaa-ux-biblioteca-detalhes-active table.subFormulario.sigaa-ux-exemplares-table tbody tr:not(.biblioteca) td.sigaa-ux-col-situacao::before {
+    display: none !important;
+  }
+
+  body.sigaa-ux-biblioteca-detalhes-active table.subFormulario.sigaa-ux-exemplares-table tbody tr:not(.biblioteca) td.sigaa-ux-col-situacao,
+  html[data-sigaa-ux-theme="dark"] body.sigaa-ux-biblioteca-detalhes-active table.subFormulario.sigaa-ux-exemplares-table tbody tr:not(.biblioteca) td.sigaa-ux-col-situacao {
+    grid-area: situacao !important;
+    justify-self: end !important;
+    width: auto !important;
+    padding: 3px 10px !important;
+    border-radius: 999px !important;
+    background: var(--sigaa-ux-brand-50) !important;
+    background-color: var(--sigaa-ux-brand-50) !important;
+    color: var(--sigaa-ux-brand-950) !important;
+    font-size: var(--sigaa-ux-size-xs) !important;
+    font-weight: 700 !important;
+  }
+
+  html[data-sigaa-ux-theme="dark"] body.sigaa-ux-biblioteca-detalhes-active table.subFormulario.sigaa-ux-exemplares-table tbody tr:not(.biblioteca) td.sigaa-ux-col-situacao {
+    background: var(--sigaa-ux-surface-soft) !important;
+    background-color: var(--sigaa-ux-surface-soft) !important;
+    border: 1px solid var(--sigaa-ux-line) !important;
+    color: #f2f3f5 !important;
+  }
+
+  html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-biblioteca-detalhes-active table.subFormulario.sigaa-ux-exemplares-table tbody tr:not(.biblioteca) td.sigaa-ux-col-situacao {
+    background: #000000 !important;
+    background-color: #000000 !important;
+    border: 1px solid #ffffff !important;
+    color: #ffd60a !important;
+  }
+
+  body.sigaa-ux-biblioteca-detalhes-active table.subFormulario.sigaa-ux-exemplares-table tbody tr:not(.biblioteca) td.sigaa-ux-col-localizacao,
+  html[data-sigaa-ux-theme="dark"] body.sigaa-ux-biblioteca-detalhes-active table.subFormulario.sigaa-ux-exemplares-table tbody tr:not(.biblioteca) td.sigaa-ux-col-localizacao,
+  html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-biblioteca-detalhes-active table.subFormulario.sigaa-ux-exemplares-table tbody tr:not(.biblioteca) td.sigaa-ux-col-localizacao {
+    grid-area: loc !important;
+    padding: 10px 12px !important;
+    border-radius: var(--sigaa-ux-radius-md) !important;
+    background: var(--sigaa-ux-surface-soft) !important;
+    background-color: var(--sigaa-ux-surface-soft) !important;
+    font-size: var(--sigaa-ux-size-base) !important;
+    font-weight: 700 !important;
+    color: var(--sigaa-ux-ink) !important;
+  }
+
+  body.sigaa-ux-biblioteca-detalhes-active table.subFormulario.sigaa-ux-exemplares-table tbody tr:not(.biblioteca) td.sigaa-ux-col-status {
+    grid-area: status !important;
+    flex-direction: row !important;
+    align-items: center !important;
+    gap: 6px !important;
+    align-self: stretch !important;
+    padding: 10px 0 0 !important;
+    border-top: 1px solid var(--sigaa-ux-line) !important;
+    font-size: var(--sigaa-ux-size-sm) !important;
+    font-weight: 700 !important;
+  }
+
+  body.sigaa-ux-biblioteca-detalhes-active table.subFormulario.sigaa-ux-exemplares-table tbody tr:not(.biblioteca) td.sigaa-ux-col-status::before {
+    content: "Status:" !important;
+    text-transform: none !important;
+    margin-bottom: 0 !important;
+    font-weight: 600 !important;
+  }
+
+  body.sigaa-ux-biblioteca-detalhes-active table.subFormulario.sigaa-ux-exemplares-table tbody tr:not(.biblioteca) td.sigaa-ux-col-details {
+    grid-area: details !important;
+    justify-self: stretch !important;
+    display: flex !important;
+    align-items: center !important;
+    justify-content: flex-end !important;
+    padding: 10px 0 0 !important;
+    border-top: 1px solid var(--sigaa-ux-line) !important;
+  }
+
+  body.sigaa-ux-biblioteca-detalhes-active table.subFormulario.sigaa-ux-exemplares-table tbody tr:not(.biblioteca) td.sigaa-ux-col-details .sigaa-ux-details-link {
+    width: auto !important;
+    min-height: 38px !important;
+    padding: 6px 12px !important;
+  }
+
+  body.sigaa-ux-biblioteca-detalhes-active table.subFormulario.sigaa-ux-exemplares-table tbody tr td:empty {
+    display: none !important;
+  }
+}
+
+@media (max-width: 768px) {
+  body.sigaa-ux-biblioteca-detalhes-active .ui-dialog {
+    position: fixed !important;
+    top: 12px !important;
+    left: 12px !important;
+    right: 12px !important;
+    bottom: auto !important;
+    width: calc(100vw - 24px) !important;
+    max-width: calc(100vw - 24px) !important;
+    max-height: calc(100dvh - 24px) !important;
+    margin: 0 !important;
+    display: flex !important;
+    flex-direction: column !important;
+  }
+
+  body.sigaa-ux-biblioteca-detalhes-active .ui-dialog .ui-dialog-content {
+    width: 100% !important;
+    height: auto !important;
+    max-height: calc(100dvh - 88px) !important;
+    padding: 12px !important;
+    overflow-y: auto !important;
+    overflow-x: hidden !important;
+  }
+
+  body.sigaa-ux-biblioteca-detalhes-active .ui-dialog .ui-dialog-content table,
+  body.sigaa-ux-biblioteca-detalhes-active .ui-dialog .ui-dialog-content tbody,
+  body.sigaa-ux-biblioteca-detalhes-active .ui-dialog .ui-dialog-content tr {
+    display: block !important;
+    width: 100% !important;
+    box-sizing: border-box !important;
+  }
+
+  body.sigaa-ux-biblioteca-detalhes-active .ui-dialog .ui-dialog-content caption {
+    display: block !important;
+    width: 100% !important;
+    box-sizing: border-box !important;
+  }
+
+  body.sigaa-ux-biblioteca-detalhes-active .ui-dialog .ui-dialog-content th,
+  body.sigaa-ux-biblioteca-detalhes-active .ui-dialog .ui-dialog-content td {
+    display: block !important;
+    width: 100% !important;
+    text-align: left !important;
+    box-sizing: border-box !important;
+  }
+
+  body.sigaa-ux-biblioteca-detalhes-active .ui-dialog .ui-dialog-content th {
+    border-bottom: 0 !important;
+    padding-bottom: 2px !important;
+    color: var(--sigaa-ux-muted) !important;
+    font-size: var(--sigaa-ux-size-sm)!important;
+    text-transform: uppercase !important;
+  }
+
+  body.sigaa-ux-biblioteca-detalhes-active .ui-dialog .ui-dialog-content td {
+    padding-top: 2px !important;
+    padding-bottom: 10px !important;
+  }
+}

@@ -409,7 +409,7 @@ body.sigaa-ux-biblioteca-politicas-active .sigaa-ux-operation-notice div[style*=
 
 body.sigaa-ux-biblioteca-politicas-active .sigaa-ux-operation-notice ol {
   display: grid !important;
-  grid-template-columns: repeat(auto-fit, minmax(210px, 1fr)) !important;
+  grid-template-columns: repeat(5, minmax(0, 1fr)) !important;
   gap: 8px 12px !important;
   margin: 0 !important;
   padding: 0 !important;
@@ -448,6 +448,7 @@ body.sigaa-ux-biblioteca-politicas-active .sigaa-ux-operation-notice ol li::befo
 
 /* ── 4. Formulário de Políticas de Empréstimo ───────────────────────────────── */
 body.sigaa-ux-biblioteca-politicas-active #conteudo table.formulario {
+  display: block !important;
   width: 100% !important;
   max-width: 100% !important;
   margin: 0 0 20px !important;
@@ -455,12 +456,14 @@ body.sigaa-ux-biblioteca-politicas-active #conteudo table.formulario {
   border-radius: var(--sigaa-ux-radius-lg) !important;
   background: var(--sigaa-ux-surface) !important;
   box-shadow: var(--sigaa-ux-shadow-sm) !important;
-  border-collapse: separate !important;
-  border-spacing: 0 !important;
   overflow: hidden !important;
+  box-sizing: border-box !important;
 }
 
 body.sigaa-ux-biblioteca-politicas-active #conteudo table.formulario > caption {
+  display: block !important;
+  width: 100% !important;
+  box-sizing: border-box !important;
   padding: 13px 16px !important;
   background: var(--sigaa-ux-brand-950) !important;
   background-image: none !important;
@@ -473,16 +476,85 @@ body.sigaa-ux-biblioteca-politicas-active #conteudo table.formulario > caption {
   border-bottom: 2px solid var(--sigaa-ux-brand-200) !important;
 }
 
-body.sigaa-ux-biblioteca-politicas-active #conteudo table.formulario th[style*="height: 20px"] {
+body.sigaa-ux-biblioteca-politicas-active #conteudo table.formulario th[style*="height: 20px"],
+body.sigaa-ux-biblioteca-politicas-active #conteudo table.formulario > tbody > tr.sigaa-ux-banner-row:has(th:empty) {
   display: none !important;
 }
 
+body.sigaa-ux-biblioteca-politicas-active #conteudo table.formulario > tbody {
+  display: grid !important;
+  grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+  width: 100% !important;
+  box-sizing: border-box !important;
+}
+
+body.sigaa-ux-biblioteca-politicas-active #conteudo table.formulario > tbody > tr.sigaa-ux-banner-row,
+body.sigaa-ux-biblioteca-politicas-active #conteudo table.formulario > tbody > tr.sigaa-ux-full-row {
+  grid-column: 1 / -1 !important;
+  display: block !important;
+  width: 100% !important;
+  box-sizing: border-box !important;
+}
+
+body.sigaa-ux-biblioteca-politicas-active #conteudo table.formulario > tbody > tr.sigaa-ux-select-row {
+  display: flex !important;
+  flex-direction: column !important;
+  align-items: stretch !important;
+  gap: 6px !important;
+  padding: 14px 16px !important;
+  border-bottom: 1px solid var(--sigaa-ux-line) !important;
+  box-sizing: border-box !important;
+}
+
 body.sigaa-ux-biblioteca-politicas-active #conteudo table.formulario > tbody > tr > th,
-body.sigaa-ux-biblioteca-politicas-active #conteudo table.formulario > tbody > tr > td {
+body.sigaa-ux-biblioteca-politicas-active #conteudo table.formulario > tbody > tr > td,
+html[data-sigaa-ux-theme="dark"] body.sigaa-ux-biblioteca-politicas-active #conteudo table.formulario > tbody > tr > th:not([colspan="2"]),
+html[data-sigaa-ux-theme="dark"] body.sigaa-ux-biblioteca-politicas-active #conteudo table.formulario > tbody > tr > td,
+html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-biblioteca-politicas-active #conteudo table.formulario > tbody > tr > th:not([colspan="2"]),
+html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-biblioteca-politicas-active #conteudo table.formulario > tbody > tr > td {
   padding: 11px 16px !important;
-  border: 0 !important; border-bottom: 0 !important;
-  font-size: var(--sigaa-ux-size-base)!important;
+  border: 0 !important;
+  border-bottom: 0 !important;
+  background: transparent !important;
+  background-color: transparent !important;
+  font-size: var(--sigaa-ux-size-base) !important;
   vertical-align: middle !important;
+}
+
+body.sigaa-ux-biblioteca-politicas-active #conteudo table.formulario > tbody > tr.sigaa-ux-select-row > th,
+body.sigaa-ux-biblioteca-politicas-active #conteudo table.formulario > tbody > tr.sigaa-ux-select-row > td {
+  display: block !important;
+  width: 100% !important;
+  padding: 0 !important;
+  text-align: left !important;
+  box-sizing: border-box !important;
+}
+
+body.sigaa-ux-biblioteca-politicas-active #conteudo table.formulario > tbody > tr.sigaa-ux-select-row > th,
+html[data-sigaa-ux-theme="dark"] body.sigaa-ux-biblioteca-politicas-active #conteudo table.formulario > tbody > tr.sigaa-ux-select-row > th,
+html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-biblioteca-politicas-active #conteudo table.formulario > tbody > tr.sigaa-ux-select-row > th {
+  background: transparent !important;
+  background-color: transparent !important;
+  font-size: var(--sigaa-ux-size-sm) !important;
+  font-weight: 600 !important;
+  color: var(--sigaa-ux-muted) !important;
+}
+
+body.sigaa-ux-biblioteca-politicas-active #conteudo table.formulario > tbody > tr.sigaa-ux-select-row select {
+  width: 100% !important;
+  max-width: 100% !important;
+  box-sizing: border-box !important;
+}
+
+body.sigaa-ux-biblioteca-politicas-active #conteudo table.formulario > tbody > tr.sigaa-ux-full-row > td[colspan="2"] {
+  display: block !important;
+  width: 100% !important;
+  padding: 0 !important;
+  box-sizing: border-box !important;
+}
+
+body.sigaa-ux-biblioteca-politicas-active #conteudo table.formulario > tbody > tr > td[colspan="2"]:empty {
+  display: none !important;
 }
 
 body.sigaa-ux-biblioteca-politicas-active #conteudo table.formulario > tbody > tr > th {
@@ -492,9 +564,80 @@ body.sigaa-ux-biblioteca-politicas-active #conteudo table.formulario > tbody > t
 }
 
 body.sigaa-ux-biblioteca-politicas-active #conteudo table.formulario > tbody > tr > th[colspan="2"] {
-  text-align: center !important;
+  display: block !important;
+  width: 100% !important;
+  box-sizing: border-box !important;
+  text-align: left !important;
   background: var(--sigaa-ux-brand-50) !important;
   color: var(--sigaa-ux-brand-950) !important;
+}
+
+body.sigaa-ux-biblioteca-politicas-active #conteudo table.sigaa-ux-politicas-table,
+body.sigaa-ux-biblioteca-politicas-active #conteudo table.listagem,
+body.sigaa-ux-biblioteca-politicas-active #conteudo table.subFormulario {
+  width: 100% !important;
+  border-collapse: collapse !important;
+  background: var(--sigaa-ux-surface) !important;
+  border: 0 !important;
+  margin: 0 !important;
+}
+
+body.sigaa-ux-biblioteca-politicas-active #conteudo table.sigaa-ux-politicas-table th,
+body.sigaa-ux-biblioteca-politicas-active #conteudo table.listagem th,
+body.sigaa-ux-biblioteca-politicas-active #conteudo table.subFormulario th {
+  background: var(--sigaa-ux-surface-soft) !important;
+  background-color: var(--sigaa-ux-surface-soft) !important;
+  color: var(--sigaa-ux-muted) !important;
+  font-size: var(--sigaa-ux-size-sm) !important;
+  font-weight: 700 !important;
+  text-align: left !important;
+  padding: 10px 14px !important;
+  border: 0 !important;
+  border-bottom: 1px solid var(--sigaa-ux-line) !important;
+}
+
+body.sigaa-ux-biblioteca-politicas-active #conteudo table.sigaa-ux-politicas-table td,
+body.sigaa-ux-biblioteca-politicas-active #conteudo table.listagem td,
+body.sigaa-ux-biblioteca-politicas-active #conteudo table.subFormulario td {
+  background: var(--sigaa-ux-surface) !important;
+  background-color: var(--sigaa-ux-surface) !important;
+  color: var(--sigaa-ux-ink) !important;
+  font-size: var(--sigaa-ux-size-base) !important;
+  font-weight: 400 !important;
+  padding: 10px 14px !important;
+  border: 0 !important;
+  border-bottom: 1px solid var(--sigaa-ux-line) !important;
+}
+
+body.sigaa-ux-biblioteca-politicas-active #conteudo table.sigaa-ux-politicas-table .sigaa-ux-col-qtd,
+body.sigaa-ux-biblioteca-politicas-active #conteudo table.sigaa-ux-politicas-table .sigaa-ux-col-prazo,
+body.sigaa-ux-biblioteca-politicas-active #conteudo table.sigaa-ux-politicas-table .sigaa-ux-col-renov,
+body.sigaa-ux-biblioteca-politicas-active #conteudo table.listagem .sigaa-ux-col-qtd,
+body.sigaa-ux-biblioteca-politicas-active #conteudo table.listagem .sigaa-ux-col-prazo,
+body.sigaa-ux-biblioteca-politicas-active #conteudo table.listagem .sigaa-ux-col-renov,
+body.sigaa-ux-biblioteca-politicas-active #conteudo table.subFormulario .sigaa-ux-col-qtd,
+body.sigaa-ux-biblioteca-politicas-active #conteudo table.subFormulario .sigaa-ux-col-prazo,
+body.sigaa-ux-biblioteca-politicas-active #conteudo table.subFormulario .sigaa-ux-col-renov {
+  text-align: right !important;
+}
+
+body.sigaa-ux-biblioteca-politicas-active #conteudo table.sigaa-ux-politicas-table tbody tr:last-child td,
+body.sigaa-ux-biblioteca-politicas-active #conteudo table.listagem tbody tr:last-child td,
+body.sigaa-ux-biblioteca-politicas-active #conteudo table.subFormulario tbody tr:last-child td {
+  border-bottom: 0 !important;
+}
+
+html[data-sigaa-ux-theme="dark"] body.sigaa-ux-biblioteca-politicas-active #conteudo table.formulario > tbody > tr > th[colspan="2"] {
+  background: var(--sigaa-ux-surface-soft) !important;
+  background-color: var(--sigaa-ux-surface-soft) !important;
+  color: #f2f3f5 !important;
+}
+
+html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-biblioteca-politicas-active #conteudo table.formulario > tbody > tr > th[colspan="2"] {
+  background: #000000 !important;
+  background-color: #000000 !important;
+  color: #ffd60a !important;
+  border-bottom: 1px solid #ffffff !important;
 }
 
 body.sigaa-ux-biblioteca-politicas-active #conteudo select {
@@ -524,9 +667,26 @@ body.sigaa-ux-biblioteca-politicas-active .sigaa-ux-table-scroll {
   box-sizing: border-box !important;
 }
 
+body.sigaa-ux-biblioteca-politicas-active #conteudo table.formulario > tfoot,
+body.sigaa-ux-biblioteca-politicas-active #conteudo table.formulario > tfoot > tr,
+body.sigaa-ux-biblioteca-politicas-active #conteudo table.formulario > tfoot > tr > td,
+html[data-sigaa-ux-theme="dark"] body.sigaa-ux-biblioteca-politicas-active #conteudo table.formulario > tfoot,
+html[data-sigaa-ux-theme="dark"] body.sigaa-ux-biblioteca-politicas-active #conteudo table.formulario > tfoot > tr,
+html[data-sigaa-ux-theme="dark"] body.sigaa-ux-biblioteca-politicas-active #conteudo table.formulario > tfoot > tr > td {
+  background: var(--sigaa-ux-surface-soft) !important;
+  background-color: var(--sigaa-ux-surface-soft) !important;
+}
+
+body.sigaa-ux-biblioteca-politicas-active #conteudo table.formulario > tfoot,
+body.sigaa-ux-biblioteca-politicas-active #conteudo table.formulario > tfoot > tr,
+body.sigaa-ux-biblioteca-politicas-active #conteudo table.formulario > tfoot > tr > td {
+  display: block !important;
+  width: 100% !important;
+  box-sizing: border-box !important;
+}
+
 body.sigaa-ux-biblioteca-politicas-active #conteudo table.formulario > tfoot > tr > td {
   padding: 16px !important;
-  background: var(--sigaa-ux-surface-soft) !important;
   border-top: 1px solid var(--sigaa-ux-line) !important;
   text-align: center !important;
 }
@@ -590,6 +750,21 @@ body.sigaa-ux-biblioteca-politicas-active .sigaa-ux-back-icon {
   align-items: center !important;
   justify-content: center !important;
   color: var(--sigaa-ux-brand-700) !important;
+}
+
+html[data-sigaa-ux-theme="dark"] body.sigaa-ux-biblioteca-politicas-active .sigaa-ux-back-link,
+html[data-sigaa-ux-theme="dark"] body.sigaa-ux-biblioteca-politicas-active .sigaa-ux-back-icon {
+  color: #f2f3f5 !important;
+}
+
+html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-biblioteca-politicas-active .sigaa-ux-back-link {
+  border-color: #ffffff !important;
+  background: #000000 !important;
+  color: #ffd60a !important;
+}
+
+html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-biblioteca-politicas-active .sigaa-ux-back-icon {
+  color: #ffffff !important;
 }
 
 body.sigaa-ux-biblioteca-politicas-active .sigaa-ux-back-icon svg {
