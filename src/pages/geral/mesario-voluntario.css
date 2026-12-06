@@ -1,0 +1,684 @@
+/* SIGAA MAIS — Geral · Mesário Voluntário (Base/Desktop)
+   Escopo: body.sigaa-ux-geral-mesario-active */
+
+html.sigaa-ux-document,
+body.sigaa-ux-geral-mesario-active {
+  min-height: 100vh !important;
+  background: var(--sigaa-ux-canvas) !important;
+  background-image: none !important;
+  color: var(--sigaa-ux-ink) !important;
+}
+
+body.sigaa-ux-geral-mesario-active #container {
+  display: flex !important;
+  flex-direction: column !important;
+  min-height: 100vh !important;
+  overflow-x: clip !important;
+}
+
+body.sigaa-ux-geral-mesario-active #container,
+body.sigaa-ux-geral-mesario-active #cabecalho,
+body.sigaa-ux-geral-mesario-active #conteudo,
+body.sigaa-ux-geral-mesario-active #rodape {
+  width: 100% !important;
+  max-width: 100% !important;
+  min-width: 0 !important;
+  margin: 0 !important;
+  border: 0 !important;
+  border-radius: 0 !important;
+  box-shadow: none !important;
+  background: transparent !important;
+  box-sizing: border-box !important;
+}
+
+body.sigaa-ux-geral-mesario-active #menu-principal {
+  display: none !important;
+}
+
+/* ── 1. Cabeçalho institucional ─────────────────────────────────────────────── */
+body.sigaa-ux-geral-mesario-active #info-sistema.sigaa-ux-system-header {
+  position: relative !important;
+  inset: auto !important;
+  display: flex !important;
+  align-items: center !important;
+  justify-content: space-between !important;
+  gap: 18px !important;
+  flex-wrap: wrap !important;
+  width: 100% !important;
+  min-height: 72px !important;
+  height: auto !important;
+  margin: 0 !important;
+  padding: 13px clamp(18px, 2.4vw, 38px) !important;
+  border: 0 !important;
+  border-bottom: 3px solid var(--sigaa-ux-brand-200) !important;
+  background: var(--sigaa-ux-brand-950) !important;
+  color: #f8fbf9 !important;
+  text-align: left !important;
+}
+
+body.sigaa-ux-geral-mesario-active .sigaa-ux-brand-mark {
+  display: grid !important;
+  flex: 0 0 42px !important;
+  place-items: center !important;
+  width: 42px !important;
+  height: 42px !important;
+  margin: 0 !important;
+  border: 1px solid rgba(255, 255, 255, .16) !important;
+  border-radius: var(--sigaa-ux-radius-lg) !important;
+  background: rgba(255, 255, 255, .08) !important;
+  color: #e1f1e9 !important;
+}
+
+body.sigaa-ux-geral-mesario-active .sigaa-ux-brand-mark img {
+  display: block !important;
+  width: 28px !important;
+  height: 28px !important;
+  object-fit: contain !important;
+}
+
+body.sigaa-ux-geral-mesario-active .sigaa-ux-brand-copy {
+  display: flex !important;
+  flex: 1 1 300px !important;
+  min-width: 190px !important;
+  flex-direction: column !important;
+  gap: 3px !important;
+  margin: 0 !important;
+}
+
+body.sigaa-ux-geral-mesario-active #info-sistema h1 {
+  position: static !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  color: #fbfdfc !important;
+  font-size: var(--sigaa-ux-size-lg)!important;
+  font-weight: 700 !important;
+  line-height: 1.2 !important;
+  letter-spacing: normal !important;
+  text-align: left !important;
+  background: none !important;
+}
+
+body.sigaa-ux-geral-mesario-active #info-sistema h1 span {
+  color: inherit !important;
+  font-size: inherit !important;
+  font-weight: 700 !important;
+}
+
+body.sigaa-ux-geral-mesario-active #info-sistema h3 {
+  position: static !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  color: rgba(245, 250, 247, .78) !important;
+  font-size: var(--sigaa-ux-size-sm)!important;
+  font-weight: 400 !important;
+  line-height: 1.35 !important;
+  text-align: left !important;
+}
+
+body.sigaa-ux-geral-mesario-active #info-sistema .dir.sigaa-ux-header-tools {
+  position: static !important;
+  inset: auto !important;
+  display: flex !important;
+  flex: 0 1 auto !important;
+  align-items: center !important;
+  justify-content: flex-end !important;
+  flex-wrap: wrap !important;
+  gap: 8px !important;
+  width: auto !important;
+  height: auto !important;
+  margin: 0 0 0 auto !important;
+  padding: 0 !important;
+  color: #f8fbf9 !important;
+  text-align: right !important;
+}
+
+body.sigaa-ux-geral-mesario-active .sigaa-ux-accessibility-tools {
+  display: inline-flex !important;
+  align-items: center !important;
+  gap: 7px !important;
+  margin: 0 !important;
+  padding: 6px 9px !important;
+  border: 1px solid rgba(255, 255, 255, .17) !important;
+  border-radius: var(--sigaa-ux-radius-md) !important;
+  background: rgba(255, 255, 255, .07) !important;
+}
+
+body.sigaa-ux-geral-mesario-active .sigaa-ux-accessibility-tools a,
+body.sigaa-ux-geral-mesario-active #info-sistema .dir > span > a:not(.sigaa-ux-exit-link) {
+  color: #f8fbf9 !important;
+  font-size: var(--sigaa-ux-size-sm)!important;
+  font-weight: 600 !important;
+  text-decoration: none !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  border: 0 !important;
+  background: transparent !important;
+}
+
+body.sigaa-ux-geral-mesario-active #info-sistema #tempoSessao {
+  position: static !important;
+  color: rgba(245, 250, 247, .72) !important;
+  font-size: var(--sigaa-ux-size-xs)!important;
+  font-weight: 600 !important;
+  white-space: nowrap !important;
+}
+
+body.sigaa-ux-geral-mesario-active .sigaa-ux-exit-link {
+  display: inline-flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  min-height: 34px !important;
+  padding: 7px 12px !important;
+  border: 1px solid rgba(255, 255, 255, .2) !important;
+  border-radius: var(--sigaa-ux-radius-md) !important;
+  background: rgba(255, 255, 255, .1) !important;
+  color: var(--sigaa-ux-surface) !important;
+  font-size: var(--sigaa-ux-size-sm)!important;
+  font-weight: 600 !important;
+  text-decoration: none !important;
+}
+
+body.sigaa-ux-geral-mesario-active .sigaa-ux-exit-link:hover {
+  background: rgba(255, 255, 255, .18) !important;
+}
+
+/* ── 2. Painel do usuário e ações rápidas ─────────────────────────────────── */
+body.sigaa-ux-geral-mesario-active #painel-usuario.sigaa-ux-user-panel {
+  display: grid !important;
+  grid-template-columns: minmax(260px, 1fr) minmax(0, auto) !important;
+  grid-template-areas: "identity actions" !important;
+  align-items: center !important;
+  gap: 22px !important;
+  width: 100% !important;
+  min-height: 82px !important;
+  height: auto !important;
+  margin: 0 !important;
+  padding: 13px clamp(18px, 2.4vw, 38px) !important;
+  border: 0 !important;
+  border-bottom: 1px solid var(--sigaa-ux-line) !important;
+  background: var(--sigaa-ux-surface) !important;
+  box-sizing: border-box !important;
+}
+
+body.sigaa-ux-geral-mesario-active #info-usuario.sigaa-ux-user-info {
+  grid-area: identity !important;
+  display: grid !important;
+  grid-template-columns: minmax(0, 1fr) auto !important;
+  grid-template-areas: "name semester" "unit semester" !important;
+  align-items: center !important;
+  justify-items: start !important;
+  gap: 3px 15px !important;
+  min-width: 0 !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  background: transparent !important;
+  color: var(--sigaa-ux-ink) !important;
+  text-align: left !important;
+}
+
+body.sigaa-ux-geral-mesario-active .sigaa-ux-user-name {
+  grid-area: name !important;
+  margin: 0 !important;
+  color: var(--sigaa-ux-ink) !important;
+  font-size: var(--sigaa-ux-size-base)!important;
+  font-weight: 700 !important;
+  line-height: 1.35 !important;
+  text-align: left !important;
+  overflow-wrap: break-word !important;
+}
+
+body.sigaa-ux-geral-mesario-active .sigaa-ux-user-name span {
+  color: inherit !important;
+}
+
+body.sigaa-ux-geral-mesario-active .sigaa-ux-user-unit {
+  grid-area: unit !important;
+  margin: 0 !important;
+  color: var(--sigaa-ux-muted) !important;
+  font-size: var(--sigaa-ux-size-sm)!important;
+  font-weight: 600 !important;
+  line-height: 1.4 !important;
+  text-align: left !important;
+  overflow-wrap: break-word !important;
+}
+
+body.sigaa-ux-geral-mesario-active .sigaa-ux-semester {
+  grid-area: semester !important;
+  justify-self: end !important;
+  display: inline-flex !important;
+  align-items: center !important;
+  gap: 4px !important;
+  margin: 0 !important;
+  padding: 7px 10px !important;
+  border: 1px solid var(--sigaa-ux-line) !important;
+  border-radius: var(--sigaa-ux-radius-md) !important;
+  background: var(--sigaa-ux-brand-50) !important;
+  color: var(--sigaa-ux-muted) !important;
+  font-size: var(--sigaa-ux-size-sm)!important;
+  font-weight: 600 !important;
+  white-space: nowrap !important;
+}
+
+body.sigaa-ux-geral-mesario-active .sigaa-ux-semester strong {
+  color: var(--sigaa-ux-ink) !important;
+}
+
+body.sigaa-ux-geral-mesario-active .sigaa-ux-semester br {
+  display: none !important;
+}
+
+body.sigaa-ux-geral-mesario-active #menu-usuario.sigaa-ux-user-actions {
+  grid-area: actions !important;
+  display: block !important;
+  float: none !important;
+  min-width: 0 !important;
+  width: auto !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  background: transparent !important;
+}
+
+body.sigaa-ux-geral-mesario-active .sigaa-ux-user-actions ul {
+  display: flex !important;
+  flex-direction: row !important;
+  flex-wrap: wrap !important;
+  align-items: center !important;
+  justify-content: flex-end !important;
+  gap: 7px !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  background: transparent !important;
+  background-image: none !important;
+  border: 0 !important;
+  list-style: none !important;
+}
+
+body.sigaa-ux-geral-mesario-active .sigaa-ux-user-action {
+  display: block !important;
+  float: none !important;
+  width: auto !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  background: none !important;
+  list-style: none !important;
+}
+
+body.sigaa-ux-geral-mesario-active .sigaa-ux-user-action-link {
+  display: inline-flex !important;
+  align-items: center !important;
+  gap: 7px !important;
+  min-height: 36px !important;
+  padding: 7px 11px !important;
+  border: 1px solid var(--sigaa-ux-line) !important;
+  border-radius: var(--sigaa-ux-radius-md) !important;
+  background: var(--sigaa-ux-surface) !important;
+  background-image: none !important;
+  color: var(--sigaa-ux-ink) !important;
+  font-size: var(--sigaa-ux-size-sm)!important;
+  font-weight: 600 !important;
+  text-decoration: none !important;
+  white-space: nowrap !important;
+  box-sizing: border-box !important;
+  transition: background var(--sigaa-ux-transition), border-color var(--sigaa-ux-transition) !important;
+}
+
+body.sigaa-ux-geral-mesario-active .sigaa-ux-user-action-link:hover,
+body.sigaa-ux-geral-mesario-active .sigaa-ux-user-action-link:focus-visible {
+  background: var(--sigaa-ux-brand-50) !important;
+  border-color: var(--sigaa-ux-brand-200) !important;
+  color: var(--sigaa-ux-ink) !important;
+}
+
+body.sigaa-ux-geral-mesario-active .sigaa-ux-user-action-icon {
+  display: inline-flex !important;
+  align-items: center !important;
+  color: var(--sigaa-ux-brand-950) !important;
+}
+
+body.sigaa-ux-geral-mesario-active .sigaa-ux-user-action-icon svg {
+  width: 15px !important;
+  height: 15px !important;
+}
+
+body.sigaa-ux-geral-mesario-active .sigaa-ux-user-action font {
+  color: var(--sigaa-ux-error) !important;
+  font-size: var(--sigaa-ux-size-xs)!important;
+  font-weight: 700 !important;
+}
+
+/* ── 3. Tipografia global e container de conteúdo ───────────────────────────── */
+body.sigaa-ux-geral-mesario-active,
+body.sigaa-ux-geral-mesario-active #conteudo,
+body.sigaa-ux-geral-mesario-active #conteudo h2,
+body.sigaa-ux-geral-mesario-active #conteudo p,
+body.sigaa-ux-geral-mesario-active #conteudo dd,
+body.sigaa-ux-geral-mesario-active #conteudo th,
+body.sigaa-ux-geral-mesario-active #conteudo td,
+body.sigaa-ux-geral-mesario-active #conteudo a,
+body.sigaa-ux-geral-mesario-active #conteudo span,
+body.sigaa-ux-geral-mesario-active #conteudo input,
+body.sigaa-ux-geral-mesario-active #conteudo div {
+  font-family: var(--sigaa-ux-font) !important;
+  font-variant: normal !important;
+}
+
+body.sigaa-ux-geral-mesario-active #conteudo {
+  width: 100% !important;
+  max-width: 100% !important;
+  margin: 0 !important;
+  padding: 22px 0 24px !important;
+}
+
+body.sigaa-ux-geral-mesario-active #conteudo > h2,
+body.sigaa-ux-geral-mesario-active #conteudo .descricaoOperacao.sigaa-ux-operation-notice,
+body.sigaa-ux-geral-mesario-active .sigaa-ux-mesario-form,
+body.sigaa-ux-geral-mesario-active .sigaa-ux-required-note {
+  width: calc(100% - 2 * clamp(18px, 2.4vw, 38px)) !important;
+  max-width: 1200px !important;
+  margin-left: auto !important;
+  margin-right: auto !important;
+  box-sizing: border-box !important;
+}
+
+body.sigaa-ux-geral-mesario-active #conteudo > h2 {
+  display: flex !important;
+  flex-wrap: wrap !important;
+  align-items: center !important;
+  gap: 8px !important;
+  margin-top: 0 !important;
+  margin-bottom: 18px !important;
+  padding: 12px 16px !important;
+  border: 1px solid var(--sigaa-ux-line) !important;
+  border-radius: var(--sigaa-ux-radius-md) !important;
+  background: var(--sigaa-ux-surface) !important;
+  color: var(--sigaa-ux-ink) !important;
+  font-size: var(--sigaa-ux-size-lg)!important;
+  font-weight: 700 !important;
+  line-height: 1.35 !important;
+  box-shadow: var(--sigaa-ux-shadow-sm) !important;
+}
+
+body.sigaa-ux-geral-mesario-active #conteudo > h2 a {
+  color: var(--sigaa-ux-brand-700) !important;
+  text-decoration: none !important;
+  font-weight: 700 !important;
+}
+
+body.sigaa-ux-geral-mesario-active #conteudo > h2 a:hover {
+  text-decoration: underline !important;
+}
+
+body.sigaa-ux-geral-mesario-active #conteudo .descricaoOperacao.sigaa-ux-operation-notice {
+  margin-top: 0 !important;
+  margin-bottom: 18px !important;
+  padding: 16px 20px !important;
+  border: 1px solid var(--sigaa-ux-line) !important;
+  border-radius: var(--sigaa-ux-radius-md) !important;
+  background: var(--sigaa-ux-surface) !important;
+  background-image: none !important;
+  color: var(--sigaa-ux-ink) !important;
+  font-size: var(--sigaa-ux-size-base)!important;
+  line-height: 1.55 !important;
+  box-shadow: var(--sigaa-ux-shadow-sm) !important;
+}
+
+body.sigaa-ux-geral-mesario-active .sigaa-ux-operation-notice p {
+  margin: 0 0 8px !important;
+  color: var(--sigaa-ux-ink) !important;
+  font-size: var(--sigaa-ux-size-base)!important;
+  line-height: 1.55 !important;
+  text-align: left !important;
+}
+
+body.sigaa-ux-geral-mesario-active .sigaa-ux-operation-notice p:last-child {
+  margin-bottom: 0 !important;
+}
+
+body.sigaa-ux-geral-mesario-active .sigaa-ux-operation-notice dd {
+  margin: 0 0 8px !important;
+  padding: 0 !important;
+  color: var(--sigaa-ux-ink) !important;
+  font-size: var(--sigaa-ux-size-base)!important;
+  line-height: 1.55 !important;
+  text-align: left !important;
+}
+
+body.sigaa-ux-geral-mesario-active .sigaa-ux-operation-notice dd:last-of-type {
+  margin-bottom: 0 !important;
+}
+
+/* ── 4. Formulário de Cadastro de Mesário Voluntário ────────────────────────── */
+body.sigaa-ux-geral-mesario-active #conteudo table.formulario {
+  display: table !important;
+  width: 100% !important;
+  max-width: 100% !important;
+  margin: 0 0 16px !important;
+  border: 1px solid var(--sigaa-ux-line) !important;
+  border-radius: var(--sigaa-ux-radius-lg) !important;
+  background: var(--sigaa-ux-surface) !important;
+  border-collapse: separate !important;
+  border-spacing: 0 !important;
+  overflow: hidden !important;
+  box-shadow: var(--sigaa-ux-shadow-sm) !important;
+}
+
+body.sigaa-ux-geral-mesario-active #conteudo table.formulario > caption.listagem {
+  padding: 12px 16px !important;
+  background: var(--sigaa-ux-brand-950) !important;
+  background-image: none !important;
+  color: #f8fbf9 !important;
+  font-size: var(--sigaa-ux-size-base)!important;
+  font-weight: 700 !important;
+  letter-spacing: 0.03em !important;
+  text-transform: uppercase !important;
+  text-align: left !important;
+  border-bottom: 1px solid var(--sigaa-ux-line) !important;
+}
+
+body.sigaa-ux-geral-mesario-active #conteudo table.formulario > tbody > tr {
+  border: 0 !important;
+  background: var(--sigaa-ux-surface) !important;
+}
+
+body.sigaa-ux-geral-mesario-active #conteudo table.formulario > tbody > tr > th {
+  width: 210px !important;
+  padding: 10px 16px !important;
+  border: 0 !important;
+  background: var(--sigaa-ux-surface) !important;
+  background-image: none !important;
+  color: var(--sigaa-ux-ink) !important;
+  font-size: var(--sigaa-ux-size-base)!important;
+  font-weight: 700 !important;
+  text-align: left !important;
+  vertical-align: middle !important;
+  white-space: normal !important;
+}
+
+body.sigaa-ux-geral-mesario-active #conteudo table.formulario > tbody > tr > th.obrigatorio::after {
+  content: " *" !important;
+  color: var(--sigaa-ux-error) !important;
+  font-weight: 700 !important;
+}
+
+body.sigaa-ux-geral-mesario-active #conteudo table.formulario > tbody > tr > td {
+  padding: 10px 16px !important;
+  border: 0 !important;
+  background: var(--sigaa-ux-surface) !important;
+  color: var(--sigaa-ux-ink) !important;
+  font-size: var(--sigaa-ux-size-base)!important;
+  vertical-align: middle !important;
+}
+
+body.sigaa-ux-geral-mesario-active #conteudo table.formulario input[type="text"] {
+  width: 100% !important;
+  max-width: 360px !important;
+  min-height: 38px !important;
+  padding: 7px 11px !important;
+  border: 1px solid var(--sigaa-ux-line) !important;
+  border-radius: var(--sigaa-ux-radius-md) !important;
+  background: var(--sigaa-ux-surface) !important;
+  color: var(--sigaa-ux-ink) !important;
+  font-size: var(--sigaa-ux-size-base)!important;
+  box-sizing: border-box !important;
+}
+
+body.sigaa-ux-geral-mesario-active #conteudo table.formulario input[id*="zona"] {
+  max-width: 140px !important;
+}
+
+body.sigaa-ux-geral-mesario-active #conteudo table.formulario input[type="text"]:focus {
+  outline: none !important;
+  border-color: var(--sigaa-ux-brand-950) !important;
+  box-shadow: var(--sigaa-ux-focus-ring) !important;
+}
+
+body.sigaa-ux-geral-mesario-active #conteudo table.formulario > tfoot,
+body.sigaa-ux-geral-mesario-active #conteudo table.formulario > tfoot > tr {
+  background: transparent !important;
+  border: 0 !important;
+}
+
+body.sigaa-ux-geral-mesario-active #conteudo table.formulario > tfoot td {
+  padding: 14px 16px !important;
+  background: var(--sigaa-ux-surface) !important;
+  border: 0 !important;
+  border-top: 1px solid var(--sigaa-ux-line) !important;
+  text-align: center !important;
+}
+
+body.sigaa-ux-geral-mesario-active #conteudo table.formulario > tfoot td > * + * {
+  margin-left: 10px !important;
+}
+
+body.sigaa-ux-geral-mesario-active .sigaa-ux-btn-primary {
+  display: inline-flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  min-height: 40px !important;
+  padding: 8px 24px !important;
+  border: 1px solid var(--sigaa-ux-brand-950) !important;
+  border-radius: var(--sigaa-ux-radius-md) !important;
+  background: var(--sigaa-ux-brand-950) !important;
+  color: #ffffff !important;
+  font-size: var(--sigaa-ux-size-base)!important;
+  font-weight: 700 !important;
+  cursor: pointer !important;
+  box-shadow: var(--sigaa-ux-shadow-sm) !important;
+  transition: background var(--sigaa-ux-transition) !important;
+}
+
+body.sigaa-ux-geral-mesario-active .sigaa-ux-btn-primary:hover {
+  background: var(--sigaa-ux-brand-900) !important;
+}
+
+body.sigaa-ux-geral-mesario-active .sigaa-ux-btn-secondary {
+  display: inline-flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  min-height: 40px !important;
+  padding: 8px 20px !important;
+  border: 1px solid var(--sigaa-ux-line) !important;
+  border-radius: var(--sigaa-ux-radius-md) !important;
+  background: var(--sigaa-ux-surface) !important;
+  color: var(--sigaa-ux-ink) !important;
+  font-size: var(--sigaa-ux-size-base)!important;
+  font-weight: 700 !important;
+  cursor: pointer !important;
+  box-shadow: var(--sigaa-ux-shadow-sm) !important;
+  transition: background var(--sigaa-ux-transition) !important;
+}
+
+body.sigaa-ux-geral-mesario-active .sigaa-ux-btn-secondary:hover {
+  background: var(--sigaa-ux-surface-soft) !important;
+}
+
+body.sigaa-ux-geral-mesario-active .sigaa-ux-required-note {
+  display: flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  gap: 8px !important;
+  margin-bottom: 16px !important;
+  padding: 8px 14px !important;
+  background: transparent !important;
+  background-image: none !important;
+  color: var(--sigaa-ux-muted) !important;
+  font-size: var(--sigaa-ux-size-sm)!important;
+  font-weight: 600 !important;
+}
+
+body.sigaa-ux-geral-mesario-active .sigaa-ux-required-icon {
+  display: inline-flex !important;
+  align-items: center !important;
+  color: var(--sigaa-ux-brand-700) !important;
+}
+
+body.sigaa-ux-geral-mesario-active .sigaa-ux-required-icon svg {
+  width: 16px !important;
+  height: 16px !important;
+}
+
+/* ── 5. Barra de retorno e rodapé ───────────────────────────────────────────── */
+body.sigaa-ux-geral-mesario-active .sigaa-ux-back-bar {
+  width: calc(100% - 2 * clamp(18px, 2.4vw, 38px)) !important;
+  max-width: 1200px !important;
+  margin: 0 auto 24px !important;
+  padding: 0 !important;
+  text-align: center !important;
+  box-sizing: border-box !important;
+}
+
+body.sigaa-ux-geral-mesario-active .sigaa-ux-back-link {
+  display: inline-flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  gap: 8px !important;
+  min-height: 40px !important;
+  padding: 8px 18px !important;
+  border: 1px solid var(--sigaa-ux-line) !important;
+  border-radius: var(--sigaa-ux-radius-md) !important;
+  background: var(--sigaa-ux-surface) !important;
+  color: var(--sigaa-ux-brand-700) !important;
+  font-size: var(--sigaa-ux-size-base)!important;
+  font-weight: 700 !important;
+  text-decoration: none !important;
+  box-shadow: var(--sigaa-ux-shadow-sm) !important;
+}
+
+body.sigaa-ux-geral-mesario-active .sigaa-ux-back-link:hover {
+  background: var(--sigaa-ux-brand-50) !important;
+  border-color: var(--sigaa-ux-brand-200) !important;
+}
+
+body.sigaa-ux-geral-mesario-active .sigaa-ux-back-icon {
+  display: inline-flex !important;
+  align-items: center !important;
+  color: var(--sigaa-ux-brand-700) !important;
+}
+
+body.sigaa-ux-geral-mesario-active .sigaa-ux-back-icon svg {
+  width: 18px !important;
+  height: 18px !important;
+}
+
+body.sigaa-ux-geral-mesario-active #rodape.sigaa-ux-geral-footer {
+  margin-top: auto !important;
+  padding: 16px clamp(18px, 2.4vw, 38px) !important;
+  border-top: 1px solid var(--sigaa-ux-line) !important;
+  background: var(--sigaa-ux-surface) !important;
+  color: var(--sigaa-ux-muted) !important;
+  font-size: var(--sigaa-ux-size-sm)!important;
+  text-align: center !important;
+}
+
+body.sigaa-ux-geral-mesario-active #rodape.sigaa-ux-geral-footer p {
+  margin: 0 !important;
+  color: var(--sigaa-ux-muted) !important;
+  font-size: var(--sigaa-ux-size-sm)!important;
+  line-height: 1.5 !important;
+}
+
+body.sigaa-ux-geral-mesario-active #rodape.sigaa-ux-geral-footer a {
+  color: var(--sigaa-ux-brand-700) !important;
+  font-weight: 700 !important;
+  text-decoration: none !important;
+}

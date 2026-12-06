@@ -1,0 +1,86 @@
+/* SIGAA MAIS — Geral · Mesário Voluntário (Tablet e Mobile)
+   Escopo: body.sigaa-ux-geral-mesario-active */
+
+@media (max-width: 1120px) {
+  body.sigaa-ux-geral-mesario-active #painel-usuario.sigaa-ux-user-panel {
+    grid-template-columns: minmax(0, 1fr) !important;
+    grid-template-areas: "identity" "actions" !important;
+    gap: 12px !important;
+  }
+
+  body.sigaa-ux-geral-mesario-active .sigaa-ux-user-actions ul {
+    justify-content: flex-start !important;
+  }
+}
+
+@media (max-width: 768px) {
+  body.sigaa-ux-geral-mesario-active #conteudo {
+    padding: 14px 0 20px !important;
+  }
+
+  body.sigaa-ux-geral-mesario-active #conteudo > h2,
+  body.sigaa-ux-geral-mesario-active #conteudo .descricaoOperacao.sigaa-ux-operation-notice,
+  body.sigaa-ux-geral-mesario-active .sigaa-ux-mesario-form,
+  body.sigaa-ux-geral-mesario-active .sigaa-ux-required-note,
+  body.sigaa-ux-geral-mesario-active .sigaa-ux-back-bar {
+    width: calc(100% - 24px) !important;
+  }
+
+  body.sigaa-ux-geral-mesario-active #conteudo > h2 {
+    padding: 12px 14px !important;
+    font-size: var(--sigaa-ux-size-md)!important;
+    margin-bottom: 14px !important;
+  }
+
+  body.sigaa-ux-geral-mesario-active #conteudo .descricaoOperacao.sigaa-ux-operation-notice {
+    padding: 14px !important;
+    margin-bottom: 14px !important;
+  }
+
+  body.sigaa-ux-geral-mesario-active #conteudo table.formulario,
+  body.sigaa-ux-geral-mesario-active #conteudo table.formulario > caption.listagem,
+  body.sigaa-ux-geral-mesario-active #conteudo table.formulario > tbody,
+  body.sigaa-ux-geral-mesario-active #conteudo table.formulario > tbody > tr,
+  body.sigaa-ux-geral-mesario-active #conteudo table.formulario > tbody > tr > th,
+  body.sigaa-ux-geral-mesario-active #conteudo table.formulario > tbody > tr > td {
+    display: block !important;
+    width: 100% !important;
+    box-sizing: border-box !important;
+  }
+
+  body.sigaa-ux-geral-mesario-active #conteudo table.formulario > tbody > tr > th {
+    padding: 12px 14px 4px !important;
+  }
+
+  body.sigaa-ux-geral-mesario-active #conteudo table.formulario > tbody > tr > td {
+    padding: 4px 14px 10px !important;
+  }
+
+  body.sigaa-ux-geral-mesario-active #conteudo table.formulario input[type="text"],
+  body.sigaa-ux-geral-mesario-active #conteudo table.formulario input[id*="zona"] {
+    max-width: 100% !important;
+    min-height: 44px !important;
+  }
+
+  body.sigaa-ux-geral-mesario-active #conteudo table.formulario > tfoot,
+  body.sigaa-ux-geral-mesario-active #conteudo table.formulario > tfoot > tr,
+  body.sigaa-ux-geral-mesario-active #conteudo table.formulario > tfoot > tr > td {
+    display: flex !important;
+    flex-direction: column !important;
+    gap: 10px !important;
+    width: 100% !important;
+    box-sizing: border-box !important;
+  }
+
+  body.sigaa-ux-geral-mesario-active #conteudo table.formulario > tfoot td > * + * {
+    margin-left: 0 !important;
+  }
+
+  body.sigaa-ux-geral-mesario-active .sigaa-ux-btn-primary,
+  body.sigaa-ux-geral-mesario-active .sigaa-ux-btn-secondary,
+  body.sigaa-ux-geral-mesario-active .sigaa-ux-back-link {
+    width: 100% !important;
+    min-height: 44px !important;
+    box-sizing: border-box !important;
+  }
+}
