@@ -138,7 +138,11 @@
         introRow.setAttribute("role", "note");
         const img = introRow.querySelector('img[src*="acervo_digital"]');
         if (img) {
-          img.replaceWith(makeIcon("books", "sigaa-ux-intro-icon"));
+          const imgCell = img.closest("td");
+          img.remove();
+          if (imgCell && imgCell.textContent.trim() === "") {
+            imgCell.style.display = "none";
+          }
         }
       }
     }
@@ -236,21 +240,35 @@
         }
       });
 
+      if (cells.length >= 5) {
+        cells[0].classList.add("sigaa-ux-cell-title");
+        cells[1].classList.add("sigaa-ux-cell-docente");
+        cells[2].classList.add("sigaa-ux-cell-tipo");
+        cells[3].classList.add("sigaa-ux-cell-ano");
+        cells[4].classList.add("sigaa-ux-cell-download");
+      }
+
       row.querySelectorAll('td a[target="_blank"]').forEach((extLink) => {
-        if (extLink.querySelector(".sigaa-ux-external-icon")) return;
+        if (extLink.querySelector("img")) return;
         extLink.classList.add("sigaa-ux-docente-link");
-        const icon = makeIcon("externalLink", "sigaa-ux-external-icon");
-        if (icon) extLink.appendChild(icon);
       });
 
-      row.querySelectorAll('a:has(img[src*="view"]), a:has(img[src*="buscar"]), a:has(img[src*="pdf"])').forEach((link) => {
+      row.querySelectorAll('a:has(img[src*="view"]), a:has(img[src*="buscar"]), a:has(img[src*="pdf"]), a:has(img[src*="download"])').forEach((link) => {
         const actionCell = link.closest("td");
         if (actionCell) actionCell.classList.add("sigaa-ux-cell-actions");
         if (!link.classList.contains("sigaa-ux-view-action")) {
           const img = link.querySelector("img");
           const src = (img?.getAttribute("src") || "").toLowerCase();
-          const iconName = src.includes("pdf") ? "filePdf" : "research";
-          const titleText = link.getAttribute("title") || "Visualizar produção";
+          const iconName = src.includes("pdf")
+            ? "filePdf"
+            : src.includes("download")
+              ? "download"
+              : "research";
+          const titleText =
+            link.getAttribute("title") ||
+            img?.getAttribute("title") ||
+            img?.getAttribute("alt") ||
+            "Visualizar produção";
           link.classList.add("sigaa-ux-view-action");
           link.setAttribute("title", titleText);
           link.setAttribute("aria-label", titleText);
@@ -258,6 +276,16 @@
           link.appendChild(makeIcon(iconName, "sigaa-ux-view-icon"));
         }
       });
+
+      const downloadCell = cells[4];
+      if (downloadCell && !downloadCell.querySelector("a") && !downloadCell.querySelector(".sigaa-ux-no-file-text")) {
+        downloadCell.classList.add("sigaa-ux-cell-no-file");
+        const emptyText = document.createElement("span");
+        emptyText.className = "sigaa-ux-no-file-text";
+        emptyText.textContent = "Sem arquivo";
+        downloadCell.textContent = "";
+        downloadCell.appendChild(emptyText);
+      }
     });
   });
 

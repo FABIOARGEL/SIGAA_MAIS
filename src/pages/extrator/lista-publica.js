@@ -126,7 +126,7 @@
 
   // ── 4. Card explicativo da operação ────────────────────────────────────────
   const notice = safeQuery("#conteudo .descricaoOperacao");
-  if (notice && !notice.querySelector(".sigaa-ux-notice-icon")) {
+  if (notice && !notice.querySelector(".sigaa-ux-notice-body")) {
     notice.classList.add("sigaa-ux-operation-notice");
     notice.setAttribute("role", "note");
     const body = document.createElement("div");
@@ -134,7 +134,7 @@
     while (notice.firstChild) {
       body.appendChild(notice.firstChild);
     }
-    notice.append(makeIcon("chart", "sigaa-ux-notice-icon"), body);
+    notice.append(body);
   }
 
   // ── 5. Formulário de critérios do relatório ────────────────────────────────

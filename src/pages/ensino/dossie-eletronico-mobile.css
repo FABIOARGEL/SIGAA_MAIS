@@ -66,6 +66,15 @@
   }
 
   /* Listagem em cards no mobile (zero overflow horizontal) */
+  body.sigaa-ux-ensino-dossie-active .sigaa-ux-table-scroll,
+  body.sigaa-ux-ensino-dossie-active #conteudo table.listagem,
+  body.sigaa-ux-ensino-dossie-active #conteudo table.listagem tbody {
+    background: transparent !important;
+    background-color: transparent !important;
+    border: 0 !important;
+    box-shadow: none !important;
+  }
+
   body.sigaa-ux-ensino-dossie-active #conteudo table.listagem thead {
     display: none !important;
   }
@@ -80,6 +89,7 @@
     display: block !important;
     width: 100% !important;
     padding: 12px 14px !important;
+    border-radius: var(--sigaa-ux-radius-md) var(--sigaa-ux-radius-md) 0 0 !important;
     box-sizing: border-box !important;
   }
 
@@ -92,18 +102,34 @@
 
   body.sigaa-ux-ensino-dossie-active #conteudo table.listagem tbody tr.linhaPar,
   body.sigaa-ux-ensino-dossie-active #conteudo table.listagem tbody tr.linhaImpar {
-    padding: 8px 0 !important;
-    border-bottom: 1px solid var(--sigaa-ux-line) !important;
+    margin-bottom: 10px !important;
+    padding: 6px 0 !important;
+    border: 1px solid var(--sigaa-ux-line) !important;
+    border-radius: var(--sigaa-ux-radius-md) !important;
+    background: var(--sigaa-ux-surface) !important;
+    box-shadow: var(--sigaa-ux-shadow-sm) !important;
+  }
+
+  body.sigaa-ux-ensino-dossie-active #conteudo table.listagem tbody tr:has(td.subFormulario) + tr.linhaPar,
+  body.sigaa-ux-ensino-dossie-active #conteudo table.listagem tbody tr:has(td.subFormulario) + tr.linhaImpar {
+    border-top: 0 !important;
+    border-top-left-radius: 0 !important;
+    border-top-right-radius: 0 !important;
   }
 
   body.sigaa-ux-ensino-dossie-active #conteudo table.listagem tbody tr:last-child {
-    border-bottom: 0 !important;
+    margin-bottom: 0 !important;
   }
 
   body.sigaa-ux-ensino-dossie-active #conteudo table.listagem tbody td.subFormulario {
     display: block !important;
     width: 100% !important;
+    margin: 0 !important;
     box-sizing: border-box !important;
+  }
+
+  body.sigaa-ux-ensino-dossie-active #conteudo table.listagem tbody td.sigaa-ux-empty-action-cell {
+    display: none !important;
   }
 
   body.sigaa-ux-ensino-dossie-active #conteudo table.listagem tbody td[data-label] {
@@ -113,6 +139,8 @@
     gap: 4px !important;
     width: 100% !important;
     padding: 6px 14px !important;
+    background: transparent !important;
+    background-color: transparent !important;
     border: 0 !important;
     box-sizing: border-box !important;
   }
@@ -135,5 +163,9 @@
     width: 100% !important;
     min-height: 44px !important;
     box-sizing: border-box !important;
+  }
+
+  body.sigaa-ux-ensino-dossie-active #rodape.sigaa-ux-ensino-footer {
+    padding-bottom: 84px !important;
   }
 }

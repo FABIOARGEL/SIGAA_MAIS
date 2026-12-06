@@ -408,8 +408,7 @@ body.sigaa-ux-prodocente-acervo-active tr.sigaa-ux-intro-row.sigaa-ux-operation-
 }
 
 body.sigaa-ux-prodocente-acervo-active tr.sigaa-ux-intro-row > td:first-child {
-  flex: 0 0 48px !important;
-  width: 48px !important;
+  display: none !important;
 }
 
 body.sigaa-ux-prodocente-acervo-active tr.sigaa-ux-intro-row > td:last-child {
@@ -419,20 +418,9 @@ body.sigaa-ux-prodocente-acervo-active tr.sigaa-ux-intro-row > td:last-child {
   line-height: 1.55 !important;
 }
 
-body.sigaa-ux-prodocente-acervo-active .sigaa-ux-intro-icon {
-  display: grid !important;
-  place-items: center !important;
-  width: 48px !important;
-  height: 48px !important;
-  border-radius: var(--sigaa-ux-radius-md) !important;
-  background: var(--sigaa-ux-brand-50) !important;
-  border: 1px solid var(--sigaa-ux-line) !important;
-  color: var(--sigaa-ux-brand-950) !important;
-}
-
-body.sigaa-ux-prodocente-acervo-active .sigaa-ux-intro-icon svg,
 body.sigaa-ux-prodocente-acervo-active .sigaa-ux-empty-icon svg,
 body.sigaa-ux-prodocente-acervo-active .sigaa-ux-view-icon svg {
+  display: block !important;
   width: 20px !important;
   height: 20px !important;
   fill: none !important;
@@ -585,9 +573,13 @@ body.sigaa-ux-prodocente-acervo-active .sigaa-ux-empty-icon {
 }
 
 /* ── 4.5. Listagem de produções encontradas ────────────────────────────────── */
+body.sigaa-ux-prodocente-acervo-active #conteudo > form + br {
+  display: none !important;
+}
+
 body.sigaa-ux-prodocente-acervo-active .sigaa-ux-table-scroll {
   overflow-x: auto !important;
-  margin-top: 18px !important;
+  margin-top: 10px !important;
   background: var(--sigaa-ux-surface) !important;
   border: 1px solid var(--sigaa-ux-line) !important;
   border-radius: var(--sigaa-ux-radius-lg) !important;
@@ -673,24 +665,16 @@ body.sigaa-ux-prodocente-acervo-active #conteudo table.listagem tbody > tr.linha
 }
 
 body.sigaa-ux-prodocente-acervo-active .sigaa-ux-docente-link {
-  display: inline-flex !important;
-  align-items: center !important;
-  gap: 5px !important;
+  display: inline !important;
   color: var(--sigaa-ux-brand-900) !important;
   font-weight: 600 !important;
-  text-decoration: none !important;
+  text-decoration: underline !important;
+  text-underline-offset: 2px !important;
 }
 
 body.sigaa-ux-prodocente-acervo-active .sigaa-ux-docente-link:hover {
   text-decoration: underline !important;
   color: var(--sigaa-ux-brand-950) !important;
-}
-
-body.sigaa-ux-prodocente-acervo-active .sigaa-ux-external-icon {
-  width: 13px !important;
-  height: 13px !important;
-  flex-shrink: 0 !important;
-  opacity: 0.85 !important;
 }
 
 body.sigaa-ux-prodocente-acervo-active .sigaa-ux-cell-actions {
@@ -704,6 +688,7 @@ body.sigaa-ux-prodocente-acervo-active .sigaa-ux-view-action {
   justify-content: center !important;
   width: 34px !important;
   height: 34px !important;
+  padding: 0 !important;
   border-radius: var(--sigaa-ux-radius-md) !important;
   border: 1px solid var(--sigaa-ux-line) !important;
   background: var(--sigaa-ux-surface) !important;
@@ -718,8 +703,27 @@ body.sigaa-ux-prodocente-acervo-active .sigaa-ux-view-action:hover {
 }
 
 body.sigaa-ux-prodocente-acervo-active .sigaa-ux-view-icon {
-  width: 16px !important;
-  height: 16px !important;
+  display: inline-flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  width: 20px !important;
+  height: 20px !important;
+  line-height: 1 !important;
+}
+
+body.sigaa-ux-prodocente-acervo-active .sigaa-ux-cell-ano {
+  white-space: nowrap !important;
+  font-variant-numeric: tabular-nums !important;
+}
+
+body.sigaa-ux-prodocente-acervo-active .sigaa-ux-cell-no-file {
+  text-align: center !important;
+  white-space: nowrap !important;
+}
+
+body.sigaa-ux-prodocente-acervo-active .sigaa-ux-no-file-text {
+  font-size: var(--sigaa-ux-size-sm) !important;
+  color: var(--sigaa-ux-muted) !important;
 }
 
 /* ── 5. Barra de retorno e rodapé ───────────────────────────────────────────── */

@@ -130,7 +130,7 @@
     form.classList.add("sigaa-ux-medica-form");
 
     const notice = form.querySelector(".descricaoOperacao");
-    if (notice && !notice.querySelector(".sigaa-ux-notice-icon")) {
+    if (notice && !notice.querySelector(".sigaa-ux-notice-body")) {
       notice.classList.add("sigaa-ux-operation-notice");
       notice.setAttribute("role", "note");
       const body = document.createElement("div");
@@ -138,7 +138,7 @@
       while (notice.firstChild) {
         body.appendChild(notice.firstChild);
       }
-      notice.append(makeIcon("info", "sigaa-ux-notice-icon"), body);
+      notice.append(body);
     }
 
     // Associa aria-label aos selects principais

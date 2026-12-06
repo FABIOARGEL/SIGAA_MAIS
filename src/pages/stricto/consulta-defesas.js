@@ -315,24 +315,37 @@
         if (isDiscenteRow) {
           row.classList.add("sigaa-ux-discente-row");
           if (cells[0] && (cells[0].textContent || "").trim()) {
+            cells[0].classList.add("sigaa-ux-cell-matricula");
             cells[0].setAttribute("data-label", "Matrícula");
           }
           if (cells[1] && (cells[1].textContent || "").trim()) {
+            cells[1].classList.add("sigaa-ux-cell-nome");
             cells[1].setAttribute("data-label", "Discente");
+            const nivelText = (cells[2]?.textContent || "").replace(/\s+/g, " ").trim();
+            if (nivelText) {
+              const rawNome = cells[1].textContent.replace(/\s+/g, " ").trim();
+              const cleaned = rawNome.replace(new RegExp(`\\s*\\(${nivelText.replace(/[.*+?^${}()|[\]\\]/g, "\\$&")}\\)\\s*$`, "i"), "").trim();
+              if (cleaned) cells[1].textContent = cleaned;
+            }
           }
           if (cells[2] && (cells[2].textContent || "").trim()) {
+            cells[2].classList.add("sigaa-ux-cell-nivel");
             cells[2].setAttribute("data-label", "Nível");
           }
         } else {
           row.classList.add("sigaa-ux-banca-row");
           if (cells[1] && (cells[1].textContent || "").trim()) {
+            cells[1].classList.add("sigaa-ux-cell-tipo");
             cells[1].setAttribute("data-label", "Tipo");
           }
           if (cells[2] && (cells[2].textContent || "").trim()) {
+            cells[2].classList.add("sigaa-ux-cell-titulo");
             cells[2].setAttribute("data-label", "Título do Trabalho");
           }
           if (cells[3] && (cells[3].textContent || "").trim()) {
+            cells[3].classList.add("sigaa-ux-cell-data");
             cells[3].setAttribute("data-label", "Data");
+            cells[3].style.textAlign = "";
           }
         }
       } else {
@@ -390,6 +403,38 @@
         }
       }
     });
+
+    if (isTwoRowDefesasHead && !table.querySelector("tbody.sigaa-ux-student-tbody")) {
+      const origTbody = table.querySelector("tbody");
+      if (origTbody) {
+        const rows = Array.from(origTbody.children).filter((el) => el.tagName === "TR");
+        let currentStudentBody = null;
+        rows.forEach((row) => {
+          if (row.classList.contains("sigaa-ux-group-row")) {
+            currentStudentBody = null;
+            const groupBody = document.createElement("tbody");
+            groupBody.className = "sigaa-ux-group-tbody";
+            groupBody.appendChild(row);
+            table.appendChild(groupBody);
+          } else if (row.classList.contains("sigaa-ux-discente-row")) {
+            currentStudentBody = document.createElement("tbody");
+            currentStudentBody.className = "sigaa-ux-student-tbody";
+            currentStudentBody.appendChild(row);
+            table.appendChild(currentStudentBody);
+          } else if (currentStudentBody) {
+            currentStudentBody.appendChild(row);
+          } else {
+            const fallbackBody = document.createElement("tbody");
+            fallbackBody.className = "sigaa-ux-student-tbody";
+            fallbackBody.appendChild(row);
+            table.appendChild(fallbackBody);
+          }
+        });
+        if (origTbody.children.length === 0) {
+          origTbody.remove();
+        }
+      }
+    }
   });
 
   // ── 5.5. Visualização de Dados da Defesa (view_defesas.jsf) ───────────────
@@ -415,6 +460,16 @@
           pdfLink.append(makeIcon("filePdf", "sigaa-ux-pdf-icon"), document.createTextNode(label));
         });
 
+        // Marca células vazias de seções (ex.: Atas não anexadas)
+        const singleCell = row.querySelector(':scope > td[colspan="2"]:not(.subFormulario)');
+        if (singleCell && !singleCell.querySelector("a, table") && singleCell.textContent.trim() === "") {
+          singleCell.classList.add("sigaa-ux-empty-field-cell");
+          const emptySpan = document.createElement("span");
+          emptySpan.className = "sigaa-ux-empty-field";
+          emptySpan.textContent = "Não disponível";
+          singleCell.appendChild(emptySpan);
+        }
+
         // Tabela aninhada de Membros da Banca
         const membersTable = row.querySelector("table");
         if (membersTable && !membersTable.closest(".sigaa-ux-members-scroll")) {
@@ -427,12 +482,23 @@
           const mHeaders = Array.from(membersTable.querySelectorAll("thead th, thead td")).map((th) =>
             (th.textContent || "").replace(/\s+/g, " ").trim()
           );
+          const memberClasses = [
+            "sigaa-ux-member-cpf",
+            "sigaa-ux-member-nome",
+            "sigaa-ux-member-email",
+            "sigaa-ux-member-inst",
+            "sigaa-ux-member-tipo"
+          ];
           membersTable.querySelectorAll("tbody > tr").forEach((mRow) => {
+            if (mRow.closest("thead")) return;
             Array.from(mRow.children)
               .filter((el) => el.tagName === "TD")
               .forEach((cell, idx) => {
                 if (mHeaders[idx] && !cell.getAttribute("data-label")) {
                   cell.setAttribute("data-label", mHeaders[idx]);
+                }
+                if (memberClasses[idx]) {
+                  cell.classList.add(memberClasses[idx]);
                 }
               });
           });
@@ -462,4 +528,9 @@
   }
 
   addClass(safeQuery("#rodape"), "sigaa-ux-stricto-footer");
+
+  const modeLink = document.querySelector('body > p a[href*="/sigaa/mobile/touch/menu.jsf"]');
+  if (modeLink && modeLink.parentElement) {
+    modeLink.parentElement.classList.add("sigaa-ux-mode-switcher");
+  }
 })();

@@ -18,6 +18,8 @@
     padding: 14px 0 20px !important;
   }
 
+  body.sigaa-ux-extrator-lista-active #conteudo > #painel-erros,
+  body.sigaa-ux-extrator-lista-active #conteudo > #painel-erros.sigaa-ux-alert,
   body.sigaa-ux-extrator-lista-active #conteudo > h2,
   body.sigaa-ux-extrator-lista-active #conteudo .descricaoOperacao.sigaa-ux-operation-notice,
   body.sigaa-ux-extrator-lista-active .sigaa-ux-extrator-form,
@@ -111,5 +113,24 @@
     width: 100% !important;
     min-height: 44px !important;
     box-sizing: border-box !important;
+  }
+
+  body.sigaa-ux-extrator-lista-active .rich-sb-common-container {
+    left: 24px !important;
+    right: 24px !important;
+    width: auto !important;
+    max-width: calc(100vw - 48px) !important;
+    box-sizing: border-box !important;
+  }
+
+  body.sigaa-ux-extrator-lista-active .rich-sb-overflow {
+    width: 100% !important;
+    box-sizing: border-box !important;
+  }
+
+  body.sigaa-ux-extrator-lista-active .rich-sb-int td,
+  body.sigaa-ux-extrator-lista-active .rich-sb-cell-padding {
+    white-space: normal !important;
+    word-break: break-word !important;
   }
 }

@@ -129,6 +129,11 @@
       const viewImg = legend.querySelector('img[src*="view.gif"]');
       if (viewImg) {
         viewImg.replaceWith(makeIcon("find", "sigaa-ux-legend-icon"));
+        legend.childNodes.forEach((node) => {
+          if (node.nodeType === Node.TEXT_NODE) {
+            node.textContent = node.textContent.replace(/^\s*:\s*/, "");
+          }
+        });
       }
     }
 
@@ -178,6 +183,7 @@
             if (actionImg) actionImg.replaceWith(makeIcon("find", "sigaa-ux-action-icon"));
           } else if (!cell.textContent.trim() && !cell.querySelector("*")) {
             cell.removeAttribute("data-label");
+            cell.classList.add("sigaa-ux-empty-action-cell");
           }
         });
       });

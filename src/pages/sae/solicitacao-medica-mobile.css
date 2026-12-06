@@ -55,11 +55,11 @@
   }
 
   body.sigaa-ux-sae-medica-active #conteudo table.formulario > tbody > tr > td {
-    padding: 12px 12px 0 !important;
+    padding: 0 !important;
   }
 
   body.sigaa-ux-sae-medica-active #conteudo table.formulario > tbody > tr:last-child > td {
-    padding-bottom: 12px !important;
+    padding-bottom: 8px !important;
   }
 
   body.sigaa-ux-sae-medica-active #conteudo table.subFormulario tr > th,

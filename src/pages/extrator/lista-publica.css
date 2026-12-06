@@ -353,6 +353,8 @@ body.sigaa-ux-extrator-lista-active #conteudo {
   padding: 22px 0 24px !important;
 }
 
+body.sigaa-ux-extrator-lista-active #conteudo > #painel-erros,
+body.sigaa-ux-extrator-lista-active #conteudo > #painel-erros.sigaa-ux-alert,
 body.sigaa-ux-extrator-lista-active #conteudo > h2,
 body.sigaa-ux-extrator-lista-active #conteudo .descricaoOperacao.sigaa-ux-operation-notice,
 body.sigaa-ux-extrator-lista-active .sigaa-ux-extrator-form {
@@ -361,6 +363,11 @@ body.sigaa-ux-extrator-lista-active .sigaa-ux-extrator-form {
   margin-left: auto !important;
   margin-right: auto !important;
   box-sizing: border-box !important;
+}
+
+body.sigaa-ux-extrator-lista-active #conteudo > #painel-erros,
+body.sigaa-ux-extrator-lista-active #conteudo > #painel-erros.sigaa-ux-alert {
+  margin-bottom: 18px !important;
 }
 
 body.sigaa-ux-extrator-lista-active #conteudo > h2 {
@@ -443,7 +450,8 @@ body.sigaa-ux-extrator-lista-active #conteudo table.formulario {
   border: 1px solid var(--sigaa-ux-line) !important;
   border-radius: var(--sigaa-ux-radius-lg) !important;
   background: var(--sigaa-ux-surface) !important;
-  border-collapse: collapse !important;
+  border-collapse: separate !important;
+  border-spacing: 0 !important;
   overflow: visible !important;
   box-shadow: var(--sigaa-ux-shadow-sm) !important;
 }
@@ -466,7 +474,8 @@ body.sigaa-ux-extrator-lista-active #conteudo table.formulario > tbody > tr > th
   width: 210px !important;
   padding: 12px 14px !important;
   border: 0 !important; border-bottom: 0 !important;
-  background: var(--sigaa-ux-surface-soft) !important;
+  background: var(--sigaa-ux-surface) !important;
+  background-image: none !important;
   color: var(--sigaa-ux-ink) !important;
   font-size: var(--sigaa-ux-size-base)!important;
   font-weight: 700 !important;
@@ -513,8 +522,65 @@ body.sigaa-ux-extrator-lista-active #conteudo table.formulario select:focus {
 /* SuggestionBox RichFaces */
 body.sigaa-ux-extrator-lista-active .rich-sb-common-container {
   max-width: calc(100vw - 48px) !important;
+  border: 1px solid var(--sigaa-ux-line) !important;
   border-radius: var(--sigaa-ux-radius-md) !important;
+  background: var(--sigaa-ux-surface) !important;
   box-shadow: var(--sigaa-ux-shadow-md) !important;
+}
+
+body.sigaa-ux-extrator-lista-active .rich-sb-ext-decor-1,
+body.sigaa-ux-extrator-lista-active .rich-sb-ext-decor-2,
+body.sigaa-ux-extrator-lista-active .rich-sb-ext-decor-3,
+body.sigaa-ux-extrator-lista-active .rich-sb-ext-decor-3 td {
+  border: 0 !important;
+  background: transparent !important;
+  padding: 0 !important;
+  margin: 0 !important;
+}
+
+body.sigaa-ux-extrator-lista-active .rich-sb-shadow {
+  display: none !important;
+}
+
+body.sigaa-ux-extrator-lista-active .rich-sb-overflow {
+  max-width: 100% !important;
+  background: var(--sigaa-ux-surface) !important;
+  border: 0 !important;
+  overflow-y: auto !important;
+  overflow-x: hidden !important;
+}
+
+body.sigaa-ux-extrator-lista-active .rich-sb-overflow table {
+  width: 100% !important;
+  border-collapse: collapse !important;
+  background: var(--sigaa-ux-surface) !important;
+}
+
+body.sigaa-ux-extrator-lista-active .rich-sb-int,
+body.sigaa-ux-extrator-lista-active .rich-sb-int td,
+body.sigaa-ux-extrator-lista-active .rich-sb-cell-padding {
+  padding: 8px 12px !important;
+  font-family: var(--sigaa-ux-font) !important;
+  font-size: var(--sigaa-ux-size-sm) !important;
+  font-weight: 400 !important;
+  color: var(--sigaa-ux-ink) !important;
+  background: var(--sigaa-ux-surface) !important;
+  border-bottom: 1px solid var(--sigaa-ux-line) !important;
+  cursor: pointer !important;
+  text-align: left !important;
+}
+
+body.sigaa-ux-extrator-lista-active .rich-sb-int:last-child td {
+  border-bottom: 0 !important;
+}
+
+body.sigaa-ux-extrator-lista-active .rich-sb-int:hover,
+body.sigaa-ux-extrator-lista-active .rich-sb-int:hover td,
+body.sigaa-ux-extrator-lista-active .rich-sb-int-sel,
+body.sigaa-ux-extrator-lista-active .rich-sb-int-sel td {
+  background: var(--sigaa-ux-brand-50) !important;
+  color: var(--sigaa-ux-brand-950) !important;
+  font-weight: 600 !important;
 }
 
 /* Faixa de Período (Mês/Ano até Mês/Ano) */
@@ -548,9 +614,16 @@ body.sigaa-ux-extrator-lista-active .sigaa-ux-period-sep {
 }
 
 /* Botões do rodapé do formulário */
+body.sigaa-ux-extrator-lista-active #conteudo table.formulario > tfoot,
+body.sigaa-ux-extrator-lista-active #conteudo table.formulario > tfoot > tr {
+  background: transparent !important;
+  border: 0 !important;
+}
+
 body.sigaa-ux-extrator-lista-active #conteudo table.formulario > tfoot td {
   padding: 14px 16px !important;
-  background: var(--sigaa-ux-surface-soft) !important;
+  background: var(--sigaa-ux-surface) !important;
+  border: 0 !important;
   text-align: center !important;
   border-radius: 0 0 var(--sigaa-ux-radius-lg) var(--sigaa-ux-radius-lg) !important;
 }

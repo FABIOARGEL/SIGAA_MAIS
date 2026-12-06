@@ -807,13 +807,13 @@ body.sigaa-ux-sae-grupos-active .sigaa-ux-sae-confirm-form input[id*="numeroCelu
   max-width: 160px !important;
 }
 
-body.sigaa-ux-sae-grupos-active .sigaa-ux-sae-confirm-form table.visualizacao tfoot td {
+body.sigaa-ux-sae-grupos-active #conteudo .sigaa-ux-sae-confirm-form table.visualizacao tfoot td {
   padding: 14px 16px !important;
   background: var(--sigaa-ux-surface-soft) !important;
   text-align: center !important;
 }
 
-body.sigaa-ux-sae-grupos-active .sigaa-ux-sae-confirm-form table.visualizacao tfoot td > * + * {
+body.sigaa-ux-sae-grupos-active #conteudo .sigaa-ux-sae-confirm-form table.visualizacao tfoot td > * + * {
   margin-left: 10px !important;
 }
 

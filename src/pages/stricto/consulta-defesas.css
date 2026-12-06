@@ -888,7 +888,18 @@ body.sigaa-ux-stricto-defesas-active #conteudo table.visualizacao > tbody > tr >
   color: var(--sigaa-ux-ink) !important;
   font-size: var(--sigaa-ux-size-base)!important;
   line-height: 1.55 !important;
-  overflow-wrap: break-word !important;
+  overflow-wrap: anywhere !important;
+}
+
+body.sigaa-ux-stricto-defesas-active #conteudo table.visualizacao > tbody > tr > td[style*="font-size"] {
+  font-size: var(--sigaa-ux-size-md) !important;
+  font-weight: 700 !important;
+  line-height: 1.45 !important;
+}
+
+body.sigaa-ux-stricto-defesas-active .sigaa-ux-empty-field {
+  color: var(--sigaa-ux-muted) !important;
+  font-size: var(--sigaa-ux-size-sm) !important;
 }
 
 body.sigaa-ux-stricto-defesas-active #conteudo table.visualizacao > tbody > tr.sigaa-ux-section-row > td.subFormulario {
@@ -964,6 +975,7 @@ body.sigaa-ux-stricto-defesas-active table.sigaa-ux-members-table tbody td {
   border-bottom: 1px solid var(--sigaa-ux-line) !important;
   font-size: var(--sigaa-ux-size-base)!important;
   color: var(--sigaa-ux-ink) !important;
+  overflow-wrap: anywhere !important;
 }
 
 body.sigaa-ux-stricto-defesas-active table.sigaa-ux-members-table tbody tr:last-child td {
@@ -1042,4 +1054,20 @@ body.sigaa-ux-stricto-defesas-active #rodape.sigaa-ux-stricto-footer a {
   color: var(--sigaa-ux-brand-700) !important;
   font-weight: 700 !important;
   text-decoration: none !important;
+}
+
+body.sigaa-ux-stricto-defesas-active .sigaa-ux-mode-switcher {
+  margin: 0 !important;
+  padding: 10px 16px 20px !important;
+  background: var(--sigaa-ux-surface) !important;
+  color: var(--sigaa-ux-muted) !important;
+  font-family: var(--sigaa-ux-font) !important;
+  font-size: var(--sigaa-ux-size-sm) !important;
+  text-align: center !important;
+}
+
+body.sigaa-ux-stricto-defesas-active .sigaa-ux-mode-switcher a {
+  color: var(--sigaa-ux-brand-700) !important;
+  font-weight: 600 !important;
+  text-decoration: underline !important;
 }

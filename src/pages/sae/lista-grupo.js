@@ -136,7 +136,7 @@
 
   // ── 4. Descrição da operação ───────────────────────────────────────────────
   const notice = safeQuery("#conteudo .descricaoOperacao");
-  if (notice && !notice.querySelector(".sigaa-ux-notice-icon")) {
+  if (notice && !notice.querySelector(".sigaa-ux-notice-body")) {
     notice.classList.add("sigaa-ux-operation-notice");
     notice.setAttribute("role", "note");
     const body = document.createElement("div");
@@ -144,7 +144,7 @@
     while (notice.firstChild) {
       body.appendChild(notice.firstChild);
     }
-    notice.append(makeIcon("heart", "sigaa-ux-notice-icon"), body);
+    notice.append(body);
   }
 
   // ── 5. Legenda (.infoAltRem) e listagem de processos seletivos ─────────────
@@ -206,6 +206,10 @@
           cell.setAttribute("data-label", headers[idx]);
         }
       });
+
+      if (cells[0]) cells[0].classList.add("sigaa-ux-cell-titulo");
+      if (cells[1]) cells[1].classList.add("sigaa-ux-cell-tipo");
+      if (cells[2]) cells[2].classList.add("sigaa-ux-cell-periodo");
 
       let viewLink = null;
       row.querySelectorAll('a:has(img[src*="view"]), a:has(img[src*="seta"])').forEach((link) => {

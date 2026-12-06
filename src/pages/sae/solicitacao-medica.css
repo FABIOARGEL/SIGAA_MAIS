@@ -401,7 +401,6 @@ body.sigaa-ux-sae-medica-active #conteudo .descricaoOperacao.sigaa-ux-operation-
   margin: 0 0 18px !important;
   padding: 16px 20px !important;
   border: 1px solid var(--sigaa-ux-line) !important;
-  border-left: 4px solid var(--sigaa-ux-brand-950) !important;
   border-radius: var(--sigaa-ux-radius-md) !important;
   background: var(--sigaa-ux-surface) !important;
   background-image: none !important;
@@ -457,33 +456,43 @@ body.sigaa-ux-sae-medica-active #conteudo table.formulario > caption {
   letter-spacing: 0.03em !important;
   text-transform: uppercase !important;
   text-align: left !important;
-  border-bottom: 2px solid var(--sigaa-ux-brand-200) !important;
+  border-bottom: 1px solid var(--sigaa-ux-line) !important;
 }
 
+body.sigaa-ux-sae-medica-active #conteudo table.formulario > tbody > tr,
 body.sigaa-ux-sae-medica-active #conteudo table.formulario > tbody > tr > td {
-  padding: 14px 16px 0 !important;
+  padding: 0 !important;
   border: 0 !important;
   background: var(--sigaa-ux-surface) !important;
+  background-image: none !important;
 }
 
 body.sigaa-ux-sae-medica-active #conteudo table.formulario > tbody > tr:last-child > td {
-  padding-bottom: 16px !important;
+  padding-bottom: 8px !important;
+}
+
+body.sigaa-ux-sae-medica-active #conteudo table.subFormulario,
+body.sigaa-ux-sae-medica-active #conteudo table.subFormulario > tbody,
+body.sigaa-ux-sae-medica-active #conteudo table.subFormulario tr {
+  border: 0 !important;
+  background: var(--sigaa-ux-surface) !important;
+  background-image: none !important;
 }
 
 body.sigaa-ux-sae-medica-active #conteudo table.subFormulario {
   width: 100% !important;
   margin: 0 !important;
-  border: 1px solid var(--sigaa-ux-line) !important;
-  border-radius: var(--sigaa-ux-radius-md) !important;
+  border-radius: 0 !important;
   border-collapse: collapse !important;
-  overflow: hidden !important;
+  overflow: visible !important;
 }
 
 body.sigaa-ux-sae-medica-active #conteudo table.subFormulario > caption {
-  padding: 10px 14px !important;
+  padding: 10px 16px !important;
   background: var(--sigaa-ux-brand-50) !important;
   background-image: none !important;
-  border-bottom: 1px solid var(--sigaa-ux-line) !important;
+  border-top: 1px solid var(--sigaa-ux-line) !important;
+  border-bottom: 0 !important;
   color: var(--sigaa-ux-brand-700) !important;
   font-size: var(--sigaa-ux-size-sm)!important;
   font-weight: 700 !important;
@@ -501,9 +510,10 @@ body.sigaa-ux-sae-medica-active #conteudo table.subFormulario th.obrigatorio::af
 
 body.sigaa-ux-sae-medica-active #conteudo table.subFormulario tr > th {
   width: 210px !important;
-  padding: 10px 14px !important;
-  border-bottom: 1px solid var(--sigaa-ux-line) !important;
-  background: var(--sigaa-ux-surface-soft) !important;
+  padding: 10px 16px !important;
+  border-bottom: 0 !important;
+  background: var(--sigaa-ux-surface) !important;
+  background-image: none !important;
   color: var(--sigaa-ux-ink) !important;
   font-size: var(--sigaa-ux-size-base)!important;
   font-weight: 700 !important;
@@ -517,8 +527,8 @@ body.sigaa-ux-sae-medica-active #conteudo table.subFormulario tr > th:empty {
 }
 
 body.sigaa-ux-sae-medica-active #conteudo table.subFormulario tr > td {
-  padding: 10px 14px !important;
-  border-bottom: 1px solid var(--sigaa-ux-line) !important;
+  padding: 10px 16px !important;
+  border-bottom: 0 !important;
   background: var(--sigaa-ux-surface) !important;
   color: var(--sigaa-ux-ink) !important;
   font-size: var(--sigaa-ux-size-base)!important;
@@ -598,6 +608,24 @@ body.sigaa-ux-sae-medica-active .sigaa-ux-help-icon svg {
   height: 17px !important;
 }
 
+body.sigaa-ux-sae-medica-active .sigaa-ux-help-wrap .popUp {
+  right: 0 !important;
+  top: calc(100% + 6px) !important;
+  left: auto !important;
+  width: max-content !important;
+  max-width: min(260px, 75vw) !important;
+  padding: 8px 10px !important;
+  border: 1px solid var(--sigaa-ux-line) !important;
+  border-radius: var(--sigaa-ux-radius-md) !important;
+  background: var(--sigaa-ux-surface) !important;
+  color: var(--sigaa-ux-ink) !important;
+  font-size: var(--sigaa-ux-size-sm) !important;
+  font-weight: 400 !important;
+  line-height: 1.4 !important;
+  box-shadow: var(--sigaa-ux-shadow-sm) !important;
+  z-index: 20 !important;
+}
+
 /* Grupo de telefone */
 body.sigaa-ux-sae-medica-active .sigaa-ux-phone-group {
   display: inline-flex !important;
@@ -630,14 +658,16 @@ body.sigaa-ux-sae-medica-active .sigaa-ux-char-counter {
 }
 
 body.sigaa-ux-sae-medica-active #conteudo table.subFormulario input#countResumo {
-  width: 60px !important;
-  max-width: 60px !important;
-  min-height: 28px !important;
-  padding: 2px 6px !important;
+  width: 44px !important;
+  max-width: 44px !important;
+  min-height: 0 !important;
+  padding: 0 2px !important;
+  border: 0 !important;
   text-align: center !important;
   font-weight: 700 !important;
-  color: var(--sigaa-ux-brand-900) !important;
-  background: var(--sigaa-ux-surface-soft) !important;
+  color: var(--sigaa-ux-ink) !important;
+  background: transparent !important;
+  box-shadow: none !important;
 }
 
 /* Botões do rodapé */
@@ -702,6 +732,8 @@ body.sigaa-ux-sae-medica-active .sigaa-ux-required-note {
   gap: 8px !important;
   margin-bottom: 16px !important;
   padding: 8px 14px !important;
+  background: transparent !important;
+  background-image: none !important;
   color: var(--sigaa-ux-muted) !important;
   font-size: var(--sigaa-ux-size-sm)!important;
   font-weight: 600 !important;

@@ -79,27 +79,31 @@
 
   body.sigaa-ux-sae-grupos-active #conteudo table.listagem tbody > tr {
     display: flex !important;
-    flex-direction: column !important;
-    gap: var(--sigaa-ux-space-2) !important;
-    padding: var(--sigaa-ux-space-3) !important;
-    margin-bottom: var(--sigaa-ux-space-3) !important;
+    flex-direction: row !important;
+    flex-wrap: wrap !important;
+    align-items: center !important;
+    gap: 8px 10px !important;
+    padding: 12px !important;
+    margin-bottom: 10px !important;
     background: var(--sigaa-ux-surface) !important;
     border: 1px solid var(--sigaa-ux-line) !important;
     border-radius: var(--sigaa-ux-radius-lg) !important;
     box-shadow: var(--sigaa-ux-shadow-sm) !important;
+    box-sizing: border-box !important;
   }
 
   body.sigaa-ux-sae-grupos-active #conteudo table.listagem tbody > tr > td {
-    display: flex !important;
-    flex-direction: column !important;
-    align-items: flex-start !important;
-    gap: 2px !important;
-    width: 100% !important;
+    display: block !important;
+    width: auto !important;
+    min-width: 0 !important;
+    max-width: 100% !important;
     padding: 0 !important;
     border: none !important;
     background: transparent !important;
+    background-color: transparent !important;
+    box-shadow: none !important;
     text-align: left !important;
-    word-break: break-word !important;
+    overflow-wrap: break-word !important;
   }
 
   body.sigaa-ux-sae-grupos-active #conteudo table.listagem tbody > tr > td:empty {
@@ -107,21 +111,57 @@
   }
 
   body.sigaa-ux-sae-grupos-active #conteudo table.listagem tbody > tr > td[data-label]::before {
-    content: attr(data-label) !important;
+    content: none !important;
+    display: none !important;
+  }
+
+  body.sigaa-ux-sae-grupos-active #conteudo table.listagem tbody > tr > td.sigaa-ux-cell-tipo {
+    order: 1 !important;
+    flex: 0 1 auto !important;
+    padding: 3px 10px !important;
+    border: 1px solid var(--sigaa-ux-brand-200) !important;
+    border-radius: 999px !important;
+    background: var(--sigaa-ux-brand-50) !important;
+    color: var(--sigaa-ux-brand-900) !important;
     font-size: var(--sigaa-ux-size-xs) !important;
-    font-weight: 700 !important;
+    font-weight: 600 !important;
     text-transform: uppercase !important;
-    letter-spacing: 0.03em !important;
+  }
+
+  body.sigaa-ux-sae-grupos-active #conteudo table.listagem tbody > tr > td.sigaa-ux-cell-titulo {
+    order: 2 !important;
+    flex: 1 1 100% !important;
+    width: 100% !important;
+    padding: 2px 0 8px !important;
+    border-bottom: 1px solid var(--sigaa-ux-line) !important;
+    font-size: var(--sigaa-ux-size-base) !important;
+    font-weight: 700 !important;
+    line-height: 1.4 !important;
+  }
+
+  body.sigaa-ux-sae-grupos-active #conteudo table.listagem tbody > tr > td.sigaa-ux-cell-titulo .sigaa-ux-title-link {
+    display: inline !important;
+    text-decoration: underline !important;
+    text-underline-offset: 2px !important;
+  }
+
+  body.sigaa-ux-sae-grupos-active #conteudo table.listagem tbody > tr > td.sigaa-ux-cell-periodo {
+    order: 3 !important;
+    flex: 1 1 auto !important;
+    font-size: var(--sigaa-ux-size-sm) !important;
     color: var(--sigaa-ux-muted) !important;
+    line-height: 1.35 !important;
   }
 
   body.sigaa-ux-sae-grupos-active #conteudo table.listagem tbody > tr > td.sigaa-ux-cell-actions {
+    order: 4 !important;
+    flex: 0 0 auto !important;
+    display: flex !important;
     flex-direction: row !important;
     align-items: center !important;
     justify-content: flex-end !important;
     gap: 8px !important;
-    padding-top: 6px !important;
-    border-top: 1px solid var(--sigaa-ux-line) !important;
+    margin-left: auto !important;
   }
 
   body.sigaa-ux-sae-grupos-active .sigaa-ux-view-action {
@@ -202,17 +242,17 @@
     max-width: none !important;
   }
 
-  body.sigaa-ux-sae-grupos-active .sigaa-ux-sae-confirm-form table.visualizacao > tfoot,
-  body.sigaa-ux-sae-grupos-active .sigaa-ux-sae-confirm-form table.visualizacao > tfoot > tr,
-  body.sigaa-ux-sae-grupos-active .sigaa-ux-sae-confirm-form table.visualizacao > tfoot > tr > td {
+  body.sigaa-ux-sae-grupos-active #conteudo .sigaa-ux-sae-confirm-form table.visualizacao > tfoot,
+  body.sigaa-ux-sae-grupos-active #conteudo .sigaa-ux-sae-confirm-form table.visualizacao > tfoot > tr,
+  body.sigaa-ux-sae-grupos-active #conteudo .sigaa-ux-sae-confirm-form table.visualizacao > tfoot > tr > td {
     display: flex !important;
     flex-direction: column !important;
-    gap: 8px !important;
+    gap: 10px !important;
     width: 100% !important;
     box-sizing: border-box !important;
   }
 
-  body.sigaa-ux-sae-grupos-active .sigaa-ux-sae-confirm-form table.visualizacao tfoot td > * + * {
+  body.sigaa-ux-sae-grupos-active #conteudo .sigaa-ux-sae-confirm-form table.visualizacao tfoot td > * + * {
     margin-left: 0 !important;
   }
 
