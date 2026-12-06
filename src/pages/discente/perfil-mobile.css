@@ -160,6 +160,12 @@
     min-height: 44px !important;
   }
 
+  body.sigaa-ux-discente-perfil-active #conteudo .sigaa-ux-perfil-cal-icon {
+    flex: 0 0 44px !important;
+    width: 44px !important;
+    height: 44px !important;
+  }
+
   body.sigaa-ux-discente-perfil-active #conteudo table.formulario tfoot td {
     display: flex !important;
     flex-direction: column !important;

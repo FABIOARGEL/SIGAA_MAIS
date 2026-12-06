@@ -288,6 +288,9 @@ body.sigaa-ux-discente-active .sigaa-ux-user-actions ul {
   gap: 7px !important;
   margin: 0 !important;
   padding: 0 !important;
+  background: transparent !important;
+  background-image: none !important;
+  border: 0 !important;
   list-style: none !important;
 }
 

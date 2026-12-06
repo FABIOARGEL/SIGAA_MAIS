@@ -109,6 +109,17 @@
       span.textContent = "Visualizar Fórmulas para Cálculo";
       formulaLink.appendChild(span);
     }
+
+    const closeImg = safeQuery("#panel #hidelink");
+    if (closeImg && !closeImg.closest(".sigaa-ux-indices-modal-close-wrap")) {
+      const wrap = document.createElement("span");
+      wrap.className = "sigaa-ux-indices-modal-close-wrap";
+      wrap.setAttribute("title", "Fechar");
+      if (makeIcon) wrap.appendChild(makeIcon("close", "sigaa-ux-indices-modal-close-icon"));
+      closeImg.parentNode.insertBefore(wrap, closeImg);
+      wrap.appendChild(closeImg);
+      closeImg.classList.add("sigaa-ux-indices-modal-close-input");
+    }
   }
 
   function enhanceFooter() {

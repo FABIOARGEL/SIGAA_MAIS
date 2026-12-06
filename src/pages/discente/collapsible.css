@@ -91,12 +91,14 @@ body.sigaa-ux-discente-active .sigaa-ux-collapse-toggle {
     text-align: left !important;
   }
 
-  body.sigaa-ux-discente-active .sigaa-ux-collapse-head .sigaa-ux-collapse-label {
+  body.sigaa-ux-discente-active .sigaa-ux-collapse-head .sigaa-ux-collapse-label,
+  body.sigaa-ux-discente-active #noticias-portal .sigaa-ux-collapse-head .sigaa-ux-collapse-label {
     flex: 1 1 auto !important;
     min-width: 0 !important;
-    font-size: var(--sigaa-ux-size-md)!important;
+    font-family: var(--sigaa-ux-font) !important;
+    font-size: var(--sigaa-ux-size-sm) !important;
     font-weight: 700 !important;
-    letter-spacing: 0.05em !important;
+    letter-spacing: 0.03em !important;
     line-height: 1.3 !important;
     text-transform: uppercase !important;
     color: var(--sigaa-ux-brand-950) !important;
@@ -232,8 +234,11 @@ body.sigaa-ux-discente-active .sigaa-ux-collapse-toggle {
     height: 44px !important;
   }
   body.sigaa-ux-discente-active #main-docente .sigaa-ux-updates-ctrl a.sigaa-ux-rotator-prev,
+  body.sigaa-ux-discente-active #main-docente .sigaa-ux-updates-ctrl a.sigaa-ux-rotator-pause,
+  body.sigaa-ux-discente-active #main-docente .sigaa-ux-updates-ctrl a.sigaa-ux-rotator-continue,
   body.sigaa-ux-discente-active #main-docente .sigaa-ux-updates-ctrl a.sigaa-ux-rotator-next {
     width: 44px !important;
+    padding: 0 !important;
   }
 
   /* Texto da atualização atual: abaixo dos controles, com espaço de sobra e sem recortes. */
@@ -349,9 +354,23 @@ body.sigaa-ux-discente-active .sigaa-ux-collapse-toggle {
     cursor: pointer !important;
   }
   body.sigaa-ux-discente-active .sigaa-ux-updates-box a.sigaa-ux-rotator-prev,
+  body.sigaa-ux-discente-active .sigaa-ux-updates-box a.sigaa-ux-rotator-pause,
+  body.sigaa-ux-discente-active .sigaa-ux-updates-box a.sigaa-ux-rotator-continue,
   body.sigaa-ux-discente-active .sigaa-ux-updates-box a.sigaa-ux-rotator-next { padding: 0 !important; }
   body.sigaa-ux-discente-active .sigaa-ux-updates-box a.sigaa-ux-rotator-prev svg,
+  body.sigaa-ux-discente-active .sigaa-ux-updates-box a.sigaa-ux-rotator-pause svg,
+  body.sigaa-ux-discente-active .sigaa-ux-updates-box a.sigaa-ux-rotator-continue svg,
   body.sigaa-ux-discente-active .sigaa-ux-updates-box a.sigaa-ux-rotator-next svg {
+    width: 16px !important;
+    height: 16px !important;
+  }
+  body.sigaa-ux-discente-active .sigaa-ux-updates-box a.sigaa-ux-rotator-pause svg rect,
+  body.sigaa-ux-discente-active .sigaa-ux-updates-box a.sigaa-ux-rotator-pause svg polygon,
+  body.sigaa-ux-discente-active .sigaa-ux-updates-box a.sigaa-ux-rotator-continue svg rect,
+  body.sigaa-ux-discente-active .sigaa-ux-updates-box a.sigaa-ux-rotator-continue svg polygon {
+    fill: currentColor !important;
+    stroke: currentColor !important;
+  }
     width: 18px !important;
     height: 18px !important;
     stroke: var(--sigaa-ux-ink) !important;

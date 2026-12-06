@@ -12,7 +12,6 @@
   const HOME_URL = "/sigaa/portais/discente/discente.jsf";
   const CLASSES_URL = "/sigaa/portais/discente/turmas.jsf";
   const PROFILE_URL = "/sigaa/portais/discente/perfil.jsf";
-  const LOGOUT_URL = "/sigaa/logar.do?dispatch=logOff";
 
   const dom = window.SigaaUX && window.SigaaUX.DOM;
   const icons = window.SigaaUX && window.SigaaUX.Icons;
@@ -313,68 +312,6 @@
     if (menuToggle) menuToggle.click();
   }
 
-  function renderProfileSheet(body) {
-    const profile = harvestProfileCache();
-
-    const card = document.createElement("div");
-    card.className = "sigaa-ux-tabbar-profile-card";
-
-    if (profile.photoUrl) {
-      const img = document.createElement("img");
-      img.className = "sigaa-ux-tabbar-profile-photo";
-      img.src = profile.photoUrl;
-      img.alt = "";
-      card.appendChild(img);
-    } else {
-      const ph = document.createElement("div");
-      ph.className = "sigaa-ux-tabbar-profile-photo";
-      if (makeIcon) ph.appendChild(makeIcon("user"));
-      card.appendChild(ph);
-    }
-
-    const info = document.createElement("div");
-    info.className = "sigaa-ux-tabbar-list-main";
-    const nameEl = document.createElement("span");
-    nameEl.className = "sigaa-ux-tabbar-list-title";
-    nameEl.textContent = profile.name || "Discente";
-    const unitEl = document.createElement("span");
-    unitEl.className = "sigaa-ux-tabbar-list-sub";
-    unitEl.textContent = profile.unit || "Portal do Discente · UFOPA";
-    info.append(nameEl, unitEl);
-    card.appendChild(info);
-    body.appendChild(card);
-
-    const list = document.createElement("div");
-    list.className = "sigaa-ux-tabbar-list";
-
-    const links = [
-      { label: "Meu Perfil", sub: "Visualizar ou atualizar perfil", href: PROFILE_URL, icon: "user" },
-      { label: "Minhas Turmas", sub: "Lista completa de turmas", href: CLASSES_URL, icon: "graduation" },
-      { label: "Portal do Discente", sub: "Página inicial", href: HOME_URL, icon: "home" },
-      { label: "Sair do SIGAA", sub: "Encerrar sessão atual", href: profile.logoutUrl || LOGOUT_URL, icon: "close" }
-    ];
-
-    links.forEach((item) => {
-      const a = document.createElement("a");
-      a.className = "sigaa-ux-tabbar-list-btn";
-      a.href = item.href;
-      const main = document.createElement("span");
-      main.className = "sigaa-ux-tabbar-list-main";
-      const t = document.createElement("span");
-      t.className = "sigaa-ux-tabbar-list-title";
-      t.textContent = item.label;
-      const sub = document.createElement("span");
-      sub.className = "sigaa-ux-tabbar-list-sub";
-      sub.textContent = item.sub;
-      main.append(t, sub);
-      a.appendChild(main);
-      if (makeIcon) a.appendChild(makeIcon(item.icon));
-      list.appendChild(a);
-    });
-
-    body.appendChild(list);
-  }
-
   function openSheet(mode) {
     ensureSheet();
     if (activeMode === mode) {
@@ -391,10 +328,6 @@
       titleEl.textContent = "Turmas do Semestre";
       sheetEl.classList.remove("is-top");
       renderClassesSheet(bodyEl);
-    } else if (mode === "profile") {
-      titleEl.textContent = "Sua Conta";
-      sheetEl.classList.remove("is-top");
-      renderProfileSheet(bodyEl);
     }
 
     backdropEl.setAttribute("data-open", "1");
@@ -435,6 +368,7 @@
     const path = window.location.pathname || "";
     const isAva = Boolean(safeQuery("#baseLayout #formAva") || path.includes("/ava/"));
     const isHome = !isAva && path.includes("/portais/discente/discente.jsf");
+    const isProfile = path.includes("/portais/discente/perfil.jsf");
 
     tabbarEl = document.createElement("nav");
     tabbarEl.className = "sigaa-ux-tabbar";
@@ -489,21 +423,18 @@
     gradesBtn.appendChild(gradesLabel);
     gradesBtn.addEventListener("click", openGradesShortcut);
 
-    // 5. Perfil (fotinha redonda)
-    const profileBtn = document.createElement("button");
-    profileBtn.type = "button";
-    profileBtn.className = "sigaa-ux-tabbar-item";
-    profileBtn.dataset.tabMode = "profile";
-    profileBtn.setAttribute("aria-expanded", "false");
-    profileBtn.setAttribute("aria-label", "Perfil do usuário");
-    profileBtn.appendChild(createAvatarNode(profile));
+    // 5. Perfil (fotinha redonda — acesso direto ao perfil)
+    const profileLink = document.createElement("a");
+    profileLink.className = "sigaa-ux-tabbar-item" + (isProfile ? " is-active" : "");
+    profileLink.href = PROFILE_URL;
+    profileLink.setAttribute("aria-label", "Perfil do usuário");
+    profileLink.appendChild(createAvatarNode(profile));
     const profileLabel = document.createElement("span");
     profileLabel.className = "sigaa-ux-tabbar-label";
     profileLabel.textContent = "Perfil";
-    profileBtn.appendChild(profileLabel);
-    profileBtn.addEventListener("click", () => openSheet("profile"));
+    profileLink.appendChild(profileLabel);
 
-    tabbarEl.append(homeLink, classesBtn, searchBtn, gradesBtn, profileBtn);
+    tabbarEl.append(homeLink, classesBtn, searchBtn, gradesBtn, profileLink);
     document.body.appendChild(tabbarEl);
 
     document.addEventListener("keydown", (event) => {

@@ -665,10 +665,52 @@ body.sigaa-ux-discente-perfil-active #conteudo .confirmaSenha table.confirmacao 
 }
 
 body.sigaa-ux-discente-perfil-active #conteudo .confirmaSenha table.confirmacao th {
-  width: 100px !important;
+  width: 145px !important;
+  white-space: normal !important;
   text-align: right !important;
   font-weight: 700 !important;
   color: var(--sigaa-ux-ink) !important;
+}
+
+body.sigaa-ux-discente-perfil-active #conteudo .sigaa-ux-perfil-date-wrap {
+  position: relative !important;
+  display: flex !important;
+  align-items: center !important;
+  gap: 8px !important;
+  width: 100% !important;
+}
+
+body.sigaa-ux-discente-perfil-active #conteudo .sigaa-ux-perfil-date-wrap > input[type="text"] {
+  flex: 1 1 auto !important;
+  width: auto !important;
+}
+
+body.sigaa-ux-discente-perfil-active #conteudo .sigaa-ux-perfil-date-wrap > img,
+body.sigaa-ux-discente-perfil-active #conteudo .sigaa-ux-perfil-date-wrap > input[type="image"] {
+  display: none !important;
+}
+
+body.sigaa-ux-discente-perfil-active #conteudo .sigaa-ux-perfil-cal-icon {
+  position: relative !important;
+  display: inline-flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  flex: 0 0 38px !important;
+  width: 38px !important;
+  height: 38px !important;
+  padding: 0 !important;
+  margin: 0 !important;
+  border: 1px solid var(--sigaa-ux-line) !important;
+  border-radius: var(--sigaa-ux-radius-sm) !important;
+  background: var(--sigaa-ux-surface) !important;
+  color: var(--sigaa-ux-brand-950) !important;
+  cursor: pointer !important;
+}
+
+body.sigaa-ux-discente-perfil-active #conteudo .sigaa-ux-perfil-cal-icon svg {
+  width: 16px !important;
+  height: 16px !important;
+  stroke: currentColor !important;
 }
 
 body.sigaa-ux-discente-perfil-active #conteudo .confirmaSenha input[type="text"],

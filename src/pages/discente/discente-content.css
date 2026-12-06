@@ -467,10 +467,14 @@ body.sigaa-ux-discente-active .sigaa-ux-turmas-panel a[class*="rotator-"]:hover 
   box-shadow: var(--sigaa-ux-shadow-sm) !important;
 }
 
-/* Botões de seta < e >: quadrados 28px com SVG */
+/* Botões de seta <, || e >: quadrados 28px com SVG */
 body.sigaa-ux-discente-active #turmas-portal a.rotator-prev,
+body.sigaa-ux-discente-active #turmas-portal a.rotator-pause,
+body.sigaa-ux-discente-active #turmas-portal a.rotator-continue,
 body.sigaa-ux-discente-active #turmas-portal a.rotator-next,
 body.sigaa-ux-discente-active .sigaa-ux-turmas-panel a.sigaa-ux-rotator-prev,
+body.sigaa-ux-discente-active .sigaa-ux-turmas-panel a.sigaa-ux-rotator-pause,
+body.sigaa-ux-discente-active .sigaa-ux-turmas-panel a.sigaa-ux-rotator-continue,
 body.sigaa-ux-discente-active .sigaa-ux-turmas-panel a.sigaa-ux-rotator-next {
   width: 28px !important;
   min-width: 28px !important;
@@ -490,21 +494,23 @@ body.sigaa-ux-discente-active .sigaa-ux-turmas-panel a.sigaa-ux-rotator-next svg
   display: block !important;
 }
 
-/* Botão central: [ Parar ] / [ Continuar ] */
-body.sigaa-ux-discente-active #turmas-portal a.rotator-pause,
-body.sigaa-ux-discente-active #turmas-portal a.rotator-continue,
-body.sigaa-ux-discente-active .sigaa-ux-turmas-panel a.sigaa-ux-rotator-pause,
-body.sigaa-ux-discente-active .sigaa-ux-turmas-panel a.sigaa-ux-rotator-continue,
-body.sigaa-ux-discente-active .sigaa-ux-turmas-panel a.rotator-pause,
-body.sigaa-ux-discente-active .sigaa-ux-turmas-panel a.rotator-continue {
-  width: auto !important;
-  min-width: 58px !important;
-  padding: 0 10px !important;
-  color: var(--sigaa-ux-brand-950) !important;
-  font-size: var(--sigaa-ux-size-sm)!important;
-  font-weight: 600 !important;
-  text-decoration: none !important;
-  text-transform: none !important;
+body.sigaa-ux-discente-active #turmas-portal a.rotator-pause svg,
+body.sigaa-ux-discente-active #turmas-portal a.rotator-continue svg,
+body.sigaa-ux-discente-active .sigaa-ux-turmas-panel a.sigaa-ux-rotator-pause svg,
+body.sigaa-ux-discente-active .sigaa-ux-turmas-panel a.sigaa-ux-rotator-continue svg {
+  width: 14px !important;
+  height: 14px !important;
+  stroke: var(--sigaa-ux-brand-950) !important;
+  stroke-width: 1.5 !important;
+  display: block !important;
+}
+
+body.sigaa-ux-discente-active #turmas-portal a.rotator-pause svg :is(rect, polygon),
+body.sigaa-ux-discente-active #turmas-portal a.rotator-continue svg :is(rect, polygon),
+body.sigaa-ux-discente-active .sigaa-ux-turmas-panel a.sigaa-ux-rotator-pause svg :is(rect, polygon),
+body.sigaa-ux-discente-active .sigaa-ux-turmas-panel a.sigaa-ux-rotator-continue svg :is(rect, polygon) {
+  fill: var(--sigaa-ux-brand-950) !important;
+  stroke: var(--sigaa-ux-brand-950) !important;
 }
 
 /* Regra absoluta: quando o SIGAA oculta pause ou continue via style="display:none", NUNCA exibir */
@@ -606,9 +612,12 @@ body.sigaa-ux-discente-active #forum-portal table.listagem {
 body.sigaa-ux-discente-active #noticias-portal,
 body.sigaa-ux-discente-active .sigaa-ux-news-panel {
   position: relative !important;
+  width: 100% !important;
+  margin: 0 !important;
   padding: 0 !important;
+  box-sizing: border-box !important;
   background: var(--sigaa-ux-surface) !important;
-  overflow: visible !important;
+  overflow: hidden !important;
   /* Sobrescreve height inline que o scroller-portal.js injeta */
   height: auto !important;
   min-height: 120px !important;
@@ -616,39 +625,75 @@ body.sigaa-ux-discente-active .sigaa-ux-news-panel {
 
 /* Conteúdo interno abaixo do header (tabelas, parágrafos, links) */
 body.sigaa-ux-discente-active .sigaa-ux-news-panel > *:not(.sigaa-ux-news-header):not(#controls) {
-  padding-left: 12px !important;
-  padding-right: 12px !important;
-  padding-bottom: 20px !important;
+  padding: 12px 16px 14px !important;
+  margin: 0 !important;
+  border: 0 !important;
+  box-shadow: none !important;
+  background: transparent !important;
 }
 
-/* Tabelas e divs do scroller nativo ganham espaço vertical */
+/* Tabelas e divs do scroller nativo sem bordas duplicadas */
 body.sigaa-ux-discente-active #noticias-portal > table,
 body.sigaa-ux-discente-active #noticias-portal > div:not(.sigaa-ux-news-header):not(#controls),
 body.sigaa-ux-discente-active #noticias-portal > p {
-  margin-top: 8px !important;
-  padding: 8px 12px 20px !important;
+  margin: 0 !important;
+  padding: 12px 16px 14px !important;
+  border: 0 !important;
+  box-shadow: none !important;
+  background: transparent !important;
   box-sizing: border-box !important;
 }
 
-/* Header bar de notícias — branco limpo com título verde UFOPA */
+body.sigaa-ux-discente-active #noticias-portal > div:not(.sigaa-ux-news-header):not(#controls) :is(div, table, tbody, tr, td, p) {
+  border: 0 !important;
+  box-shadow: none !important;
+  background: transparent !important;
+}
+
+body.sigaa-ux-discente-active #noticias-portal > div:not(.sigaa-ux-news-header):not(#controls) a {
+  color: var(--sigaa-ux-ink) !important;
+  font-size: var(--sigaa-ux-size-md) !important;
+  line-height: 1.5 !important;
+  font-weight: 400 !important;
+  text-decoration: none !important;
+}
+
+body.sigaa-ux-discente-active #noticias-portal > div:not(.sigaa-ux-news-header):not(#controls) :is(p.noticia a, h4 a, b a, strong a, a:has(b), a:has(strong)) {
+  color: var(--sigaa-ux-brand-950) !important;
+  font-weight: 700 !important;
+  text-decoration: underline !important;
+  text-underline-offset: 2px !important;
+}
+
+body.sigaa-ux-discente-active #noticias-portal > div:not(.sigaa-ux-news-header):not(#controls) p.descricao a,
+body.sigaa-ux-discente-active #noticias-portal > div:not(.sigaa-ux-news-header):not(#controls) a > p {
+  color: var(--sigaa-ux-ink) !important;
+  font-weight: 400 !important;
+  text-decoration: none !important;
+  margin: 4px 0 0 !important;
+}
+
+/* Header bar de notícias — idêntico ao de "Últimas Atualizações" */
 body.sigaa-ux-discente-active .sigaa-ux-news-header {
   display: flex !important;
   align-items: center !important;
   justify-content: space-between !important;
   background: var(--sigaa-ux-surface) !important;
   border-bottom: 1px solid var(--sigaa-ux-line) !important;
-  padding: 8px 16px !important;
-  min-height: 40px !important;
+  padding: 10px 16px !important;
+  min-height: 48px !important;
   box-sizing: border-box !important;
 }
 
 body.sigaa-ux-discente-active .sigaa-ux-news-panel .sigaa-ux-news-title,
 body.sigaa-ux-discente-active .sigaa-ux-news-title {
-  font-size: var(--sigaa-ux-size-base) !important;
+  font-family: var(--sigaa-ux-font) !important;
+  font-size: var(--sigaa-ux-size-sm) !important;
   font-weight: 700 !important;
-  color: var(--sigaa-ux-brand-950) !important;
+  color: var(--sigaa-ux-ink) !important;
   letter-spacing: 0.03em !important;
   text-transform: uppercase !important;
+  line-height: 1.3 !important;
   flex: 1 !important;
 }
 
@@ -786,5 +831,124 @@ body.sigaa-ux-discente-active .sigaa-ux-news-btn-all {
   font-size: var(--sigaa-ux-size-sm) !important;
   font-weight: 600 !important;
   color: var(--sigaa-ux-brand-950) !important;
+}
+
+/* Modal de Notícia do Portal (ExtJS .ydlg) */
+body.sigaa-ux-discente-active .ydlg {
+  max-width: calc(100vw - 24px) !important;
+  padding: 0 !important;
+  border: 1px solid var(--sigaa-ux-line) !important;
+  border-radius: var(--sigaa-ux-radius-lg) !important;
+  background: var(--sigaa-ux-surface) !important;
+  background-image: none !important;
+  box-shadow: var(--sigaa-ux-shadow-lg) !important;
+  overflow: hidden !important;
+}
+
+body.sigaa-ux-discente-active .ydlg > div:not(.ydlg-hd):not(.ydlg-close),
+body.sigaa-ux-discente-active .ydlg .ydlg-bd,
+body.sigaa-ux-discente-active .ydlg .ydlg-bd-left,
+body.sigaa-ux-discente-active .ydlg .ydlg-bd-right,
+body.sigaa-ux-discente-active .ydlg .ydlg-ft {
+  background: var(--sigaa-ux-surface) !important;
+  background-image: none !important;
+  border: 0 !important;
+  margin: 0 !important;
+  width: 100% !important;
+  box-sizing: border-box !important;
+}
+
+body.sigaa-ux-discente-active .ydlg .ydlg-hd {
+  position: relative !important;
+  height: auto !important;
+  margin: 0 !important;
+  padding: 14px 48px 14px 18px !important;
+  border: 0 !important;
+  background: var(--sigaa-ux-brand-950) !important;
+  background-image: none !important;
+  color: #ffffff !important;
+  font-family: var(--sigaa-ux-font) !important;
+  font-size: var(--sigaa-ux-size-md) !important;
+  font-weight: 700 !important;
+  line-height: 1.35 !important;
+  text-align: left !important;
+}
+
+body.sigaa-ux-discente-active .ydlg .ydlg-hd-left,
+body.sigaa-ux-discente-active .ydlg .ydlg-hd-right {
+  background: transparent !important;
+  background-image: none !important;
+  padding: 0 !important;
+}
+
+body.sigaa-ux-discente-active .ydlg .ydlg-close {
+  position: absolute !important;
+  top: 8px !important;
+  right: 12px !important;
+  transform: none !important;
+  z-index: 5 !important;
+  display: inline-flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  width: 32px !important;
+  height: 32px !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  border: 0 !important;
+  border-radius: var(--sigaa-ux-radius-sm) !important;
+  background: rgba(255, 255, 255, 0.14) !important;
+  background-image: none !important;
+  color: #ffffff !important;
+  cursor: pointer !important;
+}
+
+body.sigaa-ux-discente-active .ydlg-mask {
+  position: fixed !important;
+  inset: 0 !important;
+  width: 100vw !important;
+  height: 100vh !important;
+  z-index: 200040 !important;
+}
+
+@media (max-width: 768px) {
+  body.sigaa-ux-discente-active .ydlg {
+    position: fixed !important;
+    left: 50% !important;
+    top: 50% !important;
+    transform: translate(-50%, -50%) !important;
+    z-index: 200050 !important;
+    width: calc(100vw - 24px) !important;
+    height: auto !important;
+    max-height: 80vh !important;
+  }
+
+  body.sigaa-ux-discente-active .ydlg .ydlg-bd {
+    max-height: calc(80vh - 52px) !important;
+    overflow-y: auto !important;
+  }
+}
+
+body.sigaa-ux-discente-active .ydlg .ydlg-close:hover {
+  background: rgba(255, 255, 255, 0.24) !important;
+}
+
+body.sigaa-ux-discente-active .ydlg .ydlg-close svg {
+  width: 16px !important;
+  height: 16px !important;
+  stroke: #ffffff !important;
+}
+
+body.sigaa-ux-discente-active .ydlg .ydlg-bd {
+  padding: 16px 20px !important;
+  color: var(--sigaa-ux-ink) !important;
+  font-family: var(--sigaa-ux-font) !important;
+  font-size: var(--sigaa-ux-size-base) !important;
+  line-height: 1.55 !important;
+}
+
+body.sigaa-ux-discente-active .ydlg .ydlg-bd * {
+  background: transparent !important;
+  color: var(--sigaa-ux-ink) !important;
+  font-family: var(--sigaa-ux-font) !important;
 }
 

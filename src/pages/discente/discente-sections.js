@@ -145,6 +145,15 @@ window.SigaaUX.DiscenteSections = (() => {
           nativeControls.style.setProperty("display", "none", "important");
           nativeControls.setAttribute("aria-hidden", "true");
         }
+
+        document.querySelectorAll(".ydlg .ydlg-close").forEach(function(closeBtn) {
+          if (!closeBtn.querySelector(".sigaa-ux-ydlg-close-icon")) {
+            closeBtn.textContent = "";
+            closeBtn.setAttribute("aria-label", "Fechar notícia");
+            closeBtn.setAttribute("title", "Fechar");
+            closeBtn.appendChild(SigaaUX.Icons.makeIcon("close", "sigaa-ux-ydlg-close-icon"));
+          }
+        });
       };
 
       transformNewsHeader();
@@ -180,18 +189,20 @@ window.SigaaUX.DiscenteSections = (() => {
 
       var pauseBtn = turmas.querySelector("a.rotator-pause");
       if (pauseBtn) {
-        pauseBtn.textContent = "Parar";
+        pauseBtn.textContent = "";
         pauseBtn.setAttribute("aria-label", "Pausar atualizações");
         pauseBtn.setAttribute("title", "Pausar atualizações");
         pauseBtn.className = "sigaa-ux-rotator-btn sigaa-ux-rotator-pause rotator-pause";
+        pauseBtn.appendChild(SigaaUX.Icons.makeSvg("pause"));
       }
 
       var continueBtn = turmas.querySelector("a.rotator-continue");
       if (continueBtn) {
-        continueBtn.textContent = "Continuar";
+        continueBtn.textContent = "";
         continueBtn.setAttribute("aria-label", "Continuar atualizações");
         continueBtn.setAttribute("title", "Continuar atualizações");
         continueBtn.className = "sigaa-ux-rotator-btn sigaa-ux-rotator-continue rotator-continue";
+        continueBtn.appendChild(SigaaUX.Icons.makeSvg("play"));
       }
 
       var nextBtn = turmas.querySelector("a.rotator-next");

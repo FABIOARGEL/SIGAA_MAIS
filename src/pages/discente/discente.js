@@ -182,6 +182,8 @@
       window.location.pathname.includes("/sae/desbloqueioAcessoRU/acompanhar_solicitacao.jsf") ||
       Boolean(document.querySelector('form#form[action*="/extrator/lista_publica.jsf"], form[action*="/extrator/lista_publica.jsf"]')) ||
       window.location.pathname.includes("/extrator/lista_publica.jsf") ||
+      Boolean(document.querySelector('form[action*="/geral/mesario_voluntario/form.jsf"]')) ||
+      window.location.pathname.includes("/geral/mesario_voluntario/form.jsf") ||
       Boolean(document.querySelector('form#busca[action*="/geral/curso/busca_geral.jsf"], form[action*="/geral/curso/busca_geral.jsf"]')) ||
       window.location.pathname.includes("/geral/curso/busca_geral.jsf") ||
       Boolean(document.querySelector('form#formBuscaUnidade[action*="/geral/unidade/busca_geral.jsf"], form[action*="/geral/unidade/busca_geral.jsf"]:not(#form_menu_discente), form[action*="/geral/unidade/resumo.jsf"]:not(#form_menu_discente)')) ||

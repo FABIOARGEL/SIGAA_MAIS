@@ -518,6 +518,106 @@ html[data-sigaa-ux-theme="dark"] body.sigaa-ux-relatorio-indices-active :is(#pan
   color: var(--sigaa-ux-ink) !important;
 }
 
+body.sigaa-ux-relatorio-indices-active #panelContentDiv {
+  overflow: hidden !important;
+  border: 1px solid var(--sigaa-ux-line) !important;
+  border-radius: var(--sigaa-ux-radius-lg) !important;
+  box-shadow: var(--sigaa-ux-shadow-lg) !important;
+  padding: 0 !important;
+}
+
+body.sigaa-ux-relatorio-indices-active #panelContentTable {
+  width: min(700px, calc(100vw - 24px)) !important;
+  max-width: calc(100vw - 24px) !important;
+  border-collapse: collapse !important;
+}
+
+body.sigaa-ux-relatorio-indices-active #panelHeader {
+  white-space: normal !important;
+  padding: 14px 52px 14px 18px !important;
+  border: 0 !important;
+  font-family: var(--sigaa-ux-font) !important;
+  font-size: var(--sigaa-ux-size-md) !important;
+  font-weight: 700 !important;
+  line-height: 1.35 !important;
+}
+
+body.sigaa-ux-relatorio-indices-active #panelContentDiv .rich-mpnl-controls {
+  top: 10px !important;
+  right: 12px !important;
+  z-index: 2 !important;
+}
+
+body.sigaa-ux-relatorio-indices-active .sigaa-ux-indices-modal-close-wrap {
+  position: relative !important;
+  display: inline-flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  width: 32px !important;
+  height: 32px !important;
+  border-radius: var(--sigaa-ux-radius-sm) !important;
+  background: rgba(255, 255, 255, 0.14) !important;
+  color: #ffffff !important;
+  cursor: pointer !important;
+}
+
+body.sigaa-ux-relatorio-indices-active .sigaa-ux-indices-modal-close-wrap:hover {
+  background: rgba(255, 255, 255, 0.24) !important;
+}
+
+body.sigaa-ux-relatorio-indices-active .sigaa-ux-indices-modal-close-icon svg {
+  width: 16px !important;
+  height: 16px !important;
+  stroke: #ffffff !important;
+}
+
+body.sigaa-ux-relatorio-indices-active .sigaa-ux-indices-modal-close-input {
+  position: absolute !important;
+  inset: 0 !important;
+  width: 100% !important;
+  height: 100% !important;
+  opacity: 0 !important;
+  cursor: pointer !important;
+}
+
+body.sigaa-ux-relatorio-indices-active #panelContentDiv .rich-mpnl-body {
+  padding: 0 !important;
+  font-family: var(--sigaa-ux-font) !important;
+  font-size: var(--sigaa-ux-size-base) !important;
+}
+
+body.sigaa-ux-relatorio-indices-active #panelContentDiv .rich-mpnl-body > div {
+  height: auto !important;
+  max-height: 65vh !important;
+  padding: 16px 20px !important;
+  box-sizing: border-box !important;
+}
+
+body.sigaa-ux-relatorio-indices-active #panelContentDiv .rich-mpnl-body p {
+  font-family: var(--sigaa-ux-font) !important;
+  font-size: var(--sigaa-ux-size-base) !important;
+  line-height: 1.55 !important;
+  text-align: left !important;
+  margin: 0 0 8px !important;
+}
+
+body.sigaa-ux-relatorio-indices-active #panelContentDiv img[src*="formulas_indices"] {
+  max-width: 100% !important;
+  height: auto !important;
+  margin: 8px auto !important;
+  mix-blend-mode: multiply !important;
+}
+
+html[data-sigaa-ux-theme="dark"] body.sigaa-ux-relatorio-indices-active #panelContentDiv img[src*="formulas_indices"] {
+  filter: invert(1) hue-rotate(180deg) !important;
+  mix-blend-mode: screen !important;
+}
+
+html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-relatorio-indices-active #panelContentDiv img[src*="formulas_indices"] {
+  filter: invert(1) contrast(1.4) !important;
+  mix-blend-mode: screen !important;
+}
+
 /* ── Alto Contraste ──────────────────────────────────────────────────────── */
 html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-relatorio-indices-active,
 html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-relatorio-indices-active #relatorio-container {

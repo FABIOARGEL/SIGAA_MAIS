@@ -37,7 +37,7 @@
     window.SigaaUX.MobileNav.destroy();
   }
 
-  const { safeQuery, addClass } = SigaaUX.DOM;
+  const { safeQuery, addClass, attachNativeDatePicker } = SigaaUX.DOM;
   const { makeIcon } = SigaaUX.Icons;
 
   // Garante meta viewport caso a página tenha sido carregada sem viewport.js
@@ -233,6 +233,41 @@
         if (senhaInput) {
           senhaInput.setAttribute("autocomplete", "current-password");
         }
+
+        confirmTable.querySelectorAll("td img, td input[type='image']").forEach((calImg) => {
+          if (calImg.dataset.sigaaUxPerfilCalReady === "1") return;
+          calImg.dataset.sigaaUxPerfilCalReady = "1";
+          let input = calImg.previousElementSibling;
+          let betweenSpan = null;
+          if (input && input.tagName === "SPAN" && !input.classList.contains("sigaa-ux-perfil-date-wrap")) {
+            betweenSpan = input;
+            input = input.previousElementSibling;
+          }
+          while (input && (input.tagName !== "INPUT" || (input.type && input.type !== "text"))) {
+            input = input.previousElementSibling;
+          }
+          if (!input || input.tagName !== "INPUT") return;
+
+          const wrap = document.createElement("span");
+          wrap.className = "sigaa-ux-perfil-date-wrap";
+          input.parentNode.insertBefore(wrap, input);
+          wrap.appendChild(input);
+          if (betweenSpan) wrap.appendChild(betweenSpan);
+
+          const iconBtn = document.createElement("button");
+          iconBtn.type = "button";
+          iconBtn.className = "sigaa-ux-perfil-cal-icon";
+          iconBtn.setAttribute("aria-label", "Selecionar data no calendário");
+          iconBtn.appendChild(makeIcon("calendar", "sigaa-ux-perfil-cal-svg"));
+          wrap.appendChild(iconBtn);
+          wrap.appendChild(calImg);
+
+          if (typeof attachNativeDatePicker === "function") {
+            attachNativeDatePicker(iconBtn, input, calImg);
+          } else {
+            calImg.style.setProperty("display", "none", "important");
+          }
+        });
       }
 
       table.querySelectorAll('tfoot input[type="submit"]').forEach((btn) => {
