@@ -85,6 +85,8 @@
         "src/pages/discente/turmas-table.css",
         "src/pages/ava/ava-base.css",
         "src/pages/ava/ava-forms.css",
+        "src/pages/ava/ava-tasks.css",
+        "src/pages/ava/ava-timeline.css",
         "src/pages/ava/ava-participants.css",
         "src/pages/ava/ava-drawers.css",
         "src/pages/ava/ava-grid.css",
@@ -197,6 +199,8 @@
         "src/pages/graduacao/valida-email-mobile.css",
         "src/pages/geral/atendimento-aluno.css",
         "src/pages/geral/atendimento-aluno-mobile.css",
+        "src/pages/geral/mesario-voluntario.css",
+        "src/pages/geral/mesario-voluntario-mobile.css",
         "src/pages/geral/criar-senha-mobile.css",
         "src/pages/geral/criar-senha-mobile-responsive.css",
         "src/pages/graduacao/forum-curso.css",
@@ -361,6 +365,7 @@
         "src/pages/avaliacao/avaliacao-institucional.js",
         "src/pages/graduacao/valida-email.js",
         "src/pages/geral/atendimento-aluno.js",
+        "src/pages/geral/mesario-voluntario.js",
         "src/pages/geral/criar-senha-mobile.js",
         "src/pages/graduacao/forum-curso.js",
         "src/pages/graduacao/forum-mostrar.js",
@@ -478,6 +483,8 @@
         "src/styles/accessibility.css",
         "src/pages/ava/ava-base.css",
         "src/pages/ava/ava-forms.css",
+        "src/pages/ava/ava-tasks.css",
+        "src/pages/ava/ava-timeline.css",
         "src/pages/ava/ava-participants.css",
         "src/pages/ava/ava-drawers.css",
         "src/pages/ava/ava-grid.css",
@@ -488,6 +495,7 @@
         "src/pages/pesquisa/buscar-projetos-mobile.css",
         "src/pages/discente/mobile-nav.css",
         "src/pages/discente/mobile-tabbar.css",
+        "src/pages/discente/relatorio-notas.css",
         "src/styles/themes.css"
       ],
       "js": [
@@ -505,7 +513,8 @@
         "src/pages/pesquisa/buscar-projetos.js",
         "src/pages/discente/menu/menu-search.js",
         "src/pages/discente/mobile-nav.js",
-        "src/pages/discente/mobile-tabbar.js"
+        "src/pages/discente/mobile-tabbar.js",
+        "src/pages/discente/relatorio-notas.js"
       ],
       "run_at": "document_idle",
       "all_frames": true
