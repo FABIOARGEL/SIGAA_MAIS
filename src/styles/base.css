@@ -101,24 +101,26 @@ body.sigaa-ux-discente-active #portal-docente > #painel-erros.sigaa-ux-alert {
   max-width: none !important;
 }
 
+body.sigaa-ux-ava-active #conteudo #painel-erros.sigaa-ux-alert {
+  width: 100% !important;
+  margin: 0 0 16px !important;
+}
+
 :is(body.sigaa-ux-discente-active, body.sigaa-ux-ava-active, body.sigaa-ux-active) #painel-erros.sigaa-ux-alert.sigaa-ux-alert--error {
   background: #fef2f2 !important;
   border: 1px solid #fecaca !important;
-  border-left: 4px solid var(--sigaa-ux-error) !important;
   color: #991b1b !important;
 }
 
 :is(body.sigaa-ux-discente-active, body.sigaa-ux-ava-active, body.sigaa-ux-active) #painel-erros.sigaa-ux-alert.sigaa-ux-alert--warning {
   background: var(--sigaa-ux-warning-bg) !important;
   border: 1px solid var(--sigaa-ux-warning-line) !important;
-  border-left: 4px solid #b45309 !important;
   color: var(--sigaa-ux-warning-text) !important;
 }
 
 :is(body.sigaa-ux-discente-active, body.sigaa-ux-ava-active, body.sigaa-ux-active) #painel-erros.sigaa-ux-alert.sigaa-ux-alert--info {
   background: #eef6f5 !important;
   border: 1px solid var(--sigaa-ux-brand-200) !important;
-  border-left: 4px solid var(--sigaa-ux-brand-950) !important;
   color: var(--sigaa-ux-brand-950) !important;
 }
 
@@ -328,6 +330,15 @@ body.sigaa-ux-discente-active #portal-docente > #painel-erros.sigaa-ux-alert {
   padding: 0 12px !important;
   line-height: 1.2 !important;
   vertical-align: middle !important;
+}
+
+:is(body.sigaa-ux-discente-active, body.sigaa-ux-ava-active, body.sigaa-ux-active) #painel-usuario #menu-usuario,
+:is(body.sigaa-ux-discente-active, body.sigaa-ux-ava-active, body.sigaa-ux-active) #painel-usuario #menu-usuario ul,
+:is(body.sigaa-ux-discente-active, body.sigaa-ux-ava-active, body.sigaa-ux-active) #painel-usuario #menu-usuario li {
+  background: transparent !important;
+  background-color: transparent !important;
+  background-image: none !important;
+  border: 0 !important;
 }
 
 /* ── Botão de Tema e Controle de Fonte no Cabeçalho ──────────────────────── */
@@ -626,4 +637,11 @@ body.sigaa-ux-discente-active #portal-docente > #painel-erros.sigaa-ux-alert {
     overflow-wrap: break-word !important;
     word-break: break-word !important;
   }
+}
+
+/* ── Ocultar alternador legado "Modo Mobile | Modo Clássico" ─────────────── */
+html.sigaa-ux-document body[class*="sigaa-ux-"] .sigaa-ux-mode-switcher,
+html.sigaa-ux-document body[class*="sigaa-ux-"] p[align="center"]:has(a[href*="modoMobile" i]),
+html.sigaa-ux-document body[class*="sigaa-ux-"] p[align="center"]:has(a[onclick*="modoMobile" i]) {
+  display: none !important;
 }

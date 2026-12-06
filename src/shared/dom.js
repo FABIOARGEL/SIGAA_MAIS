@@ -140,10 +140,13 @@ window.SigaaUX.DOM = (() => {
     const icons = window.SigaaUX && window.SigaaUX.Icons;
     if (!icons || typeof icons.makeIcon !== "function") return;
     safeQueryAll("#conteudo .infoAltRem img").forEach((img) => {
+      if (img.closest("#baseLayout")) return;
       const src = (img.getAttribute("src") || "").toLowerCase();
       let iconName = "research";
       if (src.includes("seta") || src.includes("avancar") || src.includes("next") || src.includes("go")) {
         iconName = "chevronRight";
+      } else if (src.includes("put") || src.includes("download") || src.includes("baixar")) {
+        iconName = "download";
       } else if (src.includes("delete") || src.includes("trash") || src.includes("excluir") || src.includes("lixo")) {
         iconName = "trash";
       } else if (src.includes("pdf")) {
@@ -221,20 +224,35 @@ window.SigaaUX.DOM = (() => {
     return dateProxy;
   }
 
+  function hideLegacyModeSwitcher() {
+    if (typeof document === "undefined") return;
+    safeQueryAll('body > p[align="center"], #rodape ~ p[align="center"], body > div > p[align="center"]').forEach((p) => {
+      const text = (p.textContent || "").toLowerCase();
+      if (text.includes("modo mobile") && text.includes("modo cl")) {
+        p.classList.add("sigaa-ux-mode-switcher");
+        const prev = p.previousElementSibling;
+        if (prev && prev.tagName === "HR") prev.classList.add("sigaa-ux-mode-switcher");
+      }
+    });
+  }
+
   if (typeof document !== "undefined") {
     const scheduleEnhancements = () => {
       linkHeaderBrand();
       enhanceErrorPanels();
       enhanceLegendIcons();
+      hideLegacyModeSwitcher();
       window.requestAnimationFrame(() => {
         linkHeaderBrand();
         enhanceErrorPanels();
         enhanceLegendIcons();
+        hideLegacyModeSwitcher();
       });
       window.setTimeout(() => {
         linkHeaderBrand();
         enhanceErrorPanels();
         enhanceLegendIcons();
+        hideLegacyModeSwitcher();
       }, 120);
     };
     if (document.readyState === "loading") {

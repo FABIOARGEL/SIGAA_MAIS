@@ -97,7 +97,7 @@ html[data-sigaa-ux-theme="dark"] body[class*="sigaa-ux-"] :is(#conteudo, #painel
   stroke: #ffffff !important;
 }
 
-html[data-sigaa-ux-theme="dark"] body[class*="sigaa-ux-"] .sigaa-ux-news-btn-pause svg :is(rect, polygon) {
+html[data-sigaa-ux-theme="dark"] body[class*="sigaa-ux-"] :is(.sigaa-ux-news-btn-pause, .sigaa-ux-rotator-pause, .sigaa-ux-rotator-continue) svg :is(rect, polygon) {
   fill: #ffffff !important;
   stroke: #ffffff !important;
 }
@@ -133,20 +133,26 @@ html[data-sigaa-ux-theme="dark"] body[class*="sigaa-ux-"] :is(table.formulario, 
   border: 1px solid var(--sigaa-ux-line) !important;
 }
 
-html[data-sigaa-ux-theme="dark"] body[class*="sigaa-ux-"] :is(table.formulario, form, #conteudo) :is(input[type="submit"], button[type="submit"], .sigaa-ux-btn-primary) {
+html[data-sigaa-ux-theme="dark"] body[class*="sigaa-ux-"] :is(table.formulario, form, #conteudo) :is(input[type="submit"]:not(.sigaa-ux-btn--secondary):not(.sigaa-ux-btn-secondary):not([value*="Cancelar" i]), button[type="submit"]:not(.sigaa-ux-btn--secondary):not(.sigaa-ux-btn-secondary):not(.sigaa-ux-ava-action-button), .sigaa-ux-btn-primary) {
   background-color: #0f6460 !important;
   color: #ffffff !important;
   border: 1px solid #17827c !important;
 }
 
-html[data-sigaa-ux-theme="dark"] body[class*="sigaa-ux-"] :is(table.formulario, form, #conteudo) :is(input[type="submit"]:hover, button[type="submit"]:hover, .sigaa-ux-btn-primary:hover) {
+html[data-sigaa-ux-theme="dark"] body[class*="sigaa-ux-"] :is(table.formulario, form, #conteudo) :is(input[type="submit"]:not(.sigaa-ux-btn--secondary):not(.sigaa-ux-btn-secondary):not([value*="Cancelar" i]):hover, button[type="submit"]:not(.sigaa-ux-btn--secondary):not(.sigaa-ux-btn-secondary):not(.sigaa-ux-ava-action-button):hover, .sigaa-ux-btn-primary:hover) {
   background-color: #137a75 !important;
 }
 
-html[data-sigaa-ux-theme="dark"] body[class*="sigaa-ux-"] :is(table.formulario, form, #conteudo) :is(input[type="button"], input[type="reset"], button[type="button"]:not(.sigaa-ux-title-link), .sigaa-ux-btn-secondary) {
-  background-color: var(--sigaa-ux-surface-soft) !important;
-  color: var(--sigaa-ux-ink) !important;
-  border: 1px solid var(--sigaa-ux-line) !important;
+html[data-sigaa-ux-theme="dark"] body[class*="sigaa-ux-"] :is(table.formulario, form, #conteudo) :is(input[type="button"], input[type="reset"], button[type="button"]:not(.sigaa-ux-title-link), .sigaa-ux-btn-secondary, input[type="submit"][value*="Cancelar" i]) {
+  background-color: #313338 !important;
+  color: #ffffff !important;
+  border: 1px solid #3f4147 !important;
+}
+
+html[data-sigaa-ux-theme="dark"] body[class*="sigaa-ux-"] :is(table.formulario, form, #conteudo) :is(input[type="submit"][value*="Cancelar" i]:hover, .sigaa-ux-btn-secondary:hover) {
+  background-color: #383a40 !important;
+  border-color: #52555d !important;
+  color: #ffffff !important;
 }
 
 html[data-sigaa-ux-theme="dark"] body[class*="sigaa-ux-"] :is(table.formulario, table.formulario tbody, table.formulario tr, table.listagem, table.visualizacao, table.visualizacao tbody, table.visualizacao tr, #tbAtividades, table.visualizacao table, table.visualizacao table tbody) {
@@ -190,6 +196,26 @@ html[data-sigaa-ux-theme="dark"] body[class*="sigaa-ux-"] #conteudo :is(table.fo
 html[data-sigaa-ux-theme="dark"] body[class*="sigaa-ux-"] :is(#formBusca, #formBuscaAtividade, #busca) table.formulario > tbody > tr.sigaa-ux-filter-active {
   background-color: #35373c !important;
   color: #f2f3f5 !important;
+}
+
+html[data-sigaa-ux-theme="dark"] body.sigaa-ux-ava-active #barraEsquerda {
+  background: var(--sigaa-ux-surface) !important;
+  background-color: var(--sigaa-ux-surface) !important;
+}
+
+html[data-sigaa-ux-theme="dark"] body.sigaa-ux-ava-active #barraEsquerda .sigaa-ux-ava-drawer-title {
+  color: #f2f3f5 !important;
+}
+
+html[data-sigaa-ux-theme="dark"] body.sigaa-ux-ava-active #barraEsquerda :is(.rich-panelbar-header:hover, .rich-panelbar-header-act:hover, .rich-panelbar-header[aria-expanded="true"], .rich-panelbar-header-act[aria-expanded="true"]) {
+  background: #383a40 !important;
+  color: #ffffff !important;
+}
+
+html[data-sigaa-ux-theme="dark"] body.sigaa-ux-ava-active #barraEsquerda .sigaa-ux-ava-nav-icon,
+html[data-sigaa-ux-theme="dark"] body.sigaa-ux-ava-active #barraEsquerda .sigaa-ux-ava-nav-icon svg {
+  color: var(--sigaa-ux-brand-500) !important;
+  stroke: var(--sigaa-ux-brand-500) !important;
 }
 
 html[data-sigaa-ux-theme="dark"] body.sigaa-ux-ava-active #formMenu :is(.rich-panelbar, .rich-panelbar-interior, .rich-panelbar-content-exterior, .rich-panelbar-content, .rich-panelbar-content table, .rich-panelbar-content tbody, .rich-panelbar-content tr, .rich-panelbar-content td) {
@@ -255,14 +281,367 @@ html[data-sigaa-ux-theme="dark"] body.sigaa-ux-ava-active #ultimaNoticia {
   color: #f2f3f5 !important;
 }
 
-html[data-sigaa-ux-theme="dark"] body.sigaa-ux-ava-active :is(#ultimaNoticia h4, .sigaa-ux-ava-topic-title, .sigaa-ux-ava-topic-title *, .sigaa-ux-ava-course-title, #barraDireita .rich-stglpanel-header, #barraEsquerda .rich-panelbar-header, #barraDireita ul.menu-direita .data, #barraDireita ul.menu-direita .descricao) {
+html[data-sigaa-ux-theme="dark"] body.sigaa-ux-ava-active :is(#ultimaNoticia h4, .sigaa-ux-ava-topic-title, .sigaa-ux-ava-topic-title *, .sigaa-ux-ava-topic-name, .sigaa-ux-ava-topic-badge, .sigaa-ux-ava-material a, .sigaa-ux-ava-material-download, .sigaa-ux-ava-course-title, .sigaa-ux-ava-semester, #barraDireita .rich-stglpanel-header, #barraDireita a, #barraEsquerda .rich-panelbar-header, #barraDireita ul.menu-direita .data, #barraDireita ul.menu-direita .descricao, .ui-dialog span.linkTurma, #formAcoesTurma .sigaa-ux-ava-action-button) {
   color: #f2f3f5 !important;
 }
 
-html[data-sigaa-ux-theme="dark"] body.sigaa-ux-ava-active .sigaa-ux-ava-topic-title {
+html[data-sigaa-ux-theme="dark"] body.sigaa-ux-ava-active .sigaa-ux-ava-topic-badge {
+  background: var(--sigaa-ux-surface-soft) !important;
+  border: 1px solid var(--sigaa-ux-line) !important;
+}
+
+html[data-sigaa-ux-theme="dark"] body.sigaa-ux-ava-active .sigaa-ux-ava-topic-date {
+  color: #b5bac1 !important;
+}
+
+html[data-sigaa-ux-theme="dark"] body.sigaa-ux-ava-active #basePanelPerfil h1 {
+  background: var(--sigaa-ux-surface-soft) !important;
+  color: #f2f3f5 !important;
+  border: 1px solid var(--sigaa-ux-line) !important;
+}
+
+html[data-sigaa-ux-theme="dark"] body.sigaa-ux-ava-active form.sigaa-ux-ava-participants-form > fieldset > legend {
+  background: #0f6460 !important;
+  color: #ffffff !important;
+}
+
+html[data-sigaa-ux-theme="dark"] body.sigaa-ux-ava-active form.sigaa-ux-ava-participants-form :is(.descricaoOperacao, table.formAva) {
+  background: var(--sigaa-ux-surface) !important;
+  border-color: #35373c !important;
+}
+
+html[data-sigaa-ux-theme="dark"] body.sigaa-ux-ava-active form.sigaa-ux-ava-participants-form table.formAva :is(th, td) {
+  border-color: #35373c !important;
+}
+
+html[data-sigaa-ux-theme="dark"] body.sigaa-ux-ava-active form.sigaa-ux-ava-participants-form table.formAva th {
+  color: var(--sigaa-ux-muted) !important;
+}
+
+html[data-sigaa-ux-theme="dark"] body.sigaa-ux-ava-active form.sigaa-ux-ava-participants-form table.formAva td {
+  color: #f2f3f5 !important;
+}
+
+html[data-sigaa-ux-theme="dark"] body.sigaa-ux-ava-active fieldset.sigaa-ux-ava-forum-fieldset,
+html[data-sigaa-ux-theme="dark"] body.sigaa-ux-ava-active form.sigaa-ux-ava-empty-listing-form,
+html[data-sigaa-ux-theme="dark"] body.sigaa-ux-ava-active #formAva.sigaa-ux-ava-empty-listing-form {
+  background: var(--sigaa-ux-surface) !important;
+  border-color: var(--sigaa-ux-line) !important;
+}
+
+html[data-sigaa-ux-theme="dark"] body.sigaa-ux-ava-active legend.sigaa-ux-ava-forum-legend,
+html[data-sigaa-ux-theme="dark"] body.sigaa-ux-ava-active form.sigaa-ux-ava-empty-listing-form legend,
+html[data-sigaa-ux-theme="dark"] body.sigaa-ux-ava-active form.sigaa-ux-ava-ref-show-form legend {
+  color: #f2f3f5 !important;
+  border-bottom-color: #35373c !important;
+}
+
+html[data-sigaa-ux-theme="dark"] body.sigaa-ux-ava-active form.sigaa-ux-ava-ref-show-form table.subformulario > caption {
+  background: var(--sigaa-ux-brand-950) !important;
+  background-color: var(--sigaa-ux-brand-950) !important;
+  color: #ffffff !important;
+  border: 0 !important;
+  border-radius: var(--sigaa-ux-radius-md) !important;
+}
+
+html[data-sigaa-ux-theme="dark"] body.sigaa-ux-ava-active form.sigaa-ux-ava-ref-show-form :is(table.sigaa-ux-ava-ref-meta-table, table.sigaa-ux-ava-ref-data-table) {
+  border-color: #35373c !important;
+}
+
+html[data-sigaa-ux-theme="dark"] body.sigaa-ux-ava-active form.sigaa-ux-ava-ref-show-form table.sigaa-ux-ava-ref-data-table tbody td.sigaa-ux-ava-ref-available {
+  color: #57c288 !important;
+}
+
+html[data-sigaa-ux-theme="dark"] body.sigaa-ux-ava-active p.empty-listing.sigaa-ux-ava-empty-state {
+  background: transparent !important;
+  border: 0 !important;
+  color: #f2f3f5 !important;
+}
+
+html[data-sigaa-ux-theme="dark"] body.sigaa-ux-ava-active .sigaa-ux-ava-empty-icon {
+  background: var(--sigaa-ux-surface-soft) !important;
+  color: #f2f3f5 !important;
+}
+
+html[data-sigaa-ux-theme="dark"] body.sigaa-ux-ava-active .sigaa-ux-ava-empty-icon svg {
+  color: #f2f3f5 !important;
+  stroke: #f2f3f5 !important;
+}
+
+html[data-sigaa-ux-theme="dark"] body.sigaa-ux-ava-active :is(#scroll-wrapper:has(> fieldset.sigaa-ux-ava-forum-fieldset), form.sigaa-ux-ava-news-form, form.sigaa-ux-ava-news-show-form, form.sigaa-ux-ava-task-form, form.sigaa-ux-ava-task-view-form, form.sigaa-ux-ava-stats-form, form.sigaa-ux-ava-timeline-form, form.sigaa-ux-ava-timeline-form table.formulario, form.sigaa-ux-ava-timeline-form > span.sigaa-ux-ava-timeline-empty, #formAva .naoImprimir.sigaa-ux-ava-pag-bar, #timeline .box-conversation, ul.sigaa-ux-ava-task-view-list, table.listing.sigaa-ux-ava-news-table, table.listing.sigaa-ux-ava-news-table tbody tr, table.listing.sigaa-ux-ava-news-table tbody tr.even, table.listing.sigaa-ux-ava-news-table tbody tr.odd, table.listing.sigaa-ux-ava-news-table tbody td, table.listing.sigaa-ux-ava-task-table, table.listing.sigaa-ux-ava-task-table tbody tr, table.listing.sigaa-ux-ava-task-table tbody tr.even, table.listing.sigaa-ux-ava-task-table tbody tr.odd, table.listing.sigaa-ux-ava-task-table tbody td, .sigaa-ux-ava-task-card) {
+  background: var(--sigaa-ux-surface) !important;
+  border-color: var(--sigaa-ux-line) !important;
+  color: #f2f3f5 !important;
+}
+
+html[data-sigaa-ux-theme="dark"] body.sigaa-ux-ava-active :is(fieldset.sigaa-ux-ava-timeline-header-fs > legend, form.sigaa-ux-ava-timeline-form table.formulario tr, form.sigaa-ux-ava-timeline-form table.formulario th, form.sigaa-ux-ava-timeline-form table.formulario td, form.sigaa-ux-ava-timeline-form table.formulario caption, #timeline .top, #timeline .description-student, #timeline .description-student > div, #timeline .content, #timeline .content *) {
+  background: transparent !important;
+  color: #f2f3f5 !important;
+  border-color: var(--sigaa-ux-line) !important;
+}
+
+html[data-sigaa-ux-theme="dark"] body.sigaa-ux-discente-active #noticias-portal > div:not(.sigaa-ux-news-header):not(#controls) :is(a, a > p, p, span) {
+  color: #f2f3f5 !important;
+}
+
+html[data-sigaa-ux-theme="dark"] body.sigaa-ux-discente-active #noticias-portal > div:not(.sigaa-ux-news-header):not(#controls) :is(p.noticia a, h4 a, b a, strong a, a:has(b), a:has(strong)) {
+  color: #ffffff !important;
+}
+
+html[data-sigaa-ux-theme="dark"] body.sigaa-ux-discente-active :is(.ydlg, .ydlg > div:not(.ydlg-hd):not(.ydlg-close), .ydlg .ydlg-bd, .ydlg .ydlg-bd-left, .ydlg .ydlg-bd-right, .ydlg .ydlg-ft) {
+  background: var(--sigaa-ux-surface) !important;
+  background-image: none !important;
+  border-color: var(--sigaa-ux-line) !important;
+  color: #f2f3f5 !important;
+}
+
+html[data-sigaa-ux-theme="dark"] body.sigaa-ux-discente-active .ydlg .ydlg-bd * {
+  color: #f2f3f5 !important;
+}
+
+html[data-sigaa-ux-theme="dark"] body.sigaa-ux-ava-active #painel-usuario {
+  background: var(--sigaa-ux-surface) !important;
+  border-color: var(--sigaa-ux-line) !important;
+}
+
+html[data-sigaa-ux-theme="dark"] body.sigaa-ux-ava-active #painel-usuario #menu-usuario li a {
+  color: #f2f3f5 !important;
+}
+
+html[data-sigaa-ux-theme="dark"] body.sigaa-ux-ava-active #painel-usuario #menu-usuario li a:hover {
+  background: rgba(255, 255, 255, 0.08) !important;
+  color: #ffffff !important;
+}
+
+html[data-sigaa-ux-theme="dark"] body.sigaa-ux-ava-active #painel-usuario #menu-usuario .sigaa-ux-ava-user-dropdown-icon {
+  color: var(--sigaa-ux-brand-500) !important;
+}
+
+html[data-sigaa-ux-theme="dark"] body.sigaa-ux-ava-active :is(#formAva .sigaa-ux-ava-pag-nav > a, #formAva .sigaa-ux-ava-pag-nav.is-disabled) {
+  background: var(--sigaa-ux-surface-soft) !important;
+  border-color: var(--sigaa-ux-line) !important;
+  color: #ffffff !important;
+}
+
+html[data-sigaa-ux-theme="dark"] body.sigaa-ux-discente-perfil-active #conteudo .sigaa-ux-perfil-cal-icon {
+  background: var(--sigaa-ux-surface) !important;
+  border-color: var(--sigaa-ux-line) !important;
+  color: #ffffff !important;
+}
+
+html[data-sigaa-ux-theme="dark"] body.sigaa-ux-ava-active .sigaa-ux-ava-timeline-cal-icon {
+  color: #ffffff !important;
+}
+
+html[data-sigaa-ux-theme="dark"] body.sigaa-ux-ava-active :is(legend.sigaa-ux-ava-news-show-legend, ul.sigaa-ux-ava-news-show-list > li > span, ul.sigaa-ux-ava-news-show-list td.conteudoNoticia > div) {
+  color: #f2f3f5 !important;
+  border-color: var(--sigaa-ux-line) !important;
+}
+
+html[data-sigaa-ux-theme="dark"] body.sigaa-ux-ava-active :is(ul.sigaa-ux-ava-news-show-list > li > label, ul.sigaa-ux-ava-news-show-list th) {
+  color: #b5bac1 !important;
+}
+
+html[data-sigaa-ux-theme="dark"] body.sigaa-ux-ava-active .sigaa-ux-ava-news-legend-bar,
+html[data-sigaa-ux-theme="dark"] body.sigaa-ux-ava-active .sigaa-ux-ava-file-legend-item,
+html[data-sigaa-ux-theme="dark"] body.sigaa-ux-ava-active .sigaa-ux-ava-task-legend-item,
+html[data-sigaa-ux-theme="dark"] body.sigaa-ux-ava-active :is(td.sigaa-ux-ava-task-desc-cell, td.sigaa-ux-ava-task-desc-cell p, td.sigaa-ux-ava-task-desc-cell div, td.sigaa-ux-ava-task-desc-cell span, td.sigaa-ux-ava-task-desc-cell li, td.sigaa-ux-ava-task-period-cell) {
+  background: transparent !important;
+  color: #b5bac1 !important;
+}
+
+html[data-sigaa-ux-theme="dark"] body.sigaa-ux-ava-active .sigaa-ux-ava-task-card-meta-box {
+  background: var(--sigaa-ux-surface-soft) !important;
+  border-color: #35373c !important;
+}
+
+html[data-sigaa-ux-theme="dark"] body.sigaa-ux-ava-active :is(form.sigaa-ux-ava-task-view-form ul.sigaa-ux-ava-task-view-list > li.sigaa-ux-ava-task-view-box-row, form.sigaa-ux-ava-task-view-form ul.sigaa-ux-ava-task-view-list > li > .campo.sigaa-ux-ava-task-file-card, .sigaa-ux-ava-task-file-icon-box) {
+  background: transparent !important;
+  background-color: transparent !important;
+  border-color: #35373c !important;
+}
+
+html[data-sigaa-ux-theme="dark"] body.sigaa-ux-ava-active form.sigaa-ux-ava-task-view-form ul.sigaa-ux-ava-task-view-list > li.sigaa-ux-ava-task-view-plain-row {
+  background: transparent !important;
+  background-color: transparent !important;
+  border: 0 !important;
+}
+
+html[data-sigaa-ux-theme="dark"] body.sigaa-ux-ava-active :is(.sigaa-ux-ava-task-card-eyebrow, .sigaa-ux-ava-task-card-title, .sigaa-ux-ava-task-card-meta-value, .sigaa-ux-ava-task-card-desc-body, .sigaa-ux-ava-task-card-desc-body p, .sigaa-ux-ava-task-card-desc-body div, .sigaa-ux-ava-task-card-desc-body span, .sigaa-ux-ava-task-card-desc-body li, .sigaa-ux-ava-task-file-meta-name) {
+  color: #f2f3f5 !important;
+}
+
+html[data-sigaa-ux-theme="dark"] body.sigaa-ux-ava-active :is(.sigaa-ux-ava-task-card-meta-label, .sigaa-ux-ava-task-card-desc-label, .sigaa-ux-ava-task-file-meta-label, ul.sigaa-ux-ava-task-view-list > li > label) {
+  color: #b5bac1 !important;
+}
+
+html[data-sigaa-ux-theme="dark"] body.sigaa-ux-ava-active :is(ul.sigaa-ux-ava-task-view-list > li, ul.sigaa-ux-ava-task-view-list > li > .campo) {
+  color: #f2f3f5 !important;
+}
+
+html[data-sigaa-ux-theme="dark"] body.sigaa-ux-ava-active form.sigaa-ux-ava-task-view-form fieldset.sigaa-ux-ava-task-view-fieldset + fieldset.sigaa-ux-ava-task-view-fieldset {
+  border-top-color: #35373c !important;
+}
+
+html[data-sigaa-ux-theme="dark"] body.sigaa-ux-ava-active .sigaa-ux-ava-task-file-icon-box {
+  color: #ffffff !important;
+}
+
+html[data-sigaa-ux-theme="dark"] body.sigaa-ux-ava-active .sigaa-ux-ava-task-back-btn {
+  background: #313338 !important;
+  border-color: #3f4147 !important;
+  color: #ffffff !important;
+}
+
+html[data-sigaa-ux-theme="dark"] body.sigaa-ux-ava-active .sigaa-ux-ava-task-card-desc {
+  border-top-color: #35373c !important;
+}
+
+html[data-sigaa-ux-theme="dark"] body.sigaa-ux-ava-active .sigaa-ux-ava-task-card-desc-body a {
+  color: #ffffff !important;
+}
+
+html[data-sigaa-ux-theme="dark"] body.sigaa-ux-ava-active .sigaa-ux-ava-task-card-meta-icon {
+  color: #ffffff !important;
+}
+
+html[data-sigaa-ux-theme="dark"] body.sigaa-ux-ava-active td.sigaa-ux-ava-task-desc-cell a {
+  color: #ffffff !important;
+}
+
+html[data-sigaa-ux-theme="dark"] body.sigaa-ux-ava-active :is(table.listing.sigaa-ux-ava-news-table thead th, table.listing.sigaa-ux-ava-task-table thead th) {
+  background: var(--sigaa-ux-surface-soft) !important;
+  border-color: var(--sigaa-ux-line) !important;
+  color: #f2f3f5 !important;
+}
+
+html[data-sigaa-ux-theme="dark"] body.sigaa-ux-relatorio-notas-active .sigaa-ux-nota-badge.is-approved {
+  background: rgba(27, 158, 151, 0.2) !important;
+  background-color: rgba(27, 158, 151, 0.2) !important;
+  color: #f2f3f5 !important;
+  border: 1px solid var(--sigaa-ux-brand-500) !important;
+}
+
+html[data-sigaa-ux-theme="dark"] body.sigaa-ux-relatorio-notas-active .sigaa-ux-ava-evals-toggle {
+  color: var(--sigaa-ux-brand-500) !important;
+}
+
+html[data-sigaa-ux-theme="dark"] body.sigaa-ux-relatorio-notas-active .sigaa-ux-ava-eval-pill {
+  background: var(--sigaa-ux-surface-soft) !important;
+  border-color: #35373c !important;
+}
+
+html[data-sigaa-ux-theme="dark"] body.sigaa-ux-ava-active legend.sigaa-ux-ava-news-legend,
+html[data-sigaa-ux-theme="dark"] body.sigaa-ux-ava-active legend.sigaa-ux-ava-task-group-legend,
+html[data-sigaa-ux-theme="dark"] body.sigaa-ux-ava-active form.sigaa-ux-ava-attendance-form legend {
+  color: #f2f3f5 !important;
+  border-bottom-color: #35373c !important;
+}
+
+html[data-sigaa-ux-theme="dark"] body.sigaa-ux-ava-active form.sigaa-ux-ava-attendance-form :is(.descricaoOperacao, table.listing, table.listing thead th, table.listing tbody td, .botoes-show),
+html[data-sigaa-ux-theme="dark"] body.sigaa-ux-ava-active form.sigaa-ux-ava-file-form .descricaoOperacao {
+  border-color: #35373c !important;
+}
+
+html[data-sigaa-ux-theme="dark"] body.sigaa-ux-ava-active form.sigaa-ux-ava-attendance-form .sigaa-ux-ava-status-present {
+  color: #57c288 !important;
+}
+
+html[data-sigaa-ux-theme="dark"] body.sigaa-ux-ava-active form.sigaa-ux-ava-attendance-form :is(.sigaa-ux-ava-status-unregistered, .sigaa-ux-ava-status-unregistered span) {
+  color: #e5c76b !important;
+}
+
+html[data-sigaa-ux-theme="dark"] body.sigaa-ux-ava-active form.sigaa-ux-ava-attendance-form :is(.sigaa-ux-ava-status-absent, .sigaa-ux-ava-status-absent span) {
+  color: #e56b6f !important;
+}
+
+html[data-sigaa-ux-theme="dark"] body.sigaa-ux-ava-active table.listing.sigaa-ux-ava-news-table tbody td.width75,
+html[data-sigaa-ux-theme="dark"] body.sigaa-ux-ava-active table.listing.sigaa-ux-ava-eval-table tbody td.width120 {
+  color: #b5bac1 !important;
+}
+
+html[data-sigaa-ux-theme="dark"] body.sigaa-ux-ava-active :is(#formAva a.sigaa-ux-ava-file-title-link, a.sigaa-ux-ava-file-title-link) {
+  color: #f2f3f5 !important;
+}
+
+html[data-sigaa-ux-theme="dark"] body.sigaa-ux-ava-active :is(#formAva a.sigaa-ux-ava-file-title-link:hover, a.sigaa-ux-ava-file-title-link:hover) {
+  color: #ffffff !important;
+}
+
+html[data-sigaa-ux-theme="dark"] body.sigaa-ux-ava-active .sigaa-ux-ava-view-action {
+  background: #313338 !important;
+  border-color: #3f4147 !important;
+  color: #ffffff !important;
+}
+
+html[data-sigaa-ux-theme="dark"] body.sigaa-ux-ava-active .sigaa-ux-ava-view-action:hover {
+  background: #383a40 !important;
+  border-color: #52555d !important;
+}
+
+html[data-sigaa-ux-theme="dark"] body.sigaa-ux-ava-active :is(.sigaa-ux-ava-news-svg, .sigaa-ux-ava-news-svg svg) {
+  color: #ffffff !important;
+  stroke: #ffffff !important;
+}
+
+html[data-sigaa-ux-theme="dark"] body.sigaa-ux-ava-active .sigaa-ux-ava-participant-name a {
+  color: #f2f3f5 !important;
+}
+
+html[data-sigaa-ux-theme="dark"] body.sigaa-ux-ava-active .sigaa-ux-ava-participant-btn {
+  background: #313338 !important;
+  border-color: #3f4147 !important;
+  color: #ffffff !important;
+}
+
+html[data-sigaa-ux-theme="dark"] body.sigaa-ux-ava-active .sigaa-ux-ava-participant-btn:hover {
+  background: #383a40 !important;
+  border-color: #52555d !important;
+}
+
+html[data-sigaa-ux-theme="dark"] body.sigaa-ux-ava-active .sigaa-ux-ava-participant-btn svg {
+  color: #ffffff !important;
+  stroke: #ffffff !important;
+}
+
+html[data-sigaa-ux-theme="dark"] body.sigaa-ux-ava-active .sigaa-ux-ava-material--clickable:hover {
+  background: var(--sigaa-ux-surface) !important;
+  border-color: #ffffff !important;
+}
+
+html[data-sigaa-ux-theme="dark"] body.sigaa-ux-ava-active #formAcoesTurma .sigaa-ux-ava-action-button {
+  background: var(--sigaa-ux-surface) !important;
+  background-color: var(--sigaa-ux-surface) !important;
+  border-color: var(--sigaa-ux-line) !important;
+}
+
+html[data-sigaa-ux-theme="dark"] body.sigaa-ux-ava-active #formAcoesTurma .sigaa-ux-ava-action-button :is(.sigaa-ux-ava-ui-icon, svg) {
+  color: var(--sigaa-ux-brand-500) !important;
+  stroke: var(--sigaa-ux-brand-500) !important;
+}
+
+html[data-sigaa-ux-theme="dark"] body.sigaa-ux-ava-active #formAcoesTurma .sigaa-ux-ava-action-button:hover {
   background: var(--sigaa-ux-surface-soft) !important;
   background-color: var(--sigaa-ux-surface-soft) !important;
-  border-bottom-color: var(--sigaa-ux-line) !important;
+  border-color: #ffffff !important;
+}
+
+html[data-sigaa-ux-theme="dark"] body.sigaa-ux-ava-active #formTurma a.linkTurma > span {
+  background: var(--sigaa-ux-surface-soft) !important;
+  color: #f2f3f5 !important;
+  border-color: var(--sigaa-ux-line) !important;
+}
+
+html[data-sigaa-ux-theme="dark"] body.sigaa-ux-ava-active #formTurma a.linkTurma:hover > span,
+html[data-sigaa-ux-theme="dark"] body.sigaa-ux-ava-active #formTurma a.linkTurma:focus-visible > span {
+  background: var(--sigaa-ux-surface) !important;
+  border-color: #ffffff !important;
+}
+
+html[data-sigaa-ux-theme="dark"] body.sigaa-ux-ava-active .sigaa-ux-ava-topic-title {
+  background: transparent !important;
+  background-color: transparent !important;
+  border-bottom: 0 !important;
 }
 
 html[data-sigaa-ux-theme="dark"] body.sigaa-ux-ava-active :is(.sigaa-ux-ava-topic, .sigaa-ux-ava-topic-content) {
@@ -476,6 +855,10 @@ html[data-sigaa-ux-theme="dark"] body[class*="sigaa-ux-"] #painel-erros.sigaa-ux
   color: #f2f3f5 !important;
 }
 
+html[data-sigaa-ux-theme="dark"] body[class*="sigaa-ux-"] :is(.sigaa-ux-tabbar-sheet-title, .sigaa-ux-tabbar-item.is-active, .sigaa-ux-tabbar-item.is-search, .sigaa-ux-tabbar-item.is-active .sigaa-ux-tabbar-label, .sigaa-ux-tabbar-item.is-search .sigaa-ux-tabbar-label) {
+  color: #ffffff !important;
+}
+
 /* ── Alto Contraste (sem letras verdes e sem bordas duplicadas) ───────────── */
 html[data-sigaa-ux-theme="high-contrast"] {
   color-scheme: dark !important;
@@ -524,13 +907,13 @@ html[data-sigaa-ux-theme="high-contrast"] body[class*="sigaa-ux-"] :is(#containe
 }
 
 /* Remove bordas aninhadas externas no AVA para visual limpo */
-html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-ava-active :is(#baseLayout, #baseLayout > #conteudo, #baseLayout > #barraEsquerda, #baseLayout > #barraDireita, #formAva.sigaa-ux-ava-form-surface) {
+html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-ava-active :is(#baseLayout, #baseLayout > #conteudo, #baseLayout > #barraEsquerda, #baseLayout > #barraDireita, #formAva.sigaa-ux-ava-form-surface:not(.sigaa-ux-ava-empty-listing-form):not(.sigaa-ux-ava-news-form)) {
   border: 0 !important;
   box-shadow: none !important;
   background: transparent !important;
 }
 
-html[data-sigaa-ux-theme="dark"] body.sigaa-ux-ava-active :is(#baseLayout, #baseLayout > #conteudo, #baseLayout > #barraEsquerda, #baseLayout > #barraDireita, #formAva.sigaa-ux-ava-form-surface) {
+html[data-sigaa-ux-theme="dark"] body.sigaa-ux-ava-active :is(#baseLayout, #baseLayout > #conteudo, #baseLayout > #barraEsquerda, #baseLayout > #barraDireita, #formAva.sigaa-ux-ava-form-surface:not(.sigaa-ux-ava-empty-listing-form):not(.sigaa-ux-ava-news-form)) {
   border: 0 !important;
   box-shadow: none !important;
   background: transparent !important;
@@ -584,14 +967,14 @@ html[data-sigaa-ux-theme="high-contrast"] body[class*="sigaa-ux-"] :is(table.for
 }
 
 /* Botões primários (Buscar/Confirmar) vs secundários (Cancelar/Fechar) */
-html[data-sigaa-ux-theme="high-contrast"] body[class*="sigaa-ux-"] :is(table.formulario, form, #conteudo) :is(input[type="submit"]:not(.sigaa-ux-btn--secondary):not(.sigaa-ux-btn-secondary), button[type="submit"]:not(.sigaa-ux-btn--secondary):not(.sigaa-ux-btn-secondary), .sigaa-ux-btn-primary, .sigaa-ux-btn--primary) {
+html[data-sigaa-ux-theme="high-contrast"] body[class*="sigaa-ux-"] :is(table.formulario, form, #conteudo) :is(input[type="submit"]:not(.sigaa-ux-btn--secondary):not(.sigaa-ux-btn-secondary):not([value*="Cancelar" i]), button[type="submit"]:not(.sigaa-ux-btn--secondary):not(.sigaa-ux-btn-secondary):not(.sigaa-ux-ava-action-button), .sigaa-ux-btn-primary, .sigaa-ux-btn--primary) {
   background-color: #ffd60a !important;
   color: #000000 !important;
   border: 2px solid #ffffff !important;
   font-weight: 700 !important;
 }
 
-html[data-sigaa-ux-theme="high-contrast"] body[class*="sigaa-ux-"] :is(table.formulario, form, #conteudo) :is(button[type="submit"]:not(.sigaa-ux-btn--secondary):not(.sigaa-ux-btn-secondary), .sigaa-ux-btn-primary, .sigaa-ux-btn--primary) * {
+html[data-sigaa-ux-theme="high-contrast"] body[class*="sigaa-ux-"] :is(table.formulario, form, #conteudo) :is(button[type="submit"]:not(.sigaa-ux-btn--secondary):not(.sigaa-ux-btn-secondary):not(.sigaa-ux-ava-action-button), .sigaa-ux-btn-primary, .sigaa-ux-btn--primary) * {
   color: #000000 !important;
 }
 
@@ -612,7 +995,7 @@ html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-ava-active #menuTurmaVir
   stroke: currentColor !important;
 }
 
-html[data-sigaa-ux-theme="high-contrast"] body[class*="sigaa-ux-"] :is(table.formulario, form, #conteudo) :is(input[type="button"], input[type="reset"], button[type="button"]:not(.sigaa-ux-theme-btn):not(.sigaa-ux-theme-option):not(.sigaa-ux-title-link), .sigaa-ux-btn-secondary, .sigaa-ux-btn--secondary) {
+html[data-sigaa-ux-theme="high-contrast"] body[class*="sigaa-ux-"] :is(table.formulario, form, #conteudo) :is(input[type="button"], input[type="reset"], button[type="button"]:not(.sigaa-ux-theme-btn):not(.sigaa-ux-theme-option):not(.sigaa-ux-title-link), .sigaa-ux-btn-secondary, .sigaa-ux-btn--secondary, input[type="submit"][value*="Cancelar" i]) {
   background-color: #000000 !important;
   color: #ffffff !important;
   border: 1.5px solid #ffffff !important;
@@ -674,7 +1057,7 @@ html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-ava-active :is(.sigaa-ux
 }
 
 html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-ava-active #ultimaNoticia {
-  border-left: 4px solid #ffd60a !important;
+  border: 1.5px solid #ffffff !important;
 }
 
 html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-ava-active #sigaa-ux-ava-toolbar :is(a, button, .sigaa-ux-ava-toolbar-button) {
@@ -707,13 +1090,11 @@ html[data-sigaa-ux-theme="high-contrast"] body[class*="sigaa-ux-"] #painel-erros
 
 html[data-sigaa-ux-theme="high-contrast"] body[class*="sigaa-ux-"] #painel-erros.sigaa-ux-alert.sigaa-ux-alert--error {
   border-color: #ff6b6b !important;
-  border-left: 6px solid #ff6b6b !important;
   color: #ffffff !important;
 }
 
 html[data-sigaa-ux-theme="high-contrast"] body[class*="sigaa-ux-"] #painel-erros.sigaa-ux-alert.sigaa-ux-alert--warning {
   border-color: #ffd60a !important;
-  border-left: 6px solid #ffd60a !important;
   color: #ffd60a !important;
 }
 
@@ -748,16 +1129,9 @@ html[data-sigaa-ux-theme="high-contrast"] body[class*="sigaa-ux-"] :is(#menu-dro
   stroke: #ffd60a !important;
 }
 
-html[data-sigaa-ux-theme="high-contrast"] body[class*="sigaa-ux-"] :is(input[type="submit"], button[type="submit"], .sigaa-ux-btn-primary, .sigaa-ux-btn--primary, .sigaa-ux-theme-option[aria-checked="true"]) svg,
-html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-ava-active #sigaa-ux-ava-user-actions :is(button, a, .sigaa-ux-btn-primary, .sigaa-ux-btn--primary) svg {
+html[data-sigaa-ux-theme="high-contrast"] body[class*="sigaa-ux-"] :is(input[type="submit"], button[type="submit"], .sigaa-ux-btn-primary, .sigaa-ux-btn--primary, .sigaa-ux-theme-option[aria-checked="true"]) svg {
   color: #000000 !important;
   stroke: #000000 !important;
-}
-
-html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-ava-active #sigaa-ux-ava-user-actions :is(button, a, .sigaa-ux-btn-primary, .sigaa-ux-btn--primary) svg.sigaa-ux-icon-filled {
-  color: #000000 !important;
-  fill: #000000 !important;
-  stroke: none !important;
 }
 
 html[data-sigaa-ux-theme="high-contrast"] body[class*="sigaa-ux-"] .sigaa-ux-filter-toggle {
@@ -784,24 +1158,25 @@ html[data-sigaa-ux-theme="high-contrast"] body[class*="sigaa-ux-"] :is(.sigaa-ux
     border-bottom: 0 !important;
   }
 
-  html[data-sigaa-ux-theme] body:is(.sigaa-ux-extensao-active:not(.sigaa-ux-extensao-view-active), .sigaa-ux-extensao-documentos-active, .sigaa-ux-monitoria-projetos-active, .sigaa-ux-sae-adesoes-active, .sigaa-ux-sae-detalhes-active, .sigaa-ux-agregador-bolsas-active, .sigaa-ux-sae-bolsa-solicitacao-active, .sigaa-ux-sae-bolsa-acompanhamento-active, .sigaa-ux-sae-ru-desbloqueio-active, .sigaa-ux-estagio-mural-active, .sigaa-ux-estagio-convenios-active, .sigaa-ux-relacoes-editais-active, .sigaa-ux-relacoes-inscricoes-active, .sigaa-ux-cv-buscar-active, .sigaa-ux-cv-visualizar-active, .sigaa-ux-graduacao-forum-active) #conteudo .sigaa-ux-table-scroll,
-  html[data-sigaa-ux-theme] body:is(.sigaa-ux-extensao-active:not(.sigaa-ux-extensao-view-active), .sigaa-ux-extensao-documentos-active, .sigaa-ux-monitoria-projetos-active, .sigaa-ux-sae-adesoes-active, .sigaa-ux-sae-detalhes-active, .sigaa-ux-agregador-bolsas-active, .sigaa-ux-sae-bolsa-solicitacao-active, .sigaa-ux-sae-bolsa-acompanhamento-active, .sigaa-ux-sae-ru-desbloqueio-active, .sigaa-ux-estagio-mural-active, .sigaa-ux-estagio-convenios-active, .sigaa-ux-relacoes-editais-active, .sigaa-ux-relacoes-inscricoes-active, .sigaa-ux-cv-buscar-active, .sigaa-ux-cv-visualizar-active, .sigaa-ux-graduacao-forum-active) #conteudo table.listagem,
-  html[data-sigaa-ux-theme] body:is(.sigaa-ux-extensao-active:not(.sigaa-ux-extensao-view-active), .sigaa-ux-extensao-documentos-active, .sigaa-ux-monitoria-projetos-active, .sigaa-ux-sae-adesoes-active, .sigaa-ux-sae-detalhes-active, .sigaa-ux-agregador-bolsas-active, .sigaa-ux-sae-bolsa-solicitacao-active, .sigaa-ux-sae-bolsa-acompanhamento-active, .sigaa-ux-sae-ru-desbloqueio-active, .sigaa-ux-estagio-mural-active, .sigaa-ux-estagio-convenios-active, .sigaa-ux-relacoes-editais-active, .sigaa-ux-relacoes-inscricoes-active, .sigaa-ux-cv-buscar-active, .sigaa-ux-cv-visualizar-active, .sigaa-ux-graduacao-forum-active) #conteudo table.listagem thead,
-  html[data-sigaa-ux-theme] body:is(.sigaa-ux-extensao-active:not(.sigaa-ux-extensao-view-active), .sigaa-ux-extensao-documentos-active, .sigaa-ux-monitoria-projetos-active, .sigaa-ux-sae-adesoes-active, .sigaa-ux-sae-detalhes-active, .sigaa-ux-agregador-bolsas-active, .sigaa-ux-sae-bolsa-solicitacao-active, .sigaa-ux-sae-bolsa-acompanhamento-active, .sigaa-ux-sae-ru-desbloqueio-active, .sigaa-ux-estagio-mural-active, .sigaa-ux-estagio-convenios-active, .sigaa-ux-relacoes-editais-active, .sigaa-ux-relacoes-inscricoes-active, .sigaa-ux-cv-buscar-active, .sigaa-ux-cv-visualizar-active, .sigaa-ux-graduacao-forum-active) #conteudo table.listagem tbody,
+  html[data-sigaa-ux-theme] body:is(.sigaa-ux-extensao-active:not(.sigaa-ux-extensao-view-active), .sigaa-ux-extensao-documentos-active, .sigaa-ux-monitoria-projetos-active, .sigaa-ux-sae-adesoes-active, .sigaa-ux-sae-detalhes-active, .sigaa-ux-agregador-bolsas-active, .sigaa-ux-sae-bolsa-solicitacao-active, .sigaa-ux-sae-bolsa-acompanhamento-active, .sigaa-ux-sae-ru-desbloqueio-active, .sigaa-ux-sae-grupos-active, .sigaa-ux-estagio-mural-active, .sigaa-ux-estagio-convenios-active, .sigaa-ux-relacoes-editais-active, .sigaa-ux-relacoes-inscricoes-active, .sigaa-ux-cv-buscar-active, .sigaa-ux-cv-visualizar-active, .sigaa-ux-graduacao-forum-active, .sigaa-ux-prodocente-acervo-active, .sigaa-ux-stricto-defesas-active) #conteudo .sigaa-ux-table-scroll,
+  html[data-sigaa-ux-theme] body:is(.sigaa-ux-extensao-active:not(.sigaa-ux-extensao-view-active), .sigaa-ux-extensao-documentos-active, .sigaa-ux-monitoria-projetos-active, .sigaa-ux-sae-adesoes-active, .sigaa-ux-sae-detalhes-active, .sigaa-ux-agregador-bolsas-active, .sigaa-ux-sae-bolsa-solicitacao-active, .sigaa-ux-sae-bolsa-acompanhamento-active, .sigaa-ux-sae-ru-desbloqueio-active, .sigaa-ux-sae-grupos-active, .sigaa-ux-estagio-mural-active, .sigaa-ux-estagio-convenios-active, .sigaa-ux-relacoes-editais-active, .sigaa-ux-relacoes-inscricoes-active, .sigaa-ux-cv-buscar-active, .sigaa-ux-cv-visualizar-active, .sigaa-ux-graduacao-forum-active, .sigaa-ux-prodocente-acervo-active, .sigaa-ux-stricto-defesas-active) #conteudo table.listagem,
+  html[data-sigaa-ux-theme] body:is(.sigaa-ux-extensao-active:not(.sigaa-ux-extensao-view-active), .sigaa-ux-extensao-documentos-active, .sigaa-ux-monitoria-projetos-active, .sigaa-ux-sae-adesoes-active, .sigaa-ux-sae-detalhes-active, .sigaa-ux-agregador-bolsas-active, .sigaa-ux-sae-bolsa-solicitacao-active, .sigaa-ux-sae-bolsa-acompanhamento-active, .sigaa-ux-sae-ru-desbloqueio-active, .sigaa-ux-sae-grupos-active, .sigaa-ux-estagio-mural-active, .sigaa-ux-estagio-convenios-active, .sigaa-ux-relacoes-editais-active, .sigaa-ux-relacoes-inscricoes-active, .sigaa-ux-cv-buscar-active, .sigaa-ux-cv-visualizar-active, .sigaa-ux-graduacao-forum-active, .sigaa-ux-prodocente-acervo-active, .sigaa-ux-stricto-defesas-active) #conteudo table.listagem thead,
+  html[data-sigaa-ux-theme] body:is(.sigaa-ux-extensao-active:not(.sigaa-ux-extensao-view-active), .sigaa-ux-extensao-documentos-active, .sigaa-ux-monitoria-projetos-active, .sigaa-ux-sae-adesoes-active, .sigaa-ux-sae-detalhes-active, .sigaa-ux-agregador-bolsas-active, .sigaa-ux-sae-bolsa-solicitacao-active, .sigaa-ux-sae-bolsa-acompanhamento-active, .sigaa-ux-sae-ru-desbloqueio-active, .sigaa-ux-sae-grupos-active, .sigaa-ux-estagio-mural-active, .sigaa-ux-estagio-convenios-active, .sigaa-ux-relacoes-editais-active, .sigaa-ux-relacoes-inscricoes-active, .sigaa-ux-cv-buscar-active, .sigaa-ux-cv-visualizar-active, .sigaa-ux-graduacao-forum-active, .sigaa-ux-prodocente-acervo-active) #conteudo table.listagem tbody,
+  html[data-sigaa-ux-theme] body.sigaa-ux-stricto-defesas-active #conteudo table.listagem tbody.sigaa-ux-group-tbody,
   html[data-sigaa-ux-theme] body:is(.sigaa-ux-estagio-mural-active, .sigaa-ux-graduacao-forum-active) #conteudo :is(table.listagem tfoot, table.listagem tfoot > tr, table.listagem tfoot > tr > td),
   html[data-sigaa-ux-theme] body.sigaa-ux-sae-bolsa-acompanhamento-active #conteudo :is(table.sigaa-ux-requests-table, table.sigaa-ux-requests-table tbody),
   html[data-sigaa-ux-theme] body.sigaa-ux-sae-ru-desbloqueio-active #conteudo :is(table.sigaa-ux-ru-table, table.sigaa-ux-ru-table tbody),
   html[data-sigaa-ux-theme] body.sigaa-ux-sae-detalhes-active #conteudo :is(table.sigaa-ux-family-table, table.sigaa-ux-family-table tbody),
-  html[data-sigaa-ux-theme] body:is(.sigaa-ux-extensao-documentos-active, .sigaa-ux-monitoria-projetos-active) #conteudo table.listagem tr.sigaa-ux-group-row {
+  html[data-sigaa-ux-theme] body:is(.sigaa-ux-extensao-documentos-active, .sigaa-ux-monitoria-projetos-active, .sigaa-ux-prodocente-acervo-active, .sigaa-ux-stricto-defesas-active) #conteudo table.listagem tr.sigaa-ux-group-row {
     background: transparent !important;
     background-color: transparent !important;
     border: 0 !important;
     box-shadow: none !important;
   }
 
-  html[data-sigaa-ux-theme] body:is(.sigaa-ux-sae-adesoes-active, .sigaa-ux-sae-detalhes-active, .sigaa-ux-agregador-bolsas-active, .sigaa-ux-sae-bolsa-solicitacao-active, .sigaa-ux-sae-bolsa-acompanhamento-active, .sigaa-ux-sae-ru-desbloqueio-active, .sigaa-ux-estagio-mural-active, .sigaa-ux-estagio-convenios-active, .sigaa-ux-relacoes-editais-active, .sigaa-ux-relacoes-inscricoes-active, .sigaa-ux-cv-buscar-active, .sigaa-ux-cv-visualizar-active, .sigaa-ux-graduacao-forum-active) #conteudo :is(table.listagem, table.sigaa-ux-family-table, table.sigaa-ux-requests-table, table.sigaa-ux-ru-table) tbody > tr > td:not(.sigaa-ux-col-unit):not(.sigaa-ux-col-vagas):not(.sigaa-ux-conv-tipo):not(.sigaa-ux-conv-vigencia):not(.sigaa-ux-conv-data),
-  html[data-sigaa-ux-theme] body:is(.sigaa-ux-sae-adesoes-active, .sigaa-ux-sae-detalhes-active, .sigaa-ux-agregador-bolsas-active, .sigaa-ux-sae-bolsa-solicitacao-active, .sigaa-ux-sae-bolsa-acompanhamento-active, .sigaa-ux-sae-ru-desbloqueio-active, .sigaa-ux-estagio-mural-active, .sigaa-ux-estagio-convenios-active, .sigaa-ux-relacoes-editais-active, .sigaa-ux-relacoes-inscricoes-active, .sigaa-ux-cv-buscar-active, .sigaa-ux-cv-visualizar-active, .sigaa-ux-graduacao-forum-active) #conteudo :is(table.listagem, table.sigaa-ux-family-table, table.sigaa-ux-requests-table, table.sigaa-ux-ru-table) tbody > tr.linhaPar > td:not(.sigaa-ux-col-unit):not(.sigaa-ux-col-vagas):not(.sigaa-ux-conv-tipo):not(.sigaa-ux-conv-vigencia):not(.sigaa-ux-conv-data),
-  html[data-sigaa-ux-theme] body:is(.sigaa-ux-sae-adesoes-active, .sigaa-ux-sae-detalhes-active, .sigaa-ux-agregador-bolsas-active, .sigaa-ux-sae-bolsa-solicitacao-active, .sigaa-ux-sae-bolsa-acompanhamento-active, .sigaa-ux-sae-ru-desbloqueio-active, .sigaa-ux-estagio-mural-active, .sigaa-ux-estagio-convenios-active, .sigaa-ux-relacoes-editais-active, .sigaa-ux-relacoes-inscricoes-active, .sigaa-ux-cv-buscar-active, .sigaa-ux-cv-visualizar-active, .sigaa-ux-graduacao-forum-active) #conteudo :is(table.listagem, table.sigaa-ux-family-table, table.sigaa-ux-requests-table, table.sigaa-ux-ru-table) tbody > tr.linhaImpar > td:not(.sigaa-ux-col-unit):not(.sigaa-ux-col-vagas):not(.sigaa-ux-conv-tipo):not(.sigaa-ux-conv-vigencia):not(.sigaa-ux-conv-data),
+  html[data-sigaa-ux-theme] body:is(.sigaa-ux-sae-adesoes-active, .sigaa-ux-sae-detalhes-active, .sigaa-ux-agregador-bolsas-active, .sigaa-ux-sae-bolsa-solicitacao-active, .sigaa-ux-sae-bolsa-acompanhamento-active, .sigaa-ux-sae-ru-desbloqueio-active, .sigaa-ux-sae-grupos-active, .sigaa-ux-estagio-mural-active, .sigaa-ux-estagio-convenios-active, .sigaa-ux-relacoes-editais-active, .sigaa-ux-relacoes-inscricoes-active, .sigaa-ux-cv-buscar-active, .sigaa-ux-cv-visualizar-active, .sigaa-ux-graduacao-forum-active, .sigaa-ux-prodocente-acervo-active, .sigaa-ux-stricto-defesas-active) #conteudo :is(table.listagem, table.sigaa-ux-family-table, table.sigaa-ux-requests-table, table.sigaa-ux-ru-table) tbody > tr > td:not(.sigaa-ux-col-unit):not(.sigaa-ux-col-vagas):not(.sigaa-ux-conv-tipo):not(.sigaa-ux-conv-vigencia):not(.sigaa-ux-conv-data):not(.sigaa-ux-cell-tipo),
+  html[data-sigaa-ux-theme] body:is(.sigaa-ux-sae-adesoes-active, .sigaa-ux-sae-detalhes-active, .sigaa-ux-agregador-bolsas-active, .sigaa-ux-sae-bolsa-solicitacao-active, .sigaa-ux-sae-bolsa-acompanhamento-active, .sigaa-ux-sae-ru-desbloqueio-active, .sigaa-ux-sae-grupos-active, .sigaa-ux-estagio-mural-active, .sigaa-ux-estagio-convenios-active, .sigaa-ux-relacoes-editais-active, .sigaa-ux-relacoes-inscricoes-active, .sigaa-ux-cv-buscar-active, .sigaa-ux-cv-visualizar-active, .sigaa-ux-graduacao-forum-active, .sigaa-ux-prodocente-acervo-active, .sigaa-ux-stricto-defesas-active) #conteudo :is(table.listagem, table.sigaa-ux-family-table, table.sigaa-ux-requests-table, table.sigaa-ux-ru-table) tbody > tr.linhaPar > td:not(.sigaa-ux-col-unit):not(.sigaa-ux-col-vagas):not(.sigaa-ux-conv-tipo):not(.sigaa-ux-conv-vigencia):not(.sigaa-ux-conv-data):not(.sigaa-ux-cell-tipo),
+  html[data-sigaa-ux-theme] body:is(.sigaa-ux-sae-adesoes-active, .sigaa-ux-sae-detalhes-active, .sigaa-ux-agregador-bolsas-active, .sigaa-ux-sae-bolsa-solicitacao-active, .sigaa-ux-sae-bolsa-acompanhamento-active, .sigaa-ux-sae-ru-desbloqueio-active, .sigaa-ux-sae-grupos-active, .sigaa-ux-estagio-mural-active, .sigaa-ux-estagio-convenios-active, .sigaa-ux-relacoes-editais-active, .sigaa-ux-relacoes-inscricoes-active, .sigaa-ux-cv-buscar-active, .sigaa-ux-cv-visualizar-active, .sigaa-ux-graduacao-forum-active, .sigaa-ux-prodocente-acervo-active, .sigaa-ux-stricto-defesas-active) #conteudo :is(table.listagem, table.sigaa-ux-family-table, table.sigaa-ux-requests-table, table.sigaa-ux-ru-table) tbody > tr.linhaImpar > td:not(.sigaa-ux-col-unit):not(.sigaa-ux-col-vagas):not(.sigaa-ux-conv-tipo):not(.sigaa-ux-conv-vigencia):not(.sigaa-ux-conv-data):not(.sigaa-ux-cell-tipo),
   html[data-sigaa-ux-theme] body.sigaa-ux-extensao-view-active #conteudo table.visualizacao :is(#tbLocaisRealizacao, #tbEquipe, #tbAutorizacao, #tbDis, #tbTurmas, #dt, .sigaa-ux-budget-table) tbody > tr > td,
   html[data-sigaa-ux-theme] body.sigaa-ux-extensao-plano-view-active #relatorio table.sigaa-ux-historico-discentes-table tbody > tr > td,
   html[data-sigaa-ux-theme] body.sigaa-ux-estagio-cadastro-active #conteudo :is(table.visualizacao, table.formulario) > tbody > tr > :is(th, td):not(.subFormulario) {
@@ -810,16 +1185,426 @@ html[data-sigaa-ux-theme="high-contrast"] body[class*="sigaa-ux-"] :is(.sigaa-ux
     box-shadow: none !important;
   }
 
-  html[data-sigaa-ux-theme="high-contrast"] body:is(.sigaa-ux-extensao-active:not(.sigaa-ux-extensao-view-active), .sigaa-ux-sae-adesoes-active, .sigaa-ux-sae-detalhes-active, .sigaa-ux-agregador-bolsas-active, .sigaa-ux-sae-bolsa-solicitacao-active, .sigaa-ux-sae-bolsa-acompanhamento-active, .sigaa-ux-sae-ru-desbloqueio-active, .sigaa-ux-estagio-mural-active, .sigaa-ux-estagio-convenios-active, .sigaa-ux-relacoes-editais-active, .sigaa-ux-relacoes-inscricoes-active, .sigaa-ux-cv-buscar-active, .sigaa-ux-cv-visualizar-active, .sigaa-ux-graduacao-forum-active) #conteudo :is(table.listagem, table.sigaa-ux-family-table, table.sigaa-ux-requests-table, table.sigaa-ux-ru-table) tbody tr {
+  html[data-sigaa-ux-theme="high-contrast"] body:is(.sigaa-ux-extensao-active:not(.sigaa-ux-extensao-view-active), .sigaa-ux-sae-adesoes-active, .sigaa-ux-sae-detalhes-active, .sigaa-ux-agregador-bolsas-active, .sigaa-ux-sae-bolsa-solicitacao-active, .sigaa-ux-sae-bolsa-acompanhamento-active, .sigaa-ux-sae-ru-desbloqueio-active, .sigaa-ux-sae-grupos-active, .sigaa-ux-estagio-mural-active, .sigaa-ux-estagio-convenios-active, .sigaa-ux-relacoes-editais-active, .sigaa-ux-relacoes-inscricoes-active, .sigaa-ux-cv-buscar-active, .sigaa-ux-cv-visualizar-active, .sigaa-ux-graduacao-forum-active, .sigaa-ux-prodocente-acervo-active) #conteudo :is(table.listagem, table.sigaa-ux-family-table, table.sigaa-ux-requests-table, table.sigaa-ux-ru-table) tbody tr:not(.sigaa-ux-group-row),
+  html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-stricto-defesas-active #conteudo table.listagem tbody.sigaa-ux-student-tbody,
+  html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-stricto-defesas-active #conteudo table.listagem tbody.sigaa-ux-student-tbody tr.sigaa-ux-banca-row,
+  html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-stricto-defesas-active #conteudo table.sigaa-ux-members-table tbody tr {
     background: #000000 !important;
     background-color: #000000 !important;
     border: 1.5px solid #ffffff !important;
   }
 
   html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-cv-buscar-active #conteudo table.listagem tbody tr > td:is(.sigaa-ux-cv-cell-date, .sigaa-ux-cv-cell-author),
-  html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-graduacao-forum-active #conteudo table.listagem tbody tr > td:is(.sigaa-ux-forum-cell-author, .sigaa-ux-forum-cell-date) {
+  html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-graduacao-forum-active #conteudo table.listagem tbody tr > td:is(.sigaa-ux-forum-cell-author, .sigaa-ux-forum-cell-date),
+  html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-prodocente-acervo-active #conteudo table.listagem tbody tr > td.sigaa-ux-cell-title {
     border-bottom: 1px solid #ffffff !important;
   }
+
+  html[data-sigaa-ux-theme="high-contrast"] body:is(.sigaa-ux-prodocente-acervo-active, .sigaa-ux-stricto-defesas-active, .sigaa-ux-sae-grupos-active) #conteudo table.listagem tbody tr > td.sigaa-ux-cell-tipo,
+  html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-stricto-defesas-active #conteudo table.sigaa-ux-members-table tbody td.sigaa-ux-member-tipo {
+    background: #000000 !important;
+    color: #ffffff !important;
+    border: 1.5px solid #ffffff !important;
+  }
+}
+
+/* Acervo Digital (Prodocente) e Consulta de Defesas (Stricto): contraste no Modo Escuro e Alto Contraste */
+html[data-sigaa-ux-theme="dark"] body:is(.sigaa-ux-prodocente-acervo-active, .sigaa-ux-stricto-defesas-active, .sigaa-ux-sae-grupos-active, .sigaa-ux-sae-medica-active, .sigaa-ux-extrator-lista-active, .sigaa-ux-sipac-saldo-cartao-active, .sigaa-ux-geral-mesario-active, .sigaa-ux-ensino-dossie-active) :is(#conteudo > h2 a, .sigaa-ux-docente-link, .sigaa-ux-docente-link:hover, .sigaa-ux-view-action, .sigaa-ux-back-link, .sigaa-ux-back-icon, #rodape.sigaa-ux-prodocente-footer a, #rodape.sigaa-ux-stricto-footer a, #rodape.sigaa-ux-sae-footer a, #rodape.sigaa-ux-extrator-footer a, #rodape.sigaa-ux-sipac-footer a, #rodape.sigaa-ux-geral-footer a, #rodape.sigaa-ux-ensino-footer a, #conteudo table.listagem tbody > tr.sigaa-ux-group-row > td.subFormulario, #conteudo table.listagem tbody td.subFormulario, #conteudo table.listagem tbody > tr > td.sigaa-ux-cell-tipo, #conteudo table.visualizacao > tbody > tr.sigaa-ux-section-row > td.subFormulario, #conteudo table.visualizacao tr > td.periodo, .sigaa-ux-required-icon, .sigaa-ux-notice-header, .sigaa-ux-notice-icon, .descricaoOperacao li b, .sigaa-ux-empty-icon, .sigaa-ux-doc-icon, .sigaa-ux-action-icon, .sigaa-ux-swap-unit-link, .sigaa-ux-help-btn, .sigaa-ux-help-icon, #conteudo table.subFormulario input#countResumo, #conteudo table.sigaa-ux-members-table tbody td.sigaa-ux-member-tipo, .sigaa-ux-mode-switcher a) {
+  color: #f2f3f5 !important;
+}
+
+html[data-sigaa-ux-theme="dark"] body.sigaa-ux-geral-mesario-active #conteudo table.formulario > tbody > tr > th,
+html[data-sigaa-ux-theme="dark"] body.sigaa-ux-geral-mesario-active #conteudo table.formulario > tfoot td {
+  background-color: var(--sigaa-ux-surface) !important;
+  color: #f2f3f5 !important;
+}
+
+html[data-sigaa-ux-theme="dark"] body.sigaa-ux-geral-mesario-active #conteudo table.formulario > tfoot,
+html[data-sigaa-ux-theme="dark"] body.sigaa-ux-geral-mesario-active #conteudo table.formulario > tfoot > tr {
+  background-color: transparent !important;
+  border: 0 !important;
+}
+
+html[data-sigaa-ux-theme="dark"] body.sigaa-ux-sipac-saldo-cartao-active :is(.descricaoOperacao li, .sigaa-ux-empty-state, .sigaa-ux-disclaimer) {
+  background: var(--sigaa-ux-surface-soft) !important;
+  color: #f2f3f5 !important;
+  border-color: var(--sigaa-ux-line) !important;
+}
+
+html[data-sigaa-ux-theme="dark"] body.sigaa-ux-sipac-saldo-cartao-active .sigaa-ux-disclaimer span[style*="color: red"] {
+  color: #ff8a80 !important;
+}
+
+html[data-sigaa-ux-theme="dark"] body.sigaa-ux-extrator-lista-active #conteudo table.formulario > tbody > tr > th,
+html[data-sigaa-ux-theme="dark"] body.sigaa-ux-extrator-lista-active #conteudo table.formulario > tfoot td {
+  background-color: var(--sigaa-ux-surface) !important;
+  color: #f2f3f5 !important;
+}
+
+html[data-sigaa-ux-theme="dark"] body.sigaa-ux-extrator-lista-active #conteudo table.formulario > tfoot,
+html[data-sigaa-ux-theme="dark"] body.sigaa-ux-extrator-lista-active #conteudo table.formulario > tfoot > tr {
+  background-color: transparent !important;
+  border: 0 !important;
+}
+
+html[data-sigaa-ux-theme="dark"] body.sigaa-ux-extrator-lista-active :is(.rich-sb-common-container, .rich-sb-overflow, .rich-sb-overflow table, .rich-sb-int, .rich-sb-int td, .rich-sb-cell-padding) {
+  background: var(--sigaa-ux-surface) !important;
+  color: #f2f3f5 !important;
+  border-color: var(--sigaa-ux-line) !important;
+}
+
+html[data-sigaa-ux-theme="dark"] body.sigaa-ux-extrator-lista-active :is(.rich-sb-int:hover, .rich-sb-int:hover td, .rich-sb-int-sel, .rich-sb-int-sel td) {
+  background: var(--sigaa-ux-surface-soft) !important;
+  color: #ffffff !important;
+}
+
+html[data-sigaa-ux-theme="dark"] body:is(.sigaa-ux-sae-grupos-active, .sigaa-ux-sae-medica-active) :is(.sigaa-ux-sae-confirm-form table.subFormulario > caption, .sigaa-ux-sae-confirm-form td.obrigatorio, .sigaa-ux-sae-confirm-form table.visualizacao tfoot td, #conteudo table.subFormulario > caption, #conteudo table.formulario > tfoot td) {
+  background: var(--sigaa-ux-surface-soft) !important;
+  color: #f2f3f5 !important;
+  border-color: var(--sigaa-ux-line) !important;
+}
+
+html[data-sigaa-ux-theme="dark"] body.sigaa-ux-sae-medica-active .descricaoOperacao font[color="red"] {
+  color: #ff8a80 !important;
+}
+
+html[data-sigaa-ux-theme="dark"] body.sigaa-ux-stricto-defesas-active .sigaa-ux-mode-switcher {
+  background: var(--sigaa-ux-surface) !important;
+  color: var(--sigaa-ux-muted) !important;
+}
+
+html[data-sigaa-ux-theme="high-contrast"] body:is(.sigaa-ux-prodocente-acervo-active, .sigaa-ux-stricto-defesas-active, .sigaa-ux-sae-grupos-active, .sigaa-ux-sae-medica-active, .sigaa-ux-extrator-lista-active, .sigaa-ux-sipac-saldo-cartao-active, .sigaa-ux-geral-mesario-active, .sigaa-ux-ensino-dossie-active) :is(#conteudo > h2 a, .sigaa-ux-docente-link, .sigaa-ux-docente-link:hover, #rodape.sigaa-ux-prodocente-footer a, #rodape.sigaa-ux-stricto-footer a, #rodape.sigaa-ux-sae-footer a, #rodape.sigaa-ux-extrator-footer a, #rodape.sigaa-ux-sipac-footer a, #rodape.sigaa-ux-geral-footer a, #rodape.sigaa-ux-ensino-footer a, .sigaa-ux-mode-switcher a) {
+  color: #ffd60a !important;
+}
+
+html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-stricto-defesas-active .sigaa-ux-mode-switcher {
+  background: #000000 !important;
+  color: #ffffff !important;
+}
+
+html[data-sigaa-ux-theme="high-contrast"] body:is(.sigaa-ux-prodocente-acervo-active, .sigaa-ux-stricto-defesas-active, .sigaa-ux-sae-grupos-active, .sigaa-ux-sae-medica-active, .sigaa-ux-extrator-lista-active, .sigaa-ux-sipac-saldo-cartao-active, .sigaa-ux-geral-mesario-active, .sigaa-ux-ensino-dossie-active) :is(.sigaa-ux-view-action, .sigaa-ux-back-link:not(.sigaa-ux-back-link--primary), .sigaa-ux-help-btn) {
+  background: #000000 !important;
+  color: #ffd60a !important;
+  border: 1.5px solid #ffffff !important;
+}
+
+html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-sipac-saldo-cartao-active .sigaa-ux-back-link--primary {
+  background: #ffd60a !important;
+  color: #000000 !important;
+  border: 2px solid #ffffff !important;
+}
+
+html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-sipac-saldo-cartao-active :is(.descricaoOperacao li, .sigaa-ux-empty-state, .sigaa-ux-disclaimer) {
+  background: #000000 !important;
+  color: #ffffff !important;
+  border: 1.5px solid #ffffff !important;
+}
+
+html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-sipac-saldo-cartao-active :is(.sigaa-ux-notice-header, .descricaoOperacao li b) {
+  color: #ffffff !important;
+}
+
+html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-sipac-saldo-cartao-active .sigaa-ux-disclaimer span[style*="color: red"] {
+  color: #ffd60a !important;
+}
+
+html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-extrator-lista-active :is(.rich-sb-common-container, .rich-sb-overflow, .rich-sb-overflow table, .rich-sb-int, .rich-sb-int td, .rich-sb-cell-padding) {
+  background: #000000 !important;
+  color: #ffffff !important;
+  border-color: #ffffff !important;
+}
+
+html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-extrator-lista-active :is(.rich-sb-int:hover, .rich-sb-int:hover td, .rich-sb-int-sel, .rich-sb-int-sel td) {
+  background: #ffd60a !important;
+  color: #000000 !important;
+}
+
+html[data-sigaa-ux-theme="high-contrast"] body:is(.sigaa-ux-sae-grupos-active, .sigaa-ux-sae-medica-active) :is(.sigaa-ux-sae-confirm-form table.subFormulario > caption, .sigaa-ux-sae-confirm-form td.obrigatorio, .sigaa-ux-sae-confirm-form table.visualizacao tfoot td, #conteudo table.visualizacao tr > td.periodo, #conteudo table.subFormulario > caption, #conteudo table.formulario > tfoot td, #conteudo table.subFormulario input#countResumo) {
+  background: #000000 !important;
+  color: #ffffff !important;
+  border-color: #ffffff !important;
+}
+
+html[data-sigaa-ux-theme="high-contrast"] body:is(.sigaa-ux-sae-grupos-active, .sigaa-ux-sae-medica-active, .sigaa-ux-extrator-lista-active, .sigaa-ux-sipac-saldo-cartao-active, .sigaa-ux-geral-mesario-active, .sigaa-ux-ensino-dossie-active) :is(.sigaa-ux-required-icon, .sigaa-ux-notice-icon, .sigaa-ux-help-icon, .sigaa-ux-back-icon, .sigaa-ux-empty-icon, .sigaa-ux-doc-icon, .sigaa-ux-action-icon, .sigaa-ux-swap-unit-link) {
+  color: #ffffff !important;
+}
+
+html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-ava-active #formTurma a.linkTurma > span {
+  background: #000000 !important;
+  color: #ffd60a !important;
+  border: 1.5px solid #ffffff !important;
+}
+
+html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-ava-active .ui-dialog span.linkTurma {
+  color: #ffffff !important;
+}
+
+html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-ava-active :is(.ui-dialog, .ui-dialog .ui-dialog-titlebar, .ui-dialog .ui-dialog-content, #panelPerfilContentDiv, #basePanelPerfil h1) {
+  background: #000000 !important;
+  color: #ffffff !important;
+  border-color: #ffffff !important;
+}
+
+html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-ava-active form.sigaa-ux-ava-participants-form > fieldset > legend {
+  background: #000000 !important;
+  color: #ffffff !important;
+  border: 1.5px solid #ffffff !important;
+}
+
+html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-ava-active form.sigaa-ux-ava-participants-form :is(.descricaoOperacao, table.formAva, table.formAva th, table.formAva td) {
+  background: #000000 !important;
+  color: #ffffff !important;
+  border-color: #ffffff !important;
+}
+
+html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-ava-active :is(fieldset.sigaa-ux-ava-forum-fieldset, form.sigaa-ux-ava-empty-listing-form, form.sigaa-ux-ava-ref-show-form, form.sigaa-ux-ava-ref-show-form table.sigaa-ux-ava-ref-meta-table, form.sigaa-ux-ava-ref-show-form table.sigaa-ux-ava-ref-meta-table th, form.sigaa-ux-ava-ref-show-form table.sigaa-ux-ava-ref-meta-table td, form.sigaa-ux-ava-ref-show-form table.sigaa-ux-ava-ref-data-table, form.sigaa-ux-ava-ref-show-form table.sigaa-ux-ava-ref-data-table thead th, form.sigaa-ux-ava-ref-show-form table.sigaa-ux-ava-ref-data-table tbody tr, form.sigaa-ux-ava-ref-show-form table.sigaa-ux-ava-ref-data-table tbody td) {
+  background: #000000 !important;
+  color: #ffffff !important;
+  border-color: #ffffff !important;
+}
+
+html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-ava-active p.empty-listing.sigaa-ux-ava-empty-state {
+  background: transparent !important;
+  border: 0 !important;
+  color: #ffffff !important;
+}
+
+html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-ava-active :is(form.sigaa-ux-ava-empty-listing-form legend, form.sigaa-ux-ava-ref-show-form legend, form.sigaa-ux-ava-ref-show-form table.subformulario > caption) {
+  color: #ffffff !important;
+  border-bottom-color: #ffffff !important;
+}
+
+html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-ava-active legend.sigaa-ux-ava-forum-legend {
+  color: #ffffff !important;
+  border-bottom-color: #ffffff !important;
+}
+
+html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-ava-active .sigaa-ux-ava-empty-icon {
+  background: #000000 !important;
+  border: 1px solid #ffffff !important;
+  color: #ffffff !important;
+}
+
+html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-ava-active .sigaa-ux-ava-empty-icon svg {
+  color: #ffffff !important;
+  stroke: #ffffff !important;
+}
+
+html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-ava-active :is(#scroll-wrapper:has(> fieldset.sigaa-ux-ava-forum-fieldset), form.sigaa-ux-ava-news-form, form.sigaa-ux-ava-news-show-form, form.sigaa-ux-ava-task-form, form.sigaa-ux-ava-task-view-form, form.sigaa-ux-ava-stats-form, form.sigaa-ux-ava-timeline-form, form.sigaa-ux-ava-timeline-form table.formulario, form.sigaa-ux-ava-timeline-form > span.sigaa-ux-ava-timeline-empty, #formAva .naoImprimir.sigaa-ux-ava-pag-bar, #formAva .sigaa-ux-ava-pag-nav > a, #formAva .sigaa-ux-ava-pag-nav.is-disabled, #timeline .box-conversation, form.sigaa-ux-ava-task-view-form ul.sigaa-ux-ava-task-view-list > li.sigaa-ux-ava-task-view-box-row, form.sigaa-ux-ava-task-view-form .sigaa-ux-ava-task-file-card, .sigaa-ux-ava-task-file-icon-box, .sigaa-ux-ava-task-back-btn, form.sigaa-ux-ava-attendance-form, form.sigaa-ux-ava-attendance-form table.listing, form.sigaa-ux-ava-attendance-form table.listing thead th, form.sigaa-ux-ava-attendance-form table.listing tbody tr, form.sigaa-ux-ava-attendance-form table.listing tbody tr.linhaPar td, form.sigaa-ux-ava-attendance-form table.listing tbody tr.linhaImpar td, form.sigaa-ux-ava-attendance-form table.listing tbody tr:hover td, form.sigaa-ux-ava-attendance-form .botoes-show, table.listing.sigaa-ux-ava-news-table, table.listing.sigaa-ux-ava-news-table thead th, table.listing.sigaa-ux-ava-news-table tbody tr, table.listing.sigaa-ux-ava-news-table tbody tr.even, table.listing.sigaa-ux-ava-news-table tbody tr.odd, table.listing.sigaa-ux-ava-news-table tbody td, table.listing.sigaa-ux-ava-task-table, table.listing.sigaa-ux-ava-task-table thead th, table.listing.sigaa-ux-ava-task-table tbody tr, table.listing.sigaa-ux-ava-task-table tbody td, .sigaa-ux-ava-view-action, .sigaa-ux-ava-task-card, .sigaa-ux-ava-task-card-meta-box, .sigaa-ux-ava-task-card-badge) {
+  background: #000000 !important;
+  color: #ffffff !important;
+  border-color: #ffffff !important;
+}
+
+html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-ava-active :is(fieldset.sigaa-ux-ava-timeline-header-fs > legend, form.sigaa-ux-ava-timeline-form table.formulario tr, form.sigaa-ux-ava-timeline-form table.formulario th, form.sigaa-ux-ava-timeline-form table.formulario td, form.sigaa-ux-ava-timeline-form table.formulario caption, #timeline .top, #timeline .description-student, #timeline .description-student > div, #timeline .content, #timeline .content *) {
+  background: transparent !important;
+  color: #ffffff !important;
+  border-color: #ffffff !important;
+}
+
+html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-ava-active :is(form.sigaa-ux-ava-timeline-form a, #timeline a) {
+  color: #ffd60a !important;
+}
+
+html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-discente-active #noticias-portal > div:not(.sigaa-ux-news-header):not(#controls) :is(a > p, p, span) {
+  color: #ffffff !important;
+}
+
+html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-discente-active #noticias-portal > div:not(.sigaa-ux-news-header):not(#controls) a {
+  color: #ffd60a !important;
+}
+
+html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-discente-active #noticias-portal > div:not(.sigaa-ux-news-header):not(#controls) p.descricao a {
+  color: #ffffff !important;
+}
+
+html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-discente-active :is(.ydlg, .ydlg > div:not(.ydlg-hd):not(.ydlg-close), .ydlg .ydlg-hd, .ydlg .ydlg-bd, .ydlg .ydlg-bd-left, .ydlg .ydlg-bd-right, .ydlg .ydlg-ft) {
+  background: #000000 !important;
+  background-image: none !important;
+  border-color: #ffffff !important;
+  color: #ffffff !important;
+}
+
+html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-discente-active .ydlg .ydlg-bd * {
+  color: #ffffff !important;
+}
+
+html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-ava-active #painel-usuario {
+  background: #000000 !important;
+  border: 1.5px solid #ffffff !important;
+}
+
+html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-ava-active #painel-usuario #menu-usuario li a {
+  color: #ffffff !important;
+}
+
+html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-ava-active #painel-usuario #menu-usuario li a:hover {
+  background: #000000 !important;
+  color: #ffd60a !important;
+  outline: 1px solid #ffd60a !important;
+}
+
+html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-ava-active #painel-usuario #menu-usuario .sigaa-ux-ava-user-dropdown-icon {
+  color: #ffd60a !important;
+}
+
+html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-discente-perfil-active #conteudo .sigaa-ux-perfil-cal-icon {
+  background: #000000 !important;
+  border-color: #ffffff !important;
+  color: #ffffff !important;
+}
+
+html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-ava-active .sigaa-ux-ava-timeline-cal-icon {
+  color: #ffffff !important;
+}
+
+html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-ava-active .sigaa-ux-ava-download-all {
+  background: #000000 !important;
+  color: #ffd60a !important;
+  border: 1px solid #ffd60a !important;
+}
+
+html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-ava-active .sigaa-ux-ava-download-all svg {
+  color: #ffffff !important;
+  stroke: #ffffff !important;
+}
+
+html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-ava-active :is(form.sigaa-ux-ava-attendance-form legend, form.sigaa-ux-ava-attendance-form .sigaa-ux-ava-status-present) {
+  color: #ffffff !important;
+  border-bottom-color: #ffffff !important;
+}
+
+html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-ava-active form.sigaa-ux-ava-attendance-form .sigaa-ux-ava-profile-icon {
+  background: #000000 !important;
+  border: 1px solid #ffffff !important;
+  color: #ffffff !important;
+}
+
+html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-ava-active form.sigaa-ux-ava-attendance-form :is(.sigaa-ux-ava-status-unregistered, .sigaa-ux-ava-status-unregistered span) {
+  color: #ffd60a !important;
+}
+
+html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-ava-active form.sigaa-ux-ava-attendance-form :is(.sigaa-ux-ava-status-absent, .sigaa-ux-ava-status-absent span) {
+  color: #ff6b6b !important;
+}
+
+html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-ava-active :is(legend.sigaa-ux-ava-news-show-legend, ul.sigaa-ux-ava-news-show-list > li, ul.sigaa-ux-ava-news-show-list > li > label, ul.sigaa-ux-ava-news-show-list > li > span, ul.sigaa-ux-ava-news-show-list th, ul.sigaa-ux-ava-news-show-list td.conteudoNoticia > div, form.sigaa-ux-ava-news-show-form .botoes-show) {
+  color: #ffffff !important;
+  border-color: #ffffff !important;
+}
+
+html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-ava-active .sigaa-ux-ava-news-legend-bar,
+html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-ava-active .sigaa-ux-ava-file-legend-item,
+html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-ava-active .sigaa-ux-ava-task-legend-item,
+html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-ava-active :is(td.sigaa-ux-ava-task-desc-cell, td.sigaa-ux-ava-task-desc-cell p, td.sigaa-ux-ava-task-desc-cell div, td.sigaa-ux-ava-task-desc-cell span, td.sigaa-ux-ava-task-desc-cell li, td.sigaa-ux-ava-task-period-cell) {
+  background: transparent !important;
+  color: #ffffff !important;
+}
+
+html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-ava-active :is(td.sigaa-ux-ava-task-desc-cell a, .sigaa-ux-ava-task-card-desc-body a, .sigaa-ux-ava-task-card-eyebrow, a.sigaa-ux-ava-task-file-link) {
+  color: #ffd60a !important;
+}
+
+html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-ava-active :is(.sigaa-ux-ava-task-card-title, .sigaa-ux-ava-task-card-meta-label, .sigaa-ux-ava-task-card-meta-value, .sigaa-ux-ava-task-card-desc-label, .sigaa-ux-ava-task-card-desc-body, .sigaa-ux-ava-task-card-desc-body p, .sigaa-ux-ava-task-card-desc-body div, .sigaa-ux-ava-task-card-desc-body span, .sigaa-ux-ava-task-card-desc-body li, ul.sigaa-ux-ava-task-view-list > li > label, ul.sigaa-ux-ava-task-view-list > li > .campo, .sigaa-ux-ava-task-file-meta-label, .sigaa-ux-ava-task-file-meta-name) {
+  color: #ffffff !important;
+}
+
+html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-ava-active form.sigaa-ux-ava-task-view-form fieldset.sigaa-ux-ava-task-view-fieldset + fieldset.sigaa-ux-ava-task-view-fieldset {
+  border-top-color: #ffffff !important;
+}
+
+html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-ava-active .sigaa-ux-ava-task-card-desc {
+  border-top-color: #ffffff !important;
+}
+
+html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-ava-active .sigaa-ux-ava-task-card-cta {
+  background: #000000 !important;
+  color: #ffd60a !important;
+  border: 1px solid #ffd60a !important;
+}
+
+html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-ava-active :is(.sigaa-ux-ava-task-card-meta-icon, .sigaa-ux-ava-task-card-badge-icon, .sigaa-ux-ava-task-card-cta-icon) {
+  color: #ffffff !important;
+}
+
+html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-ava-active :is(legend.sigaa-ux-ava-news-legend, legend.sigaa-ux-ava-task-group-legend) {
+  color: #ffffff !important;
+  border-bottom-color: #ffffff !important;
+}
+
+html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-ava-active :is(.sigaa-ux-ava-news-svg, .sigaa-ux-ava-news-svg svg, .sigaa-ux-ava-task-status-icon, .sigaa-ux-ava-task-status-icon svg) {
+  color: #ffffff !important;
+  stroke: #ffffff !important;
+}
+
+@media (max-width: 640px) {
+  html[data-sigaa-ux-theme="dark"] body.sigaa-ux-ava-active :is(table.listing.sigaa-ux-ava-news-table, table.listing.sigaa-ux-ava-news-table tbody, table.listing.sigaa-ux-ava-news-table tbody td, table.listing.sigaa-ux-ava-task-table, table.listing.sigaa-ux-ava-task-table tbody, table.listing.sigaa-ux-ava-task-table tbody tr.sigaa-ux-ava-task-main-row > td, table.listing.sigaa-ux-ava-task-table tbody tr.sigaa-ux-ava-task-desc-row > td),
+  html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-ava-active :is(table.listing.sigaa-ux-ava-news-table, table.listing.sigaa-ux-ava-news-table tbody, table.listing.sigaa-ux-ava-news-table tbody td, table.listing.sigaa-ux-ava-task-table, table.listing.sigaa-ux-ava-task-table tbody, table.listing.sigaa-ux-ava-task-table tbody tr.sigaa-ux-ava-task-main-row > td, table.listing.sigaa-ux-ava-task-table tbody tr.sigaa-ux-ava-task-desc-row > td) {
+    background: transparent !important;
+    border: 0 !important;
+  }
+}
+
+html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-ava-active :is(.ui-dialog .ui-dialog-title, .ui-dialog .ui-dialog-titlebar-close, .ui-dialog .ui-dialog-titlebar-close .sigaa-ux-icon) {
+  color: #ffffff !important;
+}
+
+html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-ava-active .sigaa-ux-ava-participant-name a,
+html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-ava-active :is(#formAva a.sigaa-ux-ava-file-title-link, a.sigaa-ux-ava-file-title-link) {
+  color: #ffd60a !important;
+}
+
+html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-ava-active .sigaa-ux-ava-participant-btn {
+  background: #000000 !important;
+  border-color: #ffffff !important;
+  color: #ffffff !important;
+}
+
+html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-ava-active .sigaa-ux-ava-participant-btn svg {
+  color: #ffffff !important;
+  stroke: #ffffff !important;
+}
+
+html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-ava-active .sigaa-ux-ava-topic-badge {
+  background: #000000 !important;
+  color: #ffffff !important;
+  border: 1px solid #ffffff !important;
+}
+
+html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-ava-active :is(.sigaa-ux-ava-topic-name, .sigaa-ux-ava-topic-date, .sigaa-ux-ava-material-download) {
+  color: #ffffff !important;
+}
+
+html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-ava-active #formAcoesTurma .sigaa-ux-ava-action-button {
+  background: #000000 !important;
+  color: #ffffff !important;
+  border: 1.5px solid #ffffff !important;
+}
+
+html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-ava-active #formAcoesTurma .sigaa-ux-ava-action-button :is(.sigaa-ux-ava-ui-icon, svg) {
+  color: #ffd60a !important;
+  stroke: #ffd60a !important;
+}
+
+html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-ava-active .sigaa-ux-ava-material--clickable:hover {
+  background: #000000 !important;
+  border-color: #ffd60a !important;
+}
+
+html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-ensino-dossie-active #conteudo table.listagem tbody td.subFormulario {
+  background: #000000 !important;
+  color: #ffffff !important;
+  border: 1.5px solid #ffffff !important;
+}
+
+html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-geral-mesario-active #conteudo table.formulario > tfoot td {
+  background: #000000 !important;
+  color: #ffffff !important;
+  border-color: #ffffff !important;
+}
+
+html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-sae-medica-active .descricaoOperacao font[color="red"] {
+  color: #ffd60a !important;
 }
 
 /* Badges de situação, link de retorno e rodapé no alto contraste */
@@ -1183,6 +1968,14 @@ html[data-sigaa-ux-theme="dark"] body:is(.sigaa-ux-nee-contato-active, .sigaa-ux
   color: #ffffff !important;
 }
 
+html[data-sigaa-ux-theme="dark"] body:is(.sigaa-ux-nee-contato-active, .sigaa-ux-ava-active) #conteudo :is(.mceButton.mceButtonActive, .mceButtonEnabled.mceButtonActive, .mceButton.mceActive, .mceButton[aria-pressed="true"], .mceButton:active, .mceButtonEnabled:active, .mceSplitButton .mceAction.mceButtonActive, .mceSplitButton .mceAction:active) {
+  background: var(--sigaa-ux-brand-950) !important;
+  border-color: var(--sigaa-ux-brand-500) !important;
+  color: #ffffff !important;
+  box-shadow: inset 0 2px 4px rgba(0, 0, 0, 0.45) !important;
+  transform: translateY(1px);
+}
+
 html[data-sigaa-ux-theme="dark"] body:is(.sigaa-ux-nee-contato-active, .sigaa-ux-ava-active) #conteudo .mceIframeContainer,
 html[data-sigaa-ux-theme="dark"] body:is(.sigaa-ux-nee-contato-active, .sigaa-ux-ava-active) #conteudo .mceIframeContainer iframe,
 html[data-sigaa-ux-theme="dark"] body:is(.sigaa-ux-nee-contato-active, .sigaa-ux-ava-active) #conteudo iframe.sigaa-ux-ava-editor-frame {
@@ -1201,11 +1994,30 @@ html[data-sigaa-ux-theme="dark"] body[class*="sigaa-ux-"] :is(table.mceColorSpli
 html[data-sigaa-ux-theme="dark"] body[class*="sigaa-ux-"] :is(.mceMenu, .mceListBoxMenu, .mceSplitButtonMenu) {
   border: 1px solid #4e5058 !important;
   box-shadow: 0 8px 24px rgba(0, 0, 0, 0.45) !important;
+  scrollbar-color: #4e5058 #2b2d31 !important;
 }
 
 html[data-sigaa-ux-theme="dark"] body[class*="sigaa-ux-"] :is(table.mceColorSplitMenu a.mceMoreColors, .mceMenu a, .mceMenu span.mceText) {
   background: transparent !important;
   color: #f2f3f5 !important;
+}
+
+html[data-sigaa-ux-theme="dark"] body[class*="sigaa-ux-"] .mceMenu .mceIcon,
+html[data-sigaa-ux-theme="dark"] body[class*="sigaa-ux-"] .mceMenu .sigaa-ux-ava-menu-icon-host {
+  background: transparent !important;
+  background-image: none !important;
+  color: #f2f3f5 !important;
+}
+
+html[data-sigaa-ux-theme="dark"] body[class*="sigaa-ux-"] .mceMenu .sigaa-ux-ava-menu-icon {
+  color: #f2f3f5 !important;
+  stroke: #f2f3f5 !important;
+}
+
+html[data-sigaa-ux-theme="dark"] body[class*="sigaa-ux-"] .mceMenu .sigaa-ux-ava-menu-icon.sigaa-ux-icon-filled {
+  color: #f2f3f5 !important;
+  fill: #f2f3f5 !important;
+  stroke: none !important;
 }
 
 html[data-sigaa-ux-theme="dark"] body[class*="sigaa-ux-"] :is(table.mceColorSplitMenu a.mceMoreColors:hover, .mceMenu tr.mceMenuItemEnabled:hover td, .mceMenu tr.mceMenuItemSelected td) {
@@ -1237,6 +2049,24 @@ html[data-sigaa-ux-theme="high-contrast"] body:is(.sigaa-ux-nee-contato-active, 
   stroke: none !important;
 }
 
+html[data-sigaa-ux-theme="high-contrast"] body:is(.sigaa-ux-nee-contato-active, .sigaa-ux-ava-active) #conteudo :is(.mceButton.mceButtonActive, .mceButtonEnabled.mceButtonActive, .mceButton.mceActive, .mceButton[aria-pressed="true"], .mceButton:active, .mceButtonEnabled:active, .mceSplitButton .mceAction.mceButtonActive, .mceSplitButton .mceAction:active) {
+  background: #ffd60a !important;
+  border-color: #ffffff !important;
+  color: #000000 !important;
+  transform: translateY(1px);
+}
+
+html[data-sigaa-ux-theme="high-contrast"] body:is(.sigaa-ux-nee-contato-active, .sigaa-ux-ava-active) #conteudo :is(.mceButton.mceButtonActive, .mceButtonEnabled.mceButtonActive, .mceButton.mceActive, .mceButton[aria-pressed="true"], .mceButton:active, .mceButtonEnabled:active) .sigaa-ux-ava-editor-icon {
+  color: #000000 !important;
+  stroke: #000000 !important;
+}
+
+html[data-sigaa-ux-theme="high-contrast"] body:is(.sigaa-ux-nee-contato-active, .sigaa-ux-ava-active) #conteudo :is(.mceButton.mceButtonActive, .mceButtonEnabled.mceButtonActive, .mceButton.mceActive, .mceButton[aria-pressed="true"], .mceButton:active, .mceButtonEnabled:active) .sigaa-ux-ava-editor-icon.sigaa-ux-icon-filled {
+  color: #000000 !important;
+  fill: #000000 !important;
+  stroke: none !important;
+}
+
 html[data-sigaa-ux-theme="high-contrast"] body:is(.sigaa-ux-nee-contato-active, .sigaa-ux-ava-active) #conteudo .mceListBox {
   background: #000000 !important;
   background-color: #000000 !important;
@@ -1258,12 +2088,31 @@ html[data-sigaa-ux-theme="high-contrast"] body[class*="sigaa-ux-"] :is(table.mce
   background-color: #000000 !important;
   color: #ffffff !important;
   border-color: #ffffff !important;
+  scrollbar-color: #ffffff #000000 !important;
 }
 
 html[data-sigaa-ux-theme="high-contrast"] body[class*="sigaa-ux-"] :is(table.mceColorSplitMenu a.mceMoreColors, .mceMenu a, .mceMenu span.mceText) {
   background: #000000 !important;
   color: #ffd60a !important;
   border-color: #ffffff !important;
+}
+
+html[data-sigaa-ux-theme="high-contrast"] body[class*="sigaa-ux-"] .mceMenu .mceIcon,
+html[data-sigaa-ux-theme="high-contrast"] body[class*="sigaa-ux-"] .mceMenu .sigaa-ux-ava-menu-icon-host {
+  background: transparent !important;
+  background-image: none !important;
+  color: #ffd60a !important;
+}
+
+html[data-sigaa-ux-theme="high-contrast"] body[class*="sigaa-ux-"] .mceMenu .sigaa-ux-ava-menu-icon {
+  color: #ffd60a !important;
+  stroke: #ffd60a !important;
+}
+
+html[data-sigaa-ux-theme="high-contrast"] body[class*="sigaa-ux-"] .mceMenu .sigaa-ux-ava-menu-icon.sigaa-ux-icon-filled {
+  color: #ffd60a !important;
+  fill: #ffd60a !important;
+  stroke: none !important;
 }
 
 html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-nee-contato-active :is(#conteudo > h2 a, #rodape.sigaa-ux-nee-footer a) {
