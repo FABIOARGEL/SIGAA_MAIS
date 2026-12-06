@@ -344,10 +344,18 @@
     padding: 0 !important;
   }
 
-  body.sigaa-ux-ava-active #formAva.sigaa-ux-ava-form-surface {
+  body.sigaa-ux-ava-active #formAva.sigaa-ux-ava-form-surface,
+  body.sigaa-ux-ava-active form.sigaa-ux-ava-news-form,
+  body.sigaa-ux-ava-active form.sigaa-ux-ava-empty-listing-form,
+  body.sigaa-ux-ava-active form.sigaa-ux-ava-task-form,
+  body.sigaa-ux-ava-active form.sigaa-ux-ava-task-view-form,
+  body.sigaa-ux-ava-active form.sigaa-ux-ava-stats-form {
     width: 100% !important;
     max-width: 100% !important;
     margin: 0 !important;
+  }
+
+  body.sigaa-ux-ava-active #formAva.sigaa-ux-ava-form-surface:not(.sigaa-ux-ava-empty-listing-form):not(.sigaa-ux-ava-news-form):not(.sigaa-ux-ava-attendance-form):not(.sigaa-ux-ava-profile-form):not(.sigaa-ux-ava-participants-form):not(.sigaa-ux-ava-ref-show-form):not(.sigaa-ux-ava-news-show-form):not(.sigaa-ux-ava-task-form):not(.sigaa-ux-ava-task-view-form):not(.sigaa-ux-ava-stats-form) {
     padding: 0 !important;
   }
 

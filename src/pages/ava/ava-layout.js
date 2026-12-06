@@ -408,7 +408,7 @@ window.SigaaUX.AvaLayout = (() => {
     const latestNews = safeQuery("#ultimaNoticia");
     if (latestNews) latestNews.classList.add("sigaa-ux-ava-news");
 
-    safeQueryAll("#formAva .topico-aula").forEach((topic) => {
+    safeQueryAll("#formAva .topico-aula").forEach((topic, idx) => {
       topic.classList.add("sigaa-ux-ava-topic");
       const title = safeQuery(".titulo", topic);
       const body = safeQuery(".conteudotopico", topic);
@@ -416,10 +416,81 @@ window.SigaaUX.AvaLayout = (() => {
         title.classList.add("sigaa-ux-ava-topic-title");
         setAttributeIfChanged(title, "role", "heading");
         setAttributeIfChanged(title, "aria-level", "2");
+
+        if (!safeQuery(".sigaa-ux-ava-topic-meta", title)) {
+          const collapseIcon = safeQuery(":scope > .sigaa-ux-ava-collapse-icon", title);
+          const rawTitle = (title.textContent || "").replace(/\s+/g, " ").trim();
+          const dateMatch = rawTitle.match(/\((\d{2}\/\d{2}\/\d{4})\s*-\s*(\d{2}\/\d{2}\/\d{4})\)\s*$/);
+          const cleanName = dateMatch ? rawTitle.slice(0, dateMatch.index).trim() : rawTitle;
+          const dateText = dateMatch
+            ? (dateMatch[1] === dateMatch[2] ? dateMatch[1] : `${dateMatch[1]} – ${dateMatch[2]}`)
+            : "";
+
+          const meta = document.createElement("div");
+          meta.className = "sigaa-ux-ava-topic-meta";
+          const badge = document.createElement("span");
+          badge.className = "sigaa-ux-ava-topic-badge";
+          badge.textContent = `Aula ${String(idx + 1).padStart(2, "0")}`;
+          meta.appendChild(badge);
+          if (dateText) {
+            const dateEl = document.createElement("span");
+            dateEl.className = "sigaa-ux-ava-topic-date";
+            dateEl.textContent = dateText;
+            meta.appendChild(dateEl);
+          }
+
+          const nameEl = document.createElement("span");
+          nameEl.className = "sigaa-ux-ava-topic-name";
+          nameEl.textContent = cleanName || rawTitle;
+
+          title.textContent = "";
+          title.append(meta, nameEl);
+          if (collapseIcon) title.appendChild(collapseIcon);
+        }
       }
       if (body) body.classList.add("sigaa-ux-ava-topic-content");
-      safeQueryAll(".item", topic).forEach((item) => item.classList.add("sigaa-ux-ava-material"));
-      safeQueryAll(".descricao-item", topic).forEach((description) => description.classList.add("sigaa-ux-ava-material-description"));
+      safeQueryAll(".item", topic).forEach((item) => {
+        item.classList.add("sigaa-ux-ava-material");
+        Array.from(item.childNodes).forEach((node) => {
+          if (node.nodeType === Node.TEXT_NODE && /^[\s\u00a0]*$/.test(node.textContent || "")) {
+            node.remove();
+          }
+        });
+        const link = safeQuery("a", item);
+        if (link) {
+          if (link.textContent) link.textContent = link.textContent.trim();
+          if (link.parentElement && link.parentElement !== item) {
+            Array.from(link.parentElement.childNodes).forEach((node) => {
+              if (node.nodeType === Node.TEXT_NODE && /^[\s\u00a0]*$/.test(node.textContent || "")) {
+                node.remove();
+              }
+            });
+          }
+          if (!safeQuery(".sigaa-ux-ava-material-download", item)) {
+            const isTask =
+              (link.id && /tarefa|enquete|questionario|avaliacao/i.test(link.id)) ||
+              Boolean(item.querySelector('img[src*="tarefa"], .sigaa-ux-ava-icon--task'));
+            const dl = makeIcon(isTask ? "chevronRight" : "download", "sigaa-ux-ava-material-download");
+            item.appendChild(dl);
+          }
+          item.classList.add("sigaa-ux-ava-material--clickable");
+          if (!item.dataset.sigaaUxClickBound) {
+            item.dataset.sigaaUxClickBound = "true";
+            item.addEventListener("click", (event) => {
+              if (event.target.closest("a, button, input, select, textarea")) return;
+              event.preventDefault();
+              link.click();
+            });
+          }
+        }
+      });
+      safeQueryAll(".descricao-item", topic).forEach((description) => {
+        if (!(description.textContent || "").trim()) {
+          description.remove();
+        } else {
+          description.classList.add("sigaa-ux-ava-material-description");
+        }
+      });
     });
 
     safeQueryAll("#barraDireita .blocoDireita").forEach((panel) => panel.classList.add("sigaa-ux-ava-side-panel"));

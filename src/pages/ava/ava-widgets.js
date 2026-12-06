@@ -47,24 +47,15 @@ window.SigaaUX.AvaWidgets = (() => {
     }
 
     safeQueryAll("#formAva .topico-aula").forEach((topic) => {
+      topic.classList.remove("sigaa-ux-ava-topic-collapsed");
       const heading = safeQuery(":scope > .titulo", topic);
-      const content = safeQuery(":scope > .conteudotopico", topic);
-      if (!heading || !content) return;
-      heading.classList.add("sigaa-ux-ava-topic-toggle");
-      setAttributeIfChanged(heading, "role", "button");
-      if (!heading.hasAttribute("tabindex")) heading.setAttribute("tabindex", "0");
-      if (!content.id) content.id = createUniqueId("sigaa-ux-ava-topic-content");
-      setAttributeIfChanged(heading, "aria-controls", content.id);
-      if (!safeQuery(":scope > .sigaa-ux-ava-collapse-icon", heading)) {
-        heading.appendChild(makeIcon("chevronDown", "sigaa-ux-ava-collapse-icon"));
+      if (heading) {
+        heading.classList.remove("sigaa-ux-ava-topic-toggle");
+        heading.removeAttribute("role");
+        heading.removeAttribute("tabindex");
+        heading.removeAttribute("aria-controls");
+        heading.removeAttribute("aria-expanded");
       }
-      if (!heading.dataset.sigaaUxAvaInitialized) {
-        topic.classList.toggle("sigaa-ux-ava-topic-collapsed", mobile);
-        heading.dataset.sigaaUxAvaInitialized = "true";
-      } else if (!mobile) {
-        topic.classList.remove("sigaa-ux-ava-topic-collapsed");
-      }
-      setAttributeIfChanged(heading, "aria-expanded", !topic.classList.contains("sigaa-ux-ava-topic-collapsed"));
     });
   }
 
@@ -77,28 +68,11 @@ window.SigaaUX.AvaWidgets = (() => {
       setAttributeIfChanged(heading, "aria-expanded", !news.classList.contains("sigaa-ux-ava-news-collapsed"));
       return true;
     }
-    if (heading.classList.contains("sigaa-ux-ava-topic-toggle")) {
-      const topic = heading.closest(".topico-aula");
-      if (!topic) return false;
-      topic.classList.toggle("sigaa-ux-ava-topic-collapsed");
-      setAttributeIfChanged(heading, "aria-expanded", !topic.classList.contains("sigaa-ux-ava-topic-collapsed"));
-      return true;
-    }
     return false;
   }
 
   function collapseSidePanelsOnMobile() {
-    if (!isMobileViewport()) return;
-    safeQueryAll("#barraDireita .rich-stglpanel").forEach((panel) => {
-      if (panel.dataset.sigaaUxAvaMobileInitialized === "true") return;
-      const body = safeQuery(".rich-stglpanel-body", panel);
-      const heading = safeQuery(".rich-stglpanel-header", panel);
-      if (body && heading && getComputedStyle(body).display !== "none") {
-        // RichFaces/SimpleTogglePanel mantém seu estado original ao receber o clique nativo.
-        heading.click();
-      }
-      panel.dataset.sigaaUxAvaMobileInitialized = "true";
-    });
+    // Painéis da barra direita permanecem sempre abertos no desktop e no mobile.
   }
 
   function addContentSectionHeading() {
@@ -205,6 +179,31 @@ window.SigaaUX.AvaWidgets = (() => {
     queryIncludingRoot('img[src*="/sigaa/img/email_go.png"], img[src*="/sigaa/img/mail_write.gif"]', contentScope).forEach((img) => replaceLegacyIcon(img, "mail", "sigaa-ux-ava-file-icon"));
     queryIncludingRoot('img.hidelink[src*="/sigaa/img/close.png"]', scope).forEach(decorateFunctionalCloseImage);
 
+    const pagBtn = safeQuery('#formAva button[id*="botaoMenuAulas"]', scope);
+    const pagBar = pagBtn && pagBtn.closest(".naoImprimir");
+    if (pagBar) {
+      pagBar.classList.add("sigaa-ux-ava-pag-bar");
+      pagBtn.classList.add("sigaa-ux-ava-pag-select-btn");
+      const leftNav = safeQuery('span[id*="navegacaoEsquerda"]', pagBar);
+      if (leftNav) {
+        leftNav.classList.add("sigaa-ux-ava-pag-nav", "is-prev");
+        const leftImg = safeQuery('img[src*="bt_esquerda"]', leftNav);
+        if (leftImg) {
+          leftNav.classList.toggle("is-disabled", !leftImg.closest("a"));
+          replaceLegacyIcon(leftImg, "chevronLeft", "sigaa-ux-ava-pag-svg");
+        }
+      }
+      const rightNav = safeQuery('span[id*="navegacaoDireita"]', pagBar);
+      if (rightNav) {
+        rightNav.classList.add("sigaa-ux-ava-pag-nav", "is-next");
+        const rightImg = safeQuery('img[src*="bt_direita"]', rightNav);
+        if (rightImg) {
+          rightNav.classList.toggle("is-disabled", !rightImg.closest("a"));
+          replaceLegacyIcon(rightImg, "chevronRight", "sigaa-ux-ava-pag-svg");
+        }
+      }
+    }
+
     const actionIcons = [
       ["home.gif", "home"],
       ["print.gif", "printer"],
@@ -230,20 +229,9 @@ window.SigaaUX.AvaWidgets = (() => {
 
   function decorateSidePanelToggle(heading) {
     if (!heading) return;
-    let marker = safeQuery(":scope > .rich-stglpanel-marker", heading)
-      || safeQuery(".rich-stglpanel-marker", heading);
-    if (!marker) {
-      marker = document.createElement("span");
-      marker.className = "rich-stglpanel-marker";
-    }
-    marker.classList.add("sigaa-ux-ava-collapse-icon");
-    marker.setAttribute("aria-hidden", "true");
-    const current = safeQuery("svg.sigaa-ux-ava-collapse-svg", marker);
-    if (!current) {
-      marker.textContent = "";
-      marker.appendChild(makeSvg("chevronDown", "sigaa-ux-ava-collapse-svg"));
-    }
-    if (heading.lastChild !== marker) heading.appendChild(marker);
+    safeQueryAll(".rich-stglpanel-marker, .sigaa-ux-ava-collapse-icon", heading).forEach((marker) => {
+      marker.remove();
+    });
   }
 
   function decorateDisclosureHeaders() {
@@ -270,7 +258,7 @@ window.SigaaUX.AvaWidgets = (() => {
           const caret = document.createElement("span");
           caret.className = "sigaa-ux-ava-nav-caret";
           caret.setAttribute("aria-hidden", "true");
-          caret.appendChild(makeIcon("chevron", "sigaa-ux-ava-nav-caret-svg"));
+          caret.appendChild(makeIcon("chevronDown", "sigaa-ux-ava-nav-caret-svg"));
           header.appendChild(caret);
         }
         setAttributeIfChanged(header, "role", "button");
@@ -292,10 +280,17 @@ window.SigaaUX.AvaWidgets = (() => {
     ];
     safeQueryAll("#barraDireita .rich-stglpanel").forEach((panel) => {
       const heading = safeQuery(".rich-stglpanel-header", panel);
-      if (!heading || safeQuery(":scope > .sigaa-ux-ava-panel-icon", heading)) return;
-      const title = heading.textContent.trim();
-      const rule = sideIconMap.find(([prefix]) => title.startsWith(prefix));
-      if (rule) heading.prepend(makeIcon(rule[1], "sigaa-ux-ava-panel-icon"));
+      if (heading && !safeQuery(":scope > .sigaa-ux-ava-panel-icon", heading)) {
+        const title = heading.textContent.trim();
+        const rule = sideIconMap.find(([prefix]) => title.startsWith(prefix));
+        if (rule) heading.prepend(makeIcon(rule[1], "sigaa-ux-ava-panel-icon"));
+      }
+      safeQueryAll(".rich-stglpanel-body a", panel).forEach((link) => {
+        if (/^\s*\(Visualizar\)\s*$/i.test(link.textContent || "")) {
+          link.textContent = "Visualizar";
+          link.classList.add("sigaa-ux-ava-aside-view-link");
+        }
+      });
     });
 
     const rightToggle = safeQuery("#toggleDireita");
@@ -303,33 +298,24 @@ window.SigaaUX.AvaWidgets = (() => {
 
     safeQueryAll("#barraDireita .rich-stglpanel-header").forEach((header) => {
       decorateSidePanelToggle(header);
-      setAttributeIfChanged(header, "role", "button");
-      if (!header.hasAttribute("tabindex")) header.setAttribute("tabindex", "0");
-      const panel = header.closest(".rich-stglpanel");
-      const content = panel && safeQuery(".rich-stglpanel-body", panel);
-      if (content) {
-        if (!content.id) content.id = createUniqueId("sigaa-ux-ava-panel");
-        setAttributeIfChanged(header, "aria-controls", content.id);
-        setAttributeIfChanged(header, "aria-expanded", content.style.display !== "none");
-      }
-      const label = header.textContent.trim();
-      if (label && !header.hasAttribute("aria-label")) header.setAttribute("aria-label", label);
+      header.removeAttribute("role");
+      header.removeAttribute("tabindex");
+      header.removeAttribute("aria-expanded");
+      header.removeAttribute("aria-controls");
     });
   }
 
   function expandSideSections() {
+    safeQueryAll("#barraDireita .rich-stglpanel").forEach((panel) => {
+      const body = safeQuery(".rich-stglpanel-body", panel);
+      if (body && getComputedStyle(body).display === "none") body.style.display = "block";
+    });
     if (isMobileViewport()) return;
     safeQueryAll("#barraEsquerda .rich-panelbar-interior").forEach((panel) => {
       if (panel.dataset.sigaaUxAvaAutoExpanded === "true") return;
       panel.dataset.sigaaUxAvaAutoExpanded = "true";
       const content = safeQuery(".rich-panelbar-content-exterior", panel);
       if (content && getComputedStyle(content).display === "none") content.style.display = "block";
-    });
-    safeQueryAll("#barraDireita .rich-stglpanel").forEach((panel) => {
-      if (panel.dataset.sigaaUxAvaAutoExpanded === "true") return;
-      panel.dataset.sigaaUxAvaAutoExpanded = "true";
-      const body = safeQuery(".rich-stglpanel-body", panel);
-      if (body && getComputedStyle(body).display === "none") body.style.display = "block";
     });
   }
 

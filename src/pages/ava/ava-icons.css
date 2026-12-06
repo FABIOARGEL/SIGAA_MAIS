@@ -106,7 +106,7 @@ body.sigaa-ux-ava-active .sigaa-ux-ava-nav-caret svg {
 
 body.sigaa-ux-ava-active .rich-panelbar-header[aria-expanded="true"] .sigaa-ux-ava-nav-caret,
 body.sigaa-ux-ava-active .rich-panelbar-header-act[aria-expanded="true"] .sigaa-ux-ava-nav-caret {
-  transform: rotate(90deg) !important;
+  transform: rotate(180deg) !important;
 }
 
 @media (max-width: 980px) {
@@ -194,9 +194,9 @@ body.sigaa-ux-ava-active .sigaa-ux-ava-action-button {
   position: relative !important;
   align-items: center !important;
   justify-content: center !important;
-  height: 36px !important;
-  min-height: 36px !important;
-  padding: 8px 11px !important;
+  height: 38px !important;
+  min-height: 38px !important;
+  padding: 5px 12px !important;
   border: 1px solid var(--sigaa-ux-line) !important;
   border-radius: var(--sigaa-ux-radius-md) !important;
   box-sizing: border-box !important;
@@ -206,7 +206,7 @@ body.sigaa-ux-ava-active .sigaa-ux-ava-action-button {
   box-shadow: var(--sigaa-ux-shadow-sm) !important;
   font-family: var(--sigaa-ux-font) !important;
   font-size: var(--sigaa-ux-size-sm) !important;
-  font-weight: 600 !important;
+  font-weight: 700 !important;
   line-height: 1.2 !important;
 }
 

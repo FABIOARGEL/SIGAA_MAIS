@@ -39,7 +39,7 @@ window.SigaaUX.AvaCore = (() => {
       safeQuery("#baseLayout") &&
       safeQuery("#formMenu #barraEsquerda") &&
       safeQuery("#barraDireita") &&
-      safeQuery("#conteudo #formAva") &&
+      (safeQuery("#conteudo #formAva") || safeQuery("#conteudo form[action*='/ava/']")) &&
       (safeQuery("#menuTurmaVirtual") ||
         safeQuery("#formAcoesTurma") ||
         safeQuery("#painelDadosUsuario"))

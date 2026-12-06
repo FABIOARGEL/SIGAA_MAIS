@@ -1,0 +1,430 @@
+/* SIGAA MAIS — Linha do Tempo da Turma Virtual (/sigaa/ava/Relatorios/timeline.jsf) */
+
+body.sigaa-ux-ava-active #conteudo.sigaa-ux-ava-timeline-page,
+body.sigaa-ux-ava-active #conteudo.sigaa-ux-ava-timeline-page > #scroll-wrapper {
+  border: 0 !important;
+  border-left: 0 !important;
+  box-shadow: none !important;
+}
+
+body.sigaa-ux-ava-active #conteudo.sigaa-ux-ava-timeline-page > #scroll-wrapper > hr,
+body.sigaa-ux-ava-active #formAva.sigaa-ux-ava-timeline-form hr,
+body.sigaa-ux-ava-active #formAva.sigaa-ux-ava-timeline-form > br {
+  display: none !important;
+}
+
+body.sigaa-ux-ava-active .sigaa-ux-ava-timeline-page > #scroll-wrapper > fieldset.sigaa-ux-ava-timeline-header-fs {
+  display: block !important;
+  width: 100% !important;
+  min-width: 0 !important;
+  max-width: 100% !important;
+  margin: 0 0 16px !important;
+  padding: 0 !important;
+  border: 0 !important;
+  background: transparent !important;
+  box-sizing: border-box !important;
+}
+
+body.sigaa-ux-ava-active .sigaa-ux-ava-timeline-page > #scroll-wrapper > fieldset.sigaa-ux-ava-timeline-header-fs > legend {
+  float: none !important;
+  margin: 0 !important;
+  padding: 0 0 12px !important;
+}
+
+body.sigaa-ux-ava-active #conteudo.sigaa-ux-ava-timeline-page #formAva.sigaa-ux-ava-timeline-form {
+  display: block !important;
+  width: 100% !important;
+  max-width: 100% !important;
+  margin: 0 0 var(--sigaa-ux-space-6) !important;
+  padding: 0 !important;
+  border: 0 !important;
+  background: transparent !important;
+  box-shadow: none !important;
+  box-sizing: border-box !important;
+}
+
+body.sigaa-ux-ava-active #formAva.sigaa-ux-ava-timeline-form > div:not(#timeline) {
+  border: 0 !important;
+  background: transparent !important;
+  box-shadow: none !important;
+}
+
+body.sigaa-ux-ava-active #formAva.sigaa-ux-ava-timeline-form table.formulario {
+  display: grid !important;
+  grid-template-columns: minmax(0, 1fr) auto !important;
+  align-items: center !important;
+  width: 100% !important;
+  max-width: 100% !important;
+  margin: 0 0 20px !important;
+  border-collapse: separate !important;
+  border-spacing: 0 !important;
+  border: 1px solid var(--sigaa-ux-line) !important;
+  border-radius: var(--sigaa-ux-radius-lg) !important;
+  background: var(--sigaa-ux-surface) !important;
+  box-shadow: var(--sigaa-ux-shadow-sm) !important;
+  overflow: hidden !important;
+  box-sizing: border-box !important;
+}
+
+body.sigaa-ux-ava-active #formAva.sigaa-ux-ava-timeline-form table.formulario > caption {
+  grid-column: 1 / -1 !important;
+  display: block !important;
+  width: 100% !important;
+  margin: 0 !important;
+  padding: 12px 16px !important;
+  border: 0 !important;
+  border-bottom: 1px solid var(--sigaa-ux-line) !important;
+  background: var(--sigaa-ux-surface-soft) !important;
+  color: var(--sigaa-ux-ink) !important;
+  font-family: var(--sigaa-ux-font) !important;
+  font-size: var(--sigaa-ux-size-md) !important;
+  font-weight: 700 !important;
+  text-align: left !important;
+  box-sizing: border-box !important;
+}
+
+body.sigaa-ux-ava-active #formAva.sigaa-ux-ava-timeline-form table.formulario > tbody {
+  display: block !important;
+  min-width: 0 !important;
+}
+
+body.sigaa-ux-ava-active #formAva.sigaa-ux-ava-timeline-form table.formulario > tfoot {
+  display: block !important;
+}
+
+body.sigaa-ux-ava-active #formAva.sigaa-ux-ava-timeline-form table.formulario > tbody > tr {
+  display: flex !important;
+  align-items: center !important;
+  gap: 12px !important;
+  padding: 14px 16px !important;
+  background: transparent !important;
+}
+
+body.sigaa-ux-ava-active #formAva.sigaa-ux-ava-timeline-form table.formulario th {
+  flex: 0 0 auto !important;
+  width: auto !important;
+  padding: 0 !important;
+  border: 0 !important;
+  background: transparent !important;
+  color: var(--sigaa-ux-muted) !important;
+  font-family: var(--sigaa-ux-font) !important;
+  font-size: var(--sigaa-ux-size-sm) !important;
+  font-weight: 600 !important;
+  text-align: left !important;
+}
+
+body.sigaa-ux-ava-active #formAva.sigaa-ux-ava-timeline-form table.formulario td {
+  display: flex !important;
+  flex-wrap: wrap !important;
+  align-items: center !important;
+  gap: 8px !important;
+  flex: 1 1 auto !important;
+  min-width: 0 !important;
+  padding: 0 !important;
+  border: 0 !important;
+  background: transparent !important;
+  color: var(--sigaa-ux-ink) !important;
+  font-family: var(--sigaa-ux-font) !important;
+  font-size: var(--sigaa-ux-size-base) !important;
+}
+
+body.sigaa-ux-ava-active .sigaa-ux-ava-timeline-date-wrap {
+  position: relative !important;
+  display: inline-flex !important;
+  align-items: center !important;
+  gap: 6px !important;
+}
+
+body.sigaa-ux-ava-active .sigaa-ux-ava-timeline-date-wrap input[type="text"] {
+  width: 124px !important;
+  min-height: 38px !important;
+  padding: 6px 10px !important;
+}
+
+body.sigaa-ux-ava-active .sigaa-ux-ava-timeline-date-wrap > img,
+body.sigaa-ux-ava-active .sigaa-ux-ava-timeline-date-wrap > input[type="image"] {
+  display: none !important;
+}
+
+body.sigaa-ux-ava-active .sigaa-ux-ava-timeline-cal-icon {
+  display: inline-flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  width: 34px !important;
+  height: 34px !important;
+  border: 1px solid var(--sigaa-ux-line) !important;
+  border-radius: var(--sigaa-ux-radius-sm) !important;
+  background: var(--sigaa-ux-surface) !important;
+  color: var(--sigaa-ux-brand-950) !important;
+  cursor: pointer !important;
+}
+
+body.sigaa-ux-ava-active .sigaa-ux-ava-timeline-cal-icon svg {
+  width: 16px !important;
+  height: 16px !important;
+  stroke: currentColor !important;
+}
+
+body.sigaa-ux-ava-active #formAva.sigaa-ux-ava-timeline-form table.formulario tfoot tr,
+body.sigaa-ux-ava-active #formAva.sigaa-ux-ava-timeline-form table.formulario tfoot td {
+  display: block !important;
+  width: auto !important;
+  padding: 14px 16px 14px 0 !important;
+  border: 0 !important;
+  background: transparent !important;
+  text-align: right !important;
+  box-sizing: border-box !important;
+}
+
+body.sigaa-ux-ava-active #formAva.sigaa-ux-ava-timeline-form table.formulario tfoot input[type="submit"] {
+  min-height: 38px !important;
+  padding: 8px 18px !important;
+  border: 0 !important;
+  border-radius: var(--sigaa-ux-radius-md) !important;
+  background: var(--sigaa-ux-brand-950) !important;
+  color: #ffffff !important;
+  font-family: var(--sigaa-ux-font) !important;
+  font-size: var(--sigaa-ux-size-base) !important;
+  font-weight: 600 !important;
+  cursor: pointer !important;
+}
+
+body.sigaa-ux-ava-active #formAva.sigaa-ux-ava-timeline-form table.formulario tfoot input[type="submit"]:hover {
+  background: var(--sigaa-ux-brand-900) !important;
+}
+
+body.sigaa-ux-ava-active #timeline {
+  display: grid !important;
+  grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+  gap: 16px !important;
+  width: 100% !important;
+  margin: 0 !important;
+  padding: 0 0 var(--sigaa-ux-space-6) !important;
+  border: 0 !important;
+  background: transparent !important;
+  box-shadow: none !important;
+  box-sizing: border-box !important;
+}
+
+body.sigaa-ux-ava-active #timeline_col1,
+body.sigaa-ux-ava-active #timeline_col2 {
+  float: none !important;
+  display: flex !important;
+  flex-direction: column !important;
+  gap: 14px !important;
+  width: 100% !important;
+  min-width: 0 !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  border: 0 !important;
+  background: transparent !important;
+  box-sizing: border-box !important;
+}
+
+body.sigaa-ux-ava-active #timeline .box-conversation {
+  position: relative !important;
+  float: none !important;
+  width: 100% !important;
+  height: auto !important;
+  margin: 0 !important;
+  padding: 16px !important;
+  border: 1px solid var(--sigaa-ux-line) !important;
+  border-radius: var(--sigaa-ux-radius-lg) !important;
+  background: var(--sigaa-ux-surface) !important;
+  box-shadow: var(--sigaa-ux-shadow-sm) !important;
+  box-sizing: border-box !important;
+}
+
+body.sigaa-ux-ava-active #timeline .s1.arrow-right,
+body.sigaa-ux-ava-active #timeline .s2.arrow-left {
+  position: absolute !important;
+  width: 1px !important;
+  height: 1px !important;
+  margin: 0 !important;
+  opacity: 0 !important;
+  pointer-events: none !important;
+  overflow: hidden !important;
+}
+
+body.sigaa-ux-ava-active #timeline .internal {
+  width: 100% !important;
+  height: auto !important;
+  max-height: none !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  border: 0 !important;
+  background: transparent !important;
+  overflow: visible !important;
+}
+
+body.sigaa-ux-ava-active #timeline .top {
+  display: flex !important;
+  align-items: flex-start !important;
+  gap: 12px !important;
+  width: 100% !important;
+  margin: 0 0 12px !important;
+  padding: 0 0 12px !important;
+  border-bottom: 1px solid var(--sigaa-ux-line) !important;
+  background: transparent !important;
+}
+
+body.sigaa-ux-ava-active #timeline .img-student {
+  flex: 0 0 46px !important;
+  width: 46px !important;
+  height: 46px !important;
+  margin: 0 !important;
+  border-radius: 50% !important;
+  overflow: hidden !important;
+  border: 1px solid var(--sigaa-ux-line) !important;
+}
+
+body.sigaa-ux-ava-active #timeline .img-student img {
+  display: block !important;
+  width: 46px !important;
+  height: 46px !important;
+  object-fit: cover !important;
+}
+
+body.sigaa-ux-ava-active #timeline .description-student {
+  flex: 1 1 auto !important;
+  min-width: 0 !important;
+  margin: 0 !important;
+  padding: 0 !important;
+}
+
+body.sigaa-ux-ava-active #timeline .description-student > strong,
+body.sigaa-ux-ava-active #timeline .description-student > strong a {
+  display: inline-block !important;
+  color: var(--sigaa-ux-brand-950) !important;
+  font-family: var(--sigaa-ux-font) !important;
+  font-size: var(--sigaa-ux-size-base) !important;
+  font-weight: 700 !important;
+  text-decoration: none !important;
+}
+
+body.sigaa-ux-ava-active #timeline .description-student > strong a:hover {
+  text-decoration: underline !important;
+}
+
+body.sigaa-ux-ava-active #timeline .description-student > div[style] {
+  margin: 4px 0 0 !important;
+  padding: 0 !important;
+  color: var(--sigaa-ux-muted) !important;
+  font-family: var(--sigaa-ux-font) !important;
+  font-size: var(--sigaa-ux-size-sm) !important;
+  font-weight: 400 !important;
+  line-height: 1.45 !important;
+}
+
+body.sigaa-ux-ava-active #timeline .description-student > div p {
+  margin: 0 0 2px !important;
+  font: inherit !important;
+  color: inherit !important;
+}
+
+body.sigaa-ux-ava-active #timeline .description-student > div p:last-child {
+  margin-bottom: 0 !important;
+}
+
+body.sigaa-ux-ava-active #timeline .content {
+  height: auto !important;
+  max-height: none !important;
+  overflow: visible !important;
+}
+
+body.sigaa-ux-ava-active #timeline .content,
+body.sigaa-ux-ava-active #timeline .content p,
+body.sigaa-ux-ava-active #timeline .content span,
+body.sigaa-ux-ava-active #timeline .content li {
+  color: var(--sigaa-ux-ink) !important;
+  font-family: var(--sigaa-ux-font) !important;
+  font-size: var(--sigaa-ux-size-base) !important;
+  line-height: 1.55 !important;
+  overflow-wrap: anywhere !important;
+}
+
+body.sigaa-ux-ava-active #timeline .content p {
+  margin: 0 0 6px !important;
+}
+
+body.sigaa-ux-ava-active #timeline .content p:last-child {
+  margin-bottom: 0 !important;
+}
+
+body.sigaa-ux-ava-active #timeline .content a {
+  color: var(--sigaa-ux-brand-950) !important;
+  font-weight: 600 !important;
+  overflow-wrap: anywhere !important;
+}
+
+body.sigaa-ux-ava-active #formAva.sigaa-ux-ava-timeline-form > span.sigaa-ux-ava-timeline-empty {
+  display: flex !important;
+  flex-direction: column !important;
+  align-items: center !important;
+  justify-content: center !important;
+  gap: 10px !important;
+  width: 100% !important;
+  margin: 0 !important;
+  padding: 32px 20px !important;
+  border: 1px solid var(--sigaa-ux-line) !important;
+  border-radius: var(--sigaa-ux-radius-lg) !important;
+  background: var(--sigaa-ux-surface) !important;
+  box-shadow: var(--sigaa-ux-shadow-sm) !important;
+  color: var(--sigaa-ux-muted) !important;
+  font-family: var(--sigaa-ux-font) !important;
+  font-size: var(--sigaa-ux-size-base) !important;
+  font-weight: 600 !important;
+  text-align: center !important;
+  box-sizing: border-box !important;
+}
+
+@media (max-width: 768px) {
+  body.sigaa-ux-ava-active #timeline {
+    grid-template-columns: 1fr !important;
+  }
+}
+
+@media (max-width: 640px) {
+  body.sigaa-ux-ava-active #formAva.sigaa-ux-ava-timeline-form table.formulario {
+    display: block !important;
+  }
+
+  body.sigaa-ux-ava-active #formAva.sigaa-ux-ava-timeline-form table.formulario > tbody > tr {
+    flex-direction: column !important;
+    align-items: stretch !important;
+    padding: 12px 14px !important;
+  }
+
+  body.sigaa-ux-ava-active .sigaa-ux-ava-timeline-date-wrap {
+    width: 100% !important;
+  }
+
+  body.sigaa-ux-ava-active .sigaa-ux-ava-timeline-date-wrap input[type="text"] {
+    flex: 1 1 auto !important;
+    width: 100% !important;
+    min-height: 44px !important;
+  }
+
+  body.sigaa-ux-ava-active .sigaa-ux-ava-timeline-date-wrap > img,
+body.sigaa-ux-ava-active .sigaa-ux-ava-timeline-date-wrap > input[type="image"] {
+  display: none !important;
+}
+
+body.sigaa-ux-ava-active .sigaa-ux-ava-timeline-cal-icon {
+    flex: 0 0 44px !important;
+    width: 44px !important;
+    height: 44px !important;
+  }
+
+  body.sigaa-ux-ava-active #formAva.sigaa-ux-ava-timeline-form table.formulario tfoot tr,
+  body.sigaa-ux-ava-active #formAva.sigaa-ux-ava-timeline-form table.formulario tfoot td {
+    width: 100% !important;
+    padding: 0 14px 14px !important;
+    text-align: left !important;
+  }
+
+  body.sigaa-ux-ava-active #formAva.sigaa-ux-ava-timeline-form table.formulario tfoot input[type="submit"] {
+    width: 100% !important;
+    min-height: 44px !important;
+  }
+}

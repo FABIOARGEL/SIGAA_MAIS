@@ -17,8 +17,66 @@ body.sigaa-ux-ava-active form.sigaa-ux-ava-participants-form {
 }
 
 body.sigaa-ux-ava-active form.sigaa-ux-ava-participants-form > br,
+body.sigaa-ux-ava-active form.sigaa-ux-ava-participants-form fieldset > br,
 body.sigaa-ux-ava-active table.participantes.sigaa-ux-ava-participants-legacy {
   display: none !important;
+}
+
+body.sigaa-ux-ava-active form.sigaa-ux-ava-participants-form .descricaoOperacao {
+  margin: 12px 0 !important;
+  padding: 14px 16px !important;
+  background: var(--sigaa-ux-surface) !important;
+  color: var(--sigaa-ux-ink) !important;
+  border: 1px solid var(--sigaa-ux-line) !important;
+  border-radius: var(--sigaa-ux-radius-md) !important;
+  box-shadow: var(--sigaa-ux-shadow-sm) !important;
+  font-family: var(--sigaa-ux-font) !important;
+  font-size: var(--sigaa-ux-size-base) !important;
+  line-height: 1.55 !important;
+  box-sizing: border-box !important;
+}
+
+body.sigaa-ux-ava-active form.sigaa-ux-ava-participants-form table.formAva {
+  display: table !important;
+  width: 100% !important;
+  max-width: 100% !important;
+  margin: 12px 0 0 !important;
+  border-collapse: separate !important;
+  border-spacing: 0 !important;
+  background: var(--sigaa-ux-surface) !important;
+  border: 1px solid var(--sigaa-ux-line) !important;
+  border-radius: var(--sigaa-ux-radius-md) !important;
+  box-shadow: var(--sigaa-ux-shadow-sm) !important;
+  overflow: hidden !important;
+  box-sizing: border-box !important;
+}
+
+body.sigaa-ux-ava-active form.sigaa-ux-ava-participants-form table.formAva th {
+  width: auto !important;
+  padding: 11px 16px !important;
+  text-align: left !important;
+  color: var(--sigaa-ux-muted) !important;
+  font-family: var(--sigaa-ux-font) !important;
+  font-size: var(--sigaa-ux-size-sm) !important;
+  font-weight: 600 !important;
+  border-bottom: 1px solid var(--sigaa-ux-line) !important;
+  white-space: nowrap !important;
+}
+
+body.sigaa-ux-ava-active form.sigaa-ux-ava-participants-form table.formAva td {
+  width: 100% !important;
+  padding: 11px 16px !important;
+  text-align: left !important;
+  color: var(--sigaa-ux-ink) !important;
+  font-family: var(--sigaa-ux-font) !important;
+  font-size: var(--sigaa-ux-size-base) !important;
+  font-weight: 700 !important;
+  border-bottom: 1px solid var(--sigaa-ux-line) !important;
+}
+
+body.sigaa-ux-ava-active form.sigaa-ux-ava-participants-form table.formAva tr:last-child th,
+body.sigaa-ux-ava-active form.sigaa-ux-ava-participants-form table.formAva tr:last-child td {
+  border-bottom: 0 !important;
 }
 
 body.sigaa-ux-ava-active form.sigaa-ux-ava-participants-form > fieldset {
@@ -43,7 +101,7 @@ body.sigaa-ux-ava-active form.sigaa-ux-ava-participants-form > fieldset > legend
   margin: 0 !important;
   padding: 12px 16px !important;
   background: var(--sigaa-ux-brand-950) !important;
-  color: var(--sigaa-ux-surface) !important;
+  color: #ffffff !important;
   border-radius: var(--sigaa-ux-radius-md) !important;
   font-family: var(--sigaa-ux-font) !important;
   font-size: var(--sigaa-ux-size-md)!important;
@@ -127,6 +185,7 @@ body.sigaa-ux-ava-active .sigaa-ux-ava-participant-name-wrap {
 }
 
 body.sigaa-ux-ava-active .sigaa-ux-ava-status-dot {
+  display: inline-block !important;
   flex: 0 0 8px !important;
   width: 8px !important;
   height: 8px !important;
@@ -254,7 +313,7 @@ body.sigaa-ux-ava-active .ui-dialog .ui-dialog-titlebar {
   border: 0 !important;
   border-bottom: 1px solid var(--sigaa-ux-brand-900) !important;
   border-radius: 0 !important;
-  color: var(--sigaa-ux-surface) !important;
+  color: #ffffff !important;
 }
 
 body.sigaa-ux-ava-active .ui-dialog .ui-dialog-titlebar::before,
@@ -272,7 +331,7 @@ body.sigaa-ux-ava-active .ui-dialog .ui-dialog-title {
   font-size: var(--sigaa-ux-size-md) !important;
   font-weight: 700 !important;
   line-height: 1.3 !important;
-  color: var(--sigaa-ux-surface) !important;
+  color: #ffffff !important;
 }
 
 body.sigaa-ux-ava-active .ui-dialog .ui-dialog-titlebar-close {
@@ -289,7 +348,7 @@ body.sigaa-ux-ava-active .ui-dialog .ui-dialog-titlebar-close {
   border-radius: var(--sigaa-ux-radius-sm) !important;
   border: 1px solid rgba(255, 255, 255, 0.25) !important;
   background: rgba(255, 255, 255, 0.12) !important;
-  color: var(--sigaa-ux-surface) !important;
+  color: #ffffff !important;
   text-decoration: none !important;
   text-indent: 0 !important;
   font-size: 0 !important;
@@ -305,7 +364,7 @@ body.sigaa-ux-ava-active .ui-dialog .ui-dialog-titlebar-close:hover {
 }
 
 body.sigaa-ux-ava-active .ui-dialog .ui-dialog-titlebar-close:focus-visible {
-  outline: 2px solid var(--sigaa-ux-surface) !important;
+  outline: 2px solid #ffffff !important;
   outline-offset: 2px !important;
 }
 
@@ -319,7 +378,7 @@ body.sigaa-ux-ava-active .ui-dialog .ui-dialog-titlebar-close .sigaa-ux-icon {
   justify-content: center !important;
   width: 18px !important;
   height: 18px !important;
-  color: var(--sigaa-ux-surface) !important;
+  color: #ffffff !important;
 }
 
 body.sigaa-ux-ava-active .ui-dialog .ui-dialog-titlebar-close .sigaa-ux-icon svg {
@@ -342,6 +401,48 @@ body.sigaa-ux-ava-active #panelPerfilContentDiv {
   box-sizing: border-box !important;
   overflow-y: auto !important;
   overflow-x: hidden !important;
+}
+
+body.sigaa-ux-ava-active .ui-dialog span.linkTurma {
+  margin: 0 0 12px !important;
+  font-family: var(--sigaa-ux-font) !important;
+  font-size: var(--sigaa-ux-size-base) !important;
+  font-weight: 700 !important;
+  color: var(--sigaa-ux-ink) !important;
+  text-align: left !important;
+}
+
+body.sigaa-ux-ava-active #formTurma a.linkTurma {
+  display: block !important;
+  margin: 0 0 8px !important;
+  text-decoration: none !important;
+}
+
+body.sigaa-ux-ava-active #formTurma a.linkTurma > span {
+  display: flex !important;
+  align-items: center !important;
+  width: 100% !important;
+  height: auto !important;
+  min-height: 42px !important;
+  padding: 10px 14px !important;
+  border: 1px solid var(--sigaa-ux-line) !important;
+  border-radius: var(--sigaa-ux-radius-md) !important;
+  background: var(--sigaa-ux-surface-soft) !important;
+  background-image: none !important;
+  color: var(--sigaa-ux-ink) !important;
+  font-family: var(--sigaa-ux-font) !important;
+  font-size: var(--sigaa-ux-size-base) !important;
+  font-weight: 600 !important;
+  line-height: 1.4 !important;
+  overflow: visible !important;
+  box-sizing: border-box !important;
+  transition: background var(--sigaa-ux-transition), border-color var(--sigaa-ux-transition) !important;
+}
+
+body.sigaa-ux-ava-active #formTurma a.linkTurma:hover > span,
+body.sigaa-ux-ava-active #formTurma a.linkTurma:focus-visible > span {
+  background: var(--sigaa-ux-brand-50) !important;
+  border-color: var(--sigaa-ux-brand-200) !important;
 }
 
 body.sigaa-ux-ava-active #basePanelPerfil table {
@@ -378,13 +479,13 @@ body.sigaa-ux-ava-active #basePanelPerfil td:first-child img {
 body.sigaa-ux-ava-active #basePanelPerfil h1 {
   margin: 14px 0 8px 0 !important;
   padding: 7px 10px !important;
-  background: var(--sigaa-ux-brand-50) !important;
-  border-left: 3px solid var(--sigaa-ux-brand-950) !important;
+  background: var(--sigaa-ux-surface-soft) !important;
+  border: 1px solid var(--sigaa-ux-line) !important;
   border-radius: var(--sigaa-ux-radius-xs) !important;
   font-family: var(--sigaa-ux-font) !important;
   font-size: var(--sigaa-ux-size-sm) !important;
   font-weight: 700 !important;
-  color: var(--sigaa-ux-brand-950) !important;
+  color: var(--sigaa-ux-ink) !important;
 }
 
 body.sigaa-ux-ava-active #basePanelPerfil .sigaa-ux-ava-status-dot {
@@ -451,5 +552,25 @@ body.sigaa-ux-ava-active #basePanelPerfil .sigaa-ux-ava-participant-btn {
   body.sigaa-ux-ava-active .sigaa-ux-ava-participant-btn {
     width: 40px !important;
     height: 40px !important;
+  }
+
+  body.sigaa-ux-ava-active form.sigaa-ux-ava-participants-form table.formAva,
+  body.sigaa-ux-ava-active form.sigaa-ux-ava-participants-form table.formAva tbody,
+  body.sigaa-ux-ava-active form.sigaa-ux-ava-participants-form table.formAva tr,
+  body.sigaa-ux-ava-active form.sigaa-ux-ava-participants-form table.formAva th,
+  body.sigaa-ux-ava-active form.sigaa-ux-ava-participants-form table.formAva td {
+    display: block !important;
+    width: 100% !important;
+    box-sizing: border-box !important;
+  }
+
+  body.sigaa-ux-ava-active form.sigaa-ux-ava-participants-form table.formAva th {
+    padding: 10px 14px 2px !important;
+    border-bottom: 0 !important;
+    white-space: normal !important;
+  }
+
+  body.sigaa-ux-ava-active form.sigaa-ux-ava-participants-form table.formAva td {
+    padding: 0 14px 10px !important;
   }
 }

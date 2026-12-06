@@ -117,6 +117,7 @@ window.SigaaUX.AvaDesktopMenu = (() => {
       "formAcoesTurma:botaoPortalDiscente": "Menu Discente",
       "formAcoesTurma:botaoImprimir": "Imprimir",
       "formAcoesTurma:visualizarPaginadas": "Paginadas",
+      "formAcoesTurma:visualizarAulasEmLista": "Em Lista",
       "formAcoesTurma:botaoExibirOpcoes": "Op\u00e7\u00f5es"
     };
     Object.keys(labelMap).forEach((id) => {
@@ -338,7 +339,30 @@ window.SigaaUX.AvaDesktopMenu = (() => {
     else system.appendChild(wrap);
   }
 
+  function decorateUserMenuDropdown(icons) {
+    const painelUsuario = document.getElementById("painel-usuario");
+    const menuUsuario = document.getElementById("menu-usuario");
+    if (!painelUsuario || !menuUsuario || menuUsuario.dataset.sigaaUxDropdownReady === "1") return;
+    menuUsuario.dataset.sigaaUxDropdownReady = "1";
+
+    const specs = [
+      { selector: "li.modulos a", icon: "app" },
+      { selector: "li.caixa-postal a", icon: "mail" },
+      { selector: "li.chamado a", icon: "clipboard" },
+      { selector: "li.ajuda a", icon: "helpCircle" },
+      { selector: "li.menus a", icon: "graduation" },
+      { selector: "li.dados-pessoais a", icon: "shield" }
+    ];
+
+    specs.forEach(({ selector, icon }) => {
+      const link = menuUsuario.querySelector(selector);
+      if (!link || link.querySelector(".sigaa-ux-ava-user-dropdown-icon")) return;
+      link.prepend(icons.makeIcon(icon, "sigaa-ux-ava-user-dropdown-icon"));
+    });
+  }
+
   function buildHeaderUserActions(icons) {
+    decorateUserMenuDropdown(icons);
     const strip = document.querySelector("#cabecalho > div:not(#info-sistema)");
     const menuUsuario = document.querySelector("#menu-usuario");
     if (!strip || !menuUsuario || document.getElementById(USER_ACTIONS_ID)) return;

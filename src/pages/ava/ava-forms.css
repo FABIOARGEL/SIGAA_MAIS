@@ -1,5 +1,5 @@
 /* L. Formulários acadêmicos e editor RichFaces. Os nós JSF permanecem intactos. */
-body.sigaa-ux-ava-active #formAva.sigaa-ux-ava-form-surface {
+body.sigaa-ux-ava-active #formAva.sigaa-ux-ava-form-surface:not(.sigaa-ux-ava-empty-listing-form):not(.sigaa-ux-ava-news-form) {
   position: relative !important;
   max-width: 1200px !important;
   margin: 0 auto !important;
@@ -45,7 +45,7 @@ body.sigaa-ux-ava-active .sigaa-ux-ava-profile-title {
   margin: 0 0 24px !important;
   padding: 0 0 14px !important;
   color: var(--sigaa-ux-brand-950) !important;
-  border-bottom: 2px solid var(--sigaa-ux-brand-200) !important;
+  border-bottom: 1px solid var(--sigaa-ux-brand-200) !important;
   font-family: var(--sigaa-ux-font) !important;
   font-size: var(--sigaa-ux-size-lg)!important;
   font-weight: 700 !important;
@@ -58,14 +58,25 @@ body.sigaa-ux-ava-active .sigaa-ux-ava-profile-title {
 
 body.sigaa-ux-ava-active form.sigaa-ux-ava-form-surface legend .sigaa-ux-ava-profile-icon,
 body.sigaa-ux-ava-active .sigaa-ux-ava-profile-title .sigaa-ux-ava-profile-icon {
+  display: inline-flex !important;
+  align-items: center !important;
+  justify-content: center !important;
   flex: 0 0 28px !important;
   width: 28px !important;
   height: 28px !important;
   padding: 6px !important;
-  color: var(--sigaa-ux-surface) !important;
+  color: #ffffff !important;
   border-radius: 8px !important;
   background: var(--sigaa-ux-brand-950) !important;
   box-sizing: border-box !important;
+}
+
+body.sigaa-ux-ava-active form.sigaa-ux-ava-form-surface legend .sigaa-ux-ava-profile-icon svg,
+body.sigaa-ux-ava-active .sigaa-ux-ava-profile-title .sigaa-ux-ava-profile-icon svg {
+  display: block !important;
+  width: 16px !important;
+  height: 16px !important;
+  flex: 0 0 auto !important;
 }
 
 body.sigaa-ux-ava-active form.sigaa-ux-ava-form-surface ul.form {
@@ -113,7 +124,16 @@ body.sigaa-ux-ava-active form.sigaa-ux-ava-form-surface textarea.sigaa-ux-ava-pr
   outline-offset: 2px !important;
 }
 
-body.sigaa-ux-ava-active form.sigaa-ux-ava-form-surface .mceEditor,
+body.sigaa-ux-ava-active form.sigaa-ux-ava-form-surface .mceEditor {
+  display: block !important;
+  width: 100% !important;
+  max-width: 100% !important;
+  border: 0 !important;
+  background: transparent !important;
+  box-shadow: none !important;
+  box-sizing: border-box !important;
+}
+
 body.sigaa-ux-ava-active form.sigaa-ux-ava-form-surface .mceLayout,
 body.sigaa-ux-ava-active form.sigaa-ux-ava-form-surface table.mceLayout {
   width: 100% !important;
@@ -174,12 +194,15 @@ body.sigaa-ux-ava-active form.sigaa-ux-ava-form-surface .botoes input[type="subm
 
 body.sigaa-ux-ava-active form.sigaa-ux-ava-form-surface .required-items {
   display: block !important;
+  width: 100% !important;
+  max-width: 100% !important;
   text-align: center !important;
   margin-top: 8px !important;
   color: var(--sigaa-ux-muted) !important;
   font-family: var(--sigaa-ux-font) !important;
   font-size: var(--sigaa-ux-size-base)!important;
   line-height: 1.4 !important;
+  box-sizing: border-box !important;
 }
 
 body.sigaa-ux-ava-active form.sigaa-ux-ava-form-surface .obrigatorio,
@@ -203,21 +226,53 @@ body.sigaa-ux-ava-active form.sigaa-ux-ava-form-surface span.required::before {
 }
 
 /* ── Mapa de Frequências (/sigaa/ava/FrequenciaAluno/mapa.jsf) ──────────────── */
-body.sigaa-ux-ava-active form.sigaa-ux-ava-attendance-form .descricaoOperacao {
-  margin: 0 0 22px !important;
-  padding: 16px 18px !important;
+body.sigaa-ux-ava-active #conteudo.sigaa-ux-ava-attendance-page > #scroll-wrapper {
+  padding-bottom: 0 !important;
+}
+
+body.sigaa-ux-ava-active form.sigaa-ux-ava-attendance-form {
+  margin-bottom: 0 !important;
+  padding: 18px 20px !important;
+}
+
+body.sigaa-ux-ava-active form.sigaa-ux-ava-attendance-form legend {
+  margin-bottom: 14px !important;
+  padding-bottom: 10px !important;
+}
+
+body.sigaa-ux-ava-active form.sigaa-ux-ava-attendance-form .descricaoOperacao,
+body.sigaa-ux-ava-active form.sigaa-ux-ava-file-form .descricaoOperacao {
+  clear: both !important;
+  margin: 0 0 16px !important;
+  padding: 12px 16px !important;
   color: var(--sigaa-ux-ink, #1c1c1c) !important;
   border: 1px solid var(--sigaa-ux-brand-200, #d8dcdc) !important;
   border-radius: var(--sigaa-ux-radius-md, 10px) !important;
   background: var(--sigaa-ux-brand-50, #f5f6f6) !important;
-  font-size: var(--sigaa-ux-size-base)!important;
-  line-height: 1.6 !important;
+  font-family: var(--sigaa-ux-font) !important;
+  font-size: var(--sigaa-ux-size-base) !important;
+  line-height: 1.55 !important;
+}
+
+body.sigaa-ux-ava-active form.sigaa-ux-ava-file-form .descricaoOperacao p {
+  margin: 0 0 6px !important;
+  text-indent: 0 !important;
+  font: inherit !important;
+  color: inherit !important;
+}
+
+body.sigaa-ux-ava-active form.sigaa-ux-ava-file-form .descricaoOperacao p:first-child {
+  font-weight: 700 !important;
+}
+
+body.sigaa-ux-ava-active form.sigaa-ux-ava-file-form .descricaoOperacao p:last-child {
+  margin-bottom: 0 !important;
 }
 
 body.sigaa-ux-ava-active form.sigaa-ux-ava-attendance-form table.listing {
   width: 100% !important;
   max-width: 100% !important;
-  margin: 0 0 22px !important;
+  margin: 0 0 14px !important;
   border-collapse: separate !important;
   border-spacing: 0 !important;
   border: 1px solid var(--sigaa-ux-line, #e2e4e4) !important;
@@ -242,13 +297,17 @@ body.sigaa-ux-ava-active form.sigaa-ux-ava-attendance-form table.listing tbody t
   padding: 11px 16px !important;
   color: var(--sigaa-ux-ink, #1c1c1c) !important;
   border-bottom: 1px solid var(--sigaa-ux-line, #e2e4e4) !important;
-  border-right-color: var(--sigaa-ux-line, #e2e4e4) !important;
+  border-right: 0 !important;
   font-size: var(--sigaa-ux-size-base)!important;
   vertical-align: middle !important;
 }
 
 body.sigaa-ux-ava-active form.sigaa-ux-ava-attendance-form table.listing tbody tr:last-child td {
   border-bottom: 0 !important;
+}
+
+body.sigaa-ux-ava-active form.sigaa-ux-ava-attendance-form table.listing tbody tr.linhaPar td {
+  background: var(--sigaa-ux-surface, #ffffff) !important;
 }
 
 body.sigaa-ux-ava-active form.sigaa-ux-ava-attendance-form table.listing tbody tr.linhaImpar td {
@@ -279,20 +338,26 @@ body.sigaa-ux-ava-active form.sigaa-ux-ava-attendance-form .sigaa-ux-ava-status-
 
 body.sigaa-ux-ava-active form.sigaa-ux-ava-attendance-form .botoes-show {
   margin: 0 !important;
-  padding: 16px 18px !important;
+  padding: 12px 14px !important;
   color: var(--sigaa-ux-ink, #1c1c1c) !important;
   border: 1px solid var(--sigaa-ux-line, #e2e4e4) !important;
   border-radius: var(--sigaa-ux-radius-md, 10px) !important;
   background: var(--sigaa-ux-surface-soft, #f7f8f8) !important;
   font-size: var(--sigaa-ux-size-base)!important;
-  line-height: 1.75 !important;
+  line-height: 1.55 !important;
   text-align: left !important;
+}
+
+body.sigaa-ux-ava-active form.sigaa-ux-ava-attendance-form .botoes-show br + br {
+  display: none !important;
 }
 
 @media (max-width: 600px) {
   body.sigaa-ux-ava-active form.sigaa-ux-ava-attendance-form {
-    padding: 18px 14px !important;
+    padding: 14px 12px !important;
     border-radius: 14px !important;
+    max-width: 100% !important;
+    min-width: 0 !important;
   }
 
   body.sigaa-ux-ava-active form.sigaa-ux-ava-attendance-form table.listing thead th,
@@ -320,10 +385,10 @@ body.sigaa-ux-ava-active form.sigaa-ux-ava-attendance-form .botoes-show {
 
 /* Editor de perfil: um único campo visual, mantendo o textarea JSF como origem. */
 body.sigaa-ux-ava-active form.sigaa-ux-ava-profile-form {
-  width: min(100%, 980px) !important;
-  max-width: 1200px !important;
+  width: 100% !important;
+  max-width: 100% !important;
   margin: 0 auto !important;
-  padding: clamp(22px, 4vw, 42px) !important;
+  padding: 24px 28px !important;
   border: 1px solid var(--sigaa-ux-line, #dce7e1) !important;
   border-radius: 22px !important;
   background: var(--sigaa-ux-surface, #fff) !important;
@@ -344,10 +409,10 @@ body.sigaa-ux-ava-active form.sigaa-ux-ava-profile-form legend {
   width: 100% !important;
   align-items: center !important;
   gap: 12px !important;
-  margin: 0 0 32px !important;
-  padding: 0 0 16px !important;
+  margin: 0 0 20px !important;
+  padding: 0 0 14px !important;
   color: var(--sigaa-ux-brand-900, #173b32) !important;
-  border-bottom: 2px solid var(--sigaa-ux-brand-200, #b9d8c8) !important;
+  border-bottom: 1px solid var(--sigaa-ux-brand-200, #b9d8c8) !important;
   font-family: var(--sigaa-ux-font) !important;
   font-size: var(--sigaa-ux-size-lg)!important;
   font-weight: 700 !important;
@@ -358,13 +423,16 @@ body.sigaa-ux-ava-active form.sigaa-ux-ava-profile-form legend {
 
 body.sigaa-ux-ava-active form.sigaa-ux-ava-profile-form ul.form > li {
   display: grid !important;
-  grid-template-columns: minmax(100px, 140px) minmax(0, 1fr) !important;
-  gap: 18px !important;
+  grid-template-columns: minmax(0, 1fr) !important;
+  gap: 8px !important;
   align-items: start !important;
 }
 
 body.sigaa-ux-ava-active form.sigaa-ux-ava-profile-form ul.form > li > label {
-  padding-top: 13px !important;
+  float: none !important;
+  width: auto !important;
+  padding-top: 0 !important;
+  text-align: left !important;
   color: var(--sigaa-ux-ink, #17221d) !important;
   font-size: var(--sigaa-ux-size-md)!important;
   font-weight: 700 !important;
@@ -380,7 +448,19 @@ body.sigaa-ux-ava-active form.sigaa-ux-ava-profile-form:has(.mceLayout) textarea
   display: none !important;
 }
 
-body.sigaa-ux-ava-active form.sigaa-ux-ava-profile-form .mceEditor,
+body.sigaa-ux-ava-active form.sigaa-ux-ava-profile-form .mceEditor {
+  display: block !important;
+  width: 100% !important;
+  max-width: 100% !important;
+  height: auto !important;
+  min-height: 0 !important;
+  max-height: none !important;
+  border: 0 !important;
+  background: transparent !important;
+  box-shadow: none !important;
+  box-sizing: border-box !important;
+}
+
 body.sigaa-ux-ava-active form.sigaa-ux-ava-profile-form .mceLayout,
 body.sigaa-ux-ava-active form.sigaa-ux-ava-profile-form table.mceLayout {
   display: block !important;
@@ -393,7 +473,7 @@ body.sigaa-ux-ava-active form.sigaa-ux-ava-profile-form table.mceLayout {
   border-radius: var(--sigaa-ux-radius-md) !important;
   overflow: hidden !important;
   background: #fff !important;
-  box-shadow: 0 4px 14px rgba(20, 52, 40, .06) !important;
+  box-shadow: 0 2px 8px rgba(20, 52, 40, .05) !important;
   box-sizing: border-box !important;
 }
 
@@ -683,6 +763,14 @@ body.sigaa-ux-ava-active form.sigaa-ux-ava-profile-form .mceSplitButton .mceOpen
   color: var(--sigaa-ux-brand-900, #173b32) !important;
 }
 
+body.sigaa-ux-ava-active form.sigaa-ux-ava-profile-form :is(.mceButton.mceButtonActive, .mceButtonEnabled.mceButtonActive, .mceButton.mceActive, .mceButton[aria-pressed="true"], .mceButton:active, .mceButtonEnabled:active, .mceSplitButton .mceAction.mceButtonActive, .mceSplitButton .mceAction:active) {
+  border-color: var(--sigaa-ux-brand-600, #34785f) !important;
+  background: var(--sigaa-ux-brand-100, #d8ece2) !important;
+  color: var(--sigaa-ux-brand-950, #0f6460) !important;
+  box-shadow: inset 0 2px 4px rgba(15, 100, 96, 0.22) !important;
+  transform: translateY(1px);
+}
+
 body.sigaa-ux-ava-active form.sigaa-ux-ava-profile-form .mceButton img,
 body.sigaa-ux-ava-active form.sigaa-ux-ava-profile-form .mceButtonEnabled img,
 body.sigaa-ux-ava-active form.sigaa-ux-ava-profile-form .mceButtonDisabled img,
@@ -722,8 +810,8 @@ body.sigaa-ux-ava-active form.sigaa-ux-ava-profile-form .mceIframeContainer ifra
 body.sigaa-ux-ava-active form.sigaa-ux-ava-profile-form iframe.sigaa-ux-ava-editor-frame {
   display: block !important;
   width: 100% !important;
-  min-height: 240px !important;
-  height: 240px !important;
+  min-height: 300px !important;
+  height: 300px !important;
   border: 0 !important;
   background: #fff !important;
   box-sizing: border-box !important;
@@ -733,13 +821,13 @@ body.sigaa-ux-ava-active form.sigaa-ux-ava-profile-form .botoes.sigaa-ux-ava-for
   display: flex !important;
   flex-direction: column !important;
   align-items: center !important;
-  gap: 12px !important;
+  gap: 10px !important;
   width: 100% !important;
   max-width: 100% !important;
   height: auto !important;
   overflow: visible !important;
-  margin-top: 24px !important;
-  padding: 20px 0 4px !important;
+  margin-top: 16px !important;
+  padding: 14px 0 0 !important;
   border-top: 1px solid var(--sigaa-ux-line) !important;
   box-sizing: border-box !important;
 }
@@ -1011,9 +1099,76 @@ body.sigaa-ux-ava-active form.sigaa-ux-ava-profile-form .mceSplitButton .mceOpen
   }
 }
 
+body.sigaa-ux-ava-active .mceShadow {
+  display: none !important;
+}
+
+body.sigaa-ux-ava-active .mceMenu,
+body.sigaa-ux-ava-active .mceSplitButtonMenu,
+body.sigaa-ux-ava-active .mceListBoxMenu {
+  overflow-x: hidden !important;
+  overflow-y: auto !important;
+  scrollbar-width: thin !important;
+  scrollbar-color: var(--sigaa-ux-line) transparent !important;
+}
+
+body.sigaa-ux-ava-active .mceMenu a {
+  display: flex !important;
+  align-items: center !important;
+  gap: 10px !important;
+  padding: 7px 12px !important;
+  text-decoration: none !important;
+  font-family: var(--sigaa-ux-font) !important;
+  font-size: var(--sigaa-ux-size-sm) !important;
+}
+
+body.sigaa-ux-ava-active .mceMenu .mceIcon,
+body.sigaa-ux-ava-active .mceMenu .sigaa-ux-ava-menu-icon-host {
+  display: inline-flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  flex: 0 0 18px !important;
+  width: 18px !important;
+  height: 18px !important;
+  background: transparent !important;
+  background-image: none !important;
+  position: static !important;
+}
+
+body.sigaa-ux-ava-active .mceMenu .sigaa-ux-ava-menu-icon {
+  display: block !important;
+  width: 16px !important;
+  height: 16px !important;
+  fill: none !important;
+  stroke: currentColor !important;
+  stroke-width: 1.75 !important;
+  stroke-linecap: round !important;
+  stroke-linejoin: round !important;
+}
+
+body.sigaa-ux-ava-active .mceMenu .sigaa-ux-ava-menu-icon.sigaa-ux-icon-filled {
+  fill: currentColor !important;
+  stroke: none !important;
+}
+
+body.sigaa-ux-ava-active .mceMenu span.mceText {
+  padding: 0 !important;
+  background: transparent !important;
+}
+
 body.sigaa-ux-ava-active #conteudo.sigaa-ux-ava-profile-page {
-  padding: clamp(16px, 3vw, 36px) !important;
+  padding: 16px !important;
   background: linear-gradient(135deg, var(--sigaa-ux-canvas, #f4f8f6), #fff) !important;
+}
+
+@media (max-width: 768px) {
+  body.sigaa-ux-ava-active #conteudo.sigaa-ux-ava-profile-page {
+    padding: 12px 12px 4px !important;
+  }
+
+  body.sigaa-ux-ava-active form.sigaa-ux-ava-profile-form {
+    padding: 16px 14px !important;
+  }
 }
 
 body.sigaa-ux-ava-active .sigaa-ux-ava-profile-title {
@@ -1023,7 +1178,7 @@ body.sigaa-ux-ava-active .sigaa-ux-ava-profile-title {
   margin: 0 0 24px !important;
   padding: 0 0 14px !important;
   color: var(--sigaa-ux-brand-900, #173b32) !important;
-  border-bottom: 2px solid var(--sigaa-ux-brand-200, #b9d8c8) !important;
+  border-bottom: 1px solid var(--sigaa-ux-brand-200, #b9d8c8) !important;
   font-family: var(--sigaa-ux-font) !important;
   font-size: var(--sigaa-ux-size-lg)!important;
   font-weight: 700 !important;
@@ -1033,15 +1188,6 @@ body.sigaa-ux-ava-active .sigaa-ux-ava-profile-title {
 }
 
 body.sigaa-ux-ava-active .sigaa-ux-ava-profile-title::before {
-  content: "" !important;
-  flex: 0 0 8px !important;
-  width: 8px !important;
-  height: 28px !important;
-  border-radius: 999px !important;
-  background: var(--sigaa-ux-brand-600, #34785f) !important;
-}
-
-body.sigaa-ux-ava-active .sigaa-ux-ava-profile-title:has(.sigaa-ux-ava-profile-icon)::before {
   display: none !important;
 }
 
@@ -1163,7 +1309,7 @@ body.sigaa-ux-ava-active #formAva .sigaa-ux-ava-editor {
 }
 
 @media (max-width: 600px) {
-  body.sigaa-ux-ava-active #formAva.sigaa-ux-ava-form-surface {
+  body.sigaa-ux-ava-active #formAva.sigaa-ux-ava-form-surface:not(.sigaa-ux-ava-empty-listing-form):not(.sigaa-ux-ava-news-form) {
     padding: 18px 14px !important;
     border-radius: 14px !important;
   }
@@ -1224,6 +1370,938 @@ body.sigaa-ux-ava-active #formAva .sigaa-ux-ava-editor {
   body.sigaa-ux-ava-active #formAva select,
   body.sigaa-ux-ava-active #formAva textarea {
     width: 100% !important;
+  }
+}
+
+/* Lista de Fóruns da Turma Virtual (/sigaa/ava/ForumTurma/lista.jsf) */
+body.sigaa-ux-ava-active #scroll-wrapper:has(> fieldset.sigaa-ux-ava-forum-fieldset) {
+  display: block !important;
+  width: 100% !important;
+  min-width: 0 !important;
+  max-width: 100% !important;
+  margin: 0 0 var(--sigaa-ux-space-4) !important;
+  padding: 20px 24px !important;
+  border: 1px solid var(--sigaa-ux-line) !important;
+  border-radius: var(--sigaa-ux-radius-lg) !important;
+  background: var(--sigaa-ux-surface) !important;
+  box-shadow: var(--sigaa-ux-shadow-sm) !important;
+  box-sizing: border-box !important;
+}
+
+body.sigaa-ux-ava-active fieldset.sigaa-ux-ava-forum-fieldset {
+  display: block !important;
+  width: 100% !important;
+  min-width: 0 !important;
+  max-width: 100% !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  border: 0 !important;
+  background: transparent !important;
+  box-shadow: none !important;
+  box-sizing: border-box !important;
+}
+
+body.sigaa-ux-ava-active legend.sigaa-ux-ava-forum-legend {
+  float: left !important;
+  display: block !important;
+  width: 100% !important;
+  max-width: 100% !important;
+  margin: 0 0 18px !important;
+  padding: 0 0 12px !important;
+  border: 0 !important;
+  border-bottom: 1px solid var(--sigaa-ux-line) !important;
+  background: transparent !important;
+  color: var(--sigaa-ux-brand-950) !important;
+  font-family: var(--sigaa-ux-font) !important;
+  font-size: var(--sigaa-ux-size-lg) !important;
+  font-weight: 700 !important;
+  line-height: 1.3 !important;
+  box-sizing: border-box !important;
+}
+
+body.sigaa-ux-ava-active form.sigaa-ux-ava-forum-form {
+  clear: both !important;
+}
+
+body.sigaa-ux-ava-active form.sigaa-ux-ava-forum-form > br {
+  display: none !important;
+}
+
+body.sigaa-ux-ava-active p.empty-listing.sigaa-ux-ava-empty-state {
+  clear: both !important;
+  display: flex !important;
+  flex-direction: column !important;
+  align-items: center !important;
+  justify-content: center !important;
+  gap: 12px !important;
+  margin: 0 !important;
+  padding: 36px 20px !important;
+  border: 0 !important;
+  border-radius: var(--sigaa-ux-radius-md) !important;
+  background: transparent !important;
+  color: var(--sigaa-ux-muted) !important;
+  font-family: var(--sigaa-ux-font) !important;
+  font-size: var(--sigaa-ux-size-base) !important;
+  font-weight: 600 !important;
+  font-style: normal !important;
+  line-height: 1.45 !important;
+  text-align: center !important;
+  box-sizing: border-box !important;
+}
+
+body.sigaa-ux-ava-active .sigaa-ux-ava-empty-icon {
+  display: inline-flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  width: 48px !important;
+  height: 48px !important;
+  border-radius: 50% !important;
+  background: var(--sigaa-ux-brand-50) !important;
+  color: var(--sigaa-ux-brand-950) !important;
+}
+
+body.sigaa-ux-ava-active .sigaa-ux-ava-empty-icon svg {
+  width: 24px !important;
+  height: 24px !important;
+  stroke: currentColor !important;
+}
+
+body.sigaa-ux-ava-active form.sigaa-ux-ava-empty-listing-form,
+body.sigaa-ux-ava-active #formAva.sigaa-ux-ava-empty-listing-form {
+  width: min(100%, 980px) !important;
+  max-width: 1200px !important;
+  margin: 0 auto var(--sigaa-ux-space-4) !important;
+  padding: 20px 24px !important;
+  border: 1px solid var(--sigaa-ux-line) !important;
+  border-radius: var(--sigaa-ux-radius-lg) !important;
+  background: var(--sigaa-ux-surface) !important;
+  box-shadow: var(--sigaa-ux-shadow-sm) !important;
+}
+
+@media (max-width: 640px) {
+  body.sigaa-ux-ava-active #scroll-wrapper:has(> fieldset.sigaa-ux-ava-forum-fieldset),
+  body.sigaa-ux-ava-active form.sigaa-ux-ava-news-form,
+  body.sigaa-ux-ava-active form.sigaa-ux-ava-news-show-form,
+  body.sigaa-ux-ava-active form.sigaa-ux-ava-empty-listing-form,
+  body.sigaa-ux-ava-active #formAva.sigaa-ux-ava-empty-listing-form {
+    padding: 16px 14px !important;
+  }
+
+  body.sigaa-ux-ava-active p.empty-listing.sigaa-ux-ava-empty-state {
+    padding: 22px 14px !important;
+  }
+}
+
+/* Visualização de Notícia (/sigaa/ava/NoticiaTurma/mostrar.jsf) */
+body.sigaa-ux-ava-active form.sigaa-ux-ava-news-show-form {
+  display: block !important;
+  width: 100% !important;
+  max-width: 100% !important;
+  margin: 0 0 var(--sigaa-ux-space-4) !important;
+  padding: 20px 24px !important;
+  border: 1px solid var(--sigaa-ux-line) !important;
+  border-radius: var(--sigaa-ux-radius-lg) !important;
+  background: var(--sigaa-ux-surface) !important;
+  box-shadow: var(--sigaa-ux-shadow-sm) !important;
+  box-sizing: border-box !important;
+}
+
+body.sigaa-ux-ava-active fieldset.sigaa-ux-ava-news-show-fieldset {
+  display: block !important;
+  width: 100% !important;
+  min-width: 0 !important;
+  max-width: 100% !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  border: 0 !important;
+  background: transparent !important;
+  box-shadow: none !important;
+  box-sizing: border-box !important;
+}
+
+body.sigaa-ux-ava-active legend.sigaa-ux-ava-news-show-legend {
+  float: left !important;
+  display: block !important;
+  width: 100% !important;
+  max-width: 100% !important;
+  margin: 0 0 16px !important;
+  padding: 0 0 12px !important;
+  border: 0 !important;
+  border-bottom: 1px solid var(--sigaa-ux-line) !important;
+  background: transparent !important;
+  color: var(--sigaa-ux-brand-950) !important;
+  font-family: var(--sigaa-ux-font) !important;
+  font-size: var(--sigaa-ux-size-lg) !important;
+  font-weight: 700 !important;
+  line-height: 1.3 !important;
+  box-sizing: border-box !important;
+}
+
+body.sigaa-ux-ava-active form.sigaa-ux-ava-news-show-form ul.sigaa-ux-ava-news-show-list {
+  clear: both !important;
+  display: block !important;
+  width: 100% !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  list-style: none !important;
+}
+
+body.sigaa-ux-ava-active form.sigaa-ux-ava-news-show-form ul.sigaa-ux-ava-news-show-list > li {
+  display: grid !important;
+  grid-template-columns: 110px minmax(0, 1fr) !important;
+  gap: 12px !important;
+  align-items: baseline !important;
+  width: 100% !important;
+  padding: 12px 0 !important;
+  border-bottom: 1px solid var(--sigaa-ux-line) !important;
+  box-sizing: border-box !important;
+}
+
+body.sigaa-ux-ava-active form.sigaa-ux-ava-news-show-form ul.sigaa-ux-ava-news-show-list > li:has(table) {
+  display: block !important;
+  width: 100% !important;
+  border-bottom: 0 !important;
+  padding-bottom: 4px !important;
+}
+
+body.sigaa-ux-ava-active form.sigaa-ux-ava-news-show-form ul.sigaa-ux-ava-news-show-list > li > label {
+  float: none !important;
+  width: auto !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  color: var(--sigaa-ux-muted) !important;
+  font-family: var(--sigaa-ux-font) !important;
+  font-size: var(--sigaa-ux-size-sm) !important;
+  font-weight: 700 !important;
+  line-height: 1.55 !important;
+  text-align: left !important;
+}
+
+body.sigaa-ux-ava-active form.sigaa-ux-ava-news-show-form ul.sigaa-ux-ava-news-show-list > li > span,
+body.sigaa-ux-ava-active form.sigaa-ux-ava-news-show-form ul.sigaa-ux-ava-news-show-list td.conteudoNoticia > div {
+  margin: 0 !important;
+  padding: 0 !important;
+  color: var(--sigaa-ux-ink) !important;
+  font-family: var(--sigaa-ux-font) !important;
+  font-size: var(--sigaa-ux-size-base) !important;
+  line-height: 1.55 !important;
+}
+
+body.sigaa-ux-ava-active form.sigaa-ux-ava-news-show-form ul.sigaa-ux-ava-news-show-list table,
+body.sigaa-ux-ava-active form.sigaa-ux-ava-news-show-form ul.sigaa-ux-ava-news-show-list tbody {
+  display: block !important;
+  width: 100% !important;
+  border: 0 !important;
+  background: transparent !important;
+}
+
+body.sigaa-ux-ava-active form.sigaa-ux-ava-news-show-form ul.sigaa-ux-ava-news-show-list tr {
+  display: grid !important;
+  grid-template-columns: 110px minmax(0, 1fr) !important;
+  gap: 12px !important;
+  align-items: baseline !important;
+  width: 100% !important;
+  background: transparent !important;
+}
+
+body.sigaa-ux-ava-active form.sigaa-ux-ava-news-show-form ul.sigaa-ux-ava-news-show-list th {
+  display: block !important;
+  width: auto !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  border: 0 !important;
+  background: transparent !important;
+  color: var(--sigaa-ux-muted) !important;
+  font-family: var(--sigaa-ux-font) !important;
+  font-size: var(--sigaa-ux-size-sm) !important;
+  font-weight: 700 !important;
+  line-height: 1.55 !important;
+  text-align: left !important;
+}
+
+body.sigaa-ux-ava-active form.sigaa-ux-ava-news-show-form ul.sigaa-ux-ava-news-show-list td.conteudoNoticia {
+  display: block !important;
+  width: 100% !important;
+  min-width: 0 !important;
+  padding: 0 !important;
+  border: 0 !important;
+  background: transparent !important;
+}
+
+body.sigaa-ux-ava-active ul.sigaa-ux-ava-news-show-list td.conteudoNoticia p {
+  margin: 0 0 10px !important;
+}
+
+body.sigaa-ux-ava-active ul.sigaa-ux-ava-news-show-list td.conteudoNoticia p:last-child {
+  margin-bottom: 0 !important;
+}
+
+body.sigaa-ux-ava-active form.sigaa-ux-ava-news-show-form .botoes-show {
+  display: flex !important;
+  justify-content: center !important;
+  margin-top: 16px !important;
+  padding-top: 16px !important;
+  border-top: 1px solid var(--sigaa-ux-line) !important;
+}
+
+body.sigaa-ux-ava-active form.sigaa-ux-ava-news-show-form .botoes-show input[type="submit"] {
+  min-width: 120px !important;
+  min-height: 40px !important;
+  padding: 8px 18px !important;
+  border: 1px solid var(--sigaa-ux-line) !important;
+  border-radius: var(--sigaa-ux-radius-md) !important;
+  background: var(--sigaa-ux-surface) !important;
+  color: var(--sigaa-ux-ink) !important;
+  font-family: var(--sigaa-ux-font) !important;
+  font-size: var(--sigaa-ux-size-sm) !important;
+  font-weight: 600 !important;
+  cursor: pointer !important;
+}
+
+body.sigaa-ux-ava-active form.sigaa-ux-ava-news-show-form .botoes-show input[type="submit"]:hover {
+  background: var(--sigaa-ux-surface-soft) !important;
+}
+
+@media (max-width: 640px) {
+  body.sigaa-ux-ava-active form.sigaa-ux-ava-news-show-form ul.sigaa-ux-ava-news-show-list > li,
+  body.sigaa-ux-ava-active form.sigaa-ux-ava-news-show-form ul.sigaa-ux-ava-news-show-list tr {
+    grid-template-columns: minmax(0, 1fr) !important;
+    gap: 4px !important;
+  }
+
+  body.sigaa-ux-ava-active form.sigaa-ux-ava-news-show-form .botoes-show input[type="submit"] {
+    width: 100% !important;
+    min-height: 44px !important;
+  }
+}
+
+/* Lista de Notícias da Turma Virtual (/sigaa/ava/NoticiaTurma/listar.jsf) */
+body.sigaa-ux-ava-active form.sigaa-ux-ava-news-form {
+  display: block !important;
+  width: min(100%, 980px) !important;
+  max-width: 1200px !important;
+  margin: 0 auto var(--sigaa-ux-space-4) !important;
+  padding: 20px 24px !important;
+  border: 1px solid var(--sigaa-ux-line) !important;
+  border-radius: var(--sigaa-ux-radius-lg) !important;
+  background: var(--sigaa-ux-surface) !important;
+  box-shadow: var(--sigaa-ux-shadow-sm) !important;
+  box-sizing: border-box !important;
+}
+
+body.sigaa-ux-ava-active fieldset.sigaa-ux-ava-news-fieldset,
+body.sigaa-ux-ava-active form.sigaa-ux-ava-empty-listing-form > fieldset {
+  display: block !important;
+  width: 100% !important;
+  min-width: 0 !important;
+  max-width: 100% !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  border: 0 !important;
+  border-radius: 0 !important;
+  background: transparent !important;
+  box-shadow: none !important;
+  box-sizing: border-box !important;
+}
+
+body.sigaa-ux-ava-active legend.sigaa-ux-ava-news-legend,
+body.sigaa-ux-ava-active form.sigaa-ux-ava-news-form legend.sigaa-ux-ava-news-legend,
+body.sigaa-ux-ava-active form.sigaa-ux-ava-empty-listing-form > fieldset > legend {
+  float: left !important;
+  display: block !important;
+  width: 100% !important;
+  max-width: 100% !important;
+  margin: 0 0 14px !important;
+  padding: 0 0 12px !important;
+  border: 0 !important;
+  border-bottom: 1px solid var(--sigaa-ux-line) !important;
+  background: transparent !important;
+  color: var(--sigaa-ux-brand-950) !important;
+  font-family: var(--sigaa-ux-font) !important;
+  font-size: var(--sigaa-ux-size-lg) !important;
+  font-weight: 700 !important;
+  line-height: 1.3 !important;
+  box-sizing: border-box !important;
+}
+
+body.sigaa-ux-ava-active .sigaa-ux-ava-news-legend-bar {
+  clear: both !important;
+  display: flex !important;
+  align-items: center !important;
+  gap: 8px !important;
+  width: 100% !important;
+  margin: 0 0 8px !important;
+  padding: 0 0 8px !important;
+  border: 0 !important;
+  background: transparent !important;
+  color: var(--sigaa-ux-muted) !important;
+  font-family: var(--sigaa-ux-font) !important;
+  font-size: var(--sigaa-ux-size-sm) !important;
+  font-weight: 600 !important;
+  text-align: left !important;
+  box-sizing: border-box !important;
+}
+
+body.sigaa-ux-ava-active table.listing.sigaa-ux-ava-news-table {
+  width: 100% !important;
+  border-collapse: collapse !important;
+  border: 1px solid var(--sigaa-ux-line) !important;
+  border-radius: var(--sigaa-ux-radius-md) !important;
+  overflow: hidden !important;
+  background: var(--sigaa-ux-surface) !important;
+  box-sizing: border-box !important;
+}
+
+body.sigaa-ux-ava-active table.listing.sigaa-ux-ava-news-table thead th {
+  padding: 10px 14px !important;
+  background: var(--sigaa-ux-surface-soft) !important;
+  color: var(--sigaa-ux-ink) !important;
+  border: 0 !important;
+  border-bottom: 1px solid var(--sigaa-ux-line) !important;
+  font-family: var(--sigaa-ux-font) !important;
+  font-size: var(--sigaa-ux-size-sm) !important;
+  font-weight: 700 !important;
+  text-align: left !important;
+}
+
+body.sigaa-ux-ava-active table.listing.sigaa-ux-ava-news-table thead th p {
+  margin: 0 !important;
+  padding: 0 !important;
+  font: inherit !important;
+  color: inherit !important;
+}
+
+body.sigaa-ux-ava-active table.listing.sigaa-ux-ava-news-table tbody tr,
+body.sigaa-ux-ava-active table.listing.sigaa-ux-ava-news-table tbody tr.even,
+body.sigaa-ux-ava-active table.listing.sigaa-ux-ava-news-table tbody tr.odd,
+body.sigaa-ux-ava-active table.listing.sigaa-ux-ava-news-table tbody tr.linhaPar,
+body.sigaa-ux-ava-active table.listing.sigaa-ux-ava-news-table tbody tr.linhaImpar {
+  background: var(--sigaa-ux-surface) !important;
+}
+
+body.sigaa-ux-ava-active table.listing.sigaa-ux-ava-news-table tbody td {
+  padding: 12px 14px !important;
+  background: var(--sigaa-ux-surface) !important;
+  color: var(--sigaa-ux-ink) !important;
+  border: 0 !important;
+  border-bottom: 1px solid var(--sigaa-ux-line) !important;
+  font-family: var(--sigaa-ux-font) !important;
+  font-size: var(--sigaa-ux-size-base) !important;
+  font-weight: 400 !important;
+  vertical-align: middle !important;
+}
+
+body.sigaa-ux-ava-active table.listing.sigaa-ux-ava-news-table tbody tr:last-child td {
+  border-bottom: 0 !important;
+}
+
+body.sigaa-ux-ava-active table.listing.sigaa-ux-ava-news-table tbody tr:hover td {
+  background: var(--sigaa-ux-surface-soft) !important;
+}
+
+body.sigaa-ux-ava-active table.listing.sigaa-ux-ava-news-table tbody td.first {
+  font-weight: 600 !important;
+}
+
+body.sigaa-ux-ava-active table.listing.sigaa-ux-ava-news-table tbody td.width75 {
+  width: 110px !important;
+  white-space: nowrap !important;
+  color: var(--sigaa-ux-muted) !important;
+}
+
+body.sigaa-ux-ava-active table.listing.sigaa-ux-ava-eval-table tbody td.width120 {
+  width: 100px !important;
+  white-space: nowrap !important;
+  text-align: left !important;
+  color: var(--sigaa-ux-muted) !important;
+}
+
+body.sigaa-ux-ava-active table.listing.sigaa-ux-ava-news-table tbody td.icon {
+  width: 56px !important;
+  text-align: right !important;
+}
+
+body.sigaa-ux-ava-active table.listing.sigaa-ux-ava-ref-table a[hidden] {
+  display: none !important;
+}
+
+body.sigaa-ux-ava-active table.listing.sigaa-ux-ava-ref-table tbody td,
+body.sigaa-ux-ava-active table.listing.sigaa-ux-ava-file-table tbody td {
+  border-left: 0 !important;
+  overflow-wrap: anywhere !important;
+}
+
+body.sigaa-ux-ava-active table.listing.sigaa-ux-ava-file-table thead th:last-child {
+  width: 56px !important;
+  text-align: right !important;
+}
+
+body.sigaa-ux-ava-active #formAva a.sigaa-ux-ava-file-title-link,
+body.sigaa-ux-ava-active a.sigaa-ux-ava-file-title-link {
+  color: var(--sigaa-ux-brand-950) !important;
+  font-weight: 600 !important;
+  text-decoration: none !important;
+}
+
+body.sigaa-ux-ava-active #formAva a.sigaa-ux-ava-file-title-link:hover,
+body.sigaa-ux-ava-active a.sigaa-ux-ava-file-title-link:hover {
+  color: var(--sigaa-ux-brand-900) !important;
+  text-decoration: underline !important;
+}
+
+body.sigaa-ux-ava-active form.sigaa-ux-ava-file-form .sigaa-ux-ava-news-legend-bar {
+  justify-content: space-between !important;
+  flex-wrap: wrap !important;
+  gap: 10px !important;
+  margin: 0 0 14px !important;
+  padding: 0 !important;
+}
+
+body.sigaa-ux-ava-active #formAva a.sigaa-ux-ava-download-all,
+body.sigaa-ux-ava-active a.sigaa-ux-ava-download-all {
+  display: inline-flex !important;
+  align-items: center !important;
+  gap: 6px !important;
+  padding: 7px 14px !important;
+  border-radius: var(--sigaa-ux-radius-md) !important;
+  background: var(--sigaa-ux-brand-950) !important;
+  color: #ffffff !important;
+  font-family: var(--sigaa-ux-font) !important;
+  font-size: var(--sigaa-ux-size-sm) !important;
+  font-weight: 600 !important;
+  line-height: 1.2 !important;
+  text-decoration: none !important;
+  transition: background 0.15s ease !important;
+}
+
+body.sigaa-ux-ava-active #formAva a.sigaa-ux-ava-download-all:hover,
+body.sigaa-ux-ava-active a.sigaa-ux-ava-download-all:hover {
+  background: var(--sigaa-ux-brand-900) !important;
+  color: #ffffff !important;
+  text-decoration: none !important;
+}
+
+body.sigaa-ux-ava-active #formAva a.sigaa-ux-ava-download-all .sigaa-ux-ava-news-svg,
+body.sigaa-ux-ava-active a.sigaa-ux-ava-download-all .sigaa-ux-ava-news-svg {
+  display: inline-flex !important;
+  align-items: center !important;
+  color: #ffffff !important;
+}
+
+body.sigaa-ux-ava-active .sigaa-ux-ava-file-legend-item {
+  display: inline-flex !important;
+  align-items: center !important;
+  gap: 8px !important;
+  color: var(--sigaa-ux-muted) !important;
+}
+
+/* Visualização de Referência (/sigaa/ava/IndicacaoReferencia/mostrar.jsf) */
+body.sigaa-ux-ava-active #conteudo:has(form.sigaa-ux-ava-ref-show-form) > #scroll-wrapper {
+  padding-bottom: 0 !important;
+}
+
+body.sigaa-ux-ava-active form.sigaa-ux-ava-ref-show-form {
+  width: 100% !important;
+  max-width: 1200px !important;
+  margin: 0 !important;
+  padding: 18px 20px !important;
+}
+
+body.sigaa-ux-ava-active form.sigaa-ux-ava-ref-show-form table.sigaa-ux-ava-ref-meta-table {
+  width: 100% !important;
+  margin: 0 0 18px !important;
+  border-collapse: collapse !important;
+  border: 1px solid var(--sigaa-ux-line) !important;
+  border-radius: var(--sigaa-ux-radius-md) !important;
+  overflow: hidden !important;
+  background: var(--sigaa-ux-surface) !important;
+}
+
+body.sigaa-ux-ava-active form.sigaa-ux-ava-ref-show-form table.sigaa-ux-ava-ref-meta-table th,
+body.sigaa-ux-ava-active form.sigaa-ux-ava-ref-show-form table.sigaa-ux-ava-ref-meta-table td {
+  padding: 10px 14px !important;
+  border-bottom: 1px solid var(--sigaa-ux-line) !important;
+  font-family: var(--sigaa-ux-font) !important;
+  font-size: var(--sigaa-ux-size-base) !important;
+  text-align: left !important;
+  vertical-align: top !important;
+}
+
+body.sigaa-ux-ava-active form.sigaa-ux-ava-ref-show-form table.sigaa-ux-ava-ref-meta-table tr:last-child th,
+body.sigaa-ux-ava-active form.sigaa-ux-ava-ref-show-form table.sigaa-ux-ava-ref-meta-table tr:last-child td {
+  border-bottom: 0 !important;
+}
+
+body.sigaa-ux-ava-active form.sigaa-ux-ava-ref-show-form table.sigaa-ux-ava-ref-meta-table th {
+  width: 140px !important;
+  color: var(--sigaa-ux-muted) !important;
+  font-weight: 600 !important;
+  background: transparent !important;
+}
+
+body.sigaa-ux-ava-active form.sigaa-ux-ava-ref-show-form table.sigaa-ux-ava-ref-meta-table td {
+  color: var(--sigaa-ux-ink) !important;
+}
+
+body.sigaa-ux-ava-active form.sigaa-ux-ava-ref-show-form table.sigaa-ux-ava-ref-meta-table td > span,
+body.sigaa-ux-ava-active form.sigaa-ux-ava-ref-show-form table.sigaa-ux-ava-ref-meta-table td > div {
+  padding-left: 0 !important;
+}
+
+body.sigaa-ux-ava-active form.sigaa-ux-ava-ref-show-form table.sigaa-ux-ava-ref-meta-table a[hidden] {
+  display: none !important;
+}
+
+body.sigaa-ux-ava-active form.sigaa-ux-ava-ref-show-form ul.form,
+body.sigaa-ux-ava-active form.sigaa-ux-ava-ref-show-form ul.form > li {
+  display: block !important;
+  grid-template-columns: none !important;
+  border: 0 !important;
+  background: transparent !important;
+}
+
+body.sigaa-ux-ava-active form.sigaa-ux-ava-ref-show-form table.formulario,
+body.sigaa-ux-ava-active form.sigaa-ux-ava-ref-show-form table.formulario > tbody > tr > td,
+body.sigaa-ux-ava-active form.sigaa-ux-ava-ref-show-form table.subformulario > tbody > tr > td {
+  width: 100% !important;
+  max-width: 100% !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  border: 0 !important;
+  background: transparent !important;
+  box-shadow: none !important;
+}
+
+body.sigaa-ux-ava-active form.sigaa-ux-ava-ref-show-form table.formulario > caption {
+  display: none !important;
+}
+
+body.sigaa-ux-ava-active form.sigaa-ux-ava-ref-show-form table.subformulario {
+  width: 100% !important;
+  margin: 0 0 16px !important;
+  border: 0 !important;
+  background: transparent !important;
+}
+
+body.sigaa-ux-ava-active form.sigaa-ux-ava-ref-show-form table.subformulario > caption {
+  display: block !important;
+  width: 100% !important;
+  margin: 0 0 10px !important;
+  padding: 10px 14px !important;
+  background: var(--sigaa-ux-brand-950) !important;
+  color: #ffffff !important;
+  border: 0 !important;
+  border-radius: var(--sigaa-ux-radius-md) !important;
+  font-family: var(--sigaa-ux-font) !important;
+  font-size: var(--sigaa-ux-size-sm) !important;
+  font-weight: 700 !important;
+  text-align: left !important;
+  box-sizing: border-box !important;
+}
+
+body.sigaa-ux-ava-active form.sigaa-ux-ava-ref-show-form table.sigaa-ux-ava-ref-data-table {
+  width: 100% !important;
+  border-collapse: collapse !important;
+  border: 1px solid var(--sigaa-ux-line) !important;
+  border-radius: var(--sigaa-ux-radius-md) !important;
+  overflow: hidden !important;
+  background: var(--sigaa-ux-surface) !important;
+}
+
+body.sigaa-ux-ava-active form.sigaa-ux-ava-ref-show-form table.sigaa-ux-ava-ref-data-table thead th {
+  padding: 10px 12px !important;
+  background: var(--sigaa-ux-surface-soft) !important;
+  color: var(--sigaa-ux-ink) !important;
+  border: 0 !important;
+  border-bottom: 1px solid var(--sigaa-ux-line) !important;
+  font-family: var(--sigaa-ux-font) !important;
+  font-size: var(--sigaa-ux-size-sm) !important;
+  font-weight: 700 !important;
+  text-align: left !important;
+}
+
+body.sigaa-ux-ava-active form.sigaa-ux-ava-ref-show-form table.sigaa-ux-ava-ref-data-table thead th p {
+  margin: 0 !important;
+  font: inherit !important;
+  color: inherit !important;
+}
+
+body.sigaa-ux-ava-active form.sigaa-ux-ava-ref-show-form table.sigaa-ux-ava-ref-data-table tbody td {
+  padding: 10px 12px !important;
+  border: 0 !important;
+  border-bottom: 1px solid var(--sigaa-ux-line) !important;
+  color: var(--sigaa-ux-ink) !important;
+  font-family: var(--sigaa-ux-font) !important;
+  font-size: var(--sigaa-ux-size-sm) !important;
+  vertical-align: middle !important;
+}
+
+body.sigaa-ux-ava-active form.sigaa-ux-ava-ref-show-form table.sigaa-ux-ava-ref-data-table tbody tr:last-child td {
+  border-bottom: 0 !important;
+}
+
+body.sigaa-ux-ava-active form.sigaa-ux-ava-ref-show-form table.sigaa-ux-ava-ref-data-table tbody td.sigaa-ux-ava-ref-available {
+  color: var(--sigaa-ux-success) !important;
+  font-weight: 700 !important;
+}
+
+body.sigaa-ux-ava-active form.sigaa-ux-ava-ref-show-form .botoes-show {
+  margin: 12px 0 0 !important;
+  padding: 0 !important;
+  border: 0 !important;
+  background: transparent !important;
+  box-shadow: none !important;
+  text-align: left !important;
+}
+
+body.sigaa-ux-ava-active form.sigaa-ux-ava-ref-show-form .botoes-show input[type="submit"] {
+  min-height: 40px !important;
+  padding: 8px 18px !important;
+  border: 1px solid var(--sigaa-ux-line) !important;
+  border-radius: var(--sigaa-ux-radius-md) !important;
+  background: var(--sigaa-ux-surface-soft) !important;
+  color: var(--sigaa-ux-ink) !important;
+  font-family: var(--sigaa-ux-font) !important;
+  font-size: var(--sigaa-ux-size-base) !important;
+  font-weight: 600 !important;
+  cursor: pointer !important;
+}
+
+@media (max-width: 640px) {
+  body.sigaa-ux-ava-active form.sigaa-ux-ava-ref-show-form {
+    padding: 16px 14px !important;
+  }
+
+  body.sigaa-ux-ava-active form.sigaa-ux-ava-ref-show-form table.sigaa-ux-ava-ref-meta-table,
+  body.sigaa-ux-ava-active form.sigaa-ux-ava-ref-show-form table.sigaa-ux-ava-ref-meta-table tbody,
+  body.sigaa-ux-ava-active form.sigaa-ux-ava-ref-show-form table.sigaa-ux-ava-ref-meta-table tr,
+  body.sigaa-ux-ava-active form.sigaa-ux-ava-ref-show-form table.sigaa-ux-ava-ref-meta-table th,
+  body.sigaa-ux-ava-active form.sigaa-ux-ava-ref-show-form table.sigaa-ux-ava-ref-meta-table td {
+    display: block !important;
+    width: 100% !important;
+    box-sizing: border-box !important;
+  }
+
+  body.sigaa-ux-ava-active form.sigaa-ux-ava-ref-show-form table.sigaa-ux-ava-ref-meta-table th {
+    padding: 8px 12px 2px !important;
+    border-bottom: 0 !important;
+  }
+
+  body.sigaa-ux-ava-active form.sigaa-ux-ava-ref-show-form table.sigaa-ux-ava-ref-meta-table td {
+    padding: 2px 12px 10px !important;
+  }
+
+  body.sigaa-ux-ava-active form.sigaa-ux-ava-ref-show-form table.sigaa-ux-ava-ref-data-table,
+  body.sigaa-ux-ava-active form.sigaa-ux-ava-ref-show-form table.sigaa-ux-ava-ref-data-table tbody {
+    display: block !important;
+    width: 100% !important;
+    border: 0 !important;
+    background: transparent !important;
+  }
+
+  body.sigaa-ux-ava-active form.sigaa-ux-ava-ref-show-form table.sigaa-ux-ava-ref-data-table thead {
+    display: none !important;
+  }
+
+  body.sigaa-ux-ava-active form.sigaa-ux-ava-ref-show-form table.sigaa-ux-ava-ref-data-table tbody tr {
+    display: block !important;
+    margin-bottom: 10px !important;
+    border: 1px solid var(--sigaa-ux-line) !important;
+    border-radius: var(--sigaa-ux-radius-md) !important;
+    background: var(--sigaa-ux-surface) !important;
+    overflow: hidden !important;
+  }
+
+  body.sigaa-ux-ava-active form.sigaa-ux-ava-ref-show-form table.sigaa-ux-ava-ref-data-table tbody td {
+    display: flex !important;
+    align-items: center !important;
+    justify-content: space-between !important;
+    gap: 10px !important;
+    width: 100% !important;
+    padding: 8px 12px !important;
+    text-align: right !important;
+    box-sizing: border-box !important;
+  }
+
+  body.sigaa-ux-ava-active form.sigaa-ux-ava-ref-show-form table.sigaa-ux-ava-ref-data-table tbody td::before {
+    content: attr(data-label) !important;
+    font-size: var(--sigaa-ux-size-xs) !important;
+    font-weight: 700 !important;
+    color: var(--sigaa-ux-muted) !important;
+    text-align: left !important;
+  }
+
+  body.sigaa-ux-ava-active form.sigaa-ux-ava-ref-show-form .botoes-show input[type="submit"] {
+    width: 100% !important;
+    min-height: 44px !important;
+  }
+}
+
+body.sigaa-ux-ava-active .sigaa-ux-ava-view-action {
+  display: inline-flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  width: 34px !important;
+  height: 34px !important;
+  border: 1px solid var(--sigaa-ux-line) !important;
+  border-radius: var(--sigaa-ux-radius-sm) !important;
+  background: var(--sigaa-ux-surface) !important;
+  color: var(--sigaa-ux-brand-950) !important;
+  text-decoration: none !important;
+  box-sizing: border-box !important;
+}
+
+body.sigaa-ux-ava-active .sigaa-ux-ava-view-action:hover {
+  background: var(--sigaa-ux-brand-50) !important;
+  border-color: var(--sigaa-ux-brand-950) !important;
+}
+
+body.sigaa-ux-ava-active .sigaa-ux-ava-news-svg,
+body.sigaa-ux-ava-active .sigaa-ux-ava-news-svg svg {
+  display: inline-flex !important;
+  width: 16px !important;
+  height: 16px !important;
+  color: currentColor !important;
+  stroke: currentColor !important;
+}
+
+@media (max-width: 640px) {
+  body.sigaa-ux-ava-active table.listing.sigaa-ux-ava-news-table,
+  body.sigaa-ux-ava-active table.listing.sigaa-ux-ava-news-table tbody {
+    display: block !important;
+    width: 100% !important;
+    border: 0 !important;
+    background: transparent !important;
+    box-shadow: none !important;
+  }
+
+  body.sigaa-ux-ava-active table.listing.sigaa-ux-ava-news-table thead {
+    display: none !important;
+  }
+
+  body.sigaa-ux-ava-active table.listing.sigaa-ux-ava-news-table tbody tr {
+    display: block !important;
+    margin-bottom: 10px !important;
+    padding: 12px !important;
+    border: 1px solid var(--sigaa-ux-line) !important;
+    border-radius: var(--sigaa-ux-radius-md) !important;
+    background: var(--sigaa-ux-surface) !important;
+  }
+
+  body.sigaa-ux-ava-active table.listing.sigaa-ux-ava-news-table tbody tr:last-child {
+    margin-bottom: 0 !important;
+  }
+
+  body.sigaa-ux-ava-active table.listing.sigaa-ux-ava-news-table tbody td,
+  body.sigaa-ux-ava-active table.listing.sigaa-ux-ava-news-table tbody td.width75,
+  body.sigaa-ux-ava-active table.listing.sigaa-ux-ava-eval-table tbody td.width120,
+  body.sigaa-ux-ava-active table.listing.sigaa-ux-ava-news-table tbody td.icon,
+  body.sigaa-ux-ava-active table.listing.sigaa-ux-ava-ref-table tbody td[style],
+  body.sigaa-ux-ava-active table.listing.sigaa-ux-ava-file-table tbody td[style],
+  body.sigaa-ux-ava-active table.listing.sigaa-ux-ava-eval-table tbody td[style] {
+    display: flex !important;
+    align-items: center !important;
+    justify-content: space-between !important;
+    gap: 10px !important;
+    width: 100% !important;
+    min-width: 100% !important;
+    padding: 4px 0 !important;
+    border: 0 !important;
+    background: transparent !important;
+    text-align: right !important;
+    box-sizing: border-box !important;
+  }
+
+  body.sigaa-ux-ava-active table.listing.sigaa-ux-ava-news-table tbody td::before {
+    content: attr(data-label);
+    flex: 0 0 auto !important;
+    color: var(--sigaa-ux-muted) !important;
+    font-size: var(--sigaa-ux-size-sm) !important;
+    font-weight: 600 !important;
+    text-align: left !important;
+    white-space: nowrap !important;
+  }
+
+  body.sigaa-ux-ava-active .sigaa-ux-ava-view-action {
+    flex: 0 0 auto !important;
+    width: 44px !important;
+    height: 44px !important;
+  }
+
+  body.sigaa-ux-ava-active .sigaa-ux-ava-download-all {
+    min-height: 40px !important;
+  }
+
+  body.sigaa-ux-ava-active #formAva a.sigaa-ux-ava-file-title-link,
+  body.sigaa-ux-ava-active a.sigaa-ux-ava-file-title-link {
+    display: inline-flex !important;
+    align-items: center !important;
+    justify-content: flex-end !important;
+    min-height: 38px !important;
+    text-align: right !important;
+  }
+}
+
+/* Estatísticas da Turma (/sigaa/ava/estatisticas.jsf) */
+body.sigaa-ux-ava-active form.sigaa-ux-ava-stats-form {
+  display: block !important;
+  width: min(100%, 980px) !important;
+  max-width: 1200px !important;
+  margin: 0 auto var(--sigaa-ux-space-4) !important;
+  padding: 20px 24px !important;
+  border: 1px solid var(--sigaa-ux-line) !important;
+  border-radius: var(--sigaa-ux-radius-lg) !important;
+  background: var(--sigaa-ux-surface) !important;
+  box-shadow: var(--sigaa-ux-shadow-sm) !important;
+  box-sizing: border-box !important;
+}
+
+body.sigaa-ux-ava-active form.sigaa-ux-ava-stats-form legend.sigaa-ux-ava-stats-legend {
+  float: none !important;
+  margin: 0 0 16px !important;
+  padding: 0 0 12px !important;
+}
+
+body.sigaa-ux-ava-active form.sigaa-ux-ava-stats-form center {
+  display: block !important;
+  width: 100% !important;
+  margin: 0 !important;
+  text-align: center !important;
+}
+
+body.sigaa-ux-ava-active .sigaa-ux-ava-stats-chart {
+  display: flex !important;
+  justify-content: center !important;
+  align-items: center !important;
+  width: 100% !important;
+  max-width: 100% !important;
+  padding: 12px !important;
+  border: 1px solid var(--sigaa-ux-line) !important;
+  border-radius: var(--sigaa-ux-radius-md) !important;
+  background: #ffffff !important;
+  box-sizing: border-box !important;
+  overflow: hidden !important;
+}
+
+body.sigaa-ux-ava-active img.sigaa-ux-ava-stats-img {
+  display: block !important;
+  width: 100% !important;
+  max-width: 650px !important;
+  height: auto !important;
+  aspect-ratio: 650 / 400 !important;
+  object-fit: contain !important;
+  margin: 0 auto !important;
+  border: 0 !important;
+  border-radius: var(--sigaa-ux-radius-sm) !important;
+}
+
+@media (max-width: 640px) {
+  body.sigaa-ux-ava-active form.sigaa-ux-ava-stats-form {
+    padding: 16px 14px !important;
+  }
+
+  body.sigaa-ux-ava-active .sigaa-ux-ava-stats-chart {
+    padding: 8px !important;
   }
 }
 
