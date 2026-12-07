@@ -11,6 +11,7 @@
   const safeQuery = dom && dom.safeQuery ? dom.safeQuery : (s, r) => (r || document).querySelector(s);
   const safeQueryAll = dom && dom.safeQueryAll ? dom.safeQueryAll : (s, r) => Array.from((r || document).querySelectorAll(s));
   const makeIcon = icons && icons.makeIcon ? icons.makeIcon : null;
+  const nodeSwapper = dom && dom.createNodeSwapper ? dom.createNodeSwapper() : null;
 
   function isComprovantePage() {
     if (safeQuery("#baseLayout #formAva") || window.location.pathname.includes("/portais/docente/")) {
@@ -238,7 +239,7 @@
 
     const backLink = safeQuery(".voltar a", footer);
     if (backLink) {
-      backLink.dataset.sigaaUxOrigHtml = backLink.innerHTML;
+      if (nodeSwapper) nodeSwapper.saveOriginal(backLink);
       backLink.className = "sigaa-ux-comprovante-btn is-surface";
       backLink.setAttribute("aria-label", "Voltar");
       const label = (backLink.textContent || "").trim() || "Voltar";
@@ -251,7 +252,7 @@
 
     const printLink = safeQuery(".naoImprimir a", footer);
     if (printLink) {
-      printLink.dataset.sigaaUxOrigHtml = printLink.innerHTML;
+      if (nodeSwapper) nodeSwapper.saveOriginal(printLink);
       printLink.className = "sigaa-ux-comprovante-btn is-surface";
       printLink.setAttribute("aria-label", "Imprimir");
       printLink.replaceChildren();
@@ -269,9 +270,7 @@
       a.classList.remove("sigaa-ux-status-pill", "is-enrolled", "is-rejected", "is-neutral");
     });
     safeQueryAll("#relatorio-rodape .voltar a, #relatorio-rodape .naoImprimir a").forEach((el) => {
-      if (el.dataset.sigaaUxOrigHtml !== undefined) {
-        el.dataset.sigaaUxModernHtml = el.innerHTML;
-        el.innerHTML = el.dataset.sigaaUxOrigHtml;
+      if (nodeSwapper && nodeSwapper.toOriginal(el)) {
         el.className = "";
       }
     });
@@ -285,8 +284,7 @@
       if (anchor) applyStatusClass(anchor);
     });
     safeQueryAll("#relatorio-rodape .voltar a, #relatorio-rodape .naoImprimir a").forEach((el) => {
-      if (el.dataset.sigaaUxModernHtml !== undefined) {
-        el.innerHTML = el.dataset.sigaaUxModernHtml;
+      if (nodeSwapper && nodeSwapper.toModern(el)) {
         el.className = "sigaa-ux-comprovante-btn is-surface";
       }
     });

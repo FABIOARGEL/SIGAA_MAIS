@@ -262,5 +262,27 @@ window.SigaaUX.DOM = (() => {
     }
   }
 
-  return { safeQuery, safeQueryAll, isVisible, addClass, debounce, attachNativeDatePicker };
+  /** Cria controlador para alternar filhos originais e modernos sem innerHTML. */
+  function createNodeSwapper() {
+    const origNodes = new WeakMap();
+    const modernNodes = new WeakMap();
+    return {
+      saveOriginal(el) {
+        if (el && !origNodes.has(el)) origNodes.set(el, Array.from(el.childNodes));
+      },
+      toOriginal(el) {
+        if (!el || !origNodes.has(el)) return false;
+        modernNodes.set(el, Array.from(el.childNodes));
+        el.replaceChildren(...origNodes.get(el));
+        return true;
+      },
+      toModern(el) {
+        if (!el || !modernNodes.has(el)) return false;
+        el.replaceChildren(...modernNodes.get(el));
+        return true;
+      }
+    };
+  }
+
+  return { safeQuery, safeQueryAll, isVisible, addClass, debounce, attachNativeDatePicker, createNodeSwapper };
 })();

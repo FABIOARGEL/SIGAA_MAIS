@@ -187,6 +187,20 @@ window.SigaaUX.Icons = (() => {
     "mceSigma", "mceImage", "mceRemoveFormat"
   ]);
 
+  const svgParser = new DOMParser();
+
+  function setSvgContent(svg, markup) {
+    const doc = svgParser.parseFromString(
+      `<svg xmlns="http://www.w3.org/2000/svg">${markup}</svg>`,
+      "image/svg+xml"
+    );
+    const parsed = doc.documentElement;
+    if (parsed && parsed.nodeName === "svg") {
+      const nodes = Array.from(parsed.childNodes).map((node) => document.importNode(node, true));
+      svg.replaceChildren(...nodes);
+    }
+  }
+
   /** Cria elemento <svg> completo com o ícone solicitado. */
   function makeSvg(key, className) {
     const svg = document.createElementNS("http://www.w3.org/2000/svg", "svg");
@@ -205,7 +219,7 @@ window.SigaaUX.Icons = (() => {
       svg.setAttribute("stroke", "none");
       svg.classList.add("sigaa-ux-icon-filled");
     }
-    svg.innerHTML = paths[key] || paths.file;
+    setSvgContent(svg, paths[key] || paths.file);
     return svg;
   }
 

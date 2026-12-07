@@ -11,6 +11,7 @@
   const safeQuery = dom && dom.safeQuery ? dom.safeQuery : (s, r) => (r || document).querySelector(s);
   const safeQueryAll = dom && dom.safeQueryAll ? dom.safeQueryAll : (s, r) => Array.from((r || document).querySelectorAll(s));
   const makeIcon = icons && icons.makeIcon ? icons.makeIcon : null;
+  const nodeSwapper = dom && dom.createNodeSwapper ? dom.createNodeSwapper() : null;
 
   function isIndicesReportPage() {
     if (safeQuery("#baseLayout #formAva") || window.location.pathname.includes("/portais/docente/")) {
@@ -100,7 +101,7 @@
     const formulaLink = safeQuery("#relatorio #link");
     if (formulaLink && formulaLink.dataset.sigaaUxReady !== "1") {
       formulaLink.dataset.sigaaUxReady = "1";
-      formulaLink.dataset.sigaaUxOrigHtml = formulaLink.innerHTML;
+      if (nodeSwapper) nodeSwapper.saveOriginal(formulaLink);
       formulaLink.className = "sigaa-ux-indices-btn is-surface";
       formulaLink.setAttribute("aria-label", "Visualizar Fórmulas para Cálculo");
       formulaLink.replaceChildren();
@@ -131,7 +132,7 @@
 
     const backLink = safeQuery(".voltar a", footer);
     if (backLink) {
-      backLink.dataset.sigaaUxOrigHtml = backLink.innerHTML;
+      if (nodeSwapper) nodeSwapper.saveOriginal(backLink);
       backLink.className = "sigaa-ux-indices-btn is-surface";
       backLink.setAttribute("aria-label", "Voltar");
       const label = (backLink.textContent || "").trim() || "Voltar";
@@ -144,7 +145,7 @@
 
     const printLink = safeQuery(".naoImprimir a", footer);
     if (printLink) {
-      printLink.dataset.sigaaUxOrigHtml = printLink.innerHTML;
+      if (nodeSwapper) nodeSwapper.saveOriginal(printLink);
       printLink.className = "sigaa-ux-indices-btn is-surface";
       printLink.setAttribute("aria-label", "Imprimir");
       printLink.replaceChildren();
@@ -159,9 +160,7 @@
     document.documentElement.classList.remove("sigaa-ux-document");
     document.body.classList.remove("sigaa-ux-active", "sigaa-ux-relatorio-indices-active");
     safeQueryAll("#relatorio #link, #relatorio-rodape .voltar a, #relatorio-rodape .naoImprimir a").forEach((el) => {
-      if (el.dataset.sigaaUxOrigHtml !== undefined) {
-        el.dataset.sigaaUxModernHtml = el.innerHTML;
-        el.innerHTML = el.dataset.sigaaUxOrigHtml;
+      if (nodeSwapper && nodeSwapper.toOriginal(el)) {
         el.className = "";
       }
     });
@@ -171,8 +170,7 @@
     document.documentElement.classList.add("sigaa-ux-document");
     document.body.classList.add("sigaa-ux-active", "sigaa-ux-relatorio-indices-active");
     safeQueryAll("#relatorio #link, #relatorio-rodape .voltar a, #relatorio-rodape .naoImprimir a").forEach((el) => {
-      if (el.dataset.sigaaUxModernHtml !== undefined) {
-        el.innerHTML = el.dataset.sigaaUxModernHtml;
+      if (nodeSwapper && nodeSwapper.toModern(el)) {
         el.className = "sigaa-ux-indices-btn is-surface";
       }
     });

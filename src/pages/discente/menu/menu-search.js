@@ -21,9 +21,8 @@ window.SigaaUX.MenuSearch = (() => {
   function decodeHtmlText(raw) {
     if (!raw) return "";
     const cleaned = String(raw).replace(/<[^>]*>/g, " ");
-    const textarea = document.createElement("textarea");
-    textarea.innerHTML = cleaned;
-    return textarea.value.replace(/\s+/g, " ").trim();
+    const doc = new DOMParser().parseFromString(cleaned, "text/html");
+    return (doc.body ? doc.body.textContent || "" : cleaned).replace(/\s+/g, " ").trim();
   }
 
   /**
