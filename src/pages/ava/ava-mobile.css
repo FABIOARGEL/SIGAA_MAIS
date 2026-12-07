@@ -341,7 +341,7 @@ body.sigaa-ux-ava-active .sigaa-ux-ava-mobile-brand {
 @media (max-width: 980px) {
   body.sigaa-ux-ava-active #baseLayout {
     padding: 0 0 10px !important;
-    overflow-x: clip !important;
+    overflow: visible !important;
   }
 
   body.sigaa-ux-ava-active #cabecalho {

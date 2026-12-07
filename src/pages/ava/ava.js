@@ -52,6 +52,24 @@
     document.body.classList.toggle(DRAWER_ACTIVE, locked);
   }
 
+  function unlockMobileRootScroll() {
+    if (!isMobileViewport()) return;
+    [
+      document.documentElement,
+      document.body,
+      safeQuery("#baseLayout"),
+      safeQuery("#conteudo"),
+      safeQuery("#scroll-wrapper")
+    ].forEach((el) => {
+      if (!el || !el.style) return;
+      el.style.removeProperty("overflow");
+      el.style.removeProperty("overflow-y");
+      el.style.removeProperty("height");
+      el.style.removeProperty("max-height");
+      el.style.removeProperty("touch-action");
+    });
+  }
+
   function setTopLayerPopover(element, open) {
     if (!element) return;
     const canControlPopover = typeof element.showPopover === "function" &&
@@ -212,6 +230,7 @@
         });
       } else {
         window.requestAnimationFrame(() => {
+          unlockMobileRootScroll();
           widgets.decorateMobileAccordions();
           widgets.collapseSidePanelsOnMobile();
         });
@@ -254,6 +273,7 @@
     document.body.classList.add(BODY_ACTIVE, "sigaa-ux-active");
     document.documentElement.classList.add("sigaa-ux-document", "sigaa-ux-ava-document");
     ensureViewport();
+    unlockMobileRootScroll();
     layout.decorateHeader();
     layout.decorateRegions();
     layout.createToolbar(baseLayout);

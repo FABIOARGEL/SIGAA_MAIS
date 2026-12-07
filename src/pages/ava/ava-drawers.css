@@ -184,12 +184,15 @@ body.sigaa-ux-ava-active .sigaa-ux-ava-backdrop {
 }
 
 @media (max-width: 980px) {
-  html.sigaa-ux-document,
+  html.sigaa-ux-ava-document,
   body.sigaa-ux-ava-active {
     width: 100% !important;
     min-width: 0 !important;
     max-width: 100% !important;
-    overflow-x: clip !important;
+    height: auto !important;
+    min-height: 0 !important;
+    overflow-x: hidden !important;
+    overflow-y: visible !important;
   }
 
   body.sigaa-ux-ava-active.sigaa-ux-ava-drawer-open {
@@ -247,7 +250,15 @@ body.sigaa-ux-ava-active .sigaa-ux-ava-backdrop {
     min-height: 0 !important;
     margin: 0 !important;
     overflow: visible !important;
+    touch-action: auto !important;
     box-sizing: border-box !important;
+  }
+
+  body.sigaa-ux-ava-active #baseLayout,
+  body.sigaa-ux-ava-active #scroll-wrapper,
+  body.sigaa-ux-ava-active #formAva,
+  body.sigaa-ux-ava-active .ui-layout-pane {
+    touch-action: auto !important;
   }
 
   body.sigaa-ux-ava-active #baseLayout > #cabecalho { grid-area: header !important; }
@@ -399,18 +410,9 @@ body.sigaa-ux-ava-active .sigaa-ux-ava-backdrop {
     font-size: var(--sigaa-ux-size-base)!important;
   }
 
+  body.sigaa-ux-ava-active #menuTurmaVirtual,
   body.sigaa-ux-ava-active .sigaa-ux-ava-course-actions {
-    display: flex !important;
-    position: static !important;
-    flex: 1 1 100% !important;
-    flex-wrap: wrap !important;
-    justify-content: center !important;
-    gap: 5px !important;
-    margin: 2px 0 0 !important;
-  }
-
-  body.sigaa-ux-ava-active #menuTurmaVirtual button {
-    min-height: 32px !important;
+    display: none !important;
   }
 
   /* Gaveta esquerda: o form JSF permanece intacto e apenas muda de apresentaÃ§Ã£o. */
@@ -501,7 +503,7 @@ body.sigaa-ux-ava-active .sigaa-ux-ava-backdrop {
   }
 
   body.sigaa-ux-ava-active .sigaa-ux-ava-backdrop {
-    display: block !important;
+    display: none !important;
     position: fixed !important;
     z-index: 10001 !important;
     inset: 0 !important;
@@ -522,6 +524,7 @@ body.sigaa-ux-ava-active .sigaa-ux-ava-backdrop {
 
   body.sigaa-ux-ava-active.sigaa-ux-ava-menu-open .sigaa-ux-ava-backdrop,
   body.sigaa-ux-ava-active.sigaa-ux-ava-aside-open .sigaa-ux-ava-backdrop {
+    display: block !important;
     opacity: 1 !important;
     visibility: visible !important;
     pointer-events: auto !important;
