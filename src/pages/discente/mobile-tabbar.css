@@ -51,6 +51,7 @@ body.sigaa-ux-active .sigaa-ux-tabbar-sheet {
 
   body.sigaa-ux-active .sigaa-ux-tabbar {
     position: fixed !important;
+    top: auto !important;
     left: 0 !important;
     right: 0 !important;
     bottom: 0 !important;
@@ -59,13 +60,19 @@ body.sigaa-ux-active .sigaa-ux-tabbar-sheet {
     grid-template-columns: repeat(5, minmax(0, 1fr)) !important;
     align-items: center !important;
     gap: 2px !important;
+    width: 100% !important;
+    max-width: 100% !important;
+    height: auto !important;
     min-height: 62px !important;
+    margin: 0 !important;
     padding: 6px 8px calc(6px + env(safe-area-inset-bottom, 0px)) !important;
     background: var(--sigaa-ux-surface) !important;
     border-top: 1px solid var(--sigaa-ux-line) !important;
     box-shadow: 0 -4px 18px rgba(15, 23, 42, 0.08) !important;
     font-family: var(--sigaa-ux-font) !important;
     box-sizing: border-box !important;
+    transform: translateZ(0) !important;
+    backface-visibility: hidden !important;
   }
 
   body.sigaa-ux-active .sigaa-ux-tabbar-item {

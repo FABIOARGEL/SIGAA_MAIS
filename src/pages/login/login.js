@@ -5,6 +5,21 @@
 (() => {
   "use strict";
 
+  // Ao sair no mobile, o SIGAA pode redirecionar para /mobile/touch/login.jsf.
+  // Tenta ir para a tela de login padrão (/verTelaLogin.do) uma única vez por janela curta para evitar loop.
+  if (window.location.pathname.includes("/mobile/touch/login.jsf")) {
+    try {
+      const key = "sigaaUxMobileLoginRedirectTs";
+      const last = Number(window.sessionStorage.getItem(key) || 0);
+      const now = Date.now();
+      if (!last || now - last > 5000) {
+        window.sessionStorage.setItem(key, String(now));
+        window.location.replace("/sigaa/verTelaLogin.do");
+        return;
+      }
+    } catch (_) {}
+  }
+
   // A página original não declara meta viewport; sem ela, navegadores móveis
   // usam um viewport de layout amplo e reduzem toda a página, ignorando breakpoints.
   let viewportMeta = document.querySelector('meta[name="viewport"]');
@@ -18,9 +33,13 @@
   }
 
   // Guarda de página de login e execução única (evita vazar caso logar.do/logon.do redirecione)
+  const isLogOffRoute =
+    window.location.pathname.includes("/logar.do") &&
+    window.location.search.includes("dispatch=logOff");
   if (
-    !document.querySelector('form[name="loginForm"], form[name="usuarioForm"]') &&
-    !window.location.pathname.includes("/verTelaLogin.do")
+    !document.querySelector('form[name="loginForm"], form[name="usuarioForm"], form[action*="logar.do"] input[name="user.login"]') &&
+    !window.location.pathname.includes("/verTelaLogin.do") &&
+    !isLogOffRoute
   ) {
     return;
   }

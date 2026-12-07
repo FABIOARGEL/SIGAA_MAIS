@@ -20,6 +20,7 @@
       "matches": [
         "https://sigaa.ufopa.edu.br/sigaa/verTelaLogin.do*",
         "https://sigaa.ufopa.edu.br/sigaa/logar.do*",
+        "https://sigaa.ufopa.edu.br/sigaa/mobile/touch/login.jsf*",
         "https://sipac.ufopa.edu.br/sipac/logon.do*",
         "https://sipac.ufopa.edu.br/sipac/verTelaLogin.do*",
         "https://sipac.ufopa.edu.br/sipac/?*",
@@ -418,6 +419,8 @@
       "run_at": "document_idle",
       "exclude_matches": [
         "https://sigaa.ufopa.edu.br/sigaa/verTelaLogin.do*",
+        "https://sigaa.ufopa.edu.br/sigaa/logar.do*",
+        "https://sigaa.ufopa.edu.br/sigaa/mobile/touch/login.jsf*",
         "https://sigaa.ufopa.edu.br/sigaa/verMenuPrincipal.do*",
         "https://sigaa.ufopa.edu.br/sigaa/public/*",
         "https://sigaa.ufopa.edu.br/sigaa/portais/docente/*",

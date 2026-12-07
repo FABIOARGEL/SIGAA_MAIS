@@ -8,6 +8,8 @@
 
   const EXCLUDED_PATHS = [
     "/verTelaLogin.do",
+    "/logar.do",
+    "/mobile/touch/login.jsf",
     "/verMenuPrincipal.do",
     "/ava/",
     "/relatorioNotas",
