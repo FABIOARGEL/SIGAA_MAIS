@@ -555,11 +555,36 @@ body.sigaa-ux-discente-perfil-active .sigaa-ux-perfil-webcam-box {
 body.sigaa-ux-discente-perfil-active #alterarFoto {
   width: 100% !important;
   max-width: 100% !important;
-  margin-bottom: 6px !important;
-  padding: 6px 0 !important;
+  margin-bottom: 8px !important;
+  padding: 6px !important;
+  border: 1px solid var(--sigaa-ux-line) !important;
+  border-radius: var(--sigaa-ux-radius-md) !important;
+  background: var(--sigaa-ux-surface) !important;
+  font-family: var(--sigaa-ux-font) !important;
   font-size: var(--sigaa-ux-size-base)!important;
   color: var(--sigaa-ux-ink) !important;
   box-sizing: border-box !important;
+}
+
+body.sigaa-ux-discente-perfil-active #alterarFoto::file-selector-button,
+body.sigaa-ux-discente-perfil-active #alterarFoto::-webkit-file-upload-button {
+  margin-right: 10px !important;
+  padding: 6px 12px !important;
+  border: 1px solid var(--sigaa-ux-line) !important;
+  border-radius: var(--sigaa-ux-radius-sm) !important;
+  background: var(--sigaa-ux-surface-soft) !important;
+  color: var(--sigaa-ux-ink) !important;
+  font-family: var(--sigaa-ux-font) !important;
+  font-size: var(--sigaa-ux-size-sm) !important;
+  font-weight: 600 !important;
+  cursor: pointer !important;
+  transition: background var(--sigaa-ux-transition), border-color var(--sigaa-ux-transition) !important;
+}
+
+body.sigaa-ux-discente-perfil-active #alterarFoto::file-selector-button:hover,
+body.sigaa-ux-discente-perfil-active #alterarFoto::-webkit-file-upload-button:hover {
+  border-color: var(--sigaa-ux-brand-200) !important;
+  background: var(--sigaa-ux-brand-100) !important;
 }
 
 body.sigaa-ux-discente-perfil-active .sigaa-ux-perfil-webcam-box object,
