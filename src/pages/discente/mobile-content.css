@@ -126,7 +126,7 @@
 
   /* Conteúdo: coluna única com margens laterais de 14px. */
   body.sigaa-ux-discente-active #conteudo {
-    padding: 16px var(--m-x-r) calc(24px + env(safe-area-inset-bottom, 0px)) var(--m-x) !important;
+    padding: 12px var(--m-x-r) calc(20px + env(safe-area-inset-bottom, 0px)) var(--m-x) !important;
     margin: 0 !important;
     background: transparent !important;
   }
@@ -139,6 +139,10 @@
     align-items: stretch !important;
     padding: 0 !important;
     gap: var(--gap-section) !important;
+  }
+
+  body.sigaa-ux-discente-active #portal-docente {
+    gap: 0 !important;
   }
 
   body.sigaa-ux-discente-active #main-docente { order: 1 !important; margin: 0 !important; overflow: visible !important; }

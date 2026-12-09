@@ -899,3 +899,7 @@ body.sigaa-ux-active #info-sistema h1 { font-size: var(--sigaa-ux-size-base)!imp
   }
   body.sigaa-ux-active .sigaa-ux-footer { padding: 11px !important; }
 }
+
+body.sigaa-ux-active .sigaa-ux-mobile-touch-legacy-hidden {
+  display: none !important;
+}

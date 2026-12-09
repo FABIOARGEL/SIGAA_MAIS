@@ -4,11 +4,31 @@
 
 /* Container principal */
 body.sigaa-ux-discente-active #main-docente.sigaa-ux-main-enriched {
-  display: flex;
-  flex-direction: column;
-  gap: 16px;
-  padding: 16px 0;
+  display: flex !important;
+  flex-direction: column !important;
+  gap: 12px !important;
+  padding: 12px 0 !important;
   color: var(--sigaa-ux-ink) !important;
+}
+
+body.sigaa-ux-discente-active #main-docente.sigaa-ux-main-enriched > div {
+  margin: 0 !important;
+  padding: 0 !important;
+}
+
+body.sigaa-ux-discente-active #main-docente.sigaa-ux-main-enriched > br,
+body.sigaa-ux-discente-active #main-docente.sigaa-ux-main-enriched :is(#noticias-portal, #turmas-portal, #comunidades-portal, #atividades-portal, #avaliacao-portal, #forum-portal, #participantes) > br {
+  display: none !important;
+}
+
+body.sigaa-ux-discente-active #main-docente.sigaa-ux-main-enriched .simple-panel {
+  margin: 0 !important;
+}
+
+body.sigaa-ux-discente-active #main-docente.sigaa-ux-main-enriched #turmas-portal {
+  display: flex !important;
+  flex-direction: column !important;
+  gap: 12px !important;
 }
 
 /* Card base para todas as seções */
@@ -321,8 +341,12 @@ body.sigaa-ux-discente-active .sigaa-ux-forum-panel a[href*="forum"]:hover {
 /* Responsive */
 @media (max-width: 700px) {
   body.sigaa-ux-discente-active #main-docente.sigaa-ux-main-enriched {
-    gap: 12px !important;
-    padding: 10px 0 !important;
+    gap: 10px !important;
+    padding: 0 !important;
+  }
+
+  body.sigaa-ux-discente-active #main-docente.sigaa-ux-main-enriched #turmas-portal {
+    gap: 10px !important;
   }
 
   body.sigaa-ux-discente-active .sigaa-ux-table thead th,

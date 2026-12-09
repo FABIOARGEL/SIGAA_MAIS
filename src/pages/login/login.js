@@ -5,19 +5,26 @@
 (() => {
   "use strict";
 
-  // Ao sair no mobile, o SIGAA pode redirecionar para /mobile/touch/login.jsf.
-  // Tenta ir para a tela de login padrão (/verTelaLogin.do) uma única vez por janela curta para evitar loop.
-  if (window.location.pathname.includes("/mobile/touch/login.jsf")) {
-    try {
-      const key = "sigaaUxMobileLoginRedirectTs";
-      const last = Number(window.sessionStorage.getItem(key) || 0);
-      const now = Date.now();
-      if (!last || now - last > 5000) {
-        window.sessionStorage.setItem(key, String(now));
-        window.location.replace("/sigaa/verTelaLogin.do");
-        return;
-      }
-    } catch (_) {}
+  const isMobileTouchLogin = window.location.pathname.includes("/mobile/touch/login.jsf");
+
+  if (isMobileTouchLogin) {
+    const classicLink = Array.from(document.querySelectorAll("a")).find((link) => {
+      const text = (link.textContent || "").trim();
+      const onclick = link.getAttribute("onclick") || "";
+      return /modo\s*cl[aá]ssico/i.test(text) || onclick.includes("paginaLogin");
+    });
+    if (classicLink) {
+      try {
+        const key = "sigaaUxMobileClassicRedirectTs";
+        const last = Number(window.sessionStorage.getItem(key) || 0);
+        const now = Date.now();
+        if (!last || now - last > 5000) {
+          window.sessionStorage.setItem(key, String(now));
+          classicLink.click();
+          return;
+        }
+      } catch (_) {}
+    }
   }
 
   // A página original não declara meta viewport; sem ela, navegadores móveis
@@ -37,6 +44,7 @@
     window.location.pathname.includes("/logar.do") &&
     window.location.search.includes("dispatch=logOff");
   if (
+    !isMobileTouchLogin &&
     !document.querySelector('form[name="loginForm"], form[name="usuarioForm"], form[action*="logar.do"] input[name="user.login"]') &&
     !window.location.pathname.includes("/verTelaLogin.do") &&
     !isLogOffRoute
@@ -47,6 +55,125 @@
     window.location.hostname.includes("sipac") ||
     Boolean(document.querySelector('form[name="usuarioForm"]'));
   if (!document.body || document.body.classList.contains("sigaa-ux-active")) return;
+
+  function buildMobileTouchLoginShell() {
+    if (document.querySelector("#container")) return true;
+    const passInput = document.querySelector('form input[type="password"]');
+    const form = passInput && passInput.closest("form");
+    if (!form) return false;
+
+    const userInput = form.querySelector(
+      'input[type="text"], input:not([type="hidden"]):not([type="password"]):not([type="submit"]):not([type="button"]):not([type="reset"])'
+    );
+    const submitBtn = form.querySelector('input[type="submit"], button[type="submit"]');
+    if (!userInput || !submitBtn) return false;
+
+    form.setAttribute("name", "loginForm");
+
+    const hiddenInputs = Array.from(form.querySelectorAll('input[type="hidden"]'));
+    const publicTarget = Array.from(
+      document.querySelectorAll('a, button, input[type="submit"], input[type="button"]')
+    ).find((el) => el !== submitBtn && /p[uú]blica/i.test((el.textContent || el.value || "").trim()));
+    const publicForm = publicTarget && publicTarget.closest("form") !== form ? publicTarget.closest("form") : null;
+
+    const container = document.createElement("div");
+    container.id = "container";
+
+    const cabecalho = document.createElement("div");
+    cabecalho.id = "cabecalho";
+
+    const infoSistema = document.createElement("div");
+    infoSistema.id = "info-sistema";
+    const h1 = document.createElement("h1");
+    h1.textContent = "UFOPA - SIGAA -";
+    const h3 = document.createElement("h3");
+    h3.textContent = "Sistema Integrado de Gestão de Atividades Acadêmicas";
+    const dir = document.createElement("div");
+    dir.className = "dir";
+    infoSistema.append(h1, h3, dir);
+    cabecalho.appendChild(infoSistema);
+
+    const conteudo = document.createElement("div");
+    conteudo.id = "conteudo";
+
+    const warningDiv = document.createElement("div");
+    const pWarnTitle = document.createElement("p");
+    const strongWarn = document.createElement("strong");
+    strongWarn.textContent = "ATENÇÃO!";
+    pWarnTitle.appendChild(strongWarn);
+    const pWarnText = document.createElement("p");
+    pWarnText.textContent = "O sistema diferencia letras maiúsculas de minúsculas APENAS na senha, portanto ela deve ser digitada da mesma maneira que no cadastro.";
+    warningDiv.append(pWarnTitle, pWarnText);
+    conteudo.appendChild(warningDiv);
+
+    const logon = document.createElement("div");
+    logon.className = "logon";
+    const panelTitle = document.createElement("h3");
+    panelTitle.textContent = "Entrar no Sistema";
+
+    const table = document.createElement("table");
+    const tbody = document.createElement("tbody");
+
+    const userRow = document.createElement("tr");
+    const userTh = document.createElement("th");
+    userTh.textContent = "Usuário";
+    const userTd = document.createElement("td");
+    userInput.setAttribute("name", userInput.getAttribute("name") || "user.login");
+    userTd.appendChild(userInput);
+    userRow.append(userTh, userTd);
+
+    const passRow = document.createElement("tr");
+    const passTh = document.createElement("th");
+    passTh.textContent = "Senha";
+    const passTd = document.createElement("td");
+    passTd.appendChild(passInput);
+    passRow.append(passTh, passTd);
+
+    tbody.append(userRow, passRow);
+
+    const tfoot = document.createElement("tfoot");
+    const footRow = document.createElement("tr");
+    const footTd = document.createElement("td");
+    footTd.colSpan = 2;
+    footTd.appendChild(submitBtn);
+    footRow.appendChild(footTd);
+    tfoot.appendChild(footRow);
+
+    table.append(tbody, tfoot);
+    form.replaceChildren(...hiddenInputs, table);
+    logon.append(panelTitle, form);
+    conteudo.appendChild(logon);
+
+    if (publicTarget) {
+      const recoveryBox = document.createElement("div");
+      recoveryBox.className = "sigaa-ux-recovery";
+      if (publicForm) {
+        recoveryBox.appendChild(publicForm);
+      } else {
+        recoveryBox.appendChild(publicTarget);
+      }
+      conteudo.appendChild(recoveryBox);
+    }
+
+    const rodape = document.createElement("div");
+    rodape.id = "rodape";
+    const pFooter = document.createElement("p");
+    pFooter.textContent = "SIGAA | UFOPA — Universidade Federal do Oeste do Pará";
+    rodape.appendChild(pFooter);
+
+    container.append(cabecalho, conteudo, rodape);
+
+    Array.from(document.body.children).forEach((child) => {
+      if (!child.matches("script, style, link")) {
+        child.classList.add("sigaa-ux-mobile-touch-legacy-hidden");
+      }
+    });
+    document.body.prepend(container);
+    return true;
+  }
+
+  if (isMobileTouchLogin && !buildMobileTouchLoginShell()) return;
+
   document.documentElement.classList.add("sigaa-ux-document");
   document.body.classList.add("sigaa-ux-active");
 
@@ -219,14 +346,14 @@
 
     const fields = [
       {
-        selector:     'input[name="user.login"], input[name="login"]',
+        selector:     'input[name="user.login"], input[name="login"], input[type="text"]',
         id:           "sigaa-ux-user",
         autocomplete: "username",
         label:        "Usuário",
         placeholder:  "Digite seu usuário"
       },
       {
-        selector:     'input[name="user.senha"], input[name="senha"]',
+        selector:     'input[name="user.senha"], input[name="senha"], input[type="password"]',
         id:           "sigaa-ux-password",
         autocomplete: "current-password",
         label:        "Senha",
