@@ -104,7 +104,7 @@ body.sigaa-ux-sipac-req-bib-active #info-sistema h1 {
   font-size: var(--sigaa-ux-size-lg) !important;
   line-height: 1.2 !important;
   font-weight: 700 !important;
-  letter-spacing: .025em !important;
+  letter-spacing: normal !important;
   text-align: left !important;
 }
 
@@ -143,6 +143,26 @@ body.sigaa-ux-sipac-req-bib-active #info-sistema .sigaa-ux-header-tools {
   margin: 0 0 0 auto !important;
   padding: 0 !important;
   color: #f8fbf9 !important;
+}
+
+body.sigaa-ux-sipac-req-bib-active .sigaa-ux-accessibility-tools {
+  display: inline-flex !important;
+  align-items: center !important;
+  gap: 7px !important;
+  min-height: 34px !important;
+  margin: 0 !important;
+  padding: 6px 9px !important;
+  border: 1px solid rgba(255, 255, 255, .17) !important;
+  border-radius: var(--sigaa-ux-radius-md) !important;
+  background: rgba(255, 255, 255, .07) !important;
+  box-sizing: border-box !important;
+}
+
+body.sigaa-ux-sipac-req-bib-active .sigaa-ux-accessibility-tools a {
+  color: #f8fbf9 !important;
+  font-size: var(--sigaa-ux-size-sm) !important;
+  font-weight: 600 !important;
+  text-decoration: none !important;
 }
 
 body.sigaa-ux-sipac-req-bib-active #info-sistema span.ajuda {
@@ -225,11 +245,12 @@ body.sigaa-ux-sipac-req-bib-active #painel-usuario.sigaa-ux-user-panel {
 body.sigaa-ux-sipac-req-bib-active #info-usuario.sigaa-ux-user-info {
   grid-area: identity !important;
   display: grid !important;
-  grid-template-columns: minmax(0, 1fr) auto !important;
+  grid-template-columns: auto auto !important;
   grid-template-areas: "name budget" "unit budget" !important;
   align-items: center !important;
+  justify-content: start !important;
   justify-items: start !important;
-  gap: 3px 15px !important;
+  gap: 3px 16px !important;
   min-width: 0 !important;
   margin: 0 !important;
   padding: 0 !important;
@@ -272,13 +293,18 @@ body.sigaa-ux-sipac-req-bib-active .sigaa-ux-unit-link:focus-visible {
 
 body.sigaa-ux-sipac-req-bib-active .sigaa-ux-budget {
   grid-area: budget !important;
-  justify-self: end !important;
-  padding: 7px 10px !important;
+  position: static !important;
+  float: none !important;
+  justify-self: start !important;
+  padding: 6px 10px !important;
   border: 1px solid var(--sigaa-ux-line) !important;
   border-radius: var(--sigaa-ux-radius-md) !important;
-  background: var(--sigaa-ux-brand-50) !important;
+  background: var(--sigaa-ux-surface-soft) !important;
+  box-shadow: none !important;
   color: var(--sigaa-ux-muted) !important;
   font-size: var(--sigaa-ux-size-sm) !important;
+  line-height: 1.3 !important;
+  text-indent: 0 !important;
   white-space: nowrap !important;
 }
 
@@ -348,6 +374,14 @@ body.sigaa-ux-sipac-req-bib-active .sigaa-ux-user-action-link {
   text-decoration: none !important;
   white-space: nowrap !important;
   box-shadow: var(--sigaa-ux-shadow-sm) !important;
+  transition: background-color var(--sigaa-ux-transition), border-color var(--sigaa-ux-transition), color var(--sigaa-ux-transition) !important;
+}
+
+body.sigaa-ux-sipac-req-bib-active .sigaa-ux-user-action-link:hover,
+body.sigaa-ux-sipac-req-bib-active .sigaa-ux-user-action-link:focus-visible {
+  background: var(--sigaa-ux-brand-50) !important;
+  border-color: var(--sigaa-ux-brand-950) !important;
+  color: var(--sigaa-ux-brand-950) !important;
 }
 
 /* ── 3. Conteúdo principal ────────────────────────────────────────────────── */
@@ -413,6 +447,7 @@ body.sigaa-ux-sipac-req-bib-active .sigaa-ux-operation-notice {
 
 /* ── 4. Cartões de ação (.menu-bib) ───────────────────────────────────────── */
 body.sigaa-ux-sipac-req-bib-active #conteudo > .sigaa-ux-bib-actions-wrap {
+  display: flow-root !important;
   margin-top: 0 !important;
   margin-bottom: 24px !important;
   padding: 0 !important;
@@ -420,11 +455,18 @@ body.sigaa-ux-sipac-req-bib-active #conteudo > .sigaa-ux-bib-actions-wrap {
   text-align: left !important;
 }
 
+body.sigaa-ux-sipac-req-bib-active #conteudo > div[align="center"]:not(.sigaa-ux-bib-actions-wrap) {
+  display: flow-root !important;
+  margin-top: 24px !important;
+}
+
 body.sigaa-ux-sipac-req-bib-active .sigaa-ux-bib-actions-wrap > table,
 body.sigaa-ux-sipac-req-bib-active .sigaa-ux-bib-actions-wrap > table > tbody,
 body.sigaa-ux-sipac-req-bib-active .sigaa-ux-bib-actions-wrap > table > tbody > tr,
 body.sigaa-ux-sipac-req-bib-active .sigaa-ux-bib-actions-wrap > table > tbody > tr > td,
 body.sigaa-ux-sipac-req-bib-active #conteudo .sigaa-ux-bib-actions {
+  position: static !important;
+  inset: auto !important;
   display: block !important;
   width: 100% !important;
   max-width: 100% !important;
@@ -441,9 +483,12 @@ body.sigaa-ux-sipac-req-bib-active #conteudo .sigaa-ux-bib-actions {
 }
 
 body.sigaa-ux-sipac-req-bib-active #conteudo .sigaa-ux-bib-actions ul.menu-bank {
-  display: grid !important;
-  grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
-  gap: 14px !important;
+  position: static !important;
+  inset: auto !important;
+  display: flex !important;
+  flex-wrap: wrap !important;
+  align-items: center !important;
+  gap: 10px !important;
   width: 100% !important;
   max-width: 100% !important;
   height: auto !important;
@@ -455,9 +500,13 @@ body.sigaa-ux-sipac-req-bib-active #conteudo .sigaa-ux-bib-actions ul.menu-bank 
 body.sigaa-ux-sipac-req-bib-active #conteudo .sigaa-ux-bib-actions ul.menu-bank > li.botao-grande,
 body.sigaa-ux-sipac-req-bib-active #conteudo .sigaa-ux-bib-actions ul.menu-bank > li.cadastro-linkbib,
 body.sigaa-ux-sipac-req-bib-active #conteudo .sigaa-ux-bib-actions ul.menu-bank > li.cadastro-livrosrec {
-  display: block !important;
+  position: static !important;
+  inset: auto !important;
+  display: inline-flex !important;
+  align-items: stretch !important;
   float: none !important;
-  width: 100% !important;
+  width: auto !important;
+  max-width: 100% !important;
   height: auto !important;
   margin: 0 !important;
   padding: 0 !important;
@@ -470,45 +519,50 @@ body.sigaa-ux-sipac-req-bib-active #conteudo .sigaa-ux-bib-actions ul.menu-bank 
 body.sigaa-ux-sipac-req-bib-active #conteudo .sigaa-ux-bib-actions ul.menu-bank > li.cadastro-linkbib > a,
 body.sigaa-ux-sipac-req-bib-active #conteudo .sigaa-ux-bib-actions ul.menu-bank > li.cadastro-livrosrec > a {
   position: static !important;
-  display: flex !important;
-  align-items: flex-start !important;
-  gap: 14px !important;
-  width: 100% !important;
-  height: 100% !important;
+  display: inline-flex !important;
+  flex: 1 1 auto !important;
+  align-items: center !important;
+  gap: 8px !important;
+  width: auto !important;
+  max-width: 100% !important;
+  min-height: 40px !important;
+  height: auto !important;
   margin: 0 !important;
-  padding: 16px 18px !important;
-  border: 1px solid var(--sigaa-ux-line) !important;
-  border-radius: var(--sigaa-ux-radius-lg) !important;
-  background: var(--sigaa-ux-surface) !important;
+  padding: 9px 16px !important;
+  border: 1px solid var(--sigaa-ux-brand-950) !important;
+  border-radius: var(--sigaa-ux-radius-md) !important;
+  background: var(--sigaa-ux-brand-950) !important;
   background-image: none !important;
-  color: var(--sigaa-ux-ink) !important;
+  color: #ffffff !important;
   text-decoration: none !important;
   box-shadow: var(--sigaa-ux-shadow-sm) !important;
   box-sizing: border-box !important;
-  transition: border-color var(--sigaa-ux-transition), background var(--sigaa-ux-transition) !important;
+  cursor: pointer !important;
+  transition: border-color var(--sigaa-ux-transition), background var(--sigaa-ux-transition), box-shadow var(--sigaa-ux-transition) !important;
 }
 
-body.sigaa-ux-sipac-req-bib-active .sigaa-ux-bib-actions ul.menu-bank > li.botao-grande > a:hover,
-body.sigaa-ux-sipac-req-bib-active .sigaa-ux-bib-actions ul.menu-bank > li.botao-grande > a:focus-visible {
-  border-color: var(--sigaa-ux-brand-200) !important;
-  background: var(--sigaa-ux-brand-50) !important;
+body.sigaa-ux-sipac-req-bib-active #conteudo .sigaa-ux-bib-actions ul.menu-bank > li.botao-grande > a:hover,
+body.sigaa-ux-sipac-req-bib-active #conteudo .sigaa-ux-bib-actions ul.menu-bank > li.botao-grande > a:focus-visible {
+  border-color: var(--sigaa-ux-brand-900) !important;
+  background: var(--sigaa-ux-brand-900) !important;
+  box-shadow: var(--sigaa-ux-shadow-md) !important;
 }
 
 body.sigaa-ux-sipac-req-bib-active .sigaa-ux-action-card-icon {
-  display: inline-grid !important;
-  place-items: center !important;
-  flex: 0 0 42px !important;
-  width: 42px !important;
-  height: 42px !important;
-  border: 1px solid var(--sigaa-ux-brand-200) !important;
-  border-radius: var(--sigaa-ux-radius-md) !important;
-  background: var(--sigaa-ux-brand-50) !important;
-  color: var(--sigaa-ux-brand-950) !important;
+  display: inline-flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  flex: 0 0 18px !important;
+  width: 18px !important;
+  height: 18px !important;
+  border: 0 !important;
+  background: transparent !important;
+  color: #ffffff !important;
 }
 
 body.sigaa-ux-sipac-req-bib-active .sigaa-ux-action-card-svg {
-  width: 20px !important;
-  height: 20px !important;
+  width: 18px !important;
+  height: 18px !important;
   fill: none !important;
   stroke: currentColor !important;
   stroke-width: 1.9 !important;
@@ -534,31 +588,16 @@ body.sigaa-ux-sipac-req-bib-active #conteudo .sigaa-ux-action-card-copy h5 {
   background: transparent !important;
   background-image: none !important;
   text-indent: 0 !important;
-  color: var(--sigaa-ux-ink) !important;
+  color: #ffffff !important;
   font-family: var(--sigaa-ux-font) !important;
-  font-size: var(--sigaa-ux-size-md) !important;
+  font-size: var(--sigaa-ux-size-base) !important;
   font-weight: 700 !important;
-  line-height: 1.35 !important;
+  line-height: 1.3 !important;
   white-space: normal !important;
 }
 
 body.sigaa-ux-sipac-req-bib-active #conteudo .sigaa-ux-action-card-copy p {
-  position: static !important;
-  inset: auto !important;
-  float: none !important;
-  width: auto !important;
-  height: auto !important;
-  margin: 0 !important;
-  padding: 0 !important;
-  background: transparent !important;
-  background-image: none !important;
-  text-indent: 0 !important;
-  color: var(--sigaa-ux-muted) !important;
-  font-family: var(--sigaa-ux-font) !important;
-  font-size: var(--sigaa-ux-size-sm) !important;
-  font-weight: 400 !important;
-  line-height: 1.45 !important;
-  white-space: normal !important;
+  display: none !important;
 }
 
 /* ── 5. Legendas e tabelas de requisições ─────────────────────────────────── */
@@ -573,7 +612,7 @@ body.sigaa-ux-sipac-req-bib-active .sigaa-ux-legend {
   align-items: center !important;
   gap: 12px !important;
   width: 100% !important;
-  margin: 0 0 18px !important;
+  margin: 22px 0 18px !important;
   padding: 9px 14px !important;
   border: 1px solid var(--sigaa-ux-line) !important;
   border-radius: var(--sigaa-ux-radius-md) !important;
@@ -771,7 +810,12 @@ html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-sipac-req-bib-active .si
   color: #ffffff !important;
 }
 
-html[data-sigaa-ux-theme="dark"] body.sigaa-ux-sipac-req-bib-active .sigaa-ux-action-card-icon,
+html[data-sigaa-ux-theme="dark"] body.sigaa-ux-sipac-req-bib-active .sigaa-ux-action-card-icon {
+  background: transparent !important;
+  border: 0 !important;
+  color: #ffffff !important;
+}
+
 html[data-sigaa-ux-theme="dark"] body.sigaa-ux-sipac-req-bib-active .sigaa-ux-budget {
   background: var(--sigaa-ux-surface-soft) !important;
   border-color: var(--sigaa-ux-line) !important;
@@ -784,20 +828,50 @@ html[data-sigaa-ux-theme="dark"] body.sigaa-ux-sipac-req-bib-active .sigaa-ux-bu
   color: #f2f3f5 !important;
 }
 
-html[data-sigaa-ux-theme="dark"] body.sigaa-ux-sipac-req-bib-active .sigaa-ux-bib-actions ul.menu-bank > li.botao-grande > a:hover {
+html[data-sigaa-ux-theme="dark"] body.sigaa-ux-sipac-req-bib-active #conteudo .sigaa-ux-bib-actions ul.menu-bank > li.botao-grande > a {
+  background: var(--sigaa-ux-brand-950) !important;
+  border-color: var(--sigaa-ux-brand-700) !important;
+  color: #ffffff !important;
+}
+
+html[data-sigaa-ux-theme="dark"] body.sigaa-ux-sipac-req-bib-active .sigaa-ux-user-action-link:hover,
+html[data-sigaa-ux-theme="dark"] body.sigaa-ux-sipac-req-bib-active .sigaa-ux-user-action-link:focus-visible {
   background: var(--sigaa-ux-surface-soft) !important;
   border-color: var(--sigaa-ux-line) !important;
+  color: #ffffff !important;
+}
+
+html[data-sigaa-ux-theme="dark"] body.sigaa-ux-sipac-req-bib-active #conteudo .sigaa-ux-bib-actions ul.menu-bank > li.botao-grande > a:hover,
+html[data-sigaa-ux-theme="dark"] body.sigaa-ux-sipac-req-bib-active #conteudo .sigaa-ux-bib-actions ul.menu-bank > li.botao-grande > a:focus-visible {
+  background: var(--sigaa-ux-brand-900) !important;
+  border-color: var(--sigaa-ux-brand-500) !important;
+  color: #ffffff !important;
+}
+
+html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-sipac-req-bib-active #conteudo .sigaa-ux-bib-actions ul.menu-bank > li.botao-grande > a {
+  background: #000000 !important;
+  border: 1.5px solid #ffffff !important;
+  color: #ffd60a !important;
+}
+
+html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-sipac-req-bib-active #conteudo .sigaa-ux-action-card-copy h5 {
+  color: #ffd60a !important;
 }
 
 html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-sipac-req-bib-active .sigaa-ux-user-action-icon {
   color: #ffd60a !important;
 }
 
+html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-sipac-req-bib-active .sigaa-ux-action-card-icon {
+  background: #000000 !important;
+  border-color: #ffffff !important;
+  color: #ffffff !important;
+}
+
 html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-sipac-req-bib-active #conteudo > h2.title a,
 html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-sipac-req-bib-active .sigaa-ux-back-link,
 html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-sipac-req-bib-active #rodape.sigaa-ux-sipac-footer a,
-html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-sipac-req-bib-active .sigaa-ux-budget,
-html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-sipac-req-bib-active .sigaa-ux-action-card-icon {
+html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-sipac-req-bib-active .sigaa-ux-budget {
   background: #000000 !important;
   border-color: #ffffff !important;
   color: #ffd60a !important;

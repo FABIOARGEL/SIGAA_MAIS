@@ -1,0 +1,150 @@
+/* SIGAA MAIS — SIPAC · Mesa Virtual (Tablet e Mobile)
+   Escopo: body.sigaa-ux-sipac-mesa-virtual-active */
+
+@media (max-width: 1024px) {
+  body.sigaa-ux-sipac-mesa-virtual-active #painel-usuario.sigaa-ux-user-panel {
+    grid-template-columns: minmax(0, 1fr) !important;
+    grid-template-areas: "identity" "actions" !important;
+    gap: 12px !important;
+  }
+
+  body.sigaa-ux-sipac-mesa-virtual-active .sigaa-ux-user-actions ul {
+    justify-content: flex-start !important;
+  }
+}
+
+@media (max-width: 768px) {
+  body.sigaa-ux-sipac-mesa-virtual-active #conteudo {
+    padding: 10px 0 18px !important;
+  }
+
+  body.sigaa-ux-sipac-mesa-virtual-active #menuForm {
+    width: calc(100% - 24px) !important;
+    gap: 10px !important;
+  }
+
+  body.sigaa-ux-sipac-mesa-virtual-active #menuForm > h2.title {
+    padding: 10px 12px !important;
+    font-size: var(--sigaa-ux-size-md) !important;
+  }
+
+  body.sigaa-ux-sipac-mesa-virtual-active .navbar-categorias div.navbar-header,
+  body.sigaa-ux-sipac-mesa-virtual-active .navbar-responsavel div.navbar-header {
+    padding: 8px 12px !important;
+  }
+
+  body.sigaa-ux-sipac-mesa-virtual-active .navbar-categorias table,
+  body.sigaa-ux-sipac-mesa-virtual-active .navbar-categorias tbody,
+  body.sigaa-ux-sipac-mesa-virtual-active .navbar-categorias tr,
+  body.sigaa-ux-sipac-mesa-virtual-active .navbar-responsavel table,
+  body.sigaa-ux-sipac-mesa-virtual-active .navbar-responsavel tbody,
+  body.sigaa-ux-sipac-mesa-virtual-active .navbar-responsavel tr {
+    display: flex !important;
+    flex-wrap: wrap !important;
+    align-items: center !important;
+    gap: 6px !important;
+    width: 100% !important;
+  }
+
+  body.sigaa-ux-sipac-mesa-virtual-active .navbar-responsavel tr {
+    flex-wrap: nowrap !important;
+    justify-content: space-between !important;
+    gap: 8px !important;
+  }
+
+  body.sigaa-ux-sipac-mesa-virtual-active .navbar-responsavel td {
+    display: inline-flex !important;
+    align-items: center !important;
+    flex: 0 0 auto !important;
+    width: auto !important;
+    max-width: 100% !important;
+    padding: 0 !important;
+    white-space: nowrap !important;
+  }
+
+  body.sigaa-ux-sipac-mesa-virtual-active .navbar-responsavel td:nth-child(2) {
+    flex: 1 1 0 !important;
+    min-width: 0 !important;
+    font-size: var(--sigaa-ux-size-sm) !important;
+    overflow: hidden !important;
+    text-overflow: ellipsis !important;
+  }
+
+  body.sigaa-ux-sipac-mesa-virtual-active .navbar-categorias td {
+    width: 100% !important;
+    max-width: 100% !important;
+    padding: 0 !important;
+  }
+
+  body.sigaa-ux-sipac-mesa-virtual-active .navbar-categorias td:first-child {
+    width: auto !important;
+  }
+
+  body.sigaa-ux-sipac-mesa-virtual-active .navbar-categorias td:nth-child(2) {
+    flex: 1 1 auto !important;
+    width: auto !important;
+  }
+
+  body.sigaa-ux-sipac-mesa-virtual-active #page-wrapper .popUp {
+    position: fixed !important;
+    left: 12px !important;
+    right: 12px !important;
+    width: auto !important;
+    max-width: calc(100vw - 24px) !important;
+    z-index: 9999 !important;
+  }
+
+  body.sigaa-ux-sipac-mesa-virtual-active .navbar-categorias select,
+  body.sigaa-ux-sipac-mesa-virtual-active .navbar-responsavel select {
+    width: 100% !important;
+    min-height: 44px !important;
+  }
+
+  body.sigaa-ux-sipac-mesa-virtual-active .sigaa-ux-mesa-filter-table,
+  body.sigaa-ux-sipac-mesa-virtual-active .sigaa-ux-mesa-filter-table > tbody,
+  body.sigaa-ux-sipac-mesa-virtual-active .sigaa-ux-mesa-filter-table > tbody > tr {
+    display: block !important;
+    width: 100% !important;
+  }
+
+  body.sigaa-ux-sipac-mesa-virtual-active .sigaa-ux-mesa-filter-table > tbody > tr > td {
+    display: block !important;
+    width: 100% !important;
+    white-space: normal !important;
+    padding: 4px 0 !important;
+    box-sizing: border-box !important;
+  }
+
+  body.sigaa-ux-sipac-mesa-virtual-active .sigaa-ux-mesa-filter-table input[type="text"],
+  body.sigaa-ux-sipac-mesa-virtual-active .sigaa-ux-mesa-filter-table select {
+    width: 100% !important;
+    min-height: 40px !important;
+  }
+
+  body.sigaa-ux-sipac-mesa-virtual-active .sigaa-ux-date-group {
+    display: flex !important;
+    width: 100% !important;
+    align-items: center !important;
+    gap: 8px !important;
+    margin: 4px 0 !important;
+  }
+
+  body.sigaa-ux-sipac-mesa-virtual-active .sigaa-ux-date-group input[type="text"] {
+    flex: 1 1 auto !important;
+    min-width: 0 !important;
+    width: auto !important;
+    min-height: 44px !important;
+  }
+
+  body.sigaa-ux-sipac-mesa-virtual-active .sigaa-ux-date-group .sigaa-ux-mesa-icon-trigger {
+    flex: 0 0 44px !important;
+    width: 44px !important;
+    height: 44px !important;
+    margin: 0 !important;
+  }
+
+  body.sigaa-ux-sipac-mesa-virtual-active .btn-primary {
+    width: 100% !important;
+    min-height: 44px !important;
+  }
+}

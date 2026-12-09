@@ -5,6 +5,13 @@
 (() => {
   "use strict";
 
+  const isForwardedSubpage = Boolean(
+    document.querySelector(
+      'form[action*="/restaurante/vendas/saldo_cartao.jsf"], form[action*="/faturas/telefones/consultas/consulta_catalogo_telefonico.jsf"]'
+    )
+  );
+  if (isForwardedSubpage) return;
+
   const isPortalAlunoPage =
     window.location.pathname.includes("/portal_aluno/index.jsf") ||
     Boolean(document.querySelector("#formmenuadm, #menu_lateral_direita #agenda-aluno"));
@@ -40,6 +47,11 @@
     if (title && subtitle && !systemHeader.querySelector(".sigaa-ux-brand-copy")) {
       const brand = document.createElement("div");
       brand.className = "sigaa-ux-brand-copy";
+      title.childNodes.forEach((node) => {
+        if (node.nodeType === 3) {
+          node.textContent = node.textContent.replace(/\s*-\s*$/, "");
+        }
+      });
       brand.append(title, subtitle);
       systemHeader.prepend(brand);
       systemHeader.prepend(makeIcon("brand", "sigaa-ux-brand-mark"));
@@ -93,54 +105,7 @@
     }
   }
 
-  // ── 2. Painel do usuário e ações rápidas ───────────────────────────────────
-  addClass(safeQuery("#painel-usuario"), "sigaa-ux-user-panel");
-
-  const userInfo = safeQuery("#info-usuario");
-  if (userInfo) {
-    userInfo.classList.add("sigaa-ux-user-info");
-    addClass(userInfo.querySelector(".usuario"), "sigaa-ux-user-name");
-    addClass(userInfo.querySelector(".unidade"), "sigaa-ux-user-unit");
-    addClass(userInfo.querySelector(".orcamento"), "sigaa-ux-budget");
-
-    const unitEl = userInfo.querySelector(".unidade");
-    const swapLink = unitEl ? unitEl.querySelector('a[href*="alteraUnidade.do"]') : null;
-    if (unitEl && swapLink) {
-      const unitText = (unitEl.textContent || "").replace(/\s+/g, " ").trim();
-      swapLink.classList.add("sigaa-ux-unit-link");
-      swapLink.textContent = unitText || "Alterar Unidade";
-      unitEl.textContent = "";
-      unitEl.appendChild(swapLink);
-    }
-  }
-
-  const userMenu = safeQuery("#menu-usuario");
-  if (userMenu) {
-    userMenu.classList.add("sigaa-ux-user-actions");
-    const list = userMenu.querySelector("ul");
-    if (list) {
-      list.setAttribute("aria-label", "Ações rápidas do usuário");
-      const quickIcons = {
-        "módulos": "app",
-        "caixa postal": "mail",
-        "portal do aluno": "graduation",
-        "alterar senha": "shield"
-      };
-
-      list.querySelectorAll(":scope > li").forEach((item) => {
-        item.classList.add("sigaa-ux-user-action");
-        const link = item.querySelector("a");
-        if (!link) return;
-        link.classList.add("sigaa-ux-user-action-link");
-        const label = (link.textContent || "").replace(/\s+/g, " ").trim();
-        const normalized = label.toLowerCase().replace(/\s*\(\d+\)\s*$/, "");
-        if (!link.querySelector(".sigaa-ux-user-action-icon")) {
-          link.prepend(makeIcon(quickIcons[normalized] || "file", "sigaa-ux-user-action-icon"));
-        }
-        link.setAttribute("aria-label", label);
-      });
-    }
-  }
+  // ── 2. Painel do usuário e ações rápidas (delegado ao sipac-global-header.js) ──
 
   // ── 3. Barra de navegação (#menu-dropdown / JSCookMenu) ────────────────────
   const menuDropdown = safeQuery("#menu-dropdown");
@@ -176,13 +141,19 @@
 
     const profileActionIcons = {
       "caixa postal": "mail",
-      "trocar foto": "user",
       "editar perfil": "highlight",
       "alterar senha": "shield"
     };
     sideProfile.querySelectorAll(".menu_lateral_direita_interno > table:first-of-type a").forEach((a) => {
       const label = (a.textContent || "").replace(/\s+/g, " ").trim();
       if (!label) return;
+      if (label.toLowerCase() === "trocar foto") {
+        const nextBr = a.nextElementSibling;
+        if (nextBr && nextBr.tagName === "BR") nextBr.remove();
+        a.hidden = true;
+        a.style.setProperty("display", "none", "important");
+        return;
+      }
       a.classList.add("sigaa-ux-profile-action");
       const cell = a.closest("td");
       if (cell) cell.classList.add("sigaa-ux-profile-actions-cell");
@@ -191,7 +162,7 @@
         a.prepend(makeIcon(key, "sigaa-ux-profile-action-icon"));
       }
     });
-    const photo = sideProfile.querySelector('img[src*="arquivos"]');
+    const photo = sideProfile.querySelector('.menu_lateral_direita_interno > table:first-of-type img');
     if (photo) {
       photo.classList.add("sigaa-ux-profile-photo");
       const photoCell = photo.closest("td");
@@ -240,10 +211,50 @@
     }
   }
 
-  // Oculta link redundante "Portal do Aluno" no rodapé da própria página inicial
-  const backCenter = document.querySelector("#conteudo > center");
-  if (backCenter && backCenter.querySelector('a[href*="portal_aluno/index.jsf"]')) {
-    backCenter.classList.add("sigaa-ux-redundant-back");
+  // ── 6. Página encaminhada (forward JSF) com aviso/erro (td.erro) ───────────
+  const isHomePortal = Boolean(safeQuery("#menu_lateral_direita, #operacoes_extrato"));
+  const errorCell = document.querySelector("#conteudo td.erro");
+  if (errorCell) {
+    const errorTable = errorCell.closest("table");
+    const msgText = (errorCell.textContent || "").replace(/\s+/g, " ").trim();
+    if (errorTable && msgText) {
+      const alertBox = document.createElement("div");
+      alertBox.className = "sigaa-ux-alert";
+      alertBox.setAttribute("role", "alert");
+      alertBox.appendChild(makeIcon("info", "sigaa-ux-alert-icon"));
+      const msgEl = document.createElement("span");
+      msgEl.textContent = msgText;
+      alertBox.appendChild(msgEl);
+      errorTable.replaceWith(alertBox);
+    }
+  }
+
+  // Oculta link redundante "Portal do Aluno" apenas na página inicial;
+  // em forwards JSF estiliza os botões de retorno (Voltar / Portal do Aluno).
+  if (isHomePortal) {
+    const backCenter = document.querySelector("#conteudo > center");
+    if (backCenter && backCenter.querySelector('a[href*="portal_aluno/index.jsf"]')) {
+      backCenter.classList.add("sigaa-ux-redundant-back");
+    }
+  } else {
+    const centers = Array.from(document.querySelectorAll("#conteudo > center"));
+    const backLinks = [];
+    centers.forEach((c) => {
+      c.querySelectorAll("a").forEach((a) => backLinks.push(a));
+    });
+    if (backLinks.length) {
+      const bar = document.createElement("div");
+      bar.className = "sigaa-ux-back-bar";
+      backLinks.forEach((a) => {
+        a.classList.add("sigaa-ux-back-link");
+        const cleanLabel = (a.textContent || "").replace(/^\s*<<\s*/, "").replace(/\s+/g, " ").trim();
+        a.textContent = "";
+        a.append(makeIcon("arrowLeft", "sigaa-ux-back-icon"), document.createTextNode(cleanLabel || "Voltar"));
+        bar.appendChild(a);
+      });
+      centers[0].replaceWith(bar);
+      centers.slice(1).forEach((c) => c.remove());
+    }
   }
 
   addClass(safeQuery("#rodape"), "sigaa-ux-sipac-footer");

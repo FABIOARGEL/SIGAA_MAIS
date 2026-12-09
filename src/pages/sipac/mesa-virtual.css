@@ -1,0 +1,1277 @@
+/* SIGAA MAIS — SIPAC · Mesa Virtual (Base/Desktop)
+   Escopo: body.sigaa-ux-sipac-mesa-virtual-active */
+
+html.sigaa-ux-document,
+body.sigaa-ux-sipac-mesa-virtual-active {
+  min-height: 100vh !important;
+  background: var(--sigaa-ux-canvas) !important;
+  background-image: none !important;
+  color: var(--sigaa-ux-ink) !important;
+}
+
+body.sigaa-ux-sipac-mesa-virtual-active #container {
+  display: flex !important;
+  flex-direction: column !important;
+  min-height: 100vh !important;
+  overflow-x: clip !important;
+}
+
+body.sigaa-ux-sipac-mesa-virtual-active #container,
+body.sigaa-ux-sipac-mesa-virtual-active #cabecalho,
+body.sigaa-ux-sipac-mesa-virtual-active #conteudo,
+body.sigaa-ux-sipac-mesa-virtual-active #rodape {
+  width: 100% !important;
+  max-width: 100% !important;
+  min-width: 0 !important;
+  margin: 0 !important;
+  border: 0 !important;
+  border-radius: 0 !important;
+  box-shadow: none !important;
+  background: transparent !important;
+  box-sizing: border-box !important;
+}
+
+body.sigaa-ux-sipac-mesa-virtual-active #menu-principal,
+body.sigaa-ux-sipac-mesa-virtual-active #painel-subsistemas:empty {
+  display: none !important;
+}
+
+/* ── 1. Cabeçalho institucional ─────────────────────────────────────────────── */
+body.sigaa-ux-sipac-mesa-virtual-active #info-sistema.sigaa-ux-system-header {
+  position: relative !important;
+  inset: auto !important;
+  display: flex !important;
+  align-items: center !important;
+  justify-content: space-between !important;
+  gap: 18px !important;
+  flex-wrap: wrap !important;
+  width: 100% !important;
+  min-height: 72px !important;
+  height: auto !important;
+  margin: 0 !important;
+  padding: 13px clamp(18px, 2.4vw, 38px) !important;
+  border: 0 !important;
+  border-bottom: 3px solid var(--sigaa-ux-brand-200) !important;
+  background: var(--sigaa-ux-brand-950) !important;
+  background-image: none !important;
+  color: #f8fbf9 !important;
+  text-align: left !important;
+}
+
+body.sigaa-ux-sipac-mesa-virtual-active .sigaa-ux-brand-mark {
+  display: grid !important;
+  flex: 0 0 42px !important;
+  place-items: center !important;
+  width: 42px !important;
+  height: 42px !important;
+  margin: 0 !important;
+  border: 1px solid rgba(255, 255, 255, .16) !important;
+  border-radius: var(--sigaa-ux-radius-lg) !important;
+  background: rgba(255, 255, 255, .08) !important;
+  color: #e1f1e9 !important;
+}
+
+body.sigaa-ux-sipac-mesa-virtual-active .sigaa-ux-brand-mark img {
+  display: block !important;
+  width: 28px !important;
+  height: 28px !important;
+  object-fit: contain !important;
+}
+
+body.sigaa-ux-sipac-mesa-virtual-active .sigaa-ux-brand-copy {
+  display: flex !important;
+  flex: 1 1 300px !important;
+  min-width: 190px !important;
+  flex-direction: column !important;
+  gap: 3px !important;
+  margin: 0 !important;
+}
+
+body.sigaa-ux-sipac-mesa-virtual-active #info-sistema h1 {
+  margin: 0 !important;
+  padding: 0 !important;
+  background: transparent !important;
+  background-image: none !important;
+  color: #fbfdfc !important;
+  font-size: var(--sigaa-ux-size-lg) !important;
+  line-height: 1.2 !important;
+  font-weight: 700 !important;
+  letter-spacing: normal !important;
+  text-align: left !important;
+}
+
+body.sigaa-ux-sipac-mesa-virtual-active #info-sistema h1 span,
+body.sigaa-ux-sipac-mesa-virtual-active #info-sistema h3 {
+  background: transparent !important;
+  background-image: none !important;
+}
+
+body.sigaa-ux-sipac-mesa-virtual-active #info-sistema h1 span {
+  color: inherit !important;
+  font: inherit !important;
+}
+
+body.sigaa-ux-sipac-mesa-virtual-active #info-sistema h3 {
+  margin: 0 !important;
+  padding: 0 !important;
+  color: rgba(245, 250, 247, .78) !important;
+  font-size: var(--sigaa-ux-size-sm) !important;
+  line-height: 1.35 !important;
+  font-weight: 400 !important;
+  text-align: left !important;
+}
+
+body.sigaa-ux-sipac-mesa-virtual-active #info-sistema .sigaa-ux-header-tools {
+  position: static !important;
+  inset: auto !important;
+  display: flex !important;
+  flex: 0 1 auto !important;
+  align-items: center !important;
+  justify-content: flex-end !important;
+  flex-wrap: wrap !important;
+  gap: 8px !important;
+  width: auto !important;
+  height: auto !important;
+  margin: 0 0 0 auto !important;
+  padding: 0 !important;
+  color: #f8fbf9 !important;
+}
+
+body.sigaa-ux-sipac-mesa-virtual-active #info-sistema span.ajuda {
+  position: static !important;
+  right: auto !important;
+  top: auto !important;
+  display: inline-flex !important;
+  align-items: center !important;
+  margin: 0 !important;
+  padding: 0 !important;
+}
+
+body.sigaa-ux-sipac-mesa-virtual-active #info-sistema span.ajuda a {
+  display: inline-flex !important;
+  align-items: center !important;
+  min-height: 34px !important;
+  margin: 0 !important;
+  padding: 6px 10px !important;
+  border: 1px solid rgba(255, 255, 255, .17) !important;
+  border-radius: var(--sigaa-ux-radius-md) !important;
+  background: rgba(255, 255, 255, .07) !important;
+  color: #f8fbf9 !important;
+  font-size: var(--sigaa-ux-size-sm) !important;
+  font-weight: 700 !important;
+  text-decoration: none !important;
+}
+
+body.sigaa-ux-sipac-mesa-virtual-active #info-sistema #tempoSessao {
+  position: static !important;
+  right: auto !important;
+  top: auto !important;
+  margin: 0 !important;
+  color: rgba(245, 250, 247, .72) !important;
+  font-size: var(--sigaa-ux-size-xs) !important;
+  white-space: nowrap !important;
+}
+
+body.sigaa-ux-sipac-mesa-virtual-active #info-sistema span.sair-sistema {
+  position: static !important;
+  right: auto !important;
+  top: auto !important;
+  display: inline-flex !important;
+  margin: 0 !important;
+  padding: 0 !important;
+}
+
+body.sigaa-ux-sipac-mesa-virtual-active .sigaa-ux-exit-link {
+  display: inline-flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  min-height: 34px !important;
+  padding: 7px 12px !important;
+  border: 1px solid rgba(255, 255, 255, .2) !important;
+  border-radius: var(--sigaa-ux-radius-md) !important;
+  background: rgba(255, 255, 255, .1) !important;
+  color: #ffffff !important;
+  font-size: var(--sigaa-ux-size-sm) !important;
+  font-weight: 700 !important;
+  text-decoration: none !important;
+}
+
+/* ── 2. Faixa do usuário e ações rápidas ────────────────────────────────────── */
+body.sigaa-ux-sipac-mesa-virtual-active #painel-usuario.sigaa-ux-user-panel {
+  display: grid !important;
+  grid-template-columns: minmax(260px, 1fr) minmax(0, auto) !important;
+  grid-template-areas: "identity actions" !important;
+  align-items: center !important;
+  gap: 22px !important;
+  width: 100% !important;
+  min-height: 82px !important;
+  height: auto !important;
+  margin: 0 !important;
+  padding: 13px clamp(18px, 2.4vw, 38px) !important;
+  border: 0 !important;
+  border-bottom: 1px solid var(--sigaa-ux-line) !important;
+  background: var(--sigaa-ux-surface) !important;
+  box-sizing: border-box !important;
+}
+
+body.sigaa-ux-sipac-mesa-virtual-active #info-usuario.sigaa-ux-user-info {
+  grid-area: identity !important;
+  display: grid !important;
+  grid-template-columns: auto auto !important;
+  grid-template-areas: "name budget" "unit budget" !important;
+  align-items: center !important;
+  justify-content: start !important;
+  justify-items: start !important;
+  gap: 3px 16px !important;
+  min-width: 0 !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  background: transparent !important;
+  text-align: left !important;
+}
+
+body.sigaa-ux-sipac-mesa-virtual-active #info-usuario p {
+  margin: 0 !important;
+  padding: 0 !important;
+}
+
+body.sigaa-ux-sipac-mesa-virtual-active .sigaa-ux-user-name {
+  grid-area: name !important;
+  color: var(--sigaa-ux-ink) !important;
+  font-size: var(--sigaa-ux-size-base) !important;
+  font-weight: 700 !important;
+}
+
+body.sigaa-ux-sipac-mesa-virtual-active .sigaa-ux-user-unit {
+  grid-area: unit !important;
+  color: var(--sigaa-ux-muted) !important;
+  font-size: var(--sigaa-ux-size-sm) !important;
+}
+
+body.sigaa-ux-sipac-mesa-virtual-active .sigaa-ux-unit-link {
+  color: var(--sigaa-ux-muted) !important;
+  font-size: var(--sigaa-ux-size-sm) !important;
+  text-decoration: none !important;
+}
+
+body.sigaa-ux-sipac-mesa-virtual-active .sigaa-ux-unit-link:hover,
+body.sigaa-ux-sipac-mesa-virtual-active .sigaa-ux-unit-link:focus-visible {
+  color: var(--sigaa-ux-ink) !important;
+  text-decoration: underline !important;
+}
+
+body.sigaa-ux-sipac-mesa-virtual-active .sigaa-ux-budget {
+  grid-area: budget !important;
+  position: static !important;
+  float: none !important;
+  justify-self: start !important;
+  padding: 6px 10px !important;
+  border: 1px solid var(--sigaa-ux-line) !important;
+  border-radius: var(--sigaa-ux-radius-md) !important;
+  background: var(--sigaa-ux-surface-soft) !important;
+  box-shadow: none !important;
+  color: var(--sigaa-ux-muted) !important;
+  font-size: var(--sigaa-ux-size-sm) !important;
+  line-height: 1.3 !important;
+  text-indent: 0 !important;
+  white-space: nowrap !important;
+}
+
+body.sigaa-ux-sipac-mesa-virtual-active .sigaa-ux-budget strong {
+  color: var(--sigaa-ux-ink) !important;
+}
+
+body.sigaa-ux-sipac-mesa-virtual-active #menu-usuario.sigaa-ux-user-actions,
+html[data-sigaa-ux-theme="dark"] body.sigaa-ux-sipac-mesa-virtual-active #menu-usuario.sigaa-ux-user-actions,
+html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-sipac-mesa-virtual-active #menu-usuario.sigaa-ux-user-actions {
+  grid-area: actions !important;
+  display: block !important;
+  float: none !important;
+  width: auto !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  border: 0 !important;
+  background: transparent !important;
+  background-color: transparent !important;
+  background-image: none !important;
+}
+
+body.sigaa-ux-sipac-mesa-virtual-active .sigaa-ux-user-actions ul {
+  display: flex !important;
+  flex-direction: row !important;
+  flex-wrap: wrap !important;
+  align-items: center !important;
+  justify-content: flex-end !important;
+  gap: 7px !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  list-style: none !important;
+}
+
+body.sigaa-ux-sipac-mesa-virtual-active .sigaa-ux-user-action {
+  display: block !important;
+  float: none !important;
+  width: auto !important;
+  margin: 0 !important;
+  padding: 0 !important;
+}
+
+body.sigaa-ux-sipac-mesa-virtual-active .sigaa-ux-user-action-icon {
+  display: block !important;
+  width: 16px !important;
+  height: 16px !important;
+  flex: 0 0 16px !important;
+  margin-right: 6px !important;
+  color: var(--sigaa-ux-brand-500) !important;
+  fill: none !important;
+  stroke: currentColor !important;
+  stroke-width: 1.7 !important;
+}
+
+body.sigaa-ux-sipac-mesa-virtual-active .sigaa-ux-user-action-link {
+  display: inline-flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  min-height: 36px !important;
+  padding: 8px 11px !important;
+  border: 1px solid var(--sigaa-ux-line) !important;
+  border-radius: var(--sigaa-ux-radius-md) !important;
+  background: var(--sigaa-ux-surface) !important;
+  color: var(--sigaa-ux-ink) !important;
+  font-size: var(--sigaa-ux-size-sm) !important;
+  font-weight: 700 !important;
+  text-decoration: none !important;
+  white-space: nowrap !important;
+  box-shadow: var(--sigaa-ux-shadow-sm) !important;
+  transition: background-color var(--sigaa-ux-transition), border-color var(--sigaa-ux-transition), color var(--sigaa-ux-transition) !important;
+}
+
+body.sigaa-ux-sipac-mesa-virtual-active .sigaa-ux-user-action-link:hover,
+body.sigaa-ux-sipac-mesa-virtual-active .sigaa-ux-user-action-link:focus-visible {
+  background: var(--sigaa-ux-brand-50) !important;
+  border-color: var(--sigaa-ux-brand-950) !important;
+  color: var(--sigaa-ux-brand-950) !important;
+}
+
+/* ── 3. Conteúdo e Mesa Virtual ───────────────────────────────────────────── */
+body.sigaa-ux-sipac-mesa-virtual-active #conteudo {
+  flex: 1 0 auto !important;
+  padding: 14px 0 20px !important;
+}
+
+body.sigaa-ux-sipac-mesa-virtual-active #menuForm {
+  width: calc(100% - 2 * clamp(18px, 2.4vw, 38px)) !important;
+  max-width: 1200px !important;
+  margin: 0 auto !important;
+  display: flex !important;
+  flex-direction: column !important;
+  gap: 10px !important;
+  box-sizing: border-box !important;
+}
+
+body.sigaa-ux-sipac-mesa-virtual-active #menuForm > h2.title {
+  display: flex !important;
+  flex-wrap: wrap !important;
+  align-items: center !important;
+  gap: 8px !important;
+  margin: 0 !important;
+  padding: 12px 16px !important;
+  border: 1px solid var(--sigaa-ux-line) !important;
+  border-radius: var(--sigaa-ux-radius-md) !important;
+  background: var(--sigaa-ux-surface) !important;
+  color: var(--sigaa-ux-ink) !important;
+  font-size: var(--sigaa-ux-size-lg) !important;
+  font-weight: 700 !important;
+  box-shadow: var(--sigaa-ux-shadow-sm) !important;
+}
+
+body.sigaa-ux-sipac-mesa-virtual-active #menuForm > h2.title a {
+  display: inline-flex !important;
+  align-items: center !important;
+  gap: 6px !important;
+  color: var(--sigaa-ux-brand-700) !important;
+  text-decoration: none !important;
+  font-weight: 700 !important;
+}
+
+body.sigaa-ux-sipac-mesa-virtual-active #painel-erros.sigaa-ux-alert {
+  display: flex !important;
+  align-items: center !important;
+  gap: 10px !important;
+  margin: 0 !important;
+  padding: 12px 16px !important;
+  border: 1px solid var(--sigaa-ux-warning-line) !important;
+  border-radius: var(--sigaa-ux-radius-md) !important;
+  background: var(--sigaa-ux-warning-bg) !important;
+  background-image: none !important;
+  color: var(--sigaa-ux-warning-text) !important;
+  font-size: var(--sigaa-ux-size-base) !important;
+  font-weight: 600 !important;
+}
+
+body.sigaa-ux-sipac-mesa-virtual-active .sigaa-ux-alert ul.erros,
+body.sigaa-ux-sipac-mesa-virtual-active .sigaa-ux-alert ul.erros li {
+  margin: 0 !important;
+  padding: 0 !important;
+  list-style: none !important;
+  background: transparent !important;
+  border: 0 !important;
+  color: inherit !important;
+}
+
+body.sigaa-ux-sipac-mesa-virtual-active .sigaa-ux-alert-icon {
+  display: inline-flex !important;
+  flex: 0 0 18px !important;
+  color: inherit !important;
+}
+
+body.sigaa-ux-sipac-mesa-virtual-active .sigaa-ux-alert-icon svg,
+body.sigaa-ux-sipac-mesa-virtual-active .sigaa-ux-mesa-nav-icon svg,
+body.sigaa-ux-sipac-mesa-virtual-active .sigaa-ux-mesa-filter-icon svg,
+body.sigaa-ux-sipac-mesa-virtual-active .sigaa-ux-mesa-crumb-icon svg,
+body.sigaa-ux-sipac-mesa-virtual-active .sigaa-ux-mesa-crumb-sep svg {
+  width: 18px !important;
+  height: 18px !important;
+  fill: none !important;
+  stroke: currentColor !important;
+  stroke-width: 1.9 !important;
+}
+
+body.sigaa-ux-sipac-mesa-virtual-active .sigaa-ux-mesa-crumb-icon,
+body.sigaa-ux-sipac-mesa-virtual-active .sigaa-ux-mesa-crumb-sep {
+  display: inline-flex !important;
+  align-items: center !important;
+}
+
+body.sigaa-ux-sipac-mesa-virtual-active .sigaa-ux-mesa-crumb-sep {
+  color: var(--sigaa-ux-muted) !important;
+}
+
+/* Barra RichFaces (Despachos / Consultas / Relatórios) */
+body.sigaa-ux-sipac-mesa-virtual-active .sigaa-ux-mesa-toolbar {
+  width: 100% !important;
+  padding: 0 !important;
+  border: 0 !important;
+  border-radius: 0 !important;
+  background: transparent !important;
+  background-image: none !important;
+  box-shadow: none !important;
+  box-sizing: border-box !important;
+}
+
+body.sigaa-ux-sipac-mesa-virtual-active .sigaa-ux-mesa-toolbar .rich-toolbar-item {
+  padding: 0 8px 0 0 !important;
+}
+
+body.sigaa-ux-sipac-mesa-virtual-active .sigaa-ux-mesa-toolbar .rich-ddmenu-label {
+  padding: 8px 14px !important;
+  border: 1px solid var(--sigaa-ux-line) !important;
+  border-radius: var(--sigaa-ux-radius-md) !important;
+  background: var(--sigaa-ux-surface) !important;
+  color: var(--sigaa-ux-ink) !important;
+  font-family: var(--sigaa-ux-font) !important;
+  font-size: var(--sigaa-ux-size-sm) !important;
+  font-weight: 600 !important;
+  box-shadow: var(--sigaa-ux-shadow-sm) !important;
+}
+
+body.sigaa-ux-sipac-mesa-virtual-active .sigaa-ux-mesa-toolbar .rich-ddmenu-label-select {
+  border-color: var(--sigaa-ux-brand-700) !important;
+  background: var(--sigaa-ux-brand-100) !important;
+  color: var(--sigaa-ux-brand-900) !important;
+}
+
+body.sigaa-ux-sipac-mesa-virtual-active .rich-menu-list-border {
+  border: 1px solid var(--sigaa-ux-line) !important;
+  border-radius: var(--sigaa-ux-radius-md) !important;
+  background: var(--sigaa-ux-surface) !important;
+  padding: 5px !important;
+  box-shadow: var(--sigaa-ux-shadow-lg) !important;
+}
+
+body.sigaa-ux-sipac-mesa-virtual-active .rich-menu-list-bg {
+  border: 0 !important;
+  padding: 0 !important;
+  background: transparent !important;
+  background-image: none !important;
+}
+
+body.sigaa-ux-sipac-mesa-virtual-active .rich-menu-list-strut {
+  display: none !important;
+}
+
+body.sigaa-ux-sipac-mesa-virtual-active .rich-menu-item,
+body.sigaa-ux-sipac-mesa-virtual-active .rich-menu-group {
+  padding: 7px 12px !important;
+  border: 0 !important;
+  border-radius: var(--sigaa-ux-radius-sm) !important;
+  background: transparent !important;
+  color: var(--sigaa-ux-ink) !important;
+  font-family: var(--sigaa-ux-font) !important;
+  font-size: var(--sigaa-ux-size-sm) !important;
+  font-weight: 600 !important;
+}
+
+body.sigaa-ux-sipac-mesa-virtual-active .rich-menu-group {
+  display: flex !important;
+  align-items: center !important;
+  justify-content: space-between !important;
+  gap: 12px !important;
+}
+
+body.sigaa-ux-sipac-mesa-virtual-active .rich-menu-item-label {
+  margin-right: 0 !important;
+}
+
+body.sigaa-ux-sipac-mesa-virtual-active .rich-menu-node.rich-menu-group-folder {
+  position: static !important;
+  top: auto !important;
+  display: inline-flex !important;
+  align-items: center !important;
+  width: auto !important;
+  height: auto !important;
+  margin-left: auto !important;
+  background: transparent !important;
+  background-image: none !important;
+  color: var(--sigaa-ux-muted) !important;
+}
+
+body.sigaa-ux-sipac-mesa-virtual-active .sigaa-ux-mesa-menu-caret {
+  display: inline-flex !important;
+  color: currentColor !important;
+}
+
+body.sigaa-ux-sipac-mesa-virtual-active .sigaa-ux-mesa-menu-caret svg {
+  width: 15px !important;
+  height: 15px !important;
+  fill: none !important;
+  stroke: currentColor !important;
+  stroke-width: 1.8 !important;
+}
+
+body.sigaa-ux-sipac-mesa-virtual-active .rich-menu-item:hover,
+body.sigaa-ux-sipac-mesa-virtual-active .rich-menu-item-hover,
+body.sigaa-ux-sipac-mesa-virtual-active .rich-menu-group:hover,
+body.sigaa-ux-sipac-mesa-virtual-active .rich-menu-group-hover {
+  background: var(--sigaa-ux-surface-soft) !important;
+  color: var(--sigaa-ux-ink) !important;
+}
+
+body.sigaa-ux-sipac-mesa-virtual-active .rich-menu-item-icon,
+body.sigaa-ux-sipac-mesa-virtual-active .rich-menu-group-icon {
+  display: none !important;
+}
+
+body.sigaa-ux-sipac-mesa-virtual-active .rich-menu-separator {
+  height: 1px !important;
+  margin: 4px 0 !important;
+  border: 0 !important;
+  border-top: 1px solid var(--sigaa-ux-line) !important;
+  background: transparent !important;
+}
+
+/* Painel principal da Mesa */
+body.sigaa-ux-sipac-mesa-virtual-active #menuForm\:painelMesa {
+  display: block !important;
+  border: 1px solid var(--sigaa-ux-line) !important;
+  border-radius: var(--sigaa-ux-radius-lg) !important;
+  background: var(--sigaa-ux-surface) !important;
+  box-shadow: var(--sigaa-ux-shadow-sm) !important;
+  overflow: hidden !important;
+}
+
+body.sigaa-ux-sipac-mesa-virtual-active .navbar-categorias {
+  background: var(--sigaa-ux-brand-950) !important;
+  border: 0 !important;
+  border-bottom: 2px solid var(--sigaa-ux-brand-200) !important;
+  color: #ffffff !important;
+  min-height: 0 !important;
+}
+
+body.sigaa-ux-sipac-mesa-virtual-active .navbar-categorias td {
+  color: #ffffff !important;
+  font-size: var(--sigaa-ux-size-base) !important;
+}
+
+body.sigaa-ux-sipac-mesa-virtual-active .navbar-responsavel {
+  background: var(--sigaa-ux-surface-soft) !important;
+  border: 0 !important;
+  border-bottom: 1px solid var(--sigaa-ux-line) !important;
+  color: var(--sigaa-ux-ink) !important;
+  min-height: 0 !important;
+}
+
+body.sigaa-ux-sipac-mesa-virtual-active .navbar-responsavel a {
+  color: var(--sigaa-ux-brand-700) !important;
+  font-size: var(--sigaa-ux-size-sm) !important;
+  font-weight: 700 !important;
+  text-decoration: none !important;
+}
+
+body.sigaa-ux-sipac-mesa-virtual-active .sigaa-ux-mesa-nav-icon,
+body.sigaa-ux-sipac-mesa-virtual-active .sigaa-ux-mesa-filter-icon {
+  display: inline-flex !important;
+  align-items: center !important;
+  vertical-align: middle !important;
+}
+
+body.sigaa-ux-sipac-mesa-virtual-active .navbar-categorias .sigaa-ux-mesa-nav-icon {
+  color: #ffffff !important;
+}
+
+body.sigaa-ux-sipac-mesa-virtual-active .navbar-responsavel .sigaa-ux-mesa-nav-icon,
+body.sigaa-ux-sipac-mesa-virtual-active .navbar-responsavel .sigaa-ux-mesa-filter-icon {
+  color: var(--sigaa-ux-brand-700) !important;
+}
+
+body.sigaa-ux-sipac-mesa-virtual-active #page-wrapper {
+  margin: 0 !important;
+  border: 0 !important;
+  min-height: 0 !important;
+  background: var(--sigaa-ux-surface) !important;
+}
+
+body.sigaa-ux-sipac-mesa-virtual-active #page-wrapper > .row {
+  padding: 16px !important;
+}
+
+body.sigaa-ux-sipac-mesa-virtual-active select.input-sm,
+body.sigaa-ux-sipac-mesa-virtual-active input.input-sm,
+body.sigaa-ux-sipac-mesa-virtual-active .sigaa-ux-mesa-filter-table input[type="text"],
+body.sigaa-ux-sipac-mesa-virtual-active .sigaa-ux-mesa-filter-table select {
+  min-height: 36px !important;
+  height: auto !important;
+  max-width: 100% !important;
+  padding: 6px 10px !important;
+  border: 1px solid var(--sigaa-ux-line) !important;
+  border-radius: var(--sigaa-ux-radius-md) !important;
+  background: var(--sigaa-ux-surface) !important;
+  color: var(--sigaa-ux-ink) !important;
+  font-family: var(--sigaa-ux-font) !important;
+  font-size: var(--sigaa-ux-size-sm) !important;
+  box-sizing: border-box !important;
+}
+
+body.sigaa-ux-sipac-mesa-virtual-active .sigaa-ux-mesa-filter-table input[type="checkbox"],
+body.sigaa-ux-sipac-mesa-virtual-active .sigaa-ux-mesa-filter-table input[type="radio"] {
+  accent-color: var(--sigaa-ux-brand-950) !important;
+  cursor: pointer !important;
+}
+
+body.sigaa-ux-sipac-mesa-virtual-active .sigaa-ux-mesa-icon-trigger {
+  display: inline-flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  width: 28px !important;
+  height: 28px !important;
+  padding: 0 !important;
+  margin: 0 4px !important;
+  border: 1px solid var(--sigaa-ux-line) !important;
+  border-radius: var(--sigaa-ux-radius-sm) !important;
+  background: var(--sigaa-ux-surface-soft) !important;
+  color: var(--sigaa-ux-brand-700) !important;
+  vertical-align: middle !important;
+  cursor: pointer !important;
+}
+
+body.sigaa-ux-sipac-mesa-virtual-active #page-wrapper tr[id*="imgExpColapse"] > td.sigaa-ux-mesa-collapse-cell,
+body.sigaa-ux-sipac-mesa-virtual-active .sigaa-ux-mesa-filter-table td.sigaa-ux-mesa-collapse-cell {
+  padding: 12px 10px !important;
+  border: 0 !important;
+  border-bottom: 1px solid var(--sigaa-ux-line) !important;
+  border-radius: 0 !important;
+  background: transparent !important;
+  background-color: transparent !important;
+  color: var(--sigaa-ux-ink) !important;
+  font-size: var(--sigaa-ux-size-base) !important;
+  font-weight: 700 !important;
+  cursor: pointer !important;
+}
+
+body.sigaa-ux-sipac-mesa-virtual-active #page-wrapper tr[id*="imgExpColapse"] > td.sigaa-ux-mesa-collapse-cell:hover {
+  background: var(--sigaa-ux-surface-soft) !important;
+  background-color: var(--sigaa-ux-surface-soft) !important;
+}
+
+body.sigaa-ux-sipac-mesa-virtual-active #page-wrapper tr[id*="imgExpColapse"] > td.sigaa-ux-mesa-collapse-cell.is-open .sigaa-ux-mesa-filter-icon svg {
+  transform: rotate(180deg) !important;
+}
+
+body.sigaa-ux-sipac-mesa-virtual-active .sigaa-ux-mesa-collapse-cell .sigaa-ux-mesa-filter-icon {
+  color: var(--sigaa-ux-brand-700) !important;
+  vertical-align: middle !important;
+}
+
+body.sigaa-ux-sipac-mesa-virtual-active .sigaa-ux-mesa-filter-table,
+body.sigaa-ux-sipac-mesa-virtual-active .sigaa-ux-mesa-filter-table > tbody,
+body.sigaa-ux-sipac-mesa-virtual-active .sigaa-ux-mesa-filter-table > tbody > tr,
+body.sigaa-ux-sipac-mesa-virtual-active .sigaa-ux-mesa-filter-table td,
+body.sigaa-ux-sipac-mesa-virtual-active .sigaa-ux-mesa-filter-table th {
+  border: 0 !important;
+  background: transparent !important;
+  background-color: transparent !important;
+  box-shadow: none !important;
+}
+
+body.sigaa-ux-sipac-mesa-virtual-active .descricaoOperacaoPopUp,
+body.sigaa-ux-sipac-mesa-virtual-active #page-wrapper .popUp,
+body.sigaa-ux-sipac-mesa-virtual-active #page-wrapper .sigaa-ux-mesa-filter-table td[style*="background-color"] {
+  background: var(--sigaa-ux-surface-soft) !important;
+  background-color: var(--sigaa-ux-surface-soft) !important;
+  border: 1px solid var(--sigaa-ux-line) !important;
+  border-radius: var(--sigaa-ux-radius-md) !important;
+  color: var(--sigaa-ux-ink) !important;
+  font-family: var(--sigaa-ux-font) !important;
+  font-size: var(--sigaa-ux-size-sm) !important;
+  line-height: 1.4 !important;
+  padding: 8px 12px !important;
+  box-shadow: var(--sigaa-ux-shadow-md) !important;
+}
+
+body.sigaa-ux-sipac-mesa-virtual-active #page-wrapper .popUp {
+  max-width: min(320px, calc(100vw - 48px)) !important;
+  box-sizing: border-box !important;
+  white-space: normal !important;
+}
+
+body.sigaa-ux-sipac-mesa-virtual-active .sigaa-ux-date-group {
+  display: inline-flex !important;
+  align-items: center !important;
+  gap: 6px !important;
+  max-width: 100% !important;
+  vertical-align: middle !important;
+}
+
+body.sigaa-ux-sipac-mesa-virtual-active .navbar-filtros:not([style*="display: none"]):not([style*="display:none"]) {
+  display: flex !important;
+  flex-wrap: wrap !important;
+  align-items: center !important;
+  gap: 8px !important;
+  padding: 8px 0 12px !important;
+}
+
+body.sigaa-ux-sipac-mesa-virtual-active .navbar-filtros .tag:not([style*="display: none"]):not([style*="display:none"]) {
+  display: inline-flex !important;
+  align-items: center !important;
+  gap: 6px !important;
+  margin: 0 !important;
+  padding: 5px 10px !important;
+  border: 1px solid var(--sigaa-ux-brand-200) !important;
+  border-radius: var(--sigaa-ux-radius-sm) !important;
+  background: var(--sigaa-ux-brand-50) !important;
+  color: var(--sigaa-ux-brand-950) !important;
+  font-family: var(--sigaa-ux-font) !important;
+  font-size: var(--sigaa-ux-size-sm) !important;
+  font-weight: 600 !important;
+  line-height: 1.25 !important;
+}
+
+body.sigaa-ux-sipac-mesa-virtual-active .navbar-filtros .tag a {
+  color: inherit !important;
+  font-weight: 700 !important;
+  text-decoration: none !important;
+}
+
+body.sigaa-ux-sipac-mesa-virtual-active #page-wrapper span.informacao span.tooltip {
+  background: var(--sigaa-ux-surface-soft) !important;
+  background-color: var(--sigaa-ux-surface-soft) !important;
+  border: 1px solid var(--sigaa-ux-line) !important;
+  border-radius: var(--sigaa-ux-radius-sm) !important;
+  color: var(--sigaa-ux-ink) !important;
+  font-size: var(--sigaa-ux-size-sm) !important;
+  padding: 6px 10px !important;
+  box-shadow: var(--sigaa-ux-shadow-md) !important;
+}
+
+body.sigaa-ux-sipac-mesa-virtual-active .sigaa-ux-mesa-filter-table td {
+  padding: 6px 10px !important;
+  color: var(--sigaa-ux-ink) !important;
+  font-size: var(--sigaa-ux-size-sm) !important;
+  vertical-align: middle !important;
+}
+
+body.sigaa-ux-sipac-mesa-virtual-active .sigaa-ux-mesa-filter-table > tbody > tr > td:first-child {
+  font-weight: 600 !important;
+  color: var(--sigaa-ux-ink) !important;
+}
+
+body.sigaa-ux-sipac-mesa-virtual-active .sigaa-ux-mesa-filter-table .sigaa-ux-mesa-filter-icon {
+  margin: 0 6px 0 2px !important;
+  color: var(--sigaa-ux-muted) !important;
+}
+
+body.sigaa-ux-sipac-mesa-virtual-active #page-wrapper .panel,
+body.sigaa-ux-sipac-mesa-virtual-active #page-wrapper .panel-default,
+body.sigaa-ux-sipac-mesa-virtual-active #page-wrapper .rich-stglpanel,
+body.sigaa-ux-sipac-mesa-virtual-active #page-wrapper .rich-panel {
+  border: 1px solid var(--sigaa-ux-line) !important;
+  border-radius: var(--sigaa-ux-radius-md) !important;
+  background: var(--sigaa-ux-surface) !important;
+  box-shadow: none !important;
+  margin-bottom: 10px !important;
+  overflow: hidden !important;
+}
+
+body.sigaa-ux-sipac-mesa-virtual-active #page-wrapper .panel-heading,
+body.sigaa-ux-sipac-mesa-virtual-active #page-wrapper .panel-default > .panel-heading,
+body.sigaa-ux-sipac-mesa-virtual-active #page-wrapper .rich-stglpanel-header,
+body.sigaa-ux-sipac-mesa-virtual-active #page-wrapper .rich-panel-header {
+  padding: 10px 14px !important;
+  border: 0 !important;
+  border-bottom: 1px solid transparent !important;
+  background: var(--sigaa-ux-surface-soft) !important;
+  background-image: none !important;
+  color: var(--sigaa-ux-ink) !important;
+  font-family: var(--sigaa-ux-font) !important;
+  font-size: var(--sigaa-ux-size-sm) !important;
+  font-weight: 700 !important;
+}
+
+body.sigaa-ux-sipac-mesa-virtual-active #page-wrapper .panel-title,
+body.sigaa-ux-sipac-mesa-virtual-active #page-wrapper .panel-title a,
+body.sigaa-ux-sipac-mesa-virtual-active #page-wrapper .panel-heading a {
+  display: inline-flex !important;
+  align-items: center !important;
+  gap: 8px !important;
+  color: var(--sigaa-ux-ink) !important;
+  font-size: var(--sigaa-ux-size-sm) !important;
+  font-weight: 700 !important;
+  text-decoration: none !important;
+}
+
+body.sigaa-ux-sipac-mesa-virtual-active #page-wrapper .panel-body,
+body.sigaa-ux-sipac-mesa-virtual-active #page-wrapper .panel-collapse,
+body.sigaa-ux-sipac-mesa-virtual-active #page-wrapper .rich-stglpanel-body,
+body.sigaa-ux-sipac-mesa-virtual-active #page-wrapper .rich-panel-body {
+  border-top: 1px solid var(--sigaa-ux-line) !important;
+  background: var(--sigaa-ux-surface) !important;
+  color: var(--sigaa-ux-ink) !important;
+}
+
+body.sigaa-ux-sipac-mesa-virtual-active .btn-primary {
+  min-height: 38px !important;
+  padding: 8px 20px !important;
+  border: 1px solid var(--sigaa-ux-brand-950) !important;
+  border-radius: var(--sigaa-ux-radius-md) !important;
+  background: var(--sigaa-ux-brand-950) !important;
+  color: #ffffff !important;
+  font-family: var(--sigaa-ux-font) !important;
+  font-size: var(--sigaa-ux-size-base) !important;
+  font-weight: 700 !important;
+  cursor: pointer !important;
+}
+
+body.sigaa-ux-sipac-mesa-virtual-active .sigaa-ux-table-scroll {
+  width: 100% !important;
+  overflow-x: auto !important;
+  border: 1px solid var(--sigaa-ux-line) !important;
+  border-radius: var(--sigaa-ux-radius-md) !important;
+  background: var(--sigaa-ux-surface) !important;
+  box-sizing: border-box !important;
+}
+
+body.sigaa-ux-sipac-mesa-virtual-active .navbar-listagem {
+  margin: 0 0 12px !important;
+  padding: 0 !important;
+  border: 0 !important;
+  border-radius: 0 !important;
+  background: transparent !important;
+  color: var(--sigaa-ux-ink) !important;
+  font-size: var(--sigaa-ux-size-sm) !important;
+  font-weight: 600 !important;
+}
+
+body.sigaa-ux-sipac-mesa-virtual-active .navbar-listagem select,
+body.sigaa-ux-sipac-mesa-virtual-active .dataTables_length select {
+  min-height: 34px !important;
+  padding: 4px 10px !important;
+  border: 1px solid var(--sigaa-ux-line) !important;
+  border-radius: var(--sigaa-ux-radius-md) !important;
+  background: var(--sigaa-ux-surface) !important;
+  color: var(--sigaa-ux-ink) !important;
+  font-family: var(--sigaa-ux-font) !important;
+  font-size: var(--sigaa-ux-size-sm) !important;
+}
+
+body.sigaa-ux-sipac-mesa-virtual-active .navbar-listagem,
+body.sigaa-ux-sipac-mesa-virtual-active .navbar-listagem *,
+body.sigaa-ux-sipac-mesa-virtual-active .dataTables_info {
+  color: var(--sigaa-ux-ink) !important;
+}
+
+body.sigaa-ux-sipac-mesa-virtual-active .navbar-listagem .btn-group {
+  display: inline-flex !important;
+  align-items: center !important;
+  gap: 6px !important;
+}
+
+body.sigaa-ux-sipac-mesa-virtual-active .btn-group > .btn {
+  float: none !important;
+  margin: 0 !important;
+  border-radius: var(--sigaa-ux-radius-md) !important;
+}
+
+body.sigaa-ux-sipac-mesa-virtual-active .btn-default {
+  display: inline-flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  gap: 4px !important;
+  width: 38px !important;
+  min-width: 38px !important;
+  height: 38px !important;
+  min-height: 38px !important;
+  padding: 0 !important;
+  background: var(--sigaa-ux-surface) !important;
+  border: 1px solid var(--sigaa-ux-line) !important;
+  border-radius: var(--sigaa-ux-radius-md) !important;
+  color: var(--sigaa-ux-ink) !important;
+  line-height: 1 !important;
+  vertical-align: middle !important;
+}
+
+body.sigaa-ux-sipac-mesa-virtual-active .btn-default > *:not(.btn_tooltip) {
+  margin: 0 !important;
+  float: none !important;
+  vertical-align: middle !important;
+}
+
+body.sigaa-ux-sipac-mesa-virtual-active .btn-default br {
+  display: none !important;
+}
+
+body.sigaa-ux-sipac-mesa-virtual-active .btn-default .caret {
+  display: inline-block !important;
+  width: 0 !important;
+  height: 0 !important;
+  margin-left: 2px !important;
+  border-top: 4px solid currentColor !important;
+  border-right: 4px solid transparent !important;
+  border-left: 4px solid transparent !important;
+}
+
+body.sigaa-ux-sipac-mesa-virtual-active .btn-default .sigaa-ux-mesa-filter-icon {
+  display: inline-flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  line-height: 1 !important;
+}
+
+body.sigaa-ux-sipac-mesa-virtual-active .btn-default .sigaa-ux-mesa-filter-icon svg {
+  display: block !important;
+  width: 16px !important;
+  height: 16px !important;
+}
+
+/* Paginação e divisor da listagem */
+body.sigaa-ux-sipac-mesa-virtual-active #page-wrapper hr {
+  display: none !important;
+}
+
+body.sigaa-ux-sipac-mesa-virtual-active .pagination {
+  display: inline-flex !important;
+  align-items: center !important;
+  margin: 0 !important;
+  padding: 0 !important;
+}
+
+body.sigaa-ux-sipac-mesa-virtual-active .pagination > li > a,
+body.sigaa-ux-sipac-mesa-virtual-active .pagination > li > span {
+  display: inline-flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  min-height: 34px !important;
+  padding: 6px 12px !important;
+  background: var(--sigaa-ux-surface) !important;
+  border: 1px solid var(--sigaa-ux-line) !important;
+  color: var(--sigaa-ux-ink) !important;
+  font-family: var(--sigaa-ux-font) !important;
+  font-size: var(--sigaa-ux-size-sm) !important;
+  font-weight: 600 !important;
+  box-sizing: border-box !important;
+}
+
+body.sigaa-ux-sipac-mesa-virtual-active .pagination > li > a:hover,
+body.sigaa-ux-sipac-mesa-virtual-active .pagination > li > a:focus-visible {
+  background: var(--sigaa-ux-brand-50) !important;
+  border-color: var(--sigaa-ux-brand-200) !important;
+  color: var(--sigaa-ux-brand-950) !important;
+}
+
+body.sigaa-ux-sipac-mesa-virtual-active .pagination > .active > a,
+body.sigaa-ux-sipac-mesa-virtual-active .pagination > .active > span {
+  background: var(--sigaa-ux-brand-950) !important;
+  border-color: var(--sigaa-ux-brand-950) !important;
+  color: #ffffff !important;
+}
+
+body.sigaa-ux-sipac-mesa-virtual-active .pagination > .disabled > a,
+body.sigaa-ux-sipac-mesa-virtual-active .pagination > .disabled > span {
+  background: var(--sigaa-ux-surface-soft) !important;
+  border-color: var(--sigaa-ux-line) !important;
+  color: var(--sigaa-ux-muted) !important;
+}
+
+/* MyFaces PopupCalendar */
+body.sigaa-ux-sipac-mesa-virtual-active .jscalendar-DB-div-style {
+  background: var(--sigaa-ux-surface) !important;
+  border: 1px solid var(--sigaa-ux-line) !important;
+  border-radius: var(--sigaa-ux-radius-md) !important;
+  box-shadow: var(--sigaa-ux-shadow-lg) !important;
+  padding: 6px !important;
+}
+
+body.sigaa-ux-sipac-mesa-virtual-active .jscalendar-DB-table-style {
+  background: var(--sigaa-ux-surface) !important;
+  color: var(--sigaa-ux-ink) !important;
+  font-family: var(--sigaa-ux-font) !important;
+  font-size: var(--sigaa-ux-size-sm) !important;
+}
+
+body.sigaa-ux-sipac-mesa-virtual-active .jscalendar-DB-title-background-style,
+body.sigaa-ux-sipac-mesa-virtual-active .jscalendar-DB-title-style {
+  background: var(--sigaa-ux-brand-950) !important;
+  color: #ffffff !important;
+}
+
+body.sigaa-ux-sipac-mesa-virtual-active .jscalendar-DB-day-name-style,
+body.sigaa-ux-sipac-mesa-virtual-active .jscalendar-DB-normal-day-style,
+body.sigaa-ux-sipac-mesa-virtual-active .jscalendar-DB-weekend-day-style,
+body.sigaa-ux-sipac-mesa-virtual-active .jscalendar-DB-weeknumber-div-style,
+body.sigaa-ux-sipac-mesa-virtual-active .jscalendar-DB-today-style {
+  background: var(--sigaa-ux-surface) !important;
+  color: var(--sigaa-ux-ink) !important;
+}
+
+body.sigaa-ux-sipac-mesa-virtual-active .jscalendar-DB-current-day-style,
+body.sigaa-ux-sipac-mesa-virtual-active .jscalendar-DB-selected-day-style {
+  background: var(--sigaa-ux-brand-950) !important;
+  color: #ffffff !important;
+  border-radius: var(--sigaa-ux-radius-sm) !important;
+}
+
+body.sigaa-ux-sipac-mesa-virtual-active .btn-default:hover span.btn_tooltip {
+  background: var(--sigaa-ux-brand-950) !important;
+  border: 1px solid var(--sigaa-ux-brand-900) !important;
+  border-radius: var(--sigaa-ux-radius-sm) !important;
+  color: #ffffff !important;
+  font-family: var(--sigaa-ux-font) !important;
+  font-size: var(--sigaa-ux-size-xs) !important;
+  font-weight: 600 !important;
+  padding: 4px 8px !important;
+  box-shadow: var(--sigaa-ux-shadow-sm) !important;
+}
+
+body.sigaa-ux-sipac-mesa-virtual-active #menuForm\:painelListagem table.table {
+  margin: 0 !important;
+  border: 0 !important;
+  background: var(--sigaa-ux-surface) !important;
+  color: var(--sigaa-ux-ink) !important;
+}
+
+body.sigaa-ux-sipac-mesa-virtual-active #menuForm\:painelListagem table.table thead,
+body.sigaa-ux-sipac-mesa-virtual-active #menuForm\:painelListagem table.table thead tr,
+body.sigaa-ux-sipac-mesa-virtual-active #menuForm\:painelListagem table.table thead th {
+  background: var(--sigaa-ux-surface-soft) !important;
+  background-color: var(--sigaa-ux-surface-soft) !important;
+  color: var(--sigaa-ux-muted) !important;
+  border: 0 !important;
+  border-bottom: 1px solid var(--sigaa-ux-line) !important;
+  font-size: var(--sigaa-ux-size-sm) !important;
+  font-weight: 700 !important;
+}
+
+body.sigaa-ux-sipac-mesa-virtual-active #menuForm\:painelListagem table.table tbody,
+body.sigaa-ux-sipac-mesa-virtual-active #menuForm\:painelListagem table.table tbody tr,
+body.sigaa-ux-sipac-mesa-virtual-active #menuForm\:painelListagem table.table tbody td {
+  background: var(--sigaa-ux-surface) !important;
+  background-color: var(--sigaa-ux-surface) !important;
+  color: var(--sigaa-ux-ink) !important;
+  border: 0 !important;
+  border-top: 1px solid var(--sigaa-ux-line) !important;
+  font-size: var(--sigaa-ux-size-sm) !important;
+}
+
+body.sigaa-ux-sipac-mesa-virtual-active #menuForm\:painelListagem table.table tbody tr:first-child td {
+  border-top: 0 !important;
+}
+
+body.sigaa-ux-sipac-mesa-virtual-active #menuForm\:painelListagem table.table tbody td[colspan] {
+  padding: 18px 14px !important;
+  color: var(--sigaa-ux-muted) !important;
+}
+
+body.sigaa-ux-sipac-mesa-virtual-active #menuForm\:painelListagem table.table-striped > tbody > tr:hover > td {
+  background: var(--sigaa-ux-brand-50) !important;
+  background-color: var(--sigaa-ux-brand-50) !important;
+}
+
+body.sigaa-ux-sipac-mesa-virtual-active .pagination > li > a,
+body.sigaa-ux-sipac-mesa-virtual-active .pagination > li > span {
+  background: var(--sigaa-ux-surface) !important;
+  border-color: var(--sigaa-ux-line) !important;
+  color: var(--sigaa-ux-ink) !important;
+}
+
+body.sigaa-ux-sipac-mesa-virtual-active .pagination > .active > a,
+body.sigaa-ux-sipac-mesa-virtual-active .pagination > .active > span {
+  background: var(--sigaa-ux-brand-950) !important;
+  border-color: var(--sigaa-ux-brand-950) !important;
+  color: #ffffff !important;
+}
+
+body.sigaa-ux-sipac-mesa-virtual-active #rodape.sigaa-ux-sipac-footer {
+  margin-top: auto !important;
+  padding: 16px clamp(18px, 2.4vw, 38px) !important;
+  border-top: 1px solid var(--sigaa-ux-line) !important;
+  background: var(--sigaa-ux-surface) !important;
+  color: var(--sigaa-ux-muted) !important;
+  font-size: var(--sigaa-ux-size-sm) !important;
+  text-align: center !important;
+}
+
+body.sigaa-ux-sipac-mesa-virtual-active #rodape.sigaa-ux-sipac-footer p {
+  margin: 0 !important;
+  color: var(--sigaa-ux-muted) !important;
+  font-size: var(--sigaa-ux-size-sm) !important;
+}
+
+body.sigaa-ux-sipac-mesa-virtual-active #rodape.sigaa-ux-sipac-footer a {
+  color: var(--sigaa-ux-brand-700) !important;
+  font-weight: 700 !important;
+  text-decoration: none !important;
+}
+
+/* ── 4. Dark e High Contrast ──────────────────────────────────────────────── */
+html[data-sigaa-ux-theme="dark"] body.sigaa-ux-sipac-mesa-virtual-active .sigaa-ux-user-action-link:hover,
+html[data-sigaa-ux-theme="dark"] body.sigaa-ux-sipac-mesa-virtual-active .sigaa-ux-user-action-link:focus-visible,
+html[data-sigaa-ux-theme="dark"] body.sigaa-ux-sipac-mesa-virtual-active .sigaa-ux-mesa-toolbar .rich-ddmenu-label-select,
+html[data-sigaa-ux-theme="dark"] body.sigaa-ux-sipac-mesa-virtual-active .rich-menu-item:hover,
+html[data-sigaa-ux-theme="dark"] body.sigaa-ux-sipac-mesa-virtual-active .rich-menu-item-hover,
+html[data-sigaa-ux-theme="dark"] body.sigaa-ux-sipac-mesa-virtual-active .rich-menu-group:hover,
+html[data-sigaa-ux-theme="dark"] body.sigaa-ux-sipac-mesa-virtual-active .rich-menu-group-hover,
+html[data-sigaa-ux-theme="dark"] body.sigaa-ux-sipac-mesa-virtual-active #menuForm\:painelListagem table.table-striped > tbody > tr:hover > td {
+  background: var(--sigaa-ux-surface-soft) !important;
+  background-color: var(--sigaa-ux-surface-soft) !important;
+  border-color: var(--sigaa-ux-line) !important;
+  color: #ffffff !important;
+}
+
+html[data-sigaa-ux-theme="dark"] body.sigaa-ux-sipac-mesa-virtual-active .rich-menu-node.rich-menu-group-folder,
+html[data-sigaa-ux-theme="dark"] body.sigaa-ux-sipac-mesa-virtual-active .rich-menu-item,
+html[data-sigaa-ux-theme="dark"] body.sigaa-ux-sipac-mesa-virtual-active .rich-menu-group {
+  color: #f2f3f5 !important;
+}
+
+html[data-sigaa-ux-theme="dark"] body.sigaa-ux-sipac-mesa-virtual-active select option,
+html[data-sigaa-ux-theme="dark"] body.sigaa-ux-sipac-mesa-virtual-active select optgroup,
+html[data-sigaa-ux-theme="dark"] body.sigaa-ux-sipac-mesa-virtual-active .navbar-filtros .tag,
+html[data-sigaa-ux-theme="dark"] body.sigaa-ux-sipac-mesa-virtual-active #page-wrapper .popUp {
+  background-color: var(--sigaa-ux-surface-soft) !important;
+  border-color: var(--sigaa-ux-line) !important;
+  color: #f2f3f5 !important;
+}
+
+html[data-sigaa-ux-theme="dark"] body.sigaa-ux-sipac-mesa-virtual-active .pagination > li > a:hover,
+html[data-sigaa-ux-theme="dark"] body.sigaa-ux-sipac-mesa-virtual-active .pagination > li > a:focus-visible {
+  background: var(--sigaa-ux-surface-soft) !important;
+  border-color: var(--sigaa-ux-line) !important;
+  color: #ffffff !important;
+}
+
+html[data-sigaa-ux-theme="dark"] body.sigaa-ux-sipac-mesa-virtual-active .jscalendar-DB-title-background-style,
+html[data-sigaa-ux-theme="dark"] body.sigaa-ux-sipac-mesa-virtual-active .jscalendar-DB-title-style {
+  background: #0f6460 !important;
+  color: #ffffff !important;
+}
+
+html[data-sigaa-ux-theme="dark"] body.sigaa-ux-sipac-mesa-virtual-active .jscalendar-DB-day-name-style,
+html[data-sigaa-ux-theme="dark"] body.sigaa-ux-sipac-mesa-virtual-active .jscalendar-DB-normal-day-style,
+html[data-sigaa-ux-theme="dark"] body.sigaa-ux-sipac-mesa-virtual-active .jscalendar-DB-weekend-day-style,
+html[data-sigaa-ux-theme="dark"] body.sigaa-ux-sipac-mesa-virtual-active .jscalendar-DB-weeknumber-div-style,
+html[data-sigaa-ux-theme="dark"] body.sigaa-ux-sipac-mesa-virtual-active .jscalendar-DB-today-style {
+  background: var(--sigaa-ux-surface) !important;
+  color: #f2f3f5 !important;
+}
+
+html[data-sigaa-ux-theme="dark"] body.sigaa-ux-sipac-mesa-virtual-active #menuForm\:painelListagem table.table thead,
+html[data-sigaa-ux-theme="dark"] body.sigaa-ux-sipac-mesa-virtual-active #menuForm\:painelListagem table.table thead th,
+html[data-sigaa-ux-theme="dark"] body.sigaa-ux-sipac-mesa-virtual-active #page-wrapper .panel-heading,
+html[data-sigaa-ux-theme="dark"] body.sigaa-ux-sipac-mesa-virtual-active #page-wrapper .panel-default > .panel-heading,
+html[data-sigaa-ux-theme="dark"] body.sigaa-ux-sipac-mesa-virtual-active #page-wrapper .rich-stglpanel-header,
+html[data-sigaa-ux-theme="dark"] body.sigaa-ux-sipac-mesa-virtual-active #page-wrapper .rich-panel-header,
+html[data-sigaa-ux-theme="dark"] body.sigaa-ux-sipac-mesa-virtual-active #page-wrapper tr[id*="imgExpColapse"] > td.sigaa-ux-mesa-collapse-cell,
+html[data-sigaa-ux-theme="dark"] body.sigaa-ux-sipac-mesa-virtual-active .sigaa-ux-mesa-collapse-cell .sigaa-ux-mesa-filter-icon,
+html[data-sigaa-ux-theme="dark"] body.sigaa-ux-sipac-mesa-virtual-active .sigaa-ux-mesa-icon-trigger {
+  background: var(--sigaa-ux-surface-soft) !important;
+  background-color: var(--sigaa-ux-surface-soft) !important;
+  color: #f2f3f5 !important;
+}
+
+html[data-sigaa-ux-theme="dark"] body.sigaa-ux-sipac-mesa-virtual-active #page-wrapper .panel,
+html[data-sigaa-ux-theme="dark"] body.sigaa-ux-sipac-mesa-virtual-active #page-wrapper .panel-default,
+html[data-sigaa-ux-theme="dark"] body.sigaa-ux-sipac-mesa-virtual-active #page-wrapper .panel-body,
+html[data-sigaa-ux-theme="dark"] body.sigaa-ux-sipac-mesa-virtual-active #page-wrapper .rich-stglpanel,
+html[data-sigaa-ux-theme="dark"] body.sigaa-ux-sipac-mesa-virtual-active #page-wrapper .rich-stglpanel-body,
+html[data-sigaa-ux-theme="dark"] body.sigaa-ux-sipac-mesa-virtual-active #page-wrapper .rich-panel,
+html[data-sigaa-ux-theme="dark"] body.sigaa-ux-sipac-mesa-virtual-active #page-wrapper .rich-panel-body {
+  background: var(--sigaa-ux-surface) !important;
+  background-color: var(--sigaa-ux-surface) !important;
+  border-color: var(--sigaa-ux-line) !important;
+  color: #f2f3f5 !important;
+}
+
+html[data-sigaa-ux-theme="dark"] body.sigaa-ux-sipac-mesa-virtual-active #page-wrapper .panel-title,
+html[data-sigaa-ux-theme="dark"] body.sigaa-ux-sipac-mesa-virtual-active #page-wrapper .panel-title a,
+html[data-sigaa-ux-theme="dark"] body.sigaa-ux-sipac-mesa-virtual-active #page-wrapper .panel-heading a {
+  color: #f2f3f5 !important;
+}
+
+html[data-sigaa-ux-theme="dark"] body.sigaa-ux-sipac-mesa-virtual-active #menuForm > h2.title a,
+html[data-sigaa-ux-theme="dark"] body.sigaa-ux-sipac-mesa-virtual-active .navbar-responsavel a,
+html[data-sigaa-ux-theme="dark"] body.sigaa-ux-sipac-mesa-virtual-active #rodape.sigaa-ux-sipac-footer a,
+html[data-sigaa-ux-theme="dark"] body.sigaa-ux-sipac-mesa-virtual-active .sigaa-ux-budget {
+  color: #f2f3f5 !important;
+}
+
+html[data-sigaa-ux-theme="dark"] body.sigaa-ux-sipac-mesa-virtual-active .sigaa-ux-budget {
+  background: var(--sigaa-ux-surface-soft) !important;
+  border-color: var(--sigaa-ux-line) !important;
+}
+
+html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-sipac-mesa-virtual-active .sigaa-ux-user-action-icon {
+  color: #ffd60a !important;
+}
+
+html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-sipac-mesa-virtual-active #menuForm > .sigaa-ux-alert,
+html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-sipac-mesa-virtual-active #menuForm\:painelMesa,
+html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-sipac-mesa-virtual-active .sigaa-ux-mesa-toolbar .rich-ddmenu-label,
+html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-sipac-mesa-virtual-active .navbar-categorias,
+html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-sipac-mesa-virtual-active .navbar-responsavel,
+html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-sipac-mesa-virtual-active #page-wrapper,
+html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-sipac-mesa-virtual-active #page-wrapper .panel,
+html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-sipac-mesa-virtual-active #page-wrapper .panel-heading,
+html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-sipac-mesa-virtual-active #page-wrapper .panel-body,
+html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-sipac-mesa-virtual-active #page-wrapper .rich-stglpanel,
+html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-sipac-mesa-virtual-active #page-wrapper .rich-stglpanel-header,
+html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-sipac-mesa-virtual-active #page-wrapper .rich-stglpanel-body,
+html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-sipac-mesa-virtual-active #page-wrapper tr[id*="imgExpColapse"] > td.sigaa-ux-mesa-collapse-cell,
+html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-sipac-mesa-virtual-active .sigaa-ux-mesa-icon-trigger,
+html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-sipac-mesa-virtual-active .sigaa-ux-table-scroll,
+html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-sipac-mesa-virtual-active #menuForm\:painelListagem table.table thead th,
+html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-sipac-mesa-virtual-active #menuForm\:painelListagem table.table tbody td,
+html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-sipac-mesa-virtual-active .btn-default {
+  background: #000000 !important;
+  border-color: #ffffff !important;
+  color: #ffffff !important;
+}
+
+html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-sipac-mesa-virtual-active #menuForm > h2.title a,
+html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-sipac-mesa-virtual-active .navbar-responsavel a,
+html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-sipac-mesa-virtual-active #rodape.sigaa-ux-sipac-footer a,
+html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-sipac-mesa-virtual-active .sigaa-ux-budget {
+  background: #000000 !important;
+  border-color: #ffffff !important;
+  color: #ffd60a !important;
+}

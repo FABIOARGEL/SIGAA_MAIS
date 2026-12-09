@@ -1,0 +1,155 @@
+/* SIGAA MAIS — SIPAC · Catálogo Telefônico (Tablet e Mobile)
+   Escopo: body.sigaa-ux-sipac-catalogo-telefonico-active */
+
+@media (max-width: 768px) {
+  body.sigaa-ux-sipac-catalogo-telefonico-active #conteudo {
+    padding: 14px 0 20px !important;
+  }
+
+  body.sigaa-ux-sipac-catalogo-telefonico-active #conteudo > h2,
+  body.sigaa-ux-sipac-catalogo-telefonico-active #conteudo > form.sigaa-ux-catalogo-form,
+  body.sigaa-ux-sipac-catalogo-telefonico-active .sigaa-ux-back-bar {
+    width: calc(100% - 24px) !important;
+  }
+
+  body.sigaa-ux-sipac-catalogo-telefonico-active #conteudo > h2 {
+    padding: 12px 14px !important;
+    font-size: var(--sigaa-ux-size-md) !important;
+    margin-bottom: 14px !important;
+  }
+
+  body.sigaa-ux-sipac-catalogo-telefonico-active .descricaoOperacao.sigaa-ux-operation-notice {
+    padding: 12px 14px !important;
+    margin-bottom: 14px !important;
+  }
+
+  body.sigaa-ux-sipac-catalogo-telefonico-active .sigaa-ux-notice-toggle {
+    min-height: 40px !important;
+  }
+
+  /* Formulário empilhado no mobile */
+  body.sigaa-ux-sipac-catalogo-telefonico-active .sigaa-ux-catalogo-form table.formulario,
+  body.sigaa-ux-sipac-catalogo-telefonico-active .sigaa-ux-catalogo-form table.formulario tbody,
+  body.sigaa-ux-sipac-catalogo-telefonico-active .sigaa-ux-catalogo-form table.formulario tfoot,
+  body.sigaa-ux-sipac-catalogo-telefonico-active .sigaa-ux-catalogo-form table.formulario tr,
+  body.sigaa-ux-sipac-catalogo-telefonico-active .sigaa-ux-catalogo-form table.formulario td {
+    display: block !important;
+    width: 100% !important;
+    box-sizing: border-box !important;
+  }
+
+  body.sigaa-ux-sipac-catalogo-telefonico-active .sigaa-ux-catalogo-form table.formulario > caption {
+    display: block !important;
+    width: 100% !important;
+    padding: 12px 14px !important;
+    box-sizing: border-box !important;
+  }
+
+  body.sigaa-ux-sipac-catalogo-telefonico-active .sigaa-ux-catalogo-form table.formulario > tbody > tr > td:first-child {
+    width: 100% !important;
+    padding: 14px 14px 6px !important;
+    white-space: normal !important;
+  }
+
+  body.sigaa-ux-sipac-catalogo-telefonico-active .sigaa-ux-catalogo-form table.formulario > tbody > tr > td:last-child {
+    padding: 0 14px 14px !important;
+  }
+
+  body.sigaa-ux-sipac-catalogo-telefonico-active .sigaa-ux-catalogo-form table.formulario input[type="text"] {
+    min-height: 44px !important;
+  }
+
+  body.sigaa-ux-sipac-catalogo-telefonico-active .sigaa-ux-catalogo-form table.formulario > tfoot td {
+    display: flex !important;
+    flex-direction: column !important;
+    gap: 8px !important;
+    padding: 12px 14px !important;
+  }
+
+  body.sigaa-ux-sipac-catalogo-telefonico-active .sigaa-ux-catalogo-form table.formulario > tfoot input[type="submit"] {
+    width: 100% !important;
+    min-height: 44px !important;
+    margin: 0 !important;
+  }
+
+  /* Listagem responsiva em cards quando houver resultados */
+  body.sigaa-ux-sipac-catalogo-telefonico-active .sigaa-ux-table-scroll,
+  body.sigaa-ux-sipac-catalogo-telefonico-active #conteudo table.listagem,
+  body.sigaa-ux-sipac-catalogo-telefonico-active #conteudo table.listagem tbody {
+    background: transparent !important;
+    background-color: transparent !important;
+    border: 0 !important;
+    box-shadow: none !important;
+  }
+
+  body.sigaa-ux-sipac-catalogo-telefonico-active #conteudo table.listagem thead {
+    display: none !important;
+  }
+
+  body.sigaa-ux-sipac-catalogo-telefonico-active #conteudo table.listagem,
+  body.sigaa-ux-sipac-catalogo-telefonico-active #conteudo table.listagem tbody {
+    display: block !important;
+    width: 100% !important;
+  }
+
+  body.sigaa-ux-sipac-catalogo-telefonico-active #conteudo table.listagem > caption {
+    display: block !important;
+    width: 100% !important;
+    padding: 12px 14px !important;
+    border-radius: var(--sigaa-ux-radius-md) var(--sigaa-ux-radius-md) 0 0 !important;
+    box-sizing: border-box !important;
+  }
+
+  body.sigaa-ux-sipac-catalogo-telefonico-active #conteudo table.listagem tbody tr {
+    display: flex !important;
+    flex-direction: column !important;
+    width: 100% !important;
+    margin-bottom: 10px !important;
+    padding: 10px 0 !important;
+    border: 1px solid var(--sigaa-ux-line) !important;
+    border-radius: var(--sigaa-ux-radius-md) !important;
+    background: var(--sigaa-ux-surface) !important;
+    box-shadow: var(--sigaa-ux-shadow-sm) !important;
+    box-sizing: border-box !important;
+  }
+
+  body.sigaa-ux-sipac-catalogo-telefonico-active #conteudo table.listagem tbody tr:first-child {
+    border-top-left-radius: 0 !important;
+    border-top-right-radius: 0 !important;
+  }
+
+  body.sigaa-ux-sipac-catalogo-telefonico-active #conteudo table.listagem tbody tr:last-child {
+    margin-bottom: 0 !important;
+  }
+
+  body.sigaa-ux-sipac-catalogo-telefonico-active #conteudo table.listagem tbody td[data-label] {
+    display: flex !important;
+    justify-content: space-between !important;
+    align-items: flex-start !important;
+    gap: 12px !important;
+    width: 100% !important;
+    padding: 6px 14px !important;
+    background: transparent !important;
+    background-color: transparent !important;
+    border: 0 !important;
+    text-align: right !important;
+    box-sizing: border-box !important;
+  }
+
+  body.sigaa-ux-sipac-catalogo-telefonico-active #conteudo table.listagem tbody td[data-label]::before {
+    content: attr(data-label) !important;
+    font-weight: 700 !important;
+    color: var(--sigaa-ux-muted) !important;
+    text-align: left !important;
+  }
+
+  body.sigaa-ux-sipac-catalogo-telefonico-active .sigaa-ux-back-bar {
+    flex-direction: column !important;
+  }
+
+  body.sigaa-ux-sipac-catalogo-telefonico-active .sigaa-ux-back-link {
+    width: 100% !important;
+    min-height: 44px !important;
+    box-sizing: border-box !important;
+  }
+}

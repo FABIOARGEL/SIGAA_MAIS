@@ -128,29 +128,90 @@ window.SigaaUX.SipacMenu = (() => {
     };
   }
 
+  const STORAGE_KEY = "sigaa-ux-sipac-portal-aluno-menu";
   let cache = null;
+  let pendingFetch = null;
 
-  /** Lê os itens do JSCookMenu a partir do script inline da página. */
+  function saveCache(items) {
+    try {
+      if (items && items.length && window.sessionStorage) {
+        window.sessionStorage.setItem(STORAGE_KEY, JSON.stringify(items));
+      }
+    } catch (_) {
+      // ignore storage errors
+    }
+  }
+
+  function loadCache() {
+    try {
+      if (!window.sessionStorage) return [];
+      const raw = window.sessionStorage.getItem(STORAGE_KEY);
+      if (!raw) return [];
+      const parsed = JSON.parse(raw);
+      return Array.isArray(parsed) ? parsed : [];
+    } catch (_) {
+      return [];
+    }
+  }
+
+  function parseFromText(text) {
+    if (!text) return [];
+    const draw = /cmDraw\s*\(\s*['"][^'"]*['"]\s*,\s*([A-Za-z_$][\w$]*)/.exec(text);
+    if (!draw) return [];
+    const assign = new RegExp(`(?:var\\s+)?${draw[1].replace(/\$/g, "\\$")}\\s*=\\s*\\[`).exec(text);
+    if (!assign) return [];
+    try {
+      const start = assign.index + assign[0].length - 1;
+      const parsed = parseLiteral(text, start);
+      return parsed.map(toItem).filter(Boolean);
+    } catch (_) {
+      return [];
+    }
+  }
+
+  /** Lê os itens do JSCookMenu a partir do script inline ou do sessionStorage. */
   function read() {
-    if (cache) return cache;
+    if (cache && cache.length) return cache;
     cache = [];
     const scripts = Array.from(document.querySelectorAll("script"));
     for (const script of scripts) {
-      const text = script.textContent || "";
-      const draw = /cmDraw\s*\(\s*['"][^'"]*['"]\s*,\s*([A-Za-z_$][\w$]*)/.exec(text);
-      if (!draw) continue;
-      const assign = new RegExp(`(?:var\\s+)?${draw[1].replace(/\$/g, "\\$")}\\s*=\\s*\\[`).exec(text);
-      if (!assign) continue;
-      try {
-        const start = assign.index + assign[0].length - 1;
-        const parsed = parseLiteral(text, start);
-        cache = parsed.map(toItem).filter(Boolean);
-        if (cache.length) break;
-      } catch (_) {
-        cache = [];
+      const items = parseFromText(script.textContent || "");
+      if (items.length) {
+        cache = items;
+        saveCache(cache);
+        break;
       }
     }
+    if (!cache.length) {
+      cache = loadCache();
+    }
     return cache;
+  }
+
+  /**
+   * Garante os itens do menu mesmo quando a subpágina é aberta diretamente
+   * sem passar antes por /sipac/portal_aluno/index.jsf.
+   */
+  function readAsync() {
+    const local = read();
+    if (local.length) return Promise.resolve(local);
+    if (!pendingFetch) {
+      pendingFetch = fetch("/sipac/portal_aluno/index.jsf", { credentials: "same-origin" })
+        .then((res) => (res.ok ? res.text() : ""))
+        .then((html) => {
+          const items = parseFromText(html);
+          if (items.length) {
+            cache = items;
+            saveCache(cache);
+          }
+          return cache;
+        })
+        .catch(() => [])
+        .finally(() => {
+          pendingFetch = null;
+        });
+    }
+    return pendingFetch;
   }
 
   // ── Ícones nos itens dos submenus ──────────────────────────────────────────
@@ -165,6 +226,9 @@ window.SigaaUX.SipacMenu = (() => {
       cell.dataset.sigaaUxIcon = "1";
       cell.classList.add("sigaa-ux-submenu-text");
       cell.prepend(makeIcon(iconKeyFor(label), "sigaa-ux-submenu-icon"));
+      if (cell.className.includes("ThemeOfficeMenuFolderText")) {
+        cell.appendChild(makeIcon("chevronDown", "sigaa-ux-submenu-caret"));
+      }
     });
   }
 
@@ -190,16 +254,56 @@ window.SigaaUX.SipacMenu = (() => {
   /**
    * Dispara a ação do item como o JSCookMenu/MyFaces faz:
    * grava a ação no input oculto `jscook_action` e envia o formulário.
+   * Em subpáginas sem `#formmenuadm`, obtém o ViewState do Portal do Aluno.
    */
   function activate(item) {
+    if (!item || !item.href) return false;
     const form = item.formId ? document.getElementById(item.formId) : null;
-    if (!form || !item.href) return false;
-    const input = form.querySelector('input[name="jscook_action"]');
-    if (!input) return false;
-    input.value = item.href;
-    form.submit();
+    if (form) {
+      const input = form.querySelector('input[name="jscook_action"]');
+      if (!input) return false;
+      input.value = item.href;
+      form.submit();
+      return true;
+    }
+
+    fetch("/sipac/portal_aluno/index.jsf", { credentials: "same-origin" })
+      .then((res) => (res.ok ? res.text() : Promise.reject(new Error("HTTP " + res.status))))
+      .then((html) => {
+        const doc = new DOMParser().parseFromString(html, "text/html");
+        const remoteForm = doc.getElementById(item.formId || "formmenuadm");
+        const viewState = remoteForm
+          ? remoteForm.querySelector('input[name="javax.faces.ViewState"]')?.value
+          : doc.querySelector('input[name="javax.faces.ViewState"]')?.value;
+        if (!remoteForm || !viewState) {
+          window.location.href = "/sipac/portal_aluno/index.jsf";
+          return;
+        }
+        const tempForm = document.createElement("form");
+        tempForm.method = "post";
+        tempForm.action = remoteForm.getAttribute("action") || "/sipac/portal_aluno/index.jsf";
+        tempForm.style.display = "none";
+
+        const fields = {
+          [item.formId || "formmenuadm"]: item.formId || "formmenuadm",
+          jscook_action: item.href,
+          "javax.faces.ViewState": viewState
+        };
+        Object.keys(fields).forEach((name) => {
+          const input = document.createElement("input");
+          input.type = "hidden";
+          input.name = name;
+          input.value = fields[name];
+          tempForm.appendChild(input);
+        });
+        document.body.appendChild(tempForm);
+        tempForm.submit();
+      })
+      .catch(() => {
+        window.location.href = "/sipac/portal_aluno/index.jsf";
+      });
     return true;
   }
 
-  return { read, iconKeyFor, decorateSubmenus, activate };
+  return { read, readAsync, iconKeyFor, decorateSubmenus, activate };
 })();

@@ -115,6 +115,7 @@ body.sigaa-ux-sipac-req-bib-active .sigaa-ux-filter-form table.formulario > tbod
   border: 0 !important;
   background: transparent !important;
   background-color: transparent !important;
+  background-image: none !important;
   color: var(--sigaa-ux-ink) !important;
   font-size: var(--sigaa-ux-size-base) !important;
   box-sizing: border-box !important;
@@ -189,7 +190,12 @@ body.sigaa-ux-sipac-req-bib-active .sigaa-ux-filter-form .sigaa-ux-btn-secondary
 
 /* ── Dark e High Contrast ──────────────────────────────────────────────────── */
 html[data-sigaa-ux-theme="dark"] body.sigaa-ux-sipac-req-bib-active .sigaa-ux-filter-form table.formulario > tbody > tr > th,
-html[data-sigaa-ux-theme="dark"] body.sigaa-ux-sipac-req-bib-active .sigaa-ux-filter-form table.formulario > tbody > tr > td {
+html[data-sigaa-ux-theme="dark"] body.sigaa-ux-sipac-req-bib-active .sigaa-ux-filter-form table.formulario > tbody > tr > td,
+html[data-sigaa-ux-theme="dark"] body.sigaa-ux-sipac-req-bib-active .sigaa-ux-filter-form table.formulario > tfoot,
+html[data-sigaa-ux-theme="dark"] body.sigaa-ux-sipac-req-bib-active .sigaa-ux-filter-form table.formulario > tfoot > tr,
+html[data-sigaa-ux-theme="dark"] body.sigaa-ux-sipac-req-bib-active .sigaa-ux-filter-form table.formulario > tfoot > tr > td {
+  background: transparent !important;
+  background-color: transparent !important;
   color: #f2f3f5 !important;
 }
 

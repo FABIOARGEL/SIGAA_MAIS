@@ -1,0 +1,342 @@
+/* SIGAA MAIS — SIPAC · Editar Perfil (/sipac/perfil.jsf)
+   Escopo: body.sigaa-ux-sipac-perfil-active */
+
+body.sigaa-ux-sipac-perfil-active #conteudo,
+body.sigaa-ux-sipac-perfil-active #conteudo h2,
+body.sigaa-ux-sipac-perfil-active #conteudo p,
+body.sigaa-ux-sipac-perfil-active #conteudo label,
+body.sigaa-ux-sipac-perfil-active #conteudo caption,
+body.sigaa-ux-sipac-perfil-active #conteudo th,
+body.sigaa-ux-sipac-perfil-active #conteudo td,
+body.sigaa-ux-sipac-perfil-active #conteudo a,
+body.sigaa-ux-sipac-perfil-active #conteudo span,
+body.sigaa-ux-sipac-perfil-active #conteudo input,
+body.sigaa-ux-sipac-perfil-active #conteudo textarea,
+body.sigaa-ux-sipac-perfil-active #conteudo button {
+  font-family: var(--sigaa-ux-font) !important;
+  font-variant: normal !important;
+}
+
+body.sigaa-ux-sipac-perfil-active #conteudo {
+  flex: 1 0 auto !important;
+  width: 100% !important;
+  max-width: 100% !important;
+  min-width: 0 !important;
+  margin: 0 !important;
+  padding: 22px 0 28px !important;
+  box-sizing: border-box !important;
+}
+
+body.sigaa-ux-sipac-perfil-active #conteudo > br {
+  display: none !important;
+}
+
+body.sigaa-ux-sipac-perfil-active #conteudo > h2.sigaa-ux-page-title {
+  display: flex !important;
+  align-items: center !important;
+  gap: 8px !important;
+  width: calc(100% - 2 * clamp(18px, 2.4vw, 38px)) !important;
+  max-width: 1200px !important;
+  min-width: 0 !important;
+  margin: 0 auto 18px !important;
+  padding: 12px 16px !important;
+  border: 1px solid var(--sigaa-ux-line) !important;
+  border-radius: var(--sigaa-ux-radius-md) !important;
+  background: var(--sigaa-ux-surface) !important;
+  color: var(--sigaa-ux-ink) !important;
+  font-family: var(--sigaa-ux-font) !important;
+  font-size: var(--sigaa-ux-size-lg) !important;
+  font-weight: 700 !important;
+  line-height: 1.3 !important;
+  letter-spacing: normal !important;
+  box-shadow: var(--sigaa-ux-shadow-sm) !important;
+  box-sizing: border-box !important;
+}
+
+body.sigaa-ux-sipac-perfil-active .sigaa-ux-title-icon {
+  display: inline-flex !important;
+  flex: 0 0 auto !important;
+  color: var(--sigaa-ux-brand-950) !important;
+}
+
+body.sigaa-ux-sipac-perfil-active .sigaa-ux-title-icon svg {
+  width: 18px !important;
+  height: 18px !important;
+}
+
+/* ── Cartão do Formulário ─────────────────────────────────────────────────── */
+body.sigaa-ux-sipac-perfil-active .sigaa-ux-perfil-form {
+  width: calc(100% - 2 * clamp(18px, 2.4vw, 38px)) !important;
+  max-width: 1200px !important;
+  min-width: 0 !important;
+  margin: 0 auto !important;
+}
+
+body.sigaa-ux-sipac-perfil-active table.sigaa-ux-perfil-card {
+  width: 100% !important;
+  max-width: 100% !important;
+  margin: 0 !important;
+  border-collapse: separate !important;
+  border-spacing: 0 !important;
+  border: 1px solid var(--sigaa-ux-line) !important;
+  border-radius: var(--sigaa-ux-radius-lg) !important;
+  background: var(--sigaa-ux-surface) !important;
+  box-shadow: var(--sigaa-ux-shadow-sm) !important;
+  overflow: hidden !important;
+  box-sizing: border-box !important;
+}
+
+body.sigaa-ux-sipac-perfil-active table.sigaa-ux-perfil-card > caption {
+  padding: 13px 18px !important;
+  border: 0 !important;
+  border-bottom: 2px solid var(--sigaa-ux-brand-200) !important;
+  background: var(--sigaa-ux-brand-950) !important;
+  color: #f8fbf9 !important;
+  font-family: var(--sigaa-ux-font) !important;
+  font-size: var(--sigaa-ux-size-base) !important;
+  font-weight: 700 !important;
+  letter-spacing: 0.03em !important;
+  text-transform: uppercase !important;
+  text-align: left !important;
+}
+
+body.sigaa-ux-sipac-perfil-active table.sigaa-ux-perfil-card > tbody > tr > td {
+  padding: 14px 18px !important;
+  border: 0 !important;
+  background: var(--sigaa-ux-surface) !important;
+  color: var(--sigaa-ux-ink) !important;
+  font-family: var(--sigaa-ux-font) !important;
+  font-size: var(--sigaa-ux-size-base) !important;
+  vertical-align: top !important;
+  box-sizing: border-box !important;
+}
+
+/* Coluna da foto */
+body.sigaa-ux-sipac-perfil-active .sigaa-ux-perfil-photo-cell {
+  width: 180px !important;
+  text-align: center !important;
+  vertical-align: top !important;
+}
+
+body.sigaa-ux-sipac-perfil-active .sigaa-ux-perfil-photo {
+  display: block !important;
+  width: 120px !important;
+  height: 150px !important;
+  margin: 0 auto 12px !important;
+  padding: 0 !important;
+  border: 1px solid var(--sigaa-ux-line) !important;
+  border-radius: var(--sigaa-ux-radius-md) !important;
+  background: var(--sigaa-ux-surface-soft) !important;
+  object-fit: cover !important;
+  box-shadow: var(--sigaa-ux-shadow-sm) !important;
+}
+
+body.sigaa-ux-sipac-perfil-active .sigaa-ux-btn-delete-photo {
+  display: inline-flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  gap: 8px !important;
+  min-height: 36px !important;
+  padding: 7px 14px !important;
+  border: 1px solid var(--sigaa-ux-line) !important;
+  border-radius: var(--sigaa-ux-radius-md) !important;
+  background: var(--sigaa-ux-surface) !important;
+  color: var(--sigaa-ux-error) !important;
+  font-family: var(--sigaa-ux-font) !important;
+  font-size: var(--sigaa-ux-size-sm) !important;
+  font-weight: 600 !important;
+  text-decoration: none !important;
+  box-shadow: var(--sigaa-ux-shadow-sm) !important;
+  transition: background var(--sigaa-ux-transition), border-color var(--sigaa-ux-transition) !important;
+}
+
+body.sigaa-ux-sipac-perfil-active .sigaa-ux-btn-delete-photo:hover,
+body.sigaa-ux-sipac-perfil-active .sigaa-ux-btn-delete-photo:focus-visible {
+  border-color: var(--sigaa-ux-error) !important;
+  background: var(--sigaa-ux-surface-soft) !important;
+}
+
+body.sigaa-ux-sipac-perfil-active .sigaa-ux-btn-icon {
+  display: inline-flex !important;
+  flex: 0 0 auto !important;
+}
+
+body.sigaa-ux-sipac-perfil-active .sigaa-ux-btn-icon svg {
+  width: 15px !important;
+  height: 15px !important;
+}
+
+/* Rótulos e campos */
+body.sigaa-ux-sipac-perfil-active .sigaa-ux-field-header {
+  display: flex !important;
+  flex-wrap: wrap !important;
+  align-items: baseline !important;
+  gap: 6px !important;
+  margin-bottom: 6px !important;
+}
+
+body.sigaa-ux-sipac-perfil-active .sigaa-ux-field-label {
+  display: block !important;
+  margin-bottom: 6px !important;
+  color: var(--sigaa-ux-ink) !important;
+  font-family: var(--sigaa-ux-font) !important;
+  font-size: var(--sigaa-ux-size-base) !important;
+  font-weight: 600 !important;
+}
+
+body.sigaa-ux-sipac-perfil-active .sigaa-ux-field-header .sigaa-ux-field-label {
+  margin-bottom: 0 !important;
+}
+
+body.sigaa-ux-sipac-perfil-active .sigaa-ux-perfil-field-cell span.info {
+  color: var(--sigaa-ux-muted) !important;
+  font-family: var(--sigaa-ux-font) !important;
+  font-size: var(--sigaa-ux-size-sm) !important;
+  font-weight: 400 !important;
+  line-height: 1.4 !important;
+}
+
+body.sigaa-ux-sipac-perfil-active .sigaa-ux-textarea {
+  display: block !important;
+  width: 100% !important;
+  max-width: 100% !important;
+  min-width: 0 !important;
+  min-height: 92px !important;
+  padding: 10px 12px !important;
+  border: 1px solid var(--sigaa-ux-line) !important;
+  border-radius: var(--sigaa-ux-radius-md) !important;
+  background: var(--sigaa-ux-surface) !important;
+  color: var(--sigaa-ux-ink) !important;
+  font-family: var(--sigaa-ux-font) !important;
+  font-size: var(--sigaa-ux-size-base) !important;
+  line-height: 1.5 !important;
+  resize: vertical !important;
+  box-sizing: border-box !important;
+}
+
+body.sigaa-ux-sipac-perfil-active .sigaa-ux-textarea:focus-visible,
+body.sigaa-ux-sipac-perfil-active .sigaa-ux-file-input:focus-visible {
+  outline: none !important;
+  border-color: var(--sigaa-ux-brand-950) !important;
+  box-shadow: var(--sigaa-ux-focus-ring) !important;
+}
+
+body.sigaa-ux-sipac-perfil-active .sigaa-ux-file-input {
+  display: block !important;
+  width: 100% !important;
+  max-width: 100% !important;
+  padding: 6px 8px !important;
+  border: 1px solid var(--sigaa-ux-line) !important;
+  border-radius: var(--sigaa-ux-radius-md) !important;
+  background: var(--sigaa-ux-surface) !important;
+  color: var(--sigaa-ux-ink) !important;
+  font-family: var(--sigaa-ux-font) !important;
+  font-size: var(--sigaa-ux-size-sm) !important;
+  box-sizing: border-box !important;
+}
+
+body.sigaa-ux-sipac-perfil-active .sigaa-ux-file-input::file-selector-button {
+  margin-right: 10px !important;
+  padding: 6px 12px !important;
+  border: 1px solid var(--sigaa-ux-line) !important;
+  border-radius: var(--sigaa-ux-radius-sm) !important;
+  background: var(--sigaa-ux-surface-soft) !important;
+  color: var(--sigaa-ux-ink) !important;
+  font-family: var(--sigaa-ux-font) !important;
+  font-size: var(--sigaa-ux-size-sm) !important;
+  font-weight: 600 !important;
+  cursor: pointer !important;
+  transition: background var(--sigaa-ux-transition), border-color var(--sigaa-ux-transition) !important;
+}
+
+body.sigaa-ux-sipac-perfil-active .sigaa-ux-file-input::file-selector-button:hover {
+  border-color: var(--sigaa-ux-brand-200) !important;
+  background: var(--sigaa-ux-brand-100) !important;
+}
+
+/* Rodapé do formulário */
+body.sigaa-ux-sipac-perfil-active table.sigaa-ux-perfil-card > tfoot td {
+  padding: 14px 18px !important;
+  border: 0 !important;
+  border-top: 1px solid var(--sigaa-ux-line) !important;
+  background: var(--sigaa-ux-surface-soft) !important;
+  text-align: center !important;
+}
+
+body.sigaa-ux-sipac-perfil-active .sigaa-ux-submit-btn {
+  display: inline-flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  min-height: 38px !important;
+  margin: 0 6px !important;
+  padding: 8px 18px !important;
+  border: 1px solid var(--sigaa-ux-line) !important;
+  border-radius: var(--sigaa-ux-radius-md) !important;
+  font-family: var(--sigaa-ux-font) !important;
+  font-size: var(--sigaa-ux-size-base) !important;
+  font-weight: 600 !important;
+  cursor: pointer !important;
+  transition: background var(--sigaa-ux-transition), border-color var(--sigaa-ux-transition) !important;
+}
+
+body.sigaa-ux-sipac-perfil-active .sigaa-ux-submit-btn--primary {
+  border-color: var(--sigaa-ux-brand-950) !important;
+  background: var(--sigaa-ux-brand-950) !important;
+  color: #ffffff !important;
+}
+
+body.sigaa-ux-sipac-perfil-active .sigaa-ux-submit-btn--primary:hover,
+body.sigaa-ux-sipac-perfil-active .sigaa-ux-submit-btn--primary:focus-visible {
+  border-color: var(--sigaa-ux-brand-900) !important;
+  background: var(--sigaa-ux-brand-900) !important;
+}
+
+body.sigaa-ux-sipac-perfil-active .sigaa-ux-submit-btn--secondary {
+  background: var(--sigaa-ux-surface) !important;
+  color: var(--sigaa-ux-ink) !important;
+}
+
+body.sigaa-ux-sipac-perfil-active .sigaa-ux-submit-btn--secondary:hover,
+body.sigaa-ux-sipac-perfil-active .sigaa-ux-submit-btn--secondary:focus-visible {
+  border-color: var(--sigaa-ux-brand-200) !important;
+  background: var(--sigaa-ux-brand-100) !important;
+  color: var(--sigaa-ux-brand-900) !important;
+}
+
+/* Barra de retorno */
+body.sigaa-ux-sipac-perfil-active .sigaa-ux-back-bar {
+  display: flex !important;
+  justify-content: center !important;
+  margin: 18px 0 0 !important;
+}
+
+body.sigaa-ux-sipac-perfil-active .sigaa-ux-back-link {
+  display: inline-flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  gap: 8px !important;
+  min-height: 40px !important;
+  padding: 8px 18px !important;
+  border: 1px solid var(--sigaa-ux-line) !important;
+  border-radius: var(--sigaa-ux-radius-md) !important;
+  background: var(--sigaa-ux-surface) !important;
+  color: var(--sigaa-ux-brand-700) !important;
+  font-family: var(--sigaa-ux-font) !important;
+  font-size: var(--sigaa-ux-size-base) !important;
+  font-weight: 600 !important;
+  text-decoration: none !important;
+  box-shadow: var(--sigaa-ux-shadow-sm) !important;
+  transition: background var(--sigaa-ux-transition), border-color var(--sigaa-ux-transition) !important;
+}
+
+body.sigaa-ux-sipac-perfil-active .sigaa-ux-back-link:hover,
+body.sigaa-ux-sipac-perfil-active .sigaa-ux-back-link:focus-visible {
+  border-color: var(--sigaa-ux-brand-200) !important;
+  background: var(--sigaa-ux-brand-100) !important;
+}
+
+body.sigaa-ux-sipac-perfil-active .sigaa-ux-back-icon svg {
+  display: block !important;
+  width: 16px !important;
+  height: 16px !important;
+}

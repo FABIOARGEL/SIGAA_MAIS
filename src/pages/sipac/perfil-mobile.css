@@ -1,0 +1,63 @@
+/* SIGAA MAIS — SIPAC · Editar Perfil (Mobile)
+   Escopo: body.sigaa-ux-sipac-perfil-active */
+
+@media (max-width: 768px) {
+  body.sigaa-ux-sipac-perfil-active #conteudo {
+    width: 100% !important;
+    padding: 14px 0 20px !important;
+  }
+
+  body.sigaa-ux-sipac-perfil-active #conteudo > h2.sigaa-ux-page-title,
+  body.sigaa-ux-sipac-perfil-active .sigaa-ux-perfil-form {
+    width: calc(100% - 24px) !important;
+  }
+
+  body.sigaa-ux-sipac-perfil-active #conteudo > h2.sigaa-ux-page-title {
+    padding: 12px 14px !important;
+    margin-bottom: 12px !important;
+  }
+
+  body.sigaa-ux-sipac-perfil-active table.sigaa-ux-perfil-card,
+  body.sigaa-ux-sipac-perfil-active table.sigaa-ux-perfil-card > caption,
+  body.sigaa-ux-sipac-perfil-active table.sigaa-ux-perfil-card > tbody,
+  body.sigaa-ux-sipac-perfil-active table.sigaa-ux-perfil-card > tbody > tr,
+  body.sigaa-ux-sipac-perfil-active table.sigaa-ux-perfil-card > tbody > tr > td,
+  body.sigaa-ux-sipac-perfil-active table.sigaa-ux-perfil-card > tfoot,
+  body.sigaa-ux-sipac-perfil-active table.sigaa-ux-perfil-card > tfoot > tr,
+  body.sigaa-ux-sipac-perfil-active table.sigaa-ux-perfil-card > tfoot > tr > td {
+    display: block !important;
+    width: 100% !important;
+    box-sizing: border-box !important;
+  }
+
+  body.sigaa-ux-sipac-perfil-active table.sigaa-ux-perfil-card > tbody > tr > td {
+    padding: 12px 14px !important;
+  }
+
+  body.sigaa-ux-sipac-perfil-active .sigaa-ux-perfil-photo-cell {
+    width: 100% !important;
+    border-bottom: 1px solid var(--sigaa-ux-line) !important;
+  }
+
+  body.sigaa-ux-sipac-perfil-active .sigaa-ux-btn-delete-photo {
+    width: 100% !important;
+    min-height: 44px !important;
+    box-sizing: border-box !important;
+  }
+
+  body.sigaa-ux-sipac-perfil-active .sigaa-ux-file-input {
+    min-height: 44px !important;
+  }
+
+  body.sigaa-ux-sipac-perfil-active .sigaa-ux-submit-btn {
+    width: 100% !important;
+    min-height: 44px !important;
+    margin: 4px 0 !important;
+  }
+
+  body.sigaa-ux-sipac-perfil-active .sigaa-ux-back-link {
+    width: 100% !important;
+    min-height: 44px !important;
+    box-sizing: border-box !important;
+  }
+}

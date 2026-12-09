@@ -20,7 +20,7 @@
   document.body.classList.add("sigaa-ux-active", "sigaa-ux-sipac-saldo-cartao-active");
   document.documentElement.classList.add("sigaa-ux-document");
 
-  const { safeQuery, addClass } = SigaaUX.DOM;
+  const { safeQuery } = SigaaUX.DOM;
   const { makeIcon } = SigaaUX.Icons;
 
   // Garante meta viewport caso a página tenha sido carregada sem viewport.js
@@ -34,101 +34,64 @@
     viewport.content = "width=device-width, initial-scale=1, minimum-scale=1, viewport-fit=cover";
   }
 
-  // ── 1. Cabeçalho institucional ─────────────────────────────────────────────
-  const systemHeader = safeQuery("#info-sistema");
-  if (systemHeader) {
-    systemHeader.classList.add("sigaa-ux-system-header");
-    const title = systemHeader.querySelector("h1");
-    const subtitle = systemHeader.querySelector("h3");
-    if (title && subtitle && !systemHeader.querySelector(".sigaa-ux-brand-copy")) {
-      const brand = document.createElement("div");
-      brand.className = "sigaa-ux-brand-copy";
-      brand.append(title, subtitle);
-      systemHeader.prepend(brand);
-      systemHeader.prepend(makeIcon("brand", "sigaa-ux-brand-mark"));
-    }
-    systemHeader.setAttribute(
-      "aria-label",
-      "UFOPA — Sistema Integrado de Patrimônio, Administração e Contratos"
-    );
-
-    if (!systemHeader.querySelector(".sigaa-ux-header-tools")) {
-      const tools = document.createElement("div");
-      tools.className = "sigaa-ux-header-tools";
-      tools.setAttribute("aria-label", "Acessibilidade e sessão");
-
-      [".ajuda", "#tempoSessao", ".sair-sistema"].forEach((sel) => {
-        const el = systemHeader.querySelector(sel);
-        if (el) tools.appendChild(el);
-      });
-
-      const exitLink = tools.querySelector(".sair-sistema a");
-      if (exitLink) exitLink.classList.add("sigaa-ux-exit-link");
-      systemHeader.appendChild(tools);
-    }
-  }
-
-  // ── 2. Painel do usuário e ações rápidas ───────────────────────────────────
-  addClass(safeQuery("#painel-usuario"), "sigaa-ux-user-panel");
-
-  const userInfo = safeQuery("#info-usuario");
-  if (userInfo) {
-    userInfo.classList.add("sigaa-ux-user-info");
-    addClass(userInfo.querySelector(".usuario"), "sigaa-ux-user-name");
-    addClass(userInfo.querySelector(".unidade"), "sigaa-ux-user-unit");
-    addClass(userInfo.querySelector(".orcamento"), "sigaa-ux-budget");
-
-    const swapLink = userInfo.querySelector('.unidade a[href*="alteraUnidade.do"]');
-    const swapImg = swapLink ? swapLink.querySelector("img") : null;
-    if (swapLink && swapImg) {
-      swapLink.classList.add("sigaa-ux-swap-unit-link");
-      swapLink.setAttribute("aria-label", swapImg.alt || "Modificar a Unidade do Usuário");
-      swapImg.replaceWith(makeIcon("swap", "sigaa-ux-swap-icon"));
-    }
-  }
-
-  const userMenu = safeQuery("#menu-usuario");
-  if (userMenu) {
-    userMenu.classList.add("sigaa-ux-user-actions");
-    const list = userMenu.querySelector("ul");
-    if (list) {
-      list.setAttribute("aria-label", "Ações rápidas do usuário");
-      const quickIcons = {
-        "módulos": "app",
-        "caixa postal": "mail",
-        "portal do aluno": "graduation",
-        "alterar senha": "shield"
-      };
-
-      list.querySelectorAll(":scope > li").forEach((item) => {
-        item.classList.add("sigaa-ux-user-action");
-        const link = item.querySelector("a");
-        if (!link) return;
-        link.classList.add("sigaa-ux-user-action-link");
-        const label = (link.textContent || "").replace(/\s+/g, " ").trim();
-        const normalized = label.toLowerCase().replace(/\s*\(\d+\)\s*$/, "");
-        if (!link.querySelector(".sigaa-ux-user-action-icon")) {
-          link.prepend(makeIcon(quickIcons[normalized] || "file", "sigaa-ux-user-action-icon"));
-        }
-        link.setAttribute("aria-label", label);
-      });
-    }
-  }
-
-  // ── 3. Orientações (.descricaoOperacao) ────────────────────────────────────
+  // ── 1. Orientações (.descricaoOperacao) ────────────────────────────────────
   const notice = safeQuery("#conteudo .descricaoOperacao");
   if (notice) {
     notice.classList.add("sigaa-ux-operation-notice");
     notice.setAttribute("role", "note");
     notice.setAttribute("aria-label", "Tipos de operações do Cartão do Restaurante");
+
     if (!notice.querySelector(".sigaa-ux-notice-header")) {
+      const bodyWrap = document.createElement("div");
+      bodyWrap.id = "sigaa-ux-saldo-notice-body";
+      bodyWrap.className = "sigaa-ux-notice-body";
+      while (notice.firstChild) {
+        bodyWrap.appendChild(notice.firstChild);
+      }
+
       const header = document.createElement("div");
       header.className = "sigaa-ux-notice-header";
-      header.appendChild(makeIcon("info", "sigaa-ux-notice-icon"));
+
+      const toggleBtn = document.createElement("button");
+      toggleBtn.type = "button";
+      toggleBtn.className = "sigaa-ux-notice-toggle";
+      toggleBtn.setAttribute("aria-controls", bodyWrap.id);
+
+      const titleWrap = document.createElement("span");
+      titleWrap.className = "sigaa-ux-notice-title";
+      titleWrap.appendChild(makeIcon("info", "sigaa-ux-notice-icon"));
       const heading = document.createElement("strong");
       heading.textContent = "Operações do Cartão do Restaurante";
-      header.appendChild(heading);
-      notice.prepend(header);
+      titleWrap.appendChild(heading);
+
+      toggleBtn.append(
+        titleWrap,
+        makeIcon("chevronDown", "sigaa-ux-notice-chevron")
+      );
+      header.appendChild(toggleBtn);
+      notice.append(header, bodyWrap);
+
+      const setNoticeCollapsed = (collapsed) => {
+        notice.classList.toggle("is-collapsed", collapsed);
+        bodyWrap.hidden = collapsed;
+        toggleBtn.setAttribute("aria-expanded", String(!collapsed));
+      };
+
+      const mobileQuery = window.matchMedia("(max-width: 768px)");
+      setNoticeCollapsed(mobileQuery.matches);
+
+      toggleBtn.addEventListener("click", () => {
+        notice.dataset.userToggled = "1";
+        setNoticeCollapsed(!bodyWrap.hidden);
+      });
+
+      if (typeof mobileQuery.addEventListener === "function") {
+        mobileQuery.addEventListener("change", (ev) => {
+          if (!notice.dataset.userToggled) {
+            setNoticeCollapsed(ev.matches);
+          }
+        });
+      }
     }
   }
 
@@ -186,7 +149,7 @@
     });
   }
 
-  // ── 5. Link de retorno ao Portal do Aluno e rodapé ─────────────────────────
+  // ── 3. Link de retorno ao Portal do Aluno ──────────────────────────────────
   const portalAlunoLink = document.querySelector('#conteudo > center > a[href*="portal_aluno"]');
   if (portalAlunoLink && portalAlunoLink.parentElement) {
     const center = portalAlunoLink.parentElement;
@@ -197,6 +160,4 @@
       portalAlunoLink.prepend(makeIcon("arrowLeft", "sigaa-ux-back-icon"));
     }
   }
-
-  addClass(safeQuery("#rodape"), "sigaa-ux-sipac-footer");
 })();

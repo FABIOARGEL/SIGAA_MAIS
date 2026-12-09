@@ -41,6 +41,11 @@
     if (title && subtitle && !systemHeader.querySelector(".sigaa-ux-brand-copy")) {
       const brand = document.createElement("div");
       brand.className = "sigaa-ux-brand-copy";
+      title.childNodes.forEach((node) => {
+        if (node.nodeType === 3) {
+          node.textContent = node.textContent.replace(/\s*-\s*$/, "");
+        }
+      });
       brand.append(title, subtitle);
       systemHeader.prepend(brand);
       systemHeader.prepend(makeIcon("brand", "sigaa-ux-brand-mark"));
@@ -55,6 +60,20 @@
       tools.className = "sigaa-ux-header-tools";
       tools.setAttribute("aria-label", "Acessibilidade e sessão");
 
+      const a11yWrap = document.createElement("span");
+      a11yWrap.className = "acessibilidade sigaa-ux-accessibility-tools";
+      [
+        { label: "A+", title: "Aumentar tamanho da fonte" },
+        { label: "A-", title: "Diminuir tamanho da fonte" }
+      ].forEach((cfg) => {
+        const a = document.createElement("a");
+        a.href = "#";
+        a.textContent = cfg.label;
+        a.title = cfg.title;
+        a11yWrap.appendChild(a);
+      });
+      tools.appendChild(a11yWrap);
+
       [".ajuda", "#tempoSessao", ".sair-sistema"].forEach((sel) => {
         const el = systemHeader.querySelector(sel);
         if (el) tools.appendChild(el);
@@ -63,6 +82,10 @@
       const exitLink = tools.querySelector(".sair-sistema a");
       if (exitLink) exitLink.classList.add("sigaa-ux-exit-link");
       systemHeader.appendChild(tools);
+
+      if (window.SigaaUX && window.SigaaUX.Preferences && typeof window.SigaaUX.Preferences.init === "function") {
+        window.SigaaUX.Preferences.init();
+      }
     }
   }
 
@@ -75,16 +98,6 @@
     addClass(userInfo.querySelector(".usuario"), "sigaa-ux-user-name");
     addClass(userInfo.querySelector(".unidade"), "sigaa-ux-user-unit");
     addClass(userInfo.querySelector(".orcamento"), "sigaa-ux-budget");
-
-    const unitEl = userInfo.querySelector(".unidade");
-    const swapLink = unitEl ? unitEl.querySelector('a[href*="alteraUnidade.do"]') : null;
-    if (unitEl && swapLink) {
-      const unitText = (unitEl.textContent || "").replace(/\s+/g, " ").trim();
-      swapLink.classList.add("sigaa-ux-unit-link");
-      swapLink.textContent = unitText || "Alterar Unidade";
-      unitEl.textContent = "";
-      unitEl.appendChild(swapLink);
-    }
   }
 
   const userMenu = safeQuery("#menu-usuario");
@@ -139,13 +152,18 @@
       const copy = document.createElement("div");
       copy.className = "sigaa-ux-action-card-copy";
       while (link.firstChild) {
-        copy.appendChild(link.firstChild);
+        const child = link.firstChild;
+        if (child.nodeType === 1 && child.tagName === "P") {
+          child.remove();
+          continue;
+        }
+        copy.appendChild(child);
       }
       link.append(iconBox, copy);
     });
   }
 
-  // ── 3b. Avisos do sistema (#painel-erros) e formulário de filtro ───────────────────
+  // ── 3b. Avisos do sistema (#painel-erros / table.formulario com warning.gif) ─
   const errorPanel = safeQuery("#conteudo #painel-erros");
   if (errorPanel && errorPanel.querySelector("li")) {
     errorPanel.classList.add("sigaa-ux-alert");
@@ -154,6 +172,21 @@
       errorPanel.prepend(makeIcon("info", "sigaa-ux-alert-icon"));
     }
   }
+
+  document.querySelectorAll("#conteudo > table.formulario").forEach((warnTable) => {
+    const warnImg = warnTable.querySelector('img[src*="warning"]');
+    if (!warnImg) return;
+    const msgText = (warnTable.textContent || "").replace(/\s+/g, " ").trim();
+    if (!msgText) return;
+    const alertBox = document.createElement("div");
+    alertBox.className = "sigaa-ux-alert";
+    alertBox.setAttribute("role", "status");
+    alertBox.appendChild(makeIcon("info", "sigaa-ux-alert-icon"));
+    const span = document.createElement("span");
+    span.textContent = msgText;
+    alertBox.appendChild(span);
+    warnTable.replaceWith(alertBox);
+  });
 
   const filterForm = safeQuery('#conteudo form[name="reqBibliotecaForm"]');
   if (filterForm) {

@@ -1,357 +1,8 @@
 /* SIGAA MAIS — SIPAC · Saldo do Cartão do Restaurante
    Escopo: body.sigaa-ux-sipac-saldo-cartao-active
-   Layout limpo e acessível para desktop, preservando JSF/MyFaces e scripts legados. */
+   Cabeçalho, painel do usuário, menu global e rodapé vêm de sipac-global-header.css. */
 
-html.sigaa-ux-document,
-body.sigaa-ux-sipac-saldo-cartao-active {
-  min-height: 100vh !important;
-  background: var(--sigaa-ux-canvas) !important;
-  background-image: none !important;
-  color: var(--sigaa-ux-ink) !important;
-}
-
-body.sigaa-ux-sipac-saldo-cartao-active #container {
-  display: flex !important;
-  flex-direction: column !important;
-  min-height: 100vh !important;
-  overflow-x: clip !important;
-}
-
-body.sigaa-ux-sipac-saldo-cartao-active #container,
-body.sigaa-ux-sipac-saldo-cartao-active #cabecalho,
-body.sigaa-ux-sipac-saldo-cartao-active #conteudo,
-body.sigaa-ux-sipac-saldo-cartao-active #rodape {
-  width: 100% !important;
-  max-width: 100% !important;
-  min-width: 0 !important;
-  margin: 0 !important;
-  border: 0 !important;
-  border-radius: 0 !important;
-  box-shadow: none !important;
-  background: transparent !important;
-  box-sizing: border-box !important;
-}
-
-body.sigaa-ux-sipac-saldo-cartao-active #menu-principal {
-  display: none !important;
-}
-
-/* ── 1. Cabeçalho institucional ─────────────────────────────────────────────── */
-body.sigaa-ux-sipac-saldo-cartao-active #info-sistema.sigaa-ux-system-header {
-  position: relative !important;
-  inset: auto !important;
-  display: flex !important;
-  align-items: center !important;
-  justify-content: space-between !important;
-  gap: 18px !important;
-  flex-wrap: wrap !important;
-  width: 100% !important;
-  min-height: 72px !important;
-  height: auto !important;
-  margin: 0 !important;
-  padding: 13px clamp(18px, 2.4vw, 38px) !important;
-  border: 0 !important;
-  border-bottom: 3px solid var(--sigaa-ux-brand-200) !important;
-  background: var(--sigaa-ux-brand-950) !important;
-  color: #f8fbf9 !important;
-  text-align: left !important;
-}
-
-body.sigaa-ux-sipac-saldo-cartao-active .sigaa-ux-brand-mark {
-  display: grid !important;
-  flex: 0 0 42px !important;
-  place-items: center !important;
-  width: 42px !important;
-  height: 42px !important;
-  margin: 0 !important;
-  border: 1px solid rgba(255, 255, 255, 0.16) !important;
-  border-radius: var(--sigaa-ux-radius-lg) !important;
-  background: rgba(255, 255, 255, 0.08) !important;
-  color: #e1f1e9 !important;
-}
-
-body.sigaa-ux-sipac-saldo-cartao-active .sigaa-ux-brand-mark img {
-  display: block !important;
-  width: 28px !important;
-  height: 28px !important;
-  object-fit: contain !important;
-}
-
-body.sigaa-ux-sipac-saldo-cartao-active .sigaa-ux-brand-copy {
-  display: flex !important;
-  flex: 1 1 300px !important;
-  min-width: 190px !important;
-  flex-direction: column !important;
-  gap: 3px !important;
-  margin: 0 !important;
-}
-
-body.sigaa-ux-sipac-saldo-cartao-active #info-sistema h1 {
-  margin: 0 !important;
-  padding: 0 !important;
-  color: #fbfdfc !important;
-  font-size: var(--sigaa-ux-size-lg) !important;
-  line-height: 1.2 !important;
-  font-weight: 700 !important;
-  letter-spacing: 0.025em !important;
-  text-align: left !important;
-}
-
-body.sigaa-ux-sipac-saldo-cartao-active #info-sistema h1 span {
-  color: inherit !important;
-}
-
-body.sigaa-ux-sipac-saldo-cartao-active #info-sistema h3 {
-  margin: 0 !important;
-  padding: 0 !important;
-  color: rgba(245, 250, 247, 0.78) !important;
-  font-size: var(--sigaa-ux-size-sm)!important;
-  line-height: 1.35 !important;
-  font-weight: 400 !important;
-  text-align: left !important;
-}
-
-body.sigaa-ux-sipac-saldo-cartao-active #info-sistema .sigaa-ux-header-tools {
-  position: static !important;
-  inset: auto !important;
-  display: flex !important;
-  flex: 0 1 auto !important;
-  align-items: center !important;
-  justify-content: flex-end !important;
-  flex-wrap: wrap !important;
-  gap: 8px !important;
-  width: auto !important;
-  height: auto !important;
-  margin: 0 0 0 auto !important;
-  padding: 0 !important;
-  color: #f8fbf9 !important;
-  text-align: right !important;
-}
-
-body.sigaa-ux-sipac-saldo-cartao-active #info-sistema span.ajuda {
-  position: static !important;
-  display: inline-flex !important;
-  align-items: center !important;
-  margin: 0 !important;
-  padding: 0 !important;
-}
-
-body.sigaa-ux-sipac-saldo-cartao-active #info-sistema span.ajuda a {
-  display: inline-flex !important;
-  align-items: center !important;
-  min-height: 34px !important;
-  margin: 0 !important;
-  padding: 6px 10px !important;
-  border: 1px solid rgba(255, 255, 255, 0.17) !important;
-  border-radius: var(--sigaa-ux-radius-md) !important;
-  background: rgba(255, 255, 255, 0.07) !important;
-  color: #f8fbf9 !important;
-  font-size: var(--sigaa-ux-size-sm) !important;
-  font-weight: 700 !important;
-  text-decoration: none !important;
-}
-
-body.sigaa-ux-sipac-saldo-cartao-active #info-sistema #tempoSessao {
-  position: static !important;
-  margin: 0 !important;
-  color: rgba(245, 250, 247, 0.72) !important;
-  font-size: var(--sigaa-ux-size-xs) !important;
-  white-space: nowrap !important;
-}
-
-body.sigaa-ux-sipac-saldo-cartao-active #info-sistema span.sair-sistema {
-  position: static !important;
-  display: inline-flex !important;
-}
-
-body.sigaa-ux-sipac-saldo-cartao-active .sigaa-ux-exit-link {
-  display: inline-flex !important;
-  align-items: center !important;
-  justify-content: center !important;
-  min-height: 34px !important;
-  padding: 7px 12px !important;
-  border: 1px solid rgba(255, 255, 255, 0.2) !important;
-  border-radius: var(--sigaa-ux-radius-md) !important;
-  background: rgba(255, 255, 255, 0.1) !important;
-  color: var(--sigaa-ux-surface) !important;
-  font-size: var(--sigaa-ux-size-sm) !important;
-  font-weight: 700 !important;
-  text-decoration: none !important;
-}
-
-body.sigaa-ux-sipac-saldo-cartao-active .sigaa-ux-exit-link:hover {
-  background: rgba(255, 255, 255, 0.18) !important;
-}
-
-/* ── 2. Faixa do usuário e ações rápidas ────────────────────────────────────── */
-body.sigaa-ux-sipac-saldo-cartao-active #painel-usuario.sigaa-ux-user-panel {
-  display: grid !important;
-  grid-template-columns: minmax(260px, 1fr) minmax(0, auto) !important;
-  grid-template-areas: "identity actions" !important;
-  align-items: center !important;
-  gap: 22px !important;
-  width: 100% !important;
-  min-height: 82px !important;
-  height: auto !important;
-  margin: 0 !important;
-  padding: 13px clamp(18px, 2.4vw, 38px) !important;
-  border: 0 !important;
-  border-bottom: 1px solid var(--sigaa-ux-line) !important;
-  background: var(--sigaa-ux-surface) !important;
-}
-
-body.sigaa-ux-sipac-saldo-cartao-active #info-usuario.sigaa-ux-user-info {
-  grid-area: identity !important;
-  display: grid !important;
-  grid-template-columns: minmax(0, 1fr) auto !important;
-  grid-template-areas: "name budget" "unit budget" !important;
-  align-items: center !important;
-  justify-items: start !important;
-  gap: 3px 15px !important;
-  min-width: 0 !important;
-  margin: 0 !important;
-  padding: 0 !important;
-  background: transparent !important;
-  color: var(--sigaa-ux-ink) !important;
-  text-align: left !important;
-}
-
-body.sigaa-ux-sipac-saldo-cartao-active .sigaa-ux-user-name {
-  grid-area: name !important;
-  margin: 0 !important;
-  color: var(--sigaa-ux-ink) !important;
-  font-size: var(--sigaa-ux-size-base) !important;
-  line-height: 1.35 !important;
-  font-weight: 700 !important;
-  text-align: left !important;
-}
-
-body.sigaa-ux-sipac-saldo-cartao-active .sigaa-ux-user-unit {
-  grid-area: unit !important;
-  display: inline-flex !important;
-  align-items: center !important;
-  gap: 6px !important;
-  margin: 0 !important;
-  color: var(--sigaa-ux-muted) !important;
-  font-size: var(--sigaa-ux-size-sm)!important;
-  line-height: 1.4 !important;
-  text-align: left !important;
-}
-
-body.sigaa-ux-sipac-saldo-cartao-active .sigaa-ux-swap-unit-link {
-  display: inline-flex !important;
-  align-items: center !important;
-  justify-content: center !important;
-  width: 24px !important;
-  height: 24px !important;
-  border: 1px solid var(--sigaa-ux-line) !important;
-  border-radius: var(--sigaa-ux-radius-sm) !important;
-  background: var(--sigaa-ux-surface-soft) !important;
-  color: var(--sigaa-ux-brand-700) !important;
-  text-decoration: none !important;
-}
-
-body.sigaa-ux-sipac-saldo-cartao-active .sigaa-ux-swap-unit-link:hover,
-body.sigaa-ux-sipac-saldo-cartao-active .sigaa-ux-swap-unit-link:focus-visible {
-  border-color: var(--sigaa-ux-brand-200) !important;
-  background: var(--sigaa-ux-brand-100) !important;
-}
-
-body.sigaa-ux-sipac-saldo-cartao-active .sigaa-ux-swap-icon svg {
-  display: block !important;
-  width: 14px !important;
-  height: 14px !important;
-}
-
-body.sigaa-ux-sipac-saldo-cartao-active .sigaa-ux-budget {
-  grid-area: budget !important;
-  justify-self: end !important;
-  margin: 0 !important;
-  padding: 7px 10px !important;
-  border: 1px solid var(--sigaa-ux-line) !important;
-  border-radius: var(--sigaa-ux-radius-md) !important;
-  background: var(--sigaa-ux-brand-50) !important;
-  color: var(--sigaa-ux-muted) !important;
-  font-size: var(--sigaa-ux-size-sm)!important;
-  white-space: nowrap !important;
-}
-
-body.sigaa-ux-sipac-saldo-cartao-active .sigaa-ux-budget strong {
-  color: var(--sigaa-ux-ink) !important;
-}
-
-body.sigaa-ux-sipac-saldo-cartao-active #menu-usuario.sigaa-ux-user-actions {
-  grid-area: actions !important;
-  display: block !important;
-  float: none !important;
-  min-width: 0 !important;
-  width: auto !important;
-  margin: 0 !important;
-  padding: 0 !important;
-  background: transparent !important;
-}
-
-body.sigaa-ux-sipac-saldo-cartao-active .sigaa-ux-user-actions ul {
-  display: flex !important;
-  flex-direction: row !important;
-  flex-wrap: wrap !important;
-  align-items: center !important;
-  justify-content: flex-end !important;
-  gap: 7px !important;
-  margin: 0 !important;
-  padding: 0 !important;
-  list-style: none !important;
-}
-
-body.sigaa-ux-sipac-saldo-cartao-active .sigaa-ux-user-action {
-  display: block !important;
-  float: none !important;
-  width: auto !important;
-  margin: 0 !important;
-  padding: 0 !important;
-}
-
-body.sigaa-ux-sipac-saldo-cartao-active .sigaa-ux-user-action-icon {
-  display: block !important;
-  width: 16px !important;
-  height: 16px !important;
-  flex: 0 0 16px !important;
-  margin-right: 6px !important;
-  color: var(--sigaa-ux-brand-500) !important;
-  fill: none !important;
-  stroke: currentColor !important;
-  stroke-width: 1.7 !important;
-  stroke-linecap: round !important;
-  stroke-linejoin: round !important;
-}
-
-body.sigaa-ux-sipac-saldo-cartao-active .sigaa-ux-user-action-link {
-  display: inline-flex !important;
-  align-items: center !important;
-  justify-content: center !important;
-  min-height: 36px !important;
-  padding: 8px 11px !important;
-  border: 1px solid var(--sigaa-ux-line) !important;
-  border-radius: var(--sigaa-ux-radius-md) !important;
-  background: var(--sigaa-ux-surface) !important;
-  color: var(--sigaa-ux-ink) !important;
-  font-size: var(--sigaa-ux-size-sm)!important;
-  line-height: 1.25 !important;
-  font-weight: 700 !important;
-  text-decoration: none !important;
-  white-space: nowrap !important;
-  box-shadow: var(--sigaa-ux-shadow-sm) !important;
-  transition: background var(--sigaa-ux-transition), border-color var(--sigaa-ux-transition), color var(--sigaa-ux-transition) !important;
-}
-
-body.sigaa-ux-sipac-saldo-cartao-active .sigaa-ux-user-action-link:hover,
-body.sigaa-ux-sipac-saldo-cartao-active .sigaa-ux-user-action-link:focus-visible {
-  border-color: var(--sigaa-ux-brand-200) !important;
-  background: var(--sigaa-ux-brand-100) !important;
-  color: var(--sigaa-ux-brand-900) !important;
-}
-
-/* ── 3. Área principal e Breadcrumb ─────────────────────────────────────────── */
+/* ── 1. Área principal e Breadcrumb ─────────────────────────────────────────── */
 body.sigaa-ux-sipac-saldo-cartao-active #conteudo,
 body.sigaa-ux-sipac-saldo-cartao-active #conteudo h2,
 body.sigaa-ux-sipac-saldo-cartao-active #conteudo p,
@@ -414,7 +65,7 @@ body.sigaa-ux-sipac-saldo-cartao-active .descricaoOperacao.sigaa-ux-operation-no
   width: 100% !important;
   margin: 0 0 18px !important;
   padding: 16px 20px !important;
-  border: 1px solid var(--sigaa-ux-line) !important;
+  border: 0 !important;
   border-radius: var(--sigaa-ux-radius-lg) !important;
   background: var(--sigaa-ux-surface) !important;
   background-image: none !important;
@@ -426,22 +77,75 @@ body.sigaa-ux-sipac-saldo-cartao-active .descricaoOperacao.sigaa-ux-operation-no
 }
 
 body.sigaa-ux-sipac-saldo-cartao-active .sigaa-ux-notice-header {
-  display: flex !important;
-  align-items: center !important;
-  gap: 8px !important;
   margin-bottom: 10px !important;
   color: var(--sigaa-ux-brand-950) !important;
   font-size: var(--sigaa-ux-size-md)!important;
 }
 
+body.sigaa-ux-sipac-saldo-cartao-active .descricaoOperacao.is-collapsed .sigaa-ux-notice-header {
+  margin-bottom: 0 !important;
+}
+
+body.sigaa-ux-sipac-saldo-cartao-active .sigaa-ux-notice-toggle {
+  display: flex !important;
+  align-items: center !important;
+  justify-content: space-between !important;
+  gap: 10px !important;
+  width: 100% !important;
+  min-height: 28px !important;
+  padding: 0 !important;
+  border: 0 !important;
+  border-radius: var(--sigaa-ux-radius-sm) !important;
+  background: transparent !important;
+  color: inherit !important;
+  font-family: var(--sigaa-ux-font) !important;
+  font-size: inherit !important;
+  font-weight: 700 !important;
+  text-align: left !important;
+  cursor: pointer !important;
+}
+
+body.sigaa-ux-sipac-saldo-cartao-active .sigaa-ux-notice-toggle:focus-visible {
+  outline: 2px solid var(--sigaa-ux-focus-color) !important;
+  outline-offset: 2px !important;
+}
+
+body.sigaa-ux-sipac-saldo-cartao-active .sigaa-ux-notice-title {
+  display: inline-flex !important;
+  align-items: center !important;
+  gap: 8px !important;
+  min-width: 0 !important;
+}
+
 body.sigaa-ux-sipac-saldo-cartao-active .sigaa-ux-notice-icon {
   display: inline-flex !important;
+  flex: 0 0 auto !important;
   color: var(--sigaa-ux-brand-700) !important;
 }
 
 body.sigaa-ux-sipac-saldo-cartao-active .sigaa-ux-notice-icon svg {
   width: 18px !important;
   height: 18px !important;
+}
+
+body.sigaa-ux-sipac-saldo-cartao-active .sigaa-ux-notice-chevron {
+  display: inline-flex !important;
+  flex: 0 0 auto !important;
+  color: currentColor !important;
+  transition: transform var(--sigaa-ux-transition) !important;
+}
+
+body.sigaa-ux-sipac-saldo-cartao-active .sigaa-ux-notice-toggle[aria-expanded="true"] .sigaa-ux-notice-chevron {
+  transform: rotate(180deg) !important;
+}
+
+body.sigaa-ux-sipac-saldo-cartao-active .sigaa-ux-notice-chevron svg {
+  width: 18px !important;
+  height: 18px !important;
+}
+
+body.sigaa-ux-sipac-saldo-cartao-active .sigaa-ux-notice-body[hidden] {
+  display: none !important;
 }
 
 body.sigaa-ux-sipac-saldo-cartao-active .descricaoOperacao ul {
@@ -637,27 +341,3 @@ body.sigaa-ux-sipac-saldo-cartao-active .sigaa-ux-back-icon svg {
   height: 18px !important;
 }
 
-/* ── 7. Rodapé ──────────────────────────────────────────────────────────────── */
-body.sigaa-ux-sipac-saldo-cartao-active #rodape.sigaa-ux-sipac-footer {
-  margin-top: auto !important;
-  padding: 16px clamp(18px, 2.4vw, 38px) !important;
-  border-top: 1px solid var(--sigaa-ux-line) !important;
-  background: var(--sigaa-ux-surface) !important;
-  color: var(--sigaa-ux-muted) !important;
-  font-family: var(--sigaa-ux-font) !important;
-  font-size: var(--sigaa-ux-size-sm)!important;
-  text-align: center !important;
-}
-
-body.sigaa-ux-sipac-saldo-cartao-active #rodape.sigaa-ux-sipac-footer p {
-  margin: 0 !important;
-  color: var(--sigaa-ux-muted) !important;
-  font-size: var(--sigaa-ux-size-sm)!important;
-  line-height: 1.5 !important;
-}
-
-body.sigaa-ux-sipac-saldo-cartao-active #rodape.sigaa-ux-sipac-footer a {
-  color: var(--sigaa-ux-brand-700) !important;
-  font-weight: 700 !important;
-  text-decoration: none !important;
-}

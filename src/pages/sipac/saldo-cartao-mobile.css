@@ -1,54 +1,7 @@
 /* SIGAA MAIS — SIPAC · Saldo do Cartão do Restaurante (Tablet e Mobile)
    Escopo: body.sigaa-ux-sipac-saldo-cartao-active */
 
-@media (max-width: 1120px) {
-  body.sigaa-ux-sipac-saldo-cartao-active #painel-usuario.sigaa-ux-user-panel {
-    grid-template-columns: minmax(0, 1fr) !important;
-    grid-template-areas: "identity" "actions" !important;
-    gap: 12px !important;
-  }
-
-  body.sigaa-ux-sipac-saldo-cartao-active .sigaa-ux-user-actions ul {
-    justify-content: flex-start !important;
-  }
-}
-
 @media (max-width: 768px) {
-  body.sigaa-ux-sipac-saldo-cartao-active #info-sistema.sigaa-ux-system-header {
-    padding: 12px !important;
-    gap: 10px !important;
-  }
-
-  body.sigaa-ux-sipac-saldo-cartao-active .sigaa-ux-brand-copy {
-    flex: 1 1 calc(100% - 56px) !important;
-    min-width: 0 !important;
-  }
-
-  body.sigaa-ux-sipac-saldo-cartao-active #info-sistema .sigaa-ux-header-tools {
-    width: 100% !important;
-    justify-content: space-between !important;
-    margin-left: 0 !important;
-  }
-
-  body.sigaa-ux-sipac-saldo-cartao-active #painel-usuario.sigaa-ux-user-panel {
-    padding: 12px !important;
-  }
-
-  body.sigaa-ux-sipac-saldo-cartao-active #info-usuario.sigaa-ux-user-info {
-    grid-template-columns: minmax(0, 1fr) !important;
-    grid-template-areas: "name" "unit" "budget" !important;
-    gap: 4px !important;
-  }
-
-  body.sigaa-ux-sipac-saldo-cartao-active .sigaa-ux-budget {
-    justify-self: start !important;
-    margin-top: 4px !important;
-  }
-
-  body.sigaa-ux-sipac-saldo-cartao-active .sigaa-ux-user-action-link {
-    min-height: 38px !important;
-  }
-
   body.sigaa-ux-sipac-saldo-cartao-active #conteudo {
     padding: 14px 0 20px !important;
   }
@@ -66,8 +19,12 @@
   }
 
   body.sigaa-ux-sipac-saldo-cartao-active .descricaoOperacao.sigaa-ux-operation-notice {
-    padding: 14px !important;
+    padding: 12px 14px !important;
     margin-bottom: 14px !important;
+  }
+
+  body.sigaa-ux-sipac-saldo-cartao-active .sigaa-ux-notice-toggle {
+    min-height: 40px !important;
   }
 
   body.sigaa-ux-sipac-saldo-cartao-active .descricaoOperacao ul {
