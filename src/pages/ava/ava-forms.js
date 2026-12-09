@@ -36,7 +36,17 @@ window.SigaaUX.AvaForms = (() => {
     [/bullist|bullet|marcadores|n[ãa]o ordenada/, "mceBullets"],
     [/numlist|numerada|ordenada/, "mceNumbers"],
     [/mce_image|imagem|(^|[^a-z])image([^a-z]|$)/, "mceImage"],
+    [/mce_unlink|unlink|desvincular|remover link/, "mceUnlink"],
     [/mce_link|(^|[^a-z])link([^a-z]|$)|vincular/, "mceLink"],
+    [/mce_anchor|anchor|[âa]ncora/, "mceAnchor"],
+    [/mce_outdent|outdent|diminuir recuo/, "mceOutdent"],
+    [/mce_indent|indent|aumentar recuo/, "mceIndent"],
+    [/mce_fullscreen|fullscreen|tela inteira|tela cheia/, "mceFullscreen"],
+    [/mce_preview|preview|pr[eé]-visualiz|visualizar/, "mcePreview"],
+    [/mce_code|(^|[^a-z])code([^a-z]|$)|c[oó]digo html/, "mceCode"],
+    [/mce_cleanup|cleanup|limpar c[oó]digo/, "mceCleanup"],
+    [/mce_advhr|advhr|mce_hr|linha horizontal/, "mceHr"],
+    [/mce_table|tabela|(^|[^a-z])table([^a-z]|$)/, "mceTable"],
     [/mce_sub(?![a-z])|subscript|subscrito/, "mceSub"],
     [/mce_sup(?![a-z])|superscript|sobrescrito/, "mceSup"],
     [/charmap|caracter|special/, "mceSigma"]
@@ -139,8 +149,8 @@ window.SigaaUX.AvaForms = (() => {
       button.classList.add("sigaa-ux-ava-editor-button");
       if (safeQuery(".sigaa-ux-ava-editor-icon", button)) return;
       const legacyIcon = safeQuery(".mceIcon", button);
-      if (legacyIcon) {
-        const key = resolveEditorIcon(`${button.className} ${legacyIcon.className} ${label}`);
+      if (legacyIcon && legacyIcon.tagName !== "IMG") {
+        const key = resolveEditorIcon(`${button.id || ""} ${button.className} ${legacyIcon.className} ${label}`);
         if (key) {
           const svg = makeSvg(key, "sigaa-ux-ava-editor-icon");
           svg.setAttribute("aria-hidden", "true");
@@ -154,7 +164,7 @@ window.SigaaUX.AvaForms = (() => {
         });
         return;
       }
-      const key = resolveEditorIcon(`${button.className} ${label}`);
+      const key = resolveEditorIcon(`${button.id || ""} ${button.className} ${label}`);
       if (!key) return;
       const svg = makeSvg(key, "sigaa-ux-ava-editor-icon");
       svg.setAttribute("aria-hidden", "true");
@@ -170,7 +180,7 @@ window.SigaaUX.AvaForms = (() => {
       if (icon.closest(".mceOpen, .mceListBox")) return;
       const button = icon.closest(".mceButton, .mceButtonEnabled, .mceButtonDisabled, .mceSplitButton a.mceAction");
       if (!button || safeQuery(".sigaa-ux-ava-editor-icon", button)) return;
-      const key = resolveEditorIcon(`${button.className} ${icon.className} ${button.getAttribute("title") || ""}`);
+      const key = resolveEditorIcon(`${button.id || ""} ${button.className} ${icon.className} ${button.getAttribute("title") || ""}`);
       if (!key) return;
       const svg = makeSvg(key, "sigaa-ux-ava-editor-icon");
       svg.setAttribute("aria-hidden", "true");
