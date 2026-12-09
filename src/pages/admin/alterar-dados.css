@@ -1,0 +1,458 @@
+/* SIGAA MAIS — SIGAdmin · Dados Cadastrais (/admin/public/usuario/alterar_dados.jsf)
+   Escopo: body.sigaa-ux-admin-alterar-dados-active */
+
+html.sigaa-ux-document,
+body.sigaa-ux-admin-alterar-dados-active {
+  min-height: 100vh !important;
+  background: var(--sigaa-ux-canvas) !important;
+  background-image: none !important;
+  color: var(--sigaa-ux-ink) !important;
+}
+
+body.sigaa-ux-admin-alterar-dados-active {
+  display: flex !important;
+  flex-direction: column !important;
+  margin: 0 !important;
+  overflow-x: clip !important;
+  font-family: var(--sigaa-ux-font) !important;
+}
+
+body.sigaa-ux-admin-alterar-dados-active #container {
+  display: flex !important;
+  flex-direction: column !important;
+  flex: 1 0 auto !important;
+  width: 100% !important;
+  max-width: 100% !important;
+  min-width: 0 !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  border: 0 !important;
+  box-shadow: none !important;
+  background: transparent !important;
+  box-sizing: border-box !important;
+}
+
+body.sigaa-ux-admin-alterar-dados-active #conteudo {
+  flex: 1 0 auto !important;
+  width: calc(100% - 2 * clamp(16px, 2.4vw, 32px)) !important;
+  max-width: 680px !important;
+  min-width: 0 !important;
+  margin: 22px auto 24px !important;
+  padding: 0 !important;
+  font-family: var(--sigaa-ux-font) !important;
+  box-sizing: border-box !important;
+}
+
+/* Cabeçalho padrão em cartão */
+body.sigaa-ux-admin-alterar-dados-active .sigaa-ux-admin-header {
+  display: flex !important;
+  flex-direction: column !important;
+  gap: 14px !important;
+  width: 100% !important;
+  margin: 0 0 16px !important;
+  padding: 16px 20px !important;
+  border-radius: var(--sigaa-ux-radius-lg) !important;
+  background: var(--sigaa-ux-brand-950) !important;
+  color: #ffffff !important;
+  box-shadow: var(--sigaa-ux-shadow-sm) !important;
+  box-sizing: border-box !important;
+}
+
+body.sigaa-ux-admin-alterar-dados-active .sigaa-ux-admin-brand {
+  display: flex !important;
+  align-items: center !important;
+  gap: 12px !important;
+}
+
+body.sigaa-ux-admin-alterar-dados-active .sigaa-ux-brand-mark {
+  display: grid !important;
+  flex: 0 0 42px !important;
+  place-items: center !important;
+  width: 42px !important;
+  height: 42px !important;
+  border: 1px solid rgba(255, 255, 255, 0.16) !important;
+  border-radius: var(--sigaa-ux-radius-lg) !important;
+  background: rgba(255, 255, 255, 0.08) !important;
+}
+
+body.sigaa-ux-admin-alterar-dados-active .sigaa-ux-brand-mark img {
+  display: block !important;
+  width: 28px !important;
+  height: 28px !important;
+  object-fit: contain !important;
+}
+
+body.sigaa-ux-admin-alterar-dados-active .sigaa-ux-admin-brand-copy h1 {
+  margin: 0 !important;
+  color: #ffffff !important;
+  font-family: var(--sigaa-ux-font) !important;
+  font-size: var(--sigaa-ux-size-lg) !important;
+  font-weight: 700 !important;
+  line-height: 1.25 !important;
+}
+
+body.sigaa-ux-admin-alterar-dados-active .sigaa-ux-admin-brand-copy p {
+  margin: 2px 0 0 !important;
+  color: rgba(245, 250, 247, 0.82) !important;
+  font-family: var(--sigaa-ux-font) !important;
+  font-size: var(--sigaa-ux-size-sm) !important;
+  font-weight: 400 !important;
+  line-height: 1.35 !important;
+}
+
+body.sigaa-ux-admin-alterar-dados-active .sigaa-ux-admin-header-actions {
+  display: flex !important;
+  flex-wrap: wrap !important;
+  gap: 10px !important;
+}
+
+body.sigaa-ux-admin-alterar-dados-active .sigaa-ux-header-btn {
+  display: inline-flex !important;
+  flex: 1 1 160px !important;
+  align-items: center !important;
+  justify-content: center !important;
+  gap: 8px !important;
+  min-height: 40px !important;
+  padding: 8px 16px !important;
+  border: 1px solid rgba(255, 255, 255, 0.28) !important;
+  border-radius: var(--sigaa-ux-radius-md) !important;
+  background: rgba(255, 255, 255, 0.08) !important;
+  color: #ffffff !important;
+  font-family: var(--sigaa-ux-font) !important;
+  font-size: var(--sigaa-ux-size-base) !important;
+  font-weight: 600 !important;
+  text-decoration: none !important;
+  box-sizing: border-box !important;
+  transition: background var(--sigaa-ux-transition), border-color var(--sigaa-ux-transition) !important;
+}
+
+body.sigaa-ux-admin-alterar-dados-active .sigaa-ux-header-btn:hover,
+body.sigaa-ux-admin-alterar-dados-active .sigaa-ux-header-btn:focus-visible {
+  border-color: rgba(255, 255, 255, 0.5) !important;
+  background: rgba(255, 255, 255, 0.16) !important;
+}
+
+body.sigaa-ux-admin-alterar-dados-active .sigaa-ux-header-btn-icon svg {
+  display: block !important;
+  width: 16px !important;
+  height: 16px !important;
+}
+
+body.sigaa-ux-admin-alterar-dados-active .sigaa-ux-legacy-close-bar {
+  display: none !important;
+}
+
+body.sigaa-ux-admin-alterar-dados-active #conteudo > h2.sigaa-ux-page-title {
+  display: flex !important;
+  align-items: center !important;
+  gap: 8px !important;
+  width: 100% !important;
+  margin: 0 0 16px !important;
+  padding: 13px 18px !important;
+  border: 1px solid var(--sigaa-ux-line) !important;
+  border-radius: var(--sigaa-ux-radius-md) !important;
+  background: var(--sigaa-ux-surface) !important;
+  color: var(--sigaa-ux-ink) !important;
+  font-family: var(--sigaa-ux-font) !important;
+  font-size: var(--sigaa-ux-size-lg) !important;
+  font-weight: 700 !important;
+  line-height: 1.3 !important;
+  letter-spacing: normal !important;
+  box-shadow: var(--sigaa-ux-shadow-sm) !important;
+  box-sizing: border-box !important;
+}
+
+body.sigaa-ux-admin-alterar-dados-active .sigaa-ux-title-icon {
+  display: inline-flex !important;
+  flex: 0 0 auto !important;
+  color: var(--sigaa-ux-brand-950) !important;
+}
+
+body.sigaa-ux-admin-alterar-dados-active .sigaa-ux-title-icon svg {
+  width: 18px !important;
+  height: 18px !important;
+}
+
+body.sigaa-ux-admin-alterar-dados-active .sigaa-ux-alterar-dados-form {
+  width: 100% !important;
+  min-width: 0 !important;
+  margin: 0 !important;
+}
+
+body.sigaa-ux-admin-alterar-dados-active table.sigaa-ux-form-card {
+  width: 100% !important;
+  max-width: 100% !important;
+  margin: 0 !important;
+  border-collapse: separate !important;
+  border-spacing: 0 !important;
+  border: 1px solid var(--sigaa-ux-line) !important;
+  border-radius: var(--sigaa-ux-radius-lg) !important;
+  background: var(--sigaa-ux-surface) !important;
+  box-shadow: var(--sigaa-ux-shadow-sm) !important;
+  overflow: hidden !important;
+  box-sizing: border-box !important;
+}
+
+body.sigaa-ux-admin-alterar-dados-active table.sigaa-ux-form-card > tbody > tr,
+body.sigaa-ux-admin-alterar-dados-active table.sigaa-ux-form-card > tbody > tr > th,
+body.sigaa-ux-admin-alterar-dados-active table.sigaa-ux-form-card > tbody > tr > td {
+  padding: 11px 16px !important;
+  border: 0 !important;
+  background: transparent !important;
+  background-color: transparent !important;
+  color: var(--sigaa-ux-ink) !important;
+  font-family: var(--sigaa-ux-font) !important;
+  font-size: var(--sigaa-ux-size-base) !important;
+  vertical-align: middle !important;
+  box-sizing: border-box !important;
+}
+
+body.sigaa-ux-admin-alterar-dados-active table.sigaa-ux-form-card > tbody > tr > th {
+  width: 165px !important;
+  font-weight: 600 !important;
+  text-align: right !important;
+  white-space: nowrap !important;
+}
+
+body.sigaa-ux-admin-alterar-dados-active .sigaa-ux-text-input {
+  width: 100% !important;
+  max-width: 100% !important;
+  min-width: 0 !important;
+  min-height: 36px !important;
+  padding: 6px 10px !important;
+  border: 1px solid var(--sigaa-ux-line) !important;
+  border-radius: var(--sigaa-ux-radius-md) !important;
+  background: var(--sigaa-ux-surface) !important;
+  color: var(--sigaa-ux-ink) !important;
+  font-family: var(--sigaa-ux-font) !important;
+  font-size: var(--sigaa-ux-size-base) !important;
+  box-sizing: border-box !important;
+}
+
+body.sigaa-ux-admin-alterar-dados-active .sigaa-ux-text-input:focus-visible {
+  outline: none !important;
+  border-color: var(--sigaa-ux-brand-950) !important;
+  box-shadow: var(--sigaa-ux-focus-ring) !important;
+}
+
+body.sigaa-ux-admin-alterar-dados-active .sigaa-ux-inline-field-cell {
+  display: flex !important;
+  align-items: center !important;
+  gap: 8px !important;
+}
+
+body.sigaa-ux-admin-alterar-dados-active .sigaa-ux-inline-field-cell .sigaa-ux-text-input {
+  flex: 1 1 0 !important;
+}
+
+body.sigaa-ux-admin-alterar-dados-active .sigaa-ux-add-email-btn {
+  display: inline-flex !important;
+  flex: 0 0 auto !important;
+  align-items: center !important;
+  justify-content: center !important;
+  width: 36px !important;
+  height: 36px !important;
+  border: 1px solid var(--sigaa-ux-line) !important;
+  border-radius: var(--sigaa-ux-radius-md) !important;
+  background: var(--sigaa-ux-surface-soft) !important;
+  color: var(--sigaa-ux-brand-950) !important;
+  text-decoration: none !important;
+  transition: background var(--sigaa-ux-transition), border-color var(--sigaa-ux-transition) !important;
+}
+
+body.sigaa-ux-admin-alterar-dados-active .sigaa-ux-add-email-btn:hover,
+body.sigaa-ux-admin-alterar-dados-active .sigaa-ux-add-email-btn:focus-visible {
+  border-color: var(--sigaa-ux-brand-200) !important;
+  background: var(--sigaa-ux-brand-100) !important;
+}
+
+body.sigaa-ux-admin-alterar-dados-active .sigaa-ux-add-icon svg {
+  width: 16px !important;
+  height: 16px !important;
+}
+
+/* Linha Alterar Senha */
+body.sigaa-ux-admin-alterar-dados-active tr.sigaa-ux-password-row > td {
+  padding: 8px 16px !important;
+}
+
+body.sigaa-ux-admin-alterar-dados-active tr.sigaa-ux-password-row table {
+  width: 100% !important;
+  border-collapse: collapse !important;
+  background: transparent !important;
+}
+
+body.sigaa-ux-admin-alterar-dados-active tr.sigaa-ux-password-row table > tbody > tr {
+  display: flex !important;
+  flex-direction: column !important;
+  gap: 10px !important;
+}
+
+body.sigaa-ux-admin-alterar-dados-active .sigaa-ux-empty-cell {
+  display: none !important;
+}
+
+body.sigaa-ux-admin-alterar-dados-active .sigaa-ux-password-cell,
+body.sigaa-ux-admin-alterar-dados-active .sigaa-ux-password-fields-cell {
+  display: block !important;
+  width: 100% !important;
+  padding: 0 !important;
+  text-align: left !important;
+  background: transparent !important;
+}
+
+body.sigaa-ux-admin-alterar-dados-active table.sigaa-ux-password-subtable {
+  width: 100% !important;
+  border: 1px solid var(--sigaa-ux-line) !important;
+  border-radius: var(--sigaa-ux-radius-md) !important;
+  background: transparent !important;
+  overflow: hidden !important;
+}
+
+body.sigaa-ux-admin-alterar-dados-active table.sigaa-ux-password-subtable > tbody > tr {
+  display: table-row !important;
+  background: transparent !important;
+}
+
+body.sigaa-ux-admin-alterar-dados-active table.sigaa-ux-password-subtable > tbody > tr > th,
+body.sigaa-ux-admin-alterar-dados-active table.sigaa-ux-password-subtable > tbody > tr > td {
+  padding: 9px 14px !important;
+  border: 0 !important;
+  background: transparent !important;
+  background-color: transparent !important;
+  color: var(--sigaa-ux-ink) !important;
+  font-family: var(--sigaa-ux-font) !important;
+  font-size: var(--sigaa-ux-size-base) !important;
+  vertical-align: middle !important;
+}
+
+body.sigaa-ux-admin-alterar-dados-active table.sigaa-ux-password-subtable > tbody > tr > th {
+  width: 165px !important;
+  font-weight: 600 !important;
+  text-align: right !important;
+  white-space: nowrap !important;
+}
+
+body.sigaa-ux-admin-alterar-dados-active .sigaa-ux-password-btn {
+  display: inline-flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  gap: 8px !important;
+  width: 100% !important;
+  min-height: 40px !important;
+  padding: 8px 14px !important;
+  border: 1px solid var(--sigaa-ux-line) !important;
+  border-radius: var(--sigaa-ux-radius-md) !important;
+  background: var(--sigaa-ux-surface-soft) !important;
+  color: var(--sigaa-ux-brand-700) !important;
+  font-family: var(--sigaa-ux-font) !important;
+  font-size: var(--sigaa-ux-size-base) !important;
+  font-weight: 600 !important;
+  text-decoration: none !important;
+  box-sizing: border-box !important;
+  transition: background var(--sigaa-ux-transition), border-color var(--sigaa-ux-transition) !important;
+}
+
+body.sigaa-ux-admin-alterar-dados-active .sigaa-ux-password-btn:hover,
+body.sigaa-ux-admin-alterar-dados-active .sigaa-ux-password-btn:focus-visible {
+  border-color: var(--sigaa-ux-brand-200) !important;
+  background: var(--sigaa-ux-brand-100) !important;
+}
+
+body.sigaa-ux-admin-alterar-dados-active .sigaa-ux-password-icon svg {
+  width: 16px !important;
+  height: 16px !important;
+}
+
+/* Rodapé do formulário */
+body.sigaa-ux-admin-alterar-dados-active tr.sigaa-ux-submit-row > td {
+  padding: 14px 16px !important;
+  border-top: 1px solid var(--sigaa-ux-line) !important;
+  background: var(--sigaa-ux-surface-soft) !important;
+  text-align: center !important;
+}
+
+body.sigaa-ux-admin-alterar-dados-active .sigaa-ux-submit-btn {
+  display: inline-flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  min-height: 38px !important;
+  padding: 8px 20px !important;
+  border: 1px solid var(--sigaa-ux-brand-950) !important;
+  border-radius: var(--sigaa-ux-radius-md) !important;
+  background: var(--sigaa-ux-brand-950) !important;
+  color: #ffffff !important;
+  font-family: var(--sigaa-ux-font) !important;
+  font-size: var(--sigaa-ux-size-base) !important;
+  font-weight: 600 !important;
+  cursor: pointer !important;
+  transition: background var(--sigaa-ux-transition), border-color var(--sigaa-ux-transition) !important;
+}
+
+body.sigaa-ux-admin-alterar-dados-active .sigaa-ux-submit-btn:hover,
+body.sigaa-ux-admin-alterar-dados-active .sigaa-ux-submit-btn:focus-visible {
+  border-color: var(--sigaa-ux-brand-900) !important;
+  background: var(--sigaa-ux-brand-900) !important;
+}
+
+/* Barra de fechar e rodapé */
+body.sigaa-ux-admin-alterar-dados-active .sigaa-ux-close-bar {
+  display: flex !important;
+  flex-wrap: wrap !important;
+  justify-content: center !important;
+  gap: 10px !important;
+  width: calc(100% - 2 * clamp(16px, 2.4vw, 32px)) !important;
+  max-width: 680px !important;
+  margin: 4px auto 20px !important;
+}
+
+body.sigaa-ux-admin-alterar-dados-active .sigaa-ux-back-btn,
+body.sigaa-ux-admin-alterar-dados-active .sigaa-ux-close-btn {
+  display: inline-flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  gap: 8px !important;
+  min-height: 38px !important;
+  padding: 7px 18px !important;
+  border: 1px solid var(--sigaa-ux-line) !important;
+  border-radius: var(--sigaa-ux-radius-md) !important;
+  background: var(--sigaa-ux-surface) !important;
+  color: var(--sigaa-ux-ink) !important;
+  font-family: var(--sigaa-ux-font) !important;
+  font-size: var(--sigaa-ux-size-base) !important;
+  font-weight: 600 !important;
+  text-decoration: none !important;
+  box-shadow: var(--sigaa-ux-shadow-sm) !important;
+}
+
+body.sigaa-ux-admin-alterar-dados-active .sigaa-ux-back-btn:hover,
+body.sigaa-ux-admin-alterar-dados-active .sigaa-ux-back-btn:focus-visible,
+body.sigaa-ux-admin-alterar-dados-active .sigaa-ux-close-btn:hover,
+body.sigaa-ux-admin-alterar-dados-active .sigaa-ux-close-btn:focus-visible {
+  border-color: var(--sigaa-ux-brand-200) !important;
+  background: var(--sigaa-ux-brand-100) !important;
+}
+
+body.sigaa-ux-admin-alterar-dados-active .sigaa-ux-back-icon svg,
+body.sigaa-ux-admin-alterar-dados-active .sigaa-ux-close-icon svg {
+  width: 16px !important;
+  height: 16px !important;
+}
+
+body.sigaa-ux-admin-alterar-dados-active #rodape.sigaa-ux-admin-footer {
+  margin-top: auto !important;
+  padding: 14px clamp(16px, 2.4vw, 32px) !important;
+  border-top: 1px solid var(--sigaa-ux-line) !important;
+  background: var(--sigaa-ux-surface) !important;
+  color: var(--sigaa-ux-muted) !important;
+  font-family: var(--sigaa-ux-font) !important;
+  font-size: var(--sigaa-ux-size-sm) !important;
+  text-align: center !important;
+}
+
+body.sigaa-ux-admin-alterar-dados-active #rodape.sigaa-ux-admin-footer p {
+  margin: 0 !important;
+  color: var(--sigaa-ux-muted) !important;
+  font-size: var(--sigaa-ux-size-sm) !important;
+  line-height: 1.5 !important;
+}

@@ -1,0 +1,93 @@
+/* SIGAA MAIS — SIGAdmin · Dados Cadastrais (Mobile)
+   Escopo: body.sigaa-ux-admin-alterar-dados-active */
+
+@media (max-width: 768px) {
+  body.sigaa-ux-admin-alterar-dados-active #conteudo {
+    width: calc(100% - 24px) !important;
+    margin: 14px auto 16px !important;
+  }
+
+  body.sigaa-ux-admin-alterar-dados-active .sigaa-ux-admin-header {
+    padding: 14px !important;
+  }
+
+  body.sigaa-ux-admin-alterar-dados-active .sigaa-ux-header-btn {
+    min-height: 44px !important;
+  }
+
+  body.sigaa-ux-admin-alterar-dados-active #conteudo > h2.sigaa-ux-page-title {
+    padding: 12px 14px !important;
+    margin-bottom: 12px !important;
+  }
+
+  body.sigaa-ux-admin-alterar-dados-active table.sigaa-ux-form-card,
+  body.sigaa-ux-admin-alterar-dados-active table.sigaa-ux-form-card > tbody,
+  body.sigaa-ux-admin-alterar-dados-active table.sigaa-ux-form-card > tbody > tr,
+  body.sigaa-ux-admin-alterar-dados-active table.sigaa-ux-form-card > tbody > tr > th,
+  body.sigaa-ux-admin-alterar-dados-active table.sigaa-ux-form-card > tbody > tr > td {
+    display: block !important;
+    width: 100% !important;
+    box-sizing: border-box !important;
+  }
+
+  body.sigaa-ux-admin-alterar-dados-active table.sigaa-ux-form-card > tbody > tr > th {
+    padding: 10px 14px 4px !important;
+    text-align: left !important;
+    white-space: normal !important;
+  }
+
+  body.sigaa-ux-admin-alterar-dados-active table.sigaa-ux-form-card > tbody > tr > td {
+    padding: 4px 14px 10px !important;
+  }
+
+  body.sigaa-ux-admin-alterar-dados-active table.sigaa-ux-form-card > tbody > tr > td.sigaa-ux-inline-field-cell {
+    display: flex !important;
+    flex-wrap: nowrap !important;
+    align-items: center !important;
+    gap: 8px !important;
+  }
+
+  body.sigaa-ux-admin-alterar-dados-active table.sigaa-ux-form-card > tbody > tr > td.sigaa-ux-inline-field-cell .sigaa-ux-text-input {
+    flex: 1 1 0 !important;
+    min-width: 0 !important;
+    width: auto !important;
+  }
+
+  body.sigaa-ux-admin-alterar-dados-active .sigaa-ux-text-input {
+    min-height: 42px !important;
+  }
+
+  body.sigaa-ux-admin-alterar-dados-active .sigaa-ux-add-email-btn {
+    width: 42px !important;
+    height: 42px !important;
+  }
+
+  body.sigaa-ux-admin-alterar-dados-active .sigaa-ux-password-btn,
+  body.sigaa-ux-admin-alterar-dados-active .sigaa-ux-submit-btn,
+  body.sigaa-ux-admin-alterar-dados-active .sigaa-ux-back-btn,
+  body.sigaa-ux-admin-alterar-dados-active .sigaa-ux-close-btn {
+    width: 100% !important;
+    min-height: 44px !important;
+    box-sizing: border-box !important;
+  }
+
+  body.sigaa-ux-admin-alterar-dados-active table.sigaa-ux-password-subtable,
+  body.sigaa-ux-admin-alterar-dados-active table.sigaa-ux-password-subtable > tbody,
+  body.sigaa-ux-admin-alterar-dados-active table.sigaa-ux-password-subtable > tbody > tr,
+  body.sigaa-ux-admin-alterar-dados-active table.sigaa-ux-password-subtable > tbody > tr > th,
+  body.sigaa-ux-admin-alterar-dados-active table.sigaa-ux-password-subtable > tbody > tr > td {
+    display: block !important;
+    width: 100% !important;
+    box-sizing: border-box !important;
+  }
+
+  body.sigaa-ux-admin-alterar-dados-active table.sigaa-ux-password-subtable > tbody > tr > th {
+    padding: 8px 12px 2px !important;
+    text-align: left !important;
+    white-space: normal !important;
+  }
+
+  body.sigaa-ux-admin-alterar-dados-active table.sigaa-ux-password-subtable > tbody > tr > td {
+    padding: 2px 12px 8px !important;
+  }
+}
