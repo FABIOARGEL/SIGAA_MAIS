@@ -9,9 +9,11 @@
   const PROFILE_CACHE_KEY = "sigaa_ux_discente_profile_cache_v1";
   const CLASSES_CACHE_KEY = "sigaa_ux_discente_classes_cache_v1";
   const PENDING_CLASS_KEY = "sigaa_ux_pending_class_v1";
-  const HOME_URL = "/sigaa/portais/discente/discente.jsf";
-  const CLASSES_URL = "/sigaa/portais/discente/turmas.jsf";
-  const PROFILE_URL = "/sigaa/portais/discente/perfil.jsf";
+  const IS_SIGAA_ORIGIN = window.location.hostname === "sigaa.ufopa.edu.br";
+  const SIGAA_ORIGIN = IS_SIGAA_ORIGIN ? "" : "https://sigaa.ufopa.edu.br";
+  const HOME_URL = SIGAA_ORIGIN + "/sigaa/portais/discente/discente.jsf";
+  const CLASSES_URL = SIGAA_ORIGIN + "/sigaa/portais/discente/turmas.jsf";
+  const PROFILE_URL = SIGAA_ORIGIN + "/sigaa/portais/discente/perfil.jsf";
 
   const dom = window.SigaaUX && window.SigaaUX.DOM;
   const icons = window.SigaaUX && window.SigaaUX.Icons;
@@ -51,6 +53,7 @@
   }
 
   function harvestProfileCache() {
+    if (!IS_SIGAA_ORIGIN) return readStorage(PROFILE_CACHE_KEY) || {};
     const profileBox = safeQuery("#perfil-docente");
     const userInfo = safeQuery("#info-usuario");
     if (!profileBox && !userInfo) return readStorage(PROFILE_CACHE_KEY) || {};
@@ -447,8 +450,13 @@
   function init() {
     if (!document.body) return;
     if (document.body.dataset.sigaaUxTabbarReady === "1") return;
-    if (window.location.hostname !== "sigaa.ufopa.edu.br") return;
+    const host = window.location.hostname;
     const path = window.location.pathname || "";
+    const isAllowedHost =
+      host === "sigaa.ufopa.edu.br" ||
+      host === "sipac.ufopa.edu.br" ||
+      (host === "sigadmin.ufopa.edu.br" && path.includes("/cxpostal/"));
+    if (!isAllowedHost) return;
     if (path.includes("/portais/docente/") || path.includes("verTelaLogin.do") || path.includes("verMenuPrincipal.do")) return;
     if (safeQuery("#relatorio-paisagem-container, #relatorio-container, #relatorio")) return;
     if (!safeQuery("#cabecalho, #info-sistema, #baseLayout")) return;
