@@ -3,7 +3,7 @@
 (() => {
   "use strict";
 
-  if (!document.body || document.querySelector(".sigaa-ux-sipac-tabbar")) return;
+  if (!document.body || document.querySelector(".sigaa-ux-sipac-drawer")) return;
 
   const { makeIcon } = SigaaUX.Icons;
   const header = document.querySelector("#info-sistema");
@@ -312,53 +312,5 @@
     if (e.key === "Escape" && !drawer.hidden) toggleDrawer(false);
   });
 
-  // 3. Bottom Tabbar (padrão SIGAA: Início · Turmas · Buscar · Notas · Perfil)
-  const tabbar = document.createElement("nav");
-  tabbar.className = "sigaa-ux-sipac-tabbar";
-  tabbar.setAttribute("aria-label", "Navegação principal");
-
-  const SIGAA_BASE = "https://sigaa.ufopa.edu.br";
-  const tabs = [
-    {
-      href: `${SIGAA_BASE}/sigaa/portais/discente/discente.jsf`,
-      label: "Início",
-      icon: "building"
-    },
-    {
-      href: `${SIGAA_BASE}/sigaa/portais/discente/turmas.jsf`,
-      label: "Turmas",
-      icon: "graduation"
-    },
-    {
-      href: `${SIGAA_BASE}/sigaa/biblioteca/processos_tecnicos/pesquisas_acervo/pesquisa_interna/buscaInternaAcervo.jsf`,
-      label: "Buscar",
-      icon: "research",
-      isCenter: true
-    },
-    {
-      href: `${SIGAA_BASE}/sigaa/portais/discente/discente.jsf`,
-      label: "Notas",
-      icon: "clipboard"
-    },
-    {
-      href: `${SIGAA_BASE}/sigaa/portais/discente/perfil.jsf`,
-      label: "Perfil",
-      icon: "user"
-    }
-  ];
-
-  tabs.forEach((tab) => {
-    const a = document.createElement("a");
-    a.className = "sigaa-ux-sipac-tab";
-    if (tab.isCenter) a.classList.add("is-center");
-    a.href = tab.href;
-    const iconWrap = makeIcon(tab.icon, "sigaa-ux-sipac-tab-icon");
-    a.appendChild(iconWrap);
-    const lbl = document.createElement("span");
-    lbl.textContent = tab.label;
-    a.appendChild(lbl);
-    tabbar.appendChild(a);
-  });
-
-  document.body.append(backdrop, drawer, tabbar);
+  document.body.append(backdrop, drawer);
 })();

@@ -1,16 +1,12 @@
-/* SIGAA MAIS — SIPAC · Navegação Mobile (Sidebar Drawer + Bottom Tabbar) */
+/* SIGAA MAIS — SIPAC · Navegação Mobile (Sidebar Drawer) */
 
 .sigaa-ux-sipac-menu-btn,
 .sigaa-ux-sipac-backdrop,
-.sigaa-ux-sipac-drawer,
-.sigaa-ux-sipac-tabbar {
+.sigaa-ux-sipac-drawer {
   display: none !important;
 }
 
 @media (max-width: 768px) {
-  body.sigaa-ux-active {
-    padding-bottom: calc(64px + env(safe-area-inset-bottom, 0px)) !important;
-  }
 
   body.sigaa-ux-active #info-sistema.sigaa-ux-system-header {
     flex-wrap: nowrap !important;
@@ -329,68 +325,8 @@
     color: var(--sigaa-ux-error) !important;
   }
 
-  /* Bottom Tabbar (padrão SIGAA) */
-  .sigaa-ux-sipac-tabbar {
-    display: grid !important;
-    grid-template-columns: repeat(5, minmax(0, 1fr)) !important;
-    position: fixed !important;
-    left: 0 !important;
-    right: 0 !important;
-    bottom: 0 !important;
-    height: calc(60px + env(safe-area-inset-bottom, 0px)) !important;
-    padding-bottom: env(safe-area-inset-bottom, 0px) !important;
-    background: var(--sigaa-ux-surface) !important;
-    border-top: 1px solid var(--sigaa-ux-line) !important;
-    box-shadow: var(--sigaa-ux-shadow-sm) !important;
-    z-index: 1200 !important;
-  }
-
-  .sigaa-ux-sipac-tab {
-    display: flex !important;
-    flex-direction: column !important;
-    align-items: center !important;
-    justify-content: center !important;
-    gap: 3px !important;
-    padding: 6px 4px !important;
-    border: 0 !important;
-    background: transparent !important;
-    color: var(--sigaa-ux-muted) !important;
-    font-family: var(--sigaa-ux-font) !important;
-    font-size: var(--sigaa-ux-size-xs) !important;
-    font-weight: 600 !important;
-    text-decoration: none !important;
-    cursor: pointer !important;
-  }
-
-  .sigaa-ux-sipac-tab.is-center .sigaa-ux-sipac-tab-icon {
-    display: inline-grid !important;
-    place-items: center !important;
-    width: 38px !important;
-    height: 30px !important;
-    border-radius: 999px !important;
-    background: var(--sigaa-ux-brand-950) !important;
-    color: #ffffff !important;
-  }
-
-  .sigaa-ux-sipac-tab.is-center {
-    color: var(--sigaa-ux-brand-700) !important;
-  }
-
-  .sigaa-ux-sipac-tab-icon svg {
-    width: 20px !important;
-    height: 20px !important;
-    fill: none !important;
-    stroke: currentColor !important;
-    stroke-width: 1.8 !important;
-  }
-
-  html[data-sigaa-ux-theme="dark"] .sigaa-ux-sipac-tab.is-center {
-    color: #f2f3f5 !important;
-  }
-
   html[data-sigaa-ux-theme="high-contrast"] .sigaa-ux-sipac-drawer:not([hidden]),
   html[data-sigaa-ux-theme="high-contrast"] .sigaa-ux-sipac-drawer-head,
-  html[data-sigaa-ux-theme="high-contrast"] .sigaa-ux-sipac-tabbar,
   html[data-sigaa-ux-theme="high-contrast"] .sigaa-ux-sipac-menu-btn,
   html[data-sigaa-ux-theme="high-contrast"] .sigaa-ux-sipac-drawer-close,
   html[data-sigaa-ux-theme="high-contrast"] .sigaa-ux-sipac-drawer-title,
@@ -410,13 +346,7 @@
     border-color: #ffd60a !important;
   }
 
-  html[data-sigaa-ux-theme="high-contrast"] .sigaa-ux-sipac-drawer-icon,
-  html[data-sigaa-ux-theme="high-contrast"] .sigaa-ux-sipac-tab.is-center {
+  html[data-sigaa-ux-theme="high-contrast"] .sigaa-ux-sipac-drawer-icon {
     color: #ffd60a !important;
-  }
-
-  html[data-sigaa-ux-theme="high-contrast"] .sigaa-ux-sipac-tab.is-center .sigaa-ux-sipac-tab-icon {
-    background: #ffd60a !important;
-    color: #000000 !important;
   }
 }
