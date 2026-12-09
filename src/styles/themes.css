@@ -859,6 +859,12 @@ html[data-sigaa-ux-theme="dark"] body[class*="sigaa-ux-"] :is(.sigaa-ux-tabbar-s
   color: #ffffff !important;
 }
 
+html[data-sigaa-ux-theme="dark"] body[class*="sigaa-ux-"] .sigaa-ux-tabbar-item.is-search .sigaa-ux-tabbar-icon,
+html[data-sigaa-ux-theme="dark"] body[class*="sigaa-ux-"] .sigaa-ux-tabbar-item.is-search .sigaa-ux-tabbar-icon svg {
+  color: #ffffff !important;
+  stroke: #ffffff !important;
+}
+
 /* ── Alto Contraste (sem letras verdes e sem bordas duplicadas) ───────────── */
 html[data-sigaa-ux-theme="high-contrast"] {
   color-scheme: dark !important;

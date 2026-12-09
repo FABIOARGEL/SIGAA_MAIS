@@ -71,6 +71,9 @@
 
   body.sigaa-ux-discente-turmas-active .sigaa-ux-table-scroll {
     overflow: visible !important;
+    border: 0 !important;
+    background: transparent !important;
+    background-color: transparent !important;
     box-shadow: none !important;
   }
 
@@ -79,6 +82,8 @@
     width: 100% !important;
     border: 0 !important;
     background: transparent !important;
+    background-color: transparent !important;
+    box-shadow: none !important;
   }
 
   body.sigaa-ux-discente-turmas-active #conteudo table.listagem > caption {
@@ -100,6 +105,10 @@
     flex-direction: column !important;
     gap: 10px !important;
     width: 100% !important;
+    border: 0 !important;
+    background: transparent !important;
+    background-color: transparent !important;
+    box-shadow: none !important;
   }
 
   body.sigaa-ux-discente-turmas-active #conteudo table.listagem > tbody > tr.sigaa-ux-periodo-row {
