@@ -1,0 +1,876 @@
+/* SIGAA MAIS — Caixa Postal · Enviar Mensagem (/cxpostal/envia_mensagem.jsf)
+   Escopo: body.sigaa-ux-cxpostal-active */
+
+/* Título da página quando renderizado fora do <form> em envia_mensagem.jsf */
+body.sigaa-ux-cxpostal-active h2.title.sigaa-ux-page-title {
+  display: flex !important;
+  align-items: center !important;
+  gap: 10px !important;
+  width: calc(100% - 2 * clamp(18px, 2.4vw, 38px)) !important;
+  max-width: 1200px !important;
+  margin: 22px auto 14px !important;
+  padding: 16px 20px !important;
+  border: 1px solid var(--sigaa-ux-line) !important;
+  border-radius: var(--sigaa-ux-radius-lg) !important;
+  background: var(--sigaa-ux-surface) !important;
+  color: var(--sigaa-ux-ink) !important;
+  font-family: var(--sigaa-ux-font) !important;
+  font-size: var(--sigaa-ux-size-lg) !important;
+  font-weight: 700 !important;
+  line-height: 1.3 !important;
+  box-shadow: var(--sigaa-ux-shadow-sm) !important;
+  box-sizing: border-box !important;
+}
+
+/* Card de instruções (.descricaoOperacao) */
+body.sigaa-ux-cxpostal-active .descricaoOperacao.sigaa-ux-compose-instructions {
+  width: calc(100% - 2 * clamp(18px, 2.4vw, 38px)) !important;
+  max-width: 1200px !important;
+  margin: 0 auto 14px !important;
+  padding: 14px 18px !important;
+  border: 1px solid var(--sigaa-ux-line) !important;
+  border-radius: var(--sigaa-ux-radius-lg) !important;
+  background: var(--sigaa-ux-surface) !important;
+  color: var(--sigaa-ux-ink) !important;
+  font-family: var(--sigaa-ux-font) !important;
+  font-size: var(--sigaa-ux-size-base) !important;
+  line-height: 1.5 !important;
+  text-align: left !important;
+  box-shadow: var(--sigaa-ux-shadow-sm) !important;
+  box-sizing: border-box !important;
+}
+
+body.sigaa-ux-cxpostal-active .descricaoOperacao.sigaa-ux-compose-instructions ul {
+  margin: 0 !important;
+  padding: 0 !important;
+  list-style: none !important;
+  display: flex !important;
+  flex-direction: column !important;
+  gap: 6px !important;
+}
+
+body.sigaa-ux-cxpostal-active .descricaoOperacao.sigaa-ux-compose-instructions li {
+  display: block !important;
+  list-style: none !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  color: var(--sigaa-ux-ink) !important;
+  font-size: var(--sigaa-ux-size-base) !important;
+}
+
+body.sigaa-ux-cxpostal-active .sigaa-ux-inline-add-icon {
+  display: inline-flex !important;
+  vertical-align: middle !important;
+  color: var(--sigaa-ux-brand-950) !important;
+  margin: 0 2px !important;
+}
+
+body.sigaa-ux-cxpostal-active .sigaa-ux-inline-add-icon svg {
+  width: 15px !important;
+  height: 15px !important;
+}
+
+/* Tabelas do formulário de envio */
+body.sigaa-ux-cxpostal-active form.sigaa-ux-compose-form table.sigaa-ux-compose-table {
+  width: 100% !important;
+  max-width: 100% !important;
+  margin: 0 !important;
+  border: 1px solid var(--sigaa-ux-line) !important;
+  border-top: 0 !important;
+  border-collapse: collapse !important;
+  background: var(--sigaa-ux-surface) !important;
+  font-family: var(--sigaa-ux-font) !important;
+  box-sizing: border-box !important;
+}
+
+body.sigaa-ux-cxpostal-active form.sigaa-ux-compose-form table.sigaa-ux-compose-table:first-of-type {
+  border-top: 1px solid var(--sigaa-ux-line) !important;
+  border-radius: var(--sigaa-ux-radius-lg) var(--sigaa-ux-radius-lg) 0 0 !important;
+  overflow: hidden !important;
+}
+
+body.sigaa-ux-cxpostal-active form.sigaa-ux-compose-form table.sigaa-ux-compose-table:last-of-type {
+  border-radius: 0 0 var(--sigaa-ux-radius-lg) var(--sigaa-ux-radius-lg) !important;
+  overflow: hidden !important;
+  box-shadow: var(--sigaa-ux-shadow-sm) !important;
+}
+
+body.sigaa-ux-cxpostal-active form.sigaa-ux-compose-form table.sigaa-ux-compose-table > caption {
+  padding: 13px 18px !important;
+  background: var(--sigaa-ux-brand-950) !important;
+  color: #f8fbf9 !important;
+  font-family: var(--sigaa-ux-font) !important;
+  font-size: var(--sigaa-ux-size-base) !important;
+  font-weight: 700 !important;
+  letter-spacing: 0.03em !important;
+  text-transform: uppercase !important;
+  text-align: left !important;
+  border-bottom: 2px solid var(--sigaa-ux-brand-200) !important;
+}
+
+body.sigaa-ux-cxpostal-active form.sigaa-ux-compose-form table.sigaa-ux-compose-table > tbody > tr > td {
+  padding: 10px 16px !important;
+  border: 0 !important;
+  background: var(--sigaa-ux-surface) !important;
+  color: var(--sigaa-ux-ink) !important;
+  font-family: var(--sigaa-ux-font) !important;
+  font-size: var(--sigaa-ux-size-base) !important;
+  vertical-align: middle !important;
+}
+
+body.sigaa-ux-cxpostal-active form.sigaa-ux-compose-form td.obrigatorio {
+  width: 130px !important;
+  background-image: none !important;
+  color: var(--sigaa-ux-ink) !important;
+  font-weight: 700 !important;
+  text-align: right !important;
+  white-space: nowrap !important;
+}
+
+body.sigaa-ux-cxpostal-active .sigaa-ux-recipient-row {
+  display: flex !important;
+  align-items: center !important;
+  gap: 8px !important;
+  width: 100% !important;
+}
+
+body.sigaa-ux-cxpostal-active .sigaa-ux-compose-input {
+  width: 100% !important;
+  max-width: 100% !important;
+  min-height: 36px !important;
+  padding: 7px 11px !important;
+  border: 1px solid var(--sigaa-ux-line) !important;
+  border-radius: var(--sigaa-ux-radius-md) !important;
+  background: var(--sigaa-ux-surface) !important;
+  color: var(--sigaa-ux-ink) !important;
+  font-family: var(--sigaa-ux-font) !important;
+  font-size: var(--sigaa-ux-size-base) !important;
+  font-weight: 400 !important;
+  box-sizing: border-box !important;
+}
+
+body.sigaa-ux-cxpostal-active .sigaa-ux-compose-input:focus {
+  outline: none !important;
+  border-color: var(--sigaa-ux-brand-950) !important;
+  box-shadow: var(--sigaa-ux-focus-ring) !important;
+}
+
+body.sigaa-ux-cxpostal-active form.sigaa-ux-compose-form td.obrigatorio .sigaa-ux-required-mark {
+  margin-left: 4px !important;
+}
+
+body.sigaa-ux-cxpostal-active input[id="form:usuarioAuto"].sigaa-ux-compose-input {
+  display: inline-block !important;
+  width: calc(100% - 44px) !important;
+  max-width: none !important;
+  margin-right: 8px !important;
+  vertical-align: middle !important;
+}
+
+body.sigaa-ux-cxpostal-active .sigaa-ux-add-recipient-btn {
+  display: inline-flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  flex: 0 0 auto !important;
+  width: 36px !important;
+  height: 36px !important;
+  border: 1px solid var(--sigaa-ux-brand-950) !important;
+  border-radius: var(--sigaa-ux-radius-md) !important;
+  background: var(--sigaa-ux-brand-950) !important;
+  color: #ffffff !important;
+  text-decoration: none !important;
+  vertical-align: middle !important;
+  box-sizing: border-box !important;
+}
+
+body.sigaa-ux-cxpostal-active .sigaa-ux-add-recipient-btn:hover,
+body.sigaa-ux-cxpostal-active .sigaa-ux-add-recipient-btn:focus-visible {
+  background: var(--sigaa-ux-brand-900) !important;
+  border-color: var(--sigaa-ux-brand-900) !important;
+}
+
+body.sigaa-ux-cxpostal-active .sigaa-ux-add-recipient-icon svg {
+  display: block !important;
+  width: 16px !important;
+  height: 16px !important;
+}
+
+/* Lista de destinatários selecionados */
+body.sigaa-ux-cxpostal-active span[id="form:tabDestinatarios"] table.subformulario {
+  width: 100% !important;
+  max-width: 100% !important;
+  border: 1px solid var(--sigaa-ux-line) !important;
+  border-radius: var(--sigaa-ux-radius-md) !important;
+  border-collapse: collapse !important;
+  background: var(--sigaa-ux-surface) !important;
+  overflow: hidden !important;
+}
+
+body.sigaa-ux-cxpostal-active span[id="form:tabDestinatarios"] table.subformulario td {
+  padding: 8px 12px !important;
+  border-bottom: 1px solid var(--sigaa-ux-line) !important;
+  background: var(--sigaa-ux-surface) !important;
+  color: var(--sigaa-ux-ink) !important;
+  font-size: var(--sigaa-ux-size-base) !important;
+}
+
+body.sigaa-ux-cxpostal-active span[id="form:tabDestinatarios"] table.subformulario td:last-child {
+  width: 44px !important;
+  text-align: right !important;
+}
+
+body.sigaa-ux-cxpostal-active .sigaa-ux-inline-remove-btn {
+  display: inline-flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  width: 32px !important;
+  height: 32px !important;
+  border: 1px solid var(--sigaa-ux-line) !important;
+  border-radius: var(--sigaa-ux-radius-sm) !important;
+  background: var(--sigaa-ux-surface-soft) !important;
+  color: var(--sigaa-ux-muted) !important;
+  text-decoration: none !important;
+  transition: background var(--sigaa-ux-transition), border-color var(--sigaa-ux-transition), color var(--sigaa-ux-transition) !important;
+}
+
+body.sigaa-ux-cxpostal-active .sigaa-ux-inline-remove-btn:hover,
+body.sigaa-ux-cxpostal-active .sigaa-ux-inline-remove-btn:focus-visible {
+  border-color: var(--sigaa-ux-error) !important;
+  background: rgba(242, 63, 67, 0.14) !important;
+  color: var(--sigaa-ux-error) !important;
+}
+
+body.sigaa-ux-cxpostal-active .sigaa-ux-remove-icon svg {
+  display: block !important;
+  width: 15px !important;
+  height: 15px !important;
+}
+
+/* Editor TinyMCE moderno (mesmo padrão SVG do AVA/NEE, responsivo e compatível com temas) */
+body.sigaa-ux-cxpostal-active .mceEditor,
+body.sigaa-ux-cxpostal-active .mceLayout,
+body.sigaa-ux-cxpostal-active table.mceLayout {
+  display: block !important;
+  width: 100% !important;
+  max-width: 100% !important;
+  min-width: 0 !important;
+  height: auto !important;
+  border: 1px solid var(--sigaa-ux-line) !important;
+  border-radius: var(--sigaa-ux-radius-md) !important;
+  background: var(--sigaa-ux-surface) !important;
+  overflow: hidden !important;
+  box-sizing: border-box !important;
+}
+
+body.sigaa-ux-cxpostal-active table.mceLayout > tbody,
+body.sigaa-ux-cxpostal-active table.mceLayout > tbody > tr,
+body.sigaa-ux-cxpostal-active table.mceLayout > tbody > tr > td:not(.mceIframeContainer) {
+  display: block !important;
+  position: static !important;
+  width: 100% !important;
+  max-width: 100% !important;
+  box-sizing: border-box !important;
+}
+
+body.sigaa-ux-cxpostal-active td.mceToolbar,
+body.sigaa-ux-cxpostal-active table.mceLayout > tbody > tr > td.mceToolbar {
+  position: relative !important;
+  z-index: 2 !important;
+  height: auto !important;
+  min-height: 0 !important;
+  padding: 8px 10px !important;
+  background: var(--sigaa-ux-surface-soft) !important;
+  border-bottom: 1px solid var(--sigaa-ux-line) !important;
+}
+
+body.sigaa-ux-cxpostal-active td.mceToolbar > span,
+body.sigaa-ux-cxpostal-active td.mceToolbar > div,
+body.sigaa-ux-cxpostal-active td.mceToolbar table.mceToolbar,
+body.sigaa-ux-cxpostal-active td.mceToolbar table.mceToolbar > tbody {
+  display: block !important;
+  position: static !important;
+  float: none !important;
+  width: 100% !important;
+  height: auto !important;
+  min-height: 0 !important;
+  background: transparent !important;
+  border: 0 !important;
+}
+
+body.sigaa-ux-cxpostal-active td.mceToolbar table.mceToolbar + table.mceToolbar {
+  margin-top: 6px !important;
+  padding-top: 6px !important;
+  border-top: 1px solid var(--sigaa-ux-line) !important;
+}
+
+body.sigaa-ux-cxpostal-active td.mceToolbar table.mceToolbar > tbody > tr {
+  display: flex !important;
+  flex-wrap: wrap !important;
+  align-items: center !important;
+  gap: 4px !important;
+  height: auto !important;
+  min-height: 0 !important;
+}
+
+body.sigaa-ux-cxpostal-active td.mceToolbar table.mceToolbar > tbody > tr > td {
+  display: inline-flex !important;
+  align-items: center !important;
+  min-height: 0 !important;
+  height: auto !important;
+  padding: 0 !important;
+  border: 0 !important;
+  background: transparent !important;
+}
+
+body.sigaa-ux-cxpostal-active td.mceToolbar .mceToolbarStart,
+body.sigaa-ux-cxpostal-active td.mceToolbar .mceToolbarEnd {
+  display: none !important;
+}
+
+body.sigaa-ux-cxpostal-active td.mceToolbar .mceSeparator {
+  display: inline-block !important;
+  width: 1px !important;
+  height: 18px !important;
+  margin: 0 4px !important;
+  background: var(--sigaa-ux-line) !important;
+  background-image: none !important;
+}
+
+body.sigaa-ux-cxpostal-active .mceButton,
+body.sigaa-ux-cxpostal-active .mceButtonEnabled,
+body.sigaa-ux-cxpostal-active .mceButtonDisabled,
+body.sigaa-ux-cxpostal-active .mceSplitButton .mceAction {
+  display: inline-flex !important;
+  width: 32px !important;
+  height: 32px !important;
+  align-items: center !important;
+  justify-content: center !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  border: 1px solid transparent !important;
+  border-radius: var(--sigaa-ux-radius-sm) !important;
+  background: transparent !important;
+  background-image: none !important;
+  color: var(--sigaa-ux-ink) !important;
+  cursor: pointer !important;
+  vertical-align: middle !important;
+}
+
+body.sigaa-ux-cxpostal-active .mceButtonDisabled {
+  opacity: 0.38 !important;
+  cursor: default !important;
+}
+
+body.sigaa-ux-cxpostal-active .mceSplitButton {
+  position: relative !important;
+  display: inline-flex !important;
+  flex-wrap: nowrap !important;
+  width: 32px !important;
+  height: 32px !important;
+  align-items: center !important;
+  justify-content: center !important;
+  gap: 0 !important;
+}
+
+body.sigaa-ux-cxpostal-active .mceSplitButton > tbody,
+body.sigaa-ux-cxpostal-active .mceSplitButton > tbody > tr,
+body.sigaa-ux-cxpostal-active .mceListBox,
+body.sigaa-ux-cxpostal-active .mceListBox > tbody,
+body.sigaa-ux-cxpostal-active .mceListBox > tbody > tr {
+  display: inline-flex !important;
+  flex-wrap: nowrap !important;
+  width: auto !important;
+  max-width: none !important;
+  align-items: center !important;
+  gap: 0 !important;
+}
+
+body.sigaa-ux-cxpostal-active .mceSplitButton td,
+body.sigaa-ux-cxpostal-active .mceListBox td {
+  min-height: 0 !important;
+  height: auto !important;
+  width: auto !important;
+  padding: 0 !important;
+  border: 0 !important;
+  background: transparent !important;
+}
+
+body.sigaa-ux-cxpostal-active .mceSplitButton .mceColorPreview {
+  display: none !important;
+}
+
+body.sigaa-ux-cxpostal-active .mceSplitButton .mceOpen {
+  position: absolute !important;
+  inset: 0 !important;
+  display: block !important;
+  width: 100% !important;
+  height: 100% !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  border: 0 !important;
+  background: transparent !important;
+  background-image: none !important;
+  opacity: 0 !important;
+  cursor: pointer !important;
+  z-index: 2 !important;
+}
+
+body.sigaa-ux-cxpostal-active .mceListBox .mceOpen {
+  position: static !important;
+  inset: auto !important;
+  display: inline-flex !important;
+  flex: 0 0 24px !important;
+  width: 24px !important;
+  height: 30px !important;
+  align-items: center !important;
+  justify-content: center !important;
+  border: 0 !important;
+  background: transparent !important;
+  background-image: none !important;
+  color: var(--sigaa-ux-muted) !important;
+  cursor: pointer !important;
+}
+
+body.sigaa-ux-cxpostal-active .mceSplitButton .mceOpen > *,
+body.sigaa-ux-cxpostal-active .mceListBox .mceOpen > * {
+  display: none !important;
+}
+
+body.sigaa-ux-cxpostal-active .mceSplitButton .mceOpen::after {
+  display: none !important;
+  content: none !important;
+}
+
+body.sigaa-ux-cxpostal-active .mceListBox .mceOpen::after {
+  content: "" !important;
+  display: block !important;
+  width: 5px !important;
+  height: 5px !important;
+  margin-top: -2px !important;
+  border-right: 1.6px solid currentColor !important;
+  border-bottom: 1.6px solid currentColor !important;
+  transform: rotate(45deg) !important;
+}
+
+body.sigaa-ux-cxpostal-active .mceListBox {
+  margin: 0 3px !important;
+  border: 1px solid var(--sigaa-ux-line) !important;
+  border-radius: var(--sigaa-ux-radius-sm) !important;
+  background: var(--sigaa-ux-surface) !important;
+  overflow: hidden !important;
+}
+
+body.sigaa-ux-cxpostal-active .mceListBox .mceText {
+  display: inline-flex !important;
+  align-items: center !important;
+  flex: 1 0 auto !important;
+  width: auto !important;
+  min-width: max-content !important;
+  max-width: none !important;
+  height: 30px !important;
+  padding: 0 4px 0 10px !important;
+  border: 0 !important;
+  background: transparent !important;
+  color: var(--sigaa-ux-ink) !important;
+  font-family: var(--sigaa-ux-font) !important;
+  font-size: var(--sigaa-ux-size-sm) !important;
+  font-weight: 600 !important;
+  text-decoration: none !important;
+  white-space: nowrap !important;
+}
+
+body.sigaa-ux-cxpostal-active .mceIcon,
+body.sigaa-ux-cxpostal-active .mceIconDisabled,
+body.sigaa-ux-cxpostal-active .sigaa-ux-ava-editor-icon-host {
+  display: inline-flex !important;
+  width: 20px !important;
+  height: 20px !important;
+  align-items: center !important;
+  justify-content: center !important;
+  background-image: none !important;
+}
+
+body.sigaa-ux-cxpostal-active .mceButton img,
+body.sigaa-ux-cxpostal-active .mceButtonEnabled img,
+body.sigaa-ux-cxpostal-active .mceButtonDisabled img {
+  display: none !important;
+}
+
+body.sigaa-ux-cxpostal-active .mceButton:hover,
+body.sigaa-ux-cxpostal-active .mceButtonEnabled:hover,
+body.sigaa-ux-cxpostal-active .mceSplitButton .mceAction:hover,
+body.sigaa-ux-cxpostal-active .mceSplitButton .mceOpen:hover {
+  border-color: var(--sigaa-ux-brand-200) !important;
+  background: var(--sigaa-ux-brand-50) !important;
+  color: var(--sigaa-ux-brand-900) !important;
+}
+
+body.sigaa-ux-cxpostal-active .sigaa-ux-ava-editor-icon {
+  display: block !important;
+  width: 20px !important;
+  height: 20px !important;
+  fill: none !important;
+  stroke: currentColor !important;
+}
+
+body.sigaa-ux-cxpostal-active .mceSplitButton .mceAction .sigaa-ux-ava-editor-icon,
+body.sigaa-ux-cxpostal-active .mceSplitButton .mceAction .sigaa-ux-ava-editor-icon-host {
+  width: 22px !important;
+  height: 22px !important;
+}
+
+body.sigaa-ux-cxpostal-active .sigaa-ux-ava-editor-icon.sigaa-ux-icon-filled {
+  fill: currentColor !important;
+  stroke: none !important;
+}
+
+body.sigaa-ux-cxpostal-active table.mceLayout > tbody > tr > td.mceIframeContainer,
+body.sigaa-ux-cxpostal-active .mceIframeContainer {
+  display: block !important;
+  width: 100% !important;
+  max-width: 100% !important;
+  min-width: 0 !important;
+  height: auto !important;
+  min-height: 240px !important;
+  border: 0 !important;
+}
+
+body.sigaa-ux-cxpostal-active .mceIframeContainer iframe,
+body.sigaa-ux-cxpostal-active iframe.sigaa-ux-ava-editor-frame {
+  display: block !important;
+  width: 100% !important;
+  max-width: 100% !important;
+  min-width: 0 !important;
+  height: 260px !important;
+  min-height: 240px !important;
+  border: 0 !important;
+}
+
+body.sigaa-ux-cxpostal-active table.mceLayout td.mceStatusbar {
+  display: none !important;
+}
+
+/* Subformulário "Anexar Arquivos" sem bordas empilhadas */
+body.sigaa-ux-cxpostal-active tr.sigaa-ux-compose-spacer-row {
+  display: none !important;
+}
+
+body.sigaa-ux-cxpostal-active table.subFormulario.sigaa-ux-attach-box {
+  width: 100% !important;
+  max-width: 100% !important;
+  margin: 0 !important;
+  border: 0 !important;
+  border-radius: 0 !important;
+  border-collapse: collapse !important;
+  background: var(--sigaa-ux-surface) !important;
+  box-shadow: none !important;
+}
+
+body.sigaa-ux-cxpostal-active table.subFormulario.sigaa-ux-attach-box > caption {
+  padding: 12px 18px !important;
+  background: var(--sigaa-ux-brand-950) !important;
+  color: #f8fbf9 !important;
+  font-family: var(--sigaa-ux-font) !important;
+  font-size: var(--sigaa-ux-size-base) !important;
+  font-weight: 700 !important;
+  letter-spacing: 0.03em !important;
+  text-transform: uppercase !important;
+  text-align: left !important;
+  border: 0 !important;
+}
+
+body.sigaa-ux-cxpostal-active table.subFormulario.sigaa-ux-attach-box > tbody > tr > th {
+  width: 130px !important;
+  padding: 9px 16px !important;
+  background: var(--sigaa-ux-surface) !important;
+  color: var(--sigaa-ux-muted) !important;
+  font-weight: 700 !important;
+  font-size: var(--sigaa-ux-size-base) !important;
+  text-align: right !important;
+  border: 0 !important;
+}
+
+body.sigaa-ux-cxpostal-active table.subFormulario.sigaa-ux-attach-box > tbody > tr > td {
+  padding: 9px 16px !important;
+  background: var(--sigaa-ux-surface) !important;
+  color: var(--sigaa-ux-ink) !important;
+  border: 0 !important;
+}
+
+body.sigaa-ux-cxpostal-active table.subFormulario.sigaa-ux-attach-box > tfoot td {
+  padding: 10px 16px 14px !important;
+  background: var(--sigaa-ux-surface) !important;
+  border: 0 !important;
+  text-align: center !important;
+}
+
+body.sigaa-ux-cxpostal-active .sigaa-ux-file-input {
+  width: 100% !important;
+  max-width: 100% !important;
+  padding: 4px !important;
+  border: 1px solid var(--sigaa-ux-line) !important;
+  border-radius: var(--sigaa-ux-radius-md) !important;
+  background: var(--sigaa-ux-surface) !important;
+  color: var(--sigaa-ux-ink) !important;
+  font-family: var(--sigaa-ux-font) !important;
+  font-size: var(--sigaa-ux-size-base) !important;
+  box-sizing: border-box !important;
+}
+
+/* Lista de Anexos adicionados */
+body.sigaa-ux-cxpostal-active table[id="form:listaAnexos"].sigaa-ux-attach-list {
+  width: 100% !important;
+  max-width: 100% !important;
+  margin: 0 !important;
+  border: 1px solid var(--sigaa-ux-line) !important;
+  border-radius: var(--sigaa-ux-radius-md) !important;
+  border-collapse: collapse !important;
+  background: var(--sigaa-ux-surface) !important;
+  overflow: hidden !important;
+}
+
+body.sigaa-ux-cxpostal-active table[id="form:listaAnexos"].sigaa-ux-attach-list > caption {
+  padding: 10px 14px !important;
+  background: var(--sigaa-ux-surface-soft) !important;
+  color: var(--sigaa-ux-ink) !important;
+  font-family: var(--sigaa-ux-font) !important;
+  font-size: var(--sigaa-ux-size-base) !important;
+  font-weight: 700 !important;
+  text-align: left !important;
+  border-bottom: 1px solid var(--sigaa-ux-line) !important;
+}
+
+body.sigaa-ux-cxpostal-active table[id="form:listaAnexos"].sigaa-ux-attach-list th,
+body.sigaa-ux-cxpostal-active table[id="form:listaAnexos"].sigaa-ux-attach-list td {
+  padding: 9px 14px !important;
+  border: 0 !important;
+  border-bottom: 1px solid var(--sigaa-ux-line) !important;
+  background: var(--sigaa-ux-surface) !important;
+  color: var(--sigaa-ux-ink) !important;
+  font-family: var(--sigaa-ux-font) !important;
+  font-size: var(--sigaa-ux-size-base) !important;
+  text-align: left !important;
+}
+
+body.sigaa-ux-cxpostal-active table[id="form:listaAnexos"].sigaa-ux-attach-list thead th {
+  background: var(--sigaa-ux-surface-soft) !important;
+  color: var(--sigaa-ux-muted) !important;
+  font-weight: 700 !important;
+}
+
+body.sigaa-ux-cxpostal-active table[id="form:listaAnexos"].sigaa-ux-attach-list tbody td:last-child {
+  width: 48px !important;
+  text-align: right !important;
+}
+
+body.sigaa-ux-cxpostal-active .sigaa-ux-file-input::file-selector-button,
+body.sigaa-ux-cxpostal-active .sigaa-ux-file-input::-webkit-file-upload-button {
+  margin-right: 10px !important;
+  padding: 6px 12px !important;
+  border: 1px solid var(--sigaa-ux-line) !important;
+  border-radius: var(--sigaa-ux-radius-sm) !important;
+  background: var(--sigaa-ux-surface-soft) !important;
+  color: var(--sigaa-ux-ink) !important;
+  font-family: var(--sigaa-ux-font) !important;
+  font-size: var(--sigaa-ux-size-sm) !important;
+  font-weight: 600 !important;
+  cursor: pointer !important;
+}
+
+body.sigaa-ux-cxpostal-active .sigaa-ux-file-input::file-selector-button:hover,
+body.sigaa-ux-cxpostal-active .sigaa-ux-file-input::-webkit-file-upload-button:hover {
+  border-color: var(--sigaa-ux-brand-200) !important;
+  background: var(--sigaa-ux-brand-100) !important;
+}
+
+/* Checkboxes de confirmação / cópia por e-mail */
+body.sigaa-ux-cxpostal-active tr.sigaa-ux-compose-option-row td:first-child {
+  width: 130px !important;
+  text-align: right !important;
+}
+
+body.sigaa-ux-cxpostal-active .sigaa-ux-compose-checkbox {
+  width: 16px !important;
+  height: 16px !important;
+  accent-color: var(--sigaa-ux-brand-950) !important;
+  cursor: pointer !important;
+}
+
+/* Barra de botões finais (Enviar / Cancelar) */
+body.sigaa-ux-cxpostal-active .sigaa-ux-sr-submit {
+  position: absolute !important;
+  width: 1px !important;
+  height: 1px !important;
+  padding: 0 !important;
+  margin: -1px !important;
+  overflow: hidden !important;
+  clip: rect(0, 0, 0, 0) !important;
+  white-space: nowrap !important;
+  border: 0 !important;
+  pointer-events: none !important;
+}
+
+body.sigaa-ux-cxpostal-active form.sigaa-ux-compose-form table.sigaa-ux-compose-table > tfoot td {
+  padding: 14px 16px !important;
+  border-top: 1px solid var(--sigaa-ux-line) !important;
+  background: var(--sigaa-ux-surface-soft) !important;
+  text-align: center !important;
+}
+
+body.sigaa-ux-cxpostal-active button.sigaa-ux-compose-btn {
+  display: inline-flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  gap: 8px !important;
+  min-height: 38px !important;
+  margin: 0 4px !important;
+  padding: 8px 18px !important;
+  border: 1px solid var(--sigaa-ux-line) !important;
+  border-radius: var(--sigaa-ux-radius-md) !important;
+  background: var(--sigaa-ux-surface) !important;
+  color: var(--sigaa-ux-ink) !important;
+  font-family: var(--sigaa-ux-font) !important;
+  font-size: var(--sigaa-ux-size-base) !important;
+  font-weight: 600 !important;
+  cursor: pointer !important;
+  box-shadow: var(--sigaa-ux-shadow-sm) !important;
+  transition: background var(--sigaa-ux-transition), border-color var(--sigaa-ux-transition) !important;
+}
+
+body.sigaa-ux-cxpostal-active .sigaa-ux-compose-btn-icon svg {
+  display: block !important;
+  width: 16px !important;
+  height: 16px !important;
+}
+
+body.sigaa-ux-cxpostal-active button.sigaa-ux-compose-btn--primary {
+  border-color: var(--sigaa-ux-brand-950) !important;
+  background: var(--sigaa-ux-brand-950) !important;
+  color: #ffffff !important;
+}
+
+body.sigaa-ux-cxpostal-active button.sigaa-ux-compose-btn--primary:hover,
+body.sigaa-ux-cxpostal-active button.sigaa-ux-compose-btn--primary:focus-visible {
+  border-color: var(--sigaa-ux-brand-900) !important;
+  background: var(--sigaa-ux-brand-900) !important;
+}
+
+body.sigaa-ux-cxpostal-active button.sigaa-ux-compose-btn--secondary:hover,
+body.sigaa-ux-cxpostal-active button.sigaa-ux-compose-btn--secondary:focus-visible {
+  border-color: var(--sigaa-ux-brand-200) !important;
+  background: var(--sigaa-ux-surface-soft) !important;
+}
+
+/* Responsivo mobile para Enviar Mensagem */
+@media (max-width: 768px) {
+  body.sigaa-ux-cxpostal-active h2.title.sigaa-ux-page-title,
+  body.sigaa-ux-cxpostal-active .descricaoOperacao.sigaa-ux-compose-instructions {
+    width: calc(100% - 24px) !important;
+    padding: 12px 14px !important;
+  }
+
+  body.sigaa-ux-cxpostal-active form.sigaa-ux-compose-form table.sigaa-ux-compose-table,
+  body.sigaa-ux-cxpostal-active form.sigaa-ux-compose-form table.sigaa-ux-compose-table > tbody,
+  body.sigaa-ux-cxpostal-active form.sigaa-ux-compose-form table.sigaa-ux-compose-table > tfoot,
+  body.sigaa-ux-cxpostal-active form.sigaa-ux-compose-form table.sigaa-ux-compose-table > tfoot > tr,
+  body.sigaa-ux-cxpostal-active form.sigaa-ux-compose-form table.sigaa-ux-compose-table > caption {
+    display: block !important;
+    width: 100% !important;
+    box-sizing: border-box !important;
+  }
+
+  body.sigaa-ux-cxpostal-active form.sigaa-ux-compose-form table.sigaa-ux-compose-table > tbody > tr {
+    display: flex !important;
+    flex-direction: column !important;
+    gap: 4px !important;
+    padding: 10px 12px !important;
+  }
+
+  body.sigaa-ux-cxpostal-active form.sigaa-ux-compose-form table.sigaa-ux-compose-table > tbody > tr > td {
+    display: block !important;
+    width: 100% !important;
+    padding: 0 !important;
+    text-align: left !important;
+    box-sizing: border-box !important;
+  }
+
+  body.sigaa-ux-cxpostal-active form.sigaa-ux-compose-form tr.sigaa-ux-compose-option-row {
+    flex-direction: row !important;
+    align-items: flex-start !important;
+    gap: 10px !important;
+  }
+
+  body.sigaa-ux-cxpostal-active form.sigaa-ux-compose-form tr.sigaa-ux-compose-option-row > td:first-child {
+    flex: 0 0 auto !important;
+    width: auto !important;
+    padding-top: 2px !important;
+  }
+
+  body.sigaa-ux-cxpostal-active form.sigaa-ux-compose-form tr.sigaa-ux-compose-option-row > td:last-child {
+    flex: 1 1 0 !important;
+    min-width: 0 !important;
+  }
+
+  body.sigaa-ux-cxpostal-active table.subFormulario.sigaa-ux-attach-box,
+  body.sigaa-ux-cxpostal-active table.subFormulario.sigaa-ux-attach-box > caption,
+  body.sigaa-ux-cxpostal-active table.subFormulario.sigaa-ux-attach-box > tbody,
+  body.sigaa-ux-cxpostal-active table.subFormulario.sigaa-ux-attach-box > tfoot,
+  body.sigaa-ux-cxpostal-active table.subFormulario.sigaa-ux-attach-box > tfoot > tr,
+  body.sigaa-ux-cxpostal-active table.subFormulario.sigaa-ux-attach-box > tfoot > tr > td {
+    display: block !important;
+    width: 100% !important;
+    box-sizing: border-box !important;
+  }
+
+  body.sigaa-ux-cxpostal-active table.subFormulario.sigaa-ux-attach-box > tbody > tr {
+    display: flex !important;
+    flex-direction: column !important;
+    gap: 4px !important;
+    padding: 10px 12px !important;
+    border-bottom: 1px solid var(--sigaa-ux-line) !important;
+  }
+
+  body.sigaa-ux-cxpostal-active table.subFormulario.sigaa-ux-attach-box > tbody > tr > th,
+  body.sigaa-ux-cxpostal-active table.subFormulario.sigaa-ux-attach-box > tbody > tr > td {
+    display: block !important;
+    width: 100% !important;
+    padding: 0 !important;
+    border: 0 !important;
+    background: transparent !important;
+    text-align: left !important;
+  }
+
+  body.sigaa-ux-cxpostal-active .sigaa-ux-compose-input,
+  body.sigaa-ux-cxpostal-active .sigaa-ux-file-input {
+    max-width: 100% !important;
+    min-height: 42px !important;
+  }
+
+  body.sigaa-ux-cxpostal-active input[id="form:usuarioAuto"].sigaa-ux-compose-input {
+    width: calc(100% - 50px) !important;
+  }
+
+  body.sigaa-ux-cxpostal-active .sigaa-ux-add-recipient-btn {
+    width: 42px !important;
+    height: 42px !important;
+  }
+
+  body.sigaa-ux-cxpostal-active .sigaa-ux-inline-remove-btn {
+    width: 44px !important;
+    height: 44px !important;
+  }
+
+  body.sigaa-ux-cxpostal-active form.sigaa-ux-compose-form table.sigaa-ux-compose-table > tfoot td,
+  body.sigaa-ux-cxpostal-active table.subFormulario.sigaa-ux-attach-box > tfoot td {
+    display: flex !important;
+    flex-direction: column !important;
+    gap: 8px !important;
+    padding: 12px !important;
+  }
+
+  body.sigaa-ux-cxpostal-active .sigaa-ux-compose-btn {
+    width: 100% !important;
+    min-height: 44px !important;
+    margin: 0 !important;
+  }
+}

@@ -8,7 +8,8 @@
       "matches": [
         "https://sigaa.ufopa.edu.br/sigaa/*",
         "https://sipac.ufopa.edu.br/sipac/*",
-        "https://sigadmin.ufopa.edu.br/cxpostal/*"
+        "https://sigadmin.ufopa.edu.br/cxpostal/*",
+        "https://sigadmin.ufopa.edu.br/admin/*"
       ],
       "js": [
         "src/shared/viewport.js"
@@ -532,6 +533,9 @@
         "src/styles/accessibility.css",
         "src/pages/sipac/saldo-cartao.css",
         "src/pages/sipac/saldo-cartao-mobile.css",
+        "src/pages/sipac/sipac-menu.css",
+        "src/pages/sipac/sipac-global-header.css",
+        "src/pages/sipac/sipac-mobile-nav.css",
         "src/styles/themes.css"
       ],
       "js": [
@@ -539,7 +543,10 @@
         "src/shared/icons.js",
         "src/shared/collapsible-filter.js",
         "src/shared/preferences.js",
-        "src/pages/sipac/saldo-cartao.js"
+        "src/pages/sipac/saldo-cartao.js",
+        "src/pages/sipac/sipac-menu.js",
+        "src/pages/sipac/sipac-global-header.js",
+        "src/pages/sipac/sipac-mobile-nav.js"
       ],
       "run_at": "document_idle"
     },
@@ -555,6 +562,8 @@
         "src/pages/sipac/lista-req-biblioteca.css",
         "src/pages/sipac/lista-req-biblioteca-form.css",
         "src/pages/sipac/lista-req-biblioteca-mobile.css",
+        "src/pages/sipac/sipac-menu.css",
+        "src/pages/sipac/sipac-global-header.css",
         "src/pages/sipac/sipac-mobile-nav.css",
         "src/styles/themes.css"
       ],
@@ -564,6 +573,62 @@
         "src/shared/collapsible-filter.js",
         "src/shared/preferences.js",
         "src/pages/sipac/lista-req-biblioteca.js",
+        "src/pages/sipac/sipac-menu.js",
+        "src/pages/sipac/sipac-global-header.js",
+        "src/pages/sipac/sipac-mobile-nav.js"
+      ],
+      "run_at": "document_idle"
+    },
+    {
+      "matches": [
+        "https://sipac.ufopa.edu.br/sipac/faturas/telefones/consultas/consulta_catalogo_telefonico.jsf*"
+      ],
+      "css": [
+        "src/styles/tokens.css",
+        "src/styles/base.css",
+        "src/styles/accessibility.css",
+        "src/pages/sipac/catalogo-telefonico.css",
+        "src/pages/sipac/catalogo-telefonico-mobile.css",
+        "src/pages/sipac/sipac-menu.css",
+        "src/pages/sipac/sipac-global-header.css",
+        "src/pages/sipac/sipac-mobile-nav.css",
+        "src/styles/themes.css"
+      ],
+      "js": [
+        "src/shared/dom.js",
+        "src/shared/icons.js",
+        "src/shared/collapsible-filter.js",
+        "src/shared/preferences.js",
+        "src/pages/sipac/catalogo-telefonico.js",
+        "src/pages/sipac/sipac-menu.js",
+        "src/pages/sipac/sipac-global-header.js",
+        "src/pages/sipac/sipac-mobile-nav.js"
+      ],
+      "run_at": "document_idle"
+    },
+    {
+      "matches": [
+        "https://sipac.ufopa.edu.br/sipac/perfil.jsf*"
+      ],
+      "css": [
+        "src/styles/tokens.css",
+        "src/styles/base.css",
+        "src/styles/accessibility.css",
+        "src/pages/sipac/perfil.css",
+        "src/pages/sipac/perfil-mobile.css",
+        "src/pages/sipac/sipac-menu.css",
+        "src/pages/sipac/sipac-global-header.css",
+        "src/pages/sipac/sipac-mobile-nav.css",
+        "src/styles/themes.css"
+      ],
+      "js": [
+        "src/shared/dom.js",
+        "src/shared/icons.js",
+        "src/shared/collapsible-filter.js",
+        "src/shared/preferences.js",
+        "src/pages/sipac/perfil.js",
+        "src/pages/sipac/sipac-menu.js",
+        "src/pages/sipac/sipac-global-header.js",
         "src/pages/sipac/sipac-mobile-nav.js"
       ],
       "run_at": "document_idle"
@@ -578,7 +643,12 @@
         "src/styles/accessibility.css",
         "src/pages/sipac/portal-aluno.css",
         "src/pages/sipac/portal-aluno-mobile.css",
+        "src/pages/sipac/saldo-cartao.css",
+        "src/pages/sipac/saldo-cartao-mobile.css",
+        "src/pages/sipac/catalogo-telefonico.css",
+        "src/pages/sipac/catalogo-telefonico-mobile.css",
         "src/pages/sipac/sipac-menu.css",
+        "src/pages/sipac/sipac-global-header.css",
         "src/pages/sipac/sipac-mobile-nav.css",
         "src/styles/themes.css"
       ],
@@ -588,7 +658,10 @@
         "src/shared/collapsible-filter.js",
         "src/shared/preferences.js",
         "src/pages/sipac/portal-aluno.js",
+        "src/pages/sipac/saldo-cartao.js",
+        "src/pages/sipac/catalogo-telefonico.js",
         "src/pages/sipac/sipac-menu.js",
+        "src/pages/sipac/sipac-global-header.js",
         "src/pages/sipac/sipac-mobile-nav.js"
       ],
       "run_at": "document_idle"
@@ -603,6 +676,8 @@
         "src/styles/accessibility.css",
         "src/pages/sipac/altera-unidade.css",
         "src/pages/sipac/altera-unidade-mobile.css",
+        "src/pages/sipac/sipac-menu.css",
+        "src/pages/sipac/sipac-global-header.css",
         "src/pages/sipac/sipac-mobile-nav.css",
         "src/styles/themes.css"
       ],
@@ -612,22 +687,25 @@
         "src/shared/collapsible-filter.js",
         "src/shared/preferences.js",
         "src/pages/sipac/altera-unidade.js",
+        "src/pages/sipac/sipac-menu.js",
+        "src/pages/sipac/sipac-global-header.js",
         "src/pages/sipac/sipac-mobile-nav.js"
       ],
       "run_at": "document_idle"
     },
     {
       "matches": [
-        "https://sigadmin.ufopa.edu.br/cxpostal/caixa_postal.jsf*",
-        "https://sigadmin.ufopa.edu.br/cxpostal/ver_mensagem.jsf*"
+        "https://sipac.ufopa.edu.br/sipac/protocolo/mesa_virtual/*"
       ],
       "css": [
         "src/styles/tokens.css",
         "src/styles/base.css",
         "src/styles/accessibility.css",
-        "src/pages/cxpostal/caixa-postal.css",
-        "src/pages/cxpostal/ver-mensagem.css",
-        "src/pages/cxpostal/caixa-postal-mobile.css",
+        "src/pages/sipac/mesa-virtual.css",
+        "src/pages/sipac/mesa-virtual-mobile.css",
+        "src/pages/sipac/sipac-menu.css",
+        "src/pages/sipac/sipac-global-header.css",
+        "src/pages/sipac/sipac-mobile-nav.css",
         "src/styles/themes.css"
       ],
       "js": [
@@ -635,7 +713,58 @@
         "src/shared/icons.js",
         "src/shared/collapsible-filter.js",
         "src/shared/preferences.js",
-        "src/pages/cxpostal/caixa-postal.js"
+        "src/pages/sipac/mesa-virtual.js",
+        "src/pages/sipac/sipac-menu.js",
+        "src/pages/sipac/sipac-global-header.js",
+        "src/pages/sipac/sipac-mobile-nav.js"
+      ],
+      "run_at": "document_idle"
+    },
+    {
+      "matches": [
+        "https://sigadmin.ufopa.edu.br/cxpostal/caixa_postal.jsf*",
+        "https://sigadmin.ufopa.edu.br/cxpostal/ver_mensagem.jsf*",
+        "https://sigadmin.ufopa.edu.br/cxpostal/envia_mensagem.jsf*"
+      ],
+      "css": [
+        "src/styles/tokens.css",
+        "src/styles/base.css",
+        "src/styles/accessibility.css",
+        "src/pages/cxpostal/caixa-postal.css",
+        "src/pages/cxpostal/ver-mensagem.css",
+        "src/pages/cxpostal/envia-mensagem.css",
+        "src/pages/cxpostal/caixa-postal-mobile.css",
+        "src/pages/cxpostal/caixa-postal-mobile-nav.css",
+        "src/styles/themes.css"
+      ],
+      "js": [
+        "src/shared/dom.js",
+        "src/shared/icons.js",
+        "src/shared/collapsible-filter.js",
+        "src/shared/preferences.js",
+        "src/pages/ava/ava-forms.js",
+        "src/pages/cxpostal/caixa-postal.js",
+        "src/pages/cxpostal/caixa-postal-mobile-nav.js"
+      ],
+      "run_at": "document_idle"
+    },
+    {
+      "matches": [
+        "https://sigadmin.ufopa.edu.br/admin/public/usuario/alterar_dados.jsf*"
+      ],
+      "css": [
+        "src/styles/tokens.css",
+        "src/styles/base.css",
+        "src/styles/accessibility.css",
+        "src/pages/admin/alterar-dados.css",
+        "src/pages/admin/alterar-dados-mobile.css",
+        "src/styles/themes.css"
+      ],
+      "js": [
+        "src/shared/dom.js",
+        "src/shared/icons.js",
+        "src/shared/preferences.js",
+        "src/pages/admin/alterar-dados.js"
       ],
       "run_at": "document_idle"
     }
