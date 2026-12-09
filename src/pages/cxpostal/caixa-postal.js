@@ -94,10 +94,17 @@
         tools.prepend(a11yWrap);
       }
 
+      const isSipacContext = /sipac/i.test(
+        `${document.title || ""} ${document.querySelector("#info-sistema h1")?.textContent || ""} ${document.referrer || ""}`
+      );
       const headerBackLink = document.querySelector('#menu-usuario a[href*="entrarSistema"]');
       if (headerBackLink && !tools.querySelector(".sigaa-ux-header-back-link")) {
-        const label = (headerBackLink.textContent || "Voltar ao SIGAA").replace(/\s+/g, " ").trim();
-        if (/voltar ao sigaa/i.test(label)) {
+        let label = (headerBackLink.textContent || "Voltar ao SIGAA").replace(/\s+/g, " ").trim();
+        if (isSipacContext) {
+          label = "Voltar ao SIPAC";
+          headerBackLink.textContent = label;
+          headerBackLink.href = "https://sipac.ufopa.edu.br/sipac/portal_aluno/index.jsf";
+        } else if (/voltar ao sigaa/i.test(label)) {
           headerBackLink.href = "https://sigaa.ufopa.edu.br/sigaa/portais/discente/discente.jsf";
         }
         headerBackLink.classList.add("sigaa-ux-header-back-link");

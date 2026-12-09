@@ -536,6 +536,7 @@
         "src/pages/sipac/sipac-menu.css",
         "src/pages/sipac/sipac-global-header.css",
         "src/pages/sipac/sipac-mobile-nav.css",
+        "src/pages/discente/mobile-tabbar.css",
         "src/styles/themes.css"
       ],
       "js": [
@@ -546,7 +547,8 @@
         "src/pages/sipac/saldo-cartao.js",
         "src/pages/sipac/sipac-menu.js",
         "src/pages/sipac/sipac-global-header.js",
-        "src/pages/sipac/sipac-mobile-nav.js"
+        "src/pages/sipac/sipac-mobile-nav.js",
+        "src/pages/discente/mobile-tabbar.js"
       ],
       "run_at": "document_idle"
     },
@@ -565,6 +567,7 @@
         "src/pages/sipac/sipac-menu.css",
         "src/pages/sipac/sipac-global-header.css",
         "src/pages/sipac/sipac-mobile-nav.css",
+        "src/pages/discente/mobile-tabbar.css",
         "src/styles/themes.css"
       ],
       "js": [
@@ -575,7 +578,8 @@
         "src/pages/sipac/lista-req-biblioteca.js",
         "src/pages/sipac/sipac-menu.js",
         "src/pages/sipac/sipac-global-header.js",
-        "src/pages/sipac/sipac-mobile-nav.js"
+        "src/pages/sipac/sipac-mobile-nav.js",
+        "src/pages/discente/mobile-tabbar.js"
       ],
       "run_at": "document_idle"
     },
@@ -592,6 +596,7 @@
         "src/pages/sipac/sipac-menu.css",
         "src/pages/sipac/sipac-global-header.css",
         "src/pages/sipac/sipac-mobile-nav.css",
+        "src/pages/discente/mobile-tabbar.css",
         "src/styles/themes.css"
       ],
       "js": [
@@ -602,7 +607,8 @@
         "src/pages/sipac/catalogo-telefonico.js",
         "src/pages/sipac/sipac-menu.js",
         "src/pages/sipac/sipac-global-header.js",
-        "src/pages/sipac/sipac-mobile-nav.js"
+        "src/pages/sipac/sipac-mobile-nav.js",
+        "src/pages/discente/mobile-tabbar.js"
       ],
       "run_at": "document_idle"
     },
@@ -619,6 +625,7 @@
         "src/pages/sipac/sipac-menu.css",
         "src/pages/sipac/sipac-global-header.css",
         "src/pages/sipac/sipac-mobile-nav.css",
+        "src/pages/discente/mobile-tabbar.css",
         "src/styles/themes.css"
       ],
       "js": [
@@ -629,7 +636,8 @@
         "src/pages/sipac/perfil.js",
         "src/pages/sipac/sipac-menu.js",
         "src/pages/sipac/sipac-global-header.js",
-        "src/pages/sipac/sipac-mobile-nav.js"
+        "src/pages/sipac/sipac-mobile-nav.js",
+        "src/pages/discente/mobile-tabbar.js"
       ],
       "run_at": "document_idle"
     },
@@ -650,6 +658,7 @@
         "src/pages/sipac/sipac-menu.css",
         "src/pages/sipac/sipac-global-header.css",
         "src/pages/sipac/sipac-mobile-nav.css",
+        "src/pages/discente/mobile-tabbar.css",
         "src/styles/themes.css"
       ],
       "js": [
@@ -662,7 +671,8 @@
         "src/pages/sipac/catalogo-telefonico.js",
         "src/pages/sipac/sipac-menu.js",
         "src/pages/sipac/sipac-global-header.js",
-        "src/pages/sipac/sipac-mobile-nav.js"
+        "src/pages/sipac/sipac-mobile-nav.js",
+        "src/pages/discente/mobile-tabbar.js"
       ],
       "run_at": "document_idle"
     },
@@ -679,6 +689,7 @@
         "src/pages/sipac/sipac-menu.css",
         "src/pages/sipac/sipac-global-header.css",
         "src/pages/sipac/sipac-mobile-nav.css",
+        "src/pages/discente/mobile-tabbar.css",
         "src/styles/themes.css"
       ],
       "js": [
@@ -689,7 +700,8 @@
         "src/pages/sipac/altera-unidade.js",
         "src/pages/sipac/sipac-menu.js",
         "src/pages/sipac/sipac-global-header.js",
-        "src/pages/sipac/sipac-mobile-nav.js"
+        "src/pages/sipac/sipac-mobile-nav.js",
+        "src/pages/discente/mobile-tabbar.js"
       ],
       "run_at": "document_idle"
     },
@@ -706,6 +718,7 @@
         "src/pages/sipac/sipac-menu.css",
         "src/pages/sipac/sipac-global-header.css",
         "src/pages/sipac/sipac-mobile-nav.css",
+        "src/pages/discente/mobile-tabbar.css",
         "src/styles/themes.css"
       ],
       "js": [
@@ -716,7 +729,8 @@
         "src/pages/sipac/mesa-virtual.js",
         "src/pages/sipac/sipac-menu.js",
         "src/pages/sipac/sipac-global-header.js",
-        "src/pages/sipac/sipac-mobile-nav.js"
+        "src/pages/sipac/sipac-mobile-nav.js",
+        "src/pages/discente/mobile-tabbar.js"
       ],
       "run_at": "document_idle"
     },
@@ -735,6 +749,7 @@
         "src/pages/cxpostal/envia-mensagem.css",
         "src/pages/cxpostal/caixa-postal-mobile.css",
         "src/pages/cxpostal/caixa-postal-mobile-nav.css",
+        "src/pages/discente/mobile-tabbar.css",
         "src/styles/themes.css"
       ],
       "js": [
@@ -744,7 +759,8 @@
         "src/shared/preferences.js",
         "src/pages/ava/ava-forms.js",
         "src/pages/cxpostal/caixa-postal.js",
-        "src/pages/cxpostal/caixa-postal-mobile-nav.js"
+        "src/pages/cxpostal/caixa-postal-mobile-nav.js",
+        "src/pages/discente/mobile-tabbar.js"
       ],
       "run_at": "document_idle"
     },

@@ -4,7 +4,7 @@
   "use strict";
 
   if (!document.body || !document.body.classList.contains("sigaa-ux-cxpostal-active")) return;
-  if (document.querySelector(".sigaa-ux-cxpostal-tabbar")) return;
+  if (document.querySelector(".sigaa-ux-cxpostal-drawer")) return;
 
   const { makeIcon } = SigaaUX.Icons;
   const header = document.querySelector("#info-sistema");
@@ -113,12 +113,19 @@
     divider.className = "sigaa-ux-cxpostal-drawer-divider";
     drawerActions.appendChild(divider);
 
+    const isSipacContext = /sipac/i.test(
+      `${document.title || ""} ${document.querySelector("#info-sistema h1")?.textContent || ""} ${document.referrer || ""}`
+    );
     const backTarget = document.querySelector('.sigaa-ux-header-back-link, a[href*="entrarSistema"], a[href*="portais/discente"]');
     if (backTarget) {
       const backLink = document.createElement("a");
       backLink.className = "sigaa-ux-cxpostal-drawer-link";
-      backLink.href = backTarget.href;
-      const backLabel = (backTarget.textContent || "Voltar ao SIGAA").replace(/\s+/g, " ").trim();
+      backLink.href = isSipacContext
+        ? "https://sipac.ufopa.edu.br/sipac/portal_aluno/index.jsf"
+        : backTarget.href;
+      const backLabel = isSipacContext
+        ? "Voltar ao SIPAC"
+        : (backTarget.textContent || "Voltar ao SIGAA").replace(/\s+/g, " ").trim();
       backLink.append(makeIcon("arrowLeft", "sigaa-ux-cxpostal-drawer-icon"), document.createTextNode(backLabel));
       drawerActions.appendChild(backLink);
     }
@@ -140,64 +147,5 @@
     if (e.key === "Escape" && !drawer.hidden) setOpen(false);
   });
 
-  const tabbar = document.createElement("nav");
-  tabbar.className = "sigaa-ux-cxpostal-tabbar";
-  tabbar.setAttribute("aria-label", "Navegação rápida da Caixa Postal");
-
-  const tabs = [
-    {
-      label: "Entrada",
-      icon: "inbox",
-      onClick: () => {
-        if (!triggerSelector('a[id="form:cxEntrada"], a[id="form:entrada"]')) {
-          window.location.href = "/cxpostal/caixa_postal.jsf";
-        }
-      }
-    },
-    {
-      label: "Saída",
-      icon: "send",
-      onClick: () => {
-        if (!triggerSelector('a[id="form:cxSaida"], a[id="form:saida"]')) {
-          window.location.href = "/cxpostal/caixa_postal.jsf";
-        }
-      }
-    },
-    {
-      label: "Enviar",
-      icon: "mail",
-      center: true,
-      onClick: () => {
-        if (!triggerSelector('a[id="form:cmdMsg"]')) {
-          window.location.href = "/cxpostal/envia_mensagem.jsf";
-        }
-      }
-    },
-    {
-      label: "Lixeira",
-      icon: "trash",
-      onClick: () => {
-        if (!triggerSelector('a[id="form:cmdLixeira"], a[id="form:lixeira"]')) {
-          window.location.href = "/cxpostal/caixa_postal.jsf";
-        }
-      }
-    },
-    {
-      label: "Menu",
-      icon: "menu",
-      onClick: () => setOpen(drawer.hidden)
-    }
-  ];
-
-  tabs.forEach((tab) => {
-    const btn = document.createElement("button");
-    btn.type = "button";
-    btn.className = `sigaa-ux-cxpostal-tab${tab.center ? " is-center" : ""}`;
-    btn.setAttribute("aria-label", tab.label);
-    btn.append(makeIcon(tab.icon, "sigaa-ux-cxpostal-tab-icon"), document.createTextNode(tab.label));
-    btn.addEventListener("click", tab.onClick);
-    tabbar.appendChild(btn);
-  });
-
-  document.body.append(backdrop, drawer, tabbar);
+  document.body.append(backdrop, drawer);
 })();
