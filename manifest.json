@@ -1,7 +1,7 @@
 {
   "manifest_version": 3,
   "name": "Legra UFOPA",
-  "version": "0.0.5",
+  "version": "0.0.6",
   "description": "Interface responsiva, acessibilidade e navegação moderna para o SIGAA da UFOPA.",
   "content_scripts": [
     {
