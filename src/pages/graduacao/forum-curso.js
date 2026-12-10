@@ -335,6 +335,27 @@
       if (!pager.querySelector("select, em")) return;
       pager.classList.add("sigaa-ux-pagination");
     });
+
+    // Estado vazio quando não há tópicos no fórum
+    form.querySelectorAll("center").forEach((centerEl) => {
+      const text = (centerEl.textContent || "").replace(/\s+/g, " ").trim();
+      const backEmptyBtn = centerEl.querySelector('input[id*="voltar"]');
+      if (backEmptyBtn) {
+        centerEl.classList.add("sigaa-ux-forum-empty-actions");
+        backEmptyBtn.classList.add("sigaa-ux-btn-secondary");
+        return;
+      }
+      if (/nenhum item foi encontrado/i.test(text) && !centerEl.classList.contains("sigaa-ux-forum-empty-card")) {
+        centerEl.classList.add("sigaa-ux-forum-empty-card");
+        centerEl.setAttribute("role", "status");
+        centerEl.textContent = "";
+        centerEl.appendChild(makeIcon("info", "sigaa-ux-forum-empty-icon"));
+        const msg = document.createElement("p");
+        msg.className = "sigaa-ux-forum-empty-text";
+        msg.textContent = text;
+        centerEl.appendChild(msg);
+      }
+    });
   }
 
   // ── 4b. Formulário de Novo Tópico (/graduacao/ForumCurso/novo.jsf) ─────────

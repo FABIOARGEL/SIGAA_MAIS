@@ -726,6 +726,64 @@ body.sigaa-ux-graduacao-forum-active .sigaa-ux-pagination em {
   font-weight: 600 !important;
 }
 
+body.sigaa-ux-graduacao-forum-active form.sigaa-ux-forum-form > br {
+  display: none !important;
+}
+
+body.sigaa-ux-graduacao-forum-active .sigaa-ux-forum-empty-card {
+  display: flex !important;
+  flex-direction: column !important;
+  align-items: center !important;
+  justify-content: center !important;
+  gap: var(--sigaa-ux-space-2) !important;
+  width: 100% !important;
+  margin: 0 0 var(--sigaa-ux-space-4) !important;
+  padding: 28px 20px !important;
+  border: 1px solid var(--sigaa-ux-line) !important;
+  border-radius: var(--sigaa-ux-radius-lg) !important;
+  background: var(--sigaa-ux-surface) !important;
+  color: var(--sigaa-ux-muted) !important;
+  box-shadow: var(--sigaa-ux-shadow-sm) !important;
+  text-align: center !important;
+  box-sizing: border-box !important;
+}
+
+body.sigaa-ux-graduacao-forum-active .sigaa-ux-forum-empty-icon {
+  width: 28px !important;
+  height: 28px !important;
+  color: var(--sigaa-ux-muted) !important;
+  fill: none !important;
+  stroke: currentColor !important;
+  stroke-width: 1.8 !important;
+  stroke-linecap: round !important;
+  stroke-linejoin: round !important;
+}
+
+body.sigaa-ux-graduacao-forum-active .sigaa-ux-forum-empty-text {
+  margin: 0 !important;
+  color: var(--sigaa-ux-ink) !important;
+  font-family: var(--sigaa-ux-font) !important;
+  font-size: var(--sigaa-ux-size-base) !important;
+  font-weight: 600 !important;
+  line-height: 1.5 !important;
+}
+
+body.sigaa-ux-graduacao-forum-active .sigaa-ux-forum-empty-actions {
+  display: flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  width: 100% !important;
+  margin: 0 0 var(--sigaa-ux-space-4) !important;
+  text-align: center !important;
+}
+
+@media (max-width: 768px) {
+  body.sigaa-ux-graduacao-forum-active .sigaa-ux-forum-empty-actions .sigaa-ux-btn-secondary {
+    width: 100% !important;
+    min-height: 42px !important;
+  }
+}
+
 /* ── 5b. Formulário de Novo Tópico (/graduacao/ForumCurso/novo.jsf) ────────── */
 body.sigaa-ux-graduacao-forum-active .sigaa-ux-forum-new-form table.formulario {
   width: 100% !important;
