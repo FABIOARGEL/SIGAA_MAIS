@@ -115,7 +115,7 @@ const manifest = JSON.parse(readFileSync(path.join(root, 'manifest.json'), 'utf8
 manifest.browser_specific_settings = {
   ...manifest.browser_specific_settings,
   gecko: {
-    id: 'sigaa-mais@fabioargel.github.io',
+    id: 'legra-ufopa@fabioargel.github.io',
     data_collection_permissions: {
       required: ['none'],
     },
