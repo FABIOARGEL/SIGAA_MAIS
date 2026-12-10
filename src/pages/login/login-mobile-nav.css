@@ -1,0 +1,224 @@
+/* SIGAA MAIS — Login · Navegação Mobile (Sidebar Drawer) */
+
+.sigaa-ux-login-menu-btn,
+.sigaa-ux-login-backdrop,
+.sigaa-ux-login-drawer {
+  display: none !important;
+}
+
+@media (max-width: 768px) {
+  body.sigaa-ux-active #info-sistema {
+    flex-wrap: nowrap !important;
+    justify-content: flex-start !important;
+  }
+
+  body.sigaa-ux-active #info-sistema .dir,
+  body.sigaa-ux-active #info-sistema .dir.sigaa-ux-header-tools,
+  body.sigaa-ux-active #info-sistema .sigaa-ux-header-tools {
+    display: none !important;
+  }
+
+  body.sigaa-ux-active .sigaa-ux-login-menu-btn {
+    display: inline-flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    flex: 0 0 40px !important;
+    width: 40px !important;
+    height: 40px !important;
+    margin-left: auto !important;
+    padding: 0 !important;
+    border: 1px solid rgba(255, 255, 255, 0.22) !important;
+    border-radius: var(--sigaa-ux-radius-md) !important;
+    background: rgba(255, 255, 255, 0.1) !important;
+    color: #ffffff !important;
+    cursor: pointer !important;
+  }
+
+  .sigaa-ux-login-menu-icon svg,
+  .sigaa-ux-login-close-icon svg {
+    width: 20px !important;
+    height: 20px !important;
+    fill: none !important;
+    stroke: currentColor !important;
+    stroke-width: 1.9 !important;
+  }
+
+  .sigaa-ux-login-backdrop:not([hidden]) {
+    display: block !important;
+    position: fixed !important;
+    inset: 0 !important;
+    background: rgba(0, 0, 0, 0.45) !important;
+    z-index: 1290 !important;
+  }
+
+  .sigaa-ux-login-drawer:not([hidden]) {
+    display: flex !important;
+    flex-direction: column !important;
+    position: fixed !important;
+    top: 0 !important;
+    right: 0 !important;
+    bottom: 0 !important;
+    width: min(88vw, 380px) !important;
+    max-width: calc(100vw - 16px) !important;
+    min-width: min(280px, calc(100vw - 16px)) !important;
+    background: var(--sigaa-ux-surface) !important;
+    border-left: 1px solid var(--sigaa-ux-line) !important;
+    border-radius: 16px 0 0 16px !important;
+    box-shadow: var(--sigaa-ux-shadow-lg) !important;
+    overflow: hidden !important;
+    z-index: 1300 !important;
+  }
+
+  .sigaa-ux-login-drawer-head {
+    display: flex !important;
+    flex: 0 0 auto !important;
+    align-items: center !important;
+    justify-content: space-between !important;
+    gap: 12px !important;
+    min-height: 62px !important;
+    padding: 10px 16px !important;
+    background: var(--sigaa-ux-surface) !important;
+    border-bottom: 1px solid var(--sigaa-ux-line) !important;
+    color: var(--sigaa-ux-ink) !important;
+    box-sizing: border-box !important;
+  }
+
+  .sigaa-ux-login-drawer-title {
+    font-family: var(--sigaa-ux-font) !important;
+    font-size: var(--sigaa-ux-size-lg) !important;
+    font-weight: 700 !important;
+    line-height: 1.3 !important;
+    letter-spacing: 0.03em !important;
+    text-transform: uppercase !important;
+    color: var(--sigaa-ux-ink) !important;
+  }
+
+  html[data-sigaa-ux-theme="dark"] .sigaa-ux-login-drawer-title {
+    color: #f2f3f5 !important;
+  }
+
+  .sigaa-ux-login-drawer-close {
+    display: grid !important;
+    place-items: center !important;
+    width: 42px !important;
+    height: 42px !important;
+    border: 1px solid var(--sigaa-ux-line) !important;
+    border-radius: 10px !important;
+    background: var(--sigaa-ux-surface-soft) !important;
+    color: var(--sigaa-ux-ink) !important;
+    cursor: pointer !important;
+  }
+
+  .sigaa-ux-login-drawer-body {
+    flex: 1 1 auto !important;
+    overflow-y: auto !important;
+    padding: 14px 16px 24px !important;
+    display: flex !important;
+    flex-direction: column !important;
+    gap: 8px !important;
+  }
+
+  .sigaa-ux-login-drawer-actions {
+    display: flex !important;
+    flex-direction: column !important;
+    gap: 8px !important;
+  }
+
+  .sigaa-ux-login-drawer-link {
+    display: flex !important;
+    align-items: center !important;
+    gap: 10px !important;
+    width: 100% !important;
+    min-height: 44px !important;
+    padding: 10px 12px !important;
+    border: 1px solid var(--sigaa-ux-line) !important;
+    border-radius: var(--sigaa-ux-radius-md) !important;
+    background: var(--sigaa-ux-surface) !important;
+    color: var(--sigaa-ux-ink) !important;
+    font-family: var(--sigaa-ux-font) !important;
+    font-size: var(--sigaa-ux-size-base) !important;
+    font-weight: 600 !important;
+    text-align: left !important;
+    text-decoration: none !important;
+    cursor: pointer !important;
+    box-sizing: border-box !important;
+  }
+
+  .sigaa-ux-login-drawer-link:hover,
+  .sigaa-ux-login-drawer-link:focus-visible {
+    background: var(--sigaa-ux-brand-50) !important;
+    border-color: var(--sigaa-ux-brand-950) !important;
+    color: var(--sigaa-ux-brand-950) !important;
+  }
+
+  html[data-sigaa-ux-theme="dark"] .sigaa-ux-login-drawer-link:hover,
+  html[data-sigaa-ux-theme="dark"] .sigaa-ux-login-drawer-link:focus-visible {
+    background: var(--sigaa-ux-surface-soft) !important;
+    border-color: var(--sigaa-ux-line) !important;
+    color: #ffffff !important;
+  }
+
+  .sigaa-ux-login-drawer-icon {
+    display: inline-flex !important;
+    color: var(--sigaa-ux-brand-950) !important;
+  }
+
+  html[data-sigaa-ux-theme="dark"] .sigaa-ux-login-drawer-icon {
+    color: var(--sigaa-ux-brand-500) !important;
+  }
+
+  .sigaa-ux-login-drawer-icon svg {
+    width: 18px !important;
+    height: 18px !important;
+    fill: none !important;
+    stroke: currentColor !important;
+    stroke-width: 1.8 !important;
+  }
+
+  .sigaa-ux-login-drawer-divider {
+    height: 1px !important;
+    margin: 4px 0 !important;
+    background: var(--sigaa-ux-line) !important;
+  }
+
+  .sigaa-ux-login-drawer-exit,
+  .sigaa-ux-login-drawer-exit .sigaa-ux-login-drawer-icon {
+    color: var(--sigaa-ux-error) !important;
+  }
+
+  .sigaa-ux-login-drawer-exit {
+    border-color: rgba(185, 28, 28, 0.25) !important;
+    font-weight: 700 !important;
+  }
+
+  .sigaa-ux-login-drawer-exit:hover,
+  .sigaa-ux-login-drawer-exit:focus-visible {
+    background: rgba(185, 28, 28, 0.06) !important;
+    border-color: var(--sigaa-ux-error) !important;
+    color: var(--sigaa-ux-error) !important;
+  }
+
+  html[data-sigaa-ux-theme="high-contrast"] .sigaa-ux-login-drawer:not([hidden]),
+  html[data-sigaa-ux-theme="high-contrast"] .sigaa-ux-login-drawer-head,
+  html[data-sigaa-ux-theme="high-contrast"] .sigaa-ux-login-menu-btn,
+  html[data-sigaa-ux-theme="high-contrast"] .sigaa-ux-login-drawer-close,
+  html[data-sigaa-ux-theme="high-contrast"] .sigaa-ux-login-drawer-title,
+  html[data-sigaa-ux-theme="high-contrast"] .sigaa-ux-login-drawer-link,
+  html[data-sigaa-ux-theme="high-contrast"] .sigaa-ux-login-drawer-exit {
+    background: #000000 !important;
+    border-color: #ffffff !important;
+    color: #ffffff !important;
+  }
+
+  html[data-sigaa-ux-theme="high-contrast"] .sigaa-ux-login-drawer-link:hover,
+  html[data-sigaa-ux-theme="high-contrast"] .sigaa-ux-login-drawer-link:focus-visible,
+  html[data-sigaa-ux-theme="high-contrast"] .sigaa-ux-login-drawer-exit:hover,
+  html[data-sigaa-ux-theme="high-contrast"] .sigaa-ux-login-drawer-exit:focus-visible {
+    color: #ffd60a !important;
+    border-color: #ffd60a !important;
+  }
+
+  html[data-sigaa-ux-theme="high-contrast"] .sigaa-ux-login-drawer-icon {
+    color: #ffd60a !important;
+  }
+}

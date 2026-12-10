@@ -202,6 +202,45 @@
         ? "UFOPA — Sistema Integrado de Patrimônio, Administração e Contratos"
         : "UFOPA — Sistema Integrado de Gestão de Atividades Acadêmicas"
     );
+
+    const tools = systemHeader.querySelector(".dir");
+    if (tools) {
+      tools.classList.add("sigaa-ux-header-tools");
+      tools.setAttribute("aria-label", "Acessibilidade e sessão");
+
+      if (!tools.querySelector(".fonteMaior, .fonteMenor")) {
+        const fontTools = document.createElement("span");
+        fontTools.className = "acessibilidade sigaa-ux-accessibility-tools";
+
+        const incLink = document.createElement("a");
+        incLink.className = "fonteMaior";
+        incLink.href = "#";
+        incLink.innerHTML = "<strong>A</strong>+";
+
+        const decLink = document.createElement("a");
+        decLink.className = "fonteMenor";
+        decLink.href = "#";
+        decLink.innerHTML = "<strong>A</strong>-";
+
+        fontTools.append(incLink, decLink);
+        const themeControl = tools.querySelector(".sigaa-ux-theme-control");
+        if (themeControl) {
+          tools.insertBefore(fontTools, themeControl);
+        } else {
+          tools.prepend(fontTools);
+        }
+
+        if (window.SigaaUX && window.SigaaUX.Preferences && typeof window.SigaaUX.Preferences.init === "function") {
+          window.SigaaUX.Preferences.init();
+        }
+      }
+
+      tools.querySelectorAll("span.acessibilidade").forEach((item) => {
+        item.classList.add("sigaa-ux-accessibility-tools");
+      });
+      const exitLink = tools.querySelector(".sair-sistema a");
+      if (exitLink) exitLink.classList.add("sigaa-ux-exit-link");
+    }
   }
 
   // ── 2. Aviso de segurança ──────────────────────────────────────────────────

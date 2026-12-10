@@ -32,6 +32,7 @@
         "src/styles/base.css",
         "src/styles/accessibility.css",
         "src/pages/login/login.css",
+        "src/pages/login/login-mobile-nav.css",
         "src/styles/themes.css"
       ],
       "js": [
@@ -39,7 +40,8 @@
         "src/shared/icons.js",
         "src/shared/collapsible-filter.js",
         "src/shared/preferences.js",
-        "src/pages/login/login.js"
+        "src/pages/login/login.js",
+        "src/pages/login/login-mobile-nav.js"
       ],
       "run_at": "document_idle"
     },
