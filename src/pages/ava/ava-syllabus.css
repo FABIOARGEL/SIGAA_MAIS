@@ -1,0 +1,458 @@
+/* SIGAA MAIS — Plano de Curso da Turma Virtual (/sigaa/ava/PlanoCurso/visualizar.jsf)
+   Todos os seletores são estritamente escopados por body.sigaa-ux-ava-active .sigaa-ux-ava-syllabus-page. */
+
+body.sigaa-ux-ava-active .sigaa-ux-ava-syllabus-page {
+  width: min(100%, 980px) !important;
+  max-width: 100% !important;
+  margin: 0 auto !important;
+  padding: 0 0 var(--sigaa-ux-space-6) !important;
+  box-sizing: border-box !important;
+}
+
+body.sigaa-ux-ava-active .sigaa-ux-ava-syllabus-page fieldset.sigaa-ux-ava-syllabus-header-fs {
+  min-width: 0 !important;
+  margin: 0 0 var(--sigaa-ux-space-3) !important;
+  padding: 0 !important;
+  border: 0 !important;
+  background: transparent !important;
+  box-shadow: none !important;
+}
+
+body.sigaa-ux-ava-active .sigaa-ux-ava-syllabus-page legend.sigaa-ux-ava-syllabus-legend {
+  display: flex !important;
+  align-items: center !important;
+  gap: 12px !important;
+  width: 100% !important;
+  margin: 0 !important;
+  padding: 0 0 14px !important;
+  border: 0 !important;
+  border-bottom: 1px solid var(--sigaa-ux-brand-200) !important;
+  background: transparent !important;
+  color: var(--sigaa-ux-brand-950) !important;
+  font-family: var(--sigaa-ux-font) !important;
+  font-size: var(--sigaa-ux-size-lg) !important;
+  font-weight: 700 !important;
+  letter-spacing: normal !important;
+  line-height: 1.3 !important;
+  box-sizing: border-box !important;
+}
+
+body.sigaa-ux-ava-active .sigaa-ux-ava-syllabus-title-icon {
+  display: inline-flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  flex: 0 0 30px !important;
+  width: 30px !important;
+  height: 30px !important;
+  padding: 6px !important;
+  border-radius: var(--sigaa-ux-radius-md) !important;
+  background: var(--sigaa-ux-brand-950) !important;
+  color: #ffffff !important;
+  box-sizing: border-box !important;
+}
+
+body.sigaa-ux-ava-active .sigaa-ux-ava-syllabus-title-icon svg {
+  display: block !important;
+  width: 18px !important;
+  height: 18px !important;
+}
+
+body.sigaa-ux-ava-active .sigaa-ux-ava-syllabus-page .sigaa-ux-ava-syllabus-intro {
+  width: 100% !important;
+  margin: 0 0 var(--sigaa-ux-space-4) !important;
+  padding: 12px 16px !important;
+  border: 1px solid var(--sigaa-ux-brand-200) !important;
+  border-radius: var(--sigaa-ux-radius-md) !important;
+  background: var(--sigaa-ux-brand-50) !important;
+  color: var(--sigaa-ux-ink) !important;
+  font-family: var(--sigaa-ux-font) !important;
+  font-size: var(--sigaa-ux-size-base) !important;
+  font-weight: 400 !important;
+  line-height: 1.55 !important;
+  text-indent: 0 !important;
+  box-sizing: border-box !important;
+}
+
+body.sigaa-ux-ava-active .sigaa-ux-ava-syllabus-page .sigaa-ux-ava-syllabus-intro p {
+  margin: 0 !important;
+  color: inherit !important;
+  font-family: var(--sigaa-ux-font) !important;
+  font-size: var(--sigaa-ux-size-base) !important;
+  font-weight: 400 !important;
+  text-indent: 0 !important;
+}
+
+body.sigaa-ux-ava-active .sigaa-ux-ava-syllabus-page .sigaa-ux-ava-syllabus-legend-bar {
+  display: flex !important;
+  align-items: center !important;
+  gap: 8px !important;
+  width: 100% !important;
+  margin: 0 0 var(--sigaa-ux-space-2) !important;
+  padding: 8px 14px !important;
+  border: 1px solid var(--sigaa-ux-line) !important;
+  border-radius: var(--sigaa-ux-radius-md) !important;
+  background: var(--sigaa-ux-surface) !important;
+  color: var(--sigaa-ux-muted) !important;
+  font-family: var(--sigaa-ux-font) !important;
+  font-size: var(--sigaa-ux-size-sm) !important;
+  font-weight: 600 !important;
+  box-sizing: border-box !important;
+}
+
+body.sigaa-ux-ava-active .sigaa-ux-ava-syllabus-page .sigaa-ux-ava-syllabus-legend-bar .sigaa-ux-ava-syllabus-svg {
+  flex: 0 0 auto !important;
+  width: 16px !important;
+  height: 16px !important;
+  color: var(--sigaa-ux-brand-950) !important;
+}
+
+body.sigaa-ux-ava-active .sigaa-ux-ava-syllabus-page form.sigaa-ux-ava-syllabus-program-form {
+  display: block !important;
+  width: 100% !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  border: 0 !important;
+  background: transparent !important;
+  box-shadow: none !important;
+}
+
+body.sigaa-ux-ava-active .sigaa-ux-ava-syllabus-page table.listagem.sigaa-ux-ava-syllabus-table {
+  width: 100% !important;
+  max-width: 100% !important;
+  margin: 0 0 var(--sigaa-ux-space-5) !important;
+  border: 1px solid var(--sigaa-ux-line) !important;
+  border-radius: var(--sigaa-ux-radius-lg) !important;
+  border-collapse: separate !important;
+  border-spacing: 0 !important;
+  background: var(--sigaa-ux-surface) !important;
+  box-shadow: var(--sigaa-ux-shadow-sm) !important;
+  overflow: hidden !important;
+  box-sizing: border-box !important;
+}
+
+body.sigaa-ux-ava-active .sigaa-ux-ava-syllabus-page caption.sigaa-ux-ava-syllabus-caption {
+  float: none !important;
+  width: auto !important;
+  max-width: 100% !important;
+  padding: 12px 18px !important;
+  background: var(--sigaa-ux-surface-soft) !important;
+  background-image: none !important;
+  color: var(--sigaa-ux-brand-950) !important;
+  border-bottom: 1px solid var(--sigaa-ux-line) !important;
+  font-family: var(--sigaa-ux-font) !important;
+  font-size: var(--sigaa-ux-size-md) !important;
+  font-weight: 700 !important;
+  text-align: left !important;
+  letter-spacing: normal !important;
+  box-sizing: border-box !important;
+}
+
+body.sigaa-ux-ava-active .sigaa-ux-ava-syllabus-page table.sigaa-ux-ava-syllabus-table thead th {
+  padding: 10px 16px !important;
+  background: var(--sigaa-ux-surface-soft) !important;
+  color: var(--sigaa-ux-muted) !important;
+  border: 0 !important;
+  border-bottom: 1px solid var(--sigaa-ux-line) !important;
+  font-family: var(--sigaa-ux-font) !important;
+  font-size: var(--sigaa-ux-size-sm) !important;
+  font-weight: 700 !important;
+  text-align: left !important;
+}
+
+body.sigaa-ux-ava-active .sigaa-ux-ava-syllabus-page table.sigaa-ux-ava-syllabus-table thead th p {
+  margin: 0 !important;
+  padding: 0 !important;
+  font: inherit !important;
+  color: inherit !important;
+  text-align: inherit !important;
+}
+
+body.sigaa-ux-ava-active .sigaa-ux-ava-syllabus-page table.sigaa-ux-ava-syllabus-table tr,
+body.sigaa-ux-ava-active .sigaa-ux-ava-syllabus-page table.sigaa-ux-ava-syllabus-table tr.linhaPar,
+body.sigaa-ux-ava-active .sigaa-ux-ava-syllabus-page table.sigaa-ux-ava-syllabus-table tr.linhaImpar {
+  background: var(--sigaa-ux-surface) !important;
+}
+
+body.sigaa-ux-ava-active .sigaa-ux-ava-syllabus-page table.sigaa-ux-ava-syllabus-table :is(th, td) {
+  background: var(--sigaa-ux-surface) !important;
+  color: var(--sigaa-ux-ink) !important;
+  border: 0 !important;
+  border-bottom: 1px solid var(--sigaa-ux-line) !important;
+  font-family: var(--sigaa-ux-font) !important;
+  font-size: var(--sigaa-ux-size-base) !important;
+  line-height: 1.55 !important;
+  vertical-align: top !important;
+}
+
+body.sigaa-ux-ava-active .sigaa-ux-ava-syllabus-page table.sigaa-ux-ava-syllabus-table tr:last-child :is(th, td) {
+  border-bottom: 0 !important;
+}
+
+body.sigaa-ux-ava-active .sigaa-ux-ava-syllabus-page table.sigaa-ux-ava-syllabus-meta-table th {
+  width: 220px !important;
+  padding: 14px 18px !important;
+  color: var(--sigaa-ux-muted) !important;
+  font-size: var(--sigaa-ux-size-sm) !important;
+  font-weight: 700 !important;
+  text-align: left !important;
+}
+
+body.sigaa-ux-ava-active .sigaa-ux-ava-syllabus-page table.sigaa-ux-ava-syllabus-meta-table td {
+  padding: 14px 18px !important;
+  font-weight: 400 !important;
+}
+
+body.sigaa-ux-ava-active .sigaa-ux-ava-syllabus-page table.sigaa-ux-ava-syllabus-meta-table td p {
+  margin: 0 0 8px !important;
+  color: inherit !important;
+  font-family: var(--sigaa-ux-font) !important;
+  font-size: var(--sigaa-ux-size-base) !important;
+  font-weight: 400 !important;
+  line-height: 1.55 !important;
+}
+
+body.sigaa-ux-ava-active .sigaa-ux-ava-syllabus-page table.sigaa-ux-ava-syllabus-meta-table td p:last-child {
+  margin-bottom: 0 !important;
+}
+
+body.sigaa-ux-ava-active .sigaa-ux-ava-syllabus-empty {
+  color: var(--sigaa-ux-muted) !important;
+  font-size: var(--sigaa-ux-size-base) !important;
+  font-weight: 400 !important;
+}
+
+body.sigaa-ux-ava-active .sigaa-ux-ava-syllabus-page a.sigaa-ux-ava-syllabus-program-btn {
+  display: inline-flex !important;
+  align-items: center !important;
+  gap: 8px !important;
+  min-height: 38px !important;
+  padding: 8px 16px !important;
+  border: 1px solid var(--sigaa-ux-brand-950) !important;
+  border-radius: var(--sigaa-ux-radius-md) !important;
+  background: var(--sigaa-ux-brand-950) !important;
+  color: #ffffff !important;
+  font-family: var(--sigaa-ux-font) !important;
+  font-size: var(--sigaa-ux-size-sm) !important;
+  font-weight: 600 !important;
+  text-decoration: none !important;
+  box-sizing: border-box !important;
+  transition: background 0.15s ease !important;
+}
+
+body.sigaa-ux-ava-active .sigaa-ux-ava-syllabus-page a.sigaa-ux-ava-syllabus-program-btn:hover {
+  background: var(--sigaa-ux-brand-900) !important;
+  border-color: var(--sigaa-ux-brand-900) !important;
+  color: #ffffff !important;
+  text-decoration: none !important;
+}
+
+body.sigaa-ux-ava-active .sigaa-ux-ava-syllabus-page a.sigaa-ux-ava-syllabus-program-btn svg {
+  flex: 0 0 auto !important;
+  width: 16px !important;
+  height: 16px !important;
+  color: #ffffff !important;
+}
+
+body.sigaa-ux-ava-active .sigaa-ux-ava-syllabus-page table.sigaa-ux-ava-syllabus-schedule-table td,
+body.sigaa-ux-ava-active .sigaa-ux-ava-syllabus-page table.sigaa-ux-ava-syllabus-eval-table td,
+body.sigaa-ux-ava-active .sigaa-ux-ava-syllabus-page table.sigaa-ux-ava-syllabus-ref-table td {
+  padding: 12px 16px !important;
+  vertical-align: middle !important;
+}
+
+body.sigaa-ux-ava-active .sigaa-ux-ava-syllabus-page table.sigaa-ux-ava-syllabus-schedule-table tbody tr:hover td,
+body.sigaa-ux-ava-active .sigaa-ux-ava-syllabus-page table.sigaa-ux-ava-syllabus-eval-table tbody tr:hover td,
+body.sigaa-ux-ava-active .sigaa-ux-ava-syllabus-page table.sigaa-ux-ava-syllabus-ref-table tbody tr:not(.sigaa-ux-ava-syllabus-empty-row):hover td {
+  background: var(--sigaa-ux-surface-soft) !important;
+}
+
+body.sigaa-ux-ava-active .sigaa-ux-ava-syllabus-page table.sigaa-ux-ava-syllabus-schedule-table td.data,
+body.sigaa-ux-ava-active .sigaa-ux-ava-syllabus-page table.sigaa-ux-ava-syllabus-eval-table td.data {
+  width: 112px !important;
+  white-space: nowrap !important;
+  color: var(--sigaa-ux-muted) !important;
+  font-weight: 600 !important;
+  text-align: left !important;
+}
+
+body.sigaa-ux-ava-active .sigaa-ux-ava-syllabus-page table.sigaa-ux-ava-syllabus-schedule-table td.data > div {
+  text-align: left !important;
+}
+
+/* Remove o corte inline (height: 15px; overflow: hidden;) do SIGAA */
+body.sigaa-ux-ava-active .sigaa-ux-ava-syllabus-page table.sigaa-ux-ava-syllabus-schedule-table td.descricao > div {
+  width: 100% !important;
+  height: auto !important;
+  overflow: visible !important;
+  line-height: 1.5 !important;
+}
+
+body.sigaa-ux-ava-active .sigaa-ux-ava-syllabus-page table.sigaa-ux-ava-syllabus-ref-table td:first-child {
+  width: 130px !important;
+  color: var(--sigaa-ux-muted) !important;
+  font-weight: 600 !important;
+}
+
+body.sigaa-ux-ava-active .sigaa-ux-ava-syllabus-lib-badge {
+  display: inline-flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  width: 24px !important;
+  height: 24px !important;
+  margin-right: 8px !important;
+  border-radius: var(--sigaa-ux-radius-sm) !important;
+  background: var(--sigaa-ux-brand-50) !important;
+  color: var(--sigaa-ux-brand-950) !important;
+  vertical-align: middle !important;
+}
+
+body.sigaa-ux-ava-active .sigaa-ux-ava-syllabus-lib-badge svg {
+  width: 14px !important;
+  height: 14px !important;
+}
+
+body.sigaa-ux-ava-active .sigaa-ux-ava-syllabus-empty-msg {
+  display: inline-flex !important;
+  align-items: center !important;
+  gap: 8px !important;
+  color: var(--sigaa-ux-muted) !important;
+  font-size: var(--sigaa-ux-size-base) !important;
+  font-weight: 400 !important;
+}
+
+body.sigaa-ux-ava-active .sigaa-ux-ava-syllabus-empty-msg svg {
+  width: 16px !important;
+  height: 16px !important;
+  color: var(--sigaa-ux-muted) !important;
+}
+
+@media (max-width: 768px) {
+  body.sigaa-ux-ava-active .sigaa-ux-ava-syllabus-page {
+    padding: 0 0 var(--sigaa-ux-space-5) !important;
+  }
+
+  body.sigaa-ux-ava-active .sigaa-ux-ava-syllabus-page caption.sigaa-ux-ava-syllabus-caption {
+    display: block !important;
+    width: 100% !important;
+    float: none !important;
+  }
+
+  body.sigaa-ux-ava-active .sigaa-ux-ava-syllabus-page table.sigaa-ux-ava-syllabus-meta-table,
+  body.sigaa-ux-ava-active .sigaa-ux-ava-syllabus-page table.sigaa-ux-ava-syllabus-meta-table tbody,
+  body.sigaa-ux-ava-active .sigaa-ux-ava-syllabus-page table.sigaa-ux-ava-syllabus-meta-table tr,
+  body.sigaa-ux-ava-active .sigaa-ux-ava-syllabus-page table.sigaa-ux-ava-syllabus-meta-table th,
+  body.sigaa-ux-ava-active .sigaa-ux-ava-syllabus-page table.sigaa-ux-ava-syllabus-meta-table td {
+    display: block !important;
+    width: 100% !important;
+    box-sizing: border-box !important;
+  }
+
+  body.sigaa-ux-ava-active .sigaa-ux-ava-syllabus-page table.sigaa-ux-ava-syllabus-meta-table th {
+    padding: 12px 14px 4px !important;
+    border-bottom: 0 !important;
+  }
+
+  body.sigaa-ux-ava-active .sigaa-ux-ava-syllabus-page table.sigaa-ux-ava-syllabus-meta-table td {
+    padding: 0 14px 14px !important;
+  }
+
+  body.sigaa-ux-ava-active .sigaa-ux-ava-syllabus-page a.sigaa-ux-ava-syllabus-program-btn {
+    width: 100% !important;
+    min-height: 44px !important;
+    justify-content: center !important;
+  }
+
+  /* Listagens (Cronograma, Avaliações e Referências) viram cards sem vazar fundo legado */
+  body.sigaa-ux-ava-active .sigaa-ux-ava-syllabus-page table.sigaa-ux-ava-syllabus-schedule-table,
+  body.sigaa-ux-ava-active .sigaa-ux-ava-syllabus-page table.sigaa-ux-ava-syllabus-eval-table,
+  body.sigaa-ux-ava-active .sigaa-ux-ava-syllabus-page table.sigaa-ux-ava-syllabus-ref-table {
+    display: block !important;
+    border: 0 !important;
+    background: transparent !important;
+    background-color: transparent !important;
+    box-shadow: none !important;
+    overflow: visible !important;
+  }
+
+  body.sigaa-ux-ava-active .sigaa-ux-ava-syllabus-page table.sigaa-ux-ava-syllabus-schedule-table caption,
+  body.sigaa-ux-ava-active .sigaa-ux-ava-syllabus-page table.sigaa-ux-ava-syllabus-eval-table caption,
+  body.sigaa-ux-ava-active .sigaa-ux-ava-syllabus-page table.sigaa-ux-ava-syllabus-ref-table caption {
+    display: block !important;
+    width: 100% !important;
+    margin-bottom: 10px !important;
+    border: 1px solid var(--sigaa-ux-line) !important;
+    border-radius: var(--sigaa-ux-radius-md) !important;
+    background: var(--sigaa-ux-surface) !important;
+    box-sizing: border-box !important;
+  }
+
+  body.sigaa-ux-ava-active .sigaa-ux-ava-syllabus-page table.sigaa-ux-ava-syllabus-schedule-table thead,
+  body.sigaa-ux-ava-active .sigaa-ux-ava-syllabus-page table.sigaa-ux-ava-syllabus-eval-table thead,
+  body.sigaa-ux-ava-active .sigaa-ux-ava-syllabus-page table.sigaa-ux-ava-syllabus-ref-table thead {
+    display: none !important;
+  }
+
+  body.sigaa-ux-ava-active .sigaa-ux-ava-syllabus-page table.sigaa-ux-ava-syllabus-schedule-table tbody,
+  body.sigaa-ux-ava-active .sigaa-ux-ava-syllabus-page table.sigaa-ux-ava-syllabus-eval-table tbody,
+  body.sigaa-ux-ava-active .sigaa-ux-ava-syllabus-page table.sigaa-ux-ava-syllabus-ref-table tbody {
+    display: flex !important;
+    flex-direction: column !important;
+    gap: 10px !important;
+    width: 100% !important;
+    background: transparent !important;
+    background-color: transparent !important;
+    border: 0 !important;
+    box-shadow: none !important;
+  }
+
+  body.sigaa-ux-ava-active .sigaa-ux-ava-syllabus-page table.sigaa-ux-ava-syllabus-schedule-table tbody tr,
+  body.sigaa-ux-ava-active .sigaa-ux-ava-syllabus-page table.sigaa-ux-ava-syllabus-eval-table tbody tr,
+  body.sigaa-ux-ava-active .sigaa-ux-ava-syllabus-page table.sigaa-ux-ava-syllabus-ref-table tbody tr {
+    display: block !important;
+    width: 100% !important;
+    padding: 12px 14px !important;
+    border: 1px solid var(--sigaa-ux-line) !important;
+    border-radius: var(--sigaa-ux-radius-md) !important;
+    background: var(--sigaa-ux-surface) !important;
+    box-shadow: var(--sigaa-ux-shadow-sm) !important;
+    box-sizing: border-box !important;
+  }
+
+  body.sigaa-ux-ava-active .sigaa-ux-ava-syllabus-page table.sigaa-ux-ava-syllabus-schedule-table tbody tr {
+    display: grid !important;
+    grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+    gap: 10px 14px !important;
+  }
+
+  body.sigaa-ux-ava-active .sigaa-ux-ava-syllabus-page table.sigaa-ux-ava-syllabus-schedule-table tbody tr td.descricao {
+    grid-column: 1 / -1 !important;
+  }
+
+  body.sigaa-ux-ava-active .sigaa-ux-ava-syllabus-page table.sigaa-ux-ava-syllabus-schedule-table tbody tr td,
+  body.sigaa-ux-ava-active .sigaa-ux-ava-syllabus-page table.sigaa-ux-ava-syllabus-eval-table tbody tr td,
+  body.sigaa-ux-ava-active .sigaa-ux-ava-syllabus-page table.sigaa-ux-ava-syllabus-ref-table tbody tr td {
+    display: flex !important;
+    flex-direction: column !important;
+    gap: 4px !important;
+    width: 100% !important;
+    padding: 6px 0 !important;
+    border: 0 !important;
+    background: transparent !important;
+    background-color: transparent !important;
+    box-shadow: none !important;
+    text-align: left !important;
+    white-space: normal !important;
+  }
+
+  body.sigaa-ux-ava-active .sigaa-ux-ava-syllabus-page table.sigaa-ux-ava-syllabus-schedule-table tbody tr td[data-label]::before,
+  body.sigaa-ux-ava-active .sigaa-ux-ava-syllabus-page table.sigaa-ux-ava-syllabus-eval-table tbody tr td[data-label]::before,
+  body.sigaa-ux-ava-active .sigaa-ux-ava-syllabus-page table.sigaa-ux-ava-syllabus-ref-table tbody tr td[data-label]::before {
+    content: attr(data-label) !important;
+    color: var(--sigaa-ux-muted) !important;
+    font-family: var(--sigaa-ux-font) !important;
+    font-size: var(--sigaa-ux-size-xs) !important;
+    font-weight: 700 !important;
+    text-transform: uppercase !important;
+    letter-spacing: 0.03em !important;
+  }
+}
