@@ -568,6 +568,7 @@ body.sigaa-ux-cxpostal-active table.subFormulario.sigaa-ux-attach-box {
 
 body.sigaa-ux-cxpostal-active table.subFormulario.sigaa-ux-attach-box > caption {
   padding: 12px 18px !important;
+  border-radius: var(--sigaa-ux-radius-md) !important;
   background: var(--sigaa-ux-brand-950) !important;
   color: #f8fbf9 !important;
   font-family: var(--sigaa-ux-font) !important;
