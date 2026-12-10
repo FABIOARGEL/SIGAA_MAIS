@@ -1098,6 +1098,7 @@ window.SigaaUX.AvaForms = (() => {
 
   function decorateFormControls() {
     const profileTitle = safeQueryAll("#conteudo *").find((element) => {
+      if (element.closest("#sigaa-ux-ava-breadcrumb")) return false;
       const text = (element.textContent || "").replace(/\s+/g, " ").trim().toLowerCase();
       return /gerenciar seu perfil para esta turma/.test(text) &&
         !Array.from(element.children || []).some((child) =>
@@ -1105,6 +1106,8 @@ window.SigaaUX.AvaForms = (() => {
         );
     });
     const page = safeQuery("#conteudo");
+    const syllabus = window.SigaaUX && window.SigaaUX.AvaSyllabus;
+    if (syllabus && syllabus.decorateSyllabus(page)) return;
     const profileRoot = profileTitle && (profileTitle.closest("form") || profileTitle.parentElement);
     const attendanceForm = safeQuery("#conteudo form[action*='FrequenciaAluno/']");
     const newsShowForm = safeQuery("#conteudo form[action*='NoticiaTurma/mostrar']");
@@ -1113,16 +1116,17 @@ window.SigaaUX.AvaForms = (() => {
     const refForm = !refShowForm && safeQuery("#conteudo form[action*='IndicacaoReferencia/']:has(table.listing)");
     const fileForm = safeQuery("#conteudo form[action*='ArquivoTurma/']:has(table.listing)");
     const videoForm = safeQuery("#conteudo form[action*='VideoTurma/']:has(table.listing)");
-    const evalDateForm = safeQuery("#conteudo form[action*='DataAvaliacao/']:has(table.listing)");
+    const evalShowForm = safeQuery("#conteudo form[action*='DataAvaliacao/mostrar']");
+    const evalDateForm = !evalShowForm && safeQuery("#conteudo form[action*='DataAvaliacao/']:has(table.listing)");
     const taskForm = safeQuery("#conteudo form[action*='TarefaTurma/']:has(table.tarefas)");
     const taskViewForm = !taskForm && safeQuery("#conteudo form[action*='TarefaTurma/']:not(:has(table.tarefas))");
     const statsForm = safeQuery("#conteudo form[action*='estatisticas']:has(img[src*='cewolf']), #conteudo form:has(legend):has(img[src*='cewolf'])");
     const timelineForm = safeQuery("#conteudo form[action*='Relatorios/timeline'], #conteudo form:has(#timeline)");
     const forumForm = safeQuery("#conteudo form[action*='ForumTurma/']");
-    const emptyListingForm = !attendanceForm && !newsShowForm && !newsForm && !refShowForm && !refForm && !fileForm && !videoForm && !evalDateForm && !taskForm && !taskViewForm && !statsForm && !timelineForm && !forumForm &&
+    const emptyListingForm = !attendanceForm && !newsShowForm && !newsForm && !refShowForm && !refForm && !fileForm && !videoForm && !evalShowForm && !evalDateForm && !taskForm && !taskViewForm && !statsForm && !timelineForm && !forumForm &&
       safeQuery("#conteudo form:has(p.empty-listing)");
     const profileForm = safeQuery("#conteudo form[action*='PerfilUsuarioAva/']") ||
-      (!attendanceForm && !newsShowForm && !newsForm && !refShowForm && !refForm && !fileForm && !videoForm && !evalDateForm && !taskForm && !taskViewForm && !statsForm && !timelineForm && !forumForm && !emptyListingForm &&
+      (!attendanceForm && !newsShowForm && !newsForm && !refShowForm && !refForm && !fileForm && !videoForm && !evalShowForm && !evalDateForm && !taskForm && !taskViewForm && !statsForm && !timelineForm && !forumForm && !emptyListingForm &&
         safeQuery("#conteudo form:has(legend):not(:has(table.listing))"));
     if (forumForm) decorateForumListing(forumForm);
     if (newsShowForm) decorateNewsView(newsShowForm);
@@ -1131,6 +1135,10 @@ window.SigaaUX.AvaForms = (() => {
     if (refForm) decorateListingTable(refForm, { isReference: true });
     if (fileForm) decorateListingTable(fileForm, { isFile: true });
     if (videoForm) decorateListingTable(videoForm);
+    if (evalShowForm) {
+      evalShowForm.classList.add("sigaa-ux-ava-eval-show-form");
+      decorateNewsView(evalShowForm);
+    }
     if (evalDateForm) decorateListingTable(evalDateForm, { isEvalDate: true });
     if (taskForm) decorateTaskListing(taskForm);
     if (taskViewForm) decorateTaskView(taskViewForm);
@@ -1140,7 +1148,7 @@ window.SigaaUX.AvaForms = (() => {
       emptyListingForm.classList.add("sigaa-ux-ava-empty-listing-form");
       decorateEmptyListings(emptyListingForm);
     }
-    const form = attendanceForm || newsShowForm || newsForm || refShowForm || refForm || fileForm || videoForm || evalDateForm || taskForm || taskViewForm || statsForm || timelineForm || emptyListingForm || profileForm || safeQuery("#formAva") || profileRoot || page;
+    const form = attendanceForm || newsShowForm || newsForm || refShowForm || refForm || fileForm || videoForm || evalShowForm || evalDateForm || taskForm || taskViewForm || statsForm || timelineForm || emptyListingForm || profileForm || safeQuery("#formAva") || profileRoot || page;
     if (!form) return;
     form.classList.add("sigaa-ux-ava-form-surface");
     if (attendanceForm) decorateAttendanceMap(form, page);

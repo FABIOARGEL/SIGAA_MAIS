@@ -368,7 +368,7 @@ html[data-sigaa-ux-theme="dark"] body.sigaa-ux-ava-active .sigaa-ux-ava-empty-ic
   stroke: #f2f3f5 !important;
 }
 
-html[data-sigaa-ux-theme="dark"] body.sigaa-ux-ava-active :is(#scroll-wrapper:has(> fieldset.sigaa-ux-ava-forum-fieldset), form.sigaa-ux-ava-news-form, form.sigaa-ux-ava-news-show-form, form.sigaa-ux-ava-task-form, form.sigaa-ux-ava-task-view-form, form.sigaa-ux-ava-stats-form, form.sigaa-ux-ava-timeline-form, form.sigaa-ux-ava-timeline-form table.formulario, form.sigaa-ux-ava-timeline-form > span.sigaa-ux-ava-timeline-empty, #formAva .naoImprimir.sigaa-ux-ava-pag-bar, #timeline .box-conversation, ul.sigaa-ux-ava-task-view-list, table.listing.sigaa-ux-ava-news-table, table.listing.sigaa-ux-ava-news-table tbody tr, table.listing.sigaa-ux-ava-news-table tbody tr.even, table.listing.sigaa-ux-ava-news-table tbody tr.odd, table.listing.sigaa-ux-ava-news-table tbody td, table.listing.sigaa-ux-ava-task-table, table.listing.sigaa-ux-ava-task-table tbody tr, table.listing.sigaa-ux-ava-task-table tbody tr.even, table.listing.sigaa-ux-ava-task-table tbody tr.odd, table.listing.sigaa-ux-ava-task-table tbody td, .sigaa-ux-ava-task-card) {
+html[data-sigaa-ux-theme="dark"] body.sigaa-ux-ava-active :is(form.sigaa-ux-ava-news-show-form, form.sigaa-ux-ava-task-view-form, form.sigaa-ux-ava-stats-form, form.sigaa-ux-ava-timeline-form, form.sigaa-ux-ava-timeline-form table.formulario, form.sigaa-ux-ava-timeline-form > span.sigaa-ux-ava-timeline-empty, #formAva .naoImprimir.sigaa-ux-ava-pag-bar, #timeline .box-conversation, ul.sigaa-ux-ava-task-view-list, table.listing.sigaa-ux-ava-news-table, table.listing.sigaa-ux-ava-news-table tbody tr, table.listing.sigaa-ux-ava-news-table tbody tr.even, table.listing.sigaa-ux-ava-news-table tbody tr.odd, table.listing.sigaa-ux-ava-news-table tbody td, table.listing.sigaa-ux-ava-task-table, table.listing.sigaa-ux-ava-task-table tbody tr, table.listing.sigaa-ux-ava-task-table tbody tr.even, table.listing.sigaa-ux-ava-task-table tbody tr.odd, table.listing.sigaa-ux-ava-task-table tbody td, .sigaa-ux-ava-task-card) {
   background: var(--sigaa-ux-surface) !important;
   border-color: var(--sigaa-ux-line) !important;
   color: #f2f3f5 !important;
@@ -378,6 +378,59 @@ html[data-sigaa-ux-theme="dark"] body.sigaa-ux-ava-active :is(fieldset.sigaa-ux-
   background: transparent !important;
   color: #f2f3f5 !important;
   border-color: var(--sigaa-ux-line) !important;
+}
+
+html[data-sigaa-ux-theme="dark"] body.sigaa-ux-ava-active nav#sigaa-ux-ava-breadcrumb.sigaa-ux-ava-breadcrumb {
+  background: var(--sigaa-ux-surface) !important;
+  border-color: var(--sigaa-ux-line) !important;
+  color: #f2f3f5 !important;
+}
+
+html[data-sigaa-ux-theme="dark"] body.sigaa-ux-ava-active nav#sigaa-ux-ava-breadcrumb.sigaa-ux-ava-breadcrumb :is(a.sigaa-ux-ava-breadcrumb-link, .sigaa-ux-ava-breadcrumb-course, .sigaa-ux-ava-breadcrumb-current) {
+  color: #ffffff !important;
+}
+
+html[data-sigaa-ux-theme="dark"] body.sigaa-ux-ava-active nav#sigaa-ux-ava-breadcrumb.sigaa-ux-ava-breadcrumb .sigaa-ux-ava-breadcrumb-sep {
+  color: var(--sigaa-ux-muted) !important;
+}
+
+html[data-sigaa-ux-theme="dark"] body.sigaa-ux-ava-active .sigaa-ux-ava-syllabus-page legend.sigaa-ux-ava-syllabus-legend {
+  background: transparent !important;
+  border-bottom-color: var(--sigaa-ux-line) !important;
+  color: #ffffff !important;
+}
+
+html[data-sigaa-ux-theme="dark"] body.sigaa-ux-ava-active .sigaa-ux-ava-syllabus-page :is(.sigaa-ux-ava-syllabus-intro, .sigaa-ux-ava-syllabus-legend-bar, table.listagem.sigaa-ux-ava-syllabus-table, caption.sigaa-ux-ava-syllabus-caption, table.sigaa-ux-ava-syllabus-table thead th, table.sigaa-ux-ava-syllabus-table tr, table.sigaa-ux-ava-syllabus-table th, table.sigaa-ux-ava-syllabus-table td, .sigaa-ux-ava-syllabus-lib-badge) {
+  background: var(--sigaa-ux-surface) !important;
+  border-color: var(--sigaa-ux-line) !important;
+  color: #f2f3f5 !important;
+}
+
+html[data-sigaa-ux-theme="dark"] body.sigaa-ux-ava-active .sigaa-ux-ava-syllabus-page :is(.sigaa-ux-ava-syllabus-title-icon, caption.sigaa-ux-ava-syllabus-caption, table.sigaa-ux-ava-syllabus-table thead th, .sigaa-ux-ava-syllabus-intro) {
+  background: var(--sigaa-ux-surface-soft) !important;
+  color: #ffffff !important;
+}
+
+html[data-sigaa-ux-theme="dark"] body.sigaa-ux-ava-active .sigaa-ux-ava-syllabus-page svg {
+  color: #ffffff !important;
+}
+
+@media (max-width: 640px) {
+  html[data-sigaa-ux-theme="dark"] body.sigaa-ux-ava-active #conteudo :is(table.listing.sigaa-ux-ava-news-table, table.listing.sigaa-ux-ava-news-table tbody, table.listing.sigaa-ux-ava-news-table tbody td, table.listing.sigaa-ux-ava-task-table, table.listing.sigaa-ux-ava-task-table tbody, table.listing.sigaa-ux-ava-task-table tbody td) {
+    background: transparent !important;
+    background-color: transparent !important;
+    border: 0 !important;
+    box-shadow: none !important;
+  }
+}
+
+@media (max-width: 768px) {
+  html[data-sigaa-ux-theme="dark"] body.sigaa-ux-ava-active #conteudo .sigaa-ux-ava-syllabus-page :is(table.listagem.sigaa-ux-ava-syllabus-table.sigaa-ux-ava-syllabus-schedule-table, table.listagem.sigaa-ux-ava-syllabus-table.sigaa-ux-ava-syllabus-eval-table, table.listagem.sigaa-ux-ava-syllabus-table.sigaa-ux-ava-syllabus-ref-table, table.sigaa-ux-ava-syllabus-schedule-table tbody, table.sigaa-ux-ava-syllabus-eval-table tbody, table.sigaa-ux-ava-syllabus-ref-table tbody, table.sigaa-ux-ava-syllabus-schedule-table tbody tr td, table.sigaa-ux-ava-syllabus-eval-table tbody tr td, table.sigaa-ux-ava-syllabus-ref-table tbody tr td) {
+    background: transparent !important;
+    background-color: transparent !important;
+    border: 0 !important;
+    box-shadow: none !important;
+  }
 }
 
 html[data-sigaa-ux-theme="dark"] body.sigaa-ux-discente-active #noticias-portal > div:not(.sigaa-ux-news-header):not(#controls) :is(a, a > p, p, span) {
@@ -1629,7 +1682,7 @@ html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-ava-active .sigaa-ux-ava
   stroke: #ffffff !important;
 }
 
-html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-ava-active :is(#scroll-wrapper:has(> fieldset.sigaa-ux-ava-forum-fieldset), form.sigaa-ux-ava-news-form, form.sigaa-ux-ava-news-show-form, form.sigaa-ux-ava-task-form, form.sigaa-ux-ava-task-view-form, form.sigaa-ux-ava-stats-form, form.sigaa-ux-ava-timeline-form, form.sigaa-ux-ava-timeline-form table.formulario, form.sigaa-ux-ava-timeline-form > span.sigaa-ux-ava-timeline-empty, #formAva .naoImprimir.sigaa-ux-ava-pag-bar, #formAva .sigaa-ux-ava-pag-nav > a, #formAva .sigaa-ux-ava-pag-nav.is-disabled, #timeline .box-conversation, form.sigaa-ux-ava-task-view-form ul.sigaa-ux-ava-task-view-list > li.sigaa-ux-ava-task-view-box-row, form.sigaa-ux-ava-task-view-form .sigaa-ux-ava-task-file-card, .sigaa-ux-ava-task-file-icon-box, .sigaa-ux-ava-task-back-btn, form.sigaa-ux-ava-attendance-form, form.sigaa-ux-ava-attendance-form table.listing, form.sigaa-ux-ava-attendance-form table.listing thead th, form.sigaa-ux-ava-attendance-form table.listing tbody tr, form.sigaa-ux-ava-attendance-form table.listing tbody tr.linhaPar td, form.sigaa-ux-ava-attendance-form table.listing tbody tr.linhaImpar td, form.sigaa-ux-ava-attendance-form table.listing tbody tr:hover td, form.sigaa-ux-ava-attendance-form .botoes-show, table.listing.sigaa-ux-ava-news-table, table.listing.sigaa-ux-ava-news-table thead th, table.listing.sigaa-ux-ava-news-table tbody tr, table.listing.sigaa-ux-ava-news-table tbody tr.even, table.listing.sigaa-ux-ava-news-table tbody tr.odd, table.listing.sigaa-ux-ava-news-table tbody td, table.listing.sigaa-ux-ava-task-table, table.listing.sigaa-ux-ava-task-table thead th, table.listing.sigaa-ux-ava-task-table tbody tr, table.listing.sigaa-ux-ava-task-table tbody td, .sigaa-ux-ava-view-action, .sigaa-ux-ava-task-card, .sigaa-ux-ava-task-card-meta-box, .sigaa-ux-ava-task-card-badge) {
+html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-ava-active :is(form.sigaa-ux-ava-news-show-form, form.sigaa-ux-ava-task-view-form, form.sigaa-ux-ava-stats-form, form.sigaa-ux-ava-timeline-form, form.sigaa-ux-ava-timeline-form table.formulario, form.sigaa-ux-ava-timeline-form > span.sigaa-ux-ava-timeline-empty, #formAva .naoImprimir.sigaa-ux-ava-pag-bar, #formAva .sigaa-ux-ava-pag-nav > a, #formAva .sigaa-ux-ava-pag-nav.is-disabled, #timeline .box-conversation, form.sigaa-ux-ava-task-view-form ul.sigaa-ux-ava-task-view-list > li.sigaa-ux-ava-task-view-box-row, form.sigaa-ux-ava-task-view-form .sigaa-ux-ava-task-file-card, .sigaa-ux-ava-task-file-icon-box, .sigaa-ux-ava-task-back-btn, form.sigaa-ux-ava-attendance-form table.listing, form.sigaa-ux-ava-attendance-form table.listing thead th, form.sigaa-ux-ava-attendance-form table.listing tbody tr, form.sigaa-ux-ava-attendance-form table.listing tbody tr.linhaPar td, form.sigaa-ux-ava-attendance-form table.listing tbody tr.linhaImpar td, form.sigaa-ux-ava-attendance-form table.listing tbody tr:hover td, form.sigaa-ux-ava-attendance-form .botoes-show, table.listing.sigaa-ux-ava-news-table, table.listing.sigaa-ux-ava-news-table thead th, table.listing.sigaa-ux-ava-news-table tbody tr, table.listing.sigaa-ux-ava-news-table tbody tr.even, table.listing.sigaa-ux-ava-news-table tbody tr.odd, table.listing.sigaa-ux-ava-news-table tbody td, table.listing.sigaa-ux-ava-task-table, table.listing.sigaa-ux-ava-task-table thead th, table.listing.sigaa-ux-ava-task-table tbody tr, table.listing.sigaa-ux-ava-task-table tbody td, .sigaa-ux-ava-view-action, .sigaa-ux-ava-task-card, .sigaa-ux-ava-task-card-meta-box, .sigaa-ux-ava-task-card-badge) {
   background: #000000 !important;
   color: #ffffff !important;
   border-color: #ffffff !important;
@@ -1643,6 +1696,60 @@ html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-ava-active :is(fieldset.
 
 html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-ava-active :is(form.sigaa-ux-ava-timeline-form a, #timeline a) {
   color: #ffd60a !important;
+}
+
+html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-ava-active nav#sigaa-ux-ava-breadcrumb.sigaa-ux-ava-breadcrumb {
+  background: #000000 !important;
+  border-color: #ffffff !important;
+  color: #ffffff !important;
+}
+
+html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-ava-active nav#sigaa-ux-ava-breadcrumb.sigaa-ux-ava-breadcrumb a.sigaa-ux-ava-breadcrumb-link {
+  color: #ffd60a !important;
+}
+
+html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-ava-active nav#sigaa-ux-ava-breadcrumb.sigaa-ux-ava-breadcrumb :is(.sigaa-ux-ava-breadcrumb-sep, .sigaa-ux-ava-breadcrumb-course, .sigaa-ux-ava-breadcrumb-current) {
+  color: #ffffff !important;
+}
+
+html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-ava-active .sigaa-ux-ava-syllabus-page legend.sigaa-ux-ava-syllabus-legend {
+  background: transparent !important;
+  border-bottom-color: #ffffff !important;
+  color: #ffffff !important;
+}
+
+html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-ava-active .sigaa-ux-ava-syllabus-page :is(.sigaa-ux-ava-syllabus-title-icon, .sigaa-ux-ava-syllabus-intro, .sigaa-ux-ava-syllabus-legend-bar, table.listagem.sigaa-ux-ava-syllabus-table, caption.sigaa-ux-ava-syllabus-caption, table.sigaa-ux-ava-syllabus-table thead th, table.sigaa-ux-ava-syllabus-table tr, table.sigaa-ux-ava-syllabus-table th, table.sigaa-ux-ava-syllabus-table td, .sigaa-ux-ava-syllabus-lib-badge) {
+  background: #000000 !important;
+  border-color: #ffffff !important;
+  color: #ffffff !important;
+}
+
+html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-ava-active .sigaa-ux-ava-syllabus-page a.sigaa-ux-ava-syllabus-program-btn {
+  background: #000000 !important;
+  border: 2px solid #ffd60a !important;
+  color: #ffd60a !important;
+}
+
+html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-ava-active .sigaa-ux-ava-syllabus-page svg {
+  color: #ffffff !important;
+}
+
+@media (max-width: 640px) {
+  html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-ava-active #conteudo :is(table.listing.sigaa-ux-ava-news-table, table.listing.sigaa-ux-ava-news-table tbody, table.listing.sigaa-ux-ava-news-table tbody td, table.listing.sigaa-ux-ava-task-table, table.listing.sigaa-ux-ava-task-table tbody, table.listing.sigaa-ux-ava-task-table tbody td) {
+    background: transparent !important;
+    background-color: transparent !important;
+    border: 0 !important;
+    box-shadow: none !important;
+  }
+}
+
+@media (max-width: 768px) {
+  html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-ava-active #conteudo .sigaa-ux-ava-syllabus-page :is(table.listagem.sigaa-ux-ava-syllabus-table.sigaa-ux-ava-syllabus-schedule-table, table.listagem.sigaa-ux-ava-syllabus-table.sigaa-ux-ava-syllabus-eval-table, table.listagem.sigaa-ux-ava-syllabus-table.sigaa-ux-ava-syllabus-ref-table, table.sigaa-ux-ava-syllabus-schedule-table tbody, table.sigaa-ux-ava-syllabus-eval-table tbody, table.sigaa-ux-ava-syllabus-ref-table tbody, table.sigaa-ux-ava-syllabus-schedule-table tbody tr td, table.sigaa-ux-ava-syllabus-eval-table tbody tr td, table.sigaa-ux-ava-syllabus-ref-table tbody tr td) {
+    background: transparent !important;
+    background-color: transparent !important;
+    border: 0 !important;
+    box-shadow: none !important;
+  }
 }
 
 html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-discente-active #noticias-portal > div:not(.sigaa-ux-news-header):not(#controls) :is(a > p, p, span) {
@@ -2106,7 +2213,12 @@ html[data-sigaa-ux-theme="dark"] body.sigaa-ux-graduacao-forum-mostrar-active .s
   color: #b5bac1 !important;
 }
 
-html[data-sigaa-ux-theme="high-contrast"] body:is(.sigaa-ux-graduacao-forum-active, .sigaa-ux-graduacao-forum-mostrar-active) :is(.sigaa-ux-operation-notice, #conteudo .sigaa-ux-action-legend, .sigaa-ux-pagination, .sigaa-ux-forum-replies-pill, .sigaa-ux-post-item, .sigaa-ux-post-avatar-wrap) {
+html[data-sigaa-ux-theme="dark"] body.sigaa-ux-graduacao-forum-active .sigaa-ux-forum-empty-icon,
+html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-graduacao-forum-active .sigaa-ux-forum-empty-icon {
+  color: #ffffff !important;
+}
+
+html[data-sigaa-ux-theme="high-contrast"] body:is(.sigaa-ux-graduacao-forum-active, .sigaa-ux-graduacao-forum-mostrar-active) :is(.sigaa-ux-operation-notice, #conteudo .sigaa-ux-action-legend, .sigaa-ux-pagination, .sigaa-ux-forum-replies-pill, .sigaa-ux-post-item, .sigaa-ux-post-avatar-wrap, .sigaa-ux-forum-empty-card, .sigaa-ux-forum-empty-actions .sigaa-ux-btn-secondary) {
   background: #000000 !important;
   color: #ffffff !important;
   border-color: #ffffff !important;
@@ -2168,46 +2280,57 @@ html[data-sigaa-ux-theme="dark"] body:is(.sigaa-ux-nee-contato-active, .sigaa-ux
   color: #f2f3f5 !important;
 }
 
-html[data-sigaa-ux-theme="dark"] body:is(.sigaa-ux-nee-contato-active, .sigaa-ux-ava-active, .sigaa-ux-cxpostal-active) #container table.mceLayout > tbody > tr > td.mceToolbar {
+html[data-sigaa-ux-theme="dark"] body:is(.sigaa-ux-nee-contato-active, .sigaa-ux-ava-active, .sigaa-ux-cxpostal-active) :is(#container, #baseLayout) table.mceLayout {
+  border: 1px solid var(--sigaa-ux-line) !important;
+  box-shadow: var(--sigaa-ux-shadow-sm) !important;
+}
+
+html[data-sigaa-ux-theme="dark"] body:is(.sigaa-ux-nee-contato-active, .sigaa-ux-ava-active, .sigaa-ux-cxpostal-active) :is(#container, #baseLayout) table.mceLayout > tbody > tr > td {
+  border-left: 0 !important;
+  border-right: 0 !important;
+  border-top: 0 !important;
+}
+
+html[data-sigaa-ux-theme="dark"] body:is(.sigaa-ux-nee-contato-active, .sigaa-ux-ava-active, .sigaa-ux-cxpostal-active) :is(#container, #baseLayout) table.mceLayout > tbody > tr > td.mceToolbar {
   background: var(--sigaa-ux-surface-soft) !important;
   background-color: var(--sigaa-ux-surface-soft) !important;
   border-bottom: 1px solid var(--sigaa-ux-line) !important;
 }
 
-html[data-sigaa-ux-theme="dark"] body:is(.sigaa-ux-nee-contato-active, .sigaa-ux-ava-active, .sigaa-ux-cxpostal-active) #container td.mceToolbar :is(table:not(.mceListBox), tbody, tr, td) {
+html[data-sigaa-ux-theme="dark"] body:is(.sigaa-ux-nee-contato-active, .sigaa-ux-ava-active, .sigaa-ux-cxpostal-active) :is(#container, #baseLayout) td.mceToolbar :is(table:not(.mceListBox), tbody, tr, td) {
   background: transparent !important;
   background-color: transparent !important;
   border: 0 !important;
 }
 
-html[data-sigaa-ux-theme="dark"] body:is(.sigaa-ux-nee-contato-active, .sigaa-ux-ava-active, .sigaa-ux-cxpostal-active) #container .mceListBox {
+html[data-sigaa-ux-theme="dark"] body:is(.sigaa-ux-nee-contato-active, .sigaa-ux-ava-active, .sigaa-ux-cxpostal-active) :is(#container, #baseLayout) .mceListBox {
   background: var(--sigaa-ux-surface) !important;
   background-color: var(--sigaa-ux-surface) !important;
   border: 1px solid var(--sigaa-ux-line) !important;
 }
 
-html[data-sigaa-ux-theme="dark"] body:is(.sigaa-ux-nee-contato-active, .sigaa-ux-ava-active, .sigaa-ux-cxpostal-active) #container :is(.mceButton, .mceButtonEnabled, .mceButtonDisabled, .mceSplitButton .mceAction, .mceSplitButton .mceOpen, .mceListBox .mceOpen, .mceListBox .mceText) {
+html[data-sigaa-ux-theme="dark"] body:is(.sigaa-ux-nee-contato-active, .sigaa-ux-ava-active, .sigaa-ux-cxpostal-active) :is(#container, #baseLayout) :is(.mceButton, .mceButtonEnabled, .mceButtonDisabled, .mceSplitButton .mceAction, .mceSplitButton .mceOpen, .mceListBox .mceOpen, .mceListBox .mceText) {
   color: #f2f3f5 !important;
 }
 
-html[data-sigaa-ux-theme="dark"] body:is(.sigaa-ux-nee-contato-active, .sigaa-ux-ava-active, .sigaa-ux-cxpostal-active) #container .sigaa-ux-ava-editor-icon {
+html[data-sigaa-ux-theme="dark"] body:is(.sigaa-ux-nee-contato-active, .sigaa-ux-ava-active, .sigaa-ux-cxpostal-active) :is(#container, #baseLayout) .sigaa-ux-ava-editor-icon {
   color: #f2f3f5 !important;
   stroke: #f2f3f5 !important;
 }
 
-html[data-sigaa-ux-theme="dark"] body:is(.sigaa-ux-nee-contato-active, .sigaa-ux-ava-active, .sigaa-ux-cxpostal-active) #container .sigaa-ux-ava-editor-icon.sigaa-ux-icon-filled {
+html[data-sigaa-ux-theme="dark"] body:is(.sigaa-ux-nee-contato-active, .sigaa-ux-ava-active, .sigaa-ux-cxpostal-active) :is(#container, #baseLayout) .sigaa-ux-ava-editor-icon.sigaa-ux-icon-filled {
   color: #f2f3f5 !important;
   fill: #f2f3f5 !important;
   stroke: none !important;
 }
 
-html[data-sigaa-ux-theme="dark"] body:is(.sigaa-ux-nee-contato-active, .sigaa-ux-ava-active, .sigaa-ux-cxpostal-active) #container :is(.mceButton:hover, .mceButtonEnabled:hover, .mceSplitButton .mceAction:hover, .mceSplitButton .mceOpen:hover) {
+html[data-sigaa-ux-theme="dark"] body:is(.sigaa-ux-nee-contato-active, .sigaa-ux-ava-active, .sigaa-ux-cxpostal-active) :is(#container, #baseLayout) :is(.mceButton:hover, .mceButtonEnabled:hover, .mceSplitButton .mceAction:hover, .mceSplitButton .mceOpen:hover) {
   background: #383a40 !important;
   border-color: #52555d !important;
   color: #ffffff !important;
 }
 
-html[data-sigaa-ux-theme="dark"] body:is(.sigaa-ux-nee-contato-active, .sigaa-ux-ava-active, .sigaa-ux-cxpostal-active) #container :is(.mceButton.mceButtonActive, .mceButtonEnabled.mceButtonActive, .mceButton.mceActive, .mceButton[aria-pressed="true"], .mceButton:active, .mceButtonEnabled:active, .mceSplitButton .mceAction.mceButtonActive, .mceSplitButton .mceAction:active) {
+html[data-sigaa-ux-theme="dark"] body:is(.sigaa-ux-nee-contato-active, .sigaa-ux-ava-active, .sigaa-ux-cxpostal-active) :is(#container, #baseLayout) :is(.mceButton.mceButtonActive, .mceButtonEnabled.mceButtonActive, .mceButton.mceActive, .mceButton[aria-pressed="true"], .mceButton:active, .mceButtonEnabled:active, .mceSplitButton .mceAction.mceButtonActive, .mceSplitButton .mceAction:active) {
   background: var(--sigaa-ux-brand-950) !important;
   border-color: var(--sigaa-ux-brand-500) !important;
   color: #ffffff !important;
@@ -2215,9 +2338,9 @@ html[data-sigaa-ux-theme="dark"] body:is(.sigaa-ux-nee-contato-active, .sigaa-ux
   transform: translateY(1px);
 }
 
-html[data-sigaa-ux-theme="dark"] body:is(.sigaa-ux-nee-contato-active, .sigaa-ux-ava-active, .sigaa-ux-cxpostal-active) #container .mceIframeContainer,
-html[data-sigaa-ux-theme="dark"] body:is(.sigaa-ux-nee-contato-active, .sigaa-ux-ava-active, .sigaa-ux-cxpostal-active) #container .mceIframeContainer iframe,
-html[data-sigaa-ux-theme="dark"] body:is(.sigaa-ux-nee-contato-active, .sigaa-ux-ava-active, .sigaa-ux-cxpostal-active) #container iframe.sigaa-ux-ava-editor-frame {
+html[data-sigaa-ux-theme="dark"] body:is(.sigaa-ux-nee-contato-active, .sigaa-ux-ava-active, .sigaa-ux-cxpostal-active) :is(#container, #baseLayout) .mceIframeContainer,
+html[data-sigaa-ux-theme="dark"] body:is(.sigaa-ux-nee-contato-active, .sigaa-ux-ava-active, .sigaa-ux-cxpostal-active) :is(#container, #baseLayout) .mceIframeContainer iframe,
+html[data-sigaa-ux-theme="dark"] body:is(.sigaa-ux-nee-contato-active, .sigaa-ux-ava-active, .sigaa-ux-cxpostal-active) :is(#container, #baseLayout) iframe.sigaa-ux-ava-editor-frame {
   background: #2b2d31 !important;
   background-color: #2b2d31 !important;
 }
@@ -2270,54 +2393,54 @@ html[data-sigaa-ux-theme="high-contrast"] body:is(.sigaa-ux-nee-contato-active, 
   border-color: #ffffff !important;
 }
 
-html[data-sigaa-ux-theme="high-contrast"] body:is(.sigaa-ux-nee-contato-active, .sigaa-ux-ava-active, .sigaa-ux-cxpostal-active) #container td.mceToolbar :is(table:not(.mceListBox), tbody, tr, td) {
+html[data-sigaa-ux-theme="high-contrast"] body:is(.sigaa-ux-nee-contato-active, .sigaa-ux-ava-active, .sigaa-ux-cxpostal-active) :is(#container, #baseLayout) td.mceToolbar :is(table:not(.mceListBox), tbody, tr, td) {
   background: transparent !important;
   background-color: transparent !important;
   border: 0 !important;
 }
 
-html[data-sigaa-ux-theme="high-contrast"] body:is(.sigaa-ux-nee-contato-active, .sigaa-ux-ava-active, .sigaa-ux-cxpostal-active) #container :is(.mceButton, .mceButtonEnabled, .mceButtonDisabled, .mceSplitButton .mceAction) {
+html[data-sigaa-ux-theme="high-contrast"] body:is(.sigaa-ux-nee-contato-active, .sigaa-ux-ava-active, .sigaa-ux-cxpostal-active) :is(#container, #baseLayout) :is(.mceButton, .mceButtonEnabled, .mceButtonDisabled, .mceSplitButton .mceAction) {
   background: transparent !important;
   border-color: transparent !important;
   color: #ffffff !important;
 }
 
-html[data-sigaa-ux-theme="high-contrast"] body:is(.sigaa-ux-nee-contato-active, .sigaa-ux-ava-active, .sigaa-ux-cxpostal-active) #container .sigaa-ux-ava-editor-icon.sigaa-ux-icon-filled {
+html[data-sigaa-ux-theme="high-contrast"] body:is(.sigaa-ux-nee-contato-active, .sigaa-ux-ava-active, .sigaa-ux-cxpostal-active) :is(#container, #baseLayout) .sigaa-ux-ava-editor-icon.sigaa-ux-icon-filled {
   color: #ffffff !important;
   fill: #ffffff !important;
   stroke: none !important;
 }
 
-html[data-sigaa-ux-theme="high-contrast"] body:is(.sigaa-ux-nee-contato-active, .sigaa-ux-ava-active, .sigaa-ux-cxpostal-active) #container :is(.mceButton.mceButtonActive, .mceButtonEnabled.mceButtonActive, .mceButton.mceActive, .mceButton[aria-pressed="true"], .mceButton:active, .mceButtonEnabled:active, .mceSplitButton .mceAction.mceButtonActive, .mceSplitButton .mceAction:active) {
+html[data-sigaa-ux-theme="high-contrast"] body:is(.sigaa-ux-nee-contato-active, .sigaa-ux-ava-active, .sigaa-ux-cxpostal-active) :is(#container, #baseLayout) :is(.mceButton.mceButtonActive, .mceButtonEnabled.mceButtonActive, .mceButton.mceActive, .mceButton[aria-pressed="true"], .mceButton:active, .mceButtonEnabled:active, .mceSplitButton .mceAction.mceButtonActive, .mceSplitButton .mceAction:active) {
   background: #ffd60a !important;
   border-color: #ffffff !important;
   color: #000000 !important;
   transform: translateY(1px);
 }
 
-html[data-sigaa-ux-theme="high-contrast"] body:is(.sigaa-ux-nee-contato-active, .sigaa-ux-ava-active, .sigaa-ux-cxpostal-active) #container :is(.mceButton.mceButtonActive, .mceButtonEnabled.mceButtonActive, .mceButton.mceActive, .mceButton[aria-pressed="true"], .mceButton:active, .mceButtonEnabled:active) .sigaa-ux-ava-editor-icon {
+html[data-sigaa-ux-theme="high-contrast"] body:is(.sigaa-ux-nee-contato-active, .sigaa-ux-ava-active, .sigaa-ux-cxpostal-active) :is(#container, #baseLayout) :is(.mceButton.mceButtonActive, .mceButtonEnabled.mceButtonActive, .mceButton.mceActive, .mceButton[aria-pressed="true"], .mceButton:active, .mceButtonEnabled:active) .sigaa-ux-ava-editor-icon {
   color: #000000 !important;
   stroke: #000000 !important;
 }
 
-html[data-sigaa-ux-theme="high-contrast"] body:is(.sigaa-ux-nee-contato-active, .sigaa-ux-ava-active, .sigaa-ux-cxpostal-active) #container :is(.mceButton.mceButtonActive, .mceButtonEnabled.mceButtonActive, .mceButton.mceActive, .mceButton[aria-pressed="true"], .mceButton:active, .mceButtonEnabled:active) .sigaa-ux-ava-editor-icon.sigaa-ux-icon-filled {
+html[data-sigaa-ux-theme="high-contrast"] body:is(.sigaa-ux-nee-contato-active, .sigaa-ux-ava-active, .sigaa-ux-cxpostal-active) :is(#container, #baseLayout) :is(.mceButton.mceButtonActive, .mceButtonEnabled.mceButtonActive, .mceButton.mceActive, .mceButton[aria-pressed="true"], .mceButton:active, .mceButtonEnabled:active) .sigaa-ux-ava-editor-icon.sigaa-ux-icon-filled {
   color: #000000 !important;
   fill: #000000 !important;
   stroke: none !important;
 }
 
-html[data-sigaa-ux-theme="high-contrast"] body:is(.sigaa-ux-nee-contato-active, .sigaa-ux-ava-active, .sigaa-ux-cxpostal-active) #container .mceListBox {
+html[data-sigaa-ux-theme="high-contrast"] body:is(.sigaa-ux-nee-contato-active, .sigaa-ux-ava-active, .sigaa-ux-cxpostal-active) :is(#container, #baseLayout) .mceListBox {
   background: #000000 !important;
   background-color: #000000 !important;
   color: #ffd60a !important;
   border: 1px solid #ffffff !important;
 }
 
-html[data-sigaa-ux-theme="high-contrast"] body:is(.sigaa-ux-nee-contato-active, .sigaa-ux-ava-active, .sigaa-ux-cxpostal-active) #container :is(.mceListBox .mceText, .mceListBox .mceOpen, .mceSplitButton .mceOpen) {
+html[data-sigaa-ux-theme="high-contrast"] body:is(.sigaa-ux-nee-contato-active, .sigaa-ux-ava-active, .sigaa-ux-cxpostal-active) :is(#container, #baseLayout) :is(.mceListBox .mceText, .mceListBox .mceOpen, .mceSplitButton .mceOpen) {
   color: #ffd60a !important;
 }
 
-html[data-sigaa-ux-theme="high-contrast"] body:is(.sigaa-ux-nee-contato-active, .sigaa-ux-ava-active, .sigaa-ux-cxpostal-active) #container :is(.mceIframeContainer, .mceIframeContainer iframe, iframe.sigaa-ux-ava-editor-frame) {
+html[data-sigaa-ux-theme="high-contrast"] body:is(.sigaa-ux-nee-contato-active, .sigaa-ux-ava-active, .sigaa-ux-cxpostal-active) :is(#container, #baseLayout) :is(.mceIframeContainer, .mceIframeContainer iframe, iframe.sigaa-ux-ava-editor-frame) {
   background: #000000 !important;
   background-color: #000000 !important;
 }

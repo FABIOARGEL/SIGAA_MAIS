@@ -25,15 +25,18 @@ body.sigaa-ux-ava-active form.sigaa-ux-ava-form-surface {
 }
 
 body.sigaa-ux-ava-active #conteudo > #scroll-wrapper {
-  padding-bottom: 32px !important;
+  padding-bottom: 0 !important;
   box-sizing: border-box !important;
 }
 
 body.sigaa-ux-ava-active form.sigaa-ux-ava-form-surface fieldset {
+  width: 100% !important;
+  max-width: 100% !important;
   min-width: 0 !important;
   margin: 0 !important;
   padding: 0 !important;
   border: 0 !important;
+  box-sizing: border-box !important;
 }
 
 body.sigaa-ux-ava-active form.sigaa-ux-ava-form-surface legend,
@@ -232,7 +235,12 @@ body.sigaa-ux-ava-active #conteudo.sigaa-ux-ava-attendance-page > #scroll-wrappe
 
 body.sigaa-ux-ava-active form.sigaa-ux-ava-attendance-form {
   margin-bottom: 0 !important;
-  padding: 18px 20px !important;
+  padding: 0 !important;
+  border: 0 !important;
+  border-radius: 0 !important;
+  background: transparent !important;
+  background-color: transparent !important;
+  box-shadow: none !important;
 }
 
 body.sigaa-ux-ava-active form.sigaa-ux-ava-attendance-form legend {
@@ -354,8 +362,8 @@ body.sigaa-ux-ava-active form.sigaa-ux-ava-attendance-form .botoes-show br + br 
 
 @media (max-width: 600px) {
   body.sigaa-ux-ava-active form.sigaa-ux-ava-attendance-form {
-    padding: 14px 12px !important;
-    border-radius: 14px !important;
+    padding: 0 !important;
+    border-radius: 0 !important;
     max-width: 100% !important;
     min-width: 0 !important;
   }
@@ -388,20 +396,24 @@ body.sigaa-ux-ava-active form.sigaa-ux-ava-profile-form {
   width: 100% !important;
   max-width: 100% !important;
   margin: 0 auto !important;
-  padding: 24px 28px !important;
-  border: 1px solid var(--sigaa-ux-line, #dce7e1) !important;
-  border-radius: 22px !important;
-  background: var(--sigaa-ux-surface, #fff) !important;
-  box-shadow: 0 16px 38px rgba(20, 52, 40, .1) !important;
+  padding: 0 !important;
+  border: 0 !important;
+  border-radius: 0 !important;
+  background: transparent !important;
+  background-color: transparent !important;
+  box-shadow: none !important;
   box-sizing: border-box !important;
 }
 
 body.sigaa-ux-ava-active form.sigaa-ux-ava-profile-form fieldset {
   display: block !important;
+  width: 100% !important;
+  max-width: 100% !important;
   min-width: 0 !important;
   margin: 0 !important;
   padding: 0 !important;
   border: 0 !important;
+  box-sizing: border-box !important;
 }
 
 body.sigaa-ux-ava-active form.sigaa-ux-ava-profile-form legend {
@@ -421,11 +433,24 @@ body.sigaa-ux-ava-active form.sigaa-ux-ava-profile-form legend {
   line-height: 1.25 !important;
 }
 
+body.sigaa-ux-ava-active form.sigaa-ux-ava-profile-form ul.form {
+  width: 100% !important;
+  min-width: 0 !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  box-sizing: border-box !important;
+}
+
 body.sigaa-ux-ava-active form.sigaa-ux-ava-profile-form ul.form > li {
   display: grid !important;
   grid-template-columns: minmax(0, 1fr) !important;
   gap: 8px !important;
   align-items: start !important;
+  width: 100% !important;
+  min-width: 0 !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  box-sizing: border-box !important;
 }
 
 body.sigaa-ux-ava-active form.sigaa-ux-ava-profile-form ul.form > li > label {
@@ -448,13 +473,17 @@ body.sigaa-ux-ava-active form.sigaa-ux-ava-profile-form:has(.mceLayout) textarea
   display: none !important;
 }
 
+body.sigaa-ux-ava-active form.sigaa-ux-ava-profile-form span.mceEditor,
 body.sigaa-ux-ava-active form.sigaa-ux-ava-profile-form .mceEditor {
   display: block !important;
   width: 100% !important;
   max-width: 100% !important;
+  min-width: 0 !important;
   height: auto !important;
   min-height: 0 !important;
   max-height: none !important;
+  margin: 0 !important;
+  padding: 0 !important;
   border: 0 !important;
   background: transparent !important;
   box-shadow: none !important;
@@ -462,19 +491,28 @@ body.sigaa-ux-ava-active form.sigaa-ux-ava-profile-form .mceEditor {
 }
 
 body.sigaa-ux-ava-active form.sigaa-ux-ava-profile-form .mceLayout,
-body.sigaa-ux-ava-active form.sigaa-ux-ava-profile-form table.mceLayout {
+body.sigaa-ux-ava-active form.sigaa-ux-ava-profile-form table.mceLayout,
+body.sigaa-ux-ava-active form.sigaa-ux-ava-profile-form table.mceLayout[style] {
   display: block !important;
   width: 100% !important;
   max-width: 100% !important;
+  min-width: 0 !important;
   height: auto !important;
   min-height: 0 !important;
   max-height: none !important;
+  margin: 0 !important;
   border: 1px solid var(--sigaa-ux-line, #cbd9d1) !important;
   border-radius: var(--sigaa-ux-radius-md) !important;
   overflow: hidden !important;
   background: #fff !important;
   box-shadow: 0 2px 8px rgba(20, 52, 40, .05) !important;
   box-sizing: border-box !important;
+}
+
+body.sigaa-ux-ava-active form.sigaa-ux-ava-profile-form table.mceLayout > tbody > tr > td {
+  border-left: 0 !important;
+  border-right: 0 !important;
+  border-top: 0 !important;
 }
 
 body.sigaa-ux-ava-active form.sigaa-ux-ava-profile-form table.mceLayout > tbody,
@@ -885,9 +923,12 @@ body.sigaa-ux-ava-active form.sigaa-ux-ava-profile-form .mceButton:focus-visible
   body.sigaa-ux-ava-active form.sigaa-ux-ava-profile-form {
     width: 100% !important;
     max-width: 100% !important;
-    padding: 20px 14px !important;
-    border-radius: 16px !important;
-    overflow: hidden !important;
+    padding: 0 !important;
+    border: 0 !important;
+    border-radius: 0 !important;
+    background: transparent !important;
+    box-shadow: none !important;
+    overflow: visible !important;
   }
 
   body.sigaa-ux-ava-active form.sigaa-ux-ava-profile-form ul.form > li {
@@ -1167,7 +1208,7 @@ body.sigaa-ux-ava-active #conteudo.sigaa-ux-ava-profile-page {
   }
 
   body.sigaa-ux-ava-active form.sigaa-ux-ava-profile-form {
-    padding: 16px 14px !important;
+    padding: 0 !important;
   }
 }
 
@@ -1310,8 +1351,8 @@ body.sigaa-ux-ava-active #formAva .sigaa-ux-ava-editor {
 
 @media (max-width: 600px) {
   body.sigaa-ux-ava-active #formAva.sigaa-ux-ava-form-surface:not(.sigaa-ux-ava-empty-listing-form):not(.sigaa-ux-ava-news-form) {
-    padding: 18px 14px !important;
-    border-radius: 14px !important;
+    padding: 0 !important;
+    border-radius: 0 !important;
   }
 
   body.sigaa-ux-ava-active #formAva .sigaa-ux-ava-form-action {
@@ -1379,12 +1420,11 @@ body.sigaa-ux-ava-active #scroll-wrapper:has(> fieldset.sigaa-ux-ava-forum-field
   width: 100% !important;
   min-width: 0 !important;
   max-width: 100% !important;
-  margin: 0 0 var(--sigaa-ux-space-4) !important;
-  padding: 20px 24px !important;
-  border: 1px solid var(--sigaa-ux-line) !important;
-  border-radius: var(--sigaa-ux-radius-lg) !important;
-  background: var(--sigaa-ux-surface) !important;
-  box-shadow: var(--sigaa-ux-shadow-sm) !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  border: 0 !important;
+  background: transparent !important;
+  box-shadow: none !important;
   box-sizing: border-box !important;
 }
 
@@ -1393,11 +1433,12 @@ body.sigaa-ux-ava-active fieldset.sigaa-ux-ava-forum-fieldset {
   width: 100% !important;
   min-width: 0 !important;
   max-width: 100% !important;
-  margin: 0 !important;
-  padding: 0 !important;
-  border: 0 !important;
-  background: transparent !important;
-  box-shadow: none !important;
+  margin: 0 0 var(--sigaa-ux-space-4) !important;
+  padding: 20px 24px !important;
+  border: 1px solid var(--sigaa-ux-line) !important;
+  border-radius: var(--sigaa-ux-radius-lg) !important;
+  background: var(--sigaa-ux-surface) !important;
+  box-shadow: var(--sigaa-ux-shadow-sm) !important;
   box-sizing: border-box !important;
 }
 
@@ -1479,8 +1520,7 @@ body.sigaa-ux-ava-active #formAva.sigaa-ux-ava-empty-listing-form {
 }
 
 @media (max-width: 640px) {
-  body.sigaa-ux-ava-active #scroll-wrapper:has(> fieldset.sigaa-ux-ava-forum-fieldset),
-  body.sigaa-ux-ava-active form.sigaa-ux-ava-news-form,
+  body.sigaa-ux-ava-active fieldset.sigaa-ux-ava-forum-fieldset,
   body.sigaa-ux-ava-active form.sigaa-ux-ava-news-show-form,
   body.sigaa-ux-ava-active form.sigaa-ux-ava-empty-listing-form,
   body.sigaa-ux-ava-active #formAva.sigaa-ux-ava-empty-listing-form {
@@ -1675,17 +1715,40 @@ body.sigaa-ux-ava-active form.sigaa-ux-ava-news-show-form .botoes-show input[typ
   }
 }
 
+body.sigaa-ux-ava-active form.sigaa-ux-ava-eval-show-form ul.sigaa-ux-ava-news-show-list > li {
+  grid-template-columns: 160px minmax(0, 1fr) !important;
+  padding: 8px 0 !important;
+  border-bottom: 0 !important;
+}
+
+body.sigaa-ux-ava-active form.sigaa-ux-ava-eval-show-form .botoes-show {
+  border-top: 0 !important;
+  padding-top: 12px !important;
+}
+
+body.sigaa-ux-ava-active form.sigaa-ux-ava-eval-show-form ul.sigaa-ux-ava-news-show-list > li > span[style] {
+  padding-left: 0 !important;
+}
+
+@media (max-width: 640px) {
+  body.sigaa-ux-ava-active form.sigaa-ux-ava-eval-show-form ul.sigaa-ux-ava-news-show-list > li {
+    grid-template-columns: 1fr !important;
+    gap: 4px !important;
+  }
+}
+
 /* Lista de Notícias da Turma Virtual (/sigaa/ava/NoticiaTurma/listar.jsf) */
 body.sigaa-ux-ava-active form.sigaa-ux-ava-news-form {
   display: block !important;
   width: min(100%, 980px) !important;
   max-width: 1200px !important;
   margin: 0 auto var(--sigaa-ux-space-4) !important;
-  padding: 20px 24px !important;
-  border: 1px solid var(--sigaa-ux-line) !important;
-  border-radius: var(--sigaa-ux-radius-lg) !important;
-  background: var(--sigaa-ux-surface) !important;
-  box-shadow: var(--sigaa-ux-shadow-sm) !important;
+  padding: 0 !important;
+  border: 0 !important;
+  border-radius: 0 !important;
+  background: transparent !important;
+  background-color: transparent !important;
+  box-shadow: none !important;
   box-sizing: border-box !important;
 }
 

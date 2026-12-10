@@ -5,11 +5,12 @@ body.sigaa-ux-ava-active form.sigaa-ux-ava-task-form {
   width: min(100%, 980px) !important;
   max-width: 1200px !important;
   margin: 0 auto var(--sigaa-ux-space-4) !important;
-  padding: 20px 24px !important;
-  border: 1px solid var(--sigaa-ux-line) !important;
-  border-radius: var(--sigaa-ux-radius-lg) !important;
-  background: var(--sigaa-ux-surface) !important;
-  box-shadow: var(--sigaa-ux-shadow-sm) !important;
+  padding: 0 !important;
+  border: 0 !important;
+  border-radius: 0 !important;
+  background: transparent !important;
+  background-color: transparent !important;
+  box-shadow: none !important;
   font-family: var(--sigaa-ux-font) !important;
   box-sizing: border-box !important;
 }
@@ -63,21 +64,8 @@ body.sigaa-ux-ava-active fieldset.sigaa-ux-ava-task-group {
   box-sizing: border-box !important;
 }
 
-body.sigaa-ux-ava-active legend.sigaa-ux-ava-task-group-legend {
-  float: none !important;
-  display: block !important;
-  width: 100% !important;
-  margin: 0 0 10px !important;
-  padding: 0 0 8px !important;
-  border: 0 !important;
-  border-bottom: 1px solid var(--sigaa-ux-line) !important;
-  background: transparent !important;
-  color: var(--sigaa-ux-brand-950) !important;
-  font-family: var(--sigaa-ux-font) !important;
-  font-size: var(--sigaa-ux-size-md) !important;
-  font-weight: 700 !important;
-  line-height: 1.3 !important;
-  box-sizing: border-box !important;
+body.sigaa-ux-ava-active #conteudo form.sigaa-ux-ava-task-form legend.sigaa-ux-ava-task-group-legend {
+  display: none !important;
 }
 
 body.sigaa-ux-ava-active table.listing.sigaa-ux-ava-task-table {
@@ -236,7 +224,7 @@ body.sigaa-ux-ava-active .sigaa-ux-ava-task-mobile-list {
 
 @media (max-width: 640px) {
   body.sigaa-ux-ava-active form.sigaa-ux-ava-task-form {
-    padding: 16px 14px !important;
+    padding: 0 !important;
   }
 
   body.sigaa-ux-ava-active table.listing.sigaa-ux-ava-task-table {

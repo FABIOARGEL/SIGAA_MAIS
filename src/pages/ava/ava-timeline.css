@@ -13,22 +13,8 @@ body.sigaa-ux-ava-active #formAva.sigaa-ux-ava-timeline-form > br {
   display: none !important;
 }
 
-body.sigaa-ux-ava-active .sigaa-ux-ava-timeline-page > #scroll-wrapper > fieldset.sigaa-ux-ava-timeline-header-fs {
-  display: block !important;
-  width: 100% !important;
-  min-width: 0 !important;
-  max-width: 100% !important;
-  margin: 0 0 16px !important;
-  padding: 0 !important;
-  border: 0 !important;
-  background: transparent !important;
-  box-sizing: border-box !important;
-}
-
-body.sigaa-ux-ava-active .sigaa-ux-ava-timeline-page > #scroll-wrapper > fieldset.sigaa-ux-ava-timeline-header-fs > legend {
-  float: none !important;
-  margin: 0 !important;
-  padding: 0 0 12px !important;
+body.sigaa-ux-ava-active #conteudo.sigaa-ux-ava-timeline-page > #scroll-wrapper > fieldset.sigaa-ux-ava-timeline-header-fs {
+  display: none !important;
 }
 
 body.sigaa-ux-ava-active #conteudo.sigaa-ux-ava-timeline-page #formAva.sigaa-ux-ava-timeline-form {
