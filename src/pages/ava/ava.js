@@ -11,6 +11,7 @@
   const forms = window.SigaaUX && window.SigaaUX.AvaForms;
   const widgets = window.SigaaUX && window.SigaaUX.AvaWidgets;
   const desktopMenu = window.SigaaUX && window.SigaaUX.AvaDesktopMenu;
+  const breadcrumb = window.SigaaUX && window.SigaaUX.AvaBreadcrumb;
   if (!dom || !core || !layout || !forms || !widgets) return;
 
   const { safeQuery, safeQueryAll, isVisible } = dom;
@@ -249,6 +250,7 @@
         scheduled = false;
         layout.ensureContentLandmarks();
         forms.decorateFormControls();
+        if (breadcrumb && typeof breadcrumb.ensureBreadcrumb === "function") breadcrumb.ensureBreadcrumb();
         widgets.addContentSectionHeading();
         widgets.decorateCourseActions(baseLayout);
         widgets.expandSideSections();
@@ -281,6 +283,7 @@
     if (desktopMenu && typeof desktopMenu.sync === "function") desktopMenu.sync();
     layout.ensureContentLandmarks();
     forms.decorateFormControls();
+    if (breadcrumb && typeof breadcrumb.ensureBreadcrumb === "function") breadcrumb.ensureBreadcrumb();
     widgets.addContentSectionHeading();
     widgets.decorateCourseActions(baseLayout);
     widgets.expandSideSections();
