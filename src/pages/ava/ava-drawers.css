@@ -6,7 +6,7 @@
 body.sigaa-ux-ava-active {
   --sigaa-ux-ava-drawer-width: min(88vw, 360px);
   --sigaa-ux-ava-aside-width: min(90vw, 390px);
-  overflow-x: hidden !important;
+  overflow-x: clip !important;
   background: #f3f7f6 !important;
 }
 
@@ -191,7 +191,7 @@ body.sigaa-ux-ava-active .sigaa-ux-ava-backdrop {
     max-width: 100% !important;
     height: auto !important;
     min-height: 0 !important;
-    overflow-x: hidden !important;
+    overflow-x: clip !important;
     overflow-y: visible !important;
   }
 

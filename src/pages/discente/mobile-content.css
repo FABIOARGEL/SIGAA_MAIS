@@ -53,7 +53,7 @@
     width: 100% !important;
     max-width: 100% !important;
     min-width: 0 !important;
-    overflow-x: hidden !important;
+    overflow-x: clip !important;
     zoom: normal !important;
   }
 
@@ -65,7 +65,7 @@
     min-width: 0 !important;
     margin: 0 !important;
     padding: 0 !important;
-    overflow-x: hidden !important;
+    overflow-x: clip !important;
     background: var(--sigaa-ux-canvas) !important;
     font-size: var(--fs-body) !important;
     line-height: 1.55 !important;

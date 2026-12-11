@@ -627,8 +627,10 @@ window.SigaaUX.AvaDesktopMenu = (() => {
       }
     });
     nav.appendChild(bar);
+    const header = document.getElementById("cabecalho");
     const baseLayout = document.getElementById("baseLayout");
-    if (baseLayout) baseLayout.insertBefore(nav, formMenu);
+    if (header) header.appendChild(nav);
+    else if (baseLayout) baseLayout.insertBefore(nav, formMenu);
     else formMenu.prepend(nav);
     syncCourseActionsPlacement();
     buildHeaderUserActions(icons);

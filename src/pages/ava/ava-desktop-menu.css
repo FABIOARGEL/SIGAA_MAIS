@@ -4,17 +4,16 @@
 @media (min-width: 981px) {
   body.sigaa-ux-ava-active #baseLayout {
     grid-template-columns: minmax(0, 1fr) minmax(300px, 340px) !important;
-    grid-template-rows: auto auto minmax(0, 1fr) auto !important;
+    grid-template-rows: auto minmax(0, 1fr) auto !important;
     grid-template-areas:
       "header header"
-      "menu menu"
       "main aside"
       "footer footer" !important;
   }
 
   body.sigaa-ux-ava-active.sigaa-ux-ava-menu-collapsed #baseLayout {
     grid-template-columns: minmax(0, 1fr) minmax(300px, 340px) !important;
-    grid-template-rows: auto 0 minmax(0, 1fr) auto !important;
+    grid-template-rows: auto minmax(0, 1fr) auto !important;
   }
 
   body.sigaa-ux-ava-active.sigaa-ux-ava-aside-collapsed #baseLayout {
@@ -23,7 +22,7 @@
 
   body.sigaa-ux-ava-active.sigaa-ux-ava-menu-collapsed.sigaa-ux-ava-aside-collapsed #baseLayout {
     grid-template-columns: minmax(0, 1fr) 0 !important;
-    grid-template-rows: auto 0 minmax(0, 1fr) auto !important;
+    grid-template-rows: auto minmax(0, 1fr) auto !important;
   }
 
   body.sigaa-ux-ava-active #toggleEsquerda,

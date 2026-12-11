@@ -281,6 +281,24 @@
   function openSearchDrawer() {
     closeSheet();
 
+    const avaToggle = safeQuery(
+      '.sigaa-ux-ava-toolbar-button[data-ava-toggle="sigaa-ux-ava-menu-open"], #toggleEsquerda'
+    );
+    if (document.body.classList.contains("sigaa-ux-ava-active") && avaToggle) {
+      if (!document.body.classList.contains("sigaa-ux-ava-menu-open")) {
+        avaToggle.click();
+      }
+      const focusAvaSearch = () => {
+        const input = safeQuery("#barraEsquerda .sigaa-ux-ava-drawer-search-input");
+        if (input) {
+          input.focus();
+          if (typeof input.select === "function") input.select();
+        }
+      };
+      window.requestAnimationFrame(() => window.setTimeout(focusAvaSearch, 60));
+      return;
+    }
+
     const mobileNav = window.SigaaUX && window.SigaaUX.MobileNav;
     if (mobileNav && typeof mobileNav.openDrawer === "function") {
       mobileNav.openDrawer();
@@ -295,7 +313,6 @@
       return;
     }
 
-    const avaToggle = safeQuery("#toggleEsquerda");
     if (avaToggle) {
       if (!document.body.classList.contains("sigaa-ux-ava-menu-open")) {
         avaToggle.click();
