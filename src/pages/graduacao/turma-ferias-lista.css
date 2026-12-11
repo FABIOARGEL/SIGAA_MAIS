@@ -43,7 +43,7 @@ body.sigaa-ux-turma-ferias-active #info-sistema.sigaa-ux-system-header {
   background: var(--sigaa-ux-brand-950) !important;
   color: #ffffff !important;
   border-bottom: 1px solid rgba(255, 255, 255, 0.14) !important;
-  box-shadow: var(--sigaa-ux-shadow-sm) !important;
+  box-shadow: none !important;
   box-sizing: border-box !important;
 }
 

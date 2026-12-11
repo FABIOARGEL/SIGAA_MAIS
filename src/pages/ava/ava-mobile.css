@@ -354,7 +354,7 @@ body.sigaa-ux-ava-active .sigaa-ux-ava-mobile-brand {
     padding: 0 !important;
     border: 0 !important;
     border-radius: 0 !important;
-    box-shadow: 0 2px 8px rgba(10, 35, 29, .13) !important;
+    box-shadow: none !important;
     box-sizing: border-box !important;
   }
 
@@ -376,7 +376,7 @@ body.sigaa-ux-ava-active .sigaa-ux-ava-mobile-brand {
     background: var(--sigaa-ux-brand-950) !important;
     color: #fff !important;
     border-bottom: 1px solid rgba(255, 255, 255, .12) !important;
-    box-shadow: 0 2px 8px rgba(8, 30, 23, .12) !important;
+    box-shadow: none !important;
   }
 
   body.sigaa-ux-ava-active #info-sistema > .sigaa-ux-ava-brand-mark,

@@ -367,7 +367,9 @@
 
   /* ── 5. Temas (Modo Escuro e Alto Contraste) ──────────────────────────────── */
   html[data-sigaa-ux-theme="dark"] body.sigaa-ux-extensao-plano-view-active #relatorio-cabecalho {
-    background: linear-gradient(135deg, #0b4c49 0%, #0f6460 100%) !important;
+    background: var(--sigaa-ux-brand-950) !important;
+    background-image: none !important;
+    box-shadow: none !important;
     border: 1px solid var(--sigaa-ux-line) !important;
   }
 

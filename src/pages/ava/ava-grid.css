@@ -398,7 +398,7 @@ body.sigaa-ux-ava-active .sigaa-ux-ava-drawer-title {
     padding: 0 !important;
     border: 0 !important;
     border-radius: 0 !important;
-    box-shadow: 0 2px 8px rgba(10, 35, 29, .13) !important;
+    box-shadow: none !important;
     box-sizing: border-box !important;
   }
 
