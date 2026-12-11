@@ -1,37 +1,184 @@
-# SIGAA MAIS (UFOPA)
+<div align="center">
 
-Extensão de navegador para melhorar a interface, acessibilidade, responsividade e navegação do **SIGAA da UFOPA** (`sigaa.ufopa.edu.br`).
+<img src="src/assets/ufopa-brasao.png" alt="Brasão UFOPA" width="84" />
 
-> **Escopo:** este projeto foi feito especificamente para o **SIGAA da UFOPA** — não é um suporte geral/universal para todas as instalações do SIGAA. Outras instituições ou desenvolvedores podem **usá-lo como base**, adaptando as rotas em `manifest.json` e os seletores/estilos conforme o HTML do seu SIGAA.
+# Legra UFOPA
 
-## Páginas atendidas
+**Interface moderna, responsiva e acessível para o SIGAA, SIPAC e SIGAdmin da UFOPA.**
 
-- **Tela de Login** (`src/pages/login/`): `verTelaLogin.do`
-- **Portal do Discente** (`src/pages/discente/`): `portais/discente/discente.jsf`, `verPortalDiscente.do`
-- **Ambiente da Disciplina / Turma Virtual (AVA)** (`src/pages/ava/`): `ava/index.jsf`, `ava/PerfilUsuarioAva/form.jsf`
+[![Versão](https://img.shields.io/badge/versão-0.0.7-0f6460?style=for-the-badge)](manifest.json)
+[![Manifest V3](https://img.shields.io/badge/Manifest-V3-0b4c49?style=for-the-badge&logo=googlechrome&logoColor=white)](manifest.json)
+[![UFOPA](https://img.shields.io/badge/Escopo-UFOPA-1f7a74?style=for-the-badge)](https://sigaa.ufopa.edu.br)
+[![Licença](https://img.shields.io/badge/Licença-MIT-0f6460?style=for-the-badge)](#licença)
 
-## Estrutura do projeto
+<br />
 
-```text
-SIGAA-MAIS/
-├── manifest.json                 # Manifesto MV3 com rotas da UFOPA
-├── README.md
-├── scripts/
-│   └── validate-project.mjs      # Validação estática (manifesto, JS e links)
-├── src/
-│   ├── shared/                   # Utilitários DOM, ícones SVG e viewport
-│   ├── styles/                   # Tokens, base e acessibilidade
-│   └── pages/                    # Módulos por página (login, discente, ava)
-└── tests/                        # Fixtures e testes de regressão (Playwright)
-```
+### Instale a extensão
 
-## Instalação local (Chrome / Edge)
+[![Disponível na Chrome Web Store](https://img.shields.io/badge/Chrome_Web_Store-Instalar-4285F4?style=for-the-badge&logo=googlechrome&logoColor=white)](https://chromewebstore.google.com/detail/lndmfcpljnbpmlegfaedableblpcheio?utm_source=item-share-cb)
+[![Complementos do Microsoft Edge](https://img.shields.io/badge/Microsoft_Edge-Instalar-0078D7?style=for-the-badge&logo=microsoftedge&logoColor=white)](https://microsoftedge.microsoft.com/addons/detail/legra-ufopa/eapapppclmbeghpjehmhhgfdhkoeongi?hl=pt-BR)
+[![Firefox Add-ons (Em análise)](https://img.shields.io/badge/Firefox_Add--ons-Em_análise-FF7139?style=for-the-badge&logo=firefoxbrowser&logoColor=white)](https://addons.mozilla.org/pt-BR/firefox/addon/legra-ufopa/)
+
+> **Status Firefox:** a versão para Mozilla Firefox já foi enviada e está **aguardando aprovação** na loja oficial (`addons.mozilla.org`).
+
+</div>
+
+---
+
+## Sumário
+
+- [Sobre o projeto](#sobre-o-projeto)
+- [Principais melhorias](#principais-melhorias)
+- [Antes e Depois](#antes-e-depois)
+- [Mais telas](#mais-telas)
+- [Sistemas e módulos atendidos](#sistemas-e-módulos-atendidos)
+- [Instalação](#instalação)
+- [Outras instituições](#outras-instituições)
+- [Estrutura do projeto](#estrutura-do-projeto)
+- [Verificação e testes](#verificação-e-testes)
+- [Contribuição](#contribuição)
+- [Reportar erros e contato](#reportar-erros-e-contato)
+- [Licença](#licença)
+
+---
+
+## Sobre o projeto
+
+O **Legra UFOPA** (repositório `SIGAA-MAIS`) é uma extensão de navegador que moderniza a experiência de uso do **SIGAA**, **SIPAC** e **SIGAdmin / Caixa Postal** da **Universidade Federal do Oeste do Pará (UFOPA)** — sem quebrar os fluxos legados do sistema.
+
+> **Escopo:** feito especificamente para a **UFOPA** (`*.ufopa.edu.br`). Veja a seção [Outras instituições](#outras-instituições) se quiser adaptar o projeto para a sua universidade.
+
+---
+
+## Principais melhorias
+
+- **Design system consistente:** paleta inspirada na identidade visual da UFOPA, tipografia padronizada, cards limpos e ícones vetoriais SVG.
+- **3 temas integrados:** alternância rápida entre **Modo Claro**, **Modo Escuro** e **Alto Contraste**.
+- **Responsividade real (Mobile & Tablet):** layouts empilhados, tabelas convertidas em cards, barra de navegação inferior (*tabbar*) e menu lateral (*drawer*).
+- **Busca rápida no menu:** encontre páginas como histórico, matrícula, biblioteca e bolsas instantaneamente.
+- **Acessibilidade:** controles de tamanho de fonte (`A+` / `A-`), foco visível para teclado, semântica ARIA e respeito a `prefers-reduced-motion` e `forced-colors`.
+- **Segurança e compatibilidade:** preserva `id`, `name`, `onclick`, `onsubmit` e inputs ocultos dos scripts legados (JSF/RichFaces, Struts e Prototype).
+
+---
+
+## Antes e Depois
+
+### Tela de Login (Desktop)
+
+| Antes (SIGAA Original) | Depois (Legra UFOPA — Modo Escuro) |
+| :---: | :---: |
+| ![Tela de Login antes](docs/screenshots/login-antes-desktop.jpg) | ![Tela de Login depois no modo escuro](docs/screenshots/login-depois-desktop-dark.jpg) |
+
+### Portal do Discente (Desktop)
+
+| Antes (SIGAA Original) | Depois (Legra UFOPA — Modo Escuro) |
+| :---: | :---: |
+| ![Portal do Discente antes](docs/screenshots/discente-antes-desktop.jpg) | ![Portal do Discente depois no modo escuro](docs/screenshots/discente-depois-desktop-dark.jpg) |
+
+### Turma Virtual / AVA (Desktop)
+
+| Antes (SIGAA Original) | Depois (Legra UFOPA — Modo Escuro) |
+| :---: | :---: |
+| ![Turma Virtual antes](docs/screenshots/ava-antes-desktop.jpg) | ![Turma Virtual depois no modo escuro](docs/screenshots/ava-depois-desktop-dark.jpg) |
+
+### Arquivos da Turma (Desktop)
+
+| Antes (SIGAA Original) | Depois (Legra UFOPA — Alto Contraste) |
+| :---: | :---: |
+| ![Arquivos da turma antes](docs/screenshots/ava-arquivos-antes.jpg) | ![Arquivos da turma em alto contraste](docs/screenshots/ava-arquivos-alto-contraste.jpg) |
+
+### Menu de Navegação (Desktop)
+
+| Antes (SIGAA Original) | Depois (Legra UFOPA — Alto Contraste) |
+| :---: | :---: |
+| ![Menu Biblioteca antes](docs/screenshots/discente-menu-antes.jpg) | ![Menu Biblioteca em alto contraste](docs/screenshots/discente-menu-alto-contraste.jpg) |
+
+---
+
+## Mais telas
+
+### Experiência Mobile
+
+| Portal do Discente (Modo Claro) | Menu Mobile com Busca |
+| :---: | :---: |
+| <img src="docs/screenshots/discente-mobile-claro.jpg" alt="Portal do Discente mobile modo claro" width="260" /> | <img src="docs/screenshots/discente-mobile-menu-busca.png" alt="Menu mobile com busca" width="260" /> |
+
+| Vagas de Bolsas (Modo Escuro) | Turma Virtual / AVA (Alto Contraste) |
+| :---: | :---: |
+| <img src="docs/screenshots/mobile-bolsas-dark.jpg" alt="Vagas de bolsas no mobile em modo escuro" width="260" /> | <img src="docs/screenshots/mobile-ava-alto-contraste.jpg" alt="Turma Virtual no mobile em alto contraste" width="260" /> |
+
+---
+
+## Sistemas e módulos atendidos
+
+### SIGAA (`sigaa.ufopa.edu.br`)
+- **Login & Menu Principal** (`src/pages/login/`, `src/pages/menu_principal/`)
+- **Portal do Discente** (`src/pages/discente/`): página inicial, perfil, turmas, notas, índices e atestado de matrícula
+- **Turma Virtual / AVA** (`src/pages/ava/`): cronograma, tópicos de aula, arquivos, tarefas e participantes
+- **Pesquisa, Extensão, Monitoria & Projetos** (`src/pages/pesquisa/`, `src/pages/extensao/`, `src/pages/monitoria/`, `src/pages/projetos/`)
+- **Biblioteca** (`src/pages/biblioteca/`): busca no acervo, artigos, empréstimos, renovações, agendamentos e ficha MARC
+- **Ensino & Graduação** (`src/pages/ensino/`, `src/pages/graduacao/`): busca de turmas, componentes, plano de matrícula e fórum do curso
+- **Bolsas, Estágio, SAE & Relações Internacionais** (`src/pages/sae/`, `src/pages/estagio/`, `src/pages/relacoes_internacionais/`)
+- **Outros módulos:** Comunidades Virtuais (`cv`), Avaliação Institucional (`avaliacao`), Diplomas (`diplomas`), NEE (`nee`), Stricto Sensu (`stricto`), Prodocente (`prodocente`), Administração/Calendário (`administracao`) e consultas gerais (`geral`, `extrator`)
+
+### SIPAC (`sipac.ufopa.edu.br`)
+- **Portal do Aluno**, **Saldo do Cartão (RU)**, **Requisições de Biblioteca**, **Catálogo Telefônico**, **Mesa Virtual**, **Perfil** e **Alterar Unidade** (`src/pages/sipac/`)
+
+### SIGAdmin (`sigadmin.ufopa.edu.br`)
+- **Caixa Postal** (`src/pages/cxpostal/`): lista, leitura e envio de mensagens
+- **Alterar Dados** (`src/pages/admin/`)
+
+---
+
+## Instalação
+
+### Pelas lojas oficiais (recomendado)
+
+- **Google Chrome / Brave / Opera / Vivaldi:** [Instalar na Chrome Web Store](https://chromewebstore.google.com/detail/lndmfcpljnbpmlegfaedableblpcheio?utm_source=item-share-cb)
+- **Microsoft Edge:** [Instalar nos Complementos do Microsoft Edge](https://microsoftedge.microsoft.com/addons/detail/legra-ufopa/eapapppclmbeghpjehmhhgfdhkoeongi?hl=pt-BR)
+- **Mozilla Firefox:** [Página no Firefox Add-ons](https://addons.mozilla.org/pt-BR/firefox/addon/legra-ufopa/) *(em análise — ainda não aprovada)*
+
+### Instalação local (desenvolvimento)
 
 1. Baixe ou clone este repositório.
 2. Abra `chrome://extensions` (Chrome) ou `edge://extensions` (Edge).
 3. Ative o **Modo do desenvolvedor**.
 4. Clique em **Carregar sem compactação** e selecione a pasta raiz do projeto.
-5. Acesse o SIGAA da UFOPA nas rotas configuradas em `manifest.json`.
+5. Acesse o SIGAA, SIPAC ou SIGAdmin da UFOPA.
+
+---
+
+## Outras instituições
+
+Este projeto **não é um tema universal** para todas as instalações do SIGAA/SIPAC/SIGAdmin — cada universidade costuma personalizar rotas, HTML, brasão e cores. No entanto, você pode **fazer um fork e usar como base** para a sua instituição:
+
+1. **Rotas e domínios:** substitua `*.ufopa.edu.br` pelos domínios da sua instituição em [manifest.json](manifest.json).
+2. **Identidade visual:** ajuste as cores da marca em [src/styles/tokens.css](src/styles/tokens.css) e troque o brasão em `src/assets/`.
+3. **Seletores específicos:** revise e adapte os módulos em `src/pages/` conforme a versão e o HTML do SIGAA da sua instituição.
+4. **Validação:** rode `node scripts/validate-project.mjs` para garantir que o manifesto, scripts e estilos continuam íntegros.
+
+---
+
+## Estrutura do projeto
+
+```text
+SIGAA-MAIS/
+├── manifest.json                 # Manifesto MV3 com rotas e módulos da UFOPA
+├── README.md
+├── docs/
+│   └── screenshots/              # Capturas de tela (antes/depois, temas e mobile)
+├── scripts/
+│   ├── validate-project.mjs      # Validação estática (manifesto, JS e links)
+│   └── build-firefox-zip.mjs     # Empacotamento da versão Firefox
+├── src/
+│   ├── assets/                   # Brasão da UFOPA e recursos visuais
+│   ├── shared/                   # Utilitários DOM, ícones SVG, preferências e viewport
+│   ├── styles/                   # Tokens, base, acessibilidade e temas
+│   └── pages/                    # Estilos e scripts isolados por página/módulo
+└── tests/                        # Fixtures e testes de regressão (Playwright)
+```
+
+---
 
 ## Verificação e testes
 
@@ -43,4 +190,42 @@ SIGAA-MAIS/
   ```bash
   python tests/run-ava-regression.py
   python tests/run-menu-navigation-regression.py
+  python tests/run-pesquisa-regression.py
+  python tests/run-extensao-regression.py
   ```
+
+---
+
+## Contribuição
+
+Contribuições são muito bem-vindas! Seja reportando bugs, sugerindo melhorias visuais ou refatorando novas páginas do SIGAA/SIPAC/SIGAdmin:
+
+1. Faça um **fork** do repositório.
+2. Crie uma **branch** para sua alteração (`git checkout -b feat/minha-melhoria`).
+3. Siga os padrões do projeto (tokens de design em [src/styles/tokens.css](src/styles/tokens.css), responsividade mobile, acessibilidade e preservação dos scripts legados).
+4. Execute `node scripts/validate-project.mjs` antes de enviar.
+5. Abra um **Pull Request** descrevendo o que foi alterado (se for visual, inclua capturas de tela **antes/depois**).
+
+---
+
+## Reportar erros e contato
+
+Encontrou algum erro, quebra de layout ou problema de compatibilidade? Envie um e-mail para:
+
+- **E-mail:** [fabioargel3@gmail.com](mailto:fabioargel3@gmail.com)
+
+Se possível, informe a **página/URL** onde o erro ocorreu, o **navegador** (Chrome, Edge ou Firefox), o **tema** em uso (Claro, Escuro ou Alto Contraste) e, se ajudar, uma **captura de tela**.
+
+---
+
+## Licença
+
+Este projeto é distribuído sob a licença **MIT** — você pode usar, modificar e adaptar (inclusive para outras instituições), mantendo os créditos originais.
+
+---
+
+<div align="center">
+
+Feito para a comunidade acadêmica da **UFOPA**.
+
+</div>
