@@ -55,8 +55,10 @@ html[data-sigaa-ux-theme="dark"] body[class*="sigaa-ux-"] :is(#container, #conte
 
 html[data-sigaa-ux-theme="dark"] body[class*="sigaa-ux-"] #info-sistema,
 html[data-sigaa-ux-theme="dark"] body[class*="sigaa-ux-"] .sigaa-ux-mobile-header {
-  background: linear-gradient(135deg, #0b4c49 0%, #0f6460 100%) !important;
+  background: var(--sigaa-ux-brand-950) !important;
+  background-image: none !important;
   border-bottom: 1px solid #3f4147 !important;
+  box-shadow: none !important;
   color: #ffffff !important;
 }
 
@@ -126,6 +128,10 @@ html[data-sigaa-ux-theme="dark"] body[class*="sigaa-ux-"] :is(#painel-usuario .u
   color: #b5bac1 !important;
 }
 
+html[data-sigaa-ux-theme="dark"] body[class*="sigaa-ux-"] :is(#painel-usuario .periodo-atual strong, #info-usuario .sigaa-ux-semester strong, .sigaa-ux-semester strong) {
+  color: #ffffff !important;
+}
+
 /* Campos de formulário escuros e legíveis em todo o projeto */
 html[data-sigaa-ux-theme="dark"] body[class*="sigaa-ux-"] :is(table.formulario, form, #conteudo) :is(input:not([type="checkbox"]):not([type="radio"]):not([type="submit"]):not([type="button"]):not([type="reset"]):not([type="image"]), select, textarea) {
   background-color: var(--sigaa-ux-surface-soft) !important;
@@ -143,7 +149,7 @@ html[data-sigaa-ux-theme="dark"] body[class*="sigaa-ux-"] :is(table.formulario, 
   background-color: #137a75 !important;
 }
 
-html[data-sigaa-ux-theme="dark"] body[class*="sigaa-ux-"] :is(table.formulario, form, #conteudo) :is(input[type="button"], input[type="reset"], button[type="button"]:not(.sigaa-ux-title-link):not(.sigaa-ux-sipac-submenu-btn):not(.sigaa-ux-notice-toggle):not(.sigaa-ux-compose-btn--primary), .sigaa-ux-btn-secondary, input[type="submit"][value*="Cancelar" i]) {
+html[data-sigaa-ux-theme="dark"] body[class*="sigaa-ux-"] :is(table.formulario, form, #conteudo) :is(input[type="button"], input[type="reset"], button[type="button"]:not(.sigaa-ux-theme-btn):not(.sigaa-ux-theme-option):not(.sigaa-ux-global-submenu-btn):not(.sigaa-ux-periodo-toggle):not(.sigaa-ux-title-link):not(.sigaa-ux-sipac-submenu-btn):not(.sigaa-ux-notice-toggle):not(.sigaa-ux-compose-btn--primary), .sigaa-ux-btn-secondary, input[type="submit"][value*="Cancelar" i]) {
   background-color: #313338 !important;
   color: #ffffff !important;
   border: 1px solid #3f4147 !important;
@@ -895,6 +901,18 @@ html[data-sigaa-ux-theme="dark"] body.sigaa-ux-sae-detalhes-active .sigaa-ux-fil
   color: #ffffff !important;
 }
 
+html[data-sigaa-ux-theme="dark"] body[class*="sigaa-ux-"] .sigaa-ux-theme-menu .sigaa-ux-theme-option {
+  background: transparent !important;
+  border: 1px solid transparent !important;
+  box-shadow: none !important;
+  color: #f2f3f5 !important;
+}
+
+html[data-sigaa-ux-theme="dark"] body[class*="sigaa-ux-"] .sigaa-ux-theme-menu .sigaa-ux-theme-option:hover {
+  background: #383a40 !important;
+  color: #ffffff !important;
+}
+
 html[data-sigaa-ux-theme="dark"] body[class*="sigaa-ux-"] .sigaa-ux-theme-option[aria-checked="true"] {
   background: #0f6460 !important;
   border-color: #0b4c49 !important;
@@ -908,14 +926,39 @@ html[data-sigaa-ux-theme="dark"] body[class*="sigaa-ux-"] #painel-erros.sigaa-ux
   color: #f2f3f5 !important;
 }
 
-html[data-sigaa-ux-theme="dark"] body[class*="sigaa-ux-"] :is(.sigaa-ux-tabbar-sheet-title, .sigaa-ux-tabbar-item.is-active, .sigaa-ux-tabbar-item.is-search, .sigaa-ux-tabbar-item.is-active .sigaa-ux-tabbar-label, .sigaa-ux-tabbar-item.is-search .sigaa-ux-tabbar-label) {
+html[data-sigaa-ux-theme="dark"] body[class*="sigaa-ux-"] :is(.sigaa-ux-tabbar-sheet-title, .sigaa-ux-tabbar-item.is-active, .sigaa-ux-tabbar-item:hover, .sigaa-ux-tabbar-item.is-search, .sigaa-ux-tabbar-item.is-active .sigaa-ux-tabbar-label, .sigaa-ux-tabbar-item:hover .sigaa-ux-tabbar-label, .sigaa-ux-tabbar-item.is-search .sigaa-ux-tabbar-label, .sigaa-ux-drawer-category, .sigaa-ux-drawer-category:hover, .sigaa-ux-drawer-category[aria-expanded="true"], .sigaa-ux-drawer-category .sigaa-ux-drawer-cat-label, .sigaa-ux-drawer-category:hover .sigaa-ux-drawer-cat-label, .sigaa-ux-drawer-category[aria-expanded="true"] .sigaa-ux-drawer-cat-label, .sigaa-ux-drawer-submenu-item, .sigaa-ux-drawer-submenu-item:hover, .sigaa-ux-drawer-submenu-item[aria-expanded="true"], .sigaa-ux-drawer-submenu-folder, .sigaa-ux-drawer-submenu-folder:hover, .sigaa-ux-drawer-submenu-folder[aria-expanded="true"], .sigaa-ux-drawer-submenu-label, .sigaa-ux-drawer-account-item:not(.sigaa-ux-drawer-account-item--exit), .sigaa-ux-drawer-account-item:not(.sigaa-ux-drawer-account-item--exit):hover, #sigaa-ux-ava-user-actions a, #sigaa-ux-ava-user-actions a:hover, #sigaa-ux-ava-user-actions a:hover *, #sigaa-ux-ava-user-actions button, #sigaa-ux-ava-user-actions button:hover, #sigaa-ux-ava-user-actions button:hover *, #painel-usuario a:hover, #painel-usuario a:hover *, #menu-usuario a:hover, #menu-usuario a:hover *) {
   color: #ffffff !important;
 }
 
-html[data-sigaa-ux-theme="dark"] body[class*="sigaa-ux-"] .sigaa-ux-tabbar-item.is-search .sigaa-ux-tabbar-icon,
-html[data-sigaa-ux-theme="dark"] body[class*="sigaa-ux-"] .sigaa-ux-tabbar-item.is-search .sigaa-ux-tabbar-icon svg {
+html[data-sigaa-ux-theme="dark"] body[class*="sigaa-ux-"] :is(#barraEsquerda, .sigaa-ux-nav-drawer) .sigaa-ux-drawer-account-item:not(.sigaa-ux-drawer-account-item--exit) :is(.sigaa-ux-drawer-account-icon, .sigaa-ux-drawer-account-icon svg),
+html[data-sigaa-ux-theme="dark"] body[class*="sigaa-ux-"] :is(.sigaa-ux-drawer-account-item:not(.sigaa-ux-drawer-account-item--exit) .sigaa-ux-drawer-account-icon, .sigaa-ux-drawer-account-item:not(.sigaa-ux-drawer-account-item--exit) .sigaa-ux-drawer-account-icon svg) {
+  color: #1b9e97 !important;
+  stroke: #1b9e97 !important;
+}
+
+html[data-sigaa-ux-theme="dark"] body[class*="sigaa-ux-"] :is(.sigaa-ux-tabbar-item.is-active, .sigaa-ux-tabbar-item:hover) {
+  background: #313338 !important;
+}
+
+html[data-sigaa-ux-theme="dark"] body[class*="sigaa-ux-"] :is(.sigaa-ux-drawer-category:hover, .sigaa-ux-drawer-category[aria-expanded="true"], .sigaa-ux-drawer-submenu-item:hover, .sigaa-ux-drawer-submenu-item[aria-expanded="true"], .sigaa-ux-drawer-submenu-folder:hover, .sigaa-ux-drawer-submenu-folder[aria-expanded="true"], .sigaa-ux-drawer-account-item:not(.sigaa-ux-drawer-account-item--exit):hover, #sigaa-ux-ava-user-actions a:hover, #sigaa-ux-ava-user-actions button:hover, #painel-usuario a:hover) {
+  background: #383a40 !important;
+  border-color: #52555d !important;
+}
+
+html[data-sigaa-ux-theme="dark"] body[class*="sigaa-ux-"] :is(.sigaa-ux-tabbar-item.is-active, .sigaa-ux-tabbar-item:hover, .sigaa-ux-tabbar-item.is-search) :is(.sigaa-ux-tabbar-icon, .sigaa-ux-tabbar-icon svg) {
   color: #ffffff !important;
   stroke: #ffffff !important;
+}
+
+html[data-sigaa-ux-theme="dark"] body[class*="sigaa-ux-"] .sigaa-ux-tabbar-item.is-active .sigaa-ux-tabbar-avatar {
+  border-color: #ffffff !important;
+}
+
+html[data-sigaa-ux-theme="dark"] body[class*="sigaa-ux-"] .sigaa-ux-drawer-search-input:focus,
+html[data-sigaa-ux-theme="dark"] body[class*="sigaa-ux-"] .sigaa-ux-drawer-search-input:focus-visible {
+  border-color: #ffffff !important;
+  box-shadow: none !important;
+  outline: none !important;
 }
 
 /* ── Alto Contraste (sem letras verdes e sem bordas duplicadas) ───────────── */
@@ -1054,7 +1097,7 @@ html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-ava-active #menuTurmaVir
   stroke: currentColor !important;
 }
 
-html[data-sigaa-ux-theme="high-contrast"] body[class*="sigaa-ux-"] :is(table.formulario, form, #conteudo) :is(input[type="button"], input[type="reset"], button[type="button"]:not(.sigaa-ux-theme-btn):not(.sigaa-ux-theme-option):not(.sigaa-ux-title-link):not(.sigaa-ux-sipac-submenu-btn), .sigaa-ux-btn-secondary, .sigaa-ux-btn--secondary, input[type="submit"][value*="Cancelar" i]) {
+html[data-sigaa-ux-theme="high-contrast"] body[class*="sigaa-ux-"] :is(table.formulario, form, #conteudo) :is(input[type="button"], input[type="reset"], button[type="button"]:not(.sigaa-ux-theme-btn):not(.sigaa-ux-theme-option):not(.sigaa-ux-periodo-toggle):not(.sigaa-ux-title-link):not(.sigaa-ux-sipac-submenu-btn), .sigaa-ux-btn-secondary, .sigaa-ux-btn--secondary, input[type="submit"][value*="Cancelar" i]) {
   background-color: #000000 !important;
   color: #ffffff !important;
   border: 1.5px solid #ffffff !important;
@@ -2494,18 +2537,37 @@ html[data-sigaa-ux-theme="high-contrast"] body[class*="sigaa-ux-"] .sigaa-ux-the
 }
 
 /* Tabbar, bottom sheets e gaveta mobile no alto contraste */
-html[data-sigaa-ux-theme="high-contrast"] body[class*="sigaa-ux-"] :is(.sigaa-ux-tabbar, .sigaa-ux-tabbar-sheet, .sigaa-ux-tabbar-sheet-head, .sigaa-ux-tabbar-list-btn, .sigaa-ux-nav-drawer, .sigaa-ux-drawer-header, .sigaa-ux-drawer-cat-btn, .sigaa-ux-drawer-cat-btn[aria-expanded="true"], .sigaa-ux-drawer-item, .sigaa-ux-quicklink-item) {
+html[data-sigaa-ux-theme="high-contrast"] body[class*="sigaa-ux-"] :is(.sigaa-ux-tabbar, .sigaa-ux-tabbar-sheet, .sigaa-ux-tabbar-sheet-head, .sigaa-ux-tabbar-list-btn, .sigaa-ux-nav-drawer, .sigaa-ux-drawer-header, .sigaa-ux-drawer-category, .sigaa-ux-drawer-category:hover, .sigaa-ux-drawer-category[aria-expanded="true"], .sigaa-ux-drawer-cat-btn, .sigaa-ux-drawer-cat-btn[aria-expanded="true"], .sigaa-ux-drawer-item, .sigaa-ux-quicklink-item) {
   background-color: #000000 !important;
   color: #ffffff !important;
   border-color: rgba(255, 255, 255, 0.45) !important;
 }
 
-html[data-sigaa-ux-theme="high-contrast"] body[class*="sigaa-ux-"] :is(.sigaa-ux-tabbar-btn, .sigaa-ux-tabbar-label) {
+html[data-sigaa-ux-theme="high-contrast"] body[class*="sigaa-ux-"] :is(.sigaa-ux-tabbar-sheet-title, .sigaa-ux-tabbar-sheet-head *, .sigaa-ux-drawer-category .sigaa-ux-drawer-cat-label, .sigaa-ux-drawer-category:hover .sigaa-ux-drawer-cat-label, .sigaa-ux-drawer-category[aria-expanded="true"] .sigaa-ux-drawer-cat-label, .sigaa-ux-drawer-submenu-item, .sigaa-ux-drawer-submenu-item[aria-expanded="true"], .sigaa-ux-drawer-submenu-folder, .sigaa-ux-drawer-submenu-folder[aria-expanded="true"], .sigaa-ux-drawer-submenu-label, .sigaa-ux-drawer-account-item, .sigaa-ux-tabbar-btn, .sigaa-ux-tabbar-item, .sigaa-ux-tabbar-label) {
   color: #ffffff !important;
 }
 
-html[data-sigaa-ux-theme="high-contrast"] body[class*="sigaa-ux-"] :is(.sigaa-ux-tabbar-btn.is-active, .sigaa-ux-tabbar-btn.is-active .sigaa-ux-tabbar-label) {
+html[data-sigaa-ux-theme="high-contrast"] body[class*="sigaa-ux-"] :is(.sigaa-ux-drawer-submenu-item:hover, .sigaa-ux-drawer-submenu-folder:hover, .sigaa-ux-drawer-account-item:hover) {
+  background-color: #1a1a1a !important;
   color: #ffd60a !important;
+  border-color: #ffd60a !important;
+}
+
+html[data-sigaa-ux-theme="high-contrast"] body[class*="sigaa-ux-"] :is(#barraEsquerda, .sigaa-ux-nav-drawer) .sigaa-ux-drawer-account-item :is(.sigaa-ux-drawer-account-icon, .sigaa-ux-drawer-account-icon svg),
+html[data-sigaa-ux-theme="high-contrast"] body[class*="sigaa-ux-"] :is(.sigaa-ux-drawer-account-item .sigaa-ux-drawer-account-icon, .sigaa-ux-drawer-account-item .sigaa-ux-drawer-account-icon svg) {
+  color: #ffd60a !important;
+  stroke: #ffd60a !important;
+}
+
+html[data-sigaa-ux-theme="high-contrast"] body[class*="sigaa-ux-"] :is(.sigaa-ux-tabbar-btn.is-active, .sigaa-ux-tabbar-btn.is-active .sigaa-ux-tabbar-label, .sigaa-ux-tabbar-item.is-active, .sigaa-ux-tabbar-item.is-active .sigaa-ux-tabbar-label) {
+  color: #ffd60a !important;
+}
+
+html[data-sigaa-ux-theme="high-contrast"] body[class*="sigaa-ux-"] .sigaa-ux-drawer-search-input:focus,
+html[data-sigaa-ux-theme="high-contrast"] body[class*="sigaa-ux-"] .sigaa-ux-drawer-search-input:focus-visible {
+  border-color: #ffd60a !important;
+  box-shadow: none !important;
+  outline: none !important;
 }
 
 html[data-sigaa-ux-theme="high-contrast"] body[class*="sigaa-ux-"] .sigaa-ux-tabbar-btn--search .sigaa-ux-tabbar-icon {
@@ -2523,4 +2585,67 @@ html[data-sigaa-ux-theme="high-contrast"] body[class*="sigaa-ux-"] :is(.sigaa-ux
   background-color: #1a1a1a !important;
   color: #ffd60a !important;
   border-color: #ffd60a !important;
+}
+
+/* ── Header global sticky (desktop e mobile) ─────────────────────────────── */
+html.sigaa-ux-document,
+html.sigaa-ux-ava-document,
+html.sigaa-ux-document body[class*="sigaa-ux-"],
+html.sigaa-ux-ava-document body.sigaa-ux-ava-active {
+  overflow-x: clip !important;
+  overflow-y: visible !important;
+}
+
+html.sigaa-ux-ava-document body.sigaa-ux-ava-active:not(.sigaa-ux-ava-drawer-open) #baseLayout {
+  height: auto !important;
+  max-height: none !important;
+  overflow-x: clip !important;
+  overflow-y: visible !important;
+}
+
+html.sigaa-ux-document body[class*="sigaa-ux-"] #cabecalho,
+html.sigaa-ux-ava-document body.sigaa-ux-ava-active #baseLayout > #cabecalho,
+html.sigaa-ux-document body.sigaa-ux-ava-active #baseLayout > #cabecalho {
+  position: sticky !important;
+  top: 0 !important;
+  z-index: 1000 !important;
+}
+
+html.sigaa-ux-document body[class*="sigaa-ux-"] .sigaa-ux-mobile-header {
+  position: sticky !important;
+  top: 0 !important;
+  z-index: 1000 !important;
+}
+
+/* Permite rolar submenus longos dentro do header sticky sem sair da tela */
+html.sigaa-ux-document body[class*="sigaa-ux-"] :is(div[id^="cmSubMenu"], div[id*="SubMenu"]) {
+  max-height: calc(100vh - 210px) !important;
+  max-height: calc(100dvh - 210px) !important;
+  overflow-y: auto !important;
+  overflow-x: hidden !important;
+  overscroll-behavior: contain !important;
+  scrollbar-gutter: stable !important;
+  scrollbar-width: thin !important;
+}
+
+html.sigaa-ux-document body[class*="sigaa-ux-"] #menu-dropdown.sigaa-ux-global-menu .sigaa-ux-global-submenu,
+html.sigaa-ux-document body.sigaa-ux-ava-active #sigaa-ux-ava-desktop-menu .sigaa-ux-ava-desktop-submenu {
+  max-height: calc(100vh - 210px) !important;
+  max-height: calc(100dvh - 210px) !important;
+  overflow-y: auto !important;
+  overflow-x: hidden !important;
+  overscroll-behavior: contain !important;
+  scrollbar-gutter: stable !important;
+  scrollbar-width: thin !important;
+}
+
+/* Remove fundo/borda residual atrás dos cards de Todas as Turmas no mobile */
+@media (max-width: 768px) {
+  html[data-sigaa-ux-theme="dark"] body.sigaa-ux-discente-turmas-active :is(.sigaa-ux-table-scroll, #conteudo table.listagem, #conteudo table.listagem > tbody),
+  html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-discente-turmas-active :is(.sigaa-ux-table-scroll, #conteudo table.listagem, #conteudo table.listagem > tbody) {
+    background: transparent !important;
+    background-color: transparent !important;
+    border: 0 !important;
+    box-shadow: none !important;
+  }
 }

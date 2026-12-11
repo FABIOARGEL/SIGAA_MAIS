@@ -6,7 +6,7 @@ html.sigaa-ux-document {
   width: 100% !important;
   max-width: 100% !important;
   min-width: 0 !important;
-  overflow-x: hidden !important;
+  overflow-x: clip !important;
   -webkit-text-size-adjust: 100% !important;
   font-family: var(--sigaa-ux-font) !important;
 }
@@ -17,7 +17,7 @@ body.sigaa-ux-active {
   width: 100% !important;
   max-width: 100% !important;
   min-width: 0 !important;
-  overflow-x: hidden !important;
+  overflow-x: clip !important;
   margin: 0 !important;
   padding: 0 !important;
   color: var(--sigaa-ux-ink) !important;
@@ -412,6 +412,7 @@ body.sigaa-ux-ava-active #conteudo #painel-erros.sigaa-ux-alert {
   border: 1px solid transparent !important;
   border-radius: var(--sigaa-ux-radius-sm) !important;
   background: transparent !important;
+  box-shadow: none !important;
   color: var(--sigaa-ux-ink) !important;
   font-family: var(--sigaa-ux-font) !important;
   font-size: var(--sigaa-ux-size-sm) !important;
