@@ -176,6 +176,9 @@
       );
       const discColIdx = headers.findIndex((h) => /disciplina/i.test(h));
 
+      let currentGroupRows = [];
+      const allGroups = [];
+
       table.querySelectorAll("tbody tr").forEach((row) => {
         if (row.closest("table") !== table) return;
         const cells = Array.from(row.children).filter((el) => el.tagName === "TD");
@@ -183,7 +186,51 @@
 
         if (cells.length === 1 && cells[0].classList.contains("periodo")) {
           row.classList.add("sigaa-ux-periodo-row");
+          const periodCell = cells[0];
+          const periodLabel = (periodCell.textContent || "").replace(/\s+/g, " ").trim();
+          const groupRows = [];
+          currentGroupRows = groupRows;
+          allGroups.push({ row, periodCell, periodLabel, groupRows });
+
+          if (!periodCell.querySelector(".sigaa-ux-periodo-toggle")) {
+            const toggleBtn = document.createElement("button");
+            toggleBtn.type = "button";
+            toggleBtn.className = "sigaa-ux-periodo-toggle";
+            toggleBtn.setAttribute("aria-expanded", "false");
+            toggleBtn.setAttribute(
+              "aria-label",
+              periodLabel ? `Mostrar ou ocultar turmas de ${periodLabel}` : "Mostrar ou ocultar turmas"
+            );
+
+            const labelSpan = document.createElement("span");
+            labelSpan.className = "sigaa-ux-periodo-label";
+            labelSpan.textContent = periodLabel;
+
+            const chevronWrap = document.createElement("span");
+            chevronWrap.className = "sigaa-ux-periodo-chevron";
+            chevronWrap.setAttribute("aria-hidden", "true");
+            chevronWrap.appendChild(makeIcon("chevronDown", "sigaa-ux-periodo-chevron-icon"));
+
+            toggleBtn.append(labelSpan, chevronWrap);
+            toggleBtn.addEventListener("click", () => {
+              const expanded = toggleBtn.getAttribute("aria-expanded") === "true";
+              const nextExpanded = !expanded;
+              toggleBtn.setAttribute("aria-expanded", String(nextExpanded));
+              row.classList.toggle("is-expanded", nextExpanded);
+              groupRows.forEach((courseRow) => {
+                courseRow.classList.toggle("sigaa-ux-periodo-collapsed", !nextExpanded);
+              });
+            });
+
+            periodCell.textContent = "";
+            periodCell.appendChild(toggleBtn);
+          }
           return;
+        }
+
+        if (currentGroupRows) {
+          currentGroupRows.push(row);
+          row.classList.add("sigaa-ux-periodo-collapsed");
         }
 
         cells.forEach((cell, idx) => {

@@ -1,6 +1,32 @@
 /* SIGAA MAIS — Portal do Discente · Todas as Turmas (Tablet e Mobile)
    Escopo: body.sigaa-ux-discente-turmas-active */
 
+/* Desktop: botão de período permanece visualmente neutro e todas as turmas ficam visíveis */
+body.sigaa-ux-discente-turmas-active .sigaa-ux-periodo-toggle {
+  appearance: none !important;
+  -webkit-appearance: none !important;
+  display: inline-flex !important;
+  align-items: center !important;
+  gap: 8px !important;
+  width: 100% !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  border: 0 !important;
+  background: transparent !important;
+  box-shadow: none !important;
+  color: inherit !important;
+  font-family: var(--sigaa-ux-font) !important;
+  font-size: inherit !important;
+  font-weight: 700 !important;
+  text-align: left !important;
+  cursor: default !important;
+  pointer-events: none !important;
+}
+
+body.sigaa-ux-discente-turmas-active .sigaa-ux-periodo-chevron {
+  display: none !important;
+}
+
 @media (max-width: 1120px) {
   body.sigaa-ux-discente-turmas-active #painel-usuario.sigaa-ux-user-panel {
     grid-template-columns: minmax(0, 1fr) !important;
@@ -123,11 +149,40 @@
   body.sigaa-ux-discente-turmas-active #conteudo table.listagem > tbody > tr.sigaa-ux-periodo-row > td.periodo {
     display: block !important;
     width: 100% !important;
+    padding: 0 !important;
     border: 0 !important;
     box-sizing: border-box !important;
   }
 
-  body.sigaa-ux-discente-turmas-active #conteudo table.listagem > tbody > tr:not(.sigaa-ux-periodo-row) {
+  body.sigaa-ux-discente-turmas-active .sigaa-ux-periodo-toggle {
+    justify-content: space-between !important;
+    min-height: 44px !important;
+    padding: 10px 14px !important;
+    cursor: pointer !important;
+    pointer-events: auto !important;
+  }
+
+  body.sigaa-ux-discente-turmas-active .sigaa-ux-periodo-chevron {
+    display: inline-flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    flex-shrink: 0 !important;
+    width: 20px !important;
+    height: 20px !important;
+    color: inherit !important;
+    transition: transform var(--sigaa-ux-transition) !important;
+  }
+
+  body.sigaa-ux-discente-turmas-active .sigaa-ux-periodo-chevron svg {
+    width: 18px !important;
+    height: 18px !important;
+  }
+
+  body.sigaa-ux-discente-turmas-active #conteudo table.listagem > tbody > tr.sigaa-ux-periodo-row.is-expanded .sigaa-ux-periodo-chevron {
+    transform: rotate(180deg) !important;
+  }
+
+  body.sigaa-ux-discente-turmas-active #conteudo table.listagem > tbody > tr:not(.sigaa-ux-periodo-row):not(.sigaa-ux-periodo-collapsed) {
     display: flex !important;
     flex-wrap: wrap !important;
     width: 100% !important;
@@ -138,6 +193,10 @@
     box-shadow: var(--sigaa-ux-shadow-sm) !important;
     box-sizing: border-box !important;
     gap: 8px 10px !important;
+  }
+
+  body.sigaa-ux-discente-turmas-active #conteudo table.listagem > tbody > tr.sigaa-ux-periodo-collapsed {
+    display: none !important;
   }
 
   body.sigaa-ux-discente-turmas-active #conteudo table.listagem > tbody > tr:not(.sigaa-ux-periodo-row) > td {
