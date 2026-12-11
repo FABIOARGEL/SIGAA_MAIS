@@ -176,6 +176,7 @@ body.sigaa-ux-active #menu-dropdown.sigaa-ux-global-menu .sigaa-ux-global-submen
   border: 1px solid transparent !important;
   border-radius: var(--sigaa-ux-radius-md) !important;
   background: transparent !important;
+  box-shadow: none !important;
   color: var(--sigaa-ux-ink) !important;
   font-family: var(--sigaa-ux-font) !important;
   font-size: var(--sigaa-ux-size-base) !important;

@@ -62,6 +62,34 @@
   function adjustSubmenuEdge(submenuEl) {
     if (!submenuEl) return;
     submenuEl.classList.remove("is-align-right");
+    if (submenuEl.classList.contains("sigaa-ux-global-submenu--nested")) {
+      const parentLi = submenuEl.parentElement;
+      const anchor = parentLi && parentLi.querySelector(":scope > button");
+      if (anchor) {
+        const anchorRect = anchor.getBoundingClientRect();
+        submenuEl.style.setProperty("position", "fixed", "important");
+        submenuEl.style.setProperty("right", "auto", "important");
+        submenuEl.style.setProperty("top", `${Math.max(8, anchorRect.top - 7)}px`, "important");
+        submenuEl.style.setProperty("left", `${anchorRect.right + 4}px`, "important");
+        const rect = submenuEl.getBoundingClientRect();
+        if (rect.right > window.innerWidth - 12) {
+          submenuEl.classList.add("is-align-right");
+          submenuEl.style.setProperty(
+            "left",
+            `${Math.max(8, anchorRect.left - rect.width - 4)}px`,
+            "important"
+          );
+        }
+        if (rect.bottom > window.innerHeight - 12) {
+          submenuEl.style.setProperty(
+            "top",
+            `${Math.max(8, window.innerHeight - rect.height - 12)}px`,
+            "important"
+          );
+        }
+        return;
+      }
+    }
     const parentAlignedRight = Boolean(
       submenuEl.parentElement &&
       submenuEl.parentElement.closest(".sigaa-ux-global-submenu.is-align-right")

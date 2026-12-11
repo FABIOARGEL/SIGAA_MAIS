@@ -90,7 +90,7 @@
 }
 
 /* Botões da barra principal */
-:is(body.sigaa-ux-discente-active, body.sigaa-ux-active:has(#menu-dropdown.sigaa-ux-academic-nav)) #menu_form_menu_discente_discente_menu td > .sigaa-ux-menu-control,
+:is(body.sigaa-ux-discente-active, body.sigaa-ux-active:has(#menu-dropdown.sigaa-ux-academic-nav)) #menu_form_menu_discente_discente_menu > table > tbody > tr > td > .sigaa-ux-menu-control,
 :is(body.sigaa-ux-discente-active, body.sigaa-ux-active:has(#menu-dropdown.sigaa-ux-academic-nav)) #menu-dropdown td[class*="ThemeOfficeMainItem"] > .sigaa-ux-menu-control,
 :is(body.sigaa-ux-discente-active, body.sigaa-ux-active:has(#menu-dropdown.sigaa-ux-academic-nav)) #menu-dropdown td[class*="ThemeOfficeMainFolder"] > .sigaa-ux-menu-control,
 :is(body.sigaa-ux-discente-active, body.sigaa-ux-active:has(#menu-dropdown.sigaa-ux-academic-nav)) td[class*="ThemeOfficeMainItem"] > .sigaa-ux-menu-control,
@@ -114,7 +114,7 @@
   transition: background-color var(--sigaa-ux-transition), border-color var(--sigaa-ux-transition), color var(--sigaa-ux-transition), box-shadow var(--sigaa-ux-transition) !important;
 }
 
-:is(body.sigaa-ux-discente-active, body.sigaa-ux-active:has(#menu-dropdown.sigaa-ux-academic-nav)) #menu_form_menu_discente_discente_menu td > .sigaa-ux-menu-control:hover,
+:is(body.sigaa-ux-discente-active, body.sigaa-ux-active:has(#menu-dropdown.sigaa-ux-academic-nav)) #menu_form_menu_discente_discente_menu > table > tbody > tr > td > .sigaa-ux-menu-control:hover,
 :is(body.sigaa-ux-discente-active, body.sigaa-ux-active:has(#menu-dropdown.sigaa-ux-academic-nav)) #menu-dropdown td[class*="ThemeOfficeMainItem"] > .sigaa-ux-menu-control:hover,
 :is(body.sigaa-ux-discente-active, body.sigaa-ux-active:has(#menu-dropdown.sigaa-ux-academic-nav)) #menu-dropdown td[class*="ThemeOfficeMainFolder"] > .sigaa-ux-menu-control:hover,
 :is(body.sigaa-ux-discente-active, body.sigaa-ux-active:has(#menu-dropdown.sigaa-ux-academic-nav)) td[class*="ThemeOfficeMainItem"] > .sigaa-ux-menu-control:hover,
@@ -125,7 +125,7 @@
   box-shadow: var(--sigaa-ux-shadow-sm) !important;
 }
 
-:is(body.sigaa-ux-discente-active, body.sigaa-ux-active:has(#menu-dropdown.sigaa-ux-academic-nav)) #menu_form_menu_discente_discente_menu td > .sigaa-ux-menu-control:hover .sigaa-ux-menu-icon-wrap,
+:is(body.sigaa-ux-discente-active, body.sigaa-ux-active:has(#menu-dropdown.sigaa-ux-academic-nav)) #menu_form_menu_discente_discente_menu > table > tbody > tr > td > .sigaa-ux-menu-control:hover .sigaa-ux-menu-icon-wrap,
 :is(body.sigaa-ux-discente-active, body.sigaa-ux-active:has(#menu-dropdown.sigaa-ux-academic-nav)) #menu-dropdown td[class*="ThemeOfficeMainItem"] > .sigaa-ux-menu-control:hover .sigaa-ux-menu-icon-wrap,
 :is(body.sigaa-ux-discente-active, body.sigaa-ux-active:has(#menu-dropdown.sigaa-ux-academic-nav)) #menu-dropdown td[class*="ThemeOfficeMainFolder"] > .sigaa-ux-menu-control:hover .sigaa-ux-menu-icon-wrap,
 :is(body.sigaa-ux-discente-active, body.sigaa-ux-active:has(#menu-dropdown.sigaa-ux-academic-nav)) td[class*="ThemeOfficeMainItem"] > .sigaa-ux-menu-control:hover .sigaa-ux-menu-icon-wrap,
@@ -135,7 +135,7 @@
 }
 
 /* Estado expandido (aria-expanded="true") — botões de pasta */
-:is(body.sigaa-ux-discente-active, body.sigaa-ux-active:has(#menu-dropdown.sigaa-ux-academic-nav)) #menu_form_menu_discente_discente_menu td > .sigaa-ux-menu-control[aria-expanded="true"],
+:is(body.sigaa-ux-discente-active, body.sigaa-ux-active:has(#menu-dropdown.sigaa-ux-academic-nav)) #menu_form_menu_discente_discente_menu > table > tbody > tr > td > .sigaa-ux-menu-control[aria-expanded="true"],
 :is(body.sigaa-ux-discente-active, body.sigaa-ux-active:has(#menu-dropdown.sigaa-ux-academic-nav)) #menu-dropdown td[class*="ThemeOfficeMainFolder"] > .sigaa-ux-menu-control[aria-expanded="true"],
 :is(body.sigaa-ux-discente-active, body.sigaa-ux-active:has(#menu-dropdown.sigaa-ux-academic-nav)) td[class*="ThemeOfficeMainFolder"] > .sigaa-ux-menu-control[aria-expanded="true"] {
   border-color: var(--sigaa-ux-brand-700) !important;
@@ -144,7 +144,7 @@
   box-shadow: 0 0 0 3px rgba(44, 121, 88, .12) !important;
 }
 
-:is(body.sigaa-ux-discente-active, body.sigaa-ux-active:has(#menu-dropdown.sigaa-ux-academic-nav)) #menu_form_menu_discente_discente_menu td > .sigaa-ux-menu-control[aria-expanded="true"] .sigaa-ux-menu-icon-wrap,
+:is(body.sigaa-ux-discente-active, body.sigaa-ux-active:has(#menu-dropdown.sigaa-ux-academic-nav)) #menu_form_menu_discente_discente_menu > table > tbody > tr > td > .sigaa-ux-menu-control[aria-expanded="true"] .sigaa-ux-menu-icon-wrap,
 :is(body.sigaa-ux-discente-active, body.sigaa-ux-active:has(#menu-dropdown.sigaa-ux-academic-nav)) #menu-dropdown td[class*="ThemeOfficeMainFolder"] > .sigaa-ux-menu-control[aria-expanded="true"] .sigaa-ux-menu-icon-wrap,
 :is(body.sigaa-ux-discente-active, body.sigaa-ux-active:has(#menu-dropdown.sigaa-ux-academic-nav)) td[class*="ThemeOfficeMainFolder"] > .sigaa-ux-menu-control[aria-expanded="true"] .sigaa-ux-menu-icon-wrap {
   background: transparent !important;
