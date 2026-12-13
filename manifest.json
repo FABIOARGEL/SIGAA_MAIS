@@ -1,8 +1,27 @@
 {
   "manifest_version": 3,
   "name": "Legra UFOPA",
-  "version": "0.0.7",
+  "version": "0.0.8",
   "description": "Interface responsiva, acessibilidade e navegação moderna para o SIGAA da UFOPA.",
+  "permissions": [
+    "storage"
+  ],
+  "icons": {
+    "16": "src/assets/icon-16.png",
+    "32": "src/assets/icon-32.png",
+    "48": "src/assets/icon-48.png",
+    "128": "src/assets/icon-128.png"
+  },
+  "action": {
+    "default_title": "Legra UFOPA",
+    "default_popup": "src/popup/popup.html",
+    "default_icon": {
+      "16": "src/assets/icon-16.png",
+      "32": "src/assets/icon-32.png",
+      "48": "src/assets/icon-48.png",
+      "128": "src/assets/icon-128.png"
+    }
+  },
   "content_scripts": [
     {
       "matches": [
@@ -41,7 +60,8 @@
         "src/shared/collapsible-filter.js",
         "src/shared/preferences.js",
         "src/pages/login/login.js",
-        "src/pages/login/login-mobile-nav.js"
+        "src/pages/login/login-mobile-nav.js",
+        "src/shared/skip-links.js"
       ],
       "run_at": "document_idle"
     },
@@ -62,7 +82,8 @@
         "src/shared/icons.js",
         "src/shared/collapsible-filter.js",
         "src/shared/preferences.js",
-        "src/pages/menu_principal/menu-principal.js"
+        "src/pages/menu_principal/menu-principal.js",
+        "src/shared/skip-links.js"
       ],
       "run_at": "document_idle"
     },
@@ -74,6 +95,9 @@
         "src/styles/tokens.css",
         "src/styles/base.css",
         "src/styles/accessibility.css",
+        "src/styles/page-shell.css",
+        "src/styles/page-shell-mobile.css",
+        "src/styles/page-components.css",
         "src/pages/discente/discente-base.css",
         "src/pages/discente/discente-menu.css",
         "src/pages/discente/discente-content.css",
@@ -87,6 +111,7 @@
         "src/pages/discente/mobile-nav.css",
         "src/pages/discente/collapsible.css",
         "src/pages/discente/turmas-table.css",
+        "src/pages/discente/grade-horaria.css",
         "src/pages/ava/ava-base.css",
         "src/pages/ava/ava-breadcrumb.css",
         "src/pages/ava/ava-forms.css",
@@ -300,6 +325,7 @@
         "src/shared/icons.js",
         "src/shared/collapsible-filter.js",
         "src/shared/preferences.js",
+        "src/shared/page-shell.js",
         "src/pages/discente/menu/menu-cells.js",
         "src/pages/discente/menu/menu-controls.js",
         "src/pages/discente/menu/menu-hover.js",
@@ -410,6 +436,7 @@
         "src/pages/graduacao/dados-discente.js",
         "src/pages/discente/perfil.js",
         "src/pages/discente/todas-turmas.js",
+        "src/pages/discente/grade-horaria.js",
         "src/pages/discente/mobile-tabbar.js",
         "src/pages/discente/relatorio-notas.js",
         "src/pages/discente/relatorio-indices.js",
@@ -424,7 +451,8 @@
         "src/pages/extensao/view-participante.js",
         "src/pages/extensao/plano-trabalho-view.js",
         "src/shared/fallback.js",
-        "src/pages/discente/menu/global-menu.js"
+        "src/pages/discente/menu/global-menu.js",
+        "src/shared/skip-links.js"
       ],
       "run_at": "document_idle",
       "exclude_matches": [
@@ -461,7 +489,8 @@
         "src/shared/collapsible-filter.js",
         "src/shared/preferences.js",
         "src/pages/extensao/area-interna-cursos.js",
-        "src/pages/extensao/view-curso-evento.js"
+        "src/pages/extensao/view-curso-evento.js",
+        "src/shared/skip-links.js"
       ],
       "run_at": "document_idle"
     },
@@ -482,7 +511,8 @@
         "src/shared/dom.js",
         "src/shared/icons.js",
         "src/shared/preferences.js",
-        "src/pages/biblioteca/popup-ficha-marc.js"
+        "src/pages/biblioteca/popup-ficha-marc.js",
+        "src/shared/skip-links.js"
       ],
       "run_at": "document_idle"
     },
@@ -531,7 +561,8 @@
         "src/pages/discente/menu/menu-search.js",
         "src/pages/discente/mobile-nav.js",
         "src/pages/discente/mobile-tabbar.js",
-        "src/pages/discente/relatorio-notas.js"
+        "src/pages/discente/relatorio-notas.js",
+        "src/shared/skip-links.js"
       ],
       "run_at": "document_idle",
       "all_frames": true
@@ -561,7 +592,8 @@
         "src/pages/sipac/sipac-menu.js",
         "src/pages/sipac/sipac-global-header.js",
         "src/pages/sipac/sipac-mobile-nav.js",
-        "src/pages/discente/mobile-tabbar.js"
+        "src/pages/discente/mobile-tabbar.js",
+        "src/shared/skip-links.js"
       ],
       "run_at": "document_idle"
     },
@@ -592,7 +624,8 @@
         "src/pages/sipac/sipac-menu.js",
         "src/pages/sipac/sipac-global-header.js",
         "src/pages/sipac/sipac-mobile-nav.js",
-        "src/pages/discente/mobile-tabbar.js"
+        "src/pages/discente/mobile-tabbar.js",
+        "src/shared/skip-links.js"
       ],
       "run_at": "document_idle"
     },
@@ -621,7 +654,8 @@
         "src/pages/sipac/sipac-menu.js",
         "src/pages/sipac/sipac-global-header.js",
         "src/pages/sipac/sipac-mobile-nav.js",
-        "src/pages/discente/mobile-tabbar.js"
+        "src/pages/discente/mobile-tabbar.js",
+        "src/shared/skip-links.js"
       ],
       "run_at": "document_idle"
     },
@@ -650,7 +684,8 @@
         "src/pages/sipac/sipac-menu.js",
         "src/pages/sipac/sipac-global-header.js",
         "src/pages/sipac/sipac-mobile-nav.js",
-        "src/pages/discente/mobile-tabbar.js"
+        "src/pages/discente/mobile-tabbar.js",
+        "src/shared/skip-links.js"
       ],
       "run_at": "document_idle"
     },
@@ -685,7 +720,8 @@
         "src/pages/sipac/sipac-menu.js",
         "src/pages/sipac/sipac-global-header.js",
         "src/pages/sipac/sipac-mobile-nav.js",
-        "src/pages/discente/mobile-tabbar.js"
+        "src/pages/discente/mobile-tabbar.js",
+        "src/shared/skip-links.js"
       ],
       "run_at": "document_idle"
     },
@@ -714,7 +750,8 @@
         "src/pages/sipac/sipac-menu.js",
         "src/pages/sipac/sipac-global-header.js",
         "src/pages/sipac/sipac-mobile-nav.js",
-        "src/pages/discente/mobile-tabbar.js"
+        "src/pages/discente/mobile-tabbar.js",
+        "src/shared/skip-links.js"
       ],
       "run_at": "document_idle"
     },
@@ -743,7 +780,8 @@
         "src/pages/sipac/sipac-menu.js",
         "src/pages/sipac/sipac-global-header.js",
         "src/pages/sipac/sipac-mobile-nav.js",
-        "src/pages/discente/mobile-tabbar.js"
+        "src/pages/discente/mobile-tabbar.js",
+        "src/shared/skip-links.js"
       ],
       "run_at": "document_idle"
     },
@@ -773,7 +811,8 @@
         "src/pages/ava/ava-forms.js",
         "src/pages/cxpostal/caixa-postal.js",
         "src/pages/cxpostal/caixa-postal-mobile-nav.js",
-        "src/pages/discente/mobile-tabbar.js"
+        "src/pages/discente/mobile-tabbar.js",
+        "src/shared/skip-links.js"
       ],
       "run_at": "document_idle"
     },
@@ -793,7 +832,8 @@
         "src/shared/dom.js",
         "src/shared/icons.js",
         "src/shared/preferences.js",
-        "src/pages/admin/alterar-dados.js"
+        "src/pages/admin/alterar-dados.js",
+        "src/shared/skip-links.js"
       ],
       "run_at": "document_idle"
     }

@@ -46,21 +46,46 @@ function checkManifest() {
   }
 
   const references = [];
+  function checkManifestAsset(relativePath, label, kind = null) {
+    if (!relativePath) return;
+    const absolutePath = path.resolve(root, relativePath);
+    const relative = path.relative(root, absolutePath);
+    if (relative.startsWith('..') || path.isAbsolute(relative)) {
+      errors.push(`Caminho fora da raiz no manifesto (${label}): ${relativePath}`);
+      return;
+    }
+    if (!statSafe(absolutePath)) {
+      errors.push(`Arquivo do manifesto não encontrado (${label}): ${relativePath}`);
+      return;
+    }
+    if (kind) references.push({ kind, path: absolutePath });
+  }
+
   for (const contentScript of manifest.content_scripts ?? []) {
     for (const kind of ['js', 'css']) {
       for (const relativePath of contentScript[kind] ?? []) {
-        const absolutePath = path.resolve(root, relativePath);
-        const relative = path.relative(root, absolutePath);
-        if (relative.startsWith('..') || path.isAbsolute(relative)) {
-          errors.push(`Caminho fora da raiz no manifesto: ${relativePath}`);
-          continue;
-        }
-        if (!statSafe(absolutePath)) {
-          errors.push(`Arquivo do manifesto não encontrado: ${relativePath}`);
-          continue;
-        }
-        references.push({ kind, path: absolutePath });
+        checkManifestAsset(relativePath, `content_scripts.${kind}`, kind);
       }
+    }
+  }
+
+  for (const iconPath of Object.values(manifest.icons ?? {})) {
+    checkManifestAsset(iconPath, 'icons');
+  }
+  if (manifest.action?.default_popup) {
+    checkManifestAsset(manifest.action.default_popup, 'action.default_popup');
+    const popupDir = path.dirname(manifest.action.default_popup);
+    const popupJs = path.join(popupDir, 'popup.js').split(path.sep).join('/');
+    const popupCss = path.join(popupDir, 'popup.css').split(path.sep).join('/');
+    if (statSafe(path.resolve(root, popupJs))) references.push({ kind: 'js', path: path.resolve(root, popupJs) });
+    if (statSafe(path.resolve(root, popupCss))) references.push({ kind: 'css', path: path.resolve(root, popupCss) });
+  }
+  const actionIcons = manifest.action?.default_icon;
+  if (typeof actionIcons === 'string') {
+    checkManifestAsset(actionIcons, 'action.default_icon');
+  } else if (actionIcons && typeof actionIcons === 'object') {
+    for (const iconPath of Object.values(actionIcons)) {
+      checkManifestAsset(iconPath, 'action.default_icon');
     }
   }
 
@@ -154,11 +179,34 @@ function checkTypography(references) {
   console.log(`Tipografia: ${checked} arquivos CSS verificados.`);
 }
 
+function checkIcons() {
+  const iconsPath = path.join(root, 'src/shared/icons.js');
+  if (!statSafe(iconsPath)) return;
+  const lines = readFileSync(iconsPath, 'utf8').split(/\r?\n/);
+  const seen = new Map();
+  let totalKeys = 0;
+
+  lines.forEach((line, idx) => {
+    const match = /^\s{4}([a-zA-Z0-9_]+)\s*:/.exec(line);
+    if (!match) return;
+    totalKeys += 1;
+    const key = match[1];
+    if (seen.has(key)) {
+      errors.push(`Chave duplicada em src/shared/icons.js: "${key}" (linhas ${seen.get(key)} e ${idx + 1})`);
+    } else {
+      seen.set(key, idx + 1);
+    }
+  });
+
+  console.log(`Ícones SVG: ${totalKeys} chaves verificadas em src/shared/icons.js.`);
+}
+
 const manifestReferences = checkManifest();
 if (manifestReferences.length > 0) {
   checkJavaScript(manifestReferences);
   checkTypography(manifestReferences);
 }
+checkIcons();
 checkMarkdownLinks();
 
 for (const warning of warnings) console.warn(`AVISO: ${warning}`);
