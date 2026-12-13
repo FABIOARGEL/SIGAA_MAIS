@@ -83,11 +83,113 @@
     header.append(brand, actions);
   }
 
-  function enhanceChartsAndFormulaLink() {
+  function enhanceIdentificationCard() {
     const ident = safeQuery("#identificacao");
-    if (ident) {
-      ident.setAttribute("aria-label", "Identificação do discente");
+    if (!ident || ident.dataset.sigaaUxReady === "1") return;
+    ident.dataset.sigaaUxReady = "1";
+    ident.setAttribute("aria-label", "Identificação do discente");
+
+    const fields = new Map();
+    safeQueryAll("tr", ident).forEach((row) => {
+      const cells = Array.from(row.children);
+      for (let i = 0; i < cells.length; i += 1) {
+        const cell = cells[i];
+        if (cell.tagName !== "TH") continue;
+        const label = (cell.textContent || "").replace(/\s+/g, " ").trim().replace(/:$/, "").trim();
+        const valueCell = cells[i + 1];
+        const value = valueCell && valueCell.tagName === "TD"
+          ? (valueCell.textContent || "").replace(/\s+/g, " ").trim()
+          : "";
+        if (label) {
+          fields.set(label.toLowerCase(), { label, value: value || "—" });
+        }
+      }
+    });
+
+    const getField = (key, fallbackLabel) => {
+      const match = fields.get(key);
+      if (match) return { label: fallbackLabel || match.label, value: match.value };
+      return null;
+    };
+
+    const card = document.createElement("section");
+    card.className = "sigaa-ux-indices-ident-card";
+    card.setAttribute("aria-label", "Identificação do discente");
+
+    const createItem = (item, modifier) => {
+      const box = document.createElement("div");
+      box.className = modifier
+        ? `sigaa-ux-indices-ident-item ${modifier}`
+        : "sigaa-ux-indices-ident-item";
+
+      const labelEl = document.createElement("span");
+      labelEl.className = "sigaa-ux-indices-ident-label";
+      labelEl.textContent = item.label;
+
+      const valueEl = document.createElement("span");
+      valueEl.className = "sigaa-ux-indices-ident-value";
+      valueEl.textContent = item.value;
+
+      box.append(labelEl, valueEl);
+      return box;
+    };
+
+    const nome = getField("nome", "Discente");
+    const curso = getField("curso", "Curso");
+    if (nome) card.appendChild(createItem(nome, "is-full is-primary"));
+    if (curso) card.appendChild(createItem(curso, "is-full"));
+
+    const grid = document.createElement("div");
+    grid.className = "sigaa-ux-indices-ident-grid";
+
+    const orderedKeys = [
+      ["período letivo", "Período Letivo"],
+      ["matrícula", "Matrícula"],
+      ["nível", "Nível"],
+      ["cidade", "Cidade"],
+      ["vínculo", "Vínculo"],
+      ["formação", "Formação"],
+    ];
+
+    const used = new Set(["nome", "curso"]);
+    orderedKeys.forEach(([key, label]) => {
+      const item = getField(key, label);
+      if (item) {
+        grid.appendChild(createItem(item));
+        used.add(key);
+      }
+    });
+
+    fields.forEach((item, key) => {
+      if (!used.has(key)) {
+        grid.appendChild(createItem(item));
+      }
+    });
+
+    if (grid.children.length > 0) {
+      card.appendChild(grid);
     }
+
+    ident.insertAdjacentElement("afterend", card);
+  }
+
+  function wrapSectionCards() {
+    safeQueryAll("#relatorio > h2").forEach((heading) => {
+      if (heading.parentElement && heading.parentElement.classList.contains("sigaa-ux-indices-section-card")) {
+        return;
+      }
+      const next = heading.nextElementSibling;
+      if (!next || next.tagName !== "TABLE") return;
+
+      const card = document.createElement("section");
+      card.className = "sigaa-ux-indices-section-card";
+      heading.parentNode.insertBefore(card, heading);
+      card.append(heading, next);
+    });
+  }
+
+  function enhanceChartsAndFormulaLink() {
+    enhanceIdentificationCard();
 
     safeQueryAll("#relatorio > table").forEach((tbl) => {
       if (tbl.id === "identificacao" || tbl.id === "tabelaDescricao" || tbl.classList.contains("tabelaRelatorio")) {
@@ -95,8 +197,12 @@
       }
       if (safeQuery('img[src*="cewolf"]', tbl)) {
         tbl.classList.add("sigaa-ux-indices-chart-table");
+      } else if (safeQuery("#link", tbl)) {
+        tbl.classList.add("sigaa-ux-indices-formula-table");
       }
     });
+
+    wrapSectionCards();
 
     const formulaLink = safeQuery("#relatorio #link");
     if (formulaLink && formulaLink.dataset.sigaaUxReady !== "1") {
