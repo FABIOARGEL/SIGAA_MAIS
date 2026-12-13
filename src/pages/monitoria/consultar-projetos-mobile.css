@@ -1,18 +1,6 @@
 /* SIGAA MAIS — Monitoria · Consultar Situação dos Projetos de Ensino (Tablet e Mobile)
    Escopo: body.sigaa-ux-monitoria-projetos-active */
 
-@media (max-width: 1120px) {
-  body.sigaa-ux-monitoria-projetos-active #painel-usuario.sigaa-ux-user-panel {
-    grid-template-columns: minmax(0, 1fr) !important;
-    grid-template-areas: "identity" "actions" !important;
-    gap: 12px !important;
-  }
-
-  body.sigaa-ux-monitoria-projetos-active .sigaa-ux-user-actions ul {
-    justify-content: flex-start !important;
-  }
-}
-
 @media (max-width: 768px) {
   body.sigaa-ux-monitoria-projetos-active #conteudo {
     padding: 14px 12px 24px !important;

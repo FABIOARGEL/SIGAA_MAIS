@@ -1,18 +1,6 @@
 /* SIGAA MAIS — Ações Associadas · Visualizar Ação Integrada (Tablet e Mobile)
    Escopo: body.sigaa-ux-acoes-view-active */
 
-@media (max-width: 1120px) {
-  body.sigaa-ux-acoes-view-active #painel-usuario.sigaa-ux-user-panel {
-    grid-template-columns: minmax(0, 1fr) !important;
-    grid-template-areas: "identity" "actions" !important;
-    gap: 12px !important;
-  }
-
-  body.sigaa-ux-acoes-view-active .sigaa-ux-user-actions ul {
-    justify-content: flex-start !important;
-  }
-}
-
 @media (max-width: 768px) {
   body.sigaa-ux-acoes-view-active #conteudo {
     padding: 14px 12px 24px !important;

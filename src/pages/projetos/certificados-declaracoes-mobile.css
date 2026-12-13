@@ -1,18 +1,6 @@
 /* SIGAA MAIS — Ações Associadas · Certificados e Declarações (Tablet e Mobile)
    Escopo: body.sigaa-ux-projetos-certificados-active */
 
-@media (max-width: 1120px) {
-  body.sigaa-ux-projetos-certificados-active #painel-usuario.sigaa-ux-user-panel {
-    grid-template-columns: minmax(0, 1fr) !important;
-    grid-template-areas: "identity" "actions" !important;
-    gap: 12px !important;
-  }
-
-  body.sigaa-ux-projetos-certificados-active .sigaa-ux-user-actions ul {
-    justify-content: flex-start !important;
-  }
-}
-
 @media (max-width: 768px) {
   body.sigaa-ux-projetos-certificados-active #conteudo {
     padding: 14px 0 20px !important;
@@ -41,11 +29,7 @@
     padding: 12px !important;
   }
 
-  body.sigaa-ux-projetos-certificados-active .sigaa-ux-user-action-link {
-    min-height: 38px !important;
-  }
-
-  /* Tabelas em layout de cards no mobile (zero overflow horizontal) */
+/* Tabelas em layout de cards no mobile (zero overflow horizontal) */
   body.sigaa-ux-projetos-certificados-active .sigaa-ux-table-scroll,
   body.sigaa-ux-projetos-certificados-active #conteudo table.subFormulario,
   body.sigaa-ux-projetos-certificados-active #conteudo table.subFormulario tbody {

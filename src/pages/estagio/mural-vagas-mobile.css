@@ -1,18 +1,6 @@
 /* SIGAA MAIS — Estágio · Mural de Vagas (Tablet e Mobile)
    Escopo: body.sigaa-ux-estagio-mural-active */
 
-@media (max-width: 1120px) {
-  body.sigaa-ux-estagio-mural-active #painel-usuario.sigaa-ux-user-panel {
-    grid-template-columns: minmax(0, 1fr) !important;
-    grid-template-areas: "identity" "actions" !important;
-    gap: 12px !important;
-  }
-
-  body.sigaa-ux-estagio-mural-active .sigaa-ux-user-actions ul {
-    justify-content: flex-start !important;
-  }
-}
-
 @media (max-width: 768px) {
   body.sigaa-ux-estagio-mural-active #conteudo {
     padding: 14px 0 20px !important;

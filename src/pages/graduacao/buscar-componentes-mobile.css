@@ -14,22 +14,13 @@
 }
 
 @media (max-width: 768px) {
-  body.sigaa-ux-graduacao-componentes-active #info-sistema.sigaa-ux-system-header {
-    padding: 12px 14px !important;
-    gap: 10px !important;
-  }
-
-  body.sigaa-ux-graduacao-componentes-active #info-sistema .sigaa-ux-header-tools {
+body.sigaa-ux-graduacao-componentes-active #info-sistema .sigaa-ux-header-tools {
     width: 100% !important;
     justify-content: flex-end !important;
     margin-left: 0 !important;
   }
 
-  body.sigaa-ux-graduacao-componentes-active #painel-usuario.sigaa-ux-user-panel {
-    padding: 12px 14px !important;
-  }
-
-  body.sigaa-ux-graduacao-componentes-active #info-usuario.sigaa-ux-user-info {
+body.sigaa-ux-graduacao-componentes-active #info-usuario.sigaa-ux-user-info {
     grid-template-columns: minmax(0, 1fr) !important;
     grid-template-areas: "name" "unit" "period" !important;
     gap: 6px !important;

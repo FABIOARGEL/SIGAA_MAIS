@@ -142,7 +142,7 @@
     document.body.dataset.sigaaUxDocumentosDiplomaReady = "1";
 
     document.documentElement.classList.add("sigaa-ux-document");
-    document.body.classList.add("sigaa-ux-active", "sigaa-ux-documentos-diploma-active");
+    document.body.classList.add("sigaa-ux-active", "sigaa-ux-documentos-diploma-active", "sigaa-ux-page-shell");
 
     enhanceHeaderAndFooter();
     enhanceFormAndLegend();

@@ -1,45 +1,20 @@
 /* SIGAA MAIS — Projetos · Projetos que Participo (Tablet e Mobile)
    Escopo: body.sigaa-ux-projetos-participo-active */
 
-@media (max-width: 1120px) {
-  body.sigaa-ux-projetos-participo-active #painel-usuario.sigaa-ux-user-panel {
-    grid-template-columns: minmax(0, 1fr) !important;
-    grid-template-areas: "identity" "actions" !important;
-    gap: 10px !important;
-  }
-
-  body.sigaa-ux-projetos-participo-active .sigaa-ux-user-actions ul {
-    justify-content: flex-start !important;
-  }
-}
-
 @media (max-width: 768px) {
-  body.sigaa-ux-projetos-participo-active #info-sistema.sigaa-ux-system-header {
-    padding: 10px 12px !important;
-    gap: 10px !important;
-  }
-
-  body.sigaa-ux-projetos-participo-active #info-sistema .dir.sigaa-ux-header-tools {
+body.sigaa-ux-projetos-participo-active #info-sistema .dir.sigaa-ux-header-tools {
     width: 100% !important;
     margin-left: 0 !important;
     justify-content: flex-end !important;
   }
 
-  body.sigaa-ux-projetos-participo-active #painel-usuario.sigaa-ux-user-panel {
-    padding: 10px 12px !important;
-  }
-
-  body.sigaa-ux-projetos-participo-active #info-usuario.sigaa-ux-user-info {
+body.sigaa-ux-projetos-participo-active #info-usuario.sigaa-ux-user-info {
     grid-template-columns: minmax(0, 1fr) !important;
     grid-template-areas: "name" "unit" "semester" !important;
     gap: 4px !important;
   }
 
-  body.sigaa-ux-projetos-participo-active .sigaa-ux-semester {
-    justify-self: start !important;
-  }
-
-  body.sigaa-ux-projetos-participo-active #conteudo {
+body.sigaa-ux-projetos-participo-active #conteudo {
     padding: 12px 0 18px !important;
   }
 

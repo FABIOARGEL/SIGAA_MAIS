@@ -174,7 +174,7 @@
 
     ensureViewportMeta();
     document.documentElement.classList.add("sigaa-ux-document");
-    document.body.classList.add("sigaa-ux-active", "sigaa-ux-turma-ferias-active");
+    document.body.classList.add("sigaa-ux-active", "sigaa-ux-turma-ferias-active", "sigaa-ux-page-shell");
 
     enhanceHeaderAndFooter();
     enhanceContent();

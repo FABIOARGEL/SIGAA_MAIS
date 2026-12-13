@@ -12,18 +12,6 @@ body.sigaa-ux-turma-ferias-active {
   overflow-x: clip !important;
 }
 
-body.sigaa-ux-turma-ferias-active #container {
-  display: flex !important;
-  flex-direction: column !important;
-  min-height: 100vh !important;
-  width: 100% !important;
-  max-width: none !important;
-  margin: 0 !important;
-  padding: 0 !important;
-  border: 0 !important;
-  background: transparent !important;
-}
-
 body.sigaa-ux-turma-ferias-active #cabecalho {
   width: 100% !important;
   margin: 0 !important;
@@ -311,17 +299,6 @@ body.sigaa-ux-turma-ferias-active #conteudo * {
   font-variant: normal !important;
 }
 
-body.sigaa-ux-turma-ferias-active #conteudo {
-  width: 100% !important;
-  max-width: 100% !important;
-  min-width: 0 !important;
-  margin: 0 !important;
-  padding: 22px 0 24px !important;
-  background: transparent !important;
-  border: 0 !important;
-  box-sizing: border-box !important;
-}
-
 body.sigaa-ux-turma-ferias-active #conteudo > h2,
 body.sigaa-ux-turma-ferias-active .descricaoOperacao,
 body.sigaa-ux-turma-ferias-active .infoAltRem,
@@ -332,36 +309,6 @@ body.sigaa-ux-turma-ferias-active table.listagem {
   margin-left: auto !important;
   margin-right: auto !important;
   box-sizing: border-box !important;
-}
-
-body.sigaa-ux-turma-ferias-active #conteudo > h2 {
-  display: flex !important;
-  flex-wrap: wrap !important;
-  align-items: center !important;
-  gap: 8px !important;
-  margin-top: 0 !important;
-  margin-bottom: 18px !important;
-  padding: 12px 16px !important;
-  border: 1px solid var(--sigaa-ux-line) !important;
-  border-radius: var(--sigaa-ux-radius-md) !important;
-  background: var(--sigaa-ux-surface) !important;
-  box-shadow: var(--sigaa-ux-shadow-sm) !important;
-  font-size: var(--sigaa-ux-size-lg) !important;
-  font-weight: 700 !important;
-  line-height: 1.35 !important;
-  color: var(--sigaa-ux-ink) !important;
-  text-align: left !important;
-}
-
-body.sigaa-ux-turma-ferias-active #conteudo > h2 a {
-  font-size: inherit !important;
-  font-weight: 700 !important;
-  color: var(--sigaa-ux-brand-950) !important;
-  text-decoration: none !important;
-}
-
-body.sigaa-ux-turma-ferias-active #conteudo > h2 a:hover {
-  text-decoration: underline !important;
 }
 
 /* Descrição da operação */
@@ -560,14 +507,6 @@ body.sigaa-ux-turma-ferias-active .sigaa-ux-action-icon-btn:hover {
 }
 
 /* Botão voltar + Rodapé */
-body.sigaa-ux-turma-ferias-active .sigaa-ux-back-bar {
-  width: calc(100% - 2 * clamp(18px, 2.4vw, 38px)) !important;
-  max-width: 1200px !important;
-  margin: 0 auto 24px !important;
-  padding: 0 !important;
-  text-align: center !important;
-  box-sizing: border-box !important;
-}
 
 body.sigaa-ux-turma-ferias-active .sigaa-ux-turma-ferias-back-btn {
   display: inline-flex !important;

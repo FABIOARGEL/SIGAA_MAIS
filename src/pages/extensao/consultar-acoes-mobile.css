@@ -2,55 +2,25 @@
    Extraído de consultar-acoes.css para modularização. */
 
 /* ── 7. Responsivo (Tablet e Mobile) ────────────────────────────────────────── */
-@media (max-width: 1120px) {
-  body.sigaa-ux-extensao-active #painel-usuario.sigaa-ux-user-panel {
-    grid-template-columns: minmax(0, 1fr) !important;
-    grid-template-areas: "identity" "actions" !important;
-    gap: 12px !important;
-  }
-
-  body.sigaa-ux-extensao-active .sigaa-ux-user-actions ul {
-    justify-content: flex-start !important;
-  }
-}
-
 @media (max-width: 768px) {
-  body.sigaa-ux-extensao-active #info-sistema.sigaa-ux-system-header {
-    align-items: flex-start !important;
-    gap: 10px !important;
-    padding: 12px 14px !important;
-  }
-
-  body.sigaa-ux-extensao-active .sigaa-ux-brand-mark {
+body.sigaa-ux-extensao-active .sigaa-ux-brand-mark {
     flex-basis: 36px !important;
     width: 36px !important;
     height: 36px !important;
   }
 
-  body.sigaa-ux-extensao-active .sigaa-ux-brand-copy {
-    flex-basis: calc(100% - 48px) !important;
-  }
-
-  body.sigaa-ux-extensao-active #info-sistema h1 {
+body.sigaa-ux-extensao-active #info-sistema h1 {
     font-size: var(--sigaa-ux-size-md) !important;
   }
 
-  body.sigaa-ux-extensao-active #info-sistema h3 {
-    font-size: var(--sigaa-ux-size-xs) !important;
-  }
-
-  body.sigaa-ux-extensao-active #info-sistema .dir.sigaa-ux-header-tools {
+body.sigaa-ux-extensao-active #info-sistema .dir.sigaa-ux-header-tools {
     flex: 1 0 100% !important;
     justify-content: flex-start !important;
     margin: 2px 0 0 !important;
     gap: 6px !important;
   }
 
-  body.sigaa-ux-extensao-active #tempoSessao {
-    display: none !important;
-  }
-
-  body.sigaa-ux-extensao-active #painel-usuario.sigaa-ux-user-panel {
+body.sigaa-ux-extensao-active #painel-usuario.sigaa-ux-user-panel {
     padding: 12px 14px !important;
   }
 

@@ -1,46 +1,20 @@
 /* SIGAA MAIS — SAE · Cadastro Único de Bolsistas (Apresentação — Tablet e Mobile)
    Escopo: body.sigaa-ux-sae-apresentacao-active */
 
-@media (max-width: 1120px) {
-  body.sigaa-ux-sae-apresentacao-active #painel-usuario.sigaa-ux-user-panel {
-    grid-template-columns: minmax(0, 1fr) !important;
-    grid-template-areas: "identity" "actions" !important;
-    gap: 12px !important;
-  }
-
-  body.sigaa-ux-sae-apresentacao-active .sigaa-ux-user-actions ul {
-    justify-content: flex-start !important;
-  }
-}
-
 @media (max-width: 768px) {
-  body.sigaa-ux-sae-apresentacao-active #info-sistema.sigaa-ux-system-header {
-    padding: 12px 14px !important;
-    gap: 10px !important;
-  }
-
-  body.sigaa-ux-sae-apresentacao-active #info-sistema .dir.sigaa-ux-header-tools {
+body.sigaa-ux-sae-apresentacao-active #info-sistema .dir.sigaa-ux-header-tools {
     width: 100% !important;
     margin: 0 !important;
     justify-content: space-between !important;
   }
 
-  body.sigaa-ux-sae-apresentacao-active #painel-usuario.sigaa-ux-user-panel {
-    padding: 12px 14px !important;
-  }
-
-  body.sigaa-ux-sae-apresentacao-active #info-usuario.sigaa-ux-user-info {
+body.sigaa-ux-sae-apresentacao-active #info-usuario.sigaa-ux-user-info {
     grid-template-columns: minmax(0, 1fr) !important;
     grid-template-areas: "name" "unit" "semester" !important;
     gap: 6px !important;
   }
 
-  body.sigaa-ux-sae-apresentacao-active #info-usuario .sigaa-ux-semester {
-    justify-self: start !important;
-    margin-top: 2px !important;
-  }
-
-  body.sigaa-ux-sae-apresentacao-active #conteudo {
+body.sigaa-ux-sae-apresentacao-active #conteudo {
     padding: 14px 0 20px !important;
   }
 

@@ -2,40 +2,9 @@
    Escopo: body.sigaa-ux-agregador-bolsas-active
    Layout responsivo para desktop e mobile, preservando JSF/RichFaces/Prototype e mostrarFiltrosOportunidades(). */
 
-html.sigaa-ux-document,
-body.sigaa-ux-agregador-bolsas-active {
-  min-height: 100vh !important;
-  background: var(--sigaa-ux-canvas) !important;
-  background-image: none !important;
-  color: var(--sigaa-ux-ink) !important;
-  font-family: var(--sigaa-ux-font) !important;
-}
-
 body.sigaa-ux-agregador-bolsas-active :is(#info-sistema, #painel-usuario, #conteudo, #rodape, .sigaa-ux-back-bar, div.autocomplete),
 body.sigaa-ux-agregador-bolsas-active :is(#info-sistema, #painel-usuario, #conteudo, #rodape, .sigaa-ux-back-bar, div.autocomplete) * {
   font-family: var(--sigaa-ux-font) !important;
-}
-
-body.sigaa-ux-agregador-bolsas-active #container {
-  display: flex !important;
-  flex-direction: column !important;
-  min-height: 100vh !important;
-  overflow-x: clip !important;
-}
-
-body.sigaa-ux-agregador-bolsas-active #container,
-body.sigaa-ux-agregador-bolsas-active #cabecalho,
-body.sigaa-ux-agregador-bolsas-active #conteudo,
-body.sigaa-ux-agregador-bolsas-active #rodape {
-  width: 100% !important;
-  max-width: 100% !important;
-  min-width: 0 !important;
-  margin: 0 !important;
-  border: 0 !important;
-  border-radius: 0 !important;
-  box-shadow: none !important;
-  background: transparent !important;
-  box-sizing: border-box !important;
 }
 
 body.sigaa-ux-agregador-bolsas-active #menu-principal,
@@ -339,13 +308,6 @@ body.sigaa-ux-agregador-bolsas-active #conteudo * {
   font-variant: normal !important;
 }
 
-body.sigaa-ux-agregador-bolsas-active #conteudo {
-  width: 100% !important;
-  max-width: 100% !important;
-  margin: 0 !important;
-  padding: 22px 0 32px !important;
-}
-
 body.sigaa-ux-agregador-bolsas-active #conteudo > h2,
 body.sigaa-ux-agregador-bolsas-active #conteudo .descricaoOperacao,
 body.sigaa-ux-agregador-bolsas-active #busca,
@@ -357,35 +319,6 @@ body.sigaa-ux-agregador-bolsas-active .sigaa-ux-back-bar {
   margin-left: auto !important;
   margin-right: auto !important;
   box-sizing: border-box !important;
-}
-
-body.sigaa-ux-agregador-bolsas-active #conteudo > h2 {
-  display: flex !important;
-  flex-wrap: wrap !important;
-  align-items: center !important;
-  gap: 8px !important;
-  margin-top: 0 !important;
-  margin-bottom: 18px !important;
-  padding: 12px 16px !important;
-  border: 1px solid var(--sigaa-ux-line) !important;
-  border-radius: var(--sigaa-ux-radius-md) !important;
-  background: var(--sigaa-ux-surface) !important;
-  color: var(--sigaa-ux-ink) !important;
-  font-size: var(--sigaa-ux-size-lg)!important;
-  font-weight: 700 !important;
-  line-height: 1.35 !important;
-  text-align: left !important;
-  box-shadow: var(--sigaa-ux-shadow-sm) !important;
-}
-
-body.sigaa-ux-agregador-bolsas-active #conteudo > h2 a {
-  color: var(--sigaa-ux-brand-700) !important;
-  text-decoration: none !important;
-  font-weight: 700 !important;
-}
-
-body.sigaa-ux-agregador-bolsas-active #conteudo > h2 a:hover {
-  text-decoration: underline !important;
 }
 
 body.sigaa-ux-agregador-bolsas-active #conteudo .descricaoOperacao {
@@ -739,12 +672,6 @@ body.sigaa-ux-agregador-bolsas-active #conteudo .infoAltRem {
   box-shadow: var(--sigaa-ux-shadow-sm) !important;
 }
 
-body.sigaa-ux-agregador-bolsas-active .sigaa-ux-legend-item {
-  display: inline-flex !important;
-  align-items: center !important;
-  gap: 8px !important;
-}
-
 body.sigaa-ux-agregador-bolsas-active .sigaa-ux-legend-icon,
 body.sigaa-ux-agregador-bolsas-active .sigaa-ux-view-icon,
 body.sigaa-ux-agregador-bolsas-active .sigaa-ux-back-icon {
@@ -893,58 +820,6 @@ body.sigaa-ux-agregador-bolsas-active .sigaa-ux-action-group {
   align-items: center !important;
   justify-content: flex-end !important;
   gap: 6px !important;
-}
-
-body.sigaa-ux-agregador-bolsas-active .sigaa-ux-view-action {
-  display: inline-flex !important;
-  align-items: center !important;
-  justify-content: center !important;
-  width: 34px !important;
-  height: 34px !important;
-  padding: 0 !important;
-  border: 1px solid var(--sigaa-ux-line) !important;
-  border-radius: var(--sigaa-ux-radius-md) !important;
-  background: var(--sigaa-ux-surface) !important;
-  color: var(--sigaa-ux-brand-700) !important;
-  text-decoration: none !important;
-  transition: background var(--sigaa-ux-transition), border-color var(--sigaa-ux-transition) !important;
-}
-
-body.sigaa-ux-agregador-bolsas-active .sigaa-ux-view-action:hover,
-body.sigaa-ux-agregador-bolsas-active .sigaa-ux-view-action:focus-visible {
-  background: var(--sigaa-ux-brand-100) !important;
-  border-color: var(--sigaa-ux-brand-200) !important;
-}
-
-body.sigaa-ux-agregador-bolsas-active .sigaa-ux-back-bar {
-  display: flex !important;
-  justify-content: center !important;
-  margin: 0 auto 24px !important;
-  padding: 0 !important;
-}
-
-body.sigaa-ux-agregador-bolsas-active .sigaa-ux-back-link {
-  display: inline-flex !important;
-  align-items: center !important;
-  justify-content: center !important;
-  gap: 8px !important;
-  min-height: 40px !important;
-  padding: 8px 18px !important;
-  border: 1px solid var(--sigaa-ux-line) !important;
-  border-radius: var(--sigaa-ux-radius-md) !important;
-  background: var(--sigaa-ux-surface) !important;
-  color: var(--sigaa-ux-brand-700) !important;
-  font-family: var(--sigaa-ux-font) !important;
-  font-size: var(--sigaa-ux-size-base)!important;
-  font-weight: 700 !important;
-  text-decoration: none !important;
-  box-shadow: var(--sigaa-ux-shadow-sm) !important;
-}
-
-body.sigaa-ux-agregador-bolsas-active .sigaa-ux-back-link:hover,
-body.sigaa-ux-agregador-bolsas-active .sigaa-ux-back-link:focus-visible {
-  background: var(--sigaa-ux-brand-100) !important;
-  border-color: var(--sigaa-ux-brand-200) !important;
 }
 
 body.sigaa-ux-agregador-bolsas-active #rodape.sigaa-ux-agregador-footer {

@@ -32,17 +32,7 @@
   body.sigaa-ux-cv-principal-active #info-sistema,
   body.sigaa-ux-cv-principal-active #info-sistema.sigaa-ux-system-header,
   body.sigaa-ux-cv-principal-active #painel-usuario,
-  body.sigaa-ux-cv-principal-active #painel-usuario.sigaa-ux-user-panel {
-    display: none !important;
-    min-height: 0 !important;
-    height: 0 !important;
-    margin: 0 !important;
-    padding: 0 !important;
-    border: 0 !important;
-    overflow: hidden !important;
-  }
-
-  body.sigaa-ux-cv-principal-active #conteudo {
+body.sigaa-ux-cv-principal-active #conteudo {
     padding: 14px 0 20px !important;
   }
 

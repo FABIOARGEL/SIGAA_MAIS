@@ -2,18 +2,6 @@
    Extraído de documentos-autenticados.css para modularização. */
 
 /* ── 6. Responsivo (Tablet e Mobile) ────────────────────────────────────────── */
-@media (max-width: 1120px) {
-  body.sigaa-ux-extensao-documentos-active #painel-usuario.sigaa-ux-user-panel {
-    grid-template-columns: minmax(0, 1fr) !important;
-    grid-template-areas: "identity" "actions" !important;
-    gap: 12px !important;
-  }
-
-  body.sigaa-ux-extensao-documentos-active .sigaa-ux-user-actions ul {
-    justify-content: flex-start !important;
-  }
-}
-
 @media (max-width: 768px) {
   body.sigaa-ux-extensao-documentos-active #conteudo {
     padding: 14px 0 20px !important;

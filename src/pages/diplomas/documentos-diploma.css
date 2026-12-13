@@ -12,21 +12,6 @@ body.sigaa-ux-documentos-diploma-active {
   overflow-x: clip !important;
 }
 
-body.sigaa-ux-documentos-diploma-active #container {
-  display: flex !important;
-  flex-direction: column !important;
-  min-height: 100vh !important;
-  width: 100% !important;
-  max-width: 100% !important;
-  min-width: 0 !important;
-  margin: 0 auto !important;
-  padding: 0 !important;
-  background: transparent !important;
-  border: 0 !important;
-  box-shadow: none !important;
-  overflow-x: clip !important;
-}
-
 body.sigaa-ux-documentos-diploma-active #cabecalho {
   width: 100% !important;
   margin: 0 !important;
@@ -298,50 +283,11 @@ body.sigaa-ux-documentos-diploma-active .sigaa-ux-user-action-link font {
   margin-left: 3px !important;
 }
 
-body.sigaa-ux-documentos-diploma-active #menu-principal {
-  display: none !important;
-}
-
 /* Conteúdo */
-body.sigaa-ux-documentos-diploma-active #conteudo {
-  width: 100% !important;
-  max-width: 1200px !important;
-  min-width: 0 !important;
-  margin: 20px auto 32px !important;
-  padding: 0 16px !important;
-  background: transparent !important;
-  border: 0 !important;
-  box-sizing: border-box !important;
-}
 
 body.sigaa-ux-documentos-diploma-active #conteudo,
 body.sigaa-ux-documentos-diploma-active #conteudo * {
   font-family: var(--sigaa-ux-font) !important;
-}
-
-body.sigaa-ux-documentos-diploma-active #conteudo > h2 {
-  margin: 0 0 16px !important;
-  padding: 14px 18px !important;
-  border: 1px solid var(--sigaa-ux-line) !important;
-  border-radius: var(--sigaa-ux-radius-lg) !important;
-  background: var(--sigaa-ux-surface) !important;
-  box-shadow: var(--sigaa-ux-shadow-sm) !important;
-  font-size: var(--sigaa-ux-size-md) !important;
-  font-weight: 700 !important;
-  line-height: 1.4 !important;
-  color: var(--sigaa-ux-ink) !important;
-  text-align: left !important;
-}
-
-body.sigaa-ux-documentos-diploma-active #conteudo > h2 a {
-  font-size: inherit !important;
-  font-weight: inherit !important;
-  color: var(--sigaa-ux-brand-950) !important;
-  text-decoration: none !important;
-}
-
-body.sigaa-ux-documentos-diploma-active #conteudo > h2 a:hover {
-  text-decoration: underline !important;
 }
 
 /* Descrição da operação */

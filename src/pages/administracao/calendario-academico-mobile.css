@@ -14,12 +14,7 @@
 }
 
 @media (max-width: 768px) {
-  body.sigaa-ux-calendario-academico-active #info-sistema.sigaa-ux-system-header {
-    padding: 12px 14px !important;
-    gap: 10px !important;
-  }
-
-  body.sigaa-ux-calendario-academico-active #info-sistema.sigaa-ux-system-header .dir,
+body.sigaa-ux-calendario-academico-active #info-sistema.sigaa-ux-system-header .dir,
   body.sigaa-ux-calendario-academico-active #info-sistema .sigaa-ux-header-tools {
     width: 100% !important;
     justify-content: flex-start !important;

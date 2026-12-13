@@ -1,18 +1,6 @@
 /* SIGAA MAIS — Ensino · Solicitação de Trancamento de Matrícula (Tablet e Mobile)
    Escopo: body.sigaa-ux-ensino-trancamento-solicitacao-active */
 
-@media (max-width: 1120px) {
-  body.sigaa-ux-ensino-trancamento-solicitacao-active #painel-usuario.sigaa-ux-user-panel {
-    grid-template-columns: minmax(0, 1fr) !important;
-    grid-template-areas: "identity" "actions" !important;
-    gap: 10px !important;
-  }
-
-  body.sigaa-ux-ensino-trancamento-solicitacao-active .sigaa-ux-user-actions ul {
-    justify-content: flex-start !important;
-  }
-}
-
 @media (max-width: 768px) {
   body.sigaa-ux-ensino-trancamento-solicitacao-active #conteudo {
     padding: 10px 0 16px !important;

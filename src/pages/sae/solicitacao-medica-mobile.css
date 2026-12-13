@@ -1,18 +1,6 @@
 /* SIGAA MAIS — SAE · Cadastrar Solicitação Médica (Tablet e Mobile)
    Escopo: body.sigaa-ux-sae-medica-active */
 
-@media (max-width: 1120px) {
-  body.sigaa-ux-sae-medica-active #painel-usuario.sigaa-ux-user-panel {
-    grid-template-columns: minmax(0, 1fr) !important;
-    grid-template-areas: "identity" "actions" !important;
-    gap: 12px !important;
-  }
-
-  body.sigaa-ux-sae-medica-active .sigaa-ux-user-actions ul {
-    justify-content: flex-start !important;
-  }
-}
-
 @media (max-width: 768px) {
   body.sigaa-ux-sae-medica-active #conteudo {
     padding: 14px 0 20px !important;

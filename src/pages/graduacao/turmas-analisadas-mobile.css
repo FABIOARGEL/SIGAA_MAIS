@@ -1,36 +1,13 @@
 /* SIGAA MAIS — Graduação · Matrículas Submetidas (Tablet e Mobile)
    Escopo: body.sigaa-ux-graduacao-turmas-analisadas-active */
 
-@media (max-width: 1120px) {
-  body.sigaa-ux-graduacao-turmas-analisadas-active #painel-usuario.sigaa-ux-user-panel {
-    grid-template-columns: minmax(0, 1fr) !important;
-    grid-template-areas: "identity" "actions" !important;
-    gap: 12px !important;
-  }
-
-  body.sigaa-ux-graduacao-turmas-analisadas-active .sigaa-ux-user-actions ul {
-    justify-content: flex-start !important;
-  }
-}
-
 @media (max-width: 768px) {
-  body.sigaa-ux-graduacao-turmas-analisadas-active #info-sistema.sigaa-ux-system-header {
-    padding: 12px !important;
-    gap: 10px !important;
-  }
-
-  body.sigaa-ux-graduacao-turmas-analisadas-active .sigaa-ux-brand-copy {
+body.sigaa-ux-graduacao-turmas-analisadas-active .sigaa-ux-brand-copy {
     flex: 1 1 180px !important;
     min-width: 0 !important;
   }
 
-  body.sigaa-ux-graduacao-turmas-analisadas-active #info-sistema .dir.sigaa-ux-header-tools {
-    width: 100% !important;
-    justify-content: space-between !important;
-    margin-left: 0 !important;
-  }
-
-  body.sigaa-ux-graduacao-turmas-analisadas-active #painel-usuario.sigaa-ux-user-panel {
+body.sigaa-ux-graduacao-turmas-analisadas-active #painel-usuario.sigaa-ux-user-panel {
     padding: 12px !important;
   }
 
@@ -44,11 +21,7 @@
     justify-self: start !important;
   }
 
-  body.sigaa-ux-graduacao-turmas-analisadas-active .sigaa-ux-user-action-link {
-    min-height: 38px !important;
-  }
-
-  body.sigaa-ux-graduacao-turmas-analisadas-active #conteudo {
+body.sigaa-ux-graduacao-turmas-analisadas-active #conteudo {
     padding: 14px 0 20px !important;
   }
 

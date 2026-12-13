@@ -1,0 +1,309 @@
+/* SIGAA MAIS — Componentes Compartilhados de Conteúdo
+   Escopo: body.sigaa-ux-page-shell
+   Centraliza área principal (#conteudo), breadcrumb (#conteudo > h2),
+   avisos (.sigaa-ux-operation-notice), legendas, tabelas padrão, botões,
+   ações de tabela, estado vazio e barra de retorno (.sigaa-ux-back-bar).
+   Carregado antes dos CSS específicos de página para permitir overrides locais. */
+
+/* ── 1. Área principal e Breadcrumb (#conteudo / #conteudo > h2) ────────────── */
+body.sigaa-ux-page-shell #conteudo {
+  flex: 1 0 auto !important;
+  max-width: 1200px !important;
+  margin: 0 auto !important;
+  padding: 22px clamp(14px, 3vw, 32px) 32px !important;
+}
+
+body.sigaa-ux-page-shell #conteudo > h2 {
+  display: flex !important;
+  flex-wrap: wrap !important;
+  align-items: center !important;
+  gap: 8px !important;
+  margin: 0 0 18px !important;
+  padding: 12px 16px !important;
+  border: 1px solid var(--sigaa-ux-line) !important;
+  border-radius: var(--sigaa-ux-radius-md) !important;
+  background: var(--sigaa-ux-surface) !important;
+  background-image: none !important;
+  color: var(--sigaa-ux-ink) !important;
+  font-size: var(--sigaa-ux-size-lg) !important;
+  font-weight: 700 !important;
+  line-height: 1.35 !important;
+  letter-spacing: normal !important;
+  box-shadow: var(--sigaa-ux-shadow-sm) !important;
+}
+
+body.sigaa-ux-page-shell #conteudo > h2 a {
+  color: var(--sigaa-ux-brand-700) !important;
+  text-decoration: none !important;
+  font-weight: 700 !important;
+}
+
+body.sigaa-ux-page-shell #conteudo > h2 a:hover {
+  text-decoration: underline !important;
+}
+
+/* ── 2. Aviso de operação (.sigaa-ux-operation-notice) ──────────────────────── */
+body.sigaa-ux-page-shell .sigaa-ux-operation-notice {
+  margin-top: 0 !important;
+  margin-bottom: 18px !important;
+  padding: 16px 20px !important;
+  border: 1px solid var(--sigaa-ux-line) !important;
+  border-radius: var(--sigaa-ux-radius-md) !important;
+  background: var(--sigaa-ux-surface) !important;
+  background-image: none !important;
+  color: var(--sigaa-ux-ink) !important;
+  box-shadow: var(--sigaa-ux-shadow-sm) !important;
+  box-sizing: border-box !important;
+}
+
+body.sigaa-ux-page-shell .sigaa-ux-operation-notice p {
+  margin: 0 0 8px !important;
+  color: var(--sigaa-ux-ink) !important;
+  font-size: var(--sigaa-ux-size-base) !important;
+  line-height: 1.55 !important;
+}
+
+body.sigaa-ux-page-shell .sigaa-ux-operation-notice p:last-child {
+  margin-bottom: 0 !important;
+}
+
+/* ── 3. Botões padrão (.sigaa-ux-btn / primary / secondary) ─────────────────── */
+body.sigaa-ux-page-shell .sigaa-ux-btn,
+body.sigaa-ux-page-shell .sigaa-ux-btn-primary,
+body.sigaa-ux-page-shell .sigaa-ux-btn-secondary {
+  display: inline-flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  gap: 8px !important;
+  min-height: 40px !important;
+  padding: 8px 20px !important;
+  border-radius: var(--sigaa-ux-radius-md) !important;
+  font-family: var(--sigaa-ux-font) !important;
+  font-size: var(--sigaa-ux-size-base) !important;
+  font-weight: 700 !important;
+  line-height: 1.25 !important;
+  text-decoration: none !important;
+  cursor: pointer !important;
+  box-shadow: var(--sigaa-ux-shadow-sm) !important;
+  transition: background var(--sigaa-ux-transition), border-color var(--sigaa-ux-transition), color var(--sigaa-ux-transition) !important;
+}
+
+body.sigaa-ux-page-shell .sigaa-ux-btn-primary {
+  border: 1px solid var(--sigaa-ux-brand-950) !important;
+  background: var(--sigaa-ux-brand-950) !important;
+  color: #ffffff !important;
+}
+
+body.sigaa-ux-page-shell .sigaa-ux-btn-primary:hover,
+body.sigaa-ux-page-shell .sigaa-ux-btn-primary:focus-visible {
+  border-color: var(--sigaa-ux-brand-900) !important;
+  background: var(--sigaa-ux-brand-900) !important;
+  color: #ffffff !important;
+}
+
+body.sigaa-ux-page-shell .sigaa-ux-btn-secondary {
+  border: 1px solid var(--sigaa-ux-line) !important;
+  background: var(--sigaa-ux-surface) !important;
+  color: var(--sigaa-ux-ink) !important;
+}
+
+body.sigaa-ux-page-shell .sigaa-ux-btn-secondary:hover,
+body.sigaa-ux-page-shell .sigaa-ux-btn-secondary:focus-visible {
+  border-color: var(--sigaa-ux-brand-200) !important;
+  background: var(--sigaa-ux-brand-100) !important;
+  color: var(--sigaa-ux-brand-900) !important;
+}
+
+/* ── 4. Legenda, ícones de ação e link no título ────────────────────────────── */
+body.sigaa-ux-page-shell .sigaa-ux-action-legend {
+  display: flex !important;
+  flex-wrap: wrap !important;
+  align-items: center !important;
+  justify-content: center !important;
+  gap: 8px 18px !important;
+  width: 100% !important;
+  margin: 0 0 14px !important;
+  padding: 10px 14px !important;
+  border: 1px solid var(--sigaa-ux-line) !important;
+  border-radius: var(--sigaa-ux-radius-md) !important;
+  background: var(--sigaa-ux-surface) !important;
+  background-image: none !important;
+  color: var(--sigaa-ux-muted) !important;
+  font-size: var(--sigaa-ux-size-sm) !important;
+  font-weight: 600 !important;
+  box-sizing: border-box !important;
+}
+
+body.sigaa-ux-page-shell .sigaa-ux-legend-item {
+  display: inline-flex !important;
+  align-items: center !important;
+  gap: 6px !important;
+}
+
+body.sigaa-ux-page-shell .sigaa-ux-legend-icon,
+body.sigaa-ux-page-shell .sigaa-ux-view-icon,
+body.sigaa-ux-page-shell .sigaa-ux-empty-icon {
+  display: inline-flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  flex: 0 0 auto !important;
+}
+
+body.sigaa-ux-page-shell .sigaa-ux-legend-icon svg,
+body.sigaa-ux-page-shell .sigaa-ux-view-icon svg {
+  display: block !important;
+  width: 16px !important;
+  height: 16px !important;
+  fill: none !important;
+  stroke: currentColor !important;
+  stroke-width: 1.8 !important;
+  stroke-linecap: round !important;
+  stroke-linejoin: round !important;
+}
+
+body.sigaa-ux-page-shell .sigaa-ux-legend-icon-danger,
+body.sigaa-ux-page-shell .sigaa-ux-view-action-danger {
+  color: var(--sigaa-ux-error) !important;
+}
+
+body.sigaa-ux-page-shell .sigaa-ux-view-action {
+  display: inline-flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  width: 36px !important;
+  height: 36px !important;
+  padding: 0 !important;
+  border: 1px solid var(--sigaa-ux-line) !important;
+  border-radius: var(--sigaa-ux-radius-md) !important;
+  background: var(--sigaa-ux-surface) !important;
+  color: var(--sigaa-ux-brand-700) !important;
+  text-decoration: none !important;
+  transition: background var(--sigaa-ux-transition), border-color var(--sigaa-ux-transition) !important;
+}
+
+body.sigaa-ux-page-shell .sigaa-ux-view-action:hover,
+body.sigaa-ux-page-shell .sigaa-ux-view-action:focus-visible {
+  border-color: var(--sigaa-ux-brand-200) !important;
+  background: var(--sigaa-ux-brand-100) !important;
+  color: var(--sigaa-ux-brand-900) !important;
+}
+
+body.sigaa-ux-page-shell .sigaa-ux-title-link {
+  color: var(--sigaa-ux-brand-950) !important;
+  font-weight: 600 !important;
+  text-decoration: underline !important;
+  text-decoration-color: var(--sigaa-ux-brand-200) !important;
+  text-decoration-thickness: 1px !important;
+  text-underline-offset: 3px !important;
+}
+
+/* ── 5. Contêiner de tabela e tabelas padrão (.sigaa-ux-table-scroll) ───────── */
+body.sigaa-ux-page-shell .sigaa-ux-table-scroll {
+  width: 100% !important;
+  max-width: 100% !important;
+  margin-top: 12px !important;
+  box-sizing: border-box !important;
+}
+
+/* ── 6. Estado vazio (.sigaa-ux-empty-state) ────────────────────────────────── */
+body.sigaa-ux-page-shell .sigaa-ux-empty-state {
+  display: flex !important;
+  flex-direction: column !important;
+  align-items: center !important;
+  justify-content: center !important;
+  gap: 10px !important;
+  width: 100% !important;
+  padding: 28px 16px !important;
+  color: var(--sigaa-ux-muted) !important;
+  font-size: var(--sigaa-ux-size-md) !important;
+  font-weight: 600 !important;
+  text-align: center !important;
+}
+
+body.sigaa-ux-page-shell .sigaa-ux-empty-icon svg {
+  display: block !important;
+  width: 32px !important;
+  height: 32px !important;
+  fill: none !important;
+  stroke: currentColor !important;
+  stroke-width: 1.6 !important;
+  stroke-linecap: round !important;
+  stroke-linejoin: round !important;
+}
+
+/* ── 7. Barra de retorno (.sigaa-ux-back-bar / .sigaa-ux-back-link) ─────────── */
+body.sigaa-ux-page-shell .sigaa-ux-back-bar {
+  width: 100% !important;
+  max-width: 1200px !important;
+  margin: 0 auto 24px !important;
+  padding: 0 clamp(14px, 3vw, 32px) !important;
+  text-align: center !important;
+  box-sizing: border-box !important;
+}
+
+body.sigaa-ux-page-shell .sigaa-ux-back-link {
+  display: inline-flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  gap: 8px !important;
+  min-height: 38px !important;
+  padding: 8px 18px !important;
+  border: 1px solid var(--sigaa-ux-line) !important;
+  border-radius: var(--sigaa-ux-radius-md) !important;
+  background: var(--sigaa-ux-surface) !important;
+  color: var(--sigaa-ux-brand-700) !important;
+  font-family: var(--sigaa-ux-font) !important;
+  font-size: var(--sigaa-ux-size-base) !important;
+  font-weight: 700 !important;
+  text-decoration: none !important;
+  box-shadow: var(--sigaa-ux-shadow-sm) !important;
+  transition: background var(--sigaa-ux-transition), border-color var(--sigaa-ux-transition) !important;
+}
+
+body.sigaa-ux-page-shell .sigaa-ux-back-link:hover,
+body.sigaa-ux-page-shell .sigaa-ux-back-link:focus-visible {
+  border-color: var(--sigaa-ux-brand-200) !important;
+  background: var(--sigaa-ux-brand-100) !important;
+  color: var(--sigaa-ux-brand-900) !important;
+}
+
+body.sigaa-ux-page-shell .sigaa-ux-back-icon {
+  display: inline-flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  color: var(--sigaa-ux-brand-700) !important;
+}
+
+body.sigaa-ux-page-shell .sigaa-ux-back-icon svg {
+  display: block !important;
+  width: 16px !important;
+  height: 16px !important;
+  fill: none !important;
+  stroke: currentColor !important;
+  stroke-width: 2 !important;
+  stroke-linecap: round !important;
+  stroke-linejoin: round !important;
+}
+
+/* ── 8. Rodapé Biblioteca (.sigaa-ux-biblioteca-footer) ─────────────────────── */
+body.sigaa-ux-page-shell #rodape.sigaa-ux-biblioteca-footer {
+  margin-top: auto !important;
+  padding: 16px clamp(14px, 3vw, 32px) !important;
+  border-top: 1px solid var(--sigaa-ux-line) !important;
+  background: var(--sigaa-ux-surface) !important;
+  color: var(--sigaa-ux-muted) !important;
+  font-size: var(--sigaa-ux-size-xs) !important;
+  text-align: center !important;
+}
+
+body.sigaa-ux-page-shell #rodape.sigaa-ux-biblioteca-footer p {
+  margin: 0 !important;
+  color: var(--sigaa-ux-muted) !important;
+  font-size: var(--sigaa-ux-size-xs) !important;
+}
+
+body.sigaa-ux-page-shell #rodape.sigaa-ux-biblioteca-footer a {
+  color: var(--sigaa-ux-brand-700) !important;
+  font-weight: 600 !important;
+  text-decoration: none !important;
+}

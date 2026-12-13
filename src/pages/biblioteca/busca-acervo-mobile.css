@@ -2,18 +2,6 @@
    Extraído de busca-acervo.css para modularização. */
 
 /* ── 9. Responsivo (Tablet e Mobile) ────────────────────────────────────────── */
-@media (max-width: 1120px) {
-  body.sigaa-ux-biblioteca-acervo-active #painel-usuario.sigaa-ux-user-panel {
-    grid-template-columns: minmax(0, 1fr) !important;
-    grid-template-areas: "identity" "actions" !important;
-    gap: 12px !important;
-  }
-
-  body.sigaa-ux-biblioteca-acervo-active .sigaa-ux-user-actions ul {
-    justify-content: flex-start !important;
-  }
-}
-
 @media (max-width: 768px) {
   body.sigaa-ux-biblioteca-acervo-active #conteudo {
     padding: 14px 0 20px !important;
@@ -34,11 +22,7 @@
     margin-bottom: 14px !important;
   }
 
-  body.sigaa-ux-biblioteca-acervo-active #painel-usuario.sigaa-ux-user-panel {
-    padding: 12px !important;
-  }
-
-  body.sigaa-ux-biblioteca-acervo-active .sigaa-ux-user-action-link {
+body.sigaa-ux-biblioteca-acervo-active .sigaa-ux-user-action-link {
     min-height: 38px !important;
   }
 

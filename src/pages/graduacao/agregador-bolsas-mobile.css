@@ -1,18 +1,6 @@
 /* SIGAA MAIS — Graduação · Vagas de Bolsas Disponíveis na UFOPA (Tablet e Mobile)
    Escopo: body.sigaa-ux-agregador-bolsas-active */
 
-@media (max-width: 1120px) {
-  body.sigaa-ux-agregador-bolsas-active #painel-usuario.sigaa-ux-user-panel {
-    grid-template-columns: minmax(0, 1fr) !important;
-    grid-template-areas: "identity" "actions" !important;
-    gap: 12px !important;
-  }
-
-  body.sigaa-ux-agregador-bolsas-active .sigaa-ux-user-actions ul {
-    justify-content: flex-start !important;
-  }
-}
-
 @media (max-width: 768px) {
   body.sigaa-ux-agregador-bolsas-active #conteudo {
     padding: 14px 0 24px !important;

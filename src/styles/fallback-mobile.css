@@ -1,85 +1,8 @@
 /* SIGAA MAIS — Fallback Universal Seguro (Responsividade Mobile e Tablet)
    Escopo: body.sigaa-ux-fallback-active
-   Garante zero overflow horizontal, alvos de toque >= 44px e tabelas seguras
-   em páginas do SIGAA sem módulo dedicado. */
-
-@media (max-width: 1120px) {
-  body.sigaa-ux-fallback-active #painel-usuario.sigaa-ux-user-panel {
-    grid-template-columns: minmax(0, 1fr) !important;
-    grid-template-areas: "identity" "actions" !important;
-    gap: var(--sigaa-ux-space-3) !important;
-  }
-
-  body.sigaa-ux-fallback-active .sigaa-ux-user-actions ul {
-    justify-content: flex-start !important;
-  }
-}
+   Cabeçalho e painel do usuário mobile são herdados de src/styles/page-shell-mobile.css. */
 
 @media (max-width: 768px) {
-  /* Só empilha #info-sistema/#painel-usuario quando mobile-nav não assumiu o topo */
-  body.sigaa-ux-fallback-active:not([data-sigaa-ux-mobile-nav-ready="1"]) #info-sistema.sigaa-ux-system-header {
-    align-items: flex-start !important;
-    gap: 10px !important;
-    padding: 12px 14px !important;
-  }
-
-  body.sigaa-ux-fallback-active:not([data-sigaa-ux-mobile-nav-ready="1"]) .sigaa-ux-brand-mark {
-    flex-basis: 36px !important;
-    width: 36px !important;
-    height: 36px !important;
-  }
-
-  body.sigaa-ux-fallback-active:not([data-sigaa-ux-mobile-nav-ready="1"]) .sigaa-ux-brand-copy {
-    flex-basis: calc(100% - 48px) !important;
-  }
-
-  body.sigaa-ux-fallback-active:not([data-sigaa-ux-mobile-nav-ready="1"]) #info-sistema h1 {
-    font-size: var(--sigaa-ux-size-md) !important;
-  }
-
-  body.sigaa-ux-fallback-active:not([data-sigaa-ux-mobile-nav-ready="1"]) #info-sistema h3 {
-    font-size: var(--sigaa-ux-size-xs) !important;
-  }
-
-  body.sigaa-ux-fallback-active:not([data-sigaa-ux-mobile-nav-ready="1"]) #info-sistema .dir.sigaa-ux-header-tools {
-    flex: 1 0 100% !important;
-    justify-content: flex-start !important;
-    margin: 2px 0 0 !important;
-    gap: 6px !important;
-  }
-
-  body.sigaa-ux-fallback-active #tempoSessao {
-    display: none !important;
-  }
-
-  body.sigaa-ux-fallback-active:not([data-sigaa-ux-mobile-nav-ready="1"]) #painel-usuario.sigaa-ux-user-panel {
-    padding: 12px 14px !important;
-  }
-
-  body.sigaa-ux-fallback-active:not([data-sigaa-ux-mobile-nav-ready="1"]) #info-usuario.sigaa-ux-user-info {
-    grid-template-columns: minmax(0, 1fr) !important;
-    grid-template-areas: "name" "unit" "semester" !important;
-    gap: var(--sigaa-ux-space-1) !important;
-  }
-
-  body.sigaa-ux-fallback-active:not([data-sigaa-ux-mobile-nav-ready="1"]) .sigaa-ux-semester {
-    justify-self: start !important;
-    margin-top: var(--sigaa-ux-space-1) !important;
-  }
-
-  body.sigaa-ux-fallback-active:not([data-sigaa-ux-mobile-nav-ready="1"]) .sigaa-ux-user-actions ul {
-    display: grid !important;
-    grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
-    gap: 6px !important;
-  }
-
-  body.sigaa-ux-fallback-active:not([data-sigaa-ux-mobile-nav-ready="1"]) .sigaa-ux-user-action-link {
-    width: 100% !important;
-    min-height: 40px !important;
-    padding: 8px !important;
-    white-space: normal !important;
-  }
-
   /* Área principal no mobile */
   body.sigaa-ux-fallback-active #conteudo {
     padding: 14px 12px 84px !important;

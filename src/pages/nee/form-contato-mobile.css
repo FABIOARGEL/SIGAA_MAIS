@@ -1,18 +1,6 @@
 /* SIGAA MAIS — NEE / CAENE · Entrar em Contato (Tablet e Mobile)
    Escopo: body.sigaa-ux-nee-contato-active */
 
-@media (max-width: 1120px) {
-  body.sigaa-ux-nee-contato-active #painel-usuario.sigaa-ux-user-panel {
-    grid-template-columns: minmax(0, 1fr) !important;
-    grid-template-areas: "identity" "actions" !important;
-    gap: 12px !important;
-  }
-
-  body.sigaa-ux-nee-contato-active .sigaa-ux-user-actions ul {
-    justify-content: flex-start !important;
-  }
-}
-
 @media (max-width: 768px) {
   body.sigaa-ux-nee-contato-active #cabecalho {
     height: auto !important;
@@ -22,17 +10,7 @@
   body.sigaa-ux-nee-contato-active #info-sistema,
   body.sigaa-ux-nee-contato-active #info-sistema.sigaa-ux-system-header,
   body.sigaa-ux-nee-contato-active #painel-usuario,
-  body.sigaa-ux-nee-contato-active #painel-usuario.sigaa-ux-user-panel {
-    display: none !important;
-    min-height: 0 !important;
-    height: 0 !important;
-    margin: 0 !important;
-    padding: 0 !important;
-    border: 0 !important;
-    overflow: hidden !important;
-  }
-
-  body.sigaa-ux-nee-contato-active #conteudo {
+body.sigaa-ux-nee-contato-active #conteudo {
     padding: 14px 0 20px !important;
   }
 
