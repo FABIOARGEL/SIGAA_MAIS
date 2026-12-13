@@ -1,0 +1,308 @@
+/* Legra UFOPA — Popup da Extensão
+   Escopo: body.sigaa-ux-popup-active
+   Usa tokens de src/styles/tokens.css com suporte a Claro, Escuro e Alto Contraste. */
+
+html {
+  margin: 0;
+  padding: 0;
+}
+
+body.sigaa-ux-popup-active {
+  width: 320px;
+  min-width: 320px;
+  margin: 0;
+  padding: 0;
+  background: var(--sigaa-ux-canvas);
+  color: var(--sigaa-ux-ink);
+  font-family: var(--sigaa-ux-font);
+  font-size: var(--sigaa-ux-size-base);
+  line-height: 1.45;
+  box-sizing: border-box;
+}
+
+body.sigaa-ux-popup-active *,
+body.sigaa-ux-popup-active *::before,
+body.sigaa-ux-popup-active *::after {
+  box-sizing: border-box;
+  font-family: var(--sigaa-ux-font);
+}
+
+/* Cabeçalho */
+body.sigaa-ux-popup-active .popup-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--sigaa-ux-space-3);
+  padding: var(--sigaa-ux-space-3) var(--sigaa-ux-space-4);
+  background: var(--sigaa-ux-brand-950);
+  color: #ffffff;
+  border-bottom: 1px solid rgba(255, 255, 255, .14);
+}
+
+body.sigaa-ux-popup-active .popup-brand {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  min-width: 0;
+}
+
+body.sigaa-ux-popup-active .popup-logo {
+  display: grid;
+  place-items: center;
+  flex: 0 0 34px;
+  width: 34px;
+  height: 34px;
+  border-radius: var(--sigaa-ux-radius-md);
+  overflow: hidden;
+  border: 1px solid rgba(255, 255, 255, .2);
+}
+
+body.sigaa-ux-popup-active .popup-logo img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+body.sigaa-ux-popup-active .popup-title-wrap {
+  min-width: 0;
+}
+
+body.sigaa-ux-popup-active .popup-title {
+  margin: 0;
+  color: #ffffff;
+  font-size: var(--sigaa-ux-size-md);
+  font-weight: 700;
+  line-height: 1.2;
+}
+
+body.sigaa-ux-popup-active .popup-subtitle {
+  margin: 2px 0 0;
+  color: rgba(245, 250, 247, .82);
+  font-size: var(--sigaa-ux-size-xs);
+  font-weight: 400;
+  line-height: 1.2;
+}
+
+body.sigaa-ux-popup-active .popup-version {
+  flex: 0 0 auto;
+  padding: 4px 8px;
+  border-radius: var(--sigaa-ux-radius-sm);
+  border: 1px solid rgba(255, 255, 255, .2);
+  background: rgba(255, 255, 255, .1);
+  color: #ffffff;
+  font-size: var(--sigaa-ux-size-xs);
+  font-weight: 700;
+}
+
+/* Conteúdo */
+body.sigaa-ux-popup-active .popup-main {
+  display: flex;
+  flex-direction: column;
+  gap: var(--sigaa-ux-space-3);
+  padding: var(--sigaa-ux-space-3) var(--sigaa-ux-space-4);
+}
+
+body.sigaa-ux-popup-active .popup-section {
+  padding: var(--sigaa-ux-space-3);
+  border: 1px solid var(--sigaa-ux-line);
+  border-radius: var(--sigaa-ux-radius-md);
+  background: var(--sigaa-ux-surface);
+}
+
+body.sigaa-ux-popup-active .popup-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--sigaa-ux-space-2);
+  margin-bottom: var(--sigaa-ux-space-2);
+}
+
+body.sigaa-ux-popup-active .popup-section-title {
+  margin: 0 0 var(--sigaa-ux-space-2);
+  color: var(--sigaa-ux-muted);
+  font-size: var(--sigaa-ux-size-xs);
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.03em;
+}
+
+body.sigaa-ux-popup-active .popup-row .popup-section-title {
+  margin-bottom: 0;
+}
+
+body.sigaa-ux-popup-active .popup-badge {
+  padding: 2px 8px;
+  border-radius: var(--sigaa-ux-radius-sm);
+  background: var(--sigaa-ux-brand-50);
+  border: 1px solid var(--sigaa-ux-line);
+  color: var(--sigaa-ux-ink);
+  font-size: var(--sigaa-ux-size-xs);
+  font-weight: 700;
+}
+
+/* Seletor segmentado de tema */
+body.sigaa-ux-popup-active .popup-segmented {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 6px;
+}
+
+body.sigaa-ux-popup-active .popup-seg-btn {
+  min-height: 36px;
+  padding: 6px 4px;
+  border: 1px solid var(--sigaa-ux-line);
+  border-radius: var(--sigaa-ux-radius-sm);
+  background: var(--sigaa-ux-surface-soft);
+  color: var(--sigaa-ux-ink);
+  font-size: var(--sigaa-ux-size-sm);
+  font-weight: 600;
+  cursor: pointer;
+  transition: background var(--sigaa-ux-transition), border-color var(--sigaa-ux-transition), color var(--sigaa-ux-transition);
+}
+
+body.sigaa-ux-popup-active .popup-seg-btn[aria-checked="true"] {
+  border-color: var(--sigaa-ux-brand-950);
+  background: var(--sigaa-ux-brand-950);
+  color: #ffffff;
+}
+
+/* Controles de fonte */
+body.sigaa-ux-popup-active .popup-font-controls {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 6px;
+}
+
+body.sigaa-ux-popup-active .popup-btn-secondary {
+  min-height: 36px;
+  padding: 6px 10px;
+  border: 1px solid var(--sigaa-ux-line);
+  border-radius: var(--sigaa-ux-radius-sm);
+  background: var(--sigaa-ux-surface);
+  color: var(--sigaa-ux-ink);
+  font-size: var(--sigaa-ux-size-sm);
+  font-weight: 600;
+  cursor: pointer;
+  transition: background var(--sigaa-ux-transition), border-color var(--sigaa-ux-transition);
+}
+
+body.sigaa-ux-popup-active .popup-btn-secondary:hover {
+  border-color: var(--sigaa-ux-brand-200);
+  background: var(--sigaa-ux-brand-100);
+}
+
+/* Links rápidos */
+body.sigaa-ux-popup-active .popup-links {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+body.sigaa-ux-popup-active .popup-link {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  min-height: 36px;
+  padding: 6px 10px;
+  border: 1px solid var(--sigaa-ux-line);
+  border-radius: var(--sigaa-ux-radius-sm);
+  background: var(--sigaa-ux-surface-soft);
+  color: var(--sigaa-ux-ink);
+  font-size: var(--sigaa-ux-size-sm);
+  font-weight: 600;
+  text-decoration: none;
+  transition: background var(--sigaa-ux-transition), border-color var(--sigaa-ux-transition);
+}
+
+body.sigaa-ux-popup-active .popup-link:hover {
+  border-color: var(--sigaa-ux-brand-200);
+  background: var(--sigaa-ux-brand-100);
+}
+
+body.sigaa-ux-popup-active .popup-link-arrow {
+  color: var(--sigaa-ux-muted);
+  font-size: var(--sigaa-ux-size-sm);
+}
+
+/* Rodapé */
+body.sigaa-ux-popup-active .popup-footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--sigaa-ux-space-2);
+  padding: 10px var(--sigaa-ux-space-4);
+  border-top: 1px solid var(--sigaa-ux-line);
+  background: var(--sigaa-ux-surface);
+}
+
+body.sigaa-ux-popup-active .popup-status {
+  color: var(--sigaa-ux-muted);
+  font-size: var(--sigaa-ux-size-xs);
+  font-weight: 400;
+}
+
+body.sigaa-ux-popup-active .popup-report-link {
+  color: var(--sigaa-ux-brand-700);
+  font-size: var(--sigaa-ux-size-xs);
+  font-weight: 600;
+  text-decoration: none;
+}
+
+body.sigaa-ux-popup-active .popup-report-link:hover {
+  text-decoration: underline;
+}
+
+/* Foco visível */
+body.sigaa-ux-popup-active :is(button, a):focus-visible {
+  outline: 2px solid var(--sigaa-ux-focus-color);
+  outline-offset: 2px;
+}
+
+/* Tema Escuro no Popup */
+html[data-sigaa-ux-theme="dark"] body.sigaa-ux-popup-active {
+  --sigaa-ux-ink: #f2f3f5;
+  --sigaa-ux-muted: #b5bac1;
+  --sigaa-ux-line: #3f4147;
+  --sigaa-ux-canvas: #1e1f22;
+  --sigaa-ux-surface: #2b2d31;
+  --sigaa-ux-surface-soft: #313338;
+  --sigaa-ux-brand-50: #313338;
+  --sigaa-ux-brand-100: #35373c;
+  --sigaa-ux-brand-200: #3f4147;
+  --sigaa-ux-focus-color: #f2f3f5;
+}
+
+html[data-sigaa-ux-theme="dark"] body.sigaa-ux-popup-active .popup-report-link {
+  color: #f2f3f5;
+}
+
+/* Alto Contraste no Popup */
+html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-popup-active {
+  --sigaa-ux-ink: #ffffff;
+  --sigaa-ux-muted: #ffffff;
+  --sigaa-ux-line: #ffffff;
+  --sigaa-ux-canvas: #000000;
+  --sigaa-ux-surface: #000000;
+  --sigaa-ux-surface-soft: #000000;
+  --sigaa-ux-brand-50: #000000;
+  --sigaa-ux-brand-100: #000000;
+  --sigaa-ux-brand-200: #ffffff;
+  --sigaa-ux-focus-color: #ffd60a;
+}
+
+html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-popup-active .popup-header {
+  background: #000000;
+  border-bottom: 1px solid #ffffff;
+}
+
+html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-popup-active .popup-seg-btn[aria-checked="true"] {
+  background: #ffd60a;
+  border-color: #ffd60a;
+  color: #000000;
+}
+
+html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-popup-active .popup-report-link,
+html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-popup-active .popup-link-arrow {
+  color: #ffd60a;
+}

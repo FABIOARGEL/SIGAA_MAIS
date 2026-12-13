@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Legra UFOPA</title>
+  <link rel="stylesheet" href="../styles/tokens.css" />
+  <link rel="stylesheet" href="popup.css" />
+</head>
+<body class="sigaa-ux-active sigaa-ux-popup-active">
+  <header class="popup-header">
+    <div class="popup-brand">
+      <span class="popup-logo" aria-hidden="true">
+        <img src="../assets/icon-48.png" alt="" width="34" height="34" />
+      </span>
+      <div class="popup-title-wrap">
+        <h1 class="popup-title">Legra UFOPA</h1>
+        <p class="popup-subtitle">SIGAA · SIPAC · SIGAdmin</p>
+      </div>
+    </div>
+    <span id="popup-version" class="popup-version" aria-label="Versão da extensão">v0.0.8</span>
+  </header>
+
+  <main class="popup-main">
+    <section class="popup-section" aria-labelledby="theme-heading">
+      <h2 id="theme-heading" class="popup-section-title">Tema visual</h2>
+      <div class="popup-segmented" role="radiogroup" aria-label="Selecionar tema">
+        <button type="button" class="popup-seg-btn" data-theme="light" role="radio" aria-checked="true">
+          Claro
+        </button>
+        <button type="button" class="popup-seg-btn" data-theme="dark" role="radio" aria-checked="false">
+          Escuro
+        </button>
+        <button type="button" class="popup-seg-btn" data-theme="high-contrast" role="radio" aria-checked="false">
+          Alto Contraste
+        </button>
+      </div>
+    </section>
+
+    <section class="popup-section" aria-labelledby="font-heading">
+      <div class="popup-row">
+        <h2 id="font-heading" class="popup-section-title">Tamanho da fonte</h2>
+        <span id="font-value" class="popup-badge">100%</span>
+      </div>
+      <div class="popup-font-controls">
+        <button type="button" id="font-dec" class="popup-btn-secondary" aria-label="Diminuir fonte">A-</button>
+        <button type="button" id="font-reset" class="popup-btn-secondary" aria-label="Restaurar fonte padrão">Padrão</button>
+        <button type="button" id="font-inc" class="popup-btn-secondary" aria-label="Aumentar fonte">A+</button>
+      </div>
+    </section>
+
+    <section class="popup-section" aria-labelledby="shortcuts-heading">
+      <h2 id="shortcuts-heading" class="popup-section-title">Acesso rápido UFOPA</h2>
+      <nav class="popup-links" aria-label="Sistemas da UFOPA">
+        <a class="popup-link" href="https://sigaa.ufopa.edu.br/sigaa/verTelaLogin.do" target="_blank" rel="noopener noreferrer">
+          <span>SIGAA UFOPA</span>
+          <span class="popup-link-arrow" aria-hidden="true">↗</span>
+        </a>
+        <a class="popup-link" href="https://sipac.ufopa.edu.br/sipac/" target="_blank" rel="noopener noreferrer">
+          <span>SIPAC UFOPA</span>
+          <span class="popup-link-arrow" aria-hidden="true">↗</span>
+        </a>
+        <a class="popup-link" href="https://sigadmin.ufopa.edu.br/cxpostal/caixa_postal.jsf" target="_blank" rel="noopener noreferrer">
+          <span>Caixa Postal</span>
+          <span class="popup-link-arrow" aria-hidden="true">↗</span>
+        </a>
+      </nav>
+    </section>
+  </main>
+
+  <footer class="popup-footer">
+    <span id="popup-status" class="popup-status" role="status" aria-live="polite">Ativo em *.ufopa.edu.br</span>
+    <a class="popup-report-link" href="mailto:fabioargel3@gmail.com?subject=Legra%20UFOPA%20-%20Relato%20de%20erro">
+      Reportar erro
+    </a>
+  </footer>
+
+  <script src="popup.js"></script>
+</body>
+</html>
