@@ -107,14 +107,30 @@
     box-sizing: border-box !important;
   }
 
-  body.sigaa-ux-geral-cursos-active table.listagem tbody tr {
+  body.sigaa-ux-geral-cursos-active table.listagem tbody tr,
+  body.sigaa-ux-geral-cursos-active table.listagem tbody tr.linhaPar,
+  body.sigaa-ux-geral-cursos-active table.listagem tbody tr.linhaImpar,
+  body.sigaa-ux-geral-cursos-active table.listagem tbody tr:hover,
+  body.sigaa-ux-geral-cursos-active table.listagem tbody tr:active,
+  html[data-sigaa-ux-theme="dark"] body.sigaa-ux-geral-cursos-active table.listagem tbody tr,
+  html[data-sigaa-ux-theme="dark"] body.sigaa-ux-geral-cursos-active table.listagem tbody tr.linhaPar,
+  html[data-sigaa-ux-theme="dark"] body.sigaa-ux-geral-cursos-active table.listagem tbody tr.linhaImpar,
+  html[data-sigaa-ux-theme="dark"] body.sigaa-ux-geral-cursos-active table.listagem tbody tr:hover,
+  html[data-sigaa-ux-theme="dark"] body.sigaa-ux-geral-cursos-active table.listagem tbody tr:active {
     display: flex !important;
     flex-direction: column !important;
     padding: 10px 14px !important;
     border-bottom: 1px solid var(--sigaa-ux-line) !important;
+    background: var(--sigaa-ux-surface) !important;
+    background-color: var(--sigaa-ux-surface) !important;
+    -webkit-tap-highlight-color: transparent !important;
   }
 
-  html.sigaa-ux-document body.sigaa-ux-geral-cursos-active table.listagem tbody td[data-label] {
+  html.sigaa-ux-document body.sigaa-ux-geral-cursos-active table.listagem tbody td[data-label],
+  html[data-sigaa-ux-theme="dark"] body.sigaa-ux-geral-cursos-active table.listagem tbody tr.linhaPar td[data-label],
+  html[data-sigaa-ux-theme="dark"] body.sigaa-ux-geral-cursos-active table.listagem tbody tr.linhaImpar td[data-label],
+  html[data-sigaa-ux-theme="dark"] body.sigaa-ux-geral-cursos-active table.listagem tbody tr:hover td[data-label],
+  html[data-sigaa-ux-theme="dark"] body.sigaa-ux-geral-cursos-active table.listagem tbody tr:active td[data-label] {
     display: flex !important;
     justify-content: space-between !important;
     gap: 10px !important;
@@ -122,7 +138,9 @@
     border: 0 !important;
     border-bottom: 0 !important;
     background: transparent !important;
+    background-color: transparent !important;
     text-align: right !important;
+    -webkit-tap-highlight-color: transparent !important;
   }
 
   body.sigaa-ux-geral-cursos-active table.listagem tbody td.sigaa-ux-empty-cell {

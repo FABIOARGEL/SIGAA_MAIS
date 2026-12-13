@@ -595,20 +595,33 @@ body.sigaa-ux-geral-cursos-active table.listagem thead th {
 
 body.sigaa-ux-geral-cursos-active table.listagem tbody tr,
 body.sigaa-ux-geral-cursos-active table.listagem tbody tr.linhaPar,
-body.sigaa-ux-geral-cursos-active table.listagem tbody tr.linhaImpar {
+body.sigaa-ux-geral-cursos-active table.listagem tbody tr.linhaImpar,
+body.sigaa-ux-geral-cursos-active table.listagem tbody tr:hover,
+body.sigaa-ux-geral-cursos-active table.listagem tbody tr:active,
+html[data-sigaa-ux-theme="dark"] body.sigaa-ux-geral-cursos-active table.listagem tbody tr,
+html[data-sigaa-ux-theme="dark"] body.sigaa-ux-geral-cursos-active table.listagem tbody tr.linhaPar,
+html[data-sigaa-ux-theme="dark"] body.sigaa-ux-geral-cursos-active table.listagem tbody tr.linhaImpar,
+html[data-sigaa-ux-theme="dark"] body.sigaa-ux-geral-cursos-active table.listagem tbody tr:hover,
+html[data-sigaa-ux-theme="dark"] body.sigaa-ux-geral-cursos-active table.listagem tbody tr:active {
   background: var(--sigaa-ux-surface) !important;
+  background-color: var(--sigaa-ux-surface) !important;
+  -webkit-tap-highlight-color: transparent !important;
 }
 
-body.sigaa-ux-geral-cursos-active table.listagem tbody tr:hover {
-  background: var(--sigaa-ux-surface-soft) !important;
-}
-
-body.sigaa-ux-geral-cursos-active table.listagem tbody td {
+body.sigaa-ux-geral-cursos-active table.listagem tbody td,
+body.sigaa-ux-geral-cursos-active table.listagem tbody tr:hover td,
+body.sigaa-ux-geral-cursos-active table.listagem tbody tr:active td,
+html[data-sigaa-ux-theme="dark"] body.sigaa-ux-geral-cursos-active table.listagem tbody tr.linhaPar td,
+html[data-sigaa-ux-theme="dark"] body.sigaa-ux-geral-cursos-active table.listagem tbody tr.linhaImpar td,
+html[data-sigaa-ux-theme="dark"] body.sigaa-ux-geral-cursos-active table.listagem tbody tr:hover td,
+html[data-sigaa-ux-theme="dark"] body.sigaa-ux-geral-cursos-active table.listagem tbody tr:active td {
   padding: 11px 14px !important;
   border-bottom: 1px solid var(--sigaa-ux-line) !important;
   background: transparent !important;
+  background-color: transparent !important;
   color: var(--sigaa-ux-ink) !important;
   font-size: var(--sigaa-ux-size-base) !important;
+  -webkit-tap-highlight-color: transparent !important;
 }
 
 body.sigaa-ux-geral-cursos-active table.listagem tbody tr:last-child td {
