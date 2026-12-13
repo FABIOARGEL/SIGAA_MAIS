@@ -7,7 +7,7 @@ description: >-
   do SIGAA em src/pages/ e manifest.json.
 ---
 
-# Refatoração Visual Padrão — SIGAA MAIS
+# Refatoração Visual Padrão — Legra UFOPA (SIGAA MAIS)
 
 Guia operacional para refatorar páginas legadas do SIGAA (Struts, JSF/RichFaces,
 Prototype) mantendo compatibilidade funcional, identidade visual UFOPA,
@@ -43,14 +43,22 @@ Para templates prontos de JS/CSS e checklist detalhado, consulte
      `src/shared/viewport.js`.
    - Adicione (ou reutilize) um bloco `document_idle` carregando na ordem:
      1. CSS compartilhado: `src/styles/tokens.css`, `src/styles/base.css`,
-        `src/styles/accessibility.css`
+        `src/styles/accessibility.css` (e `page-shell.css`,
+        `page-shell-mobile.css`, `page-components.css` em páginas com cabeçalho
+        e painel do usuário padrão)
      2. CSS da página (ou seus submódulos)
-     3. JS compartilhado: `src/shared/dom.js`, `src/shared/icons.js`
-     4. JS da página (ou seus submódulos)
+     3. JS compartilhado: `src/shared/dom.js`, `src/shared/icons.js`,
+        `src/shared/preferences.js` (e `src/shared/page-shell.js` quando usar
+        `PageShell`)
+     4. JS da página (ou seus submódulos) e `src/shared/skip-links.js` ao final
    - Se a página puder ser aberta via forward no Portal do Discente
      (`/portais/discente/discente.jsf`), inclua os arquivos também no bloco do
      Portal do Discente em `manifest.json` e adicione a detecção em
      `isInternalSubpage` de `src/pages/discente/discente.js`.
+   - Lembre-se de que páginas não mapeadas já recebem o Fallback Universal
+     (`src/shared/fallback.js`); ao criar um módulo dedicado, ative as classes
+     `sigaa-ux-active` e `sigaa-ux-<pagina>-active` para assumir o controle da
+     tela.
 
 ## 3. Guardas, escopo e utilitários compartilhados
 
@@ -58,9 +66,14 @@ Para templates prontos de JS/CSS e checklist detalhado, consulte
    - Valide a rota/seletores da página antes de agir.
    - Evite dupla execução checando uma classe específica no `body` (ex.:
      `sigaa-ux-<pagina>-active`).
-   - Aplique `sigaa-ux-document` no `<html>` e `sigaa-ux-active` +
+   - Aplique `sigaa-ux-document` no `<html>` e `sigaa-ux-active`,
+     `sigaa-ux-page-shell` (quando usar o shell compartilhado) e
      `sigaa-ux-<pagina>-active` no `<body>` (necessário para ativar os tokens de
-     [tokens.css](../../../src/styles/tokens.css)).
+     [tokens.css](../../../src/styles/tokens.css) e o shell de
+     [page-shell.css](../../../src/styles/page-shell.css)).
+   - Reutilize `SigaaUX.PageShell.init(...)` de
+     [page-shell.js](../../../src/shared/page-shell.js) em vez de duplicar
+     cabeçalho `#info-sistema`, faixa `#painel-usuario` e fallback de viewport.
    - Reutilize `SigaaUX.DOM` (`safeQuery`, `safeQueryAll`, `isVisible`, `addClass`,
      `debounce`) de [dom.js](../../../src/shared/dom.js) e `SigaaUX.Icons.makeIcon`
      de [icons.js](../../../src/shared/icons.js).
@@ -82,7 +95,7 @@ raios ou espaçamentos soltos:
   `--sigaa-ux-brand-50`.
 - **Estados semânticos**: `--sigaa-ux-success`, `--sigaa-ux-warning-text`,
   `--sigaa-ux-warning-bg`, `--sigaa-ux-warning-line`, `--sigaa-ux-error`.
-- **Tipografia estrita (`tokens.css`)**: use `var(--sigaa-ux-font)` (`Arial, sans-serif`) em 100% dos elementos e **exclusivamente** `--sigaa-ux-size-xs` (`10px`), `--sigaa-ux-size-sm` (`12px`), `--sigaa-ux-size-base` (`13px`), `--sigaa-ux-size-md` (`14px`) e `--sigaa-ux-size-lg` (`17px`) — **proibido** `rem`, `em`/`%` legado ou `px` soltos. Pesos permitidos: `400` (texto comum), `600` (botões/links/rótulos) e `700` (títulos/`th`); `letter-spacing: normal` (`0.03em` só em títulos `uppercase`).
+- **Tipografia estrita (`tokens.css`)**: use `var(--sigaa-ux-font)` (`system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif`) em 100% dos elementos e **exclusivamente** `--sigaa-ux-size-xs` (`10px`), `--sigaa-ux-size-sm` (`12px`), `--sigaa-ux-size-base` (`13px`), `--sigaa-ux-size-md` (`14px`) e `--sigaa-ux-size-lg` (`17px`) — **proibido** `rem`, `em`/`%` legado ou `px` soltos. Pesos permitidos: `400` (texto comum), `600` (botões/links/rótulos) e `700` (títulos/`th`); `letter-spacing: normal` (`0.03em` só em títulos `uppercase`).
 - **Raios e sombras**: `--sigaa-ux-space-*`, `--sigaa-ux-radius-*`, `--sigaa-ux-shadow-*`.
 
 Siga o padrão visual das páginas já refatoradas (ex.: `src/pages/pesquisa/buscar-projetos.css`,
@@ -137,17 +150,20 @@ consistente com `--sigaa-ux-space-*` e botões com contraste claro.
      `#info-sistema`) e menu acadêmico (`#menu-dropdown`), **sempre** garanta a
      exibição do `.sigaa-ux-mobile-header` com o botão de menu (`---`) e drawer
      lateral (`mobile-nav.js` + `mobile-nav.css`).
-   - Adicione a classe `body.sigaa-ux-<pagina>-active` nos seletores `:is(...)` de
-     `src/pages/discente/mobile-nav.css`, não bloqueie a página em `isInternalSubpage`
-     de `mobile-nav.js` e não sobrescreva `#info-sistema` / `#painel-usuario` com
-     `display: flex/grid` dentro de `@media (max-width: 768px)`.
+   - O `src/pages/discente/mobile-nav.css` já aplica estilos automaticamente via
+     `body.sigaa-ux-active[data-sigaa-ux-mobile-nav-ready="1"]` (não é mais
+     necessário listar manualmente novas páginas em `:is(...)`). Apenas garanta
+     que `mobile-nav.js` inicialize na página e não sobrescreva `#info-sistema` /
+     `#painel-usuario` com `display: flex/grid` dentro de `@media (max-width: 768px)`.
 
 ## 6. Acessibilidade
 
-1. **Foco visível e teclado**: não remova `:focus-visible`. Controles novos
-   devem usar `--sigaa-ux-focus-color` / `--sigaa-ux-focus-ring` (em conjunto com
-   [accessibility.css](../../../src/styles/accessibility.css)) e ser operáveis por
-   teclado (`Tab`, `Enter`, `Space`, `Escape` em drawers/modais).
+1. **Foco visível, teclado e Skip Links**: não remova `:focus-visible`. Controles
+   novos devem usar `--sigaa-ux-focus-color` / `--sigaa-ux-focus-ring` (em
+   conjunto com [accessibility.css](../../../src/styles/accessibility.css)), ser
+   operáveis por teclado (`Tab`, `Enter`, `Space`, `Escape` em drawers/modais) e
+   preservar os alvos da barra [skip-links.js](../../../src/shared/skip-links.js)
+   (`#conteudo`, menus e campos de busca).
 2. **Semântica e ARIA**:
    - Adicione `aria-label` em regiões principais (`#info-sistema`, barras de
      ferramentas, botões apenas com ícone) e `aria-hidden="true"` em SVGs
@@ -178,6 +194,7 @@ Ao finalizar as alterações:
    ```bash
    node scripts/validate-project.mjs
    ```
-   Confirme 0 erros no `manifest.json`, sintaxe JS e links Markdown.
+   Confirme 0 erros no `manifest.json`, sintaxe JS, tipografia CSS, chaves SVG e
+   links Markdown.
 2. Se houver testes de regressão aplicáveis em `tests/` (ou novos testes
    Playwright), execute-os e verifique tanto viewport desktop quanto mobile.

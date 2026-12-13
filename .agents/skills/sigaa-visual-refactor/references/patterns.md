@@ -1,67 +1,64 @@
-# Padrões e Templates — SIGAA MAIS
+# Padrões e Templates — Legra UFOPA (SIGAA MAIS)
 
 Referência complementar para a skill `sigaa-visual-refactor`.
 
 ## Template JS (`src/pages/<modulo>/<pagina>.js`)
 
 ```javascript
-/* SIGAA MAIS — <Módulo> · <Nome da Página>
+/* Legra UFOPA — <Módulo> · <Nome da Página>
    Escopo e comportamento compatíveis com desktop, mobile e scripts legados. */
 
 (() => {
   "use strict";
+
+  if (
+    document.querySelector("#portal-docente") ||
+    document.querySelector("#baseLayout #formAva") ||
+    document.querySelector("#relatorio-container, #relatorio-paisagem-container")
+  ) {
+    return;
+  }
 
   const isTargetPage =
     window.location.pathname.includes("/sigaa/<rota>") ||
     Boolean(document.querySelector("<seletor-unico-da-pagina>"));
 
   if (!isTargetPage) return;
-  if (document.querySelector("#portal-docente")) return;
   if (!document.body || document.body.classList.contains("sigaa-ux-<pagina>-active")) return;
 
   document.documentElement.classList.add("sigaa-ux-document");
-  document.body.classList.add("sigaa-ux-active", "sigaa-ux-<pagina>-active");
+  document.body.classList.add(
+    "sigaa-ux-active",
+    "sigaa-ux-page-shell",
+    "sigaa-ux-<pagina>-active"
+  );
+
+  // Cabeçalho institucional, viewport e painel do usuário via PageShell compartilhado
+  if (window.SigaaUX && window.SigaaUX.PageShell) {
+    window.SigaaUX.PageShell.init();
+  }
 
   const { safeQuery, safeQueryAll, addClass } = SigaaUX.DOM;
   const { makeIcon } = SigaaUX.Icons;
 
-  // Fallback de viewport caso a página carregue fora do document_start esperado
-  let viewport = document.querySelector('meta[name="viewport"]');
-  if (!viewport && document.head) {
-    viewport = document.createElement("meta");
-    viewport.name = "viewport";
-    document.head.appendChild(viewport);
-  }
-  if (viewport) {
-    viewport.content = "width=device-width, initial-scale=1, minimum-scale=1, viewport-fit=cover";
-  }
-
   // Enriquecimento não destrutivo do DOM (preservar ids, names e handlers legados)
-  const header = safeQuery("#info-sistema");
-  if (header) {
-    addClass(header, "sigaa-ux-system-header");
-    header.setAttribute(
-      "aria-label",
-      "UFOPA — Sistema Integrado de Gestão de Atividades Acadêmicas"
-    );
+  const form = safeQuery("form#<id-do-form>");
+  if (form) {
+    addClass(form, "sigaa-ux-<pagina>-form");
   }
 })();
 ```
 
 ## Template CSS (`src/pages/<modulo>/<pagina>.css`)
 
-```css
-/* SIGAA MAIS — <Módulo> · <Nome da Página>
-   Escopo: body.sigaa-ux-<pagina>-active */
+> Cabeçalho institucional (`#info-sistema`), faixa do usuário (`#painel-usuario`),
+> rodapé e componentes comuns já são fornecidos por `page-shell.css`,
+> `page-shell-mobile.css` e `page-components.css` via `body.sigaa-ux-page-shell`.
+> Escreva apenas os estilos específicos da página sob `body.sigaa-ux-<pagina>-active`.
 
-html.sigaa-ux-document,
-body.sigaa-ux-<pagina>-active {
-  min-height: 100vh !important;
-  background: var(--sigaa-ux-canvas) !important;
-  background-image: none !important;
-  color: var(--sigaa-ux-ink) !important;
-  font-family: var(--sigaa-ux-font) !important;
-}
+```css
+/* Legra UFOPA — <Módulo> · <Nome da Página>
+   Escopo: body.sigaa-ux-<pagina>-active */
 
 body.sigaa-ux-<pagina>-active #conteudo,
 body.sigaa-ux-<pagina>-active #conteudo * {
@@ -69,25 +66,7 @@ body.sigaa-ux-<pagina>-active #conteudo * {
   font-variant: normal !important;
 }
 
-body.sigaa-ux-<pagina>-active #container,
-body.sigaa-ux-<pagina>-active #cabecalho,
-body.sigaa-ux-<pagina>-active #conteudo,
-body.sigaa-ux-<pagina>-active #rodape {
-  width: 100% !important;
-  max-width: 100% !important;
-  min-width: 0 !important;
-  margin: 0 !important;
-  box-sizing: border-box !important;
-}
-
-body.sigaa-ux-<pagina>-active #container {
-  display: flex !important;
-  flex-direction: column !important;
-  min-height: 100vh !important;
-  overflow-x: clip !important;
-}
-
-/* Cards e formulários */
+/* Cards e formulários específicos */
 body.sigaa-ux-<pagina>-active #conteudo table.formulario,
 body.sigaa-ux-<pagina>-active #conteudo table.listagem,
 body.sigaa-ux-<pagina>-active #conteudo table.visualizacao {
@@ -102,10 +81,6 @@ body.sigaa-ux-<pagina>-active #conteudo table.visualizacao {
 
 /* Breakpoint Mobile */
 @media (max-width: 768px) {
-  body.sigaa-ux-<pagina>-active #conteudo {
-    padding: var(--sigaa-ux-space-3) !important;
-  }
-
   body.sigaa-ux-<pagina>-active #conteudo table.formulario tbody,
   body.sigaa-ux-<pagina>-active #conteudo table.formulario tr,
   body.sigaa-ux-<pagina>-active #conteudo table.formulario th,
@@ -158,7 +133,8 @@ if (titleCell && viewLink && !titleCell.querySelector("a")) {
 
 ## Checklist rápido de revisão
 
-- [ ] `manifest.json` inclui a rota em `viewport.js` (`document_start`) e no bloco `document_idle` (inclusive no bloco de `discente.jsf` quando houver forward JSF) com `tokens.css`, `base.css`, `accessibility.css`, `dom.js` e `icons.js`.
+- [ ] `manifest.json` inclui a rota em `viewport.js` (`document_start`) e no bloco `document_idle` (inclusive no bloco de `discente.jsf` quando houver forward JSF) com `tokens.css`, `base.css`, `accessibility.css`, `page-shell.css`, `page-shell-mobile.css`, `page-components.css`, `dom.js`, `icons.js`, `preferences.js`, `page-shell.js` e `skip-links.js` conforme aplicável.
+- [ ] Subpágina reutiliza `sigaa-ux-page-shell` e `SigaaUX.PageShell.init(...)` sem duplicar cabeçalho/painel do usuário.
 - [ ] Arquivos divididos por responsabilidade quando a página/módulo for extenso (evitar arquivos monolíticos).
 - [ ] Todos os seletores CSS estão escopados sob `body.sigaa-ux-<pagina>-active`.
 - [ ] Tokens de `src/styles/tokens.css` usados para cores, tipografia (`--sigaa-ux-font` em 100% dos elementos, apenas `--sigaa-ux-size-xs/sm/base/md/lg`, pesos `400`/`600`/`700` e `letter-spacing: normal` exceto `0.03em` em `uppercase`), raios, espaçamentos e sombras.

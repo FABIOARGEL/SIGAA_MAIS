@@ -1,4 +1,4 @@
-# Diretrizes Obrigatórias — SIGAA MAIS (UFOPA)
+# Diretrizes Obrigatórias — Legra UFOPA (SIGAA MAIS)
 
 Estas regras valem para **qualquer** tarefa ou mensagem neste repositório.
 Para templates completos de código e passo a passo detalhado, consulte a skill
@@ -16,13 +16,15 @@ Para templates completos de código e passo a passo detalhado, consulte a skill
 - Mantenha a identidade visual das páginas já refatoradas (ex.: `src/pages/pesquisa/buscar-projetos.css` e `src/pages/extensao/consultar-acoes.css`): cabeçalho `#info-sistema`, faixa `#painel-usuario`, cards limpos com borda `--sigaa-ux-line` apenas no contorno externo e hierarquia clara.
 - **Limpeza visual (sem excesso de bordas, linhas ou cinza legado)**: não empilhe bordas (card + tabela + fieldset), remova divisórias horizontais desnecessárias entre campos simples e neutralize fundos cinzas herdados do SIGAA (`#eee`, `#eff3fa`, `#f1f1f1`, `linhaPar`/`linhaImpar`) usando `--sigaa-ux-surface`.
 - **Substitua ícones legados (`.gif`/`.png`) por SVGs de `SigaaUX.Icons`**: em legendas (`.infoAltRem`), botões de ação em tabelas (`view.gif`, `delete_old.gif`, `report`, `businessman_view`, etc.) e estados vazios, use `SigaaUX.Icons.makeIcon(...)` com `aria-label`/`title`, `gap: 8px` entre SVG e texto, e preserve o link/handler legado.
+- **Arquitetura compartilhada (`PageShell` e `page-components`)**: não duplique estilos ou JS de cabeçalho (`#info-sistema`), painel do usuário (`#painel-usuario`, `#info-usuario`, `#menu-usuario`), viewport ou componentes comuns (`.descricaoOperacao`, botões, barra de retorno). Ative `sigaa-ux-page-shell` no `<body>`, reutilize [src/shared/page-shell.js](./src/shared/page-shell.js) (`SigaaUX.PageShell.init(...)`) e os estilos compartilhados (`src/styles/page-shell.css`, `src/styles/page-shell-mobile.css`, `src/styles/page-components.css`).
+- **Fallback Universal**: páginas do SIGAA sem módulo dedicado já recebem padronização segura via [src/shared/fallback.js](./src/shared/fallback.js). Crie módulos dedicados quando a página exigir layout ou interações específicas.
 - **Modularização (sem arquivos gigantes)**: não acumule muitas linhas ou responsabilidades em um único arquivo. Se uma página ou módulo for extenso, divida em arquivos menores por responsabilidade (como `discente-base.css`/`discente-menu.css` ou `ava-core.js`/`ava-forms.js`/`ava-mobile.css`) e registre todos em `manifest.json`.
 - **Nunca quebre scripts legados** (Struts, JSF/RichFaces, Prototype): preserve `id`, `name`, `onclick`, `onsubmit` e inputs ocultos. Enriqueça o DOM de forma não destrutiva com classes `sigaa-ux-*`.
 - **Escopo estrito e forwards JSF**:
   - Todo CSS deve ser prefixado por `body.sigaa-ux-<pagina>-active ...` para não vazar para outras telas.
-  - Todo JS deve rodar em IIFE (`"use strict"`), checar rota **e** seletor de formulário/DOM (para suportar forwards em `/portais/discente/discente.jsf`), ignorar `#portal-docente` quando aplicável, evitar dupla inicialização e ativar `sigaa-ux-document` no `<html>` + `sigaa-ux-active` e `sigaa-ux-<pagina>-active` no `<body>`.
+  - Todo JS deve rodar em IIFE (`"use strict"`), checar rota **e** seletor de formulário/DOM (para suportar forwards em `/portais/discente/discente.jsf`), ignorar `#portal-docente` (e relatórios/AVA quando aplicável), evitar dupla inicialização e ativar `sigaa-ux-document` no `<html>` + `sigaa-ux-active`, `sigaa-ux-page-shell` e `sigaa-ux-<pagina>-active` no `<body>`.
   - Em subpáginas internas do Portal do Discente, atualize `isInternalSubpage` em [src/pages/discente/discente.js](./src/pages/discente/discente.js).
-- Reutilize `SigaaUX.DOM` ([src/shared/dom.js](./src/shared/dom.js)) e `SigaaUX.Icons` ([src/shared/icons.js](./src/shared/icons.js)).
+- Reutilize `SigaaUX.DOM` ([src/shared/dom.js](./src/shared/dom.js)), `SigaaUX.Icons` ([src/shared/icons.js](./src/shared/icons.js)), `SigaaUX.PageShell` ([src/shared/page-shell.js](./src/shared/page-shell.js)) e `SigaaUX.Preferences` ([src/shared/preferences.js](./src/shared/preferences.js)).
 
 ## 3. Responsividade Mobile (Obrigatório)
 - **Zero overflow horizontal**: use `min-width: 0`, `max-width: 100%`, `box-sizing: border-box` e `overflow-x: clip` nos contêineres principais; garanta a meta `viewport` via [src/shared/viewport.js](./src/shared/viewport.js) e fallback no JS.
@@ -31,7 +33,7 @@ Para templates completos de código e passo a passo detalhado, consulte a skill
 - **Toque confortável**: botões, links de ação, botões só de ícone (`.sigaa-ux-view-action`) e campos de formulário no mobile devem ter no mínimo `38px`–`44px` (`44px × 44px` em ações de ícone) e largura fluida (`100%` quando empilhados).
 
 ## 4. Acessibilidade (Obrigatório)
-- **Teclado e foco**: preserve `:focus-visible` com `--sigaa-ux-focus-color` e `--sigaa-ux-focus-ring` (conforme [src/styles/accessibility.css](./src/styles/accessibility.css)); novos controles devem ser totalmente operáveis via teclado.
+- **Teclado, foco e Skip Links**: preserve `:focus-visible` com `--sigaa-ux-focus-color` e `--sigaa-ux-focus-ring` (conforme [src/styles/accessibility.css](./src/styles/accessibility.css)) e mantenha compatibilidade com a barra de atalhos [src/shared/skip-links.js](./src/shared/skip-links.js) (`Alt + 1` a `Alt + 4`); novos controles devem ser totalmente operáveis via teclado.
 - **Semântica e ARIA**: use `aria-label` em regiões e botões só de ícone, `aria-hidden="true"` em ícones decorativos, `<label for>` ou `aria-label` em campos, e `aria-expanded` / `aria-controls` sincronizados em elementos expansíveis.
 - **Contraste, temas (`dark` / `high-contrast`) e preferências**:
   - Respeite contraste WCAG AA e não anule `prefers-reduced-motion: reduce` nem `forced-colors: active`.
@@ -39,8 +41,8 @@ Para templates completos de código e passo a passo detalhado, consulte a skill
   - **Alto Contraste (`high-contrast`)**: cabeçalho (desktop e mobile), superfícies e menus em `#000000` com bordas `#ffffff`; textos em `#ffffff`; links/destaques em `#ffd60a`; SVGs **amarelos (`#ffd60a`) apenas nos menus** e **brancos (`#ffffff`)** no restante da página.
 
 ## 5. Manifesto e Validação
-- Ao adicionar ou alterar páginas/rotas, atualize [manifest.json](./manifest.json) (`document_start` para `viewport.js` e `document_idle` com `tokens.css`, `base.css`, `accessibility.css`, `dom.js`, `icons.js`).
-- Sempre valide ao final das edições com:
+- Ao adicionar ou alterar páginas/rotas, atualize [manifest.json](./manifest.json) (`document_start` para `viewport.js` e `document_idle` com `tokens.css`, `base.css`, `accessibility.css`, `page-shell.css`, `page-shell-mobile.css`, `page-components.css`, `dom.js`, `icons.js`, `preferences.js`, `page-shell.js` e `skip-links.js` conforme aplicável).
+- Sempre valide ao final das edições com (valida manifesto, sintaxe JS, tipografia CSS, chaves SVG e links Markdown):
   ```bash
   node scripts/validate-project.mjs
   ```

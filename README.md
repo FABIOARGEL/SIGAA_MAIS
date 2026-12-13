@@ -6,7 +6,7 @@
 
 **Interface moderna, responsiva e acessível para o SIGAA, SIPAC e SIGAdmin da UFOPA.**
 
-[![Versão](https://img.shields.io/badge/versão-0.0.7-0f6460?style=for-the-badge)](manifest.json)
+[![Versão](https://img.shields.io/badge/versão-0.0.8-0f6460?style=for-the-badge)](manifest.json)
 [![Manifest V3](https://img.shields.io/badge/Manifest-V3-0b4c49?style=for-the-badge&logo=googlechrome&logoColor=white)](manifest.json)
 [![UFOPA](https://img.shields.io/badge/Escopo-UFOPA-1f7a74?style=for-the-badge)](https://sigaa.ufopa.edu.br)
 [![Licença](https://img.shields.io/badge/Licença-MIT-0f6460?style=for-the-badge)](#licença)
@@ -37,6 +37,8 @@
 - [Estrutura do projeto](#estrutura-do-projeto)
 - [Verificação e testes](#verificação-e-testes)
 - [Contribuição](#contribuição)
+- [Histórico de versões](CHANGELOG.md)
+- [Privacidade](PRIVACY.md)
 - [Reportar erros e contato](#reportar-erros-e-contato)
 - [Licença](#licença)
 
