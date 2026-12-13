@@ -40,3 +40,132 @@ body.sigaa-ux-active #info-sistema a:focus-visible {
     outline: 3px solid Highlight !important;
   }
 }
+
+/* ── Barra de Atalhos de Acessibilidade (Skip Links · visível apenas via Tab) ── */
+.sigaa-ux-sr-only {
+  position: absolute !important;
+  width: 1px !important;
+  height: 1px !important;
+  padding: 0 !important;
+  margin: -1px !important;
+  overflow: hidden !important;
+  clip: rect(0, 0, 0, 0) !important;
+  white-space: nowrap !important;
+  border: 0 !important;
+}
+
+body[class*="sigaa-ux-"] .sigaa-ux-skip-links {
+  position: fixed !important;
+  top: 0 !important;
+  left: 50% !important;
+  z-index: 2147483000 !important;
+  display: flex !important;
+  flex-wrap: wrap !important;
+  align-items: center !important;
+  justify-content: center !important;
+  gap: 6px !important;
+  max-width: calc(100vw - 16px) !important;
+  padding: 6px 8px !important;
+  border: 1px solid rgba(255, 255, 255, .24) !important;
+  border-radius: var(--sigaa-ux-radius-md) !important;
+  background: var(--sigaa-ux-brand-950) !important;
+  box-shadow: var(--sigaa-ux-shadow-lg) !important;
+  transform: translate(-50%, -140%) !important;
+  opacity: 0 !important;
+  pointer-events: none !important;
+  transition: transform .16s ease, opacity .16s ease !important;
+}
+
+body[class*="sigaa-ux-"] .sigaa-ux-skip-links:focus-within {
+  transform: translate(-50%, 8px) !important;
+  opacity: 1 !important;
+  pointer-events: auto !important;
+}
+
+body[class*="sigaa-ux-"] .sigaa-ux-skip-item {
+  display: inline-flex !important;
+  align-items: center !important;
+  gap: 7px !important;
+  min-height: 34px !important;
+  padding: 6px 10px !important;
+  border: 1px solid rgba(255, 255, 255, .18) !important;
+  border-radius: var(--sigaa-ux-radius-sm) !important;
+  background: rgba(255, 255, 255, .08) !important;
+  color: #ffffff !important;
+  font-family: var(--sigaa-ux-font) !important;
+  font-size: var(--sigaa-ux-size-sm) !important;
+  font-weight: 600 !important;
+  line-height: 1.2 !important;
+  text-transform: uppercase !important;
+  letter-spacing: 0.03em !important;
+  text-decoration: none !important;
+  cursor: pointer !important;
+}
+
+body[class*="sigaa-ux-"] .sigaa-ux-skip-item:hover,
+body[class*="sigaa-ux-"] .sigaa-ux-skip-item:focus-visible {
+  background: #ffffff !important;
+  border-color: #ffffff !important;
+  color: var(--sigaa-ux-brand-950) !important;
+  outline: 3px solid #ffd60a !important;
+  outline-offset: 2px !important;
+}
+
+body[class*="sigaa-ux-"] .sigaa-ux-skip-key {
+  display: inline-flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  min-width: 20px !important;
+  height: 20px !important;
+  padding: 0 5px !important;
+  border-radius: 4px !important;
+  background: #ffffff !important;
+  color: var(--sigaa-ux-brand-950) !important;
+  font-family: var(--sigaa-ux-font) !important;
+  font-size: var(--sigaa-ux-size-xs) !important;
+  font-weight: 700 !important;
+  line-height: 1 !important;
+}
+
+body[class*="sigaa-ux-"] .sigaa-ux-skip-item:focus-visible .sigaa-ux-skip-key,
+body[class*="sigaa-ux-"] .sigaa-ux-skip-item:hover .sigaa-ux-skip-key {
+  background: var(--sigaa-ux-brand-950) !important;
+  color: #ffffff !important;
+}
+
+/* Alto Contraste para Skip Links */
+html[data-sigaa-ux-theme="high-contrast"] body[class*="sigaa-ux-"] .sigaa-ux-skip-links {
+  background: #000000 !important;
+  border: 2px solid #ffffff !important;
+}
+
+html[data-sigaa-ux-theme="high-contrast"] body[class*="sigaa-ux-"] .sigaa-ux-skip-item {
+  background: #000000 !important;
+  border: 1px solid #ffffff !important;
+  color: #ffffff !important;
+}
+
+html[data-sigaa-ux-theme="high-contrast"] body[class*="sigaa-ux-"] .sigaa-ux-skip-item:focus-visible,
+html[data-sigaa-ux-theme="high-contrast"] body[class*="sigaa-ux-"] .sigaa-ux-skip-item:hover {
+  background: #ffd60a !important;
+  border-color: #ffd60a !important;
+  color: #000000 !important;
+  outline: 3px solid #ffffff !important;
+}
+
+html[data-sigaa-ux-theme="high-contrast"] body[class*="sigaa-ux-"] .sigaa-ux-skip-key {
+  background: #ffd60a !important;
+  color: #000000 !important;
+}
+
+html[data-sigaa-ux-theme="high-contrast"] body[class*="sigaa-ux-"] .sigaa-ux-skip-item:focus-visible .sigaa-ux-skip-key,
+html[data-sigaa-ux-theme="high-contrast"] body[class*="sigaa-ux-"] .sigaa-ux-skip-item:hover .sigaa-ux-skip-key {
+  background: #000000 !important;
+  color: #ffd60a !important;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  body[class*="sigaa-ux-"] .sigaa-ux-skip-links {
+    transition: none !important;
+  }
+}
