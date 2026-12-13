@@ -2649,3 +2649,27 @@ html.sigaa-ux-document body.sigaa-ux-ava-active #sigaa-ux-ava-desktop-menu .siga
     box-shadow: none !important;
   }
 }
+
+/* Remove linhas internas legadas nas tabelas de Projetos de Pesquisa e Índices Acadêmicos */
+html:not([data-sigaa-ux-theme="high-contrast"]) body.sigaa-ux-pesquisa-active #container #conteudo table.listagem :is(thead, tbody, tfoot, tr, th, td) {
+  border: 0 !important;
+  border-top: 0 !important;
+  border-right: 0 !important;
+  border-bottom: 0 !important;
+  border-left: 0 !important;
+  border-width: 0 !important;
+  border-style: none !important;
+  border-color: transparent !important;
+  outline: 0 !important;
+  box-shadow: none !important;
+}
+
+html:not([data-sigaa-ux-theme="high-contrast"]) body.sigaa-ux-relatorio-indices-active #relatorio-container #relatorio table.tabelaRelatorio thead :is(tr, th) {
+  border: 0 !important;
+  border-top: 0 !important;
+  border-right: 0 !important;
+  border-left: 0 !important;
+  border-bottom: 1px solid var(--sigaa-ux-line) !important;
+  outline: 0 !important;
+  box-shadow: none !important;
+}
