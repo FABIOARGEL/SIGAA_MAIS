@@ -35,17 +35,7 @@ window.SigaaUX.Preferences = (() => {
     }
   }
 
-  function syncExtStorage(key, value) {
-    if (typeof chrome !== "undefined" && chrome.storage && chrome.storage.local) {
-      try {
-        chrome.storage.local.set({ [key]: value });
-      } catch (_) {
-        // Ignora erro de storage da extensão.
-      }
-    }
-  }
-
-  function applyTheme(theme, skipExtSync) {
+  function applyTheme(theme) {
     const root = document.documentElement;
     if (!root) return;
     if (theme === "dark" || theme === "high-contrast") {
@@ -62,12 +52,9 @@ window.SigaaUX.Preferences = (() => {
     } catch (_) {
       // Ignora erro de storage.
     }
-    if (!skipExtSync) {
-      syncExtStorage(THEME_KEY, theme === "dark" || theme === "high-contrast" ? theme : "light");
-    }
   }
 
-  function applyFontScale(scale, skipExtSync) {
+  function applyFontScale(scale) {
     const root = document.documentElement;
     if (!root) return;
     if (scale === 1) {
@@ -85,9 +72,6 @@ window.SigaaUX.Preferences = (() => {
       }
     } catch (_) {
       // Ignora erro de storage.
-    }
-    if (!skipExtSync) {
-      syncExtStorage(FONT_KEY, scale);
     }
   }
 
@@ -294,40 +278,9 @@ window.SigaaUX.Preferences = (() => {
     return bar;
   }
 
-  function bindExtensionStorageSync(controller) {
-    if (typeof chrome === "undefined" || !chrome.storage || !chrome.storage.local) return;
-    try {
-      chrome.storage.local.get([THEME_KEY, FONT_KEY], (data) => {
-        if (!data) return;
-        if (typeof data[THEME_KEY] === "string") {
-          applyTheme(data[THEME_KEY], true);
-        }
-        if (data[FONT_KEY] !== undefined) {
-          const parsed = Number(data[FONT_KEY]);
-          if (FONT_STEPS.includes(parsed)) applyFontScale(parsed, true);
-        }
-        if (controller) controller.syncUI();
-      });
-
-      chrome.storage.onChanged.addListener((changes, areaName) => {
-        if (areaName !== "local") return;
-        if (changes[THEME_KEY]) {
-          applyTheme(changes[THEME_KEY].newValue || "light", true);
-          if (controller) controller.syncUI();
-        }
-        if (changes[FONT_KEY]) {
-          const parsed = Number(changes[FONT_KEY].newValue);
-          if (FONT_STEPS.includes(parsed)) applyFontScale(parsed, true);
-        }
-      });
-    } catch (_) {
-      // Ignora erro de storage da extensão.
-    }
-  }
-
   function init() {
-    applyTheme(getSavedTheme(), true);
-    applyFontScale(getSavedFontScale(), true);
+    applyTheme(getSavedTheme());
+    applyFontScale(getSavedFontScale());
 
     const header = document.querySelector("#info-sistema");
     const tools = header ? header.querySelector(".dir, .sigaa-ux-ava-header-tools, .sigaa-ux-header-tools") : null;
@@ -337,7 +290,6 @@ window.SigaaUX.Preferences = (() => {
         if (controller) controller.syncUI();
       });
     }
-    bindExtensionStorageSync(controller);
   }
 
   if (document.readyState === "loading") {

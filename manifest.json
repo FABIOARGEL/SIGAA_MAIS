@@ -3,9 +3,6 @@
   "name": "Legra UFOPA",
   "version": "0.0.8",
   "description": "Interface responsiva, acessibilidade e navegação moderna para o SIGAA da UFOPA.",
-  "permissions": [
-    "storage"
-  ],
   "icons": {
     "16": "src/assets/icon-16.png",
     "32": "src/assets/icon-32.png",

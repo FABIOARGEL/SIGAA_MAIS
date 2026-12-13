@@ -110,88 +110,6 @@ body.sigaa-ux-popup-active .popup-section {
   background: var(--sigaa-ux-surface);
 }
 
-body.sigaa-ux-popup-active .popup-row {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: var(--sigaa-ux-space-2);
-  margin-bottom: var(--sigaa-ux-space-2);
-}
-
-body.sigaa-ux-popup-active .popup-section-title {
-  margin: 0 0 var(--sigaa-ux-space-2);
-  color: var(--sigaa-ux-muted);
-  font-size: var(--sigaa-ux-size-xs);
-  font-weight: 700;
-  text-transform: uppercase;
-  letter-spacing: 0.03em;
-}
-
-body.sigaa-ux-popup-active .popup-row .popup-section-title {
-  margin-bottom: 0;
-}
-
-body.sigaa-ux-popup-active .popup-badge {
-  padding: 2px 8px;
-  border-radius: var(--sigaa-ux-radius-sm);
-  background: var(--sigaa-ux-brand-50);
-  border: 1px solid var(--sigaa-ux-line);
-  color: var(--sigaa-ux-ink);
-  font-size: var(--sigaa-ux-size-xs);
-  font-weight: 700;
-}
-
-/* Seletor segmentado de tema */
-body.sigaa-ux-popup-active .popup-segmented {
-  display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
-  gap: 6px;
-}
-
-body.sigaa-ux-popup-active .popup-seg-btn {
-  min-height: 36px;
-  padding: 6px 4px;
-  border: 1px solid var(--sigaa-ux-line);
-  border-radius: var(--sigaa-ux-radius-sm);
-  background: var(--sigaa-ux-surface-soft);
-  color: var(--sigaa-ux-ink);
-  font-size: var(--sigaa-ux-size-sm);
-  font-weight: 600;
-  cursor: pointer;
-  transition: background var(--sigaa-ux-transition), border-color var(--sigaa-ux-transition), color var(--sigaa-ux-transition);
-}
-
-body.sigaa-ux-popup-active .popup-seg-btn[aria-checked="true"] {
-  border-color: var(--sigaa-ux-brand-950);
-  background: var(--sigaa-ux-brand-950);
-  color: #ffffff;
-}
-
-/* Controles de fonte */
-body.sigaa-ux-popup-active .popup-font-controls {
-  display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
-  gap: 6px;
-}
-
-body.sigaa-ux-popup-active .popup-btn-secondary {
-  min-height: 36px;
-  padding: 6px 10px;
-  border: 1px solid var(--sigaa-ux-line);
-  border-radius: var(--sigaa-ux-radius-sm);
-  background: var(--sigaa-ux-surface);
-  color: var(--sigaa-ux-ink);
-  font-size: var(--sigaa-ux-size-sm);
-  font-weight: 600;
-  cursor: pointer;
-  transition: background var(--sigaa-ux-transition), border-color var(--sigaa-ux-transition);
-}
-
-body.sigaa-ux-popup-active .popup-btn-secondary:hover {
-  border-color: var(--sigaa-ux-brand-200);
-  background: var(--sigaa-ux-brand-100);
-}
-
 /* Links rápidos */
 body.sigaa-ux-popup-active .popup-links {
   display: flex;
@@ -223,6 +141,23 @@ body.sigaa-ux-popup-active .popup-link:hover {
 body.sigaa-ux-popup-active .popup-link-arrow {
   color: var(--sigaa-ux-muted);
   font-size: var(--sigaa-ux-size-sm);
+}
+
+body.sigaa-ux-popup-active .popup-section-title {
+  margin: 0 0 var(--sigaa-ux-space-2);
+  color: var(--sigaa-ux-muted);
+  font-size: var(--sigaa-ux-size-xs);
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.03em;
+}
+
+body.sigaa-ux-popup-active .popup-tip {
+  margin: 0;
+  color: var(--sigaa-ux-muted);
+  font-size: var(--sigaa-ux-size-sm);
+  font-weight: 400;
+  line-height: 1.4;
 }
 
 /* Rodapé */
@@ -257,52 +192,4 @@ body.sigaa-ux-popup-active .popup-report-link:hover {
 body.sigaa-ux-popup-active :is(button, a):focus-visible {
   outline: 2px solid var(--sigaa-ux-focus-color);
   outline-offset: 2px;
-}
-
-/* Tema Escuro no Popup */
-html[data-sigaa-ux-theme="dark"] body.sigaa-ux-popup-active {
-  --sigaa-ux-ink: #f2f3f5;
-  --sigaa-ux-muted: #b5bac1;
-  --sigaa-ux-line: #3f4147;
-  --sigaa-ux-canvas: #1e1f22;
-  --sigaa-ux-surface: #2b2d31;
-  --sigaa-ux-surface-soft: #313338;
-  --sigaa-ux-brand-50: #313338;
-  --sigaa-ux-brand-100: #35373c;
-  --sigaa-ux-brand-200: #3f4147;
-  --sigaa-ux-focus-color: #f2f3f5;
-}
-
-html[data-sigaa-ux-theme="dark"] body.sigaa-ux-popup-active .popup-report-link {
-  color: #f2f3f5;
-}
-
-/* Alto Contraste no Popup */
-html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-popup-active {
-  --sigaa-ux-ink: #ffffff;
-  --sigaa-ux-muted: #ffffff;
-  --sigaa-ux-line: #ffffff;
-  --sigaa-ux-canvas: #000000;
-  --sigaa-ux-surface: #000000;
-  --sigaa-ux-surface-soft: #000000;
-  --sigaa-ux-brand-50: #000000;
-  --sigaa-ux-brand-100: #000000;
-  --sigaa-ux-brand-200: #ffffff;
-  --sigaa-ux-focus-color: #ffd60a;
-}
-
-html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-popup-active .popup-header {
-  background: #000000;
-  border-bottom: 1px solid #ffffff;
-}
-
-html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-popup-active .popup-seg-btn[aria-checked="true"] {
-  background: #ffd60a;
-  border-color: #ffd60a;
-  color: #000000;
-}
-
-html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-popup-active .popup-report-link,
-html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-popup-active .popup-link-arrow {
-  color: #ffd60a;
 }
