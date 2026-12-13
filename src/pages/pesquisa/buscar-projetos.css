@@ -754,7 +754,8 @@ body.sigaa-ux-pesquisa-active #conteudo table.listagem {
   border-radius: var(--sigaa-ux-radius-lg) !important;
   background: var(--sigaa-ux-surface) !important;
   box-shadow: var(--sigaa-ux-shadow-sm) !important;
-  border-collapse: collapse !important;
+  border-collapse: separate !important;
+  border-spacing: 0 !important;
   overflow: hidden !important;
 }
 
@@ -769,6 +770,7 @@ body.sigaa-ux-pesquisa-active #conteudo table.listagem > caption {
   letter-spacing: 0.03em !important;
   text-transform: uppercase !important;
   text-align: left !important;
+  border: 0 !important;
   border-bottom: 2px solid var(--sigaa-ux-brand-200) !important;
 }
 
@@ -781,7 +783,8 @@ body.sigaa-ux-pesquisa-active #conteudo table.listagem thead th {
   letter-spacing: 0.03em !important;
   text-transform: uppercase !important;
   text-align: left !important;
-  border-bottom: 1px solid var(--sigaa-ux-brand-200) !important;
+  border: 0 !important;
+  border-style: none !important;
 }
 
 body.sigaa-ux-pesquisa-active #conteudo table.listagem tbody tr.ano td,
@@ -795,8 +798,8 @@ body.sigaa-ux-pesquisa-active #conteudo table.listagem tbody tr.orientador td {
   font-style: normal !important;
   letter-spacing: 0.03em !important;
   text-transform: uppercase !important;
-  border-top: 1px solid var(--sigaa-ux-line) !important;
-  border-bottom: 1px solid var(--sigaa-ux-line) !important;
+  border: 0 !important;
+  border-style: none !important;
 }
 
 body.sigaa-ux-pesquisa-active #conteudo table.listagem tfoot,
@@ -812,7 +815,8 @@ body.sigaa-ux-pesquisa-active #conteudo table.listagem tfoot td {
   font-size: var(--sigaa-ux-size-base)!important;
   font-weight: 600 !important;
   text-align: center !important;
-  border-top: 1px solid var(--sigaa-ux-brand-100) !important;
+  border: 0 !important;
+  border-style: none !important;
 }
 
 body.sigaa-ux-pesquisa-active #conteudo table.listagem tbody tr.linhaPar td {
@@ -831,7 +835,8 @@ body.sigaa-ux-pesquisa-active #conteudo table.listagem tbody tr.linhaImpar td {
 
 body.sigaa-ux-pesquisa-active #conteudo table.listagem tbody td {
   padding: 10px 12px !important;
-  border-bottom: 1px solid var(--sigaa-ux-line) !important;
+  border: 0 !important;
+  border-style: none !important;
   color: var(--sigaa-ux-ink) !important;
   font-size: var(--sigaa-ux-size-base)!important;
   line-height: 1.45 !important;
@@ -841,6 +846,26 @@ body.sigaa-ux-pesquisa-active #conteudo table.listagem tbody td {
 
 body.sigaa-ux-pesquisa-active #conteudo table.listagem tbody tr:last-child td {
   border-bottom: 0 !important;
+}
+
+body.sigaa-ux-pesquisa-active #conteudo table.listagem thead,
+body.sigaa-ux-pesquisa-active #conteudo table.listagem thead tr,
+body.sigaa-ux-pesquisa-active #conteudo table.listagem thead th,
+body.sigaa-ux-pesquisa-active #conteudo table.listagem tbody,
+body.sigaa-ux-pesquisa-active #conteudo table.listagem tbody tr,
+body.sigaa-ux-pesquisa-active #conteudo table.listagem tbody td,
+body.sigaa-ux-pesquisa-active #conteudo table.listagem tfoot,
+body.sigaa-ux-pesquisa-active #conteudo table.listagem tfoot tr,
+body.sigaa-ux-pesquisa-active #conteudo table.listagem tfoot td {
+  border: 0 !important;
+  border-top: 0 !important;
+  border-right: 0 !important;
+  border-bottom: 0 !important;
+  border-left: 0 !important;
+  border-width: 0 !important;
+  border-style: none !important;
+  outline: 0 !important;
+  box-shadow: none !important;
 }
 
 body.sigaa-ux-pesquisa-active #conteudo table.listagem tbody td.sigaa-ux-col-title {
@@ -931,6 +956,10 @@ body.sigaa-ux-pesquisa-active #container > div > a[href*="verPortalDiscente"] {
   font-size: var(--sigaa-ux-size-base)!important;
   font-weight: 700 !important;
   text-decoration: none !important;
+}
+
+body.sigaa-ux-pesquisa-active .sigaa-ux-project-cards {
+  display: none !important;
 }
 
 body.sigaa-ux-pesquisa-active #rodape.sigaa-ux-pesquisa-footer {

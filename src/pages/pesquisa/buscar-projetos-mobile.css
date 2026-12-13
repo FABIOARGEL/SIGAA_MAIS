@@ -148,7 +148,8 @@
     min-width: 0 !important;
     max-width: 100% !important;
     table-layout: fixed !important;
-    border-collapse: collapse !important;
+    border-collapse: separate !important;
+    border-spacing: 0 !important;
     background: var(--sigaa-ux-surface) !important;
   }
 
@@ -261,6 +262,232 @@
   body.sigaa-ux-pesquisa-active #conteudo table.listagem tbody td:nth-child(1),
   body.sigaa-ux-pesquisa-active #conteudo table.listagem tbody td:nth-child(5) {
     font-size: var(--sigaa-ux-size-sm) !important;
+  }
+
+  /* Cards limpos no mobile para busca de projetos (sem linhas verticais legadas) */
+  body.sigaa-ux-pesquisa-active:not(.sigaa-ux-planos-list-active) .sigaa-ux-table-scroll:has(+ .sigaa-ux-project-cards) {
+    display: none !important;
+  }
+
+  body.sigaa-ux-pesquisa-active:not(.sigaa-ux-planos-list-active) .sigaa-ux-project-cards {
+    display: flex !important;
+    flex-direction: column !important;
+    width: 100% !important;
+    margin: 0 !important;
+    border: 1px solid var(--sigaa-ux-line) !important;
+    border-radius: var(--sigaa-ux-radius-lg) !important;
+    background: var(--sigaa-ux-surface) !important;
+    box-shadow: var(--sigaa-ux-shadow-sm) !important;
+    overflow: hidden !important;
+    box-sizing: border-box !important;
+  }
+
+  body.sigaa-ux-pesquisa-active .sigaa-ux-project-cards-head {
+    padding: 12px 14px !important;
+    background: var(--sigaa-ux-brand-950) !important;
+    color: #ffffff !important;
+    font-family: var(--sigaa-ux-font) !important;
+    font-size: var(--sigaa-ux-size-sm) !important;
+    font-weight: 700 !important;
+    letter-spacing: 0.03em !important;
+    text-transform: uppercase !important;
+    line-height: 1.35 !important;
+  }
+
+  body.sigaa-ux-pesquisa-active .sigaa-ux-project-cards-list {
+    display: flex !important;
+    flex-direction: column !important;
+    gap: 10px !important;
+    padding: 12px !important;
+    background: var(--sigaa-ux-surface) !important;
+    box-sizing: border-box !important;
+  }
+
+  body.sigaa-ux-pesquisa-active .sigaa-ux-project-year {
+    padding: 6px 10px !important;
+    border-radius: var(--sigaa-ux-radius-sm) !important;
+    background: var(--sigaa-ux-brand-50) !important;
+    color: var(--sigaa-ux-brand-700) !important;
+    font-family: var(--sigaa-ux-font) !important;
+    font-size: var(--sigaa-ux-size-xs) !important;
+    font-weight: 700 !important;
+    letter-spacing: 0.03em !important;
+    text-transform: uppercase !important;
+  }
+
+  html[data-sigaa-ux-theme="dark"] body.sigaa-ux-pesquisa-active .sigaa-ux-project-year {
+    background: var(--sigaa-ux-surface-soft) !important;
+    color: #f2f3f5 !important;
+  }
+
+  body.sigaa-ux-pesquisa-active .sigaa-ux-project-card {
+    display: flex !important;
+    flex-direction: column !important;
+    gap: 10px !important;
+    padding: 14px !important;
+    border: 1px solid var(--sigaa-ux-line) !important;
+    border-radius: var(--sigaa-ux-radius-md) !important;
+    background: var(--sigaa-ux-surface) !important;
+    box-sizing: border-box !important;
+  }
+
+  body.sigaa-ux-pesquisa-active .sigaa-ux-project-card-top {
+    display: flex !important;
+    align-items: center !important;
+    justify-content: space-between !important;
+    flex-wrap: wrap !important;
+    gap: 6px 10px !important;
+  }
+
+  body.sigaa-ux-pesquisa-active .sigaa-ux-project-code {
+    font-family: var(--sigaa-ux-font) !important;
+    font-size: var(--sigaa-ux-size-xs) !important;
+    font-weight: 700 !important;
+    color: var(--sigaa-ux-muted) !important;
+    letter-spacing: 0.03em !important;
+    text-transform: uppercase !important;
+  }
+
+  body.sigaa-ux-pesquisa-active .sigaa-ux-project-status {
+    display: inline-flex !important;
+    align-items: center !important;
+    padding: 3px 10px !important;
+    border-radius: 9999px !important;
+    background: var(--sigaa-ux-surface-soft) !important;
+    border: 1px solid var(--sigaa-ux-line) !important;
+    color: var(--sigaa-ux-muted) !important;
+    font-family: var(--sigaa-ux-font) !important;
+    font-size: var(--sigaa-ux-size-xs) !important;
+    font-weight: 700 !important;
+    text-transform: uppercase !important;
+    white-space: nowrap !important;
+  }
+
+  body.sigaa-ux-pesquisa-active .sigaa-ux-project-status.is-active {
+    background: var(--sigaa-ux-brand-50) !important;
+    border-color: var(--sigaa-ux-brand-200) !important;
+    color: var(--sigaa-ux-brand-950) !important;
+  }
+
+  html[data-sigaa-ux-theme="dark"] body.sigaa-ux-pesquisa-active .sigaa-ux-project-status {
+    color: #f2f3f5 !important;
+  }
+
+  html[data-sigaa-ux-theme="dark"] body.sigaa-ux-pesquisa-active .sigaa-ux-project-status.is-active {
+    background: rgba(27, 158, 151, 0.18) !important;
+    border-color: var(--sigaa-ux-brand-500) !important;
+    color: #f2f3f5 !important;
+  }
+
+  body.sigaa-ux-pesquisa-active .sigaa-ux-project-title {
+    margin: 0 !important;
+    font-family: var(--sigaa-ux-font) !important;
+    font-size: var(--sigaa-ux-size-md) !important;
+    font-weight: 700 !important;
+    line-height: 1.35 !important;
+    color: var(--sigaa-ux-ink) !important;
+    text-decoration: none !important;
+    overflow-wrap: break-word !important;
+  }
+
+  body.sigaa-ux-pesquisa-active .sigaa-ux-project-title:hover,
+  body.sigaa-ux-pesquisa-active .sigaa-ux-project-title:focus-visible {
+    text-decoration: underline !important;
+  }
+
+  body.sigaa-ux-pesquisa-active .sigaa-ux-project-coord {
+    margin: 0 !important;
+    font-family: var(--sigaa-ux-font) !important;
+    font-size: var(--sigaa-ux-size-sm) !important;
+    font-weight: 400 !important;
+    color: var(--sigaa-ux-muted) !important;
+    line-height: 1.35 !important;
+  }
+
+  body.sigaa-ux-pesquisa-active .sigaa-ux-project-meta {
+    display: flex !important;
+    flex-wrap: wrap !important;
+    gap: 6px 14px !important;
+    padding-top: 8px !important;
+    border-top: 1px solid var(--sigaa-ux-line) !important;
+    font-family: var(--sigaa-ux-font) !important;
+    font-size: var(--sigaa-ux-size-xs) !important;
+    color: var(--sigaa-ux-muted) !important;
+  }
+
+  body.sigaa-ux-pesquisa-active .sigaa-ux-project-meta strong {
+    color: var(--sigaa-ux-ink) !important;
+    font-weight: 700 !important;
+  }
+
+  body.sigaa-ux-pesquisa-active .sigaa-ux-project-action {
+    display: inline-flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    gap: 8px !important;
+    width: 100% !important;
+    min-height: 44px !important;
+    padding: 8px 14px !important;
+    border: 1px solid var(--sigaa-ux-line) !important;
+    border-radius: var(--sigaa-ux-radius-md) !important;
+    background: var(--sigaa-ux-surface-soft) !important;
+    color: var(--sigaa-ux-ink) !important;
+    font-family: var(--sigaa-ux-font) !important;
+    font-size: var(--sigaa-ux-size-sm) !important;
+    font-weight: 600 !important;
+    text-decoration: none !important;
+    box-sizing: border-box !important;
+  }
+
+  body.sigaa-ux-pesquisa-active .sigaa-ux-project-action .sigaa-ux-view-icon svg {
+    width: 16px !important;
+    height: 16px !important;
+    display: block !important;
+    stroke: currentColor !important;
+  }
+
+  html[data-sigaa-ux-theme="dark"] body.sigaa-ux-pesquisa-active .sigaa-ux-project-action svg {
+    color: #ffffff !important;
+    stroke: #ffffff !important;
+  }
+
+  body.sigaa-ux-pesquisa-active .sigaa-ux-project-cards-foot {
+    padding: 12px 14px !important;
+    border-top: 1px solid var(--sigaa-ux-line) !important;
+    background: var(--sigaa-ux-surface) !important;
+    color: var(--sigaa-ux-muted) !important;
+    font-family: var(--sigaa-ux-font) !important;
+    font-size: var(--sigaa-ux-size-sm) !important;
+    font-weight: 600 !important;
+    text-align: center !important;
+  }
+
+  html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-pesquisa-active .sigaa-ux-project-cards,
+  html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-pesquisa-active .sigaa-ux-project-card,
+  html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-pesquisa-active .sigaa-ux-project-year,
+  html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-pesquisa-active .sigaa-ux-project-status,
+  html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-pesquisa-active .sigaa-ux-project-action {
+    background: #000000 !important;
+    color: #ffffff !important;
+    border: 1.5px solid #ffffff !important;
+    box-shadow: none !important;
+  }
+
+  html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-pesquisa-active .sigaa-ux-project-cards-head,
+  html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-pesquisa-active .sigaa-ux-project-cards-foot,
+  html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-pesquisa-active .sigaa-ux-project-cards-list {
+    background: #000000 !important;
+    color: #ffffff !important;
+  }
+
+  html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-pesquisa-active .sigaa-ux-project-title,
+  html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-pesquisa-active .sigaa-ux-project-action {
+    color: #ffd60a !important;
+  }
+
+  html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-pesquisa-active .sigaa-ux-project-action svg {
+    color: #ffffff !important;
+    stroke: #ffffff !important;
   }
 
   body.sigaa-ux-pesquisa-active .sigaa-ux-view-action {

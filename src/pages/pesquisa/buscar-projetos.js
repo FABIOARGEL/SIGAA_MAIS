@@ -225,12 +225,200 @@
     img.replaceWith(icon);
   });
 
+  // Remove <style> legado embutido que injeta padding/borda em table.listagem e tr.ano
+  document.querySelectorAll("#conteudo > style").forEach((styleEl) => {
+    const css = styleEl.textContent || "";
+    if (css.includes("table.listagem tr.ano") || /table\.listagem\s+(th|td)/.test(css)) {
+      styleEl.remove();
+    }
+  });
+
+  const clearCellBorders = (table) => {
+    if (document.documentElement.getAttribute("data-sigaa-ux-theme") === "high-contrast") {
+      return;
+    }
+    table.removeAttribute("border");
+    table.removeAttribute("rules");
+    table.setAttribute("cellspacing", "0");
+    table.setAttribute("cellpadding", "0");
+    table.querySelectorAll("thead, tbody, tfoot, tr, th, td").forEach((el) => {
+      el.style.setProperty("border", "0", "important");
+      el.style.setProperty("border-top", "0", "important");
+      el.style.setProperty("border-right", "0", "important");
+      el.style.setProperty("border-bottom", "0", "important");
+      el.style.setProperty("border-left", "0", "important");
+      el.style.setProperty("border-width", "0", "important");
+      el.style.setProperty("border-style", "none", "important");
+      el.style.setProperty("border-color", "transparent", "important");
+      el.style.setProperty("outline", "0", "important");
+      el.style.setProperty("box-shadow", "none", "important");
+    });
+  };
+
+  const buildMobileProjectCards = (table) => {
+    if (isPlanosList) return;
+    const scrollWrap = table.closest(".sigaa-ux-table-scroll");
+    if (!scrollWrap || scrollWrap.nextElementSibling?.classList.contains("sigaa-ux-project-cards")) {
+      return;
+    }
+
+    const section = document.createElement("section");
+    section.className = "sigaa-ux-project-cards";
+
+    const captionText = (table.querySelector("caption")?.textContent || "Projetos de Pesquisa encontrados").replace(/\s+/g, " ").trim();
+    section.setAttribute("aria-label", captionText);
+
+    const header = document.createElement("div");
+    header.className = "sigaa-ux-project-cards-head";
+    header.textContent = captionText;
+    section.appendChild(header);
+
+    const list = document.createElement("div");
+    list.className = "sigaa-ux-project-cards-list";
+
+    table.querySelectorAll("tbody tr").forEach((row) => {
+      if (row.classList.contains("ano") || row.classList.contains("orientador")) {
+        const yearText = (row.textContent || "").replace(/\s+/g, " ").trim();
+        if (yearText) {
+          const yearBar = document.createElement("div");
+          yearBar.className = "sigaa-ux-project-year";
+          yearBar.textContent = yearText;
+          list.appendChild(yearBar);
+        }
+        return;
+      }
+
+      const cells = Array.from(row.children).filter((el) => el.tagName === "TD");
+      if (cells.length < 6) return;
+
+      const codigo = (cells[0].textContent || "").replace(/\s+/g, " ").trim();
+      const centro = (cells[1].textContent || "").replace(/\s+/g, " ").trim();
+      const titleCell = cells[2];
+      const titleLinkEl = titleCell.querySelector(".sigaa-ux-title-link");
+      const titleText = (titleLinkEl ? titleLinkEl.textContent : titleCell.childNodes[0]?.textContent || "").replace(/\s+/g, " ").trim();
+      const coordText = (titleCell.querySelector("i")?.textContent || "").replace(/\s+/g, " ").trim();
+      const tipo = (cells[3].textContent || "").replace(/\s+/g, " ").trim();
+      const situacao = (cells[4].textContent || "").replace(/\s+/g, " ").trim();
+      const dataCadastro = (cells[5].textContent || "").replace(/\s+/g, " ").trim();
+      const viewAnchor = row.querySelector('a[href*="criarProjetoPesquisa.do"], a[href*="planoTrabalho/wizard.do"]');
+      const viewHref = viewAnchor ? viewAnchor.getAttribute("href") : "";
+
+      const card = document.createElement("article");
+      card.className = "sigaa-ux-project-card";
+
+      const topRow = document.createElement("div");
+      topRow.className = "sigaa-ux-project-card-top";
+
+      const codeEl = document.createElement("span");
+      codeEl.className = "sigaa-ux-project-code";
+      codeEl.textContent = codigo || "Sem código";
+      topRow.appendChild(codeEl);
+
+      if (situacao) {
+        const statusEl = document.createElement("span");
+        statusEl.className = "sigaa-ux-project-status";
+        const upper = situacao.toUpperCase();
+        if (upper.includes("ANDAMENTO") || upper.includes("APROVADO") || upper.includes("RENOVADO")) {
+          statusEl.classList.add("is-active");
+        }
+        statusEl.textContent = situacao;
+        topRow.appendChild(statusEl);
+      }
+
+      card.appendChild(topRow);
+
+      if (titleText) {
+        const titleEl = viewHref ? document.createElement("a") : document.createElement("p");
+        titleEl.className = "sigaa-ux-project-title";
+        if (viewHref) titleEl.href = viewHref;
+        titleEl.textContent = titleText;
+        card.appendChild(titleEl);
+      }
+
+      if (coordText) {
+        const coordEl = document.createElement("p");
+        coordEl.className = "sigaa-ux-project-coord";
+        coordEl.textContent = coordText;
+        card.appendChild(coordEl);
+      }
+
+      const metaParts = [];
+      if (centro) metaParts.push(["Centro", centro]);
+      if (tipo) metaParts.push(["Tipo", tipo]);
+      if (dataCadastro) metaParts.push(["Cadastro", dataCadastro]);
+
+      if (metaParts.length > 0) {
+        const metaRow = document.createElement("div");
+        metaRow.className = "sigaa-ux-project-meta";
+        metaParts.forEach(([label, value]) => {
+          const item = document.createElement("span");
+          item.className = "sigaa-ux-project-meta-item";
+          const labelSpan = document.createElement("span");
+          labelSpan.className = "sigaa-ux-project-meta-label";
+          labelSpan.textContent = `${label}: `;
+          const valSpan = document.createElement("strong");
+          valSpan.textContent = value;
+          item.append(labelSpan, valSpan);
+          metaRow.appendChild(item);
+        });
+        card.appendChild(metaRow);
+      }
+
+      if (viewHref) {
+        const btn = document.createElement("a");
+        btn.className = "sigaa-ux-project-action";
+        btn.href = viewHref;
+        btn.setAttribute("aria-label", "Visualizar Projeto");
+        const icon = makeIcon("research", "sigaa-ux-view-icon");
+        icon.setAttribute("aria-hidden", "true");
+        const btnLabel = document.createElement("span");
+        btnLabel.textContent = "Visualizar Projeto";
+        btn.append(icon, btnLabel);
+        card.appendChild(btn);
+      }
+
+      list.appendChild(card);
+    });
+
+    section.appendChild(list);
+
+    const footerText = (table.querySelector("tfoot td")?.textContent || "").replace(/\s+/g, " ").trim();
+    if (footerText) {
+      const footer = document.createElement("div");
+      footer.className = "sigaa-ux-project-cards-foot";
+      footer.textContent = footerText;
+      section.appendChild(footer);
+    }
+
+    scrollWrap.insertAdjacentElement("afterend", section);
+  };
+
   resultTables.forEach((table) => {
     if (!table.closest(".sigaa-ux-table-scroll")) {
       const wrapper = document.createElement("div");
       wrapper.className = "sigaa-ux-table-scroll";
       table.parentNode.insertBefore(wrapper, table);
       wrapper.appendChild(table);
+    }
+
+    clearCellBorders(table);
+
+    if (typeof MutationObserver !== "undefined") {
+      const themeObserver = new MutationObserver(() => {
+        if (document.documentElement.getAttribute("data-sigaa-ux-theme") === "high-contrast") {
+          table.querySelectorAll("thead, tbody, tfoot, tr, th, td").forEach((el) => {
+            ["border", "border-top", "border-right", "border-bottom", "border-left", "border-width", "border-style", "border-color", "outline", "box-shadow"].forEach((prop) => {
+              el.style.removeProperty(prop);
+            });
+          });
+        } else {
+          clearCellBorders(table);
+        }
+      });
+      themeObserver.observe(document.documentElement, {
+        attributes: true,
+        attributeFilter: ["data-sigaa-ux-theme"],
+      });
     }
 
     table.querySelectorAll("thead th").forEach((th) => {
@@ -286,6 +474,8 @@
         }
       });
     });
+
+    buildMobileProjectCards(table);
   });
 
   // ── 5. Visualização de Projeto de Pesquisa (criarProjetoPesquisa.do) ───────
