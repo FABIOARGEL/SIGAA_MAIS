@@ -291,6 +291,8 @@
         "src/pages/extensao/plano-trabalho-view.css",
         "src/pages/extensao/view-participante.css",
         "src/pages/pesquisa/visualizar-projeto.css",
+        "src/styles/fallback.css",
+        "src/styles/fallback-mobile.css",
         "src/styles/themes.css"
       ],
       "js": [
@@ -421,6 +423,7 @@
         "src/pages/monitoria/visualizar-projeto.js",
         "src/pages/extensao/view-participante.js",
         "src/pages/extensao/plano-trabalho-view.js",
+        "src/shared/fallback.js",
         "src/pages/discente/menu/global-menu.js"
       ],
       "run_at": "document_idle",
