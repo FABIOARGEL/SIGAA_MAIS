@@ -1,0 +1,98 @@
+/* Legra UFOPA — Botão "Grade PNG" integrado na linha de período
+   Escopo: body.sigaa-ux-discente-active e body.sigaa-ux-discente-turmas-active
+   Mantém a lista original limpa e adiciona apenas o botão de download em PNG
+   alinhado à direita na linha de cada semestre (ex.: 2026.2). */
+
+:is(body.sigaa-ux-discente-active, body.sigaa-ux-discente-turmas-active) .sigaa-ux-periodo-row-flex {
+  display: flex !important;
+  align-items: center !important;
+  justify-content: space-between !important;
+  gap: var(--sigaa-ux-space-3) !important;
+  width: 100% !important;
+  min-width: 0 !important;
+}
+
+:is(body.sigaa-ux-discente-active, body.sigaa-ux-discente-turmas-active) .sigaa-ux-periodo-row-flex > .sigaa-ux-periodo-toggle {
+  flex: 1 1 auto !important;
+  min-width: 0 !important;
+  width: auto !important;
+}
+
+:is(body.sigaa-ux-discente-active, body.sigaa-ux-discente-turmas-active) .sigaa-ux-grade-png-btn {
+  display: inline-flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  flex: 0 0 auto !important;
+  gap: 6px !important;
+  min-height: 30px !important;
+  padding: 4px 10px !important;
+  border: 1px solid var(--sigaa-ux-line) !important;
+  border-radius: var(--sigaa-ux-radius-sm) !important;
+  background: var(--sigaa-ux-surface) !important;
+  color: var(--sigaa-ux-ink) !important;
+  font-family: var(--sigaa-ux-font) !important;
+  font-size: var(--sigaa-ux-size-xs) !important;
+  font-weight: 600 !important;
+  line-height: 1.2 !important;
+  text-transform: none !important;
+  letter-spacing: normal !important;
+  white-space: nowrap !important;
+  cursor: pointer !important;
+  transition: background var(--sigaa-ux-transition), border-color var(--sigaa-ux-transition) !important;
+}
+
+:is(body.sigaa-ux-discente-active, body.sigaa-ux-discente-turmas-active) .sigaa-ux-grade-png-btn:hover,
+:is(body.sigaa-ux-discente-active, body.sigaa-ux-discente-turmas-active) .sigaa-ux-grade-png-btn:focus-visible {
+  border-color: var(--sigaa-ux-brand-200) !important;
+  background: var(--sigaa-ux-brand-100) !important;
+}
+
+:is(body.sigaa-ux-discente-active, body.sigaa-ux-discente-turmas-active) .sigaa-ux-grade-png-icon {
+  display: block !important;
+  width: 14px !important;
+  height: 14px !important;
+  fill: none !important;
+  stroke: currentColor !important;
+  stroke-width: 2 !important;
+  stroke-linecap: round !important;
+  stroke-linejoin: round !important;
+}
+
+/* Mobile: área de toque confortável e "v" na ponta direita */
+@media (max-width: 768px) {
+  :is(body.sigaa-ux-discente-active, body.sigaa-ux-discente-turmas-active) .sigaa-ux-periodo-row-flex {
+    gap: 8px !important;
+    padding-right: 12px !important;
+  }
+
+  :is(body.sigaa-ux-discente-active, body.sigaa-ux-discente-turmas-active) .sigaa-ux-periodo-row-flex > .sigaa-ux-periodo-chevron {
+    cursor: pointer !important;
+    pointer-events: auto !important;
+  }
+
+  :is(body.sigaa-ux-discente-active, body.sigaa-ux-discente-turmas-active) .sigaa-ux-grade-png-btn {
+    min-height: 32px !important;
+    padding: 5px 10px !important;
+  }
+}
+
+/* Modo Escuro */
+html[data-sigaa-ux-theme="dark"] :is(body.sigaa-ux-discente-active, body.sigaa-ux-discente-turmas-active) .sigaa-ux-grade-png-btn {
+  background: var(--sigaa-ux-surface) !important;
+  border-color: var(--sigaa-ux-line) !important;
+  color: #f2f3f5 !important;
+}
+
+/* Alto Contraste */
+html[data-sigaa-ux-theme="high-contrast"] :is(body.sigaa-ux-discente-active, body.sigaa-ux-discente-turmas-active) .sigaa-ux-grade-png-btn {
+  background: #000000 !important;
+  border-color: #ffffff !important;
+  color: #ffd60a !important;
+}
+
+html[data-sigaa-ux-theme="high-contrast"] :is(body.sigaa-ux-discente-active, body.sigaa-ux-discente-turmas-active) .sigaa-ux-grade-png-btn:hover,
+html[data-sigaa-ux-theme="high-contrast"] :is(body.sigaa-ux-discente-active, body.sigaa-ux-discente-turmas-active) .sigaa-ux-grade-png-btn:focus-visible {
+  background: #ffd60a !important;
+  border-color: #ffd60a !important;
+  color: #000000 !important;
+}

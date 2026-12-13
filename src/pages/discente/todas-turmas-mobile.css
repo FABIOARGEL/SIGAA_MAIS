@@ -23,7 +23,9 @@ body.sigaa-ux-discente-turmas-active .sigaa-ux-periodo-toggle {
   pointer-events: none !important;
 }
 
-body.sigaa-ux-discente-turmas-active .sigaa-ux-periodo-chevron {
+body.sigaa-ux-discente-turmas-active .sigaa-ux-periodo-chevron,
+body.sigaa-ux-discente-turmas-active .sigaa-ux-turma-mobile-meta,
+body.sigaa-ux-discente-turmas-active .sigaa-ux-turma-mobile-dates {
   display: none !important;
 }
 
@@ -183,16 +185,17 @@ body.sigaa-ux-discente-turmas-active .sigaa-ux-periodo-chevron {
   }
 
   body.sigaa-ux-discente-turmas-active #conteudo table.listagem > tbody > tr:not(.sigaa-ux-periodo-row):not(.sigaa-ux-periodo-collapsed) {
-    display: flex !important;
-    flex-wrap: wrap !important;
+    display: grid !important;
+    grid-template-columns: minmax(0, 1fr) auto !important;
+    align-items: start !important;
     width: 100% !important;
-    padding: 12px !important;
+    padding: 14px !important;
     border: 1px solid var(--sigaa-ux-line) !important;
     border-radius: var(--sigaa-ux-radius-md) !important;
     background: var(--sigaa-ux-surface) !important;
     box-shadow: var(--sigaa-ux-shadow-sm) !important;
     box-sizing: border-box !important;
-    gap: 8px 10px !important;
+    gap: 10px 12px !important;
   }
 
   body.sigaa-ux-discente-turmas-active #conteudo table.listagem > tbody > tr.sigaa-ux-periodo-collapsed {
@@ -202,68 +205,124 @@ body.sigaa-ux-discente-turmas-active .sigaa-ux-periodo-chevron {
   body.sigaa-ux-discente-turmas-active #conteudo table.listagem > tbody > tr:not(.sigaa-ux-periodo-row) > td {
     display: flex !important;
     flex-direction: column !important;
-    flex: 1 1 100% !important;
-    width: 100% !important;
+    min-width: 0 !important;
     padding: 0 !important;
-    border-bottom: 0 !important;
+    border: 0 !important;
     background: transparent !important;
+    background-color: transparent !important;
+    box-shadow: none !important;
     text-align: left !important;
   }
 
-  /* Título da disciplina ocupa 100% sem rótulo redundante */
+  body.sigaa-ux-discente-turmas-active #conteudo table.listagem > tbody > tr:not(.sigaa-ux-periodo-row) > td[data-label]::before {
+    display: none !important;
+  }
+
+  /* Coluna 1 (topo): Título + meta concisa (Turma 01 • 60h • 3N1234) */
   body.sigaa-ux-discente-turmas-active #conteudo table.listagem > tbody > tr:not(.sigaa-ux-periodo-row) > td:first-child {
-    padding-bottom: 4px !important;
-    border-bottom: 1px solid var(--sigaa-ux-line) !important;
+    grid-column: 1 !important;
+    grid-row: 1 !important;
+    gap: 6px !important;
   }
 
-  body.sigaa-ux-discente-turmas-active #conteudo table.listagem > tbody > tr:not(.sigaa-ux-periodo-row) > td:first-child[data-label]::before {
-    display: none !important;
-  }
-
-  /* Turma e CH Total lado a lado em 2 colunas compactas */
+  /* Oculta células redundantes no mobile (já resumidas no meta) */
   body.sigaa-ux-discente-turmas-active #conteudo table.listagem > tbody > tr:not(.sigaa-ux-periodo-row) > td:nth-child(2),
-  body.sigaa-ux-discente-turmas-active #conteudo table.listagem > tbody > tr:not(.sigaa-ux-periodo-row) > td:nth-child(3) {
-    flex: 1 1 calc(50% - 6px) !important;
-    width: auto !important;
-    min-width: 0 !important;
-    padding: 6px 8px !important;
-    border-radius: var(--sigaa-ux-radius-sm) !important;
-    background: var(--sigaa-ux-surface-soft) !important;
-  }
-
-  body.sigaa-ux-discente-turmas-active #conteudo table.listagem > tbody > tr > td.sigaa-ux-cell-actions {
-    padding-top: 6px !important;
-    border-top: 0 !important;
-  }
-
-  body.sigaa-ux-discente-turmas-active #conteudo table.listagem > tbody > tr > td[data-label]::before {
-    content: attr(data-label);
-    font-size: var(--sigaa-ux-size-xs)!important;
-    font-weight: 700 !important;
-    text-transform: uppercase !important;
-    letter-spacing: 0.03em !important;
-    color: var(--sigaa-ux-muted) !important;
-    margin-bottom: 2px !important;
-  }
-
-  body.sigaa-ux-discente-turmas-active #conteudo table.listagem > tbody > tr > td.sigaa-ux-cell-actions[data-label]::before {
+  body.sigaa-ux-discente-turmas-active #conteudo table.listagem > tbody > tr:not(.sigaa-ux-periodo-row) > td:nth-child(3),
+  body.sigaa-ux-discente-turmas-active #conteudo table.listagem > tbody > tr:not(.sigaa-ux-periodo-row) > td:nth-child(4):not(.sigaa-ux-cell-dates),
+  body.sigaa-ux-discente-turmas-active .sigaa-ux-horario-desktop {
     display: none !important;
   }
 
-  body.sigaa-ux-discente-turmas-active .sigaa-ux-title-link {
-    min-height: 32px !important;
-    padding: 0 !important;
-    font-size: var(--sigaa-ux-size-md)!important;
+  /* Linha de metadados compacta: Turma 01 • 60h • 3N1234 */
+  body.sigaa-ux-discente-turmas-active .sigaa-ux-turma-mobile-meta {
+    display: flex !important;
+    flex-wrap: wrap !important;
+    align-items: center !important;
+    gap: 6px !important;
+    color: var(--sigaa-ux-muted) !important;
+    font-size: var(--sigaa-ux-size-sm) !important;
     line-height: 1.35 !important;
   }
 
-  body.sigaa-ux-discente-turmas-active .sigaa-ux-select-action {
+  body.sigaa-ux-discente-turmas-active .sigaa-ux-turma-meta-strong {
+    color: var(--sigaa-ux-ink) !important;
+    font-weight: 600 !important;
+  }
+
+  body.sigaa-ux-discente-turmas-active .sigaa-ux-turma-meta-sep {
+    opacity: 0.55 !important;
+  }
+
+  /* Coluna 2 (topo): Botão verde compacto "Acessar >" */
+  body.sigaa-ux-discente-turmas-active #conteudo table.listagem > tbody > tr > td.sigaa-ux-cell-actions {
+    grid-column: 2 !important;
+    grid-row: 1 !important;
+    align-self: start !important;
+    width: auto !important;
+  }
+
+  /* Rodapé do card: linha divisória + calendário + período de datas */
+  body.sigaa-ux-discente-turmas-active #conteudo table.listagem > tbody > tr > td.sigaa-ux-cell-dates {
+    grid-column: 1 / -1 !important;
+    grid-row: 2 !important;
     width: 100% !important;
-    min-height: 44px !important;
+    padding-top: 10px !important;
+    border-top: 1px solid var(--sigaa-ux-line) !important;
+  }
+
+  body.sigaa-ux-discente-turmas-active .sigaa-ux-turma-mobile-dates {
+    display: inline-flex !important;
+    align-items: center !important;
+    gap: 7px !important;
+    color: var(--sigaa-ux-muted) !important;
+    font-size: var(--sigaa-ux-size-sm) !important;
+    font-weight: 400 !important;
+    line-height: 1.3 !important;
+  }
+
+  body.sigaa-ux-discente-turmas-active .sigaa-ux-turma-date-icon {
+    display: inline-flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    width: 15px !important;
+    height: 15px !important;
+    color: var(--sigaa-ux-muted) !important;
+  }
+
+  body.sigaa-ux-discente-turmas-active .sigaa-ux-turma-date-icon svg {
+    display: block !important;
+    width: 15px !important;
+    height: 15px !important;
+    fill: none !important;
+    stroke: currentColor !important;
+    stroke-width: 1.8 !important;
+  }
+
+  body.sigaa-ux-discente-turmas-active .sigaa-ux-title-link {
+    min-height: 0 !important;
+    padding: 0 !important;
+    font-size: var(--sigaa-ux-size-md) !important;
+    font-weight: 700 !important;
+    line-height: 1.3 !important;
+    text-align: left !important;
+  }
+
+  body.sigaa-ux-discente-turmas-active .sigaa-ux-select-action {
+    display: inline-flex !important;
+    flex-direction: row-reverse !important;
+    align-items: center !important;
+    justify-content: center !important;
+    gap: 6px !important;
+    width: auto !important;
+    min-height: 38px !important;
+    padding: 8px 14px !important;
+    border-radius: var(--sigaa-ux-radius-md) !important;
     background: var(--sigaa-ux-brand-950) !important;
     border-color: var(--sigaa-ux-brand-950) !important;
     color: #ffffff !important;
-    font-size: var(--sigaa-ux-size-base)!important;
+    font-size: var(--sigaa-ux-size-sm) !important;
+    font-weight: 700 !important;
+    white-space: nowrap !important;
     box-sizing: border-box !important;
   }
 

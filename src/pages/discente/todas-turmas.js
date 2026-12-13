@@ -260,6 +260,56 @@
             discCell.appendChild(titleBtn);
           }
 
+          // Resumo conciso para o card mobile (Turma • CH • Horário + Data com calendário)
+          const turmaText = cells[1] ? (cells[1].textContent || "").replace(/\s+/g, " ").trim() : "";
+          const chText = cells[2] ? (cells[2].textContent || "").replace(/\s+/g, " ").trim() : "";
+          const horarioCell = cells[3];
+          const horarioRaw = horarioCell ? (horarioCell.textContent || "").replace(/\s+/g, " ").trim() : "";
+          const dateMatch = horarioRaw.match(/\(([^)]+)\)/);
+          const dateText = dateMatch ? dateMatch[1].replace(/\s*-\s*/g, " – ").trim() : "";
+          const codeText = horarioRaw.replace(/\([^)]*\)/g, "").replace(/\s+/g, " ").trim();
+
+          if (discCell && !discCell.querySelector(".sigaa-ux-turma-mobile-meta")) {
+            const parts = [];
+            if (turmaText) parts.push(`Turma ${turmaText}`);
+            if (chText) parts.push(chText);
+            if (codeText) parts.push(codeText);
+
+            if (parts.length) {
+              const metaEl = document.createElement("div");
+              metaEl.className = "sigaa-ux-turma-mobile-meta";
+              parts.forEach((part, idx) => {
+                if (idx > 0) {
+                  const sep = document.createElement("span");
+                  sep.className = "sigaa-ux-turma-meta-sep";
+                  sep.setAttribute("aria-hidden", "true");
+                  sep.textContent = "•";
+                  metaEl.appendChild(sep);
+                }
+                const span = document.createElement("span");
+                span.className = idx === 0 ? "sigaa-ux-turma-meta-strong" : "sigaa-ux-turma-meta-item";
+                span.textContent = part;
+                metaEl.appendChild(span);
+              });
+              discCell.appendChild(metaEl);
+            }
+          }
+
+          if (horarioCell && dateText && !horarioCell.querySelector(".sigaa-ux-turma-mobile-dates")) {
+            horarioCell.classList.add("sigaa-ux-cell-dates");
+            const desktopSpan = document.createElement("span");
+            desktopSpan.className = "sigaa-ux-horario-desktop";
+            while (horarioCell.firstChild) desktopSpan.appendChild(horarioCell.firstChild);
+
+            const dateRow = document.createElement("div");
+            dateRow.className = "sigaa-ux-turma-mobile-dates";
+            dateRow.append(
+              makeIcon("calendar", "sigaa-ux-turma-date-icon"),
+              document.createTextNode(dateText)
+            );
+            horarioCell.append(desktopSpan, dateRow);
+          }
+
           if (!accessLink.classList.contains("sigaa-ux-select-action")) {
             accessLink.classList.add("sigaa-ux-select-action");
             const ariaLabel = discName
