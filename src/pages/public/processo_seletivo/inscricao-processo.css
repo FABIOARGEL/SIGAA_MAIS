@@ -1,0 +1,502 @@
+/* SIGAA MAIS — Portal Público · Inscrição em Processo Seletivo
+   Escopo: body.sigaa-ux-public-processo-inscricao-active */
+
+body.sigaa-ux-public-processo-inscricao-active #corpo {
+  width: 100% !important;
+  max-width: 1200px !important;
+  margin: 0 auto !important;
+  padding: var(--sigaa-ux-space-5) clamp(14px, 3vw, 32px) var(--sigaa-ux-space-6) !important;
+  border: 0 !important;
+  background: transparent !important;
+  background-image: none !important;
+  box-shadow: none !important;
+  box-sizing: border-box !important;
+  overflow-x: clip !important;
+}
+
+body.sigaa-ux-public-processo-inscricao-active #corpo > br {
+  display: none !important;
+}
+
+/* ── 1. Título e Aviso da Operação ───────────────────────────────────────── */
+body.sigaa-ux-public-processo-inscricao-active #corpo > h2.sigaa-ux-ps-insc-title {
+  display: flex !important;
+  align-items: center !important;
+  gap: 10px !important;
+  margin: 0 0 var(--sigaa-ux-space-4) !important;
+  padding: var(--sigaa-ux-space-4) var(--sigaa-ux-space-5) !important;
+  border: 1px solid var(--sigaa-ux-line) !important;
+  border-radius: var(--sigaa-ux-radius-lg) !important;
+  background: var(--sigaa-ux-surface) !important;
+  color: var(--sigaa-ux-ink) !important;
+  font-family: var(--sigaa-ux-font) !important;
+  font-size: var(--sigaa-ux-size-lg) !important;
+  font-weight: 700 !important;
+  line-height: 1.35 !important;
+  box-shadow: var(--sigaa-ux-shadow-sm) !important;
+  box-sizing: border-box !important;
+}
+
+body.sigaa-ux-public-processo-inscricao-active .sigaa-ux-ps-insc-title-icon,
+body.sigaa-ux-public-processo-inscricao-active .sigaa-ux-ps-insc-title-icon svg {
+  width: 22px !important;
+  height: 22px !important;
+  flex: 0 0 22px !important;
+  color: var(--sigaa-ux-brand-950) !important;
+  fill: none !important;
+  stroke: currentColor !important;
+  stroke-width: 1.8 !important;
+}
+
+body.sigaa-ux-public-processo-inscricao-active #corpo .descricaoOperacao.sigaa-ux-ps-insc-notice {
+  margin: 0 0 var(--sigaa-ux-space-4) !important;
+  padding: var(--sigaa-ux-space-4) var(--sigaa-ux-space-5) !important;
+  border: 1px solid var(--sigaa-ux-brand-200) !important;
+  border-radius: var(--sigaa-ux-radius-lg) !important;
+  background: var(--sigaa-ux-brand-50) !important;
+  background-image: none !important;
+  color: var(--sigaa-ux-ink) !important;
+  font-family: var(--sigaa-ux-font) !important;
+  font-size: var(--sigaa-ux-size-base) !important;
+  line-height: 1.55 !important;
+  text-align: left !important;
+  box-shadow: var(--sigaa-ux-shadow-sm) !important;
+}
+
+body.sigaa-ux-public-processo-inscricao-active .sigaa-ux-ps-insc-notice h3 {
+  margin: 0 0 var(--sigaa-ux-space-3) !important;
+  text-align: center !important;
+}
+
+body.sigaa-ux-public-processo-inscricao-active .sigaa-ux-ps-insc-notice .curso {
+  display: block !important;
+  color: var(--sigaa-ux-ink) !important;
+  font-family: var(--sigaa-ux-font) !important;
+  font-size: var(--sigaa-ux-size-md) !important;
+  font-weight: 700 !important;
+}
+
+body.sigaa-ux-public-processo-inscricao-active .sigaa-ux-ps-insc-notice .nivel {
+  display: block !important;
+  margin-top: 2px !important;
+  color: var(--sigaa-ux-muted) !important;
+  font-family: var(--sigaa-ux-font) !important;
+  font-size: var(--sigaa-ux-size-sm) !important;
+  font-weight: 600 !important;
+  text-transform: uppercase !important;
+}
+
+body.sigaa-ux-public-processo-inscricao-active .sigaa-ux-ps-insc-notice table {
+  width: 100% !important;
+  margin: 0 0 var(--sigaa-ux-space-3) !important;
+  border: 0 !important;
+  border-collapse: collapse !important;
+  background: transparent !important;
+}
+
+body.sigaa-ux-public-processo-inscricao-active .sigaa-ux-ps-insc-notice th,
+body.sigaa-ux-public-processo-inscricao-active .sigaa-ux-ps-insc-notice td {
+  padding: 4px 8px 4px 0 !important;
+  border: 0 !important;
+  background: transparent !important;
+  color: var(--sigaa-ux-ink) !important;
+  font-family: var(--sigaa-ux-font) !important;
+  font-size: var(--sigaa-ux-size-base) !important;
+  text-align: left !important;
+  vertical-align: middle !important;
+}
+
+body.sigaa-ux-public-processo-inscricao-active .sigaa-ux-ps-insc-notice th {
+  width: 180px !important;
+  font-weight: 700 !important;
+}
+
+body.sigaa-ux-public-processo-inscricao-active .sigaa-ux-ps-insc-notice td.periodo {
+  color: var(--sigaa-ux-brand-950) !important;
+  font-weight: 700 !important;
+}
+
+body.sigaa-ux-public-processo-inscricao-active .sigaa-ux-ps-insc-notice .sigaa-ux-doc-link {
+  display: inline-flex !important;
+  align-items: center !important;
+  gap: 8px !important;
+  color: var(--sigaa-ux-brand-950) !important;
+  font-weight: 700 !important;
+  font-variant: normal !important;
+  text-decoration: none !important;
+}
+
+body.sigaa-ux-public-processo-inscricao-active .sigaa-ux-ps-insc-notice .sigaa-ux-doc-link:hover {
+  text-decoration: underline !important;
+}
+
+body.sigaa-ux-public-processo-inscricao-active .sigaa-ux-ps-insc-notice ul {
+  margin: var(--sigaa-ux-space-2) 0 0 !important;
+  padding-left: 20px !important;
+}
+
+body.sigaa-ux-public-processo-inscricao-active .sigaa-ux-ps-insc-notice li {
+  margin-bottom: 6px !important;
+}
+
+body.sigaa-ux-public-processo-inscricao-active .sigaa-ux-ps-insc-notice li:last-child {
+  margin-bottom: 0 !important;
+}
+
+/* ── 2. Formulário de Inscrição ──────────────────────────────────────────── */
+body.sigaa-ux-public-processo-inscricao-active table.formulario.sigaa-ux-ps-insc-form {
+  width: 100% !important;
+  max-width: 100% !important;
+  margin: 0 auto var(--sigaa-ux-space-4) !important;
+  border: 1px solid var(--sigaa-ux-line) !important;
+  border-radius: var(--sigaa-ux-radius-lg) !important;
+  background: var(--sigaa-ux-surface) !important;
+  border-collapse: collapse !important;
+  overflow: hidden !important;
+  box-shadow: var(--sigaa-ux-shadow-sm) !important;
+}
+
+body.sigaa-ux-public-processo-inscricao-active table.formulario.sigaa-ux-ps-insc-form > caption {
+  padding: 12px 16px !important;
+  background: var(--sigaa-ux-brand-950) !important;
+  background-image: none !important;
+  color: #ffffff !important;
+  font-family: var(--sigaa-ux-font) !important;
+  font-size: var(--sigaa-ux-size-base) !important;
+  font-weight: 700 !important;
+  letter-spacing: 0.03em !important;
+  text-transform: uppercase !important;
+  text-align: left !important;
+  border-bottom: 2px solid var(--sigaa-ux-brand-200) !important;
+}
+
+body.sigaa-ux-public-processo-inscricao-active table.formulario.sigaa-ux-ps-insc-form tr.sigaa-ux-ps-spacer-row {
+  display: none !important;
+}
+
+body.sigaa-ux-public-processo-inscricao-active table.formulario.sigaa-ux-ps-insc-form td.subFormulario {
+  padding: 11px 16px !important;
+  background: var(--sigaa-ux-surface-soft) !important;
+  background-color: var(--sigaa-ux-surface-soft) !important;
+  background-image: none !important;
+  color: var(--sigaa-ux-brand-950) !important;
+  font-family: var(--sigaa-ux-font) !important;
+  font-size: var(--sigaa-ux-size-sm) !important;
+  font-weight: 700 !important;
+  letter-spacing: 0.03em !important;
+  text-transform: uppercase !important;
+  text-align: left !important;
+  border-top: 1px solid var(--sigaa-ux-line) !important;
+  border-bottom: 1px solid var(--sigaa-ux-line) !important;
+}
+
+body.sigaa-ux-public-processo-inscricao-active table.formulario.sigaa-ux-ps-insc-form > tbody > tr:first-child td.subFormulario {
+  border-top: 0 !important;
+}
+
+body.sigaa-ux-public-processo-inscricao-active table.formulario.sigaa-ux-ps-insc-form tbody th,
+body.sigaa-ux-public-processo-inscricao-active table.formulario.sigaa-ux-ps-insc-form tbody td:not(.subFormulario) {
+  padding: 9px 12px !important;
+  border: 0 !important;
+  background: var(--sigaa-ux-surface) !important;
+  background-color: var(--sigaa-ux-surface) !important;
+  color: var(--sigaa-ux-ink) !important;
+  font-family: var(--sigaa-ux-font) !important;
+  font-size: var(--sigaa-ux-size-base) !important;
+  vertical-align: middle !important;
+}
+
+body.sigaa-ux-public-processo-inscricao-active table.formulario.sigaa-ux-ps-insc-form tbody th {
+  font-weight: 600 !important;
+  text-align: right !important;
+  white-space: nowrap !important;
+}
+
+body.sigaa-ux-public-processo-inscricao-active table.formulario.sigaa-ux-ps-insc-form tbody th.obrigatorio {
+  background-image: none !important;
+  padding-right: 12px !important;
+}
+
+body.sigaa-ux-public-processo-inscricao-active table.formulario.sigaa-ux-ps-insc-form tbody th.obrigatorio::after {
+  content: " *";
+  color: var(--sigaa-ux-error) !important;
+  font-weight: 700 !important;
+}
+
+body.sigaa-ux-public-processo-inscricao-active table.formulario.sigaa-ux-ps-insc-form input[type="text"],
+body.sigaa-ux-public-processo-inscricao-active table.formulario.sigaa-ux-ps-insc-form select,
+body.sigaa-ux-public-processo-inscricao-active table.formulario.sigaa-ux-ps-insc-form textarea {
+  min-height: 36px !important;
+  padding: 6px 10px !important;
+  border: 1px solid var(--sigaa-ux-line) !important;
+  border-radius: var(--sigaa-ux-radius-md) !important;
+  background: var(--sigaa-ux-surface) !important;
+  color: var(--sigaa-ux-ink) !important;
+  font-family: var(--sigaa-ux-font) !important;
+  font-size: var(--sigaa-ux-size-base) !important;
+  max-width: 100% !important;
+  box-sizing: border-box !important;
+}
+
+body.sigaa-ux-public-processo-inscricao-active table.formulario.sigaa-ux-ps-insc-form .sigaa-ux-input-ddd {
+  width: 56px !important;
+  text-align: center !important;
+}
+
+body.sigaa-ux-public-processo-inscricao-active table.formulario.sigaa-ux-ps-insc-form .sigaa-ux-input-phone {
+  width: 136px !important;
+}
+
+body.sigaa-ux-public-processo-inscricao-active table.formulario.sigaa-ux-ps-insc-form .sigaa-ux-input-cep {
+  width: 132px !important;
+}
+
+body.sigaa-ux-public-processo-inscricao-active table.formulario.sigaa-ux-ps-insc-form .sigaa-ux-input-short {
+  width: 84px !important;
+}
+
+body.sigaa-ux-public-processo-inscricao-active table.formulario.sigaa-ux-ps-insc-form td.sigaa-ux-logradouro-cell {
+  display: flex !important;
+  flex-wrap: wrap !important;
+  align-items: center !important;
+  gap: 8px !important;
+}
+
+body.sigaa-ux-public-processo-inscricao-active table.formulario.sigaa-ux-ps-insc-form td.sigaa-ux-logradouro-cell select {
+  width: auto !important;
+  min-width: 130px !important;
+}
+
+body.sigaa-ux-public-processo-inscricao-active table.formulario.sigaa-ux-ps-insc-form td.sigaa-ux-logradouro-cell input[type="text"] {
+  flex: 1 1 220px !important;
+  width: auto !important;
+}
+
+body.sigaa-ux-public-processo-inscricao-active table.formulario.sigaa-ux-ps-insc-form tr.linhaCep td {
+  display: flex !important;
+  flex-wrap: wrap !important;
+  align-items: center !important;
+  gap: 8px !important;
+}
+
+body.sigaa-ux-public-processo-inscricao-active table.formulario.sigaa-ux-ps-insc-form .sigaa-ux-date-group {
+  display: inline-flex !important;
+  align-items: center !important;
+  gap: 6px !important;
+}
+
+body.sigaa-ux-public-processo-inscricao-active table.formulario.sigaa-ux-ps-insc-form .sigaa-ux-date-group > input[type="text"] {
+  width: 132px !important;
+}
+
+body.sigaa-ux-public-processo-inscricao-active .sigaa-ux-icon-trigger {
+  position: relative !important;
+  display: inline-flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  flex-shrink: 0 !important;
+  border-radius: var(--sigaa-ux-radius-sm) !important;
+}
+
+body.sigaa-ux-public-processo-inscricao-active .sigaa-ux-calendar-trigger,
+body.sigaa-ux-public-processo-inscricao-active .sigaa-ux-cep-trigger {
+  display: inline-flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  width: 36px !important;
+  height: 36px !important;
+  border: 1px solid var(--sigaa-ux-line) !important;
+  border-radius: var(--sigaa-ux-radius-md) !important;
+  background: var(--sigaa-ux-brand-50) !important;
+  color: var(--sigaa-ux-brand-950) !important;
+  cursor: pointer !important;
+  text-decoration: none !important;
+}
+
+body.sigaa-ux-public-processo-inscricao-active .sigaa-ux-calendar-trigger:hover,
+body.sigaa-ux-public-processo-inscricao-active .sigaa-ux-cep-trigger:hover {
+  background: var(--sigaa-ux-brand-100) !important;
+  border-color: var(--sigaa-ux-brand-200) !important;
+}
+
+body.sigaa-ux-public-processo-inscricao-active .sigaa-ux-legacy-hitbox {
+  position: absolute !important;
+  inset: 0 !important;
+  width: 100% !important;
+  height: 100% !important;
+  opacity: 0 !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  z-index: 1 !important;
+}
+
+body.sigaa-ux-public-processo-inscricao-active :is(.sigaa-ux-trigger-svg, .sigaa-ux-cep-icon, .sigaa-ux-doc-icon, .sigaa-ux-back-icon) {
+  display: inline-flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  color: var(--sigaa-ux-brand-950) !important;
+  pointer-events: none !important;
+}
+
+body.sigaa-ux-public-processo-inscricao-active :is(.sigaa-ux-trigger-svg, .sigaa-ux-cep-icon, .sigaa-ux-doc-icon, .sigaa-ux-back-icon) svg {
+  width: 18px !important;
+  height: 18px !important;
+  fill: none !important;
+  stroke: currentColor !important;
+  stroke-width: 1.9 !important;
+  stroke-linecap: round !important;
+  stroke-linejoin: round !important;
+}
+
+body.sigaa-ux-public-processo-inscricao-active table.formulario.sigaa-ux-ps-insc-form span.info,
+body.sigaa-ux-public-processo-inscricao-active table.formulario.sigaa-ux-ps-insc-form p.sigaa-ux-obs-hint {
+  color: var(--sigaa-ux-muted) !important;
+  font-family: var(--sigaa-ux-font) !important;
+  font-size: var(--sigaa-ux-size-sm) !important;
+}
+
+body.sigaa-ux-public-processo-inscricao-active table.formulario.sigaa-ux-ps-insc-form p.sigaa-ux-obs-hint {
+  margin: 0 0 8px !important;
+  text-align: left !important;
+}
+
+body.sigaa-ux-public-processo-inscricao-active table.formulario.sigaa-ux-ps-insc-form textarea.sigaa-ux-textarea {
+  width: 100% !important;
+  min-height: 92px !important;
+  margin: 0 !important;
+  resize: vertical !important;
+}
+
+/* Rádios (Sexo e Questões) */
+body.sigaa-ux-public-processo-inscricao-active table.sigaa-ux-radio-group {
+  width: auto !important;
+  border: 0 !important;
+  background: transparent !important;
+}
+
+body.sigaa-ux-public-processo-inscricao-active table.sigaa-ux-radio-group tr,
+body.sigaa-ux-public-processo-inscricao-active table.sigaa-ux-radio-group td {
+  padding: 2px 14px 2px 0 !important;
+  border: 0 !important;
+  background: transparent !important;
+}
+
+body.sigaa-ux-public-processo-inscricao-active table.sigaa-ux-radio-group label {
+  display: inline-flex !important;
+  align-items: center !important;
+  gap: 6px !important;
+  font-weight: 600 !important;
+  cursor: pointer !important;
+}
+
+/* Questionário específico */
+body.sigaa-ux-public-processo-inscricao-active table.rich-table.sigaa-ux-ps-quest-table {
+  width: 100% !important;
+  border: 1px solid var(--sigaa-ux-line) !important;
+  border-radius: var(--sigaa-ux-radius-md) !important;
+  border-collapse: collapse !important;
+  overflow: hidden !important;
+}
+
+body.sigaa-ux-public-processo-inscricao-active table.rich-table.sigaa-ux-ps-quest-table td.rich-table-cell {
+  padding: 12px 14px !important;
+  border: 0 !important;
+  border-bottom: 1px solid var(--sigaa-ux-line) !important;
+  background: var(--sigaa-ux-surface) !important;
+}
+
+body.sigaa-ux-public-processo-inscricao-active table.rich-table.sigaa-ux-ps-quest-table tr:last-child td.rich-table-cell {
+  border-bottom: 0 !important;
+}
+
+body.sigaa-ux-public-processo-inscricao-active table.rich-table.sigaa-ux-ps-quest-table .rich-panel {
+  margin: 8px 0 0 !important;
+  padding: 0 !important;
+  border: 0 !important;
+  background: transparent !important;
+}
+
+body.sigaa-ux-public-processo-inscricao-active table.rich-table.sigaa-ux-ps-quest-table .rich-panel-body {
+  padding: 0 !important;
+}
+
+body.sigaa-ux-public-processo-inscricao-active table.rich-table.sigaa-ux-ps-quest-table br.sigaa-ux-hidden-br {
+  display: none !important;
+}
+
+body.sigaa-ux-public-processo-inscricao-active .sigaa-ux-file-input {
+  width: 100% !important;
+  max-width: 440px !important;
+  padding: 6px 10px !important;
+  border: 1px solid var(--sigaa-ux-line) !important;
+  border-radius: var(--sigaa-ux-radius-md) !important;
+  background: var(--sigaa-ux-surface) !important;
+  color: var(--sigaa-ux-ink) !important;
+  font-family: var(--sigaa-ux-font) !important;
+  font-size: var(--sigaa-ux-size-base) !important;
+  box-sizing: border-box !important;
+}
+
+/* Rodapé de ações e legenda obrigatória */
+body.sigaa-ux-public-processo-inscricao-active table.formulario.sigaa-ux-ps-insc-form tfoot td {
+  padding: 12px 16px !important;
+  border-top: 1px solid var(--sigaa-ux-line) !important;
+  background: var(--sigaa-ux-surface-soft) !important;
+  text-align: center !important;
+}
+
+body.sigaa-ux-public-processo-inscricao-active table.formulario.sigaa-ux-ps-insc-form .sigaa-ux-btn-primary,
+body.sigaa-ux-public-processo-inscricao-active table.formulario.sigaa-ux-ps-insc-form .sigaa-ux-btn-secondary,
+body.sigaa-ux-public-processo-inscricao-active table.formulario.sigaa-ux-ps-insc-form .sigaa-ux-btn-back {
+  display: inline-flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  gap: 8px !important;
+  min-height: 40px !important;
+  padding: 8px 18px !important;
+  border-radius: var(--sigaa-ux-radius-md) !important;
+  font-family: var(--sigaa-ux-font) !important;
+  font-size: var(--sigaa-ux-size-base) !important;
+  font-weight: 700 !important;
+  text-decoration: none !important;
+  cursor: pointer !important;
+  vertical-align: middle !important;
+  box-sizing: border-box !important;
+}
+
+body.sigaa-ux-public-processo-inscricao-active table.formulario.sigaa-ux-ps-insc-form .sigaa-ux-btn-primary {
+  border: 0 !important;
+  background: var(--sigaa-ux-brand-950) !important;
+  color: #ffffff !important;
+}
+
+body.sigaa-ux-public-processo-inscricao-active table.formulario.sigaa-ux-ps-insc-form .sigaa-ux-btn-primary:hover {
+  background: var(--sigaa-ux-brand-900) !important;
+}
+
+body.sigaa-ux-public-processo-inscricao-active table.formulario.sigaa-ux-ps-insc-form .sigaa-ux-btn-back,
+body.sigaa-ux-public-processo-inscricao-active table.formulario.sigaa-ux-ps-insc-form .sigaa-ux-btn-secondary {
+  border: 1px solid var(--sigaa-ux-line) !important;
+  background: var(--sigaa-ux-surface) !important;
+  color: var(--sigaa-ux-ink) !important;
+  margin-left: 8px !important;
+}
+
+body.sigaa-ux-public-processo-inscricao-active .sigaa-ux-required-legend {
+  display: flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  gap: 6px !important;
+  margin: 0 auto !important;
+  color: var(--sigaa-ux-muted) !important;
+  font-family: var(--sigaa-ux-font) !important;
+  font-size: var(--sigaa-ux-size-sm) !important;
+  font-weight: 600 !important;
+}
+
+body.sigaa-ux-public-processo-inscricao-active .sigaa-ux-required-dot {
+  color: var(--sigaa-ux-error) !important;
+  font-size: var(--sigaa-ux-size-md) !important;
+  font-weight: 700 !important;
+  line-height: 1 !important;
+}
