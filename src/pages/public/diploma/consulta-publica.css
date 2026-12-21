@@ -1,0 +1,702 @@
+/* SIGAA MAIS — Portal Público · Consulta Pública de Registros de Diplomas
+   Escopo: body.sigaa-ux-public-diploma-active */
+
+body.sigaa-ux-public-diploma-active #corpo {
+  width: 100% !important;
+  max-width: 1200px !important;
+  margin: 0 auto !important;
+  padding: var(--sigaa-ux-space-5) clamp(14px, 3vw, 32px) var(--sigaa-ux-space-6) !important;
+  border: 0 !important;
+  background: transparent !important;
+  background-image: none !important;
+  box-shadow: none !important;
+  box-sizing: border-box !important;
+  overflow-x: clip !important;
+}
+
+body.sigaa-ux-public-diploma-active #corpo > br,
+body.sigaa-ux-public-diploma-active #form > br {
+  display: none !important;
+}
+
+/* ── 1. Título Principal ─────────────────────────────────────────────────── */
+body.sigaa-ux-public-diploma-active #corpo > h2.sigaa-ux-diploma-title {
+  display: flex !important;
+  align-items: center !important;
+  gap: 10px !important;
+  margin: 0 0 var(--sigaa-ux-space-4) !important;
+  padding: var(--sigaa-ux-space-4) var(--sigaa-ux-space-5) !important;
+  border: 1px solid var(--sigaa-ux-line) !important;
+  border-radius: var(--sigaa-ux-radius-lg) !important;
+  background: var(--sigaa-ux-surface) !important;
+  color: var(--sigaa-ux-ink) !important;
+  font-family: var(--sigaa-ux-font) !important;
+  font-size: var(--sigaa-ux-size-lg) !important;
+  font-weight: 700 !important;
+  font-style: normal !important;
+  line-height: 1.35 !important;
+  box-shadow: var(--sigaa-ux-shadow-sm) !important;
+  box-sizing: border-box !important;
+}
+
+body.sigaa-ux-public-diploma-active .sigaa-ux-diploma-title-icon,
+body.sigaa-ux-public-diploma-active .sigaa-ux-diploma-title-icon svg {
+  width: 22px !important;
+  height: 22px !important;
+  flex: 0 0 22px !important;
+  color: var(--sigaa-ux-brand-950) !important;
+  fill: none !important;
+  stroke: currentColor !important;
+  stroke-width: 1.8 !important;
+}
+
+/* ── 2. Formulário de Busca ──────────────────────────────────────────────── */
+body.sigaa-ux-public-diploma-active table.formulario.sigaa-ux-diploma-form {
+  width: 100% !important;
+  max-width: 100% !important;
+  margin: 0 auto var(--sigaa-ux-space-5) !important;
+  border: 1px solid var(--sigaa-ux-line) !important;
+  border-radius: var(--sigaa-ux-radius-lg) !important;
+  background: var(--sigaa-ux-surface) !important;
+  border-collapse: collapse !important;
+  overflow: visible !important;
+  box-shadow: var(--sigaa-ux-shadow-sm) !important;
+}
+
+body.sigaa-ux-public-diploma-active table.formulario.sigaa-ux-diploma-form > caption {
+  padding: 12px 16px !important;
+  background: var(--sigaa-ux-brand-950) !important;
+  background-image: none !important;
+  border-radius: var(--sigaa-ux-radius-lg) var(--sigaa-ux-radius-lg) 0 0 !important;
+  color: #ffffff !important;
+  font-family: var(--sigaa-ux-font) !important;
+  font-size: var(--sigaa-ux-size-base) !important;
+  font-weight: 700 !important;
+  letter-spacing: 0.03em !important;
+  text-transform: uppercase !important;
+  text-align: left !important;
+  border-bottom: 2px solid var(--sigaa-ux-brand-200) !important;
+}
+
+body.sigaa-ux-public-diploma-active table.formulario.sigaa-ux-diploma-form > tbody > tr > td {
+  padding: 10px 12px !important;
+  border: 0 !important;
+  background: var(--sigaa-ux-surface) !important;
+  color: var(--sigaa-ux-ink) !important;
+  font-family: var(--sigaa-ux-font) !important;
+  font-size: var(--sigaa-ux-size-base) !important;
+  vertical-align: middle !important;
+}
+
+/* Autocomplete RichFaces (#form:suggestion) */
+body.sigaa-ux-public-diploma-active .rich-sb-common-container {
+  max-width: calc(100vw - 32px) !important;
+  border-radius: var(--sigaa-ux-radius-md) !important;
+}
+
+body.sigaa-ux-public-diploma-active .rich-sb-ext-decor-1,
+body.sigaa-ux-public-diploma-active .rich-sb-ext-decor-2,
+body.sigaa-ux-public-diploma-active .rich-sb-ext-decor-3,
+body.sigaa-ux-public-diploma-active .rich-sb-overflow {
+  background: var(--sigaa-ux-surface) !important;
+  background-image: none !important;
+  border-color: var(--sigaa-ux-line) !important;
+  color: var(--sigaa-ux-ink) !important;
+  max-width: 100% !important;
+  box-sizing: border-box !important;
+}
+
+body.sigaa-ux-public-diploma-active .rich-sb-overflow table td,
+body.sigaa-ux-public-diploma-active .rich-sb-cell-padding {
+  padding: 8px 12px !important;
+  border: 0 !important;
+  background: var(--sigaa-ux-surface) !important;
+  color: var(--sigaa-ux-ink) !important;
+  font-family: var(--sigaa-ux-font) !important;
+  font-size: var(--sigaa-ux-size-base) !important;
+  cursor: pointer !important;
+}
+
+body.sigaa-ux-public-diploma-active .rich-sb-int-sel td,
+body.sigaa-ux-public-diploma-active .rich-sb-overflow table tr:hover td {
+  background: var(--sigaa-ux-brand-50) !important;
+  color: var(--sigaa-ux-brand-950) !important;
+}
+
+body.sigaa-ux-public-diploma-active table.formulario.sigaa-ux-diploma-form td.sigaa-ux-form-check {
+  width: 36px !important;
+  text-align: center !important;
+}
+
+body.sigaa-ux-public-diploma-active table.formulario.sigaa-ux-diploma-form td.sigaa-ux-form-label {
+  width: 260px !important;
+  font-weight: 600 !important;
+}
+
+body.sigaa-ux-public-diploma-active table.formulario.sigaa-ux-diploma-form input[type="text"] {
+  width: 100% !important;
+  max-width: 100% !important;
+  min-height: 36px !important;
+  padding: 6px 10px !important;
+  border: 1px solid var(--sigaa-ux-line) !important;
+  border-radius: var(--sigaa-ux-radius-md) !important;
+  background: var(--sigaa-ux-surface) !important;
+  color: var(--sigaa-ux-ink) !important;
+  font-family: var(--sigaa-ux-font) !important;
+  font-size: var(--sigaa-ux-size-base) !important;
+  box-sizing: border-box !important;
+}
+
+body.sigaa-ux-public-diploma-active table.formulario.sigaa-ux-diploma-form td.sigaa-ux-date-range-cell {
+  display: flex !important;
+  flex-wrap: wrap !important;
+  align-items: center !important;
+  gap: 8px 10px !important;
+}
+
+body.sigaa-ux-public-diploma-active table.formulario.sigaa-ux-diploma-form .sigaa-ux-date-group {
+  display: inline-flex !important;
+  align-items: center !important;
+  gap: 6px !important;
+}
+
+body.sigaa-ux-public-diploma-active table.formulario.sigaa-ux-diploma-form .sigaa-ux-date-group > input[type="text"] {
+  width: 132px !important;
+  flex: 0 0 132px !important;
+}
+
+body.sigaa-ux-public-diploma-active table.formulario.sigaa-ux-diploma-form .sigaa-ux-date-sep {
+  color: var(--sigaa-ux-muted) !important;
+  font-size: var(--sigaa-ux-size-base) !important;
+  font-weight: 600 !important;
+}
+
+body.sigaa-ux-public-diploma-active .sigaa-ux-icon-trigger {
+  position: relative !important;
+  display: inline-flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  flex-shrink: 0 !important;
+  border-radius: var(--sigaa-ux-radius-sm) !important;
+}
+
+body.sigaa-ux-public-diploma-active .sigaa-ux-calendar-trigger {
+  width: 38px !important;
+  height: 38px !important;
+  border: 1px solid var(--sigaa-ux-line) !important;
+  background: var(--sigaa-ux-brand-50) !important;
+  color: var(--sigaa-ux-brand-950) !important;
+  cursor: pointer !important;
+}
+
+body.sigaa-ux-public-diploma-active .sigaa-ux-trigger-svg,
+body.sigaa-ux-public-diploma-active .sigaa-ux-trigger-svg svg {
+  width: 18px !important;
+  height: 18px !important;
+  fill: none !important;
+  stroke: currentColor !important;
+  stroke-width: 1.8 !important;
+  pointer-events: none !important;
+}
+
+body.sigaa-ux-public-diploma-active .sigaa-ux-legacy-hitbox {
+  position: absolute !important;
+  inset: 0 !important;
+  width: 100% !important;
+  height: 100% !important;
+  opacity: 0 !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  cursor: pointer !important;
+  z-index: 1 !important;
+}
+
+body.sigaa-ux-public-diploma-active table.formulario.sigaa-ux-diploma-form tfoot td {
+  padding: 12px 16px !important;
+  background: var(--sigaa-ux-surface-soft) !important;
+  text-align: center !important;
+}
+
+body.sigaa-ux-public-diploma-active table.formulario.sigaa-ux-diploma-form .sigaa-ux-btn-primary,
+body.sigaa-ux-public-diploma-active table.formulario.sigaa-ux-diploma-form .sigaa-ux-btn-secondary {
+  min-height: 40px !important;
+  padding: 8px 20px !important;
+  border-radius: var(--sigaa-ux-radius-md) !important;
+  font-family: var(--sigaa-ux-font) !important;
+  font-size: var(--sigaa-ux-size-base) !important;
+  font-weight: 700 !important;
+  cursor: pointer !important;
+}
+
+body.sigaa-ux-public-diploma-active table.formulario.sigaa-ux-diploma-form .sigaa-ux-btn-primary {
+  border: 0 !important;
+  background: var(--sigaa-ux-brand-950) !important;
+  color: #ffffff !important;
+}
+
+body.sigaa-ux-public-diploma-active table.formulario.sigaa-ux-diploma-form .sigaa-ux-btn-primary:hover {
+  background: var(--sigaa-ux-brand-900) !important;
+}
+
+body.sigaa-ux-public-diploma-active table.formulario.sigaa-ux-diploma-form .sigaa-ux-btn-secondary {
+  border: 1px solid var(--sigaa-ux-line) !important;
+  background: var(--sigaa-ux-surface) !important;
+  color: var(--sigaa-ux-ink) !important;
+}
+
+/* ── 3. Legenda e Listagem ───────────────────────────────────────────────── */
+body.sigaa-ux-public-diploma-active #form .infoAltRem {
+  display: flex !important;
+  flex-wrap: wrap !important;
+  align-items: center !important;
+  justify-content: center !important;
+  gap: 8px 16px !important;
+  width: 100% !important;
+  margin: 0 0 var(--sigaa-ux-space-4) !important;
+  padding: 10px 14px !important;
+  border: 1px solid var(--sigaa-ux-line) !important;
+  border-radius: var(--sigaa-ux-radius-md) !important;
+  background: var(--sigaa-ux-surface) !important;
+  color: var(--sigaa-ux-muted) !important;
+  font-family: var(--sigaa-ux-font) !important;
+  font-size: var(--sigaa-ux-size-base) !important;
+  font-weight: 600 !important;
+  box-shadow: var(--sigaa-ux-shadow-sm) !important;
+  box-sizing: border-box !important;
+}
+
+body.sigaa-ux-public-diploma-active .sigaa-ux-legend-item {
+  display: inline-flex !important;
+  align-items: center !important;
+  gap: 8px !important;
+}
+
+body.sigaa-ux-public-diploma-active table.listagem.sigaa-ux-diploma-outer-table {
+  width: 100% !important;
+  margin: 0 0 var(--sigaa-ux-space-4) !important;
+  border: 1px solid var(--sigaa-ux-line) !important;
+  border-radius: var(--sigaa-ux-radius-lg) !important;
+  background: var(--sigaa-ux-surface) !important;
+  border-collapse: collapse !important;
+  overflow: hidden !important;
+  box-shadow: var(--sigaa-ux-shadow-sm) !important;
+}
+
+body.sigaa-ux-public-diploma-active table.listagem.sigaa-ux-diploma-outer-table > caption {
+  padding: 12px 16px !important;
+  background: var(--sigaa-ux-brand-950) !important;
+  background-image: none !important;
+  color: #ffffff !important;
+  font-family: var(--sigaa-ux-font) !important;
+  font-size: var(--sigaa-ux-size-base) !important;
+  font-weight: 700 !important;
+  letter-spacing: 0.03em !important;
+  text-transform: uppercase !important;
+  text-align: left !important;
+  border-bottom: 2px solid var(--sigaa-ux-brand-200) !important;
+}
+
+body.sigaa-ux-public-diploma-active table.listagem.sigaa-ux-diploma-outer-table td.subListagem {
+  padding: 10px 14px !important;
+  background: var(--sigaa-ux-surface-soft) !important;
+  color: var(--sigaa-ux-brand-950) !important;
+  font-family: var(--sigaa-ux-font) !important;
+  font-size: var(--sigaa-ux-size-sm) !important;
+  font-weight: 700 !important;
+  border-bottom: 1px solid var(--sigaa-ux-line) !important;
+}
+
+body.sigaa-ux-public-diploma-active td.sigaa-ux-diploma-inner-cell {
+  padding: 0 !important;
+  border: 0 !important;
+  background: transparent !important;
+}
+
+body.sigaa-ux-public-diploma-active table.sigaa-ux-diploma-inner-table {
+  width: 100% !important;
+  margin: 0 !important;
+  border: 0 !important;
+  border-collapse: collapse !important;
+  background: transparent !important;
+}
+
+body.sigaa-ux-public-diploma-active table.sigaa-ux-diploma-inner-table tr.linhaPar td,
+body.sigaa-ux-public-diploma-active table.sigaa-ux-diploma-inner-table tr.linhaImpar td {
+  padding: 10px 14px !important;
+  border: 0 !important;
+  border-bottom: 1px solid var(--sigaa-ux-line) !important;
+  background: var(--sigaa-ux-surface) !important;
+  color: var(--sigaa-ux-ink) !important;
+  font-family: var(--sigaa-ux-font) !important;
+  font-size: var(--sigaa-ux-size-base) !important;
+  letter-spacing: normal !important;
+  vertical-align: middle !important;
+}
+
+/* ── 3b. Visualização Detalhada (table.visualizacao) ─────────────────────── */
+body.sigaa-ux-public-diploma-active table.visualizacao.sigaa-ux-diploma-view-table {
+  width: 100% !important;
+  max-width: 100% !important;
+  margin: 0 auto var(--sigaa-ux-space-4) !important;
+  border: 1px solid var(--sigaa-ux-line) !important;
+  border-radius: var(--sigaa-ux-radius-lg) !important;
+  background: var(--sigaa-ux-surface) !important;
+  border-collapse: collapse !important;
+  overflow: hidden !important;
+  box-shadow: var(--sigaa-ux-shadow-sm) !important;
+}
+
+body.sigaa-ux-public-diploma-active table.visualizacao.sigaa-ux-diploma-view-table > caption {
+  padding: 12px 16px !important;
+  background: var(--sigaa-ux-brand-950) !important;
+  background-image: none !important;
+  color: #ffffff !important;
+  font-family: var(--sigaa-ux-font) !important;
+  font-size: var(--sigaa-ux-size-base) !important;
+  font-weight: 700 !important;
+  letter-spacing: 0.03em !important;
+  text-transform: uppercase !important;
+  text-align: left !important;
+  border-bottom: 2px solid var(--sigaa-ux-brand-200) !important;
+}
+
+body.sigaa-ux-public-diploma-active table.visualizacao.sigaa-ux-diploma-view-table th,
+body.sigaa-ux-public-diploma-active table.visualizacao.sigaa-ux-diploma-view-table td {
+  padding: 12px 14px !important;
+  border: 0 !important;
+  border-bottom: 1px solid var(--sigaa-ux-line) !important;
+  background: var(--sigaa-ux-surface) !important;
+  color: var(--sigaa-ux-ink) !important;
+  font-family: var(--sigaa-ux-font) !important;
+  font-size: var(--sigaa-ux-size-base) !important;
+  vertical-align: middle !important;
+}
+
+body.sigaa-ux-public-diploma-active table.visualizacao.sigaa-ux-diploma-view-table th {
+  font-weight: 600 !important;
+  color: var(--sigaa-ux-muted) !important;
+  text-align: right !important;
+}
+
+body.sigaa-ux-public-diploma-active table.visualizacao.sigaa-ux-diploma-view-table td {
+  font-weight: 600 !important;
+  text-align: left !important;
+}
+
+body.sigaa-ux-public-diploma-active table.visualizacao.sigaa-ux-diploma-view-table tr:last-child th,
+body.sigaa-ux-public-diploma-active table.visualizacao.sigaa-ux-diploma-view-table tr:last-child td {
+  border-bottom: 0 !important;
+}
+
+body.sigaa-ux-public-diploma-active table.sigaa-ux-diploma-inner-table tbody tr:last-child td {
+  border-bottom: 0 !important;
+}
+
+@media (hover: hover) {
+  body.sigaa-ux-public-diploma-active table.sigaa-ux-diploma-inner-table tbody tr:hover td {
+    background: var(--sigaa-ux-brand-50) !important;
+  }
+}
+
+body.sigaa-ux-public-diploma-active table.sigaa-ux-diploma-inner-table a.sigaa-ux-title-link {
+  color: var(--sigaa-ux-ink) !important;
+  font-weight: 600 !important;
+  text-decoration: none !important;
+}
+
+body.sigaa-ux-public-diploma-active table.sigaa-ux-diploma-inner-table a.sigaa-ux-title-link:hover {
+  color: var(--sigaa-ux-brand-950) !important;
+  text-decoration: underline !important;
+}
+
+body.sigaa-ux-public-diploma-active table.sigaa-ux-diploma-inner-table td.icone {
+  width: 1% !important;
+  white-space: nowrap !important;
+  text-align: right !important;
+}
+
+body.sigaa-ux-public-diploma-active .sigaa-ux-view-action {
+  display: inline-flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  width: 36px !important;
+  height: 36px !important;
+  border: 1px solid var(--sigaa-ux-line) !important;
+  border-radius: var(--sigaa-ux-radius-md) !important;
+  background: var(--sigaa-ux-surface) !important;
+  color: var(--sigaa-ux-brand-950) !important;
+  text-decoration: none !important;
+}
+
+body.sigaa-ux-public-diploma-active .sigaa-ux-view-action:hover {
+  background: var(--sigaa-ux-brand-100) !important;
+  border-color: var(--sigaa-ux-brand-200) !important;
+}
+
+/* ── 4. Paginação e Retorno ──────────────────────────────────────────────── */
+body.sigaa-ux-public-diploma-active .sigaa-ux-pagination {
+  display: flex !important;
+  flex-direction: column !important;
+  align-items: center !important;
+  gap: 8px !important;
+  margin: var(--sigaa-ux-space-4) auto !important;
+}
+
+body.sigaa-ux-public-diploma-active .sigaa-ux-pagination-controls {
+  display: inline-flex !important;
+  align-items: center !important;
+  gap: 6px !important;
+}
+
+body.sigaa-ux-public-diploma-active .sigaa-ux-pag-btn {
+  position: relative !important;
+  display: inline-flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  width: 36px !important;
+  height: 36px !important;
+  border: 1px solid var(--sigaa-ux-line) !important;
+  border-radius: var(--sigaa-ux-radius-md) !important;
+  background: var(--sigaa-ux-surface) !important;
+  color: var(--sigaa-ux-brand-950) !important;
+}
+
+body.sigaa-ux-public-diploma-active .sigaa-ux-pag-btn.is-disabled {
+  opacity: 0.45 !important;
+  cursor: default !important;
+}
+
+body.sigaa-ux-public-diploma-active .sigaa-ux-pag-select {
+  min-height: 36px !important;
+  padding: 6px 10px !important;
+  border: 1px solid var(--sigaa-ux-line) !important;
+  border-radius: var(--sigaa-ux-radius-md) !important;
+  background: var(--sigaa-ux-surface) !important;
+  color: var(--sigaa-ux-ink) !important;
+  font-family: var(--sigaa-ux-font) !important;
+  font-size: var(--sigaa-ux-size-base) !important;
+  font-weight: 600 !important;
+}
+
+body.sigaa-ux-public-diploma-active .sigaa-ux-pagination-summary {
+  color: var(--sigaa-ux-muted) !important;
+  font-family: var(--sigaa-ux-font) !important;
+  font-size: var(--sigaa-ux-size-sm) !important;
+  font-style: normal !important;
+  font-weight: 600 !important;
+}
+
+body.sigaa-ux-public-diploma-active .sigaa-ux-legend-icon,
+body.sigaa-ux-public-diploma-active .sigaa-ux-view-icon,
+body.sigaa-ux-public-diploma-active .sigaa-ux-pag-icon,
+body.sigaa-ux-public-diploma-active .sigaa-ux-back-icon {
+  display: inline-flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  color: var(--sigaa-ux-brand-950) !important;
+}
+
+body.sigaa-ux-public-diploma-active :is(.sigaa-ux-legend-icon, .sigaa-ux-view-icon, .sigaa-ux-pag-icon, .sigaa-ux-back-icon) svg {
+  width: 18px !important;
+  height: 18px !important;
+  fill: none !important;
+  stroke: currentColor !important;
+  stroke-width: 1.9 !important;
+}
+
+body.sigaa-ux-public-diploma-active .sigaa-ux-back-bar {
+  margin: var(--sigaa-ux-space-4) auto 0 !important;
+  text-align: center !important;
+}
+
+body.sigaa-ux-public-diploma-active .sigaa-ux-back-link {
+  display: inline-flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  gap: 8px !important;
+  min-height: 40px !important;
+  padding: 8px 18px !important;
+  border: 1px solid var(--sigaa-ux-line) !important;
+  border-radius: var(--sigaa-ux-radius-md) !important;
+  background: var(--sigaa-ux-surface) !important;
+  color: var(--sigaa-ux-brand-950) !important;
+  font-family: var(--sigaa-ux-font) !important;
+  font-size: var(--sigaa-ux-size-base) !important;
+  font-weight: 600 !important;
+  text-decoration: none !important;
+  box-shadow: var(--sigaa-ux-shadow-sm) !important;
+}
+
+/* ── 5. Temas (Dark / High-Contrast) ─────────────────────────────────────── */
+html[data-sigaa-ux-theme="dark"] body.sigaa-ux-public-diploma-active table.visualizacao.sigaa-ux-diploma-view-table th,
+html[data-sigaa-ux-theme="dark"] body.sigaa-ux-public-diploma-active table.visualizacao.sigaa-ux-diploma-view-table td {
+  background: var(--sigaa-ux-surface) !important;
+  background-color: var(--sigaa-ux-surface) !important;
+  border-left: 0 !important;
+  border-right: 0 !important;
+}
+
+html[data-sigaa-ux-theme="dark"] body.sigaa-ux-public-diploma-active table.visualizacao.sigaa-ux-diploma-view-table th {
+  color: var(--sigaa-ux-muted) !important;
+}
+
+html[data-sigaa-ux-theme="dark"] body.sigaa-ux-public-diploma-active table.visualizacao.sigaa-ux-diploma-view-table td {
+  color: #f2f3f5 !important;
+}
+
+html[data-sigaa-ux-theme="dark"] body.sigaa-ux-public-diploma-active .rich-sb-int-sel td,
+html[data-sigaa-ux-theme="dark"] body.sigaa-ux-public-diploma-active .rich-sb-overflow table tr:hover td {
+  background: var(--sigaa-ux-surface-soft) !important;
+  color: #ffffff !important;
+}
+
+html[data-sigaa-ux-theme="dark"] body.sigaa-ux-public-diploma-active table.listagem.sigaa-ux-diploma-outer-table td.subListagem {
+  background: var(--sigaa-ux-surface-soft) !important;
+  color: #f2f3f5 !important;
+}
+
+html[data-sigaa-ux-theme="dark"] body.sigaa-ux-public-diploma-active :is(.sigaa-ux-diploma-title-icon, .sigaa-ux-diploma-title-icon svg, .sigaa-ux-legend-icon, .sigaa-ux-view-icon, .sigaa-ux-pag-icon, .sigaa-ux-back-icon, .sigaa-ux-trigger-svg, table.sigaa-ux-diploma-inner-table a.sigaa-ux-title-link, .sigaa-ux-back-link) {
+  color: #ffffff !important;
+}
+
+html[data-sigaa-ux-theme="dark"] body.sigaa-ux-public-diploma-active :is(.sigaa-ux-view-action, .sigaa-ux-pag-btn, .sigaa-ux-calendar-trigger, .sigaa-ux-back-link, table.formulario.sigaa-ux-diploma-form .sigaa-ux-btn-secondary) {
+  background: var(--sigaa-ux-surface-soft) !important;
+  border-color: var(--sigaa-ux-line) !important;
+  color: #ffffff !important;
+}
+
+html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-public-diploma-active :is(.sigaa-ux-view-action, .sigaa-ux-pag-btn, .sigaa-ux-calendar-trigger, .sigaa-ux-back-link, table.sigaa-ux-diploma-inner-table a.sigaa-ux-title-link) {
+  background: #000000 !important;
+  border-color: #ffffff !important;
+  color: #ffd60a !important;
+}
+
+html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-public-diploma-active :is(.sigaa-ux-diploma-title-icon, .sigaa-ux-diploma-title-icon svg, .sigaa-ux-legend-icon, .sigaa-ux-view-icon, .sigaa-ux-pag-icon, .sigaa-ux-back-icon, .sigaa-ux-trigger-svg) {
+  color: #ffffff !important;
+}
+
+/* ── 6. Responsividade Mobile ────────────────────────────────────────────── */
+@media (max-width: 768px) {
+  body.sigaa-ux-public-diploma-active #corpo {
+    padding: var(--sigaa-ux-space-3) 12px var(--sigaa-ux-space-5) !important;
+  }
+
+  body.sigaa-ux-public-diploma-active #corpo > h2.sigaa-ux-diploma-title {
+    padding: 12px 14px !important;
+    font-size: var(--sigaa-ux-size-md) !important;
+  }
+
+  body.sigaa-ux-public-diploma-active table.formulario.sigaa-ux-diploma-form,
+  body.sigaa-ux-public-diploma-active table.formulario.sigaa-ux-diploma-form > caption,
+  body.sigaa-ux-public-diploma-active table.formulario.sigaa-ux-diploma-form > tbody,
+  body.sigaa-ux-public-diploma-active table.formulario.sigaa-ux-diploma-form > tfoot {
+    display: block !important;
+    width: 100% !important;
+    box-sizing: border-box !important;
+  }
+
+  body.sigaa-ux-public-diploma-active table.formulario.sigaa-ux-diploma-form > tbody > tr {
+    display: flex !important;
+    flex-wrap: wrap !important;
+    align-items: center !important;
+    gap: 6px 8px !important;
+    padding: 10px 12px !important;
+    border-bottom: 1px solid var(--sigaa-ux-line) !important;
+  }
+
+  body.sigaa-ux-public-diploma-active table.formulario.sigaa-ux-diploma-form > tbody > tr > td {
+    padding: 0 !important;
+    border-bottom: 0 !important;
+  }
+
+  body.sigaa-ux-public-diploma-active table.formulario.sigaa-ux-diploma-form td.sigaa-ux-form-check {
+    width: auto !important;
+  }
+
+  body.sigaa-ux-public-diploma-active table.formulario.sigaa-ux-diploma-form td.sigaa-ux-form-label {
+    flex: 1 1 auto !important;
+    width: auto !important;
+  }
+
+  body.sigaa-ux-public-diploma-active table.formulario.sigaa-ux-diploma-form td.sigaa-ux-form-field {
+    flex: 1 1 100% !important;
+    width: 100% !important;
+  }
+
+  body.sigaa-ux-public-diploma-active table.formulario.sigaa-ux-diploma-form input[type="text"] {
+    min-height: 40px !important;
+  }
+
+  body.sigaa-ux-public-diploma-active table.formulario.sigaa-ux-diploma-form .sigaa-ux-date-group {
+    display: flex !important;
+    flex: 1 1 150px !important;
+    min-width: 0 !important;
+  }
+
+  body.sigaa-ux-public-diploma-active table.formulario.sigaa-ux-diploma-form .sigaa-ux-date-group > input[type="text"] {
+    flex: 1 1 auto !important;
+    width: auto !important;
+    min-width: 0 !important;
+  }
+
+  body.sigaa-ux-public-diploma-active .sigaa-ux-calendar-trigger,
+  body.sigaa-ux-public-diploma-active .sigaa-ux-view-action,
+  body.sigaa-ux-public-diploma-active .sigaa-ux-pag-btn {
+    width: 44px !important;
+    height: 44px !important;
+  }
+
+  body.sigaa-ux-public-diploma-active table.formulario.sigaa-ux-diploma-form tfoot tr,
+  body.sigaa-ux-public-diploma-active table.formulario.sigaa-ux-diploma-form tfoot td {
+    display: flex !important;
+    flex-direction: column !important;
+    gap: 8px !important;
+    width: 100% !important;
+    box-sizing: border-box !important;
+  }
+
+  body.sigaa-ux-public-diploma-active table.formulario.sigaa-ux-diploma-form .sigaa-ux-btn-primary,
+  body.sigaa-ux-public-diploma-active table.formulario.sigaa-ux-diploma-form .sigaa-ux-btn-secondary,
+  body.sigaa-ux-public-diploma-active .sigaa-ux-back-link {
+    width: 100% !important;
+    min-height: 44px !important;
+  }
+
+  body.sigaa-ux-public-diploma-active table.sigaa-ux-diploma-inner-table tr.linhaPar td,
+  body.sigaa-ux-public-diploma-active table.sigaa-ux-diploma-inner-table tr.linhaImpar td {
+    padding: 8px 12px !important;
+  }
+
+  body.sigaa-ux-public-diploma-active table.visualizacao.sigaa-ux-diploma-view-table,
+  body.sigaa-ux-public-diploma-active table.visualizacao.sigaa-ux-diploma-view-table > caption,
+  body.sigaa-ux-public-diploma-active table.visualizacao.sigaa-ux-diploma-view-table tbody {
+    display: block !important;
+    width: 100% !important;
+    box-sizing: border-box !important;
+  }
+
+  body.sigaa-ux-public-diploma-active table.visualizacao.sigaa-ux-diploma-view-table tbody tr {
+    display: flex !important;
+    flex-direction: column !important;
+    width: 100% !important;
+    box-sizing: border-box !important;
+  }
+
+  body.sigaa-ux-public-diploma-active table.visualizacao.sigaa-ux-diploma-view-table th,
+  body.sigaa-ux-public-diploma-active table.visualizacao.sigaa-ux-diploma-view-table td {
+    display: block !important;
+    width: 100% !important;
+    text-align: left !important;
+    box-sizing: border-box !important;
+  }
+
+  body.sigaa-ux-public-diploma-active table.visualizacao.sigaa-ux-diploma-view-table th {
+    padding: 10px 12px 2px !important;
+    border-bottom: 0 !important;
+    font-size: var(--sigaa-ux-size-sm) !important;
+  }
+
+  body.sigaa-ux-public-diploma-active table.visualizacao.sigaa-ux-diploma-view-table td {
+    padding: 2px 12px 10px !important;
+  }
+}

@@ -1,0 +1,420 @@
+/* SIGAA MAIS — Portal Público · Centros/Unidades Especializadas
+   Escopo: body.sigaa-ux-public-centros-active */
+
+body.sigaa-ux-public-centros-active #corpo {
+  width: 100% !important;
+  max-width: 1200px !important;
+  margin: 0 auto !important;
+  padding: var(--sigaa-ux-space-5) clamp(14px, 3vw, 32px) var(--sigaa-ux-space-6) !important;
+  background: transparent !important;
+  background-image: none !important;
+  box-sizing: border-box !important;
+}
+
+body.sigaa-ux-public-centros-active .sigaa-ux-centros-legacy-hidden,
+body.sigaa-ux-public-centros-active .sigaa-ux-centros-tfoot-hidden {
+  display: none !important;
+}
+
+/* Título principal */
+body.sigaa-ux-public-centros-active #container #corpo > h2,
+body.sigaa-ux-public-centros-active #corpo > h2 {
+  display: flex !important;
+  flex-wrap: nowrap !important;
+  align-items: center !important;
+  gap: 10px !important;
+  margin: 0 0 var(--sigaa-ux-space-4) !important;
+}
+
+body.sigaa-ux-public-centros-active #corpo > h2 > span:not(.sigaa-ux-centros-title-icon) {
+  display: inline-block !important;
+  width: auto !important;
+  height: auto !important;
+  min-width: 0 !important;
+  color: var(--sigaa-ux-ink) !important;
+  font-family: var(--sigaa-ux-font) !important;
+  font-size: inherit !important;
+  font-weight: 700 !important;
+  line-height: 1.35 !important;
+  overflow: visible !important;
+  white-space: normal !important;
+}
+
+body.sigaa-ux-public-centros-active .sigaa-ux-centros-title-icon {
+  display: inline-flex !important;
+  width: 20px !important;
+  height: 20px !important;
+  flex: 0 0 20px !important;
+  color: var(--sigaa-ux-brand-700) !important;
+}
+
+body.sigaa-ux-public-centros-active .sigaa-ux-centros-title-icon svg {
+  width: 20px !important;
+  height: 20px !important;
+  fill: none !important;
+  stroke: currentColor !important;
+  stroke-width: 1.8 !important;
+}
+
+/* Legenda */
+body.sigaa-ux-public-centros-active .sigaa-ux-centros-legend {
+  display: flex !important;
+  flex-wrap: wrap !important;
+  align-items: center !important;
+  gap: 10px 18px !important;
+  margin: 0 0 var(--sigaa-ux-space-3) !important;
+  padding: 10px 14px !important;
+  border: 1px solid var(--sigaa-ux-line) !important;
+  border-radius: var(--sigaa-ux-radius-md) !important;
+  background: var(--sigaa-ux-surface) !important;
+  box-sizing: border-box !important;
+}
+
+body.sigaa-ux-public-centros-active .sigaa-ux-centros-legend-item {
+  display: inline-flex !important;
+  align-items: center !important;
+  gap: 8px !important;
+  font-family: var(--sigaa-ux-font) !important;
+  font-size: var(--sigaa-ux-size-sm) !important;
+  font-weight: 600 !important;
+  color: var(--sigaa-ux-muted) !important;
+}
+
+body.sigaa-ux-public-centros-active .sigaa-ux-centros-legend-icon {
+  display: inline-flex !important;
+  width: 16px !important;
+  height: 16px !important;
+  flex: 0 0 16px !important;
+  color: var(--sigaa-ux-brand-700) !important;
+}
+
+body.sigaa-ux-public-centros-active .sigaa-ux-centros-legend-icon svg {
+  width: 16px !important;
+  height: 16px !important;
+  fill: none !important;
+  stroke: currentColor !important;
+  stroke-width: 1.8 !important;
+}
+
+/* Grade de cards */
+body.sigaa-ux-public-centros-active .sigaa-ux-centros-grid {
+  display: grid !important;
+  grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+  gap: var(--sigaa-ux-space-4) !important;
+  width: 100% !important;
+}
+
+body.sigaa-ux-public-centros-active .sigaa-ux-centros-grid table.listagem.unidade {
+  display: flex !important;
+  flex-direction: column !important;
+  width: 100% !important;
+  margin: 0 !important;
+  border: 1px solid var(--sigaa-ux-line) !important;
+  border-radius: var(--sigaa-ux-radius-md) !important;
+  background: var(--sigaa-ux-surface) !important;
+  box-shadow: var(--sigaa-ux-shadow-sm) !important;
+  overflow: hidden !important;
+  box-sizing: border-box !important;
+}
+
+body.sigaa-ux-public-centros-active .sigaa-ux-centros-grid table.listagem.unidade[hidden] {
+  display: none !important;
+}
+
+body.sigaa-ux-public-centros-active .sigaa-ux-centros-grid table.listagem.unidade caption {
+  display: flex !important;
+  align-items: center !important;
+  justify-content: space-between !important;
+  gap: 8px !important;
+  width: 100% !important;
+  padding: 12px 14px !important;
+  border: 0 !important;
+  background: var(--sigaa-ux-brand-950) !important;
+  background-image: none !important;
+  text-align: left !important;
+  box-sizing: border-box !important;
+}
+
+body.sigaa-ux-public-centros-active #container #corpo .sigaa-ux-centros-grid table.listagem.unidade caption a.nomeCentro,
+body.sigaa-ux-public-centros-active #container #corpo .sigaa-ux-centros-grid table.listagem.unidade caption a.nomeCentro span {
+  color: #ffffff !important;
+}
+
+body.sigaa-ux-public-centros-active .sigaa-ux-centros-grid table.listagem.unidade caption a.nomeCentro {
+  display: inline-flex !important;
+  align-items: center !important;
+  gap: 8px !important;
+  float: none !important;
+  width: auto !important;
+  flex: 1 1 auto !important;
+  min-width: 0 !important;
+  color: #ffffff !important;
+  font-family: var(--sigaa-ux-font) !important;
+  font-size: var(--sigaa-ux-size-sm) !important;
+  font-weight: 700 !important;
+  line-height: 1.35 !important;
+  text-decoration: none !important;
+}
+
+body.sigaa-ux-public-centros-active .sigaa-ux-centros-cap-icon {
+  display: inline-flex !important;
+  width: 16px !important;
+  height: 16px !important;
+  flex: 0 0 16px !important;
+  color: #ffffff !important;
+}
+
+body.sigaa-ux-public-centros-active .sigaa-ux-centros-cap-icon svg {
+  width: 16px !important;
+  height: 16px !important;
+  fill: none !important;
+  stroke: currentColor !important;
+  stroke-width: 1.8 !important;
+}
+
+body.sigaa-ux-public-centros-active #container #corpo .sigaa-ux-centros-grid table.listagem.unidade caption a.iconeCentro {
+  display: inline-flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  float: none !important;
+  width: 32px !important;
+  height: 32px !important;
+  flex: 0 0 32px !important;
+  border-radius: var(--sigaa-ux-radius-sm) !important;
+  background: rgba(255, 255, 255, 0.14) !important;
+  color: #ffffff !important;
+  text-decoration: none !important;
+}
+
+body.sigaa-ux-public-centros-active .sigaa-ux-centros-grid table.listagem.unidade caption a.iconeCentro:hover {
+  background: rgba(255, 255, 255, 0.24) !important;
+}
+
+body.sigaa-ux-public-centros-active .sigaa-ux-centros-ext-icon svg {
+  width: 15px !important;
+  height: 15px !important;
+  fill: none !important;
+  stroke: currentColor !important;
+  stroke-width: 1.8 !important;
+}
+
+body.sigaa-ux-public-centros-active .sigaa-ux-centros-grid table.listagem.unidade thead,
+body.sigaa-ux-public-centros-active .sigaa-ux-centros-grid table.listagem.unidade tbody,
+body.sigaa-ux-public-centros-active .sigaa-ux-centros-grid table.listagem.unidade tr {
+  display: block !important;
+  width: 100% !important;
+  background: transparent !important;
+  background-color: transparent !important;
+  border: 0 !important;
+}
+
+body.sigaa-ux-public-centros-active .sigaa-ux-centros-grid table.listagem.unidade td.subListagem {
+  display: block !important;
+  width: 100% !important;
+  padding: 8px 14px !important;
+  border: 0 !important;
+  border-bottom: 1px solid var(--sigaa-ux-line) !important;
+  background: var(--sigaa-ux-surface-soft) !important;
+  font-family: var(--sigaa-ux-font) !important;
+  font-size: var(--sigaa-ux-size-xs) !important;
+  font-weight: 600 !important;
+  color: var(--sigaa-ux-muted) !important;
+  box-sizing: border-box !important;
+}
+
+body.sigaa-ux-public-centros-active .sigaa-ux-centros-grid table.listagem.unidade tbody tr {
+  display: flex !important;
+  align-items: center !important;
+  justify-content: space-between !important;
+  gap: 10px !important;
+  padding: 10px 14px !important;
+  border-bottom: 1px solid var(--sigaa-ux-line) !important;
+  box-sizing: border-box !important;
+}
+
+body.sigaa-ux-public-centros-active .sigaa-ux-centros-grid table.listagem.unidade tbody tr:last-child {
+  border-bottom: 0 !important;
+}
+
+body.sigaa-ux-public-centros-active .sigaa-ux-centros-grid table.listagem.unidade tbody td {
+  padding: 0 !important;
+  border: 0 !important;
+  background: transparent !important;
+  background-color: transparent !important;
+  width: auto !important;
+}
+
+body.sigaa-ux-public-centros-active .sigaa-ux-centros-grid table.listagem.unidade tbody td:first-child {
+  flex: 1 1 auto !important;
+  min-width: 0 !important;
+}
+
+body.sigaa-ux-public-centros-active .sigaa-ux-centros-grid table.listagem.unidade tbody a.nomeDepartamento {
+  color: var(--sigaa-ux-ink) !important;
+  font-family: var(--sigaa-ux-font) !important;
+  font-size: var(--sigaa-ux-size-base) !important;
+  font-weight: 600 !important;
+  line-height: 1.4 !important;
+  text-decoration: none !important;
+  word-break: break-word !important;
+}
+
+body.sigaa-ux-public-centros-active .sigaa-ux-centros-grid table.listagem.unidade tbody a.nomeDepartamento:hover {
+  text-decoration: underline !important;
+}
+
+body.sigaa-ux-public-centros-active .sigaa-ux-centros-action-btn {
+  display: inline-flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  width: 38px !important;
+  height: 38px !important;
+  flex: 0 0 38px !important;
+  border: 1px solid var(--sigaa-ux-line) !important;
+  border-radius: var(--sigaa-ux-radius-sm) !important;
+  background: var(--sigaa-ux-surface-soft) !important;
+  color: var(--sigaa-ux-brand-950) !important;
+  text-decoration: none !important;
+  box-sizing: border-box !important;
+}
+
+body.sigaa-ux-public-centros-active .sigaa-ux-centros-action-btn:hover {
+  background: var(--sigaa-ux-brand-50) !important;
+  border-color: var(--sigaa-ux-brand-200) !important;
+  text-decoration: none !important;
+}
+
+body.sigaa-ux-public-centros-active .sigaa-ux-centros-action-icon svg {
+  width: 16px !important;
+  height: 16px !important;
+  fill: none !important;
+  stroke: currentColor !important;
+  stroke-width: 1.8 !important;
+}
+
+/* Resumo */
+body.sigaa-ux-public-centros-active .sigaa-ux-centros-summary {
+  margin: var(--sigaa-ux-space-4) 0 0 !important;
+  text-align: center !important;
+  font-family: var(--sigaa-ux-font) !important;
+  font-size: var(--sigaa-ux-size-sm) !important;
+  font-weight: 600 !important;
+  color: var(--sigaa-ux-muted) !important;
+}
+
+/* Botão Voltar */
+body.sigaa-ux-public-centros-active .sigaa-ux-centros-back-wrap {
+  display: flex !important;
+  justify-content: center !important;
+  margin: var(--sigaa-ux-space-5) 0 0 !important;
+}
+
+body.sigaa-ux-public-centros-active .sigaa-ux-centros-back-link {
+  display: inline-flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  gap: 8px !important;
+  min-height: 40px !important;
+  padding: 8px 18px !important;
+  border: 1px solid var(--sigaa-ux-line) !important;
+  border-radius: var(--sigaa-ux-radius-md) !important;
+  background: var(--sigaa-ux-surface) !important;
+  color: var(--sigaa-ux-ink) !important;
+  font-family: var(--sigaa-ux-font) !important;
+  font-size: var(--sigaa-ux-size-base) !important;
+  font-weight: 600 !important;
+  text-decoration: none !important;
+  box-sizing: border-box !important;
+}
+
+body.sigaa-ux-public-centros-active .sigaa-ux-centros-back-link:hover {
+  background: var(--sigaa-ux-surface-soft) !important;
+  border-color: var(--sigaa-ux-brand-200) !important;
+  text-decoration: none !important;
+}
+
+body.sigaa-ux-public-centros-active .sigaa-ux-centros-back-icon svg {
+  width: 16px !important;
+  height: 16px !important;
+  fill: none !important;
+  stroke: currentColor !important;
+  stroke-width: 1.8 !important;
+}
+
+/* ── Responsivo ─────────────────────────────────────────────────────────── */
+@media (max-width: 900px) {
+  body.sigaa-ux-public-centros-active .sigaa-ux-centros-grid {
+    grid-template-columns: 1fr !important;
+  }
+}
+
+@media (max-width: 768px) {
+  body.sigaa-ux-public-centros-active #container #corpo > h2,
+  body.sigaa-ux-public-centros-active #corpo > h2 {
+    font-size: var(--sigaa-ux-size-md) !important;
+  }
+
+  body.sigaa-ux-public-centros-active .sigaa-ux-centros-action-btn {
+    width: 44px !important;
+    height: 44px !important;
+    flex: 0 0 44px !important;
+  }
+
+  body.sigaa-ux-public-centros-active .sigaa-ux-centros-back-link {
+    width: 100% !important;
+    min-height: 44px !important;
+  }
+}
+
+/* ── Modo Escuro (dark) ─────────────────────────────────────────────────── */
+html[data-sigaa-ux-theme="dark"] body.sigaa-ux-public-centros-active .sigaa-ux-centros-grid table.listagem.unidade tbody a.nomeDepartamento,
+html[data-sigaa-ux-theme="dark"] body.sigaa-ux-public-centros-active .sigaa-ux-centros-action-btn,
+html[data-sigaa-ux-theme="dark"] body.sigaa-ux-public-centros-active .sigaa-ux-centros-title-icon,
+html[data-sigaa-ux-theme="dark"] body.sigaa-ux-public-centros-active .sigaa-ux-centros-legend-icon,
+html[data-sigaa-ux-theme="dark"] body.sigaa-ux-public-centros-active .sigaa-ux-centros-back-icon {
+  color: #ffffff !important;
+}
+
+html[data-sigaa-ux-theme="dark"] body.sigaa-ux-public-centros-active .sigaa-ux-centros-action-btn:hover,
+html[data-sigaa-ux-theme="dark"] body.sigaa-ux-public-centros-active .sigaa-ux-centros-back-link:hover {
+  background: var(--sigaa-ux-surface) !important;
+  border-color: var(--sigaa-ux-brand-500) !important;
+  color: #ffffff !important;
+}
+
+/* ── Alto Contraste (high-contrast) ─────────────────────────────────────── */
+html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-public-centros-active .sigaa-ux-centros-legend,
+html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-public-centros-active .sigaa-ux-centros-grid table.listagem.unidade,
+html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-public-centros-active .sigaa-ux-centros-grid table.listagem.unidade caption,
+html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-public-centros-active .sigaa-ux-centros-grid table.listagem.unidade td.subListagem,
+html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-public-centros-active .sigaa-ux-centros-action-btn,
+html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-public-centros-active .sigaa-ux-centros-back-link {
+  background: #000000 !important;
+  border-color: #ffffff !important;
+  color: #ffffff !important;
+}
+
+html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-public-centros-active .sigaa-ux-centros-grid table.listagem.unidade tbody a.nomeDepartamento {
+  color: #ffd60a !important;
+}
+
+html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-public-centros-active .sigaa-ux-centros-title-icon,
+html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-public-centros-active .sigaa-ux-centros-legend-icon,
+html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-public-centros-active .sigaa-ux-centros-cap-icon,
+html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-public-centros-active .sigaa-ux-centros-ext-icon,
+html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-public-centros-active .sigaa-ux-centros-action-icon,
+html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-public-centros-active .sigaa-ux-centros-back-icon {
+  color: #ffffff !important;
+}
+
+html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-public-centros-active .sigaa-ux-centros-action-btn:hover,
+html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-public-centros-active .sigaa-ux-centros-back-link:hover {
+  background: #ffd60a !important;
+  border-color: #ffd60a !important;
+  color: #000000 !important;
+}
+
+html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-public-centros-active .sigaa-ux-centros-action-btn:hover .sigaa-ux-centros-action-icon,
+html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-public-centros-active .sigaa-ux-centros-back-link:hover .sigaa-ux-centros-back-icon {
+  color: #000000 !important;
+}

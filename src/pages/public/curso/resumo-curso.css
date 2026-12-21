@@ -1,0 +1,368 @@
+/* SIGAA MAIS — Portal Público · Detalhes do Curso
+   Escopo: body.sigaa-ux-public-resumo-curso-active */
+
+body.sigaa-ux-public-resumo-curso-active #corpo {
+  width: 100% !important;
+  max-width: 1200px !important;
+  margin: 0 auto !important;
+  padding: var(--sigaa-ux-space-5) clamp(14px, 3vw, 32px) var(--sigaa-ux-space-6) !important;
+  background: transparent !important;
+  background-image: none !important;
+  box-sizing: border-box !important;
+  overflow-x: clip !important;
+}
+
+/* Título principal */
+body.sigaa-ux-public-resumo-curso-active #corpo > h2 {
+  display: flex !important;
+  flex-wrap: nowrap !important;
+  align-items: center !important;
+  gap: 10px !important;
+  margin: 0 0 var(--sigaa-ux-space-4) !important;
+}
+
+body.sigaa-ux-public-resumo-curso-active #corpo > h2 > span:not(.sigaa-ux-rc-title-icon) {
+  min-width: 0 !important;
+  flex: 1 1 auto !important;
+  word-break: break-word !important;
+}
+
+body.sigaa-ux-public-resumo-curso-active .sigaa-ux-rc-title-icon {
+  display: inline-flex !important;
+  width: 22px !important;
+  height: 22px !important;
+  flex: 0 0 22px !important;
+  color: var(--sigaa-ux-brand-700) !important;
+}
+
+body.sigaa-ux-public-resumo-curso-active .sigaa-ux-rc-title-icon svg {
+  width: 22px !important;
+  height: 22px !important;
+  fill: none !important;
+  stroke: currentColor !important;
+  stroke-width: 1.8 !important;
+}
+
+/* Card principal */
+body.sigaa-ux-public-resumo-curso-active #corpo .sigaa-ux-rc-wrap {
+  border: 0 !important;
+  background: transparent !important;
+  box-shadow: none !important;
+  overflow: visible !important;
+}
+
+body.sigaa-ux-public-resumo-curso-active #corpo table.sigaa-ux-rc-table {
+  width: 100% !important;
+  max-width: 100% !important;
+  margin: 0 !important;
+  border: 1px solid var(--sigaa-ux-line) !important;
+  border-radius: var(--sigaa-ux-radius-md) !important;
+  border-collapse: separate !important;
+  border-spacing: 0 !important;
+  background: var(--sigaa-ux-surface) !important;
+  box-shadow: var(--sigaa-ux-shadow-sm) !important;
+  overflow: hidden !important;
+}
+
+body.sigaa-ux-public-resumo-curso-active #corpo table.sigaa-ux-rc-table > caption {
+  background: var(--sigaa-ux-brand-950) !important;
+  color: #ffffff !important;
+  padding: 12px 16px !important;
+  font-family: var(--sigaa-ux-font) !important;
+  font-size: var(--sigaa-ux-size-sm) !important;
+  font-weight: 700 !important;
+  text-transform: uppercase !important;
+  letter-spacing: 0.03em !important;
+  text-align: left !important;
+}
+
+body.sigaa-ux-public-resumo-curso-active #corpo table.sigaa-ux-rc-table > tbody > tr > th,
+body.sigaa-ux-public-resumo-curso-active #corpo table.sigaa-ux-rc-table > tbody > tr > td {
+  padding: 10px 14px !important;
+  border: 0 !important;
+  border-bottom: 1px solid var(--sigaa-ux-line) !important;
+  background: var(--sigaa-ux-surface) !important;
+  background-color: var(--sigaa-ux-surface) !important;
+  color: var(--sigaa-ux-ink) !important;
+  font-family: var(--sigaa-ux-font) !important;
+  font-size: var(--sigaa-ux-size-base) !important;
+  line-height: 1.45 !important;
+  vertical-align: top !important;
+}
+
+body.sigaa-ux-public-resumo-curso-active #corpo table.sigaa-ux-rc-table > tbody > tr > th {
+  width: 260px !important;
+  font-weight: 600 !important;
+  color: var(--sigaa-ux-muted) !important;
+  text-align: right !important;
+}
+
+body.sigaa-ux-public-resumo-curso-active #corpo table.sigaa-ux-rc-table > tbody > tr:last-child > td {
+  border-bottom: 0 !important;
+}
+
+/* Botão de download */
+body.sigaa-ux-public-resumo-curso-active #corpo a.sigaa-ux-rc-dl-btn {
+  display: inline-flex !important;
+  align-items: center !important;
+  gap: 8px !important;
+  min-height: 36px !important;
+  padding: 6px 14px !important;
+  border: 1px solid var(--sigaa-ux-line) !important;
+  border-radius: var(--sigaa-ux-radius-sm) !important;
+  background: var(--sigaa-ux-surface-soft) !important;
+  color: var(--sigaa-ux-ink) !important;
+  font-size: var(--sigaa-ux-size-sm) !important;
+  font-weight: 600 !important;
+  text-decoration: none !important;
+}
+
+body.sigaa-ux-public-resumo-curso-active #corpo a.sigaa-ux-rc-dl-btn:hover {
+  background: var(--sigaa-ux-brand-50) !important;
+  border-color: var(--sigaa-ux-brand-200) !important;
+}
+
+body.sigaa-ux-public-resumo-curso-active .sigaa-ux-rc-dl-icon svg {
+  width: 15px !important;
+  height: 15px !important;
+  fill: none !important;
+  stroke: currentColor !important;
+  stroke-width: 1.8 !important;
+}
+
+/* Legenda */
+body.sigaa-ux-public-resumo-curso-active .sigaa-ux-rc-legend {
+  display: flex !important;
+  flex-wrap: wrap !important;
+  align-items: center !important;
+  gap: 10px 18px !important;
+}
+
+body.sigaa-ux-public-resumo-curso-active .sigaa-ux-rc-legend-item {
+  display: inline-flex !important;
+  align-items: center !important;
+  gap: 8px !important;
+  color: var(--sigaa-ux-muted) !important;
+  font-size: var(--sigaa-ux-size-sm) !important;
+  font-weight: 600 !important;
+}
+
+body.sigaa-ux-public-resumo-curso-active .sigaa-ux-rc-legend-icon svg {
+  width: 15px !important;
+  height: 15px !important;
+  fill: none !important;
+  stroke: currentColor !important;
+  stroke-width: 1.8 !important;
+}
+
+/* Subtabela Estrutura Curricular */
+body.sigaa-ux-public-resumo-curso-active #corpo table.sigaa-ux-rc-subtable {
+  width: 100% !important;
+  border: 1px solid var(--sigaa-ux-line) !important;
+  border-radius: var(--sigaa-ux-radius-md) !important;
+  border-collapse: separate !important;
+  border-spacing: 0 !important;
+  overflow: hidden !important;
+}
+
+body.sigaa-ux-public-resumo-curso-active #corpo table.sigaa-ux-rc-subtable > caption {
+  background: var(--sigaa-ux-brand-950) !important;
+  color: #ffffff !important;
+  padding: 10px 14px !important;
+  font-size: var(--sigaa-ux-size-sm) !important;
+  font-weight: 700 !important;
+  text-transform: uppercase !important;
+  letter-spacing: 0.03em !important;
+  text-align: left !important;
+}
+
+body.sigaa-ux-public-resumo-curso-active #corpo table.sigaa-ux-rc-subtable tr.curriculo td {
+  padding: 10px 14px !important;
+  border: 0 !important;
+  border-bottom: 1px solid var(--sigaa-ux-line) !important;
+  background: var(--sigaa-ux-surface) !important;
+  font-style: normal !important;
+  vertical-align: middle !important;
+}
+
+body.sigaa-ux-public-resumo-curso-active #corpo table.sigaa-ux-rc-subtable tr.curriculo:last-child td {
+  border-bottom: 0 !important;
+}
+
+body.sigaa-ux-public-resumo-curso-active .sigaa-ux-rc-curr-actions {
+  white-space: nowrap !important;
+  text-align: right !important;
+}
+
+body.sigaa-ux-public-resumo-curso-active #corpo a.sigaa-ux-rc-action-btn {
+  display: inline-flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  gap: 6px !important;
+  min-width: 36px !important;
+  height: 36px !important;
+  margin-left: 6px !important;
+  padding: 0 10px !important;
+  border: 1px solid var(--sigaa-ux-line) !important;
+  border-radius: var(--sigaa-ux-radius-sm) !important;
+  background: var(--sigaa-ux-surface-soft) !important;
+  color: var(--sigaa-ux-ink) !important;
+  font-size: var(--sigaa-ux-size-sm) !important;
+  font-weight: 600 !important;
+  text-decoration: none !important;
+  box-sizing: border-box !important;
+}
+
+body.sigaa-ux-public-resumo-curso-active #corpo a.sigaa-ux-rc-action-btn:hover {
+  background: var(--sigaa-ux-brand-50) !important;
+  border-color: var(--sigaa-ux-brand-200) !important;
+}
+
+body.sigaa-ux-public-resumo-curso-active .sigaa-ux-rc-action-icon svg {
+  width: 15px !important;
+  height: 15px !important;
+  fill: none !important;
+  stroke: currentColor !important;
+  stroke-width: 1.8 !important;
+}
+
+/* Botão Voltar */
+body.sigaa-ux-public-resumo-curso-active .sigaa-ux-rc-back-wrap {
+  display: flex !important;
+  justify-content: center !important;
+  margin: var(--sigaa-ux-space-4) 0 0 !important;
+}
+
+body.sigaa-ux-public-resumo-curso-active #corpo a.sigaa-ux-rc-back-link {
+  display: inline-flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  gap: 8px !important;
+  min-height: 40px !important;
+  padding: 8px 18px !important;
+  border: 1px solid var(--sigaa-ux-line) !important;
+  border-radius: var(--sigaa-ux-radius-md) !important;
+  background: var(--sigaa-ux-surface) !important;
+  color: var(--sigaa-ux-ink) !important;
+  font-size: var(--sigaa-ux-size-base) !important;
+  font-weight: 600 !important;
+  text-decoration: none !important;
+}
+
+body.sigaa-ux-public-resumo-curso-active .sigaa-ux-rc-back-icon svg {
+  width: 16px !important;
+  height: 16px !important;
+  fill: none !important;
+  stroke: currentColor !important;
+  stroke-width: 1.8 !important;
+}
+
+/* ── Mobile (≤ 768px) ───────────────────────────────────────────────────── */
+@media (max-width: 768px) {
+  body.sigaa-ux-public-resumo-curso-active #corpo table.sigaa-ux-rc-table,
+  body.sigaa-ux-public-resumo-curso-active #corpo table.sigaa-ux-rc-table > caption,
+  body.sigaa-ux-public-resumo-curso-active #corpo table.sigaa-ux-rc-table > tbody,
+  body.sigaa-ux-public-resumo-curso-active #corpo table.sigaa-ux-rc-table > tbody > tr,
+  body.sigaa-ux-public-resumo-curso-active #corpo table.sigaa-ux-rc-table > tbody > tr > th,
+  body.sigaa-ux-public-resumo-curso-active #corpo table.sigaa-ux-rc-table > tbody > tr > td,
+  body.sigaa-ux-public-resumo-curso-active #corpo table.sigaa-ux-rc-subtable,
+  body.sigaa-ux-public-resumo-curso-active #corpo table.sigaa-ux-rc-subtable > caption,
+  body.sigaa-ux-public-resumo-curso-active #corpo table.sigaa-ux-rc-subtable > tbody,
+  body.sigaa-ux-public-resumo-curso-active #corpo table.sigaa-ux-rc-subtable > tbody > tr,
+  body.sigaa-ux-public-resumo-curso-active #corpo table.sigaa-ux-rc-subtable > tbody > tr > td {
+    display: block !important;
+    width: 100% !important;
+    text-align: left !important;
+    box-sizing: border-box !important;
+  }
+
+  body.sigaa-ux-public-resumo-curso-active #corpo table.sigaa-ux-rc-table > tbody > tr > th {
+    padding: 10px 14px 2px !important;
+    border-bottom: 0 !important;
+    font-size: var(--sigaa-ux-size-xs) !important;
+    text-transform: uppercase !important;
+    letter-spacing: 0.03em !important;
+  }
+
+  body.sigaa-ux-public-resumo-curso-active #corpo table.sigaa-ux-rc-table > tbody > tr > td {
+    padding: 2px 14px 10px !important;
+  }
+
+  body.sigaa-ux-public-resumo-curso-active #corpo table.sigaa-ux-rc-subtable tr.curriculo {
+    padding: 10px 14px !important;
+    border-bottom: 1px solid var(--sigaa-ux-line) !important;
+  }
+
+  body.sigaa-ux-public-resumo-curso-active #corpo table.sigaa-ux-rc-subtable tr.curriculo:last-child {
+    border-bottom: 0 !important;
+  }
+
+  body.sigaa-ux-public-resumo-curso-active #corpo table.sigaa-ux-rc-subtable tr.curriculo td {
+    padding: 0 !important;
+    border: 0 !important;
+  }
+
+  body.sigaa-ux-public-resumo-curso-active #corpo table.sigaa-ux-rc-subtable tr.curriculo td.sigaa-ux-rc-curr-actions {
+    display: grid !important;
+    grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+    gap: 8px !important;
+    margin-top: 8px !important;
+  }
+
+  body.sigaa-ux-public-resumo-curso-active #corpo a.sigaa-ux-rc-action-btn {
+    width: 100% !important;
+    min-height: 44px !important;
+    margin-left: 0 !important;
+  }
+
+  body.sigaa-ux-public-resumo-curso-active #corpo a.sigaa-ux-rc-dl-btn,
+  body.sigaa-ux-public-resumo-curso-active #corpo a.sigaa-ux-rc-back-link {
+    width: 100% !important;
+    min-height: 44px !important;
+    justify-content: center !important;
+  }
+}
+
+/* ── Modo Escuro (dark) ─────────────────────────────────────────────────── */
+html[data-sigaa-ux-theme="dark"] body.sigaa-ux-public-resumo-curso-active .sigaa-ux-rc-title-icon,
+html[data-sigaa-ux-theme="dark"] body.sigaa-ux-public-resumo-curso-active .sigaa-ux-rc-legend-icon,
+html[data-sigaa-ux-theme="dark"] body.sigaa-ux-public-resumo-curso-active .sigaa-ux-rc-dl-icon,
+html[data-sigaa-ux-theme="dark"] body.sigaa-ux-public-resumo-curso-active .sigaa-ux-rc-action-icon,
+html[data-sigaa-ux-theme="dark"] body.sigaa-ux-public-resumo-curso-active .sigaa-ux-rc-back-icon,
+html[data-sigaa-ux-theme="dark"] body.sigaa-ux-public-resumo-curso-active #corpo a.sigaa-ux-rc-dl-btn,
+html[data-sigaa-ux-theme="dark"] body.sigaa-ux-public-resumo-curso-active #corpo a.sigaa-ux-rc-action-btn,
+html[data-sigaa-ux-theme="dark"] body.sigaa-ux-public-resumo-curso-active #corpo a.sigaa-ux-rc-back-link {
+  color: #ffffff !important;
+}
+
+html[data-sigaa-ux-theme="dark"] body.sigaa-ux-public-resumo-curso-active #corpo table.sigaa-ux-rc-table > tbody > tr > th,
+html[data-sigaa-ux-theme="dark"] body.sigaa-ux-public-resumo-curso-active #corpo table.sigaa-ux-rc-table > tbody > tr > td {
+  background: var(--sigaa-ux-surface) !important;
+  background-color: var(--sigaa-ux-surface) !important;
+}
+
+html[data-sigaa-ux-theme="dark"] body.sigaa-ux-public-resumo-curso-active #corpo table.sigaa-ux-rc-subtable > caption {
+  background: var(--sigaa-ux-brand-950) !important;
+  color: #ffffff !important;
+}
+
+/* ── Alto Contraste (high-contrast) ─────────────────────────────────────── */
+html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-public-resumo-curso-active #corpo table.sigaa-ux-rc-table,
+html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-public-resumo-curso-active #corpo table.sigaa-ux-rc-table > caption,
+html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-public-resumo-curso-active #corpo table.sigaa-ux-rc-subtable,
+html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-public-resumo-curso-active #corpo table.sigaa-ux-rc-subtable > caption,
+html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-public-resumo-curso-active #corpo a.sigaa-ux-rc-dl-btn,
+html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-public-resumo-curso-active #corpo a.sigaa-ux-rc-action-btn,
+html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-public-resumo-curso-active #corpo a.sigaa-ux-rc-back-link {
+  background: #000000 !important;
+  border-color: #ffffff !important;
+  color: #ffffff !important;
+}
+
+html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-public-resumo-curso-active #corpo a.sigaa-ux-rc-dl-btn:hover,
+html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-public-resumo-curso-active #corpo a.sigaa-ux-rc-action-btn:hover,
+html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-public-resumo-curso-active #corpo a.sigaa-ux-rc-back-link:hover {
+  background: #ffd60a !important;
+  border-color: #ffd60a !important;
+  color: #000000 !important;
+}

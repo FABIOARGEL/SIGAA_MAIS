@@ -1,0 +1,450 @@
+/* SIGAA MAIS — Portal Público · Docentes da UFOPA
+   Escopo: body.sigaa-ux-public-docentes-active */
+
+/* ── Formulário de busca ────────────────────────────────────────────────── */
+body.sigaa-ux-public-docentes-active #form table.formulario {
+  width: 100% !important;
+  max-width: 100% !important;
+}
+
+body.sigaa-ux-public-docentes-active #form table.formulario caption {
+  display: table-caption !important;
+  width: auto !important;
+}
+
+body.sigaa-ux-public-docentes-active #form table.formulario caption .sigaa-ux-docente-caption-icon {
+  vertical-align: -3px !important;
+  margin-right: 8px !important;
+}
+
+body.sigaa-ux-public-docentes-active #form table.formulario th {
+  width: 160px !important;
+}
+
+body.sigaa-ux-public-docentes-active #form input[type="text"],
+body.sigaa-ux-public-docentes-active #form select {
+  width: 100% !important;
+  max-width: 100% !important;
+}
+
+body.sigaa-ux-public-docentes-active .sigaa-ux-docente-caption-icon {
+  display: inline-flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  width: 16px !important;
+  height: 16px !important;
+  flex: 0 0 16px !important;
+  color: currentColor !important;
+}
+
+body.sigaa-ux-public-docentes-active .sigaa-ux-docente-caption-icon svg {
+  width: 16px !important;
+  height: 16px !important;
+  fill: none !important;
+  stroke: currentColor !important;
+  stroke-width: 1.8 !important;
+}
+
+/* ── Container transparente para o grid de cards ────────────────────────── */
+body.sigaa-ux-public-docentes-active .sigaa-ux-docentes-grid-wrap,
+body.sigaa-ux-public-docentes-active .sigaa-ux-table-scroll:has(table.sigaa-ux-docentes-grid-table) {
+  background: transparent !important;
+  background-color: transparent !important;
+  border: 0 !important;
+  border-radius: 0 !important;
+  box-shadow: none !important;
+  overflow: visible !important;
+  width: 100% !important;
+  margin: 0 0 var(--sigaa-ux-space-4) !important;
+  padding: 0 !important;
+}
+
+body.sigaa-ux-public-docentes-active table.listagem.sigaa-ux-docentes-grid-table {
+  display: block !important;
+  width: 100% !important;
+  max-width: 100% !important;
+  background: transparent !important;
+  background-color: transparent !important;
+  border: 0 !important;
+  box-shadow: none !important;
+  margin: 0 !important;
+}
+
+body.sigaa-ux-public-docentes-active table.listagem.sigaa-ux-docentes-grid-table > caption {
+  display: flex !important;
+  align-items: center !important;
+  gap: 8px !important;
+  margin: 0 0 var(--sigaa-ux-space-3) !important;
+  padding: 0 !important;
+  background: transparent !important;
+  background-color: transparent !important;
+  background-image: none !important;
+  border: 0 !important;
+  color: var(--sigaa-ux-ink) !important;
+  font-family: var(--sigaa-ux-font) !important;
+  font-size: var(--sigaa-ux-size-md) !important;
+  font-weight: 700 !important;
+  font-style: normal !important;
+  font-variant: normal !important;
+  text-transform: none !important;
+  letter-spacing: normal !important;
+  text-align: left !important;
+}
+
+body.sigaa-ux-public-docentes-active table.listagem.sigaa-ux-docentes-grid-table > tbody {
+  display: grid !important;
+  grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+  gap: var(--sigaa-ux-space-3) !important;
+  width: 100% !important;
+  background: transparent !important;
+  background-color: transparent !important;
+  border: 0 !important;
+  box-shadow: none !important;
+}
+
+/* ── Card de docente ────────────────────────────────────────────────────── */
+body.sigaa-ux-public-docentes-active table.listagem.sigaa-ux-docentes-grid-table > tbody > tr.sigaa-ux-docente-card {
+  display: grid !important;
+  grid-template-columns: 76px minmax(0, 1fr) !important;
+  column-gap: var(--sigaa-ux-space-4) !important;
+  row-gap: var(--sigaa-ux-space-2) !important;
+  align-items: start !important;
+  margin: 0 !important;
+  padding: var(--sigaa-ux-space-4) !important;
+  border: 1px solid var(--sigaa-ux-line) !important;
+  border-radius: var(--sigaa-ux-radius-md) !important;
+  background: var(--sigaa-ux-surface) !important;
+  background-image: none !important;
+  box-shadow: var(--sigaa-ux-shadow-sm) !important;
+  box-sizing: border-box !important;
+  cursor: pointer !important;
+  transition: border-color var(--sigaa-ux-transition), background-color var(--sigaa-ux-transition), box-shadow var(--sigaa-ux-transition) !important;
+}
+
+body.sigaa-ux-public-docentes-active table.listagem.sigaa-ux-docentes-grid-table > tbody > tr.sigaa-ux-docente-card:hover {
+  border-color: var(--sigaa-ux-brand-950) !important;
+  background: var(--sigaa-ux-brand-50) !important;
+  box-shadow: var(--sigaa-ux-shadow-md) !important;
+}
+
+body.sigaa-ux-public-docentes-active table.listagem.sigaa-ux-docentes-grid-table > tbody > tr.linhaPar td,
+body.sigaa-ux-public-docentes-active table.listagem.sigaa-ux-docentes-grid-table > tbody > tr.linhaImpar td,
+body.sigaa-ux-public-docentes-active table.listagem.sigaa-ux-docentes-grid-table > tbody > tr > td {
+  background: transparent !important;
+  background-color: transparent !important;
+  border: 0 !important;
+  padding: 0 !important;
+  box-shadow: none !important;
+}
+
+body.sigaa-ux-public-docentes-active table.listagem.sigaa-ux-docentes-grid-table td.foto {
+  grid-column: 1 !important;
+  grid-row: 1 / span 2 !important;
+  width: 76px !important;
+  height: 76px !important;
+}
+
+body.sigaa-ux-public-docentes-active .sigaa-ux-docente-avatar {
+  display: block !important;
+  width: 76px !important;
+  height: 76px !important;
+  object-fit: cover !important;
+  border: 1px solid var(--sigaa-ux-line) !important;
+  border-radius: var(--sigaa-ux-radius-md) !important;
+  background: var(--sigaa-ux-surface-soft) !important;
+  box-sizing: border-box !important;
+}
+
+body.sigaa-ux-public-docentes-active .sigaa-ux-docente-avatar-hidden {
+  display: none !important;
+}
+
+body.sigaa-ux-public-docentes-active .sigaa-ux-docente-avatar-fallback {
+  display: grid !important;
+  place-items: center !important;
+  width: 76px !important;
+  height: 76px !important;
+  border: 1px solid var(--sigaa-ux-line) !important;
+  border-radius: var(--sigaa-ux-radius-md) !important;
+  background: var(--sigaa-ux-surface-soft) !important;
+  color: var(--sigaa-ux-muted) !important;
+  box-sizing: border-box !important;
+}
+
+body.sigaa-ux-public-docentes-active .sigaa-ux-docente-avatar-fallback svg {
+  width: 32px !important;
+  height: 32px !important;
+  fill: none !important;
+  stroke: currentColor !important;
+  stroke-width: 1.6 !important;
+}
+
+body.sigaa-ux-public-docentes-active table.listagem.sigaa-ux-docentes-grid-table > tbody > tr > td.sigaa-ux-docente-info {
+  grid-column: 2 !important;
+  grid-row: 1 !important;
+  display: flex !important;
+  flex-direction: column !important;
+  min-width: 0 !important;
+  gap: 6px !important;
+}
+
+body.sigaa-ux-public-docentes-active table.listagem.sigaa-ux-docentes-grid-table > tbody > tr > td.sigaa-ux-docente-actions {
+  grid-column: 2 !important;
+  grid-row: 2 !important;
+  display: block !important;
+  min-width: 0 !important;
+}
+
+body.sigaa-ux-public-docentes-active table.listagem.sigaa-ux-docentes-grid-table > tbody > tr > td.sigaa-ux-docente-info > br:first-child {
+  display: none !important;
+}
+
+body.sigaa-ux-public-docentes-active table.listagem.sigaa-ux-docentes-grid-table span.nome {
+  display: block !important;
+  margin: 0 !important;
+  font-family: var(--sigaa-ux-font) !important;
+  font-size: var(--sigaa-ux-size-md) !important;
+  font-weight: 700 !important;
+  line-height: 1.3 !important;
+  color: var(--sigaa-ux-ink) !important;
+  word-break: break-word !important;
+}
+
+body.sigaa-ux-public-docentes-active table.listagem.sigaa-ux-docentes-grid-table span.departamento {
+  display: flex !important;
+  align-items: flex-start !important;
+  gap: 6px !important;
+  margin: 0 !important;
+  font-family: var(--sigaa-ux-font) !important;
+  font-size: var(--sigaa-ux-size-sm) !important;
+  font-weight: 400 !important;
+  line-height: 1.4 !important;
+  color: var(--sigaa-ux-muted) !important;
+}
+
+body.sigaa-ux-public-docentes-active .sigaa-ux-docente-dept-icon {
+  display: inline-flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  width: 15px !important;
+  height: 15px !important;
+  margin-top: 2px !important;
+  flex: 0 0 15px !important;
+  color: currentColor !important;
+}
+
+body.sigaa-ux-public-docentes-active .sigaa-ux-docente-dept-icon svg {
+  width: 15px !important;
+  height: 15px !important;
+  fill: none !important;
+  stroke: currentColor !important;
+  stroke-width: 1.8 !important;
+}
+
+body.sigaa-ux-public-docentes-active .sigaa-ux-docente-dept-text {
+  min-width: 0 !important;
+  word-break: break-word !important;
+}
+
+body.sigaa-ux-public-docentes-active table.listagem.sigaa-ux-docentes-grid-table span.pagina {
+  display: block !important;
+  margin: 6px 0 0 !important;
+}
+
+body.sigaa-ux-public-docentes-active #corpo table.listagem.sigaa-ux-docentes-grid-table span.pagina a.sigaa-ux-docente-profile-btn {
+  display: inline-flex !important;
+  align-items: center !important;
+  gap: 8px !important;
+  min-height: 36px !important;
+  padding: 6px 12px !important;
+  border: 1px solid var(--sigaa-ux-line) !important;
+  border-radius: var(--sigaa-ux-radius-sm) !important;
+  background: var(--sigaa-ux-surface-soft) !important;
+  background-image: none !important;
+  color: var(--sigaa-ux-brand-950) !important;
+  font-family: var(--sigaa-ux-font) !important;
+  font-size: var(--sigaa-ux-size-sm) !important;
+  font-weight: 600 !important;
+  line-height: 1.2 !important;
+  text-decoration: none !important;
+  box-sizing: border-box !important;
+  transition: border-color var(--sigaa-ux-transition), background-color var(--sigaa-ux-transition), color var(--sigaa-ux-transition) !important;
+}
+
+body.sigaa-ux-public-docentes-active #corpo table.listagem.sigaa-ux-docentes-grid-table span.pagina a.sigaa-ux-docente-profile-btn:hover {
+  border-color: var(--sigaa-ux-brand-950) !important;
+  background: var(--sigaa-ux-brand-100) !important;
+}
+
+body.sigaa-ux-public-docentes-active .sigaa-ux-docente-link-icon,
+body.sigaa-ux-public-docentes-active .sigaa-ux-docente-link-arrow {
+  display: inline-flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  width: 15px !important;
+  height: 15px !important;
+  flex: 0 0 15px !important;
+  color: currentColor !important;
+}
+
+body.sigaa-ux-public-docentes-active .sigaa-ux-docente-link-icon svg,
+body.sigaa-ux-public-docentes-active .sigaa-ux-docente-link-arrow svg {
+  width: 15px !important;
+  height: 15px !important;
+  fill: none !important;
+  stroke: currentColor !important;
+  stroke-width: 1.8 !important;
+}
+
+body.sigaa-ux-public-docentes-active table.listagem.sigaa-ux-docentes-grid-table > tfoot {
+  display: block !important;
+  width: 100% !important;
+  margin-top: var(--sigaa-ux-space-3) !important;
+  text-align: center !important;
+  background: transparent !important;
+  border: 0 !important;
+}
+
+body.sigaa-ux-public-docentes-active table.listagem.sigaa-ux-docentes-grid-table > tfoot tr,
+body.sigaa-ux-public-docentes-active table.listagem.sigaa-ux-docentes-grid-table > tfoot td {
+  display: block !important;
+  width: 100% !important;
+  padding: 6px 0 !important;
+  background: transparent !important;
+  border: 0 !important;
+  color: var(--sigaa-ux-muted) !important;
+  font-family: var(--sigaa-ux-font) !important;
+  font-size: var(--sigaa-ux-size-sm) !important;
+  font-weight: 600 !important;
+  text-align: center !important;
+}
+
+/* ── Responsivo Mobile (cards amplos e confortáveis) ────────────────────── */
+@media (max-width: 768px) {
+  body.sigaa-ux-public-docentes-active #form table.formulario th {
+    width: 100% !important;
+  }
+
+  body.sigaa-ux-public-docentes-active table.listagem.sigaa-ux-docentes-grid-table > tbody {
+    grid-template-columns: 1fr !important;
+    gap: var(--sigaa-ux-space-4) !important;
+  }
+
+  body.sigaa-ux-public-docentes-active table.listagem.sigaa-ux-docentes-grid-table > tbody > tr.sigaa-ux-docente-card {
+    grid-template-columns: 84px minmax(0, 1fr) !important;
+    column-gap: var(--sigaa-ux-space-4) !important;
+    row-gap: var(--sigaa-ux-space-3) !important;
+    padding: var(--sigaa-ux-space-4) !important;
+    border-radius: var(--sigaa-ux-radius-lg) !important;
+  }
+
+  body.sigaa-ux-public-docentes-active table.listagem.sigaa-ux-docentes-grid-table td.foto,
+  body.sigaa-ux-public-docentes-active .sigaa-ux-docente-avatar,
+  body.sigaa-ux-public-docentes-active .sigaa-ux-docente-avatar-fallback {
+    grid-row: 1 !important;
+    width: 84px !important;
+    height: 84px !important;
+    border-radius: var(--sigaa-ux-radius-md) !important;
+  }
+
+  body.sigaa-ux-public-docentes-active table.listagem.sigaa-ux-docentes-grid-table > tbody > tr > td.sigaa-ux-docente-info {
+    grid-column: 2 !important;
+    grid-row: 1 !important;
+    width: auto !important;
+    min-width: 0 !important;
+    gap: var(--sigaa-ux-space-2) !important;
+  }
+
+  body.sigaa-ux-public-docentes-active table.listagem.sigaa-ux-docentes-grid-table > tbody > tr > td.sigaa-ux-docente-actions {
+    grid-column: 1 / -1 !important;
+    grid-row: 2 !important;
+    width: 100% !important;
+  }
+
+  body.sigaa-ux-public-docentes-active table.listagem.sigaa-ux-docentes-grid-table span.nome {
+    font-size: var(--sigaa-ux-size-md) !important;
+  }
+
+  body.sigaa-ux-public-docentes-active table.listagem.sigaa-ux-docentes-grid-table span.departamento {
+    font-size: var(--sigaa-ux-size-base) !important;
+  }
+
+  body.sigaa-ux-public-docentes-active #corpo table.listagem.sigaa-ux-docentes-grid-table span.pagina {
+    margin-top: 0 !important;
+  }
+
+  body.sigaa-ux-public-docentes-active #corpo table.listagem.sigaa-ux-docentes-grid-table span.pagina a.sigaa-ux-docente-profile-btn {
+    width: 100% !important;
+    min-height: 44px !important;
+    justify-content: center !important;
+    font-size: var(--sigaa-ux-size-base) !important;
+  }
+}
+
+/* ── Modo Escuro e Alto Contraste — zera fundos herdados de themes.css ──── */
+html[data-sigaa-ux-theme] body.sigaa-ux-public-docentes-active #corpo :is(.sigaa-ux-docentes-grid-wrap, table.sigaa-ux-docentes-grid-table, table.sigaa-ux-docentes-grid-table > tbody, table.sigaa-ux-docentes-grid-table > tbody > tr > td, table.sigaa-ux-docentes-grid-table > tfoot, table.sigaa-ux-docentes-grid-table > tfoot td) {
+  background: transparent !important;
+  background-color: transparent !important;
+  border: 0 !important;
+  box-shadow: none !important;
+}
+
+html[data-sigaa-ux-theme] body.sigaa-ux-public-docentes-active #container #corpo table.listagem.sigaa-ux-docentes-grid-table > caption {
+  background: transparent !important;
+  background-color: transparent !important;
+  border: 0 !important;
+  color: var(--sigaa-ux-ink) !important;
+}
+
+/* ── Modo Escuro (dark) ─────────────────────────────────────────────────── */
+html[data-sigaa-ux-theme="dark"] body.sigaa-ux-public-docentes-active #container #corpo table.listagem.sigaa-ux-docentes-grid-table > caption,
+html[data-sigaa-ux-theme="dark"] body.sigaa-ux-public-docentes-active table.listagem.sigaa-ux-docentes-grid-table span.nome,
+html[data-sigaa-ux-theme="dark"] body.sigaa-ux-public-docentes-active #corpo table.listagem.sigaa-ux-docentes-grid-table span.pagina a.sigaa-ux-docente-profile-btn,
+html[data-sigaa-ux-theme="dark"] body.sigaa-ux-public-docentes-active .sigaa-ux-docente-caption-icon,
+html[data-sigaa-ux-theme="dark"] body.sigaa-ux-public-docentes-active .sigaa-ux-docente-dept-icon,
+html[data-sigaa-ux-theme="dark"] body.sigaa-ux-public-docentes-active .sigaa-ux-docente-link-icon,
+html[data-sigaa-ux-theme="dark"] body.sigaa-ux-public-docentes-active .sigaa-ux-docente-link-arrow,
+html[data-sigaa-ux-theme="dark"] body.sigaa-ux-public-docentes-active .sigaa-ux-docente-avatar-fallback {
+  color: #ffffff !important;
+}
+
+html[data-sigaa-ux-theme="dark"] body.sigaa-ux-public-docentes-active #corpo table.listagem.sigaa-ux-docentes-grid-table > tbody > tr.sigaa-ux-docente-card {
+  background: var(--sigaa-ux-surface) !important;
+  border: 1px solid var(--sigaa-ux-line) !important;
+}
+
+html[data-sigaa-ux-theme="dark"] body.sigaa-ux-public-docentes-active #corpo table.listagem.sigaa-ux-docentes-grid-table > tbody > tr.sigaa-ux-docente-card:hover {
+  border-color: var(--sigaa-ux-brand-500) !important;
+  background: var(--sigaa-ux-surface-soft) !important;
+}
+
+html[data-sigaa-ux-theme="dark"] body.sigaa-ux-public-docentes-active #corpo table.listagem.sigaa-ux-docentes-grid-table span.pagina a.sigaa-ux-docente-profile-btn:hover {
+  border-color: var(--sigaa-ux-brand-500) !important;
+  background: var(--sigaa-ux-surface) !important;
+  color: #ffffff !important;
+}
+
+/* ── Alto Contraste (high-contrast) ─────────────────────────────────────── */
+html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-public-docentes-active #corpo table.listagem.sigaa-ux-docentes-grid-table > tbody > tr.sigaa-ux-docente-card {
+  background: #000000 !important;
+  border: 1px solid #ffffff !important;
+}
+
+html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-public-docentes-active #corpo table.listagem.sigaa-ux-docentes-grid-table > tbody > tr.sigaa-ux-docente-card:hover {
+  border-color: #ffd60a !important;
+  background: #0a0a0a !important;
+}
+
+html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-public-docentes-active #corpo table.listagem.sigaa-ux-docentes-grid-table span.pagina a.sigaa-ux-docente-profile-btn {
+  background: #000000 !important;
+  border-color: #ffd60a !important;
+  color: #ffd60a !important;
+}
+
+html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-public-docentes-active .sigaa-ux-docente-caption-icon,
+html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-public-docentes-active .sigaa-ux-docente-dept-icon,
+html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-public-docentes-active .sigaa-ux-docente-link-icon,
+html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-public-docentes-active .sigaa-ux-docente-link-arrow,
+html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-public-docentes-active .sigaa-ux-docente-avatar-fallback {
+  color: #ffffff !important;
+}

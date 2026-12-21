@@ -1,0 +1,1248 @@
+/* SIGAA MAIS — Portal Público · Portal de Departamento / Centro
+   Escopo: body.sigaa-ux-public-dept-portal-active */
+
+body.sigaa-ux-public-dept-portal-active .sigaa-ux-dept-layout {
+  display: grid !important;
+  grid-template-columns: 280px minmax(0, 1fr) !important;
+  align-items: start !important;
+  gap: var(--sigaa-ux-space-5) !important;
+  width: 100% !important;
+  max-width: 1200px !important;
+  margin: 0 auto !important;
+  padding: var(--sigaa-ux-space-5) clamp(14px, 3vw, 32px) var(--sigaa-ux-space-6) !important;
+  background: transparent !important;
+  box-sizing: border-box !important;
+}
+
+/* ── Barra lateral (#colEsq) ────────────────────────────────────────────── */
+body.sigaa-ux-public-dept-portal-active #colEsq {
+  position: static !important;
+  float: none !important;
+  width: 100% !important;
+  min-width: 0 !important;
+  margin: 0 !important;
+  padding: var(--sigaa-ux-space-4) !important;
+  border: 1px solid var(--sigaa-ux-line) !important;
+  border-radius: var(--sigaa-ux-radius-lg) !important;
+  background: var(--sigaa-ux-surface) !important;
+  background-image: none !important;
+  box-shadow: var(--sigaa-ux-shadow-sm) !important;
+  box-sizing: border-box !important;
+}
+
+body.sigaa-ux-public-dept-portal-active #colEsq > br {
+  display: none !important;
+}
+
+body.sigaa-ux-public-dept-portal-active #colEsq #logo,
+body.sigaa-ux-public-dept-portal-active #colEsq #logo p,
+body.sigaa-ux-public-dept-portal-active #colEsq #logo p span,
+body.sigaa-ux-public-dept-portal-active #colEsq #logo a {
+  background: transparent !important;
+  background-color: transparent !important;
+  background-image: none !important;
+  border: 0 !important;
+  padding: 0 !important;
+  margin: 0 !important;
+  width: auto !important;
+  height: auto !important;
+  float: none !important;
+  box-shadow: none !important;
+}
+
+body.sigaa-ux-public-dept-portal-active #colEsq #logo {
+  display: flex !important;
+  justify-content: center !important;
+  margin: 0 0 var(--sigaa-ux-space-3) !important;
+}
+
+body.sigaa-ux-public-dept-portal-active .sigaa-ux-dept-logo-img {
+  display: block !important;
+  width: 84px !important;
+  height: 84px !important;
+  object-fit: contain !important;
+  background: transparent !important;
+  border: 0 !important;
+}
+
+body.sigaa-ux-public-dept-portal-active #colEsq form {
+  display: flex !important;
+  flex-direction: column !important;
+  gap: var(--sigaa-ux-space-3) !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  background: transparent !important;
+  border: 0 !important;
+}
+
+body.sigaa-ux-public-dept-portal-active #colEsq #menu-pri,
+body.sigaa-ux-public-dept-portal-active #colEsq #menu-opcoes,
+body.sigaa-ux-public-dept-portal-active #colEsq #home-link {
+  margin: 0 !important;
+  padding: 0 !important;
+  border: 0 !important;
+  background: transparent !important;
+  background-image: none !important;
+  width: 100% !important;
+}
+
+body.sigaa-ux-public-dept-portal-active #colEsq #menu-pri ul,
+body.sigaa-ux-public-dept-portal-active #colEsq #menu-opcoes ul {
+  display: flex !important;
+  flex-direction: column !important;
+  gap: 4px !important;
+  margin: 0 !important;
+  padding: var(--sigaa-ux-space-3) 0 0 !important;
+  border: 0 !important;
+  border-top: 1px solid var(--sigaa-ux-line) !important;
+  list-style: none !important;
+  background: transparent !important;
+}
+
+body.sigaa-ux-public-dept-portal-active #colEsq #menu-opcoes ul li.titulo {
+  margin: 0 0 2px !important;
+  padding: 0 10px !important;
+  border: 0 !important;
+  background: transparent !important;
+  font-family: var(--sigaa-ux-font) !important;
+  font-size: var(--sigaa-ux-size-xs) !important;
+  font-weight: 700 !important;
+  color: var(--sigaa-ux-muted) !important;
+  text-transform: uppercase !important;
+  letter-spacing: 0.03em !important;
+}
+
+body.sigaa-ux-public-dept-portal-active #colEsq #menu-opcoes ul li.pe {
+  display: none !important;
+}
+
+body.sigaa-ux-public-dept-portal-active #colEsq #menu-pri ul li,
+body.sigaa-ux-public-dept-portal-active #colEsq #menu-opcoes ul li {
+  display: block !important;
+  float: none !important;
+  width: 100% !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  border: 0 !important;
+  background: transparent !important;
+  background-color: transparent !important;
+  background-image: none !important;
+  box-shadow: none !important;
+}
+
+body.sigaa-ux-public-dept-portal-active #colEsq #menu-pri ul li a,
+body.sigaa-ux-public-dept-portal-active #colEsq #menu-opcoes ul li a,
+body.sigaa-ux-public-dept-portal-active #colEsq #home-link a {
+  display: flex !important;
+  align-items: center !important;
+  gap: 10px !important;
+  float: none !important;
+  width: 100% !important;
+  min-height: 38px !important;
+  margin: 0 !important;
+  padding: 8px 12px !important;
+  border: 0 !important;
+  border-radius: var(--sigaa-ux-radius-md) !important;
+  background: transparent !important;
+  background-image: none !important;
+  color: var(--sigaa-ux-ink) !important;
+  font-family: var(--sigaa-ux-font) !important;
+  font-size: var(--sigaa-ux-size-base) !important;
+  font-weight: 600 !important;
+  line-height: 1.3 !important;
+  text-decoration: none !important;
+  box-sizing: border-box !important;
+  transition: background-color 140ms ease, color 140ms ease !important;
+}
+
+body.sigaa-ux-public-dept-portal-active #colEsq #menu-pri ul li a:hover,
+body.sigaa-ux-public-dept-portal-active #colEsq #menu-opcoes ul li a:hover {
+  background: var(--sigaa-ux-surface-soft) !important;
+  text-decoration: none !important;
+}
+
+body.sigaa-ux-public-dept-portal-active #colEsq #menu-pri ul li.is-current a {
+  background: var(--sigaa-ux-brand-950) !important;
+  color: #ffffff !important;
+}
+
+body.sigaa-ux-public-dept-portal-active #colEsq #home-link a {
+  justify-content: center !important;
+  border: 1px solid var(--sigaa-ux-line) !important;
+  background: var(--sigaa-ux-surface-soft) !important;
+}
+
+body.sigaa-ux-public-dept-portal-active #colEsq #home-link a:hover {
+  border-color: var(--sigaa-ux-brand-200) !important;
+  background: var(--sigaa-ux-brand-50) !important;
+}
+
+body.sigaa-ux-public-dept-portal-active .sigaa-ux-dept-menu-icon,
+body.sigaa-ux-public-dept-portal-active .sigaa-ux-dept-home-icon {
+  display: inline-flex !important;
+  width: 16px !important;
+  height: 16px !important;
+  flex: 0 0 16px !important;
+  color: var(--sigaa-ux-brand-700) !important;
+}
+
+body.sigaa-ux-public-dept-portal-active #colEsq #menu-pri ul li.is-current .sigaa-ux-dept-menu-icon {
+  color: #ffffff !important;
+}
+
+body.sigaa-ux-public-dept-portal-active .sigaa-ux-dept-menu-icon svg,
+body.sigaa-ux-public-dept-portal-active .sigaa-ux-dept-home-icon svg {
+  width: 16px !important;
+  height: 16px !important;
+  fill: none !important;
+  stroke: currentColor !important;
+  stroke-width: 1.8 !important;
+}
+
+/* ── Coluna de conteúdo (#colDir) ───────────────────────────────────────── */
+body.sigaa-ux-public-dept-portal-active #container #colDir,
+body.sigaa-ux-public-dept-portal-active #colDir {
+  display: flex !important;
+  flex-direction: column !important;
+  align-items: stretch !important;
+  gap: var(--sigaa-ux-space-4) !important;
+  float: none !important;
+  width: 100% !important;
+  min-width: 0 !important;
+  max-width: 100% !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  background: transparent !important;
+  border: 0 !important;
+  box-sizing: border-box !important;
+}
+
+body.sigaa-ux-public-dept-portal-active #container #colDir > #colDirTop,
+body.sigaa-ux-public-dept-portal-active #container #colDir #colDirTop,
+body.sigaa-ux-public-dept-portal-active #colDir #colDirTop {
+  display: block !important;
+  align-self: stretch !important;
+  float: none !important;
+  position: static !important;
+  width: 100% !important;
+  min-width: 0 !important;
+  max-width: 100% !important;
+  margin: 0 !important;
+  padding: var(--sigaa-ux-space-4) var(--sigaa-ux-space-5) !important;
+  border: 1px solid var(--sigaa-ux-line) !important;
+  border-radius: var(--sigaa-ux-radius-md) !important;
+  background: var(--sigaa-ux-surface) !important;
+  background-image: none !important;
+  box-shadow: var(--sigaa-ux-shadow-sm) !important;
+  box-sizing: border-box !important;
+  text-align: left !important;
+}
+
+body.sigaa-ux-public-dept-portal-active #colDir #colDirTop h1,
+body.sigaa-ux-public-dept-portal-active #colDir #colDirTop h2,
+body.sigaa-ux-public-dept-portal-active #colDir #colDirTop > a {
+  float: none !important;
+  position: static !important;
+  width: auto !important;
+  margin-left: 0 !important;
+  margin-right: 0 !important;
+  text-align: left !important;
+}
+
+body.sigaa-ux-public-dept-portal-active #colDir #colDirTop span.flags {
+  display: none !important;
+}
+
+body.sigaa-ux-public-dept-portal-active #colDir #colDirTop h1 {
+  margin: 0 0 2px !important;
+  padding: 0 !important;
+  border: 0 !important;
+  background: transparent !important;
+  font-family: var(--sigaa-ux-font) !important;
+  font-size: var(--sigaa-ux-size-lg) !important;
+  font-weight: 700 !important;
+  color: var(--sigaa-ux-ink) !important;
+}
+
+body.sigaa-ux-public-dept-portal-active #colDir #colDirTop h2 {
+  margin: 0 0 6px !important;
+  padding: 0 !important;
+  border: 0 !important;
+  background: transparent !important;
+  font-family: var(--sigaa-ux-font) !important;
+  font-size: var(--sigaa-ux-size-md) !important;
+  font-weight: 600 !important;
+  color: var(--sigaa-ux-ink) !important;
+}
+
+body.sigaa-ux-public-dept-portal-active #colDir #colDirTop > a {
+  display: inline-flex !important;
+  align-items: center !important;
+  gap: 8px !important;
+  color: var(--sigaa-ux-muted) !important;
+  font-family: var(--sigaa-ux-font) !important;
+  font-size: var(--sigaa-ux-size-sm) !important;
+  font-weight: 600 !important;
+  text-decoration: none !important;
+}
+
+body.sigaa-ux-public-dept-portal-active #colDir #colDirTop > a:hover {
+  text-decoration: underline !important;
+}
+
+body.sigaa-ux-public-dept-portal-active .sigaa-ux-dept-top-icon {
+  display: inline-flex !important;
+  width: 15px !important;
+  height: 15px !important;
+  flex: 0 0 15px !important;
+  color: var(--sigaa-ux-brand-700) !important;
+}
+
+body.sigaa-ux-public-dept-portal-active .sigaa-ux-dept-top-icon svg {
+  width: 15px !important;
+  height: 15px !important;
+  fill: none !important;
+  stroke: currentColor !important;
+  stroke-width: 1.8 !important;
+}
+
+body.sigaa-ux-public-dept-portal-active #colDir #colDirCorpo {
+  float: none !important;
+  width: 100% !important;
+  max-width: 100% !important;
+  margin: 0 !important;
+  padding: var(--sigaa-ux-space-4) var(--sigaa-ux-space-5) !important;
+  border: 1px solid var(--sigaa-ux-line) !important;
+  border-radius: var(--sigaa-ux-radius-md) !important;
+  background: var(--sigaa-ux-surface) !important;
+  background-image: none !important;
+  box-shadow: var(--sigaa-ux-shadow-sm) !important;
+  box-sizing: border-box !important;
+}
+
+body.sigaa-ux-public-dept-portal-active #colDir #colDirCorpo > br {
+  display: none !important;
+}
+
+body.sigaa-ux-public-dept-portal-active #colDir #colDirCorpo h1,
+body.sigaa-ux-public-dept-portal-active #colDir #colDirCorpo h2,
+body.sigaa-ux-public-dept-portal-active #colDir #colDirCorpo #titulo h1 {
+  display: flex !important;
+  align-items: center !important;
+  gap: 8px !important;
+  margin: 0 0 var(--sigaa-ux-space-3) !important;
+  padding: 0 0 var(--sigaa-ux-space-2) !important;
+  border: 0 !important;
+  border-bottom: 1px solid var(--sigaa-ux-line) !important;
+  border-radius: 0 !important;
+  background: transparent !important;
+  background-color: transparent !important;
+  background-image: none !important;
+  box-shadow: none !important;
+  font-family: var(--sigaa-ux-font) !important;
+  font-size: var(--sigaa-ux-size-md) !important;
+  font-weight: 700 !important;
+  font-style: normal !important;
+  color: var(--sigaa-ux-ink) !important;
+}
+
+body.sigaa-ux-public-dept-portal-active #colDir #colDirCorpo #titulo {
+  margin: var(--sigaa-ux-space-4) 0 0 !important;
+  padding: 0 !important;
+  border: 0 !important;
+  background: transparent !important;
+}
+
+body.sigaa-ux-public-dept-portal-active .sigaa-ux-dept-sec-icon {
+  display: inline-flex !important;
+  width: 18px !important;
+  height: 18px !important;
+  flex: 0 0 18px !important;
+  color: var(--sigaa-ux-brand-700) !important;
+}
+
+body.sigaa-ux-public-dept-portal-active .sigaa-ux-dept-sec-icon svg {
+  width: 18px !important;
+  height: 18px !important;
+  fill: none !important;
+  stroke: currentColor !important;
+  stroke-width: 1.8 !important;
+}
+
+body.sigaa-ux-public-dept-portal-active #colDir #noticiasDestaque,
+body.sigaa-ux-public-dept-portal-active #colDir #noticiasDestaque tbody,
+body.sigaa-ux-public-dept-portal-active #colDir #noticiasDestaque tr,
+body.sigaa-ux-public-dept-portal-active #colDir #noticiasDestaque td,
+body.sigaa-ux-public-dept-portal-active #colDir #noticiasDestaque td a {
+  background: transparent !important;
+  background-color: transparent !important;
+  background-image: none !important;
+  border: 0 !important;
+  box-shadow: none !important;
+  color: var(--sigaa-ux-ink) !important;
+  font-family: var(--sigaa-ux-font) !important;
+  font-size: var(--sigaa-ux-size-base) !important;
+}
+
+body.sigaa-ux-public-dept-portal-active #colDir #noticiasDestaque {
+  width: 100% !important;
+  margin: 0 !important;
+  border-collapse: collapse !important;
+}
+
+body.sigaa-ux-public-dept-portal-active #colDir #noticiasDestaque td:not(.vazio) {
+  padding: 8px 4px !important;
+  border-bottom: 1px solid var(--sigaa-ux-line) !important;
+  vertical-align: middle !important;
+  line-height: 1.45 !important;
+}
+
+body.sigaa-ux-public-dept-portal-active #colDir #noticiasDestaque tr:last-child td {
+  border-bottom: 0 !important;
+}
+
+body.sigaa-ux-public-dept-portal-active #colDir #noticiasDestaque td a:hover {
+  text-decoration: underline !important;
+}
+
+body.sigaa-ux-public-dept-portal-active #colDir #noticiasDestaque .data,
+body.sigaa-ux-public-dept-portal-active #colDir #noticiasDestaque span.data {
+  color: var(--sigaa-ux-muted) !important;
+  font-size: var(--sigaa-ux-size-sm) !important;
+  font-weight: 600 !important;
+}
+
+body.sigaa-ux-public-dept-portal-active .sigaa-ux-dept-news-icon {
+  display: inline-flex !important;
+  width: 15px !important;
+  height: 15px !important;
+  margin-right: 6px !important;
+  vertical-align: -2px !important;
+  color: var(--sigaa-ux-muted) !important;
+}
+
+body.sigaa-ux-public-dept-portal-active .sigaa-ux-dept-news-icon svg {
+  width: 15px !important;
+  height: 15px !important;
+  fill: none !important;
+  stroke: currentColor !important;
+  stroke-width: 1.8 !important;
+}
+
+body.sigaa-ux-public-dept-portal-active #colDir #noticiasDestaque a.sigaa-ux-dept-news-more {
+  display: inline-flex !important;
+  align-items: center !important;
+  gap: 4px !important;
+  color: var(--sigaa-ux-brand-950) !important;
+  font-weight: 600 !important;
+  text-decoration: none !important;
+}
+
+body.sigaa-ux-public-dept-portal-active .sigaa-ux-dept-news-more-icon {
+  display: inline-flex !important;
+  width: 15px !important;
+  height: 15px !important;
+}
+
+body.sigaa-ux-public-dept-portal-active .sigaa-ux-dept-news-more-icon svg {
+  width: 15px !important;
+  height: 15px !important;
+  fill: none !important;
+  stroke: currentColor !important;
+  stroke-width: 1.8 !important;
+}
+
+body.sigaa-ux-public-dept-portal-active #colDir .vazio {
+  display: flex !important;
+  align-items: center !important;
+  gap: 8px !important;
+  margin: 0 !important;
+  padding: var(--sigaa-ux-space-3) !important;
+  border: 0 !important;
+  border-radius: var(--sigaa-ux-radius-sm) !important;
+  background: var(--sigaa-ux-surface-soft) !important;
+  font-family: var(--sigaa-ux-font) !important;
+  font-size: var(--sigaa-ux-size-base) !important;
+  font-style: normal !important;
+  color: var(--sigaa-ux-muted) !important;
+  box-sizing: border-box !important;
+}
+
+body.sigaa-ux-public-dept-portal-active .sigaa-ux-dept-empty-icon {
+  display: inline-flex !important;
+  width: 16px !important;
+  height: 16px !important;
+  flex: 0 0 16px !important;
+}
+
+body.sigaa-ux-public-dept-portal-active .sigaa-ux-dept-empty-icon svg {
+  width: 16px !important;
+  height: 16px !important;
+  fill: none !important;
+  stroke: currentColor !important;
+  stroke-width: 1.8 !important;
+}
+
+/* Lista de definição (Chefia, Telefone, Endereço) */
+body.sigaa-ux-public-dept-portal-active #colDir #colDirCorpo dl {
+  display: grid !important;
+  grid-template-columns: 190px minmax(0, 1fr) !important;
+  gap: 8px 16px !important;
+  margin: var(--sigaa-ux-space-3) 0 0 !important;
+  padding: var(--sigaa-ux-space-3) 0 0 !important;
+  border: 0 !important;
+  border-top: 1px solid var(--sigaa-ux-line) !important;
+  background: transparent !important;
+}
+
+body.sigaa-ux-public-dept-portal-active #colDir #colDirCorpo dt {
+  margin: 0 !important;
+  padding: 0 !important;
+  background: transparent !important;
+  border: 0 !important;
+  font-family: var(--sigaa-ux-font) !important;
+  font-size: var(--sigaa-ux-size-sm) !important;
+  font-weight: 600 !important;
+  color: var(--sigaa-ux-muted) !important;
+}
+
+body.sigaa-ux-public-dept-portal-active #colDir #colDirCorpo dd {
+  margin: 0 !important;
+  padding: 0 !important;
+  background: transparent !important;
+  background-color: transparent !important;
+  background-image: none !important;
+  border: 0 !important;
+  font-family: var(--sigaa-ux-font) !important;
+  font-size: var(--sigaa-ux-size-base) !important;
+  color: var(--sigaa-ux-ink) !important;
+  word-break: break-word !important;
+}
+
+/* Botão Voltar */
+body.sigaa-ux-public-dept-portal-active .sigaa-ux-dept-back-wrap {
+  display: flex !important;
+  justify-content: center !important;
+  margin: var(--sigaa-ux-space-5) 0 0 !important;
+}
+
+body.sigaa-ux-public-dept-portal-active .sigaa-ux-dept-back-link {
+  display: inline-flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  gap: 8px !important;
+  min-height: 40px !important;
+  padding: 8px 18px !important;
+  border: 1px solid var(--sigaa-ux-line) !important;
+  border-radius: var(--sigaa-ux-radius-md) !important;
+  background: var(--sigaa-ux-surface) !important;
+  color: var(--sigaa-ux-ink) !important;
+  font-family: var(--sigaa-ux-font) !important;
+  font-size: var(--sigaa-ux-size-base) !important;
+  font-weight: 600 !important;
+  text-decoration: none !important;
+  box-sizing: border-box !important;
+}
+
+body.sigaa-ux-public-dept-portal-active .sigaa-ux-dept-back-link:hover {
+  background: var(--sigaa-ux-surface-soft) !important;
+  border-color: var(--sigaa-ux-brand-200) !important;
+  text-decoration: none !important;
+}
+
+body.sigaa-ux-public-dept-portal-active .sigaa-ux-dept-back-icon svg {
+  width: 16px !important;
+  height: 16px !important;
+  fill: none !important;
+  stroke: currentColor !important;
+  stroke-width: 1.8 !important;
+}
+
+/* ── Grade de Pessoas (#administrativo e #professores) ──────────────────── */
+body.sigaa-ux-public-dept-portal-active #administrativo,
+body.sigaa-ux-public-dept-portal-active #professores {
+  width: 100% !important;
+  min-width: 0 !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  background: transparent !important;
+  border: 0 !important;
+}
+
+body.sigaa-ux-public-dept-portal-active .sigaa-ux-dept-people-grid {
+  display: grid !important;
+  grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+  gap: var(--sigaa-ux-space-3) !important;
+  width: 100% !important;
+  margin: 0 !important;
+  padding: 0 !important;
+}
+
+body.sigaa-ux-public-dept-portal-active #professores h2,
+body.sigaa-ux-public-dept-portal-active #professores h3 {
+  margin: var(--sigaa-ux-space-4) 0 var(--sigaa-ux-space-3) !important;
+}
+
+body.sigaa-ux-public-dept-portal-active .sigaa-ux-dept-person-card {
+  display: block !important;
+  float: none !important;
+  width: 100% !important;
+  height: auto !important;
+  min-height: 0 !important;
+  max-height: none !important;
+  min-width: 0 !important;
+  margin: 0 !important;
+  padding: var(--sigaa-ux-space-3) !important;
+  border: 1px solid var(--sigaa-ux-line) !important;
+  border-radius: var(--sigaa-ux-radius-md) !important;
+  background: var(--sigaa-ux-surface-soft) !important;
+  background-image: none !important;
+  box-shadow: none !important;
+  box-sizing: border-box !important;
+  border-collapse: collapse !important;
+  overflow: visible !important;
+}
+
+body.sigaa-ux-public-dept-portal-active .sigaa-ux-dept-person-card tbody {
+  display: block !important;
+  width: 100% !important;
+  height: auto !important;
+  min-height: 0 !important;
+  max-height: none !important;
+  overflow: visible !important;
+  background: transparent !important;
+}
+
+body.sigaa-ux-public-dept-portal-active .sigaa-ux-dept-person-card tr {
+  display: flex !important;
+  align-items: flex-start !important;
+  gap: var(--sigaa-ux-space-3) !important;
+  width: 100% !important;
+  height: auto !important;
+  min-height: 0 !important;
+  max-height: none !important;
+  overflow: visible !important;
+  background: transparent !important;
+  border: 0 !important;
+}
+
+body.sigaa-ux-public-dept-portal-active .sigaa-ux-dept-person-card td {
+  height: auto !important;
+  min-height: 0 !important;
+  max-height: none !important;
+  padding: 0 !important;
+  border: 0 !important;
+  background: transparent !important;
+  background-color: transparent !important;
+  color: var(--sigaa-ux-ink) !important;
+  font-family: var(--sigaa-ux-font) !important;
+  font-size: var(--sigaa-ux-size-sm) !important;
+  line-height: 1.45 !important;
+  min-width: 0 !important;
+  word-break: break-word !important;
+  overflow: visible !important;
+}
+
+body.sigaa-ux-public-dept-portal-active .sigaa-ux-dept-person-card td br {
+  display: none !important;
+}
+
+body.sigaa-ux-public-dept-portal-active .sigaa-ux-dept-person-card td.foto,
+body.sigaa-ux-public-dept-portal-active .sigaa-ux-dept-person-card tr:first-child > td:first-child:has(.sigaa-ux-dept-person-photo),
+body.sigaa-ux-public-dept-portal-active .sigaa-ux-dept-person-card tr:first-child > td:first-child:has(.sigaa-ux-dept-avatar-fallback) {
+  flex: 0 0 60px !important;
+  width: 60px !important;
+}
+
+body.sigaa-ux-public-dept-portal-active .sigaa-ux-dept-person-card td:not(.foto) {
+  flex: 1 1 auto !important;
+}
+
+body.sigaa-ux-public-dept-portal-active .sigaa-ux-dept-person-photo {
+  display: block !important;
+  width: 60px !important;
+  height: 60px !important;
+  object-fit: cover !important;
+  border-radius: var(--sigaa-ux-radius-md) !important;
+  border: 1px solid var(--sigaa-ux-line) !important;
+  background: var(--sigaa-ux-surface) !important;
+}
+
+body.sigaa-ux-public-dept-portal-active .sigaa-ux-dept-avatar-fallback {
+  display: inline-flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  width: 60px !important;
+  height: 60px !important;
+  border-radius: var(--sigaa-ux-radius-md) !important;
+  border: 1px solid var(--sigaa-ux-line) !important;
+  background: var(--sigaa-ux-surface) !important;
+  color: var(--sigaa-ux-muted) !important;
+  box-sizing: border-box !important;
+}
+
+body.sigaa-ux-public-dept-portal-active .sigaa-ux-dept-avatar-icon svg {
+  width: 26px !important;
+  height: 26px !important;
+  fill: none !important;
+  stroke: currentColor !important;
+  stroke-width: 1.8 !important;
+}
+
+body.sigaa-ux-public-dept-portal-active .sigaa-ux-dept-person-card span.nome {
+  position: static !important;
+  float: none !important;
+  width: auto !important;
+  height: auto !important;
+  display: block !important;
+  margin: 0 0 2px !important;
+  font-family: var(--sigaa-ux-font) !important;
+  font-size: var(--sigaa-ux-size-base) !important;
+  font-weight: 700 !important;
+  color: var(--sigaa-ux-ink) !important;
+}
+
+body.sigaa-ux-public-dept-portal-active .sigaa-ux-dept-person-card span.categoria,
+body.sigaa-ux-public-dept-portal-active .sigaa-ux-dept-person-card span.cargo,
+body.sigaa-ux-public-dept-portal-active .sigaa-ux-dept-person-card span.formacao,
+body.sigaa-ux-public-dept-portal-active .sigaa-ux-dept-person-card span.departamento,
+body.sigaa-ux-public-dept-portal-active .sigaa-ux-dept-person-card span.sala,
+body.sigaa-ux-public-dept-portal-active .sigaa-ux-dept-person-card span.telefone {
+  position: static !important;
+  float: none !important;
+  width: auto !important;
+  height: auto !important;
+  display: block !important;
+  color: var(--sigaa-ux-muted) !important;
+  font-family: var(--sigaa-ux-font) !important;
+  font-size: var(--sigaa-ux-size-sm) !important;
+}
+
+body.sigaa-ux-public-dept-portal-active .sigaa-ux-dept-person-card span.email,
+body.sigaa-ux-public-dept-portal-active .sigaa-ux-dept-person-card span.enderecoLattes,
+body.sigaa-ux-public-dept-portal-active .sigaa-ux-dept-person-card span.pagina {
+  position: static !important;
+  float: none !important;
+  width: auto !important;
+  height: auto !important;
+  display: inline-flex !important;
+  margin: 6px 6px 0 0 !important;
+  padding: 0 !important;
+  background: transparent !important;
+  background-image: none !important;
+}
+
+body.sigaa-ux-public-dept-portal-active #container #colDirCorpo .sigaa-ux-dept-person-link {
+  display: inline-flex !important;
+  align-items: center !important;
+  gap: 6px !important;
+  min-height: 36px !important;
+  padding: 4px 10px !important;
+  border: 1px solid var(--sigaa-ux-line) !important;
+  border-radius: var(--sigaa-ux-radius-sm) !important;
+  background: var(--sigaa-ux-surface) !important;
+  background-image: none !important;
+  color: var(--sigaa-ux-ink) !important;
+  font-family: var(--sigaa-ux-font) !important;
+  font-size: var(--sigaa-ux-size-sm) !important;
+  font-weight: 600 !important;
+  text-decoration: none !important;
+  box-sizing: border-box !important;
+  transition: background-color 140ms ease, border-color 140ms ease !important;
+}
+
+body.sigaa-ux-public-dept-portal-active #container #colDirCorpo .sigaa-ux-dept-person-link:hover {
+  background: var(--sigaa-ux-brand-50) !important;
+  border-color: var(--sigaa-ux-brand-200) !important;
+  text-decoration: none !important;
+}
+
+body.sigaa-ux-public-dept-portal-active .sigaa-ux-dept-person-link-icon {
+  display: inline-flex !important;
+  width: 14px !important;
+  height: 14px !important;
+  flex: 0 0 14px !important;
+  color: var(--sigaa-ux-brand-700) !important;
+}
+
+body.sigaa-ux-public-dept-portal-active .sigaa-ux-dept-person-link-icon svg {
+  width: 14px !important;
+  height: 14px !important;
+  fill: none !important;
+  stroke: currentColor !important;
+  stroke-width: 1.8 !important;
+}
+
+/* ── Legendas e tabelas de listagem (componentes, extensão, pesquisa) ───── */
+body.sigaa-ux-public-dept-portal-active .sigaa-ux-dept-summary {
+  margin: var(--sigaa-ux-space-3) 0 0 !important;
+  padding: 0 !important;
+  text-align: center !important;
+  font-family: var(--sigaa-ux-font) !important;
+  font-size: var(--sigaa-ux-size-sm) !important;
+  font-weight: 600 !important;
+  color: var(--sigaa-ux-muted) !important;
+  background: transparent !important;
+  border: 0 !important;
+}
+
+body.sigaa-ux-public-dept-portal-active .sigaa-ux-dept-legend {
+  display: flex !important;
+  flex-wrap: wrap !important;
+  align-items: center !important;
+  gap: 8px 16px !important;
+  margin: 0 0 var(--sigaa-ux-space-3) !important;
+  padding: 10px 14px !important;
+  border: 1px solid var(--sigaa-ux-line) !important;
+  border-radius: var(--sigaa-ux-radius-md) !important;
+  background: var(--sigaa-ux-surface-soft) !important;
+  box-sizing: border-box !important;
+}
+
+body.sigaa-ux-public-dept-portal-active .sigaa-ux-dept-legend-item {
+  display: inline-flex !important;
+  align-items: center !important;
+  gap: 8px !important;
+  font-family: var(--sigaa-ux-font) !important;
+  font-size: var(--sigaa-ux-size-sm) !important;
+  font-weight: 600 !important;
+  color: var(--sigaa-ux-muted) !important;
+}
+
+body.sigaa-ux-public-dept-portal-active .sigaa-ux-dept-legend-icon {
+  display: inline-flex !important;
+  width: 16px !important;
+  height: 16px !important;
+  flex: 0 0 16px !important;
+  color: var(--sigaa-ux-brand-700) !important;
+}
+
+body.sigaa-ux-public-dept-portal-active .sigaa-ux-dept-legend-icon svg {
+  width: 16px !important;
+  height: 16px !important;
+  fill: none !important;
+  stroke: currentColor !important;
+  stroke-width: 1.8 !important;
+}
+
+body.sigaa-ux-public-dept-portal-active .sigaa-ux-dept-table-wrap {
+  margin: 0 0 var(--sigaa-ux-space-4) !important;
+  border: 1px solid var(--sigaa-ux-line) !important;
+  border-radius: var(--sigaa-ux-radius-md) !important;
+  background: var(--sigaa-ux-surface) !important;
+  box-shadow: none !important;
+  overflow-x: auto !important;
+}
+
+body.sigaa-ux-public-dept-portal-active #container #colDirCorpo table.sigaa-ux-dept-data-table {
+  width: 100% !important;
+  margin: 0 !important;
+  border: 0 !important;
+  border-collapse: collapse !important;
+  background: transparent !important;
+}
+
+body.sigaa-ux-public-dept-portal-active #container #colDirCorpo table.sigaa-ux-dept-data-table caption {
+  padding: 10px 14px !important;
+  background: var(--sigaa-ux-brand-950) !important;
+  background-image: none !important;
+  color: #ffffff !important;
+  border: 0 !important;
+  font-family: var(--sigaa-ux-font) !important;
+  font-size: var(--sigaa-ux-size-sm) !important;
+  font-weight: 700 !important;
+  text-transform: uppercase !important;
+  letter-spacing: 0.03em !important;
+  text-align: left !important;
+}
+
+body.sigaa-ux-public-dept-portal-active #container #colDirCorpo table.sigaa-ux-dept-data-table thead th,
+body.sigaa-ux-public-dept-portal-active #container #colDirCorpo table.sigaa-ux-dept-data-table thead td {
+  padding: 10px 12px !important;
+  border: 0 !important;
+  border-bottom: 1px solid var(--sigaa-ux-line) !important;
+  background: var(--sigaa-ux-surface-soft) !important;
+  background-image: none !important;
+  color: var(--sigaa-ux-ink) !important;
+  font-family: var(--sigaa-ux-font) !important;
+  font-size: var(--sigaa-ux-size-sm) !important;
+  font-weight: 700 !important;
+  text-align: left !important;
+}
+
+body.sigaa-ux-public-dept-portal-active #container #colDirCorpo table.sigaa-ux-dept-data-table tbody,
+body.sigaa-ux-public-dept-portal-active #container #colDirCorpo table.sigaa-ux-dept-data-table tbody tr,
+body.sigaa-ux-public-dept-portal-active #container #colDirCorpo table.sigaa-ux-dept-data-table tbody tr.linhaPar,
+body.sigaa-ux-public-dept-portal-active #container #colDirCorpo table.sigaa-ux-dept-data-table tbody tr.linhaImpar,
+body.sigaa-ux-public-dept-portal-active #container #colDirCorpo table.sigaa-ux-dept-data-table tbody td,
+body.sigaa-ux-public-dept-portal-active #container #colDirCorpo table.sigaa-ux-dept-data-table tbody tr.linhaPar td,
+body.sigaa-ux-public-dept-portal-active #container #colDirCorpo table.sigaa-ux-dept-data-table tbody tr.linhaImpar td {
+  background: transparent !important;
+  background-color: transparent !important;
+  background-image: none !important;
+}
+
+body.sigaa-ux-public-dept-portal-active #container #colDirCorpo table.sigaa-ux-dept-data-table tbody td {
+  padding: 10px 12px !important;
+  border: 0 !important;
+  border-bottom: 1px solid var(--sigaa-ux-line) !important;
+  color: var(--sigaa-ux-ink) !important;
+  font-family: var(--sigaa-ux-font) !important;
+  font-size: var(--sigaa-ux-size-base) !important;
+  vertical-align: middle !important;
+}
+
+body.sigaa-ux-public-dept-portal-active #container #colDirCorpo table.sigaa-ux-dept-data-table tbody tr.sigaa-ux-dept-group-row td {
+  background: var(--sigaa-ux-surface-soft) !important;
+  background-color: var(--sigaa-ux-surface-soft) !important;
+  color: var(--sigaa-ux-ink) !important;
+  font-weight: 700 !important;
+}
+
+body.sigaa-ux-public-dept-portal-active #container #colDirCorpo table.sigaa-ux-dept-data-table tbody tr:last-child td {
+  border-bottom: 0 !important;
+}
+
+body.sigaa-ux-public-dept-portal-active #container #colDirCorpo table.sigaa-ux-dept-data-table tbody tr.sigaa-ux-dept-spacer-row {
+  display: none !important;
+}
+
+body.sigaa-ux-public-dept-portal-active #container #colDirCorpo table.sigaa-ux-dept-data-table td.cod,
+body.sigaa-ux-public-dept-portal-active #container #colDirCorpo table.sigaa-ux-dept-data-table td.ch {
+  white-space: nowrap !important;
+}
+
+body.sigaa-ux-public-dept-portal-active #container #colDirCorpo table.sigaa-ux-dept-data-table td.sigaa-ux-dept-action-cell {
+  width: 48px !important;
+  text-align: center !important;
+}
+
+body.sigaa-ux-public-dept-portal-active #container #colDirCorpo .sigaa-ux-dept-action-btn {
+  display: inline-flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  width: 36px !important;
+  height: 36px !important;
+  padding: 0 !important;
+  border: 1px solid var(--sigaa-ux-line) !important;
+  border-radius: var(--sigaa-ux-radius-sm) !important;
+  background: var(--sigaa-ux-surface-soft) !important;
+  color: var(--sigaa-ux-brand-950) !important;
+  text-decoration: none !important;
+  box-sizing: border-box !important;
+}
+
+body.sigaa-ux-public-dept-portal-active #container #colDirCorpo .sigaa-ux-dept-action-btn:hover {
+  background: var(--sigaa-ux-brand-50) !important;
+  border-color: var(--sigaa-ux-brand-200) !important;
+}
+
+body.sigaa-ux-public-dept-portal-active .sigaa-ux-dept-action-icon svg {
+  width: 16px !important;
+  height: 16px !important;
+  fill: none !important;
+  stroke: currentColor !important;
+  stroke-width: 1.8 !important;
+}
+
+/* ── Responsivo Mobile (Barra fixa horizontal abaixo do header) ─────────── */
+@media (max-width: 900px) {
+  body.sigaa-ux-public-dept-portal-active .sigaa-ux-dept-layout {
+    grid-template-columns: 1fr !important;
+    gap: var(--sigaa-ux-space-4) !important;
+  }
+}
+
+@media (max-width: 768px) {
+  body.sigaa-ux-public-dept-portal-active .sigaa-ux-dept-layout {
+    padding: 0 14px var(--sigaa-ux-space-5) !important;
+    gap: var(--sigaa-ux-space-3) !important;
+  }
+
+  body.sigaa-ux-public-dept-portal-active #colEsq {
+    position: sticky !important;
+    top: 58px !important;
+    z-index: 100 !important;
+    width: calc(100% + 28px) !important;
+    margin: 0 -14px !important;
+    padding: 8px 14px !important;
+    border: 0 !important;
+    border-bottom: 1px solid var(--sigaa-ux-line) !important;
+    border-radius: 0 !important;
+    box-shadow: var(--sigaa-ux-shadow-sm) !important;
+    overflow-x: auto !important;
+    -webkit-overflow-scrolling: touch !important;
+    scrollbar-width: none !important;
+  }
+
+  body.sigaa-ux-public-dept-portal-active #colEsq::-webkit-scrollbar {
+    display: none !important;
+  }
+
+  body.sigaa-ux-public-dept-portal-active #colEsq #logo,
+  body.sigaa-ux-public-dept-portal-active #colEsq #menu-opcoes ul li.titulo,
+  body.sigaa-ux-public-dept-portal-active #colEsq #menu-opcoes ul li.pe {
+    display: none !important;
+  }
+
+  body.sigaa-ux-public-dept-portal-active #colEsq form {
+    flex-direction: row !important;
+    align-items: center !important;
+    gap: 6px !important;
+    width: max-content !important;
+  }
+
+  body.sigaa-ux-public-dept-portal-active #colEsq #menu-pri,
+  body.sigaa-ux-public-dept-portal-active #colEsq #menu-opcoes,
+  body.sigaa-ux-public-dept-portal-active #colEsq #home-link {
+    width: auto !important;
+    flex: 0 0 auto !important;
+  }
+
+  body.sigaa-ux-public-dept-portal-active #colEsq #menu-pri ul,
+  body.sigaa-ux-public-dept-portal-active #colEsq #menu-opcoes ul {
+    flex-direction: row !important;
+    flex-wrap: nowrap !important;
+    align-items: center !important;
+    gap: 6px !important;
+    padding: 0 !important;
+    border: 0 !important;
+  }
+
+  body.sigaa-ux-public-dept-portal-active #colEsq #menu-pri ul li a,
+  body.sigaa-ux-public-dept-portal-active #colEsq #menu-opcoes ul li a,
+  body.sigaa-ux-public-dept-portal-active #colEsq #home-link a {
+    min-height: 38px !important;
+    padding: 6px 12px !important;
+    border: 1px solid var(--sigaa-ux-line) !important;
+    font-size: var(--sigaa-ux-size-sm) !important;
+    white-space: nowrap !important;
+  }
+
+  body.sigaa-ux-public-dept-portal-active #colEsq #menu-pri ul li.is-current a {
+    border-color: var(--sigaa-ux-brand-950) !important;
+  }
+
+  body.sigaa-ux-public-dept-portal-active #colDir #colDirTop,
+  body.sigaa-ux-public-dept-portal-active #colDir #colDirCorpo {
+    padding: var(--sigaa-ux-space-3) var(--sigaa-ux-space-4) !important;
+  }
+
+  body.sigaa-ux-public-dept-portal-active #colDir #colDirCorpo dl {
+    grid-template-columns: 1fr !important;
+    gap: 4px !important;
+  }
+
+  body.sigaa-ux-public-dept-portal-active .sigaa-ux-dept-back-link {
+    width: 100% !important;
+    min-height: 44px !important;
+  }
+
+  /* Tabelas de listagem convertidas em cards no mobile */
+  body.sigaa-ux-public-dept-portal-active #container #colDirCorpo .sigaa-ux-table-scroll,
+  body.sigaa-ux-public-dept-portal-active #container #colDirCorpo .sigaa-ux-dept-table-wrap,
+  body.sigaa-ux-public-dept-portal-active #container #colDirCorpo table.sigaa-ux-dept-data-table,
+  body.sigaa-ux-public-dept-portal-active #container #colDirCorpo table.sigaa-ux-dept-data-table tbody {
+    display: block !important;
+    width: 100% !important;
+    background: transparent !important;
+    background-color: transparent !important;
+    border: 0 !important;
+    box-shadow: none !important;
+    overflow: visible !important;
+  }
+
+  body.sigaa-ux-public-dept-portal-active #container #colDirCorpo table.sigaa-ux-dept-data-table thead {
+    display: none !important;
+  }
+
+  body.sigaa-ux-public-dept-portal-active #container #colDirCorpo table.sigaa-ux-dept-data-table caption {
+    display: block !important;
+    width: 100% !important;
+    margin: 0 0 var(--sigaa-ux-space-3) !important;
+    border-radius: var(--sigaa-ux-radius-md) !important;
+    box-sizing: border-box !important;
+  }
+
+  body.sigaa-ux-public-dept-portal-active #container #colDirCorpo table.sigaa-ux-dept-data-table tbody tr:not(.sigaa-ux-dept-spacer-row) {
+    display: block !important;
+    width: 100% !important;
+    margin: 0 0 var(--sigaa-ux-space-3) !important;
+    padding: 12px 14px !important;
+    border: 1px solid var(--sigaa-ux-line) !important;
+    border-radius: var(--sigaa-ux-radius-md) !important;
+    background: var(--sigaa-ux-surface-soft) !important;
+    box-shadow: none !important;
+    box-sizing: border-box !important;
+  }
+
+  body.sigaa-ux-public-dept-portal-active #container #colDirCorpo table.sigaa-ux-dept-data-table tbody tr.sigaa-ux-dept-group-row {
+    padding: 10px 14px !important;
+    background: var(--sigaa-ux-surface) !important;
+  }
+
+  body.sigaa-ux-public-dept-portal-active #container #colDirCorpo table.sigaa-ux-dept-data-table tbody tr td,
+  body.sigaa-ux-public-dept-portal-active #container #colDirCorpo table.sigaa-ux-dept-data-table tbody tr.linhaPar td,
+  body.sigaa-ux-public-dept-portal-active #container #colDirCorpo table.sigaa-ux-dept-data-table tbody tr.linhaImpar td {
+    display: flex !important;
+    flex-direction: column !important;
+    gap: 2px !important;
+    width: 100% !important;
+    padding: 4px 0 !important;
+    background: transparent !important;
+    background-color: transparent !important;
+    border: 0 !important;
+    box-shadow: none !important;
+    text-align: left !important;
+    white-space: normal !important;
+    box-sizing: border-box !important;
+  }
+
+  body.sigaa-ux-public-dept-portal-active #container #colDirCorpo table.sigaa-ux-dept-data-table tbody tr td[data-label]::before {
+    content: attr(data-label);
+    font-family: var(--sigaa-ux-font) !important;
+    font-size: var(--sigaa-ux-size-xs) !important;
+    font-weight: 700 !important;
+    text-transform: uppercase !important;
+    letter-spacing: 0.03em !important;
+    color: var(--sigaa-ux-muted) !important;
+  }
+
+  body.sigaa-ux-public-dept-portal-active #container #colDirCorpo table.sigaa-ux-dept-data-table tbody tr td.sigaa-ux-dept-action-cell {
+    flex-direction: row !important;
+    justify-content: flex-end !important;
+    padding: 8px 0 0 !important;
+    margin-top: 4px !important;
+    border-top: 1px solid var(--sigaa-ux-line) !important;
+  }
+
+  body.sigaa-ux-public-dept-portal-active #container #colDirCorpo .sigaa-ux-dept-action-btn {
+    width: 44px !important;
+    height: 44px !important;
+  }
+
+  body.sigaa-ux-public-dept-portal-active #container #colDirCorpo .sigaa-ux-dept-person-link {
+    min-height: 40px !important;
+  }
+}
+
+@media (max-width: 640px) {
+  body.sigaa-ux-public-dept-portal-active .sigaa-ux-dept-people-grid {
+    grid-template-columns: 1fr !important;
+  }
+}
+
+/* ── Modo Escuro (dark) ─────────────────────────────────────────────────── */
+html[data-sigaa-ux-theme="dark"] body.sigaa-ux-public-dept-portal-active .sigaa-ux-dept-menu-icon {
+  color: var(--sigaa-ux-brand-500) !important;
+}
+
+html[data-sigaa-ux-theme="dark"] body.sigaa-ux-public-dept-portal-active #colDir #noticiasDestaque td,
+html[data-sigaa-ux-theme="dark"] body.sigaa-ux-public-dept-portal-active #colDir #noticiasDestaque td a,
+html[data-sigaa-ux-theme="dark"] body.sigaa-ux-public-dept-portal-active #colDir #noticiasDestaque a.sigaa-ux-dept-news-more {
+  color: #f2f3f5 !important;
+}
+
+html[data-sigaa-ux-theme="dark"] body.sigaa-ux-public-dept-portal-active #colEsq #menu-pri ul li.is-current .sigaa-ux-dept-menu-icon,
+html[data-sigaa-ux-theme="dark"] body.sigaa-ux-public-dept-portal-active .sigaa-ux-dept-home-icon,
+html[data-sigaa-ux-theme="dark"] body.sigaa-ux-public-dept-portal-active .sigaa-ux-dept-top-icon,
+html[data-sigaa-ux-theme="dark"] body.sigaa-ux-public-dept-portal-active .sigaa-ux-dept-sec-icon,
+html[data-sigaa-ux-theme="dark"] body.sigaa-ux-public-dept-portal-active .sigaa-ux-dept-empty-icon,
+html[data-sigaa-ux-theme="dark"] body.sigaa-ux-public-dept-portal-active .sigaa-ux-dept-news-icon,
+html[data-sigaa-ux-theme="dark"] body.sigaa-ux-public-dept-portal-active .sigaa-ux-dept-news-more-icon,
+html[data-sigaa-ux-theme="dark"] body.sigaa-ux-public-dept-portal-active .sigaa-ux-dept-back-icon,
+html[data-sigaa-ux-theme="dark"] body.sigaa-ux-public-dept-portal-active .sigaa-ux-dept-avatar-icon,
+html[data-sigaa-ux-theme="dark"] body.sigaa-ux-public-dept-portal-active .sigaa-ux-dept-person-link-icon,
+html[data-sigaa-ux-theme="dark"] body.sigaa-ux-public-dept-portal-active .sigaa-ux-dept-legend-icon,
+html[data-sigaa-ux-theme="dark"] body.sigaa-ux-public-dept-portal-active #container #colDirCorpo .sigaa-ux-dept-action-btn,
+html[data-sigaa-ux-theme="dark"] body.sigaa-ux-public-dept-portal-active #container #colDirCorpo .sigaa-ux-dept-action-icon,
+html[data-sigaa-ux-theme="dark"] body.sigaa-ux-public-dept-portal-active #container #colDirCorpo .sigaa-ux-dept-person-link {
+  color: #ffffff !important;
+}
+
+html[data-sigaa-ux-theme="dark"] body.sigaa-ux-public-dept-portal-active #colEsq #menu-pri ul li a:hover,
+html[data-sigaa-ux-theme="dark"] body.sigaa-ux-public-dept-portal-active #colEsq #menu-opcoes ul li a:hover,
+html[data-sigaa-ux-theme="dark"] body.sigaa-ux-public-dept-portal-active .sigaa-ux-dept-back-link:hover,
+html[data-sigaa-ux-theme="dark"] body.sigaa-ux-public-dept-portal-active #container #colDirCorpo .sigaa-ux-dept-person-link:hover,
+html[data-sigaa-ux-theme="dark"] body.sigaa-ux-public-dept-portal-active #container #colDirCorpo .sigaa-ux-dept-action-btn:hover {
+  background: var(--sigaa-ux-surface) !important;
+  border-color: var(--sigaa-ux-brand-500) !important;
+  color: #ffffff !important;
+}
+
+html[data-sigaa-ux-theme="dark"] body.sigaa-ux-public-dept-portal-active #colDir #colDirCorpo h1,
+html[data-sigaa-ux-theme="dark"] body.sigaa-ux-public-dept-portal-active #colDir #colDirCorpo h2,
+html[data-sigaa-ux-theme="dark"] body.sigaa-ux-public-dept-portal-active #colDir #colDirCorpo #titulo h1,
+html[data-sigaa-ux-theme="dark"] body.sigaa-ux-public-dept-portal-active #container #colDirCorpo table.sigaa-ux-dept-data-table tbody td {
+  color: #f2f3f5 !important;
+}
+
+/* ── Alto Contraste (high-contrast) ─────────────────────────────────────── */
+html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-public-dept-portal-active #colEsq,
+html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-public-dept-portal-active #colDir #colDirTop,
+html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-public-dept-portal-active #colDir #colDirCorpo,
+html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-public-dept-portal-active #colEsq #home-link a,
+html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-public-dept-portal-active .sigaa-ux-dept-back-link,
+html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-public-dept-portal-active .sigaa-ux-dept-person-card,
+html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-public-dept-portal-active .sigaa-ux-dept-avatar-fallback,
+html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-public-dept-portal-active #container #colDirCorpo .sigaa-ux-dept-person-link,
+html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-public-dept-portal-active .sigaa-ux-dept-legend,
+html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-public-dept-portal-active .sigaa-ux-dept-table-wrap,
+html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-public-dept-portal-active #container #colDirCorpo table.sigaa-ux-dept-data-table caption,
+html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-public-dept-portal-active #container #colDirCorpo table.sigaa-ux-dept-data-table thead th,
+html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-public-dept-portal-active #container #colDirCorpo table.sigaa-ux-dept-data-table tbody tr.sigaa-ux-dept-group-row td,
+html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-public-dept-portal-active #container #colDirCorpo .sigaa-ux-dept-action-btn {
+  background: #000000 !important;
+  border-color: #ffffff !important;
+  color: #ffffff !important;
+}
+
+html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-public-dept-portal-active .sigaa-ux-dept-menu-icon {
+  color: #ffd60a !important;
+}
+
+html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-public-dept-portal-active #colEsq #menu-pri ul li.is-current a {
+  background: #ffd60a !important;
+  border-color: #ffd60a !important;
+  color: #000000 !important;
+}
+
+html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-public-dept-portal-active #colEsq #menu-pri ul li.is-current .sigaa-ux-dept-menu-icon {
+  color: #000000 !important;
+}
+
+html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-public-dept-portal-active #container #colDirCorpo table.sigaa-ux-dept-data-table tbody tr:not(.sigaa-ux-dept-spacer-row) {
+  background: #000000 !important;
+  border-color: #ffffff !important;
+}
+
+html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-public-dept-portal-active #container #colDirCorpo table.sigaa-ux-dept-data-table tbody td a:not(.sigaa-ux-dept-action-btn),
+html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-public-dept-portal-active #colDir #noticiasDestaque a.sigaa-ux-dept-news-more {
+  color: #ffd60a !important;
+}
+
+html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-public-dept-portal-active .sigaa-ux-dept-home-icon,
+html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-public-dept-portal-active .sigaa-ux-dept-top-icon,
+html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-public-dept-portal-active .sigaa-ux-dept-sec-icon,
+html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-public-dept-portal-active .sigaa-ux-dept-empty-icon,
+html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-public-dept-portal-active .sigaa-ux-dept-news-icon,
+html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-public-dept-portal-active .sigaa-ux-dept-news-more-icon,
+html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-public-dept-portal-active .sigaa-ux-dept-back-icon,
+html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-public-dept-portal-active .sigaa-ux-dept-avatar-icon,
+html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-public-dept-portal-active .sigaa-ux-dept-person-link-icon,
+html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-public-dept-portal-active .sigaa-ux-dept-legend-icon,
+html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-public-dept-portal-active .sigaa-ux-dept-action-icon {
+  color: #ffffff !important;
+}
+
+html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-public-dept-portal-active #container #colDirCorpo .sigaa-ux-dept-person-link:hover,
+html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-public-dept-portal-active #container #colDirCorpo .sigaa-ux-dept-action-btn:hover {
+  background: #ffd60a !important;
+  border-color: #ffd60a !important;
+  color: #000000 !important;
+}
+
+html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-public-dept-portal-active #container #colDirCorpo .sigaa-ux-dept-person-link:hover .sigaa-ux-dept-person-link-icon,
+html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-public-dept-portal-active #container #colDirCorpo .sigaa-ux-dept-action-btn:hover .sigaa-ux-dept-action-icon {
+  color: #000000 !important;
+}

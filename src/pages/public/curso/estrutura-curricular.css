@@ -1,0 +1,405 @@
+/* SIGAA MAIS — Portal Público · Estrutura Curricular (Detalhes e Relatório)
+   Escopo: body.sigaa-ux-public-estrutura-active */
+
+body.sigaa-ux-public-estrutura-active #corpo {
+  width: 100% !important;
+  max-width: 1200px !important;
+  margin: 0 auto !important;
+  padding: var(--sigaa-ux-space-5) clamp(14px, 3vw, 32px) var(--sigaa-ux-space-6) !important;
+  background: transparent !important;
+  background-image: none !important;
+  box-sizing: border-box !important;
+  overflow-x: clip !important;
+}
+
+body.sigaa-ux-public-estrutura-active .sigaa-ux-ec-hidden {
+  display: none !important;
+}
+
+/* Título principal */
+body.sigaa-ux-public-estrutura-active #corpo > h2 {
+  display: flex !important;
+  flex-wrap: nowrap !important;
+  align-items: center !important;
+  gap: 10px !important;
+  margin: 0 0 var(--sigaa-ux-space-4) !important;
+}
+
+body.sigaa-ux-public-estrutura-active #corpo > h2 > span:not(.sigaa-ux-ec-title-icon) {
+  min-width: 0 !important;
+  flex: 1 1 auto !important;
+  word-break: break-word !important;
+}
+
+body.sigaa-ux-public-estrutura-active .sigaa-ux-ec-title-icon {
+  display: inline-flex !important;
+  width: 22px !important;
+  height: 22px !important;
+  flex: 0 0 22px !important;
+  color: var(--sigaa-ux-brand-700) !important;
+}
+
+body.sigaa-ux-public-estrutura-active .sigaa-ux-ec-title-icon svg {
+  width: 22px !important;
+  height: 22px !important;
+  fill: none !important;
+  stroke: currentColor !important;
+  stroke-width: 1.8 !important;
+}
+
+/* Legenda */
+body.sigaa-ux-public-estrutura-active #corpo .legenda {
+  width: 100% !important;
+  margin: 0 0 var(--sigaa-ux-space-3) !important;
+  padding: 10px 14px !important;
+  border: 1px solid var(--sigaa-ux-line) !important;
+  border-radius: var(--sigaa-ux-radius-md) !important;
+  background: var(--sigaa-ux-surface) !important;
+  box-sizing: border-box !important;
+}
+
+body.sigaa-ux-public-estrutura-active .sigaa-ux-ec-legend {
+  display: flex !important;
+  flex-wrap: wrap !important;
+  align-items: center !important;
+  gap: 10px 18px !important;
+}
+
+body.sigaa-ux-public-estrutura-active .sigaa-ux-ec-legend-item {
+  display: inline-flex !important;
+  align-items: center !important;
+  gap: 8px !important;
+  color: var(--sigaa-ux-muted) !important;
+  font-family: var(--sigaa-ux-font) !important;
+  font-size: var(--sigaa-ux-size-sm) !important;
+  font-weight: 600 !important;
+}
+
+body.sigaa-ux-public-estrutura-active .sigaa-ux-ec-legend-icon svg {
+  width: 15px !important;
+  height: 15px !important;
+  fill: none !important;
+  stroke: currentColor !important;
+  stroke-width: 1.8 !important;
+}
+
+/* Card principal */
+body.sigaa-ux-public-estrutura-active #corpo table.sigaa-ux-ec-table {
+  width: 100% !important;
+  max-width: 100% !important;
+  margin: 0 !important;
+  border: 1px solid var(--sigaa-ux-line) !important;
+  border-radius: var(--sigaa-ux-radius-md) !important;
+  border-collapse: separate !important;
+  border-spacing: 0 !important;
+  background: var(--sigaa-ux-surface) !important;
+  box-shadow: var(--sigaa-ux-shadow-sm) !important;
+  overflow: hidden !important;
+}
+
+body.sigaa-ux-public-estrutura-active #corpo table.sigaa-ux-ec-table > caption {
+  background: var(--sigaa-ux-brand-950) !important;
+  color: #ffffff !important;
+  padding: 12px 16px !important;
+  font-family: var(--sigaa-ux-font) !important;
+  font-size: var(--sigaa-ux-size-sm) !important;
+  font-weight: 700 !important;
+  text-transform: uppercase !important;
+  letter-spacing: 0.03em !important;
+  text-align: left !important;
+}
+
+body.sigaa-ux-public-estrutura-active #corpo table.sigaa-ux-ec-table > tbody > tr > th,
+body.sigaa-ux-public-estrutura-active #corpo table.sigaa-ux-ec-table > tbody > tr > td {
+  padding: 9px 14px !important;
+  border: 0 !important;
+  border-bottom: 1px solid var(--sigaa-ux-line) !important;
+  background: var(--sigaa-ux-surface) !important;
+  background-color: var(--sigaa-ux-surface) !important;
+  color: var(--sigaa-ux-ink) !important;
+  font-family: var(--sigaa-ux-font) !important;
+  font-size: var(--sigaa-ux-size-base) !important;
+  line-height: 1.45 !important;
+  vertical-align: middle !important;
+}
+
+body.sigaa-ux-public-estrutura-active #corpo table.sigaa-ux-ec-table > tbody > tr > th {
+  width: 42% !important;
+  font-weight: 600 !important;
+  color: var(--sigaa-ux-muted) !important;
+  text-align: right !important;
+}
+
+body.sigaa-ux-public-estrutura-active #corpo table.sigaa-ux-ec-table > tbody > tr.sigaa-ux-ec-section-row > td {
+  padding: 10px 14px !important;
+  background: var(--sigaa-ux-brand-950) !important;
+  background-color: var(--sigaa-ux-brand-950) !important;
+  color: #ffffff !important;
+  font-size: var(--sigaa-ux-size-sm) !important;
+  font-weight: 700 !important;
+  text-transform: uppercase !important;
+  letter-spacing: 0.03em !important;
+  text-align: left !important;
+}
+
+body.sigaa-ux-public-estrutura-active #corpo table.sigaa-ux-ec-table > tbody > tr.sigaa-ux-ec-subsection-row > td {
+  padding: 8px 14px !important;
+  background: var(--sigaa-ux-surface-soft) !important;
+  background-color: var(--sigaa-ux-surface-soft) !important;
+  color: var(--sigaa-ux-ink) !important;
+  font-size: var(--sigaa-ux-size-sm) !important;
+  font-weight: 700 !important;
+  text-align: left !important;
+}
+
+body.sigaa-ux-public-estrutura-active #corpo table.sigaa-ux-ec-prazo-table,
+body.sigaa-ux-public-estrutura-active #corpo table.sigaa-ux-ec-prazo-table tbody,
+body.sigaa-ux-public-estrutura-active #corpo table.sigaa-ux-ec-prazo-table tr,
+body.sigaa-ux-public-estrutura-active #corpo table.sigaa-ux-ec-prazo-table th,
+body.sigaa-ux-public-estrutura-active #corpo table.sigaa-ux-ec-prazo-table td {
+  width: auto !important;
+  margin: 0 !important;
+  padding: 0 8px 0 0 !important;
+  border: 0 !important;
+  background: transparent !important;
+  background-color: transparent !important;
+  box-shadow: none !important;
+  color: var(--sigaa-ux-ink) !important;
+  font-size: var(--sigaa-ux-size-base) !important;
+}
+
+/* Subtabela de componentes */
+body.sigaa-ux-public-estrutura-active #corpo tr.sigaa-ux-ec-components-row > td {
+  padding: 12px !important;
+  border-bottom: 0 !important;
+}
+
+body.sigaa-ux-public-estrutura-active #corpo .sigaa-ux-ec-comp-wrap {
+  margin: 0 !important;
+  border: 1px solid var(--sigaa-ux-line) !important;
+  border-radius: var(--sigaa-ux-radius-md) !important;
+  overflow: hidden !important;
+  box-shadow: none !important;
+}
+
+body.sigaa-ux-public-estrutura-active #corpo table.sigaa-ux-ec-comp-table {
+  width: 100% !important;
+  margin: 0 !important;
+  border: 0 !important;
+  border-collapse: collapse !important;
+}
+
+body.sigaa-ux-public-estrutura-active #corpo table.sigaa-ux-ec-comp-table > caption {
+  background: var(--sigaa-ux-brand-950) !important;
+  color: #ffffff !important;
+  padding: 10px 14px !important;
+  font-size: var(--sigaa-ux-size-sm) !important;
+  font-weight: 700 !important;
+  text-transform: uppercase !important;
+  letter-spacing: 0.03em !important;
+  text-align: left !important;
+}
+
+body.sigaa-ux-public-estrutura-active #corpo table.sigaa-ux-ec-comp-table tr.sigaa-ux-ec-comp-row td {
+  padding: 9px 14px !important;
+  border: 0 !important;
+  border-bottom: 1px solid var(--sigaa-ux-line) !important;
+  background: var(--sigaa-ux-surface) !important;
+  background-color: var(--sigaa-ux-surface) !important;
+  color: var(--sigaa-ux-ink) !important;
+  font-size: var(--sigaa-ux-size-base) !important;
+}
+
+body.sigaa-ux-public-estrutura-active #corpo table.sigaa-ux-ec-comp-table tr.sigaa-ux-ec-comp-row td.sigaa-ux-ec-comp-type-cell {
+  width: 120px !important;
+  text-align: right !important;
+  white-space: nowrap !important;
+}
+
+body.sigaa-ux-public-estrutura-active .sigaa-ux-ec-type-badge {
+  display: inline-flex !important;
+  align-items: center !important;
+  padding: 2px 10px !important;
+  border: 1px solid var(--sigaa-ux-line) !important;
+  border-radius: 999px !important;
+  background: var(--sigaa-ux-surface-soft) !important;
+  color: var(--sigaa-ux-muted) !important;
+  font-family: var(--sigaa-ux-font) !important;
+  font-size: var(--sigaa-ux-size-xs) !important;
+  font-weight: 700 !important;
+}
+
+body.sigaa-ux-public-estrutura-active .sigaa-ux-ec-type-badge.is-required {
+  border-color: var(--sigaa-ux-brand-200) !important;
+  background: var(--sigaa-ux-brand-50) !important;
+  color: var(--sigaa-ux-brand-950) !important;
+}
+
+body.sigaa-ux-public-estrutura-active #corpo table.sigaa-ux-ec-comp-table tr.sigaa-ux-ec-total-row td {
+  padding: 10px 14px !important;
+  border: 0 !important;
+  background: var(--sigaa-ux-surface-soft) !important;
+  background-color: var(--sigaa-ux-surface-soft) !important;
+  color: var(--sigaa-ux-ink) !important;
+  font-size: var(--sigaa-ux-size-base) !important;
+  font-weight: 700 !important;
+}
+
+/* Botão Voltar */
+body.sigaa-ux-public-estrutura-active .sigaa-ux-ec-back-wrap {
+  display: flex !important;
+  justify-content: center !important;
+  margin: var(--sigaa-ux-space-4) 0 0 !important;
+}
+
+body.sigaa-ux-public-estrutura-active #corpo a.sigaa-ux-ec-back-link {
+  display: inline-flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  gap: 8px !important;
+  min-height: 40px !important;
+  padding: 8px 18px !important;
+  border: 1px solid var(--sigaa-ux-line) !important;
+  border-radius: var(--sigaa-ux-radius-md) !important;
+  background: var(--sigaa-ux-surface) !important;
+  color: var(--sigaa-ux-ink) !important;
+  font-size: var(--sigaa-ux-size-base) !important;
+  font-weight: 600 !important;
+  text-decoration: none !important;
+}
+
+body.sigaa-ux-public-estrutura-active .sigaa-ux-ec-back-icon svg {
+  width: 16px !important;
+  height: 16px !important;
+  fill: none !important;
+  stroke: currentColor !important;
+  stroke-width: 1.8 !important;
+}
+
+/* ── Mobile (≤ 768px) ───────────────────────────────────────────────────── */
+@media (max-width: 768px) {
+  body.sigaa-ux-public-estrutura-active #corpo table.sigaa-ux-ec-table,
+  body.sigaa-ux-public-estrutura-active #corpo table.sigaa-ux-ec-table > caption,
+  body.sigaa-ux-public-estrutura-active #corpo table.sigaa-ux-ec-table > tbody,
+  body.sigaa-ux-public-estrutura-active #corpo table.sigaa-ux-ec-table > tbody > tr,
+  body.sigaa-ux-public-estrutura-active #corpo table.sigaa-ux-ec-table > tbody > tr > th,
+  body.sigaa-ux-public-estrutura-active #corpo table.sigaa-ux-ec-table > tbody > tr > td,
+  body.sigaa-ux-public-estrutura-active #corpo table.sigaa-ux-ec-comp-table,
+  body.sigaa-ux-public-estrutura-active #corpo table.sigaa-ux-ec-comp-table > caption,
+  body.sigaa-ux-public-estrutura-active #corpo table.sigaa-ux-ec-comp-table > tbody {
+    display: block !important;
+    width: 100% !important;
+    text-align: left !important;
+    box-sizing: border-box !important;
+  }
+
+  body.sigaa-ux-public-estrutura-active #corpo table.sigaa-ux-ec-table > tbody > tr > th {
+    padding: 10px 14px 2px !important;
+    border-bottom: 0 !important;
+    font-size: var(--sigaa-ux-size-xs) !important;
+    text-transform: uppercase !important;
+    letter-spacing: 0.03em !important;
+  }
+
+  body.sigaa-ux-public-estrutura-active #corpo table.sigaa-ux-ec-table > tbody > tr > td {
+    padding: 2px 14px 10px !important;
+  }
+
+  body.sigaa-ux-public-estrutura-active #corpo table.sigaa-ux-ec-comp-table tr.sigaa-ux-ec-comp-row {
+    display: flex !important;
+    flex-wrap: wrap !important;
+    align-items: center !important;
+    justify-content: space-between !important;
+    gap: 6px 10px !important;
+    padding: 10px 12px !important;
+    border-bottom: 1px solid var(--sigaa-ux-line) !important;
+    background: var(--sigaa-ux-surface) !important;
+    box-sizing: border-box !important;
+  }
+
+  body.sigaa-ux-public-estrutura-active #corpo table.sigaa-ux-ec-comp-table tr.sigaa-ux-ec-comp-row > td {
+    padding: 0 !important;
+    border: 0 !important;
+    background: transparent !important;
+  }
+
+  body.sigaa-ux-public-estrutura-active #corpo table.sigaa-ux-ec-comp-table tr.sigaa-ux-ec-comp-row > td.sigaa-ux-ec-comp-name {
+    flex: 1 1 200px !important;
+  }
+
+  body.sigaa-ux-public-estrutura-active #corpo table.sigaa-ux-ec-comp-table tr.sigaa-ux-ec-comp-row > td.sigaa-ux-ec-comp-type-empty {
+    display: none !important;
+  }
+
+  body.sigaa-ux-public-estrutura-active #corpo table.sigaa-ux-ec-comp-table tr.sigaa-ux-ec-comp-row > td.sigaa-ux-ec-comp-type-cell {
+    width: auto !important;
+    flex: 0 0 auto !important;
+  }
+
+  body.sigaa-ux-public-estrutura-active #corpo table.sigaa-ux-ec-comp-table tr.sigaa-ux-ec-total-row,
+  body.sigaa-ux-public-estrutura-active #corpo table.sigaa-ux-ec-comp-table tr.sigaa-ux-ec-total-row > td {
+    display: block !important;
+    width: 100% !important;
+    box-sizing: border-box !important;
+  }
+
+  body.sigaa-ux-public-estrutura-active #corpo a.sigaa-ux-ec-back-link {
+    width: 100% !important;
+    min-height: 44px !important;
+  }
+}
+
+/* ── Modo Escuro (dark) ─────────────────────────────────────────────────── */
+html[data-sigaa-ux-theme="dark"] body.sigaa-ux-public-estrutura-active .sigaa-ux-ec-title-icon,
+html[data-sigaa-ux-theme="dark"] body.sigaa-ux-public-estrutura-active .sigaa-ux-ec-legend-icon,
+html[data-sigaa-ux-theme="dark"] body.sigaa-ux-public-estrutura-active .sigaa-ux-ec-back-icon,
+html[data-sigaa-ux-theme="dark"] body.sigaa-ux-public-estrutura-active #corpo a.sigaa-ux-ec-back-link {
+  color: #ffffff !important;
+}
+
+html[data-sigaa-ux-theme="dark"] body.sigaa-ux-public-estrutura-active #corpo table.sigaa-ux-ec-table > tbody > tr > th,
+html[data-sigaa-ux-theme="dark"] body.sigaa-ux-public-estrutura-active #corpo table.sigaa-ux-ec-table > tbody > tr > td {
+  background: var(--sigaa-ux-surface) !important;
+  background-color: var(--sigaa-ux-surface) !important;
+}
+
+html[data-sigaa-ux-theme="dark"] body.sigaa-ux-public-estrutura-active #corpo table.sigaa-ux-ec-table > tbody > tr.sigaa-ux-ec-section-row > td,
+html[data-sigaa-ux-theme="dark"] body.sigaa-ux-public-estrutura-active #corpo table.sigaa-ux-ec-comp-table > caption {
+  background: var(--sigaa-ux-brand-950) !important;
+  background-color: var(--sigaa-ux-brand-950) !important;
+  color: #ffffff !important;
+}
+
+html[data-sigaa-ux-theme="dark"] body.sigaa-ux-public-estrutura-active #corpo table.sigaa-ux-ec-table > tbody > tr.sigaa-ux-ec-subsection-row > td,
+html[data-sigaa-ux-theme="dark"] body.sigaa-ux-public-estrutura-active #corpo table.sigaa-ux-ec-comp-table tr.sigaa-ux-ec-total-row > td {
+  background: var(--sigaa-ux-surface-soft) !important;
+  background-color: var(--sigaa-ux-surface-soft) !important;
+  color: #f2f3f5 !important;
+}
+
+html[data-sigaa-ux-theme="dark"] body.sigaa-ux-public-estrutura-active .sigaa-ux-ec-type-badge.is-required {
+  background: var(--sigaa-ux-brand-950) !important;
+  border-color: var(--sigaa-ux-brand-950) !important;
+  color: #ffffff !important;
+}
+
+/* ── Alto Contraste (high-contrast) ─────────────────────────────────────── */
+html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-public-estrutura-active #corpo .legenda,
+html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-public-estrutura-active #corpo table.sigaa-ux-ec-table,
+html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-public-estrutura-active #corpo table.sigaa-ux-ec-table > caption,
+html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-public-estrutura-active #corpo table.sigaa-ux-ec-table > tbody > tr.sigaa-ux-ec-section-row > td,
+html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-public-estrutura-active #corpo table.sigaa-ux-ec-table > tbody > tr.sigaa-ux-ec-subsection-row > td,
+html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-public-estrutura-active #corpo table.sigaa-ux-ec-comp-table > caption,
+html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-public-estrutura-active #corpo table.sigaa-ux-ec-comp-table tr.sigaa-ux-ec-total-row > td,
+html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-public-estrutura-active .sigaa-ux-ec-type-badge,
+html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-public-estrutura-active #corpo a.sigaa-ux-ec-back-link {
+  background: #000000 !important;
+  border-color: #ffffff !important;
+  color: #ffffff !important;
+}
+
+html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-public-estrutura-active #corpo a.sigaa-ux-ec-back-link:hover {
+  background: #ffd60a !important;
+  border-color: #ffd60a !important;
+  color: #000000 !important;
+}

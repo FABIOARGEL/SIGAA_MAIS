@@ -1,0 +1,421 @@
+/* SIGAA MAIS — Portal Público · Chefes, Coordenações e Diretores
+   Escopo: body.sigaa-ux-public-busca-resp-active */
+
+body.sigaa-ux-public-busca-resp-active #corpo {
+  width: 100% !important;
+  max-width: 1200px !important;
+  margin: 0 auto !important;
+  padding: var(--sigaa-ux-space-5) clamp(14px, 3vw, 32px) var(--sigaa-ux-space-6) !important;
+  background: transparent !important;
+  background-image: none !important;
+  box-sizing: border-box !important;
+}
+
+/* Título principal */
+body.sigaa-ux-public-busca-resp-active #corpo > h2 {
+  display: flex !important;
+  align-items: center !important;
+  gap: 10px !important;
+}
+
+body.sigaa-ux-public-busca-resp-active .sigaa-ux-resp-title-icon {
+  display: inline-flex !important;
+  width: 20px !important;
+  height: 20px !important;
+  flex: 0 0 20px !important;
+  color: var(--sigaa-ux-brand-700) !important;
+}
+
+body.sigaa-ux-public-busca-resp-active .sigaa-ux-resp-title-icon svg {
+  width: 20px !important;
+  height: 20px !important;
+  fill: none !important;
+  stroke: currentColor !important;
+  stroke-width: 1.8 !important;
+}
+
+body.sigaa-ux-public-busca-resp-active .sigaa-ux-resp-cap-icon {
+  display: inline-flex !important;
+  width: 16px !important;
+  height: 16px !important;
+  flex: 0 0 16px !important;
+  margin-right: 8px !important;
+  vertical-align: -2px !important;
+}
+
+body.sigaa-ux-public-busca-resp-active .sigaa-ux-resp-cap-icon svg {
+  width: 16px !important;
+  height: 16px !important;
+  fill: none !important;
+  stroke: currentColor !important;
+  stroke-width: 1.8 !important;
+}
+
+body.sigaa-ux-public-busca-resp-active #form table.formulario caption,
+body.sigaa-ux-public-busca-resp-active #form table.listagem caption {
+  display: table-caption !important;
+  caption-side: top !important;
+  text-align: left !important;
+}
+
+/* Formulário */
+body.sigaa-ux-public-busca-resp-active #form table.formulario {
+  width: 100% !important;
+  margin: var(--sigaa-ux-space-4) 0 !important;
+  box-sizing: border-box !important;
+}
+
+body.sigaa-ux-public-busca-resp-active #form table.formulario select {
+  width: 100% !important;
+  max-width: 100% !important;
+  box-sizing: border-box !important;
+}
+
+/* Tabela de resultados (Desktop) */
+body.sigaa-ux-public-busca-resp-active #form table.listagem {
+  width: 100% !important;
+  margin: 0 !important;
+  border-collapse: collapse !important;
+  background: var(--sigaa-ux-surface) !important;
+  border: 1px solid var(--sigaa-ux-line) !important;
+  border-radius: var(--sigaa-ux-radius-md) !important;
+  box-shadow: var(--sigaa-ux-shadow-sm) !important;
+}
+
+body.sigaa-ux-public-busca-resp-active #form table.listagem tbody,
+body.sigaa-ux-public-busca-resp-active #form table.listagem tbody tr,
+body.sigaa-ux-public-busca-resp-active #form table.listagem tbody tr.linhaPar,
+body.sigaa-ux-public-busca-resp-active #form table.listagem tbody tr.linhaImpar {
+  background: transparent !important;
+  background-color: transparent !important;
+  background-image: none !important;
+}
+
+body.sigaa-ux-public-busca-resp-active #form table.listagem thead th {
+  padding: 10px 12px !important;
+  border: 0 !important;
+  border-bottom: 1px solid var(--sigaa-ux-line) !important;
+  background: var(--sigaa-ux-surface-soft) !important;
+  background-image: none !important;
+  font-family: var(--sigaa-ux-font) !important;
+  font-size: var(--sigaa-ux-size-sm) !important;
+  font-weight: 700 !important;
+  color: var(--sigaa-ux-ink) !important;
+  text-align: left !important;
+}
+
+body.sigaa-ux-public-busca-resp-active #form table.listagem tbody td {
+  padding: 10px 12px !important;
+  border: 0 !important;
+  border-bottom: 1px solid var(--sigaa-ux-line) !important;
+  background: transparent !important;
+  background-color: transparent !important;
+  font-family: var(--sigaa-ux-font) !important;
+  font-size: var(--sigaa-ux-size-base) !important;
+  font-weight: 400 !important;
+  line-height: 1.45 !important;
+  color: var(--sigaa-ux-ink) !important;
+  vertical-align: middle !important;
+  word-break: break-word !important;
+}
+
+body.sigaa-ux-public-busca-resp-active #form table.listagem tbody tr.sigaa-ux-resp-group-row td.subListagem {
+  padding: 10px 12px !important;
+  background: var(--sigaa-ux-surface-soft) !important;
+  background-color: var(--sigaa-ux-surface-soft) !important;
+  background-image: none !important;
+  font-family: var(--sigaa-ux-font) !important;
+  font-size: var(--sigaa-ux-size-sm) !important;
+  font-weight: 700 !important;
+  color: var(--sigaa-ux-ink) !important;
+  text-transform: uppercase !important;
+  letter-spacing: 0.03em !important;
+}
+
+body.sigaa-ux-public-busca-resp-active #form table.listagem tbody tr.sigaa-ux-resp-group-row td.subListagem > span:last-child {
+  vertical-align: middle !important;
+}
+
+body.sigaa-ux-public-busca-resp-active .sigaa-ux-resp-group-icon {
+  display: inline-flex !important;
+  width: 15px !important;
+  height: 15px !important;
+  margin-right: 8px !important;
+  vertical-align: -2px !important;
+  color: var(--sigaa-ux-brand-700) !important;
+}
+
+body.sigaa-ux-public-busca-resp-active .sigaa-ux-resp-group-icon svg {
+  width: 15px !important;
+  height: 15px !important;
+  fill: none !important;
+  stroke: currentColor !important;
+  stroke-width: 1.8 !important;
+}
+
+body.sigaa-ux-public-busca-resp-active .sigaa-ux-resp-mail-link {
+  display: inline-flex !important;
+  align-items: center !important;
+  gap: 6px !important;
+  color: var(--sigaa-ux-brand-950) !important;
+  font-family: var(--sigaa-ux-font) !important;
+  font-size: var(--sigaa-ux-size-base) !important;
+  font-weight: 600 !important;
+  text-decoration: none !important;
+  word-break: break-all !important;
+}
+
+body.sigaa-ux-public-busca-resp-active .sigaa-ux-resp-mail-link:hover {
+  text-decoration: underline !important;
+}
+
+body.sigaa-ux-public-busca-resp-active .sigaa-ux-resp-mail-icon {
+  display: inline-flex !important;
+  width: 15px !important;
+  height: 15px !important;
+  flex: 0 0 15px !important;
+}
+
+body.sigaa-ux-public-busca-resp-active .sigaa-ux-resp-mail-icon svg {
+  width: 15px !important;
+  height: 15px !important;
+  fill: none !important;
+  stroke: currentColor !important;
+  stroke-width: 1.8 !important;
+}
+
+body.sigaa-ux-public-busca-resp-active #form table.listagem tfoot.sigaa-ux-resp-tfoot-empty {
+  display: none !important;
+}
+
+/* ── Responsivo Mobile (Cards empilhados) ───────────────────────────────── */
+@media (max-width: 768px) {
+  body.sigaa-ux-public-busca-resp-active #form table.formulario,
+  body.sigaa-ux-public-busca-resp-active #form table.formulario tbody,
+  body.sigaa-ux-public-busca-resp-active #form table.formulario tfoot {
+    display: block !important;
+    width: 100% !important;
+  }
+
+  body.sigaa-ux-public-busca-resp-active #container #corpo #form table.formulario caption,
+  html[data-sigaa-ux-theme] body.sigaa-ux-public-busca-resp-active #container #corpo #form table.formulario caption {
+    display: block !important;
+    width: 100% !important;
+    padding: 10px 14px !important;
+    box-sizing: border-box !important;
+  }
+
+  body.sigaa-ux-public-busca-resp-active #form table.formulario tr {
+    display: flex !important;
+    flex-direction: column !important;
+    gap: 6px !important;
+    width: 100% !important;
+  }
+
+  body.sigaa-ux-public-busca-resp-active #form table.formulario th,
+  body.sigaa-ux-public-busca-resp-active #form table.formulario td {
+    display: block !important;
+    width: 100% !important;
+    text-align: left !important;
+    box-sizing: border-box !important;
+  }
+
+  body.sigaa-ux-public-busca-resp-active #form table.formulario select,
+  body.sigaa-ux-public-busca-resp-active #form table.formulario input[type="submit"] {
+    width: 100% !important;
+    min-height: 44px !important;
+    margin: 0 0 8px !important;
+  }
+
+  body.sigaa-ux-public-busca-resp-active #form table.formulario input[type="submit"]:last-child {
+    margin-bottom: 0 !important;
+  }
+
+  /* Limpeza obrigatória de fundos/bordas atrás dos cards (vence themes.css) */
+  body.sigaa-ux-public-busca-resp-active #form .sigaa-ux-table-scroll,
+  body.sigaa-ux-public-busca-resp-active #form table.listagem,
+  body.sigaa-ux-public-busca-resp-active #form table.listagem tbody,
+  body.sigaa-ux-public-busca-resp-active #form table.listagem tr.linhaPar td,
+  body.sigaa-ux-public-busca-resp-active #form table.listagem tr.linhaImpar td,
+  html[data-sigaa-ux-theme] body.sigaa-ux-public-busca-resp-active #form .sigaa-ux-table-scroll,
+  html[data-sigaa-ux-theme] body.sigaa-ux-public-busca-resp-active #form table.listagem,
+  html[data-sigaa-ux-theme] body.sigaa-ux-public-busca-resp-active #form table.listagem tbody,
+  html[data-sigaa-ux-theme] body.sigaa-ux-public-busca-resp-active #form table.listagem tr.linhaPar td,
+  html[data-sigaa-ux-theme] body.sigaa-ux-public-busca-resp-active #form table.listagem tr.linhaImpar td {
+    background: transparent !important;
+    background-color: transparent !important;
+    background-image: none !important;
+    border: 0 !important;
+    box-shadow: none !important;
+  }
+
+  body.sigaa-ux-public-busca-resp-active #form .sigaa-ux-table-scroll {
+    overflow-x: visible !important;
+  }
+
+  body.sigaa-ux-public-busca-resp-active #form table.listagem,
+  body.sigaa-ux-public-busca-resp-active #form table.listagem tbody {
+    display: block !important;
+    width: 100% !important;
+  }
+
+  body.sigaa-ux-public-busca-resp-active #form table.listagem thead,
+  body.sigaa-ux-public-busca-resp-active #form table.listagem tfoot {
+    display: none !important;
+  }
+
+  body.sigaa-ux-public-busca-resp-active #container #corpo #form table.listagem caption,
+  html[data-sigaa-ux-theme] body.sigaa-ux-public-busca-resp-active #container #corpo #form table.listagem caption {
+    display: block !important;
+    width: 100% !important;
+    margin: 0 0 var(--sigaa-ux-space-3) !important;
+    padding: 10px 14px !important;
+    border: 0 !important;
+    border-radius: var(--sigaa-ux-radius-md) !important;
+    background: var(--sigaa-ux-brand-950) !important;
+    background-color: var(--sigaa-ux-brand-950) !important;
+    background-image: none !important;
+    color: #ffffff !important;
+    font-family: var(--sigaa-ux-font) !important;
+    font-size: var(--sigaa-ux-size-md) !important;
+    font-weight: 700 !important;
+    text-align: left !important;
+    box-sizing: border-box !important;
+  }
+
+  /* Cabeçalho de Campus/Unidade */
+  body.sigaa-ux-public-busca-resp-active #form table.listagem tbody tr.sigaa-ux-resp-group-row {
+    display: block !important;
+    margin: 14px 0 8px !important;
+    padding: 0 !important;
+    border: 0 !important;
+    background: transparent !important;
+  }
+
+  body.sigaa-ux-public-busca-resp-active #form table.listagem tbody tr.sigaa-ux-resp-group-row:first-child {
+    margin-top: 0 !important;
+  }
+
+  body.sigaa-ux-public-busca-resp-active #form table.listagem tbody tr.sigaa-ux-resp-group-row td.subListagem {
+    display: flex !important;
+    align-items: center !important;
+    gap: 8px !important;
+    width: 100% !important;
+    padding: 8px 12px !important;
+    border: 1px solid var(--sigaa-ux-line) !important;
+    border-radius: var(--sigaa-ux-radius-sm) !important;
+    background: var(--sigaa-ux-surface-soft) !important;
+    box-sizing: border-box !important;
+  }
+
+  body.sigaa-ux-public-busca-resp-active .sigaa-ux-resp-group-icon {
+    margin-right: 0 !important;
+    flex: 0 0 15px !important;
+  }
+
+  /* Card individual */
+  body.sigaa-ux-public-busca-resp-active #form table.listagem tbody tr.sigaa-ux-resp-item-row {
+    display: flex !important;
+    flex-direction: column !important;
+    gap: 8px !important;
+    margin: 0 0 10px !important;
+    padding: 14px !important;
+    border: 1px solid var(--sigaa-ux-line) !important;
+    border-radius: var(--sigaa-ux-radius-md) !important;
+    background: var(--sigaa-ux-surface) !important;
+    box-shadow: var(--sigaa-ux-shadow-sm) !important;
+    box-sizing: border-box !important;
+  }
+
+  body.sigaa-ux-public-busca-resp-active #form table.listagem tbody tr.sigaa-ux-resp-item-row:last-child {
+    margin-bottom: 0 !important;
+  }
+
+  body.sigaa-ux-public-busca-resp-active #form table.listagem tbody tr.sigaa-ux-resp-item-row td {
+    display: flex !important;
+    flex-direction: column !important;
+    align-items: flex-start !important;
+    gap: 2px !important;
+    width: 100% !important;
+    padding: 0 !important;
+    border: 0 !important;
+    background: transparent !important;
+    text-align: left !important;
+    box-sizing: border-box !important;
+  }
+
+  body.sigaa-ux-public-busca-resp-active #form table.listagem tbody tr.sigaa-ux-resp-item-row td.sigaa-ux-resp-cell-empty {
+    display: none !important;
+  }
+
+  body.sigaa-ux-public-busca-resp-active #form table.listagem tbody tr.sigaa-ux-resp-item-row td[data-label]::before {
+    content: attr(data-label) !important;
+    font-family: var(--sigaa-ux-font) !important;
+    font-size: var(--sigaa-ux-size-xs) !important;
+    font-weight: 600 !important;
+    text-transform: uppercase !important;
+    letter-spacing: 0.03em !important;
+    color: var(--sigaa-ux-muted) !important;
+  }
+
+  body.sigaa-ux-public-busca-resp-active #form table.listagem tbody tr.sigaa-ux-resp-item-row td.sigaa-ux-resp-cell-name {
+    font-size: var(--sigaa-ux-size-md) !important;
+    font-weight: 700 !important;
+    color: var(--sigaa-ux-ink) !important;
+  }
+
+  body.sigaa-ux-public-busca-resp-active #form table.listagem tbody tr.sigaa-ux-resp-item-row td.sigaa-ux-resp-cell-role {
+    font-weight: 600 !important;
+  }
+
+  body.sigaa-ux-public-busca-resp-active .sigaa-ux-resp-mail-link {
+    min-height: 38px !important;
+    align-items: center !important;
+  }
+}
+
+/* ── Modo Escuro (dark) ─────────────────────────────────────────────────── */
+html[data-sigaa-ux-theme="dark"] body.sigaa-ux-public-busca-resp-active .sigaa-ux-resp-mail-link {
+  color: #ffffff !important;
+}
+
+html[data-sigaa-ux-theme="dark"] body.sigaa-ux-public-busca-resp-active .sigaa-ux-resp-title-icon,
+html[data-sigaa-ux-theme="dark"] body.sigaa-ux-public-busca-resp-active .sigaa-ux-resp-cap-icon,
+html[data-sigaa-ux-theme="dark"] body.sigaa-ux-public-busca-resp-active .sigaa-ux-resp-group-icon,
+html[data-sigaa-ux-theme="dark"] body.sigaa-ux-public-busca-resp-active .sigaa-ux-resp-mail-icon {
+  color: #ffffff !important;
+}
+
+/* ── Alto Contraste (high-contrast) ─────────────────────────────────────── */
+html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-public-busca-resp-active #form table.formulario,
+html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-public-busca-resp-active #form table.listagem,
+html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-public-busca-resp-active #form table.listagem tbody tr.sigaa-ux-resp-group-row td.subListagem {
+  background: #000000 !important;
+  border-color: #ffffff !important;
+  color: #ffffff !important;
+}
+
+html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-public-busca-resp-active .sigaa-ux-resp-mail-link {
+  color: #ffd60a !important;
+}
+
+html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-public-busca-resp-active .sigaa-ux-resp-title-icon,
+html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-public-busca-resp-active .sigaa-ux-resp-cap-icon,
+html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-public-busca-resp-active .sigaa-ux-resp-group-icon,
+html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-public-busca-resp-active .sigaa-ux-resp-mail-icon {
+  color: #ffffff !important;
+}
+
+@media (max-width: 768px) {
+  html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-public-busca-resp-active #container #corpo #form table.listagem caption {
+    background: #000000 !important;
+    background-color: #000000 !important;
+    border: 1px solid #ffffff !important;
+    color: #ffffff !important;
+  }
+
+  html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-public-busca-resp-active #form table.listagem tbody tr.sigaa-ux-resp-item-row {
+    background: #000000 !important;
+    border-color: #ffffff !important;
+  }
+}
