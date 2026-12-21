@@ -1,0 +1,346 @@
+/* SIGAA MAIS — Portal Público · Login para Cursos e Eventos de Extensão
+   Escopo: body.sigaa-ux-public-ext-login-active */
+
+body.sigaa-ux-public-ext-login-active #corpo {
+  width: calc(100% - 2 * clamp(16px, 2.4vw, 36px)) !important;
+  max-width: 1160px !important;
+  margin: 22px auto 32px !important;
+  padding: 0 !important;
+  border: 0 !important;
+  background: transparent !important;
+  background-image: none !important;
+  box-shadow: none !important;
+  box-sizing: border-box !important;
+}
+
+body.sigaa-ux-public-ext-login-active #corpo h2.sigaa-ux-ext-login-title {
+  display: flex !important;
+  align-items: center !important;
+  gap: var(--sigaa-ux-space-2) !important;
+  margin: 0 0 var(--sigaa-ux-space-4) !important;
+  padding: var(--sigaa-ux-space-4) var(--sigaa-ux-space-5) !important;
+  border: 1px solid var(--sigaa-ux-line) !important;
+  border-radius: var(--sigaa-ux-radius-lg) !important;
+  background: var(--sigaa-ux-surface) !important;
+  box-shadow: var(--sigaa-ux-shadow-sm) !important;
+  font-family: var(--sigaa-ux-font) !important;
+  font-size: var(--sigaa-ux-size-lg) !important;
+  font-weight: 700 !important;
+  font-style: normal !important;
+  color: var(--sigaa-ux-ink) !important;
+  letter-spacing: normal !important;
+  box-sizing: border-box !important;
+}
+
+body.sigaa-ux-public-ext-login-active #corpo h2.sigaa-ux-ext-login-title .sigaa-ux-ext-login-title-icon {
+  width: 20px !important;
+  height: 20px !important;
+  color: var(--sigaa-ux-brand-950) !important;
+  stroke: currentColor !important;
+  flex-shrink: 0 !important;
+}
+
+body.sigaa-ux-public-ext-login-active #corpo .descricaoOperacao {
+  margin: 0 0 var(--sigaa-ux-space-4) !important;
+  padding: var(--sigaa-ux-space-4) var(--sigaa-ux-space-5) !important;
+  border: 1px solid var(--sigaa-ux-line) !important;
+  border-radius: var(--sigaa-ux-radius-lg) !important;
+  background: var(--sigaa-ux-surface) !important;
+  box-shadow: var(--sigaa-ux-shadow-sm) !important;
+  font-family: var(--sigaa-ux-font) !important;
+  font-size: var(--sigaa-ux-size-base) !important;
+  font-weight: 400 !important;
+  line-height: 1.55 !important;
+  color: var(--sigaa-ux-ink) !important;
+  text-align: left !important;
+  box-sizing: border-box !important;
+}
+
+body.sigaa-ux-public-ext-login-active #corpo .descricaoOperacao p {
+  margin: 0 0 var(--sigaa-ux-space-2) !important;
+  text-indent: 0 !important;
+  color: inherit !important;
+}
+
+body.sigaa-ux-public-ext-login-active #corpo .descricaoOperacao p:last-child {
+  margin-bottom: 0 !important;
+}
+
+body.sigaa-ux-public-ext-login-active #formLoginCursosEventosExtensao {
+  margin: 0 auto !important;
+  max-width: 520px !important;
+  width: 100% !important;
+}
+
+body.sigaa-ux-public-ext-login-active #formLoginCursosEventosExtensao table.sigaa-ux-ext-login-table {
+  width: 100% !important;
+  max-width: 100% !important;
+  margin: 0 !important;
+  border: 1px solid var(--sigaa-ux-line) !important;
+  border-radius: var(--sigaa-ux-radius-lg) !important;
+  border-collapse: collapse !important;
+  overflow: hidden !important;
+  background: var(--sigaa-ux-surface) !important;
+  box-shadow: var(--sigaa-ux-shadow-sm) !important;
+  box-sizing: border-box !important;
+}
+
+body.sigaa-ux-public-ext-login-active #formLoginCursosEventosExtensao table.sigaa-ux-ext-login-table > caption {
+  display: table-caption !important;
+  width: 100% !important;
+  padding: var(--sigaa-ux-space-3) var(--sigaa-ux-space-4) !important;
+  background: var(--sigaa-ux-brand-950) !important;
+  border: 0 !important;
+  border-radius: var(--sigaa-ux-radius-lg) var(--sigaa-ux-radius-lg) 0 0 !important;
+  color: #ffffff !important;
+  font-family: var(--sigaa-ux-font) !important;
+  font-size: var(--sigaa-ux-size-base) !important;
+  font-weight: 700 !important;
+  text-align: left !important;
+  text-transform: uppercase !important;
+  letter-spacing: 0.03em !important;
+  box-sizing: border-box !important;
+}
+
+body.sigaa-ux-public-ext-login-active #formLoginCursosEventosExtensao table.sigaa-ux-ext-login-table > tbody > tr > th,
+body.sigaa-ux-public-ext-login-active #formLoginCursosEventosExtensao table.sigaa-ux-ext-login-table > tbody > tr > td {
+  display: block !important;
+  width: 100% !important;
+  padding: 0 var(--sigaa-ux-space-4) !important;
+  border: 0 !important;
+  background: var(--sigaa-ux-surface) !important;
+  font-family: var(--sigaa-ux-font) !important;
+  font-size: var(--sigaa-ux-size-base) !important;
+  color: var(--sigaa-ux-ink) !important;
+  text-align: left !important;
+  box-sizing: border-box !important;
+}
+
+body.sigaa-ux-public-ext-login-active #formLoginCursosEventosExtensao table.sigaa-ux-ext-login-table > tbody > tr > th {
+  padding-top: var(--sigaa-ux-space-3) !important;
+  padding-bottom: 6px !important;
+  font-weight: 600 !important;
+}
+
+body.sigaa-ux-public-ext-login-active #formLoginCursosEventosExtensao table.sigaa-ux-ext-login-table > tbody > tr:last-child > td {
+  padding-bottom: var(--sigaa-ux-space-4) !important;
+}
+
+body.sigaa-ux-public-ext-login-active #formLoginCursosEventosExtensao input[type="text"],
+body.sigaa-ux-public-ext-login-active #formLoginCursosEventosExtensao input[type="password"] {
+  width: 100% !important;
+  max-width: 100% !important;
+  min-height: 42px !important;
+  padding: var(--sigaa-ux-space-2) var(--sigaa-ux-space-3) !important;
+  border: 1px solid var(--sigaa-ux-line) !important;
+  border-radius: var(--sigaa-ux-radius-md) !important;
+  background: var(--sigaa-ux-surface) !important;
+  font-family: var(--sigaa-ux-font) !important;
+  font-size: var(--sigaa-ux-size-base) !important;
+  font-weight: 400 !important;
+  color: var(--sigaa-ux-ink) !important;
+  box-sizing: border-box !important;
+}
+
+body.sigaa-ux-public-ext-login-active #formLoginCursosEventosExtensao input[type="text"]:focus-visible,
+body.sigaa-ux-public-ext-login-active #formLoginCursosEventosExtensao input[type="password"]:focus-visible {
+  outline: 2px solid var(--sigaa-ux-focus-color) !important;
+  outline-offset: 2px !important;
+  box-shadow: var(--sigaa-ux-focus-ring) !important;
+}
+
+body.sigaa-ux-public-ext-login-active #formLoginCursosEventosExtensao table.sigaa-ux-ext-login-table > tfoot > tr > td {
+  display: flex !important;
+  flex-direction: column !important;
+  gap: var(--sigaa-ux-space-3) !important;
+  padding: var(--sigaa-ux-space-4) !important;
+  border: 0 !important;
+  border-top: 1px solid var(--sigaa-ux-line) !important;
+  background: var(--sigaa-ux-surface-soft) !important;
+  box-sizing: border-box !important;
+}
+
+body.sigaa-ux-public-ext-login-active #formLoginCursosEventosExtensao .sigaa-ux-ext-login-submit {
+  width: 100% !important;
+  min-height: 44px !important;
+  padding: var(--sigaa-ux-space-2) var(--sigaa-ux-space-5) !important;
+  border: 1px solid var(--sigaa-ux-brand-950) !important;
+  border-radius: var(--sigaa-ux-radius-md) !important;
+  background: var(--sigaa-ux-brand-950) !important;
+  color: #ffffff !important;
+  font-family: var(--sigaa-ux-font) !important;
+  font-size: var(--sigaa-ux-size-base) !important;
+  font-weight: 600 !important;
+  cursor: pointer !important;
+  box-sizing: border-box !important;
+}
+
+body.sigaa-ux-public-ext-login-active #formLoginCursosEventosExtensao .sigaa-ux-ext-login-submit:hover {
+  background: var(--sigaa-ux-brand-900) !important;
+}
+
+body.sigaa-ux-public-ext-login-active #formLoginCursosEventosExtensao .sigaa-ux-ext-login-links {
+  display: flex !important;
+  flex-wrap: wrap !important;
+  align-items: center !important;
+  justify-content: space-between !important;
+  gap: var(--sigaa-ux-space-2) var(--sigaa-ux-space-4) !important;
+}
+
+body.sigaa-ux-public-ext-login-active #formLoginCursosEventosExtensao a.sigaa-ux-ext-login-link {
+  font-family: var(--sigaa-ux-font) !important;
+  font-size: var(--sigaa-ux-size-sm) !important;
+  font-weight: 600 !important;
+  color: var(--sigaa-ux-brand-950) !important;
+  text-decoration: none !important;
+}
+
+body.sigaa-ux-public-ext-login-active #formLoginCursosEventosExtensao a.sigaa-ux-ext-login-link:hover {
+  text-decoration: underline !important;
+}
+
+body.sigaa-ux-public-ext-login-active #corpo > div > a[href*="/sigaa/public/home.jsf"] {
+  display: inline-flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  min-height: 40px !important;
+  padding: 8px 18px !important;
+  border: 1px solid var(--sigaa-ux-line) !important;
+  border-radius: var(--sigaa-ux-radius-md) !important;
+  background: var(--sigaa-ux-surface) !important;
+  color: var(--sigaa-ux-brand-950) !important;
+  font-family: var(--sigaa-ux-font) !important;
+  font-size: var(--sigaa-ux-size-base) !important;
+  font-weight: 600 !important;
+  text-decoration: none !important;
+  box-shadow: var(--sigaa-ux-shadow-sm) !important;
+}
+
+body.sigaa-ux-public-ext-login-active #corpo > div > a[href*="/sigaa/public/home.jsf"]:hover {
+  background: var(--sigaa-ux-brand-50) !important;
+  border-color: var(--sigaa-ux-brand-200) !important;
+}
+
+/* ── Mobile (≤ 768px) ───────────────────────────────────────────────────── */
+@media (max-width: 768px) {
+  body.sigaa-ux-public-ext-login-active #corpo {
+    width: calc(100% - 24px) !important;
+    margin: 14px auto 24px !important;
+  }
+
+  body.sigaa-ux-public-ext-login-active #corpo h2.sigaa-ux-ext-login-title {
+    padding: var(--sigaa-ux-space-3) var(--sigaa-ux-space-4) !important;
+    font-size: var(--sigaa-ux-size-md) !important;
+  }
+
+  body.sigaa-ux-public-ext-login-active #corpo .descricaoOperacao {
+    padding: var(--sigaa-ux-space-3) var(--sigaa-ux-space-4) !important;
+  }
+
+  body.sigaa-ux-public-ext-login-active #formLoginCursosEventosExtensao table.sigaa-ux-ext-login-table,
+  body.sigaa-ux-public-ext-login-active #formLoginCursosEventosExtensao table.sigaa-ux-ext-login-table > tbody,
+  body.sigaa-ux-public-ext-login-active #formLoginCursosEventosExtensao table.sigaa-ux-ext-login-table > tbody > tr,
+  body.sigaa-ux-public-ext-login-active #formLoginCursosEventosExtensao table.sigaa-ux-ext-login-table > tfoot,
+  body.sigaa-ux-public-ext-login-active #formLoginCursosEventosExtensao table.sigaa-ux-ext-login-table > tfoot > tr {
+    display: block !important;
+    width: 100% !important;
+  }
+
+  body.sigaa-ux-public-ext-login-active #formLoginCursosEventosExtensao table.sigaa-ux-ext-login-table > caption {
+    display: block !important;
+    width: 100% !important;
+    box-sizing: border-box !important;
+  }
+
+  body.sigaa-ux-public-ext-login-active #formLoginCursosEventosExtensao input[type="text"],
+  body.sigaa-ux-public-ext-login-active #formLoginCursosEventosExtensao input[type="password"] {
+    min-height: 44px !important;
+  }
+
+  body.sigaa-ux-public-ext-login-active #formLoginCursosEventosExtensao .sigaa-ux-ext-login-links {
+    flex-direction: column !important;
+    align-items: center !important;
+  }
+}
+
+/* ── Modo Escuro ────────────────────────────────────────────────────────── */
+html[data-sigaa-ux-theme="dark"] body.sigaa-ux-public-ext-login-active #corpo {
+  background: transparent !important;
+}
+
+html[data-sigaa-ux-theme="dark"] body.sigaa-ux-public-ext-login-active #corpo > div > a[href*="/sigaa/public/home.jsf"] {
+  background: var(--sigaa-ux-surface) !important;
+  border-color: var(--sigaa-ux-line) !important;
+  color: #f2f3f5 !important;
+}
+
+html[data-sigaa-ux-theme="dark"] body.sigaa-ux-public-ext-login-active #corpo > div > a[href*="/sigaa/public/home.jsf"]:hover {
+  background: var(--sigaa-ux-surface-soft) !important;
+}
+
+html[data-sigaa-ux-theme="dark"] body.sigaa-ux-public-ext-login-active #corpo h2.sigaa-ux-ext-login-title,
+html[data-sigaa-ux-theme="dark"] body.sigaa-ux-public-ext-login-active #corpo .descricaoOperacao,
+html[data-sigaa-ux-theme="dark"] body.sigaa-ux-public-ext-login-active #formLoginCursosEventosExtensao table.sigaa-ux-ext-login-table,
+html[data-sigaa-ux-theme="dark"] body.sigaa-ux-public-ext-login-active #formLoginCursosEventosExtensao table.sigaa-ux-ext-login-table > tbody > tr > th,
+html[data-sigaa-ux-theme="dark"] body.sigaa-ux-public-ext-login-active #formLoginCursosEventosExtensao table.sigaa-ux-ext-login-table > tbody > tr > td {
+  background: var(--sigaa-ux-surface) !important;
+  color: #f2f3f5 !important;
+  border-color: var(--sigaa-ux-line) !important;
+}
+
+html[data-sigaa-ux-theme="dark"] body.sigaa-ux-public-ext-login-active #formLoginCursosEventosExtensao table.sigaa-ux-ext-login-table > tfoot > tr > td {
+  background: var(--sigaa-ux-surface-soft) !important;
+  border-top-color: var(--sigaa-ux-line) !important;
+}
+
+html[data-sigaa-ux-theme="dark"] body.sigaa-ux-public-ext-login-active #corpo h2.sigaa-ux-ext-login-title .sigaa-ux-ext-login-title-icon,
+html[data-sigaa-ux-theme="dark"] body.sigaa-ux-public-ext-login-active #corpo h2.sigaa-ux-ext-login-title .sigaa-ux-ext-login-title-icon svg {
+  color: #ffffff !important;
+  stroke: currentColor !important;
+}
+
+html[data-sigaa-ux-theme="dark"] body.sigaa-ux-public-ext-login-active #formLoginCursosEventosExtensao input[type="text"],
+html[data-sigaa-ux-theme="dark"] body.sigaa-ux-public-ext-login-active #formLoginCursosEventosExtensao input[type="password"] {
+  background: var(--sigaa-ux-surface-soft) !important;
+  color: #f2f3f5 !important;
+  border-color: var(--sigaa-ux-line) !important;
+}
+
+html[data-sigaa-ux-theme="dark"] body.sigaa-ux-public-ext-login-active #formLoginCursosEventosExtensao a.sigaa-ux-ext-login-link {
+  color: #ffffff !important;
+}
+
+html[data-sigaa-ux-theme="dark"] body.sigaa-ux-public-ext-login-active #formLoginCursosEventosExtensao table.sigaa-ux-ext-login-table > caption {
+  background: var(--sigaa-ux-brand-950) !important;
+  color: #ffffff !important;
+}
+
+/* ── Alto Contraste ─────────────────────────────────────────────────────── */
+html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-public-ext-login-active #corpo h2.sigaa-ux-ext-login-title,
+html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-public-ext-login-active #corpo .descricaoOperacao,
+html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-public-ext-login-active #formLoginCursosEventosExtensao table.sigaa-ux-ext-login-table,
+html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-public-ext-login-active #formLoginCursosEventosExtensao table.sigaa-ux-ext-login-table > caption,
+html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-public-ext-login-active #formLoginCursosEventosExtensao table.sigaa-ux-ext-login-table > tbody > tr > th,
+html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-public-ext-login-active #formLoginCursosEventosExtensao table.sigaa-ux-ext-login-table > tbody > tr > td,
+html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-public-ext-login-active #formLoginCursosEventosExtensao table.sigaa-ux-ext-login-table > tfoot > tr > td,
+html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-public-ext-login-active #formLoginCursosEventosExtensao input[type="text"],
+html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-public-ext-login-active #formLoginCursosEventosExtensao input[type="password"] {
+  background: #000000 !important;
+  color: #ffffff !important;
+  border-color: #ffffff !important;
+}
+
+html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-public-ext-login-active #corpo h2.sigaa-ux-ext-login-title svg.sigaa-ux-ext-login-title-icon {
+  color: #ffffff !important;
+  stroke: currentColor !important;
+}
+
+html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-public-ext-login-active #formLoginCursosEventosExtensao a.sigaa-ux-ext-login-link {
+  color: #ffd60a !important;
+}
+
+html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-public-ext-login-active #formLoginCursosEventosExtensao .sigaa-ux-ext-login-submit {
+  background: #ffd60a !important;
+  border-color: #ffd60a !important;
+  color: #000000 !important;
+}
