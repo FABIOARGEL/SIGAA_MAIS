@@ -247,8 +247,224 @@ body.sigaa-ux-extensao-area-interna-active .sigaa-ux-participant-exit:focus-visi
 }
 
 /* ── 3. Área principal, Título e Orientações ────────────────────────────────── */
+body.sigaa-ux-extensao-area-interna-active .sigaa-ux-ext-interna-layout {
+  display: grid !important;
+  grid-template-columns: 260px minmax(0, 1fr) !important;
+  align-items: start !important;
+  gap: var(--sigaa-ux-space-5) !important;
+  width: calc(100% - 2 * clamp(18px, 2.4vw, 38px)) !important;
+  max-width: 1360px !important;
+  margin: 22px auto 0 !important;
+  padding: 0 !important;
+  box-sizing: border-box !important;
+}
+
 body.sigaa-ux-extensao-area-interna-active #painelLateralAreaInterna.sigaa-ux-side-empty {
   display: none !important;
+}
+
+body.sigaa-ux-extensao-area-interna-active #painelLateralAreaInterna.sigaa-ux-side-filled {
+  position: static !important;
+  float: none !important;
+  clear: none !important;
+  width: 100% !important;
+  min-width: 0 !important;
+  height: auto !important;
+  margin: 0 !important;
+  padding: var(--sigaa-ux-space-3) !important;
+  border: 1px solid var(--sigaa-ux-line) !important;
+  border-radius: var(--sigaa-ux-radius-lg) !important;
+  background: var(--sigaa-ux-surface) !important;
+  background-image: none !important;
+  box-shadow: var(--sigaa-ux-shadow-sm) !important;
+  box-sizing: border-box !important;
+}
+
+body.sigaa-ux-extensao-area-interna-active #painelLateralAreaInterna.sigaa-ux-side-filled #menuLateral {
+  display: flex !important;
+  flex-direction: column !important;
+  gap: 4px !important;
+  width: 100% !important;
+  min-width: 0 !important;
+  min-height: 0 !important;
+  height: auto !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  background: transparent !important;
+  background-image: none !important;
+  border: 0 !important;
+}
+
+body.sigaa-ux-extensao-area-interna-active #painelLateralAreaInterna.sigaa-ux-side-filled #menuLateral .operacao,
+body.sigaa-ux-extensao-area-interna-active #painelLateralAreaInterna.sigaa-ux-side-filled #menuLateral .operacao-over,
+body.sigaa-ux-extensao-area-interna-active #painelLateralAreaInterna.sigaa-ux-side-filled #menuLateral .sigaa-ux-ext-menu-item {
+  width: 100% !important;
+  height: auto !important;
+  min-height: 0 !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  border: 0 !important;
+  background: transparent !important;
+  background-image: none !important;
+  font-variant: normal !important;
+  line-height: 1.35 !important;
+}
+
+body.sigaa-ux-extensao-area-interna-active #painelLateralAreaInterna.sigaa-ux-side-filled #menuLateral .operacao a,
+body.sigaa-ux-extensao-area-interna-active #painelLateralAreaInterna.sigaa-ux-side-filled #menuLateral .operacao-over a,
+body.sigaa-ux-extensao-area-interna-active #painelLateralAreaInterna.sigaa-ux-side-filled #menuLateral .sigaa-ux-ext-menu-item a {
+  display: flex !important;
+  align-items: center !important;
+  gap: var(--sigaa-ux-space-2) !important;
+  width: 100% !important;
+  min-height: 40px !important;
+  padding: var(--sigaa-ux-space-2) var(--sigaa-ux-space-3) !important;
+  border-radius: var(--sigaa-ux-radius-md) !important;
+  background: transparent !important;
+  background-image: none !important;
+  font-family: var(--sigaa-ux-font) !important;
+  font-size: var(--sigaa-ux-size-base) !important;
+  font-weight: 600 !important;
+  font-variant: normal !important;
+  color: var(--sigaa-ux-ink) !important;
+  text-decoration: none !important;
+  box-sizing: border-box !important;
+}
+
+body.sigaa-ux-extensao-area-interna-active #painelLateralAreaInterna.sigaa-ux-side-filled #menuLateral .operacao a:hover,
+body.sigaa-ux-extensao-area-interna-active #painelLateralAreaInterna.sigaa-ux-side-filled #menuLateral .operacao-over a:hover,
+body.sigaa-ux-extensao-area-interna-active #painelLateralAreaInterna.sigaa-ux-side-filled #menuLateral .sigaa-ux-ext-menu-item a:hover,
+body.sigaa-ux-extensao-area-interna-active #painelLateralAreaInterna.sigaa-ux-side-filled #menuLateral .operacao a:focus-visible,
+body.sigaa-ux-extensao-area-interna-active #painelLateralAreaInterna.sigaa-ux-side-filled #menuLateral .operacao-over a:focus-visible,
+body.sigaa-ux-extensao-area-interna-active #painelLateralAreaInterna.sigaa-ux-side-filled #menuLateral .sigaa-ux-ext-menu-item a:focus-visible {
+  background: var(--sigaa-ux-brand-50) !important;
+  color: var(--sigaa-ux-brand-950) !important;
+  text-decoration: none !important;
+}
+
+body.sigaa-ux-extensao-area-interna-active #cabecalhoInternoCursosEventosExtensao {
+  border-top: 0 !important;
+}
+
+body.sigaa-ux-extensao-area-interna-active #painelLateralAreaInterna.sigaa-ux-side-filled .sigaa-ux-ext-menu-icon {
+  display: inline-flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  width: 16px !important;
+  height: 16px !important;
+  flex: 0 0 16px !important;
+  color: var(--sigaa-ux-brand-950) !important;
+}
+
+body.sigaa-ux-extensao-area-interna-active #painelLateralAreaInterna.sigaa-ux-side-filled .sigaa-ux-ext-menu-icon svg {
+  display: block !important;
+  width: 16px !important;
+  height: 16px !important;
+  max-width: 16px !important;
+  max-height: 16px !important;
+  flex: 0 0 16px !important;
+}
+
+body.sigaa-ux-extensao-area-interna-active .sigaa-ux-ext-interna-layout > #painelCentralAreaInterna1.sigaa-ux-central-panel {
+  width: 100% !important;
+  max-width: 100% !important;
+  margin: 0 !important;
+}
+
+html[data-sigaa-ux-theme="dark"] body.sigaa-ux-extensao-area-interna-active #painelLateralAreaInterna.sigaa-ux-side-filled {
+  background: var(--sigaa-ux-surface) !important;
+  border-color: var(--sigaa-ux-line) !important;
+}
+
+html[data-sigaa-ux-theme="dark"] body.sigaa-ux-extensao-area-interna-active #painelLateralAreaInterna.sigaa-ux-side-filled #menuLateral .operacao a,
+html[data-sigaa-ux-theme="dark"] body.sigaa-ux-extensao-area-interna-active #painelLateralAreaInterna.sigaa-ux-side-filled #menuLateral .operacao-over a,
+html[data-sigaa-ux-theme="dark"] body.sigaa-ux-extensao-area-interna-active #painelLateralAreaInterna.sigaa-ux-side-filled #menuLateral .sigaa-ux-ext-menu-item a,
+html[data-sigaa-ux-theme="dark"] body.sigaa-ux-extensao-area-interna-active #painelLateralAreaInterna.sigaa-ux-side-filled #menuLateral .operacao a:hover,
+html[data-sigaa-ux-theme="dark"] body.sigaa-ux-extensao-area-interna-active #painelLateralAreaInterna.sigaa-ux-side-filled #menuLateral .operacao-over a:hover,
+html[data-sigaa-ux-theme="dark"] body.sigaa-ux-extensao-area-interna-active #painelLateralAreaInterna.sigaa-ux-side-filled #menuLateral .sigaa-ux-ext-menu-item a:hover {
+  color: #ffffff !important;
+  text-decoration: none !important;
+}
+
+html[data-sigaa-ux-theme="dark"] body.sigaa-ux-extensao-area-interna-active #painelLateralAreaInterna.sigaa-ux-side-filled #menuLateral .operacao a:hover,
+html[data-sigaa-ux-theme="dark"] body.sigaa-ux-extensao-area-interna-active #painelLateralAreaInterna.sigaa-ux-side-filled #menuLateral .operacao-over a:hover,
+html[data-sigaa-ux-theme="dark"] body.sigaa-ux-extensao-area-interna-active #painelLateralAreaInterna.sigaa-ux-side-filled #menuLateral .sigaa-ux-ext-menu-item a:hover {
+  background: var(--sigaa-ux-surface-soft) !important;
+}
+
+html[data-sigaa-ux-theme="dark"] body.sigaa-ux-extensao-area-interna-active #painelLateralAreaInterna.sigaa-ux-side-filled .sigaa-ux-ext-menu-icon {
+  color: var(--sigaa-ux-brand-500) !important;
+}
+
+html[data-sigaa-ux-theme="dark"] body.sigaa-ux-extensao-area-interna-active .descricaoOperacao.sigaa-ux-operation-notice {
+  background: var(--sigaa-ux-surface) !important;
+  border-color: var(--sigaa-ux-line) !important;
+  color: #f2f3f5 !important;
+}
+
+html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-extensao-area-interna-active #painelLateralAreaInterna.sigaa-ux-side-filled,
+html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-extensao-area-interna-active .descricaoOperacao.sigaa-ux-operation-notice {
+  background: #000000 !important;
+  border-color: #ffffff !important;
+  color: #ffffff !important;
+}
+
+html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-extensao-area-interna-active #painelLateralAreaInterna.sigaa-ux-side-filled .sigaa-ux-ext-menu-icon {
+  color: #ffd60a !important;
+}
+
+@media (max-width: 768px) {
+  body.sigaa-ux-extensao-area-interna-active .sigaa-ux-ext-interna-layout {
+    grid-template-columns: minmax(0, 1fr) !important;
+    width: calc(100% - 24px) !important;
+    margin: 14px auto 0 !important;
+    gap: var(--sigaa-ux-space-3) !important;
+  }
+
+  body.sigaa-ux-extensao-area-interna-active #painelLateralAreaInterna.sigaa-ux-side-filled #menuLateral .operacao a,
+  body.sigaa-ux-extensao-area-interna-active #painelLateralAreaInterna.sigaa-ux-side-filled #menuLateral .operacao-over a,
+  body.sigaa-ux-extensao-area-interna-active #painelLateralAreaInterna.sigaa-ux-side-filled #menuLateral .sigaa-ux-ext-menu-item a {
+    min-height: 44px !important;
+  }
+}
+
+body.sigaa-ux-extensao-area-interna-active #painel-erros {
+  width: calc(100% - 2 * clamp(18px, 2.4vw, 38px)) !important;
+  max-width: 1360px !important;
+  margin: 16px auto 0 !important;
+  padding: 12px 16px !important;
+  border: 1px solid var(--sigaa-ux-warning-line) !important;
+  border-radius: var(--sigaa-ux-radius-md) !important;
+  background: var(--sigaa-ux-warning-bg) !important;
+  color: var(--sigaa-ux-warning-text) !important;
+  font-family: var(--sigaa-ux-font) !important;
+  box-sizing: border-box !important;
+}
+
+body.sigaa-ux-extensao-area-interna-active #painel-erros ul.warning {
+  margin: 0 !important;
+  padding: 0 0 0 18px !important;
+  border: 0 !important;
+  background: transparent !important;
+  background-image: none !important;
+  color: var(--sigaa-ux-warning-text) !important;
+  font-family: var(--sigaa-ux-font) !important;
+  font-size: var(--sigaa-ux-size-base) !important;
+  font-weight: 600 !important;
+}
+
+body.sigaa-ux-extensao-area-interna-active #fechar-painel-erros {
+  position: static !important;
+  margin-top: 6px !important;
+  text-align: right !important;
+}
+
+body.sigaa-ux-extensao-area-interna-active #fechar-painel-erros a {
+  color: var(--sigaa-ux-warning-text) !important;
+  font-family: var(--sigaa-ux-font) !important;
+  font-size: var(--sigaa-ux-size-sm) !important;
+  font-weight: 700 !important;
+  text-decoration: underline !important;
 }
 
 body.sigaa-ux-extensao-area-interna-active #painelCentralAreaInterna1.sigaa-ux-central-panel {
@@ -304,6 +520,8 @@ body.sigaa-ux-extensao-area-interna-active .descricaoOperacao.sigaa-ux-operation
 
 body.sigaa-ux-extensao-area-interna-active .descricaoOperacao.sigaa-ux-operation-notice p {
   margin: 0 0 6px !important;
+  text-indent: 0 !important;
+  text-align: left !important;
 }
 
 body.sigaa-ux-extensao-area-interna-active .descricaoOperacao.sigaa-ux-operation-notice p:last-child {

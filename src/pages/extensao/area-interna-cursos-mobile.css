@@ -3,22 +3,12 @@
 
 /* ── 7. Responsivo Mobile ───────────────────────────────────────────────────── */
 @media (max-width: 768px) {
-  /* Oculta cabeçalho público legado para destacar .sigaa-ux-mobile-header */
-  body.sigaa-ux-extensao-area-interna-active #cabecalho.sigaa-ux-public-header {
-    padding: 0 !important;
-    border-bottom: 0 !important;
-    min-height: 0 !important;
-  }
-
-  body.sigaa-ux-extensao-area-interna-active #identificacao.sigaa-ux-public-ident {
-    display: none !important;
-  }
-
   body.sigaa-ux-extensao-area-interna-active #cabecalhoInternoCursosEventosExtensao.sigaa-ux-participant-bar {
     padding: 10px 14px !important;
     font-size: var(--sigaa-ux-size-sm)!important;
   }
 
+  body.sigaa-ux-extensao-area-interna-active #painel-erros,
   body.sigaa-ux-extensao-area-interna-active #painelCentralAreaInterna1.sigaa-ux-central-panel,
   body.sigaa-ux-extensao-area-interna-active .sigaa-ux-back-bar {
     width: calc(100% - 24px) !important;

@@ -13,15 +13,17 @@
     return;
   }
 
+  const isLoginPage = Boolean(document.getElementById("formLoginCursosEventosExtensao"));
   const isViewPage = Boolean(
     document.querySelector(
       '#conteudo table.visualizacao, #corpo table.visualizacao, form[action*="/extensao/Atividade/view.jsf"], form[action*="/extensao/viewDadosCursoEvento.jsf"]'
     )
   );
   const form = document.querySelector(
-    'form[action*="/extensao/areaInternaCursosEventosExtensao.jsf"], #formListaCursosEventosExtensao'
+    'form[action*="/extensao/areaInternaCursosEventosExtensao.jsf"], #formListaCursosEventosExtensao, #formCadastroParticipantes'
   );
   const isAreaInterna =
+    !isLoginPage &&
     !isViewPage &&
     ((window.location.pathname.includes("/extensao/areaInternaCursosEventosExtensao.jsf") && !document.querySelector("#conteudo form:not(#form_menu_discente)")) ||
       Boolean(form));
@@ -49,7 +51,7 @@
 
   // ── 1. Cabeçalho institucional público (#cabecalho) ────────────────────────
   const header = safeQuery("#cabecalho");
-  if (header) {
+  if (header && document.body.dataset.sigaaUxPublicShellReady !== "1") {
     header.classList.add("sigaa-ux-public-header");
     header.setAttribute(
       "aria-label",
@@ -95,32 +97,102 @@
   if (participantBar) {
     participantBar.classList.add("sigaa-ux-participant-bar");
     const divs = Array.from(participantBar.querySelectorAll(":scope > div"));
-    if (divs[0]) divs[0].classList.add("sigaa-ux-participant-info");
-    if (divs[1]) divs[1].classList.add("sigaa-ux-participant-actions");
+    if (divs[0]) {
+      divs[0].classList.add("sigaa-ux-participant-info");
+      divs[0].style.removeProperty("width");
+      divs[0].style.removeProperty("float");
+      divs[0].style.removeProperty("margin-left");
+    }
+    if (divs[1]) {
+      divs[1].classList.add("sigaa-ux-participant-actions");
+      divs[1].style.removeProperty("width");
+      divs[1].style.removeProperty("margin-left");
+      divs[1].style.removeProperty("margin-right");
+    }
     const exitLink = participantBar.querySelector("a");
     if (exitLink) {
       exitLink.classList.add("sigaa-ux-participant-exit");
+      exitLink.style.removeProperty("color");
       exitLink.setAttribute("aria-label", "Sair da área interna de cursos e eventos");
     }
   }
 
-  // ── 3. Painel lateral vazio e área central ─────────────────────────────────
+  // ── 3. Painel lateral e área central ───────────────────────────────────────
   const sidePanel = safeQuery("#painelLateralAreaInterna");
-  if (sidePanel) {
-    const hasMenuContent = Boolean(sidePanel.querySelector("a, button, li, #menuLateral"));
-    if (!hasMenuContent) {
-      sidePanel.classList.add("sigaa-ux-side-empty");
-    }
-  }
-
   const centralPanel = safeQuery("#painelCentralAreaInterna1");
   if (centralPanel) {
     centralPanel.classList.add("sigaa-ux-central-panel");
   }
 
-  // ── 4. Orientações (.descricaoOperacao) ────────────────────────────────────
+  if (sidePanel) {
+    const hasMenuContent = Boolean(sidePanel.querySelector("a, button, li, #menuLateral"));
+    if (!hasMenuContent) {
+      sidePanel.classList.add("sigaa-ux-side-empty");
+    } else {
+      sidePanel.classList.add("sigaa-ux-side-filled");
+      sidePanel.style.removeProperty("width");
+      sidePanel.style.removeProperty("float");
+      sidePanel.style.removeProperty("clear");
+      sidePanel.style.removeProperty("height");
+
+      if (centralPanel && sidePanel.parentNode === centralPanel.parentNode && !document.querySelector(".sigaa-ux-ext-interna-layout")) {
+        const layout = document.createElement("div");
+        layout.className = "sigaa-ux-ext-interna-layout";
+        sidePanel.parentNode.insertBefore(layout, sidePanel);
+        layout.append(sidePanel, centralPanel);
+      }
+
+      const menuItems = sidePanel.querySelectorAll("#menuLateral .operacao, #menuLateral .operacao-over");
+      menuItems.forEach((item) => {
+        item.classList.add("sigaa-ux-ext-menu-item");
+        item.removeAttribute("onmouseover");
+        item.removeAttribute("onmouseout");
+        item.querySelectorAll("[onmouseover], [onmouseout]").forEach((el) => {
+          el.removeAttribute("onmouseover");
+          el.removeAttribute("onmouseout");
+        });
+
+        const link = item.querySelector("a");
+        if (!link || link.dataset.sigaaUxIconReady === "1") return;
+        link.dataset.sigaaUxIconReady = "1";
+
+        const raw = (link.textContent || "").replace(/\s+/g, " ").trim();
+        let iconKey = "chevronRight";
+        if (/alterar cadastro|senha/i.test(raw)) iconKey = "user";
+        else if (/abertos/i.test(raw)) iconKey = "calendar";
+        else if (/meus cursos/i.test(raw)) iconKey = "list";
+
+        const label = document.createElement("span");
+        label.textContent = raw;
+        link.textContent = "";
+        link.append(makeIcon(iconKey, "sigaa-ux-ext-menu-icon"), label);
+      });
+    }
+  }
+
+  // ── 4. Painel de avisos (#painel-erros) e Orientações (.descricaoOperacao) ─
+  const alertPanel = safeQuery("#painel-erros");
+  if (alertPanel) {
+    alertPanel.classList.add("sigaa-ux-alert");
+    alertPanel.style.removeProperty("position");
+    alertPanel.style.removeProperty("padding-bottom");
+    const closeWrap = alertPanel.querySelector("#fechar-painel-erros");
+    if (closeWrap) {
+      closeWrap.style.removeProperty("position");
+      closeWrap.style.removeProperty("bottom");
+      closeWrap.style.removeProperty("right");
+      const closeLink = closeWrap.querySelector("a");
+      if (closeLink) {
+        closeLink.style.removeProperty("color");
+        closeLink.style.removeProperty("font-size");
+      }
+    }
+  }
+
   const descriptionBox = safeQuery("#painelCentralAreaInterna1 .descricaoOperacao");
   if (descriptionBox) {
+    descriptionBox.style.removeProperty("width");
+    descriptionBox.style.removeProperty("margin");
     descriptionBox.classList.add("sigaa-ux-operation-notice");
     descriptionBox.setAttribute("role", "note");
     descriptionBox.setAttribute("aria-label", "Orientações sobre inscrições abertas");
@@ -139,6 +211,58 @@
   }
 
   // ── 5. Formulário de busca (table.formulario) ──────────────────────────────
+  function enhanceDateRangeCell(fieldCell) {
+    const calImgs = Array.from(fieldCell.querySelectorAll('img[src*="calendar.gif"]'));
+    if (calImgs.length === 0) return;
+
+    fieldCell.classList.add("sigaa-ux-date-range-cell");
+    const dateInputs = Array.from(fieldCell.querySelectorAll('input[type="text"]'));
+    dateInputs.forEach((input, idx) => {
+      if (!input.getAttribute("placeholder")) {
+        input.setAttribute("placeholder", "dd/mm/aaaa");
+      }
+      const calImg = calImgs[idx];
+      if (calImg && !input.closest(".sigaa-ux-date-group")) {
+        const group = document.createElement("span");
+        group.className = "sigaa-ux-date-group";
+        input.parentNode.insertBefore(group, input);
+        group.appendChild(input);
+        const trigger = wrapLegacyIconWithSvg(
+          calImg,
+          "calendar",
+          "sigaa-ux-calendar-trigger",
+          "Selecionar data no calendário"
+        );
+        if (trigger) {
+          group.appendChild(trigger);
+          if (SigaaUX.DOM.attachNativeDatePicker) {
+            SigaaUX.DOM.attachNativeDatePicker(trigger, input, calImg);
+          }
+        }
+      }
+    });
+
+    Array.from(fieldCell.childNodes).forEach((node) => {
+      if (node.nodeType === Node.TEXT_NODE) {
+        const txt = node.textContent.trim();
+        if (txt === "a" || txt === "até") {
+          const sep = document.createElement("span");
+          sep.className = "sigaa-ux-date-sep";
+          sep.textContent = "até";
+          node.parentNode.replaceChild(sep, node);
+        }
+      } else if (node.nodeType === Node.ELEMENT_NODE && node.tagName === "I") {
+        const txt = (node.textContent || "").trim().toLowerCase();
+        if (txt === "a" || txt === "até") {
+          const sep = document.createElement("span");
+          sep.className = "sigaa-ux-date-sep";
+          sep.textContent = "até";
+          node.parentNode.replaceChild(sep, node);
+        }
+      }
+    });
+  }
+
   const searchTable = safeQuery("#formListaCursosEventosExtensao table.formulario");
   if (searchTable) {
     searchTable.classList.add("sigaa-ux-search-form");
@@ -148,49 +272,94 @@
         cells[0].classList.add("sigaa-ux-form-check");
         cells[1].classList.add("sigaa-ux-form-label");
         cells[2].classList.add("sigaa-ux-form-field");
+        enhanceDateRangeCell(cells[2]);
+      } else if (cells.length === 2) {
+        cells[0].classList.add("sigaa-ux-form-label");
+        cells[1].classList.add("sigaa-ux-form-field");
+        enhanceDateRangeCell(cells[1]);
+      }
+    });
+  }
 
-        const calImgs = Array.from(cells[2].querySelectorAll('img[src*="calendar.gif"]'));
-        if (calImgs.length > 0) {
-          cells[2].classList.add("sigaa-ux-date-range-cell");
-          const dateInputs = Array.from(cells[2].querySelectorAll('input[type="text"]'));
-          dateInputs.forEach((input, idx) => {
-            if (!input.getAttribute("placeholder")) {
-              input.setAttribute("placeholder", "dd/mm/aaaa");
-            }
-            const calImg = calImgs[idx];
-            if (calImg && !input.closest(".sigaa-ux-date-group")) {
-              const group = document.createElement("span");
-              group.className = "sigaa-ux-date-group";
-              input.parentNode.insertBefore(group, input);
-              group.appendChild(input);
-              const trigger = wrapLegacyIconWithSvg(
-                calImg,
-                "calendar",
-                "sigaa-ux-calendar-trigger",
-                "Selecionar data no calendário"
-              );
-              if (trigger) {
-                group.appendChild(trigger);
-                if (SigaaUX.DOM.attachNativeDatePicker) {
-                  SigaaUX.DOM.attachNativeDatePicker(trigger, input, calImg);
-                }
-              }
-            }
-          });
+  // ── 5b. Formulário de Cadastro/Alteração (#formCadastroParticipantes) ──────
+  const profileForm = safeQuery("#formCadastroParticipantes");
+  const profileTable = profileForm ? profileForm.querySelector("table.formulario") : null;
+  if (profileForm && profileTable) {
+    profileTable.classList.add("sigaa-ux-profile-form");
+    profileTable.style.removeProperty("width");
 
-          Array.from(cells[2].childNodes).forEach((node) => {
-            if (node.nodeType === Node.TEXT_NODE) {
-              const txt = node.textContent.trim();
-              if (txt === "a" || txt === "até") {
-                const sep = document.createElement("span");
-                sep.className = "sigaa-ux-date-sep";
-                sep.textContent = "até";
-                node.parentNode.replaceChild(sep, node);
-              }
-            }
-          });
+    profileTable.querySelectorAll(":scope > tbody > tr").forEach((tr) => {
+      const directCells = Array.from(tr.children).filter((el) => el.tagName === "TD" || el.tagName === "TH");
+      if (
+        directCells.length === 1 &&
+        directCells[0].tagName === "TD" &&
+        !directCells[0].classList.contains("subFormulario") &&
+        !directCells[0].querySelector("table, input, select, textarea") &&
+        (directCells[0].textContent || "").replace(/\u00a0/g, "").trim() === ""
+      ) {
+        tr.classList.add("sigaa-ux-spacer-row");
+      }
+    });
+
+    const radioTable = profileForm.querySelector('table[id*="exibirNomeSocialEmDocumentos"]');
+    if (radioTable) {
+      radioTable.classList.add("sigaa-ux-radio-group");
+    }
+
+    profileTable.querySelectorAll(":scope > tbody > tr > td[colspan='4'] > table").forEach((nested) => {
+      if (!nested.classList.contains("sigaa-ux-radio-group")) {
+        nested.classList.add("sigaa-ux-nested-auth-table");
+        nested.style.removeProperty("width");
+      }
+    });
+
+    const birthInput = profileForm.querySelector('input[id*="dataNascimento"]');
+    const birthCalImg = birthInput && birthInput.parentElement ? birthInput.parentElement.querySelector('img[src*="calendar.gif"]') : null;
+    if (birthInput && birthCalImg && !birthInput.closest(".sigaa-ux-date-group")) {
+      if (!birthInput.getAttribute("placeholder")) {
+        birthInput.setAttribute("placeholder", "dd/mm/aaaa");
+      }
+      const group = document.createElement("span");
+      group.className = "sigaa-ux-date-group";
+      birthInput.parentNode.insertBefore(group, birthInput);
+      group.appendChild(birthInput);
+      const trigger = wrapLegacyIconWithSvg(
+        birthCalImg,
+        "calendar",
+        "sigaa-ux-calendar-trigger",
+        "Selecionar data de nascimento no calendário"
+      );
+      if (trigger) {
+        group.appendChild(trigger);
+        if (SigaaUX.DOM.attachNativeDatePicker) {
+          SigaaUX.DOM.attachNativeDatePicker(trigger, birthInput, birthCalImg);
         }
       }
+    }
+
+    const cepRow = profileForm.querySelector("tr.linhaCep");
+    if (cepRow) {
+      const cepLink = cepRow.querySelector('a[onclick*="ConsultadorCep"]');
+      const cepImg = cepLink ? cepLink.querySelector('img[src*="buscar.gif"]') : null;
+      if (cepLink && cepImg && !cepLink.classList.contains("sigaa-ux-cep-trigger")) {
+        cepLink.classList.add("sigaa-ux-cep-trigger");
+        cepLink.setAttribute("title", "Buscar endereço pelo CEP");
+        cepLink.setAttribute("aria-label", "Buscar endereço pelo CEP");
+        cepImg.remove();
+        cepLink.appendChild(makeIcon("find", "sigaa-ux-cep-icon"));
+      }
+    }
+
+    profileForm.querySelectorAll("center").forEach((centerEl) => {
+      const reqImg = centerEl.querySelector('img[src*="required.gif"]');
+      if (!reqImg) return;
+      centerEl.classList.add("sigaa-ux-required-legend");
+      const badge = document.createElement("span");
+      badge.className = "sigaa-ux-required-dot";
+      badge.setAttribute("aria-hidden", "true");
+      badge.textContent = "*";
+      reqImg.replaceWith(badge);
+      centerEl.querySelectorAll("br").forEach((br) => br.remove());
     });
   }
 
@@ -343,10 +512,10 @@
     });
   });
 
-  // Estado vazio fora da tabela (<center style="color:red;">)
-  document.querySelectorAll("#formListaCursosEventosExtensao > center").forEach((centerEl) => {
-    if (centerEl.querySelector(".sigaa-ux-empty-state")) return;
-    const text = (centerEl.textContent || "").replace(/\s+/g, " ").trim();
+  // Estado vazio fora da tabela (<center style="color:red;"> ou <div style="color:red;">)
+  document.querySelectorAll('#formListaCursosEventosExtensao > center, #formListaCursosEventosExtensao > div[style*="color:red"]').forEach((emptyEl) => {
+    if (emptyEl.querySelector(".sigaa-ux-empty-state")) return;
+    const text = (emptyEl.textContent || "").replace(/\s+/g, " ").trim();
     if (!text) return;
     const box = document.createElement("div");
     box.className = "sigaa-ux-empty-state";
@@ -355,9 +524,9 @@
     const msg = document.createElement("span");
     msg.textContent = text;
     box.append(icon, msg);
-    centerEl.removeAttribute("style");
-    centerEl.textContent = "";
-    centerEl.appendChild(box);
+    emptyEl.removeAttribute("style");
+    emptyEl.textContent = "";
+    emptyEl.appendChild(box);
   });
 
   // ── 9. Link de retorno (Página Inicial) e rodapé ───────────────────────────
