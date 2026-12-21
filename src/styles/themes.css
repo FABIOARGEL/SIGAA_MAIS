@@ -8,7 +8,8 @@ html[data-sigaa-ux-font-scale]:not([data-sigaa-ux-font-scale="1"]) body[class*="
 }
 
 /* ── Modo Escuro (Estilo Discord + Verde UFOPA) ──────────────────────────── */
-html[data-sigaa-ux-theme="dark"] {
+html.sigaa-ux-document[data-sigaa-ux-theme="dark"],
+html[data-sigaa-ux-theme="dark"]:has(body[class*="sigaa-ux-"]) {
   color-scheme: dark !important;
   background-color: #1e1f22 !important;
 }
@@ -67,7 +68,7 @@ html[data-sigaa-ux-theme="dark"] body[class*="sigaa-ux-"] :is(#info-sistema .sig
 }
 
 /* Cabeçalhos de painel/seção em Verde UFOPA com texto branco nítido */
-html[data-sigaa-ux-theme="dark"] body[class*="sigaa-ux-"] :is(.sigaa-ux-panel h4.sigaa-ux-panel-heading, .sigaa-ux-panel .simple-panel > h4, #perfil-docente > #agenda-docente:last-of-type > h4, table.formulario caption, table.listagem caption, table.visualizacao caption) {
+html[data-sigaa-ux-theme="dark"] body[class*="sigaa-ux-"] :is(.sigaa-ux-panel h4.sigaa-ux-panel-heading, .sigaa-ux-panel .simple-panel > h4, #perfil-docente > #agenda-docente:last-of-type > h4, table.formulario caption, table.listagem:not(.sigaa-ux-docentes-grid-table) caption, table.visualizacao caption) {
   background: #0f6460 !important;
   color: #ffffff !important;
   border-bottom-color: #0b4c49 !important;
@@ -167,8 +168,14 @@ html[data-sigaa-ux-theme="dark"] body[class*="sigaa-ux-"] :is(table.formulario, 
   border-color: var(--sigaa-ux-line) !important;
 }
 
-html[data-sigaa-ux-theme="dark"] body[class*="sigaa-ux-"] :is(table.formulario th, table.listagem th, table.visualizacao th, #tbAtividades th) {
+html[data-sigaa-ux-theme="dark"] body[class*="sigaa-ux-"] :is(table.listagem th, table.formulario thead th, table.visualizacao thead th, table.subFormulario thead th, #tbAtividades th, table.formulario th.subFormulario, table.formulario th.agrupador, table.visualizacao th.subFormulario, table.visualizacao th.agrupador) {
   background-color: var(--sigaa-ux-surface-soft) !important;
+  color: #e8eded !important;
+  border-color: var(--sigaa-ux-line) !important;
+}
+
+html[data-sigaa-ux-theme="dark"] body[class*="sigaa-ux-"] :is(table.formulario tbody th, table.formulario > tr > th, table.visualizacao tbody th, table.visualizacao > tr > th, table.subFormulario tbody th, table.subFormulario > tr > th):not(.subFormulario):not(.agrupador) {
+  background-color: var(--sigaa-ux-surface) !important;
   color: #e8eded !important;
   border-color: var(--sigaa-ux-line) !important;
 }
@@ -901,6 +908,15 @@ html[data-sigaa-ux-theme="dark"] body.sigaa-ux-sae-detalhes-active .sigaa-ux-fil
   color: #ffffff !important;
 }
 
+html[data-sigaa-ux-theme="dark"] body[class*="sigaa-ux-"] .sigaa-ux-filter-toggle-hint {
+  color: #f2f3f5 !important;
+}
+
+html[data-sigaa-ux-theme="dark"] body[class*="sigaa-ux-"] :is(.sigaa-ux-filter-toggle-icon svg, .sigaa-ux-filter-toggle-chevron svg) {
+  color: #ffffff !important;
+  stroke: #ffffff !important;
+}
+
 html[data-sigaa-ux-theme="dark"] body[class*="sigaa-ux-"] .sigaa-ux-theme-menu .sigaa-ux-theme-option {
   background: transparent !important;
   border: 1px solid transparent !important;
@@ -962,7 +978,8 @@ html[data-sigaa-ux-theme="dark"] body[class*="sigaa-ux-"] .sigaa-ux-drawer-searc
 }
 
 /* ── Alto Contraste (sem letras verdes e sem bordas duplicadas) ───────────── */
-html[data-sigaa-ux-theme="high-contrast"] {
+html.sigaa-ux-document[data-sigaa-ux-theme="high-contrast"],
+html[data-sigaa-ux-theme="high-contrast"]:has(body[class*="sigaa-ux-"]) {
   color-scheme: dark !important;
   background-color: #000000 !important;
 }
@@ -1269,6 +1286,8 @@ html[data-sigaa-ux-theme="high-contrast"] body[class*="sigaa-ux-"] :is(.sigaa-ux
   html[data-sigaa-ux-theme] body.sigaa-ux-sae-bolsa-acompanhamento-active #conteudo :is(table.sigaa-ux-requests-table, table.sigaa-ux-requests-table tbody),
   html[data-sigaa-ux-theme] body.sigaa-ux-sae-ru-desbloqueio-active #conteudo :is(table.sigaa-ux-ru-table, table.sigaa-ux-ru-table tbody),
   html[data-sigaa-ux-theme] body.sigaa-ux-sae-detalhes-active #conteudo :is(table.sigaa-ux-family-table, table.sigaa-ux-family-table tbody),
+  html[data-sigaa-ux-theme] body.sigaa-ux-public-acervo-active #corpo :is(.sigaa-ux-table-scroll, .sigaa-ux-acervo-results-wrap, table.listagem, table.listagem thead, table.listagem tbody, table.listagem tfoot, table.listagem tr.sigaa-ux-acervo-download-subrow, table.listagem tr.sigaa-ux-acervo-article-action-row),
+  html[data-sigaa-ux-theme] body.sigaa-ux-public-detalhes-materiais-active #corpo :is(.sigaa-ux-table-scroll, table.subFormulario, table.subFormulario tbody),
   html[data-sigaa-ux-theme] body:is(.sigaa-ux-extensao-documentos-active, .sigaa-ux-monitoria-projetos-active, .sigaa-ux-prodocente-acervo-active, .sigaa-ux-stricto-defesas-active) #conteudo table.listagem tr.sigaa-ux-group-row {
     background: transparent !important;
     background-color: transparent !important;
@@ -1284,7 +1303,11 @@ html[data-sigaa-ux-theme="high-contrast"] body[class*="sigaa-ux-"] :is(.sigaa-ux
   html[data-sigaa-ux-theme] body.sigaa-ux-estagio-cadastro-active #conteudo :is(table.visualizacao, table.formulario) > tbody > tr > :is(th, td):not(.subFormulario),
   html[data-sigaa-ux-theme] body.sigaa-ux-cxpostal-active table[id="form:itens"] tbody > tr > td.rich-table-cell,
   html[data-sigaa-ux-theme] body.sigaa-ux-cxpostal-active table[id="form:itens"] tbody > tr.linhaPar > td.rich-table-cell,
-  html[data-sigaa-ux-theme] body.sigaa-ux-cxpostal-active table[id="form:itens"] tbody > tr.linhaImpar > td.rich-table-cell {
+  html[data-sigaa-ux-theme] body.sigaa-ux-cxpostal-active table[id="form:itens"] tbody > tr.linhaImpar > td.rich-table-cell,
+  html[data-sigaa-ux-theme] body.sigaa-ux-public-acervo-active #corpo table.listagem > tbody > tr > td:not(.sigaa-ux-col-edition):not(.sigaa-ux-col-year):not(.sigaa-ux-col-qty),
+  html[data-sigaa-ux-theme] body.sigaa-ux-public-acervo-active #corpo table.listagem > tbody > tr.linhaPar > td:not(.sigaa-ux-col-edition):not(.sigaa-ux-col-year):not(.sigaa-ux-col-qty),
+  html[data-sigaa-ux-theme] body.sigaa-ux-public-acervo-active #corpo table.listagem > tbody > tr.linhaImpar > td:not(.sigaa-ux-col-edition):not(.sigaa-ux-col-year):not(.sigaa-ux-col-qty),
+  html[data-sigaa-ux-theme] body.sigaa-ux-public-detalhes-materiais-active #corpo table.subFormulario > tbody > tr.sigaa-ux-detmat-copy-row > td {
     background: transparent !important;
     background-color: transparent !important;
     box-shadow: none !important;
@@ -1293,7 +1316,8 @@ html[data-sigaa-ux-theme="high-contrast"] body[class*="sigaa-ux-"] :is(.sigaa-ux
   html[data-sigaa-ux-theme="high-contrast"] body:is(.sigaa-ux-extensao-active:not(.sigaa-ux-extensao-view-active), .sigaa-ux-sae-adesoes-active, .sigaa-ux-sae-detalhes-active, .sigaa-ux-agregador-bolsas-active, .sigaa-ux-sae-bolsa-solicitacao-active, .sigaa-ux-sae-bolsa-acompanhamento-active, .sigaa-ux-sae-ru-desbloqueio-active, .sigaa-ux-sae-grupos-active, .sigaa-ux-estagio-mural-active, .sigaa-ux-estagio-convenios-active, .sigaa-ux-relacoes-editais-active, .sigaa-ux-relacoes-inscricoes-active, .sigaa-ux-cv-buscar-active, .sigaa-ux-cv-visualizar-active, .sigaa-ux-graduacao-forum-active, .sigaa-ux-prodocente-acervo-active) #conteudo :is(table.listagem, table.sigaa-ux-family-table, table.sigaa-ux-requests-table, table.sigaa-ux-ru-table) tbody tr:not(.sigaa-ux-group-row),
   html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-stricto-defesas-active #conteudo table.listagem tbody.sigaa-ux-student-tbody,
   html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-stricto-defesas-active #conteudo table.listagem tbody.sigaa-ux-student-tbody tr.sigaa-ux-banca-row,
-  html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-stricto-defesas-active #conteudo table.sigaa-ux-members-table tbody tr {
+  html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-stricto-defesas-active #conteudo table.sigaa-ux-members-table tbody tr,
+  html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-public-acervo-active #corpo table.listagem > tbody > tr:is(.sigaa-ux-acervo-result-row, .sigaa-ux-acervo-article-row) {
     background: #000000 !important;
     background-color: #000000 !important;
     border: 1.5px solid #ffffff !important;
@@ -1318,7 +1342,6 @@ html[data-sigaa-ux-theme="dark"] body:is(.sigaa-ux-prodocente-acervo-active, .si
   color: #f2f3f5 !important;
 }
 
-html[data-sigaa-ux-theme="dark"] body.sigaa-ux-geral-mesario-active #conteudo table.formulario > tbody > tr > th,
 html[data-sigaa-ux-theme="dark"] body.sigaa-ux-geral-mesario-active #conteudo table.formulario > tfoot td {
   background-color: var(--sigaa-ux-surface) !important;
   color: #f2f3f5 !important;
@@ -1345,7 +1368,6 @@ html[data-sigaa-ux-theme="dark"] body.sigaa-ux-sipac-saldo-cartao-active .sigaa-
   color: #ff8a80 !important;
 }
 
-html[data-sigaa-ux-theme="dark"] body.sigaa-ux-extrator-lista-active #conteudo table.formulario > tbody > tr > th,
 html[data-sigaa-ux-theme="dark"] body.sigaa-ux-extrator-lista-active #conteudo table.formulario > tfoot td {
   background-color: var(--sigaa-ux-surface) !important;
   color: #f2f3f5 !important;
@@ -2672,4 +2694,33 @@ html:not([data-sigaa-ux-theme="high-contrast"]) body.sigaa-ux-relatorio-indices-
   border-bottom: 1px solid var(--sigaa-ux-line) !important;
   outline: 0 !important;
   box-shadow: none !important;
+}
+
+/* Destaque e foco da busca desktop no Modo Escuro e Alto Contraste */
+html[data-sigaa-ux-theme="dark"] body[class*="sigaa-ux-"] :is(#info-sistema, #cabecalho, #menu-dropdown) .sigaa-ux-search-mark {
+  background: var(--sigaa-ux-brand-700) !important;
+  color: #ffffff !important;
+}
+
+html[data-sigaa-ux-theme="high-contrast"] body[class*="sigaa-ux-"] :is(#info-sistema, #cabecalho, #menu-dropdown) .sigaa-ux-search-mark {
+  background: #ffd60a !important;
+  color: #000000 !important;
+}
+
+html[data-sigaa-ux-theme="high-contrast"] body[class*="sigaa-ux-"] :is(#info-sistema, #cabecalho, #menu-dropdown) .sigaa-ux-desktop-search-field:focus-within {
+  border-color: #ffd60a !important;
+  background: #000000 !important;
+  box-shadow: 0 0 0 2px #ffd60a !important;
+}
+
+html[data-sigaa-ux-theme="high-contrast"] body[class*="sigaa-ux-"] :is(#info-sistema, #cabecalho, #menu-dropdown) .sigaa-ux-desktop-search-results {
+  background: #000000 !important;
+  border-color: #ffffff !important;
+  color: #ffffff !important;
+}
+
+html[data-sigaa-ux-theme="high-contrast"] body[class*="sigaa-ux-"] :is(#info-sistema, #cabecalho, #menu-dropdown) .sigaa-ux-desktop-search-item:hover,
+html[data-sigaa-ux-theme="high-contrast"] body[class*="sigaa-ux-"] :is(#info-sistema, #cabecalho, #menu-dropdown) .sigaa-ux-desktop-search-item.is-active {
+  background: #1a1a1a !important;
+  outline: 1px solid #ffd60a !important;
 }
