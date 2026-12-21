@@ -1,0 +1,321 @@
+/* SIGAA MAIS — Portal Público · Biblioteca · Novas Aquisições (Formulário de Busca)
+   Escopo: body.sigaa-ux-public-novas-form-active */
+
+body.sigaa-ux-public-novas-form-active #corpo {
+  width: 100% !important;
+  max-width: 1200px !important;
+  margin: 0 auto !important;
+  padding: var(--sigaa-ux-space-5) clamp(14px, 3vw, 32px) var(--sigaa-ux-space-6) !important;
+  background: transparent !important;
+  background-image: none !important;
+  box-sizing: border-box !important;
+  overflow-x: clip !important;
+}
+
+/* Título principal */
+body.sigaa-ux-public-novas-form-active #corpo > h2 {
+  display: flex !important;
+  align-items: center !important;
+  gap: 10px !important;
+  margin: 0 0 var(--sigaa-ux-space-4) !important;
+}
+
+body.sigaa-ux-public-novas-form-active .sigaa-ux-novas-form-title-icon {
+  display: inline-flex !important;
+  width: 22px !important;
+  height: 22px !important;
+  flex: 0 0 22px !important;
+  color: var(--sigaa-ux-brand-700) !important;
+}
+
+body.sigaa-ux-public-novas-form-active .sigaa-ux-novas-form-title-icon svg {
+  width: 22px !important;
+  height: 22px !important;
+  fill: none !important;
+  stroke: currentColor !important;
+  stroke-width: 1.8 !important;
+}
+
+/* Tabela de busca */
+body.sigaa-ux-public-novas-form-active #form {
+  width: 100% !important;
+  max-width: 100% !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  box-sizing: border-box !important;
+}
+
+body.sigaa-ux-public-novas-form-active #form table#tableDadosPesquisa {
+  width: 100% !important;
+  max-width: 100% !important;
+  margin: 0 0 var(--sigaa-ux-space-4) !important;
+  box-sizing: border-box !important;
+}
+
+body.sigaa-ux-public-novas-form-active #form table#tableDadosPesquisa > caption {
+  display: table-caption !important;
+  text-align: left !important;
+}
+
+body.sigaa-ux-public-novas-form-active .sigaa-ux-novas-form-cap-inner {
+  display: inline-flex !important;
+  align-items: center !important;
+  gap: 8px !important;
+  color: #ffffff !important;
+}
+
+body.sigaa-ux-public-novas-form-active .sigaa-ux-novas-form-cap-icon {
+  display: inline-flex !important;
+  width: 16px !important;
+  height: 16px !important;
+  flex: 0 0 16px !important;
+  color: #ffffff !important;
+}
+
+body.sigaa-ux-public-novas-form-active .sigaa-ux-novas-form-cap-icon svg {
+  width: 16px !important;
+  height: 16px !important;
+  fill: none !important;
+  stroke: currentColor !important;
+  stroke-width: 1.8 !important;
+}
+
+body.sigaa-ux-public-novas-form-active #form table#tableDadosPesquisa > tbody > tr > th {
+  width: 180px !important;
+  text-align: right !important;
+  vertical-align: middle !important;
+}
+
+body.sigaa-ux-public-novas-form-active #form table#tableDadosPesquisa > tbody > tr.sigaa-ux-novas-row-libraries > th {
+  vertical-align: top !important;
+  padding-top: 14px !important;
+}
+
+/* Subtabelas internas sem bordas nem fundo legado */
+body.sigaa-ux-public-novas-form-active #form table.sigaa-ux-novas-inner-table,
+body.sigaa-ux-public-novas-form-active #form table.sigaa-ux-novas-inner-table tbody,
+body.sigaa-ux-public-novas-form-active #form table.sigaa-ux-novas-inner-table tr,
+body.sigaa-ux-public-novas-form-active #form table.sigaa-ux-novas-inner-table td {
+  border: 0 !important;
+  background: transparent !important;
+  background-color: transparent !important;
+  box-shadow: none !important;
+  margin: 0 !important;
+}
+
+body.sigaa-ux-public-novas-form-active #form table.sigaa-ux-novas-inner-table {
+  width: 100% !important;
+  max-width: 100% !important;
+  border-collapse: collapse !important;
+}
+
+body.sigaa-ux-public-novas-form-active #form table.sigaa-ux-novas-inner-table td {
+  padding: 0 !important;
+  vertical-align: middle !important;
+}
+
+body.sigaa-ux-public-novas-form-active #form table.sigaa-ux-novas-inner-table td.sigaa-ux-novas-help-cell {
+  width: 44px !important;
+  padding-left: 8px !important;
+  vertical-align: top !important;
+}
+
+/* Select múltiplo de bibliotecas */
+body.sigaa-ux-public-novas-form-active #form select[multiple] {
+  width: 100% !important;
+  max-width: 560px !important;
+  min-height: 156px !important;
+  padding: 6px 8px !important;
+  border: 1px solid var(--sigaa-ux-line) !important;
+  border-radius: var(--sigaa-ux-radius-sm) !important;
+  background: var(--sigaa-ux-surface) !important;
+  color: var(--sigaa-ux-ink) !important;
+  font-family: var(--sigaa-ux-font) !important;
+  font-size: var(--sigaa-ux-size-base) !important;
+  line-height: 1.45 !important;
+  box-sizing: border-box !important;
+}
+
+body.sigaa-ux-public-novas-form-active #form select[multiple] option {
+  padding: 4px 6px !important;
+  border-radius: var(--sigaa-ux-radius-sm) !important;
+}
+
+body.sigaa-ux-public-novas-form-active #form select[id*="somAreaCNPQ"] {
+  width: 100% !important;
+  max-width: 560px !important;
+}
+
+/* Linha de período */
+body.sigaa-ux-public-novas-form-active #form .sigaa-ux-novas-period-prefix {
+  width: auto !important;
+  padding-right: 10px !important;
+  color: var(--sigaa-ux-ink) !important;
+  font-family: var(--sigaa-ux-font) !important;
+  font-size: var(--sigaa-ux-size-base) !important;
+  white-space: nowrap !important;
+}
+
+body.sigaa-ux-public-novas-form-active #form .sigaa-ux-novas-period-controls {
+  display: flex !important;
+  flex-wrap: wrap !important;
+  align-items: center !important;
+  gap: 8px !important;
+}
+
+body.sigaa-ux-public-novas-form-active #form .sigaa-ux-novas-period-controls input[type="text"] {
+  width: 132px !important;
+  max-width: 100% !important;
+}
+
+/* Link de retorno ao menu principal */
+body.sigaa-ux-public-novas-form-active .sigaa-ux-novas-form-back-wrap {
+  display: flex !important;
+  justify-content: center !important;
+  width: 100% !important;
+  margin: var(--sigaa-ux-space-4) 0 0 !important;
+}
+
+body.sigaa-ux-public-novas-form-active #corpo a.sigaa-ux-novas-form-back-link {
+  display: inline-flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  gap: 8px !important;
+  min-height: 40px !important;
+  padding: 8px 18px !important;
+  border: 1px solid var(--sigaa-ux-line) !important;
+  border-radius: var(--sigaa-ux-radius-md) !important;
+  background: var(--sigaa-ux-surface) !important;
+  color: var(--sigaa-ux-ink) !important;
+  font-family: var(--sigaa-ux-font) !important;
+  font-size: var(--sigaa-ux-size-base) !important;
+  font-weight: 600 !important;
+  text-decoration: none !important;
+  box-sizing: border-box !important;
+  transition: background-color 140ms ease, border-color 140ms ease !important;
+}
+
+body.sigaa-ux-public-novas-form-active #corpo a.sigaa-ux-novas-form-back-link:hover {
+  background: var(--sigaa-ux-surface-soft) !important;
+  border-color: var(--sigaa-ux-brand-200) !important;
+  text-decoration: none !important;
+}
+
+body.sigaa-ux-public-novas-form-active .sigaa-ux-novas-form-back-icon {
+  display: inline-flex !important;
+  width: 16px !important;
+  height: 16px !important;
+  flex: 0 0 16px !important;
+  color: currentColor !important;
+}
+
+body.sigaa-ux-public-novas-form-active .sigaa-ux-novas-form-back-icon svg {
+  width: 16px !important;
+  height: 16px !important;
+  fill: none !important;
+  stroke: currentColor !important;
+  stroke-width: 1.8 !important;
+}
+
+/* ── Responsivo Mobile ──────────────────────────────────────────────────── */
+@media (max-width: 768px) {
+  body.sigaa-ux-public-novas-form-active #form table#tableDadosPesquisa > tbody > tr > th {
+    width: 100% !important;
+    text-align: left !important;
+    padding: 10px 14px 4px !important;
+  }
+
+  body.sigaa-ux-public-novas-form-active #form table#tableDadosPesquisa > tbody > tr.sigaa-ux-novas-row-libraries > th {
+    padding-top: 10px !important;
+  }
+
+  body.sigaa-ux-public-novas-form-active #form select[multiple],
+  body.sigaa-ux-public-novas-form-active #form select[id*="somAreaCNPQ"] {
+    max-width: 100% !important;
+  }
+
+  body.sigaa-ux-public-novas-form-active #form table.sigaa-ux-novas-inner-table,
+  body.sigaa-ux-public-novas-form-active #form table.sigaa-ux-novas-inner-table tbody,
+  body.sigaa-ux-public-novas-form-active #form table.sigaa-ux-novas-inner-table tr,
+  body.sigaa-ux-public-novas-form-active #form table.sigaa-ux-novas-inner-table td {
+    display: block !important;
+    width: 100% !important;
+    box-sizing: border-box !important;
+  }
+
+  body.sigaa-ux-public-novas-form-active #form table.sigaa-ux-novas-inner-table td.sigaa-ux-novas-help-cell {
+    width: 100% !important;
+    padding: 6px 0 0 !important;
+  }
+
+  body.sigaa-ux-public-novas-form-active #form .sigaa-ux-novas-period-prefix {
+    padding: 0 0 4px !important;
+  }
+
+  body.sigaa-ux-public-novas-form-active #form .sigaa-ux-novas-period-controls {
+    display: flex !important;
+    flex-wrap: wrap !important;
+    align-items: center !important;
+    gap: 8px !important;
+  }
+
+  body.sigaa-ux-public-novas-form-active #form .sigaa-ux-novas-period-controls .sigaa-ux-public-date-group {
+    flex: 1 1 auto !important;
+    width: auto !important;
+    min-width: 0 !important;
+    margin: 0 !important;
+  }
+
+  body.sigaa-ux-public-novas-form-active #form .sigaa-ux-novas-period-controls input[type="text"] {
+    width: 100% !important;
+  }
+
+  body.sigaa-ux-public-novas-form-active #corpo a.sigaa-ux-novas-form-back-link {
+    width: 100% !important;
+    min-height: 44px !important;
+  }
+}
+
+/* ── Modo Escuro (dark) ─────────────────────────────────────────────────── */
+html[data-sigaa-ux-theme="dark"] body.sigaa-ux-public-novas-form-active .sigaa-ux-novas-form-title-icon,
+html[data-sigaa-ux-theme="dark"] body.sigaa-ux-public-novas-form-active .sigaa-ux-novas-form-cap-icon,
+html[data-sigaa-ux-theme="dark"] body.sigaa-ux-public-novas-form-active .sigaa-ux-novas-form-back-icon,
+html[data-sigaa-ux-theme="dark"] body.sigaa-ux-public-novas-form-active #corpo a.sigaa-ux-novas-form-back-link {
+  color: #ffffff !important;
+}
+
+html[data-sigaa-ux-theme="dark"] body.sigaa-ux-public-novas-form-active #form select[multiple] {
+  background: var(--sigaa-ux-surface) !important;
+  border-color: var(--sigaa-ux-line) !important;
+  color: #f2f3f5 !important;
+}
+
+html[data-sigaa-ux-theme="dark"] body.sigaa-ux-public-novas-form-active #corpo a.sigaa-ux-novas-form-back-link:hover {
+  background: var(--sigaa-ux-surface) !important;
+  border-color: var(--sigaa-ux-brand-500) !important;
+  color: #ffffff !important;
+}
+
+/* ── Alto Contraste (high-contrast) ─────────────────────────────────────── */
+html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-public-novas-form-active #form select[multiple],
+html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-public-novas-form-active #corpo a.sigaa-ux-novas-form-back-link {
+  background: #000000 !important;
+  border-color: #ffffff !important;
+  color: #ffffff !important;
+}
+
+html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-public-novas-form-active #corpo a.sigaa-ux-novas-form-back-link:hover {
+  background: #ffd60a !important;
+  border-color: #ffd60a !important;
+  color: #000000 !important;
+}
+
+html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-public-novas-form-active .sigaa-ux-novas-form-title-icon,
+html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-public-novas-form-active .sigaa-ux-novas-form-cap-icon,
+html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-public-novas-form-active .sigaa-ux-novas-form-back-icon {
+  color: #ffffff !important;
+}
+
+html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-public-novas-form-active #corpo a.sigaa-ux-novas-form-back-link:hover .sigaa-ux-novas-form-back-icon {
+  color: #000000 !important;
+}

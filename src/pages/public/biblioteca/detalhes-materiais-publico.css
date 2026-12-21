@@ -1,0 +1,759 @@
+/* SIGAA MAIS — Portal Público · Biblioteca · Materiais de um Título
+   Escopo: body.sigaa-ux-public-detalhes-materiais-active */
+
+body.sigaa-ux-public-detalhes-materiais-active #corpo {
+  width: 100% !important;
+  max-width: 1200px !important;
+  margin: 0 auto !important;
+  padding: var(--sigaa-ux-space-5) clamp(14px, 3vw, 32px) var(--sigaa-ux-space-6) !important;
+  background: transparent !important;
+  background-image: none !important;
+  box-sizing: border-box !important;
+  overflow-x: clip !important;
+}
+
+body.sigaa-ux-public-detalhes-materiais-active #corpo,
+body.sigaa-ux-public-detalhes-materiais-active #corpo :is(h2, caption, th, td, a, span, input, select, button) {
+  font-family: var(--sigaa-ux-font) !important;
+  font-variant: normal !important;
+}
+
+/* Título principal */
+body.sigaa-ux-public-detalhes-materiais-active #container #corpo > h2,
+body.sigaa-ux-public-detalhes-materiais-active #corpo > h2 {
+  display: flex !important;
+  align-items: center !important;
+  gap: 10px !important;
+  margin: 0 0 var(--sigaa-ux-space-4) !important;
+  color: var(--sigaa-ux-ink) !important;
+  font-size: var(--sigaa-ux-size-lg) !important;
+  font-weight: 700 !important;
+}
+
+body.sigaa-ux-public-detalhes-materiais-active .sigaa-ux-detmat-title-icon {
+  display: inline-flex !important;
+  width: 22px !important;
+  height: 22px !important;
+  flex: 0 0 22px !important;
+  color: var(--sigaa-ux-brand-950) !important;
+}
+
+body.sigaa-ux-public-detalhes-materiais-active .sigaa-ux-detmat-title-icon svg {
+  width: 22px !important;
+  height: 22px !important;
+  fill: none !important;
+  stroke: currentColor !important;
+  stroke-width: 1.8 !important;
+}
+
+/* Navegação entre registros */
+body.sigaa-ux-public-detalhes-materiais-active .sigaa-ux-detmat-nav {
+  display: flex !important;
+  flex-wrap: wrap !important;
+  align-items: center !important;
+  justify-content: center !important;
+  gap: 8px !important;
+  margin: 0 0 var(--sigaa-ux-space-4) !important;
+  padding: 0 !important;
+  width: 100% !important;
+  box-sizing: border-box !important;
+}
+
+body.sigaa-ux-public-detalhes-materiais-active .sigaa-ux-detmat-nav .button_pagination {
+  display: inline-flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  min-height: 36px !important;
+  padding: 6px 14px !important;
+  border: 1px solid var(--sigaa-ux-line) !important;
+  border-radius: var(--sigaa-ux-radius-sm) !important;
+  background: var(--sigaa-ux-surface) !important;
+  background-image: none !important;
+  color: var(--sigaa-ux-ink) !important;
+  font-size: var(--sigaa-ux-size-sm) !important;
+  font-weight: 600 !important;
+  text-decoration: none !important;
+  box-sizing: border-box !important;
+}
+
+body.sigaa-ux-public-detalhes-materiais-active .sigaa-ux-detmat-nav-link:hover {
+  border-color: var(--sigaa-ux-brand-200) !important;
+  background: var(--sigaa-ux-brand-50) !important;
+  color: var(--sigaa-ux-brand-950) !important;
+}
+
+body.sigaa-ux-public-detalhes-materiais-active .sigaa-ux-detmat-nav-disabled {
+  opacity: 0.45 !important;
+  cursor: default !important;
+}
+
+/* Tabela Dados do Título */
+body.sigaa-ux-public-detalhes-materiais-active .sigaa-ux-table-scroll {
+  overflow: visible !important;
+  border: 0 !important;
+  background: transparent !important;
+  box-shadow: none !important;
+  margin: 0 !important;
+}
+
+body.sigaa-ux-public-detalhes-materiais-active table.sigaa-ux-detmat-info-table,
+body.sigaa-ux-public-detalhes-materiais-active table.sigaa-ux-detmat-filter-table {
+  width: 100% !important;
+  margin: 0 0 var(--sigaa-ux-space-4) !important;
+  border: 1px solid var(--sigaa-ux-line) !important;
+  border-radius: var(--sigaa-ux-radius-md) !important;
+  border-collapse: separate !important;
+  border-spacing: 0 !important;
+  background: var(--sigaa-ux-surface) !important;
+  box-shadow: var(--sigaa-ux-shadow-sm) !important;
+  overflow: hidden !important;
+  box-sizing: border-box !important;
+}
+
+body.sigaa-ux-public-detalhes-materiais-active table.sigaa-ux-detmat-info-table > caption {
+  display: table-caption !important;
+  padding: 12px 16px !important;
+  border: 0 !important;
+  border-bottom: 1px solid var(--sigaa-ux-line) !important;
+  background: var(--sigaa-ux-brand-950) !important;
+  background-image: none !important;
+  color: #ffffff !important;
+  font-size: var(--sigaa-ux-size-sm) !important;
+  font-weight: 700 !important;
+  letter-spacing: 0.03em !important;
+  text-transform: uppercase !important;
+  text-align: left !important;
+}
+
+body.sigaa-ux-public-detalhes-materiais-active .sigaa-ux-detmat-cap-inner {
+  display: inline-flex !important;
+  align-items: center !important;
+  gap: 8px !important;
+  color: #ffffff !important;
+}
+
+body.sigaa-ux-public-detalhes-materiais-active .sigaa-ux-detmat-cap-icon {
+  display: inline-flex !important;
+  width: 16px !important;
+  height: 16px !important;
+  color: #ffffff !important;
+}
+
+body.sigaa-ux-public-detalhes-materiais-active .sigaa-ux-detmat-cap-icon svg {
+  width: 16px !important;
+  height: 16px !important;
+  fill: none !important;
+  stroke: currentColor !important;
+  stroke-width: 1.8 !important;
+}
+
+body.sigaa-ux-public-detalhes-materiais-active table.sigaa-ux-detmat-info-table > tbody > tr > th,
+body.sigaa-ux-public-detalhes-materiais-active table.sigaa-ux-detmat-info-table > tbody > tr > td {
+  padding: 10px 14px !important;
+  border: 0 !important;
+  border-bottom: 1px solid var(--sigaa-ux-line) !important;
+  background: var(--sigaa-ux-surface) !important;
+  color: var(--sigaa-ux-ink) !important;
+  font-size: var(--sigaa-ux-size-base) !important;
+  line-height: 1.45 !important;
+  vertical-align: top !important;
+}
+
+body.sigaa-ux-public-detalhes-materiais-active table.sigaa-ux-detmat-info-table > tbody > tr:last-child > th,
+body.sigaa-ux-public-detalhes-materiais-active table.sigaa-ux-detmat-info-table > tbody > tr:last-child > td {
+  border-bottom: 0 !important;
+}
+
+body.sigaa-ux-public-detalhes-materiais-active table.sigaa-ux-detmat-info-table > tbody > tr > th {
+  width: 240px !important;
+  color: var(--sigaa-ux-muted) !important;
+  font-weight: 700 !important;
+  text-align: right !important;
+}
+
+body.sigaa-ux-public-detalhes-materiais-active table.sigaa-ux-detmat-info-table td table,
+body.sigaa-ux-public-detalhes-materiais-active table.sigaa-ux-detmat-info-table td table tbody,
+body.sigaa-ux-public-detalhes-materiais-active table.sigaa-ux-detmat-info-table td table tr,
+body.sigaa-ux-public-detalhes-materiais-active table.sigaa-ux-detmat-info-table td table td {
+  width: auto !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  border: 0 !important;
+  border-collapse: collapse !important;
+  border-spacing: 0 !important;
+  background: transparent !important;
+  box-shadow: none !important;
+  color: inherit !important;
+  font-size: inherit !important;
+}
+
+/* Chips de Assunto */
+body.sigaa-ux-public-detalhes-materiais-active .sigaa-ux-detmat-subjects {
+  display: flex !important;
+  flex-wrap: wrap !important;
+  gap: 6px !important;
+}
+
+body.sigaa-ux-public-detalhes-materiais-active .sigaa-ux-detmat-subject-chip {
+  display: inline-flex !important;
+  align-items: center !important;
+  padding: 3px 10px !important;
+  border: 1px solid var(--sigaa-ux-line) !important;
+  border-radius: 999px !important;
+  background: var(--sigaa-ux-surface-soft) !important;
+  color: var(--sigaa-ux-ink) !important;
+  font-size: var(--sigaa-ux-size-sm) !important;
+  font-weight: 600 !important;
+}
+
+/* Legenda */
+body.sigaa-ux-public-detalhes-materiais-active .sigaa-ux-detmat-legend {
+  display: flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  width: 100% !important;
+  margin: 0 0 var(--sigaa-ux-space-3) !important;
+  padding: 10px 14px !important;
+  border: 1px solid var(--sigaa-ux-line) !important;
+  border-radius: var(--sigaa-ux-radius-md) !important;
+  background: var(--sigaa-ux-surface) !important;
+  background-image: none !important;
+  box-sizing: border-box !important;
+}
+
+body.sigaa-ux-public-detalhes-materiais-active .sigaa-ux-detmat-legend-item {
+  display: inline-flex !important;
+  align-items: center !important;
+  gap: 8px !important;
+  color: var(--sigaa-ux-muted) !important;
+  font-size: var(--sigaa-ux-size-sm) !important;
+  font-weight: 600 !important;
+}
+
+body.sigaa-ux-public-detalhes-materiais-active .sigaa-ux-detmat-legend-icon {
+  display: inline-flex !important;
+  width: 16px !important;
+  height: 16px !important;
+  color: var(--sigaa-ux-brand-950) !important;
+}
+
+body.sigaa-ux-public-detalhes-materiais-active .sigaa-ux-detmat-legend-icon svg {
+  width: 16px !important;
+  height: 16px !important;
+  fill: none !important;
+  stroke: currentColor !important;
+  stroke-width: 1.8 !important;
+}
+
+/* Filtros e Exemplares */
+body.sigaa-ux-public-detalhes-materiais-active tr.sigaa-ux-detmat-spacer {
+  display: none !important;
+}
+
+body.sigaa-ux-public-detalhes-materiais-active tr.sigaa-ux-detmat-filter-row th,
+body.sigaa-ux-public-detalhes-materiais-active tr.sigaa-ux-detmat-filter-row td {
+  padding: 8px 14px !important;
+  border: 0 !important;
+  background: var(--sigaa-ux-surface) !important;
+  color: var(--sigaa-ux-ink) !important;
+  font-size: var(--sigaa-ux-size-base) !important;
+  vertical-align: middle !important;
+}
+
+body.sigaa-ux-public-detalhes-materiais-active tr.sigaa-ux-detmat-filter-row th {
+  width: 220px !important;
+  color: var(--sigaa-ux-muted) !important;
+  font-weight: 600 !important;
+  text-align: right !important;
+}
+
+body.sigaa-ux-public-detalhes-materiais-active tr.sigaa-ux-detmat-filter-row input[type="text"],
+body.sigaa-ux-public-detalhes-materiais-active tr.sigaa-ux-detmat-filter-row select {
+  width: 100% !important;
+  max-width: 520px !important;
+  min-height: 38px !important;
+  padding: 7px 11px !important;
+  border: 1px solid var(--sigaa-ux-line) !important;
+  border-radius: var(--sigaa-ux-radius-sm) !important;
+  background: var(--sigaa-ux-surface) !important;
+  color: var(--sigaa-ux-ink) !important;
+  font-size: var(--sigaa-ux-size-base) !important;
+  box-sizing: border-box !important;
+}
+
+body.sigaa-ux-public-detalhes-materiais-active tr.sigaa-ux-detmat-filter-row input[type="text"] {
+  max-width: 140px !important;
+}
+
+body.sigaa-ux-public-detalhes-materiais-active tr.sigaa-ux-detmat-subform-row > td {
+  padding: 12px 0 0 !important;
+  border: 0 !important;
+  background: transparent !important;
+}
+
+body.sigaa-ux-public-detalhes-materiais-active table.sigaa-ux-detmat-copies-table {
+  width: 100% !important;
+  margin: 0 !important;
+  border: 0 !important;
+  border-top: 1px solid var(--sigaa-ux-line) !important;
+  border-collapse: collapse !important;
+  background: var(--sigaa-ux-surface) !important;
+}
+
+body.sigaa-ux-public-detalhes-materiais-active table.sigaa-ux-detmat-copies-table > caption {
+  display: table-caption !important;
+  padding: 10px 14px !important;
+  border: 0 !important;
+  border-bottom: 1px solid var(--sigaa-ux-line) !important;
+  background: var(--sigaa-ux-brand-950) !important;
+  background-image: none !important;
+  color: #ffffff !important;
+  font-size: var(--sigaa-ux-size-sm) !important;
+  font-weight: 700 !important;
+  letter-spacing: 0.03em !important;
+  text-transform: uppercase !important;
+  text-align: left !important;
+}
+
+body.sigaa-ux-public-detalhes-materiais-active table.sigaa-ux-detmat-copies-table > thead th {
+  padding: 10px 12px !important;
+  border: 0 !important;
+  border-bottom: 1px solid var(--sigaa-ux-line) !important;
+  background: var(--sigaa-ux-surface-soft) !important;
+  color: var(--sigaa-ux-muted) !important;
+  font-size: var(--sigaa-ux-size-sm) !important;
+  font-weight: 700 !important;
+}
+
+body.sigaa-ux-public-detalhes-materiais-active table.sigaa-ux-detmat-copies-table tr.biblioteca td {
+  padding: 10px 14px !important;
+  border: 0 !important;
+  border-bottom: 1px solid var(--sigaa-ux-line) !important;
+  background: var(--sigaa-ux-surface-soft) !important;
+  color: var(--sigaa-ux-ink) !important;
+  font-size: var(--sigaa-ux-size-base) !important;
+  font-weight: 700 !important;
+}
+
+body.sigaa-ux-public-detalhes-materiais-active .sigaa-ux-detmat-lib-header {
+  display: inline-flex !important;
+  align-items: center !important;
+  gap: 8px !important;
+}
+
+body.sigaa-ux-public-detalhes-materiais-active .sigaa-ux-detmat-lib-icon {
+  display: inline-flex !important;
+  width: 16px !important;
+  height: 16px !important;
+  color: var(--sigaa-ux-brand-950) !important;
+}
+
+body.sigaa-ux-public-detalhes-materiais-active .sigaa-ux-detmat-lib-icon svg {
+  width: 16px !important;
+  height: 16px !important;
+  fill: none !important;
+  stroke: currentColor !important;
+  stroke-width: 1.8 !important;
+}
+
+body.sigaa-ux-public-detalhes-materiais-active table.sigaa-ux-detmat-copies-table tr.sigaa-ux-detmat-copy-row td {
+  padding: 10px 12px !important;
+  border: 0 !important;
+  border-bottom: 1px solid var(--sigaa-ux-line) !important;
+  background: var(--sigaa-ux-surface) !important;
+  color: var(--sigaa-ux-ink) !important;
+  font-size: var(--sigaa-ux-size-base) !important;
+}
+
+body.sigaa-ux-public-detalhes-materiais-active td.sigaa-ux-detmat-col-loc {
+  font-weight: 600 !important;
+  color: var(--sigaa-ux-warning-text) !important;
+}
+
+body.sigaa-ux-public-detalhes-materiais-active td.sigaa-ux-detmat-col-status.is-available {
+  color: var(--sigaa-ux-success) !important;
+  font-weight: 700 !important;
+}
+
+body.sigaa-ux-public-detalhes-materiais-active tr.sigaa-ux-detmat-action-row td {
+  padding: 8px 12px 12px !important;
+  border: 0 !important;
+  border-bottom: 1px solid var(--sigaa-ux-line) !important;
+  background: var(--sigaa-ux-surface) !important;
+  text-align: left !important;
+}
+
+body.sigaa-ux-public-detalhes-materiais-active .sigaa-ux-detmat-detail-btn {
+  display: inline-flex !important;
+  align-items: center !important;
+  gap: 8px !important;
+  min-height: 36px !important;
+  padding: 6px 14px !important;
+  border: 1px solid var(--sigaa-ux-brand-200) !important;
+  border-radius: var(--sigaa-ux-radius-sm) !important;
+  background: var(--sigaa-ux-brand-50) !important;
+  color: var(--sigaa-ux-brand-950) !important;
+  font-size: var(--sigaa-ux-size-sm) !important;
+  font-weight: 600 !important;
+  font-style: normal !important;
+  text-decoration: none !important;
+}
+
+body.sigaa-ux-public-detalhes-materiais-active .sigaa-ux-detmat-detail-btn:hover {
+  background: var(--sigaa-ux-brand-100) !important;
+  text-decoration: none !important;
+}
+
+body.sigaa-ux-public-detalhes-materiais-active .sigaa-ux-detmat-detail-icon svg {
+  width: 15px !important;
+  height: 15px !important;
+  fill: none !important;
+  stroke: currentColor !important;
+  stroke-width: 1.8 !important;
+}
+
+/* Botão Voltar */
+body.sigaa-ux-public-detalhes-materiais-active .sigaa-ux-detmat-back-wrap {
+  display: flex !important;
+  justify-content: center !important;
+  margin: var(--sigaa-ux-space-4) 0 0 !important;
+}
+
+body.sigaa-ux-public-detalhes-materiais-active .sigaa-ux-detmat-back-btn {
+  display: inline-flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  min-height: 40px !important;
+  padding: 8px 18px !important;
+  border: 1px solid var(--sigaa-ux-line) !important;
+  border-radius: var(--sigaa-ux-radius-md) !important;
+  background: var(--sigaa-ux-surface) !important;
+  color: var(--sigaa-ux-ink) !important;
+  font-size: var(--sigaa-ux-size-base) !important;
+  font-weight: 600 !important;
+  cursor: pointer !important;
+  box-sizing: border-box !important;
+}
+
+body.sigaa-ux-public-detalhes-materiais-active .sigaa-ux-detmat-back-btn:hover {
+  border-color: var(--sigaa-ux-brand-200) !important;
+  background: var(--sigaa-ux-surface-soft) !important;
+}
+
+/* Modal PrimeFaces (Detalhes do Material) */
+body.sigaa-ux-public-detalhes-materiais-active .ui-widget-overlay {
+  background: rgba(0, 0, 0, 0.55) !important;
+  opacity: 1 !important;
+}
+
+body.sigaa-ux-public-detalhes-materiais-active .ui-dialog {
+  max-width: calc(100vw - 24px) !important;
+  max-height: calc(100vh - 32px) !important;
+  padding: 0 !important;
+  border: 1px solid var(--sigaa-ux-line) !important;
+  border-radius: var(--sigaa-ux-radius-lg) !important;
+  background: var(--sigaa-ux-surface) !important;
+  background-image: none !important;
+  box-shadow: var(--sigaa-ux-shadow-lg) !important;
+  color: var(--sigaa-ux-ink) !important;
+  overflow: hidden !important;
+}
+
+body.sigaa-ux-public-detalhes-materiais-active .ui-dialog .ui-dialog-titlebar {
+  display: flex !important;
+  align-items: center !important;
+  justify-content: space-between !important;
+  padding: 12px 16px !important;
+  border: 0 !important;
+  border-bottom: 1px solid var(--sigaa-ux-line) !important;
+  border-radius: 0 !important;
+  background: var(--sigaa-ux-brand-950) !important;
+  background-image: none !important;
+  color: #ffffff !important;
+}
+
+body.sigaa-ux-public-detalhes-materiais-active .ui-dialog .ui-dialog-titlebar::before,
+body.sigaa-ux-public-detalhes-materiais-active .ui-dialog .ui-dialog-titlebar::after {
+  display: none !important;
+  content: none !important;
+}
+
+body.sigaa-ux-public-detalhes-materiais-active .ui-dialog .ui-dialog-title {
+  margin: 0 !important;
+  color: #ffffff !important;
+  font-size: var(--sigaa-ux-size-md) !important;
+  font-weight: 700 !important;
+  float: none !important;
+}
+
+body.sigaa-ux-public-detalhes-materiais-active .ui-dialog .ui-dialog-titlebar-close {
+  position: static !important;
+  display: inline-flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  width: 32px !important;
+  height: 32px !important;
+  margin: 0 0 0 auto !important;
+  border: 1px solid rgba(255, 255, 255, 0.28) !important;
+  border-radius: var(--sigaa-ux-radius-sm) !important;
+  background: rgba(255, 255, 255, 0.14) !important;
+}
+
+body.sigaa-ux-public-detalhes-materiais-active .ui-dialog .ui-dialog-titlebar-close .ui-icon-closethick {
+  filter: brightness(0) invert(1) !important;
+}
+
+body.sigaa-ux-public-detalhes-materiais-active .ui-dialog .ui-dialog-content {
+  padding: 16px !important;
+  background: var(--sigaa-ux-surface) !important;
+  color: var(--sigaa-ux-ink) !important;
+  max-height: calc(100vh - 110px) !important;
+  overflow: auto !important;
+}
+
+/* ── Mobile (≤ 768px) ───────────────────────────────────────────────────── */
+@media (max-width: 768px) {
+  body.sigaa-ux-public-detalhes-materiais-active #container #corpo > h2,
+  body.sigaa-ux-public-detalhes-materiais-active #corpo > h2 {
+    font-size: var(--sigaa-ux-size-md) !important;
+  }
+
+  body.sigaa-ux-public-detalhes-materiais-active .sigaa-ux-detmat-nav {
+    display: grid !important;
+    grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+  }
+
+  body.sigaa-ux-public-detalhes-materiais-active .sigaa-ux-detmat-nav .button_pagination {
+    width: 100% !important;
+    min-height: 40px !important;
+  }
+
+  body.sigaa-ux-public-detalhes-materiais-active table.sigaa-ux-detmat-info-table,
+  body.sigaa-ux-public-detalhes-materiais-active table.sigaa-ux-detmat-info-table > tbody,
+  body.sigaa-ux-public-detalhes-materiais-active table.sigaa-ux-detmat-info-table > tbody > tr,
+  body.sigaa-ux-public-detalhes-materiais-active table.sigaa-ux-detmat-info-table > tbody > tr > th,
+  body.sigaa-ux-public-detalhes-materiais-active table.sigaa-ux-detmat-info-table > tbody > tr > td,
+  body.sigaa-ux-public-detalhes-materiais-active table.sigaa-ux-detmat-filter-table,
+  body.sigaa-ux-public-detalhes-materiais-active table.sigaa-ux-detmat-filter-table > tbody,
+  body.sigaa-ux-public-detalhes-materiais-active table.sigaa-ux-detmat-filter-table > tbody > tr,
+  body.sigaa-ux-public-detalhes-materiais-active table.sigaa-ux-detmat-filter-table > tbody > tr > th,
+  body.sigaa-ux-public-detalhes-materiais-active table.sigaa-ux-detmat-filter-table > tbody > tr > td {
+    display: block !important;
+    width: 100% !important;
+    box-sizing: border-box !important;
+  }
+
+  body.sigaa-ux-public-detalhes-materiais-active table.sigaa-ux-detmat-filter-table > tbody > tr.sigaa-ux-detmat-spacer {
+    display: none !important;
+  }
+
+  body.sigaa-ux-public-detalhes-materiais-active table.sigaa-ux-detmat-info-table > tbody {
+    padding: 4px 16px 6px !important;
+    background: var(--sigaa-ux-surface) !important;
+    background-color: var(--sigaa-ux-surface) !important;
+  }
+
+  body.sigaa-ux-public-detalhes-materiais-active table.sigaa-ux-detmat-info-table > tbody > tr {
+    display: flex !important;
+    flex-direction: column !important;
+    gap: 4px !important;
+    width: 100% !important;
+    margin: 0 !important;
+    padding: 12px 0 !important;
+    border-bottom: 1px solid var(--sigaa-ux-line) !important;
+    background: transparent !important;
+    background-color: transparent !important;
+  }
+
+  body.sigaa-ux-public-detalhes-materiais-active table.sigaa-ux-detmat-info-table > tbody > tr:last-child {
+    border-bottom: 0 !important;
+    padding-bottom: 12px !important;
+  }
+
+  body.sigaa-ux-public-detalhes-materiais-active table.sigaa-ux-detmat-filter-table > tbody > tr {
+    margin: 0 !important;
+  }
+
+  body.sigaa-ux-public-detalhes-materiais-active table.sigaa-ux-detmat-info-table > caption {
+    display: block !important;
+    width: 100% !important;
+  }
+
+  body.sigaa-ux-public-detalhes-materiais-active table.sigaa-ux-detmat-info-table > tbody > tr > th {
+    width: 100% !important;
+    padding: 0 !important;
+    border: 0 !important;
+    background: transparent !important;
+    background-color: transparent !important;
+    color: var(--sigaa-ux-ink) !important;
+    font-size: var(--sigaa-ux-size-base) !important;
+    font-weight: 700 !important;
+    text-align: left !important;
+  }
+
+  body.sigaa-ux-public-detalhes-materiais-active table.sigaa-ux-detmat-info-table > tbody > tr > td {
+    width: 100% !important;
+    padding: 0 !important;
+    border: 0 !important;
+    background: transparent !important;
+    background-color: transparent !important;
+    color: var(--sigaa-ux-muted) !important;
+    font-size: var(--sigaa-ux-size-base) !important;
+    font-weight: 400 !important;
+  }
+
+  body.sigaa-ux-public-detalhes-materiais-active table.sigaa-ux-detmat-info-table .sigaa-ux-detmat-subjects {
+    margin-top: 4px !important;
+  }
+
+  body.sigaa-ux-public-detalhes-materiais-active table.sigaa-ux-detmat-info-table .sigaa-ux-detmat-subject-chip {
+    padding: 6px 14px !important;
+  }
+
+  body.sigaa-ux-public-detalhes-materiais-active tr.sigaa-ux-detmat-filter-row th {
+    padding: 8px 14px 4px !important;
+    text-align: left !important;
+  }
+
+  body.sigaa-ux-public-detalhes-materiais-active tr.sigaa-ux-detmat-filter-row td {
+    padding: 0 14px 8px !important;
+  }
+
+  body.sigaa-ux-public-detalhes-materiais-active tr.sigaa-ux-detmat-filter-row input[type="text"],
+  body.sigaa-ux-public-detalhes-materiais-active tr.sigaa-ux-detmat-filter-row select {
+    max-width: 100% !important;
+    min-height: 44px !important;
+  }
+
+  body.sigaa-ux-public-detalhes-materiais-active table.sigaa-ux-detmat-copies-table,
+  body.sigaa-ux-public-detalhes-materiais-active table.sigaa-ux-detmat-copies-table > tbody {
+    display: block !important;
+    width: 100% !important;
+    background: transparent !important;
+    border: 0 !important;
+  }
+
+  body.sigaa-ux-public-detalhes-materiais-active table.sigaa-ux-detmat-copies-table > caption {
+    display: block !important;
+    width: 100% !important;
+  }
+
+  body.sigaa-ux-public-detalhes-materiais-active table.sigaa-ux-detmat-copies-table > thead {
+    display: none !important;
+  }
+
+  body.sigaa-ux-public-detalhes-materiais-active table.sigaa-ux-detmat-copies-table tr.biblioteca,
+  body.sigaa-ux-public-detalhes-materiais-active table.sigaa-ux-detmat-copies-table tr.biblioteca td {
+    display: block !important;
+    width: 100% !important;
+    box-sizing: border-box !important;
+  }
+
+  body.sigaa-ux-public-detalhes-materiais-active table.sigaa-ux-detmat-copies-table tr.sigaa-ux-detmat-copy-row {
+    display: grid !important;
+    grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+    gap: 6px 10px !important;
+    padding: 12px 14px !important;
+    border-bottom: 1px solid var(--sigaa-ux-line) !important;
+    background: var(--sigaa-ux-surface) !important;
+  }
+
+  body.sigaa-ux-public-detalhes-materiais-active table.sigaa-ux-detmat-copies-table tr.sigaa-ux-detmat-copy-row td {
+    display: block !important;
+    padding: 0 !important;
+    border: 0 !important;
+    background: transparent !important;
+  }
+
+  body.sigaa-ux-public-detalhes-materiais-active table.sigaa-ux-detmat-copies-table tr.sigaa-ux-detmat-copy-row td::before {
+    content: attr(data-label) ": " !important;
+    color: var(--sigaa-ux-muted) !important;
+    font-size: var(--sigaa-ux-size-xs) !important;
+    font-weight: 700 !important;
+    text-transform: uppercase !important;
+    letter-spacing: 0.03em !important;
+  }
+
+  body.sigaa-ux-public-detalhes-materiais-active tr.sigaa-ux-detmat-action-row,
+  body.sigaa-ux-public-detalhes-materiais-active tr.sigaa-ux-detmat-action-row td {
+    display: block !important;
+    width: 100% !important;
+    box-sizing: border-box !important;
+  }
+
+  body.sigaa-ux-public-detalhes-materiais-active .sigaa-ux-detmat-detail-btn,
+  body.sigaa-ux-public-detalhes-materiais-active .sigaa-ux-detmat-back-btn {
+    width: 100% !important;
+    justify-content: center !important;
+    min-height: 44px !important;
+  }
+}
+
+/* ── Modo Escuro (dark) ──────────────────────────────────────────────────── */
+html[data-sigaa-ux-theme="dark"] body.sigaa-ux-public-detalhes-materiais-active #formDetalhesMateriaisPublico table.sigaa-ux-detmat-info-table > tbody > tr > th,
+html[data-sigaa-ux-theme="dark"] body.sigaa-ux-public-detalhes-materiais-active #formDetalhesMateriaisPublico table.sigaa-ux-detmat-info-table > tbody > tr > td,
+html[data-sigaa-ux-theme="dark"] body.sigaa-ux-public-detalhes-materiais-active #formDetalhesMateriaisPublico table.sigaa-ux-detmat-filter-table > tbody > tr > th,
+html[data-sigaa-ux-theme="dark"] body.sigaa-ux-public-detalhes-materiais-active #formDetalhesMateriaisPublico table.sigaa-ux-detmat-filter-table > tbody > tr > td {
+  background: transparent !important;
+  background-color: transparent !important;
+}
+
+html[data-sigaa-ux-theme="dark"] body.sigaa-ux-public-detalhes-materiais-active #formDetalhesMateriaisPublico table.sigaa-ux-detmat-info-table > tbody > tr > th,
+html[data-sigaa-ux-theme="dark"] body.sigaa-ux-public-detalhes-materiais-active #formDetalhesMateriaisPublico table.sigaa-ux-detmat-filter-table > tbody > tr > th {
+  color: #ffffff !important;
+}
+
+html[data-sigaa-ux-theme="dark"] body.sigaa-ux-public-detalhes-materiais-active #formDetalhesMateriaisPublico table.sigaa-ux-detmat-info-table > tbody > tr > td {
+  color: var(--sigaa-ux-muted) !important;
+}
+
+html[data-sigaa-ux-theme="dark"] body.sigaa-ux-public-detalhes-materiais-active .sigaa-ux-detmat-title-icon,
+html[data-sigaa-ux-theme="dark"] body.sigaa-ux-public-detalhes-materiais-active .sigaa-ux-detmat-legend-icon,
+html[data-sigaa-ux-theme="dark"] body.sigaa-ux-public-detalhes-materiais-active .sigaa-ux-detmat-lib-icon,
+html[data-sigaa-ux-theme="dark"] body.sigaa-ux-public-detalhes-materiais-active .sigaa-ux-detmat-detail-btn,
+html[data-sigaa-ux-theme="dark"] body.sigaa-ux-public-detalhes-materiais-active .sigaa-ux-detmat-detail-icon {
+  color: #ffffff !important;
+}
+
+html[data-sigaa-ux-theme="dark"] body.sigaa-ux-public-detalhes-materiais-active .sigaa-ux-detmat-detail-btn {
+  background: var(--sigaa-ux-surface-soft) !important;
+  border-color: var(--sigaa-ux-line) !important;
+}
+
+html[data-sigaa-ux-theme="dark"] body.sigaa-ux-public-detalhes-materiais-active .sigaa-ux-detmat-nav-link:hover,
+html[data-sigaa-ux-theme="dark"] body.sigaa-ux-public-detalhes-materiais-active .sigaa-ux-detmat-detail-btn:hover,
+html[data-sigaa-ux-theme="dark"] body.sigaa-ux-public-detalhes-materiais-active .sigaa-ux-detmat-back-btn:hover {
+  background: var(--sigaa-ux-surface) !important;
+  border-color: var(--sigaa-ux-brand-500) !important;
+  color: #ffffff !important;
+}
+
+/* ── Alto Contraste (high-contrast) ──────────────────────────────────────── */
+html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-public-detalhes-materiais-active .sigaa-ux-detmat-nav .button_pagination,
+html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-public-detalhes-materiais-active table.sigaa-ux-detmat-info-table,
+html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-public-detalhes-materiais-active table.sigaa-ux-detmat-info-table > caption,
+html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-public-detalhes-materiais-active table.sigaa-ux-detmat-filter-table,
+html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-public-detalhes-materiais-active .sigaa-ux-detmat-subject-chip,
+html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-public-detalhes-materiais-active .sigaa-ux-detmat-legend,
+html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-public-detalhes-materiais-active tr.sigaa-ux-detmat-filter-row input[type="text"],
+html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-public-detalhes-materiais-active tr.sigaa-ux-detmat-filter-row select,
+html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-public-detalhes-materiais-active table.sigaa-ux-detmat-copies-table > caption,
+html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-public-detalhes-materiais-active table.sigaa-ux-detmat-copies-table > thead th,
+html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-public-detalhes-materiais-active table.sigaa-ux-detmat-copies-table tr.biblioteca td,
+html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-public-detalhes-materiais-active .sigaa-ux-detmat-detail-btn,
+html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-public-detalhes-materiais-active .sigaa-ux-detmat-back-btn,
+html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-public-detalhes-materiais-active .ui-dialog,
+html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-public-detalhes-materiais-active .ui-dialog .ui-dialog-titlebar,
+html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-public-detalhes-materiais-active .ui-dialog .ui-dialog-content {
+  background: #000000 !important;
+  border-color: #ffffff !important;
+  color: #ffffff !important;
+}
+
+html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-public-detalhes-materiais-active .sigaa-ux-detmat-title-icon,
+html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-public-detalhes-materiais-active .sigaa-ux-detmat-cap-icon,
+html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-public-detalhes-materiais-active .sigaa-ux-detmat-legend-icon,
+html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-public-detalhes-materiais-active .sigaa-ux-detmat-lib-icon,
+html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-public-detalhes-materiais-active .sigaa-ux-detmat-detail-icon {
+  color: #ffffff !important;
+}

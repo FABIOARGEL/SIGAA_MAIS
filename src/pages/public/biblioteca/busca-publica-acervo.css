@@ -1,0 +1,1117 @@
+/* SIGAA MAIS — Portal Público · Sistema de Bibliotecas (Busca no Acervo)
+   Escopo: body.sigaa-ux-public-acervo-active */
+
+body.sigaa-ux-public-acervo-active #corpo {
+  width: 100% !important;
+  max-width: 1200px !important;
+  margin: 0 auto !important;
+  padding: var(--sigaa-ux-space-5) clamp(14px, 3vw, 32px) var(--sigaa-ux-space-6) !important;
+  background: transparent !important;
+  background-image: none !important;
+  box-sizing: border-box !important;
+  overflow-x: clip !important;
+}
+
+body.sigaa-ux-public-acervo-active #corpo,
+body.sigaa-ux-public-acervo-active #corpo :is(h2, h4, p, caption, th, td, a, span, input, select, label, button) {
+  font-family: var(--sigaa-ux-font) !important;
+  font-variant: normal !important;
+}
+
+/* ── 1. Título principal ─────────────────────────────────────────────────── */
+body.sigaa-ux-public-acervo-active #container #corpo > h2,
+body.sigaa-ux-public-acervo-active #corpo > h2 {
+  display: flex !important;
+  align-items: center !important;
+  gap: 10px !important;
+  margin: 0 0 var(--sigaa-ux-space-4) !important;
+  color: var(--sigaa-ux-ink) !important;
+  font-size: var(--sigaa-ux-size-lg) !important;
+  font-weight: 700 !important;
+  line-height: 1.35 !important;
+}
+
+body.sigaa-ux-public-acervo-active .sigaa-ux-acervo-title-icon {
+  display: inline-flex !important;
+  width: 22px !important;
+  height: 22px !important;
+  flex: 0 0 22px !important;
+  color: var(--sigaa-ux-brand-950) !important;
+}
+
+body.sigaa-ux-public-acervo-active .sigaa-ux-acervo-title-icon svg {
+  width: 22px !important;
+  height: 22px !important;
+  fill: none !important;
+  stroke: currentColor !important;
+  stroke-width: 1.8 !important;
+}
+
+/* ── 2. Painel de avisos/erros (#painel-erros) ───────────────────────────── */
+body.sigaa-ux-public-acervo-active #painel-erros.sigaa-ux-acervo-alert {
+  display: flex !important;
+  align-items: center !important;
+  justify-content: space-between !important;
+  gap: 12px !important;
+  margin: 0 0 var(--sigaa-ux-space-4) !important;
+  padding: 12px 16px !important;
+  border: 1px solid var(--sigaa-ux-warning-line) !important;
+  border-radius: var(--sigaa-ux-radius-md) !important;
+  background: var(--sigaa-ux-warning-bg) !important;
+  color: var(--sigaa-ux-warning-text) !important;
+  box-sizing: border-box !important;
+}
+
+body.sigaa-ux-public-acervo-active #painel-erros ul.warning,
+body.sigaa-ux-public-acervo-active #painel-erros ul.erros {
+  margin: 0 !important;
+  padding: 0 0 0 18px !important;
+  border: 0 !important;
+  background: transparent !important;
+  color: var(--sigaa-ux-warning-text) !important;
+  font-size: var(--sigaa-ux-size-base) !important;
+  font-weight: 600 !important;
+  line-height: 1.45 !important;
+}
+
+body.sigaa-ux-public-acervo-active #painel-erros #fechar-painel-erros {
+  position: static !important;
+  flex: 0 0 auto !important;
+}
+
+body.sigaa-ux-public-acervo-active .sigaa-ux-acervo-alert-close {
+  display: inline-flex !important;
+  align-items: center !important;
+  gap: 6px !important;
+  padding: 6px 10px !important;
+  border: 1px solid var(--sigaa-ux-warning-line) !important;
+  border-radius: var(--sigaa-ux-radius-sm) !important;
+  background: var(--sigaa-ux-surface) !important;
+  color: var(--sigaa-ux-warning-text) !important;
+  font-size: var(--sigaa-ux-size-sm) !important;
+  font-weight: 600 !important;
+  text-decoration: none !important;
+}
+
+body.sigaa-ux-public-acervo-active .sigaa-ux-acervo-alert-close-icon {
+  display: inline-flex !important;
+  width: 14px !important;
+  height: 14px !important;
+}
+
+body.sigaa-ux-public-acervo-active .sigaa-ux-acervo-alert-close-icon svg {
+  width: 14px !important;
+  height: 14px !important;
+  fill: none !important;
+  stroke: currentColor !important;
+  stroke-width: 2 !important;
+}
+
+/* ── 3. Dicas de busca (.descricaoOperacao) ──────────────────────────────── */
+body.sigaa-ux-public-acervo-active #corpo .descricaoOperacao.sigaa-ux-acervo-notice {
+  margin: 0 0 var(--sigaa-ux-space-4) !important;
+  padding: 14px 18px !important;
+  border: 1px solid var(--sigaa-ux-brand-200) !important;
+  border-radius: var(--sigaa-ux-radius-md) !important;
+  background: var(--sigaa-ux-brand-50) !important;
+  background-image: none !important;
+  color: var(--sigaa-ux-ink) !important;
+  box-sizing: border-box !important;
+}
+
+body.sigaa-ux-public-acervo-active .sigaa-ux-acervo-notice-title {
+  display: flex !important;
+  align-items: center !important;
+  gap: 8px !important;
+  margin: 0 0 6px !important;
+  color: var(--sigaa-ux-brand-950) !important;
+  font-size: var(--sigaa-ux-size-md) !important;
+  font-weight: 700 !important;
+  text-align: left !important;
+}
+
+body.sigaa-ux-public-acervo-active .sigaa-ux-acervo-notice-icon {
+  display: inline-flex !important;
+  width: 17px !important;
+  height: 17px !important;
+  flex: 0 0 17px !important;
+  color: var(--sigaa-ux-brand-950) !important;
+}
+
+body.sigaa-ux-public-acervo-active .sigaa-ux-acervo-notice-icon svg {
+  width: 17px !important;
+  height: 17px !important;
+  fill: none !important;
+  stroke: currentColor !important;
+  stroke-width: 1.9 !important;
+}
+
+body.sigaa-ux-public-acervo-active #corpo .descricaoOperacao p {
+  margin: 0 0 6px !important;
+  text-indent: 0 !important;
+  color: var(--sigaa-ux-ink) !important;
+  font-size: var(--sigaa-ux-size-base) !important;
+  font-weight: 400 !important;
+  line-height: 1.5 !important;
+}
+
+body.sigaa-ux-public-acervo-active #corpo .descricaoOperacao p:last-child {
+  margin-bottom: 0 !important;
+}
+
+/* ── 4. Barra de modos de busca ──────────────────────────────────────────── */
+body.sigaa-ux-public-acervo-active .sigaa-ux-acervo-modes {
+  display: flex !important;
+  flex-wrap: wrap !important;
+  align-items: center !important;
+  justify-content: center !important;
+  gap: 8px !important;
+  margin: 0 0 var(--sigaa-ux-space-4) !important;
+  padding: 8px !important;
+  border: 1px solid var(--sigaa-ux-line) !important;
+  border-radius: var(--sigaa-ux-radius-md) !important;
+  background: var(--sigaa-ux-surface) !important;
+  box-shadow: var(--sigaa-ux-shadow-sm) !important;
+  box-sizing: border-box !important;
+}
+
+body.sigaa-ux-public-acervo-active .sigaa-ux-acervo-mode-link,
+body.sigaa-ux-public-acervo-active .sigaa-ux-acervo-mode-active {
+  display: inline-flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  min-height: 36px !important;
+  padding: 6px 14px !important;
+  border-radius: var(--sigaa-ux-radius-sm) !important;
+  font-size: var(--sigaa-ux-size-base) !important;
+  font-weight: 600 !important;
+  text-decoration: none !important;
+  box-sizing: border-box !important;
+  transition: background-color 0.15s ease, border-color 0.15s ease !important;
+}
+
+body.sigaa-ux-public-acervo-active .sigaa-ux-acervo-mode-link {
+  border: 1px solid var(--sigaa-ux-line) !important;
+  background: var(--sigaa-ux-surface-soft) !important;
+  color: var(--sigaa-ux-ink) !important;
+}
+
+body.sigaa-ux-public-acervo-active .sigaa-ux-acervo-mode-link:hover {
+  border-color: var(--sigaa-ux-brand-200) !important;
+  background: var(--sigaa-ux-brand-50) !important;
+  color: var(--sigaa-ux-brand-950) !important;
+  text-decoration: none !important;
+}
+
+body.sigaa-ux-public-acervo-active .sigaa-ux-acervo-mode-active {
+  border: 1px solid var(--sigaa-ux-brand-950) !important;
+  background: var(--sigaa-ux-brand-950) !important;
+  color: #ffffff !important;
+}
+
+/* ── 5. Formulário de pesquisa ───────────────────────────────────────────── */
+body.sigaa-ux-public-acervo-active #formBuscaPublica {
+  width: 100% !important;
+  max-width: 100% !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  box-sizing: border-box !important;
+}
+
+body.sigaa-ux-public-acervo-active #formBuscaPublica table.formulario {
+  width: 100% !important;
+  max-width: 100% !important;
+  margin: 0 0 var(--sigaa-ux-space-4) !important;
+  border: 1px solid var(--sigaa-ux-line) !important;
+  border-radius: var(--sigaa-ux-radius-md) !important;
+  border-collapse: separate !important;
+  border-spacing: 0 !important;
+  background: var(--sigaa-ux-surface) !important;
+  box-shadow: var(--sigaa-ux-shadow-sm) !important;
+  overflow: hidden !important;
+  box-sizing: border-box !important;
+}
+
+body.sigaa-ux-public-acervo-active #container #corpo #formBuscaPublica table.formulario > caption {
+  display: table-caption !important;
+  width: auto !important;
+  padding: 12px 16px !important;
+  border: 0 !important;
+  border-bottom: 1px solid var(--sigaa-ux-line) !important;
+  background: var(--sigaa-ux-brand-950) !important;
+  background-image: none !important;
+  color: #ffffff !important;
+  font-size: var(--sigaa-ux-size-sm) !important;
+  font-weight: 700 !important;
+  letter-spacing: 0.03em !important;
+  text-transform: uppercase !important;
+  text-align: left !important;
+  box-sizing: border-box !important;
+}
+
+body.sigaa-ux-public-acervo-active .sigaa-ux-acervo-cap-inner {
+  display: inline-flex !important;
+  align-items: center !important;
+  gap: 8px !important;
+  color: #ffffff !important;
+}
+
+body.sigaa-ux-public-acervo-active .sigaa-ux-acervo-cap-icon {
+  display: inline-flex !important;
+  width: 16px !important;
+  height: 16px !important;
+  color: #ffffff !important;
+}
+
+body.sigaa-ux-public-acervo-active .sigaa-ux-acervo-cap-icon svg {
+  width: 16px !important;
+  height: 16px !important;
+  fill: none !important;
+  stroke: currentColor !important;
+  stroke-width: 1.8 !important;
+}
+
+body.sigaa-ux-public-acervo-active #formBuscaPublica table.formulario tr.sigaa-ux-acervo-spacer {
+  display: none !important;
+}
+
+body.sigaa-ux-public-acervo-active #formBuscaPublica table.formulario tbody,
+body.sigaa-ux-public-acervo-active #formBuscaPublica table.formulario tr,
+body.sigaa-ux-public-acervo-active #formBuscaPublica table.subFormulario,
+body.sigaa-ux-public-acervo-active #formBuscaPublica table.subFormulario tbody,
+body.sigaa-ux-public-acervo-active #formBuscaPublica table.subFormulario tr {
+  background: transparent !important;
+  background-color: transparent !important;
+  border: 0 !important;
+}
+
+body.sigaa-ux-public-acervo-active #formBuscaPublica table.formulario > tbody > tr > th,
+body.sigaa-ux-public-acervo-active #formBuscaPublica table.formulario > tbody > tr > td,
+body.sigaa-ux-public-acervo-active #formBuscaPublica table.subFormulario > tbody > tr > th,
+body.sigaa-ux-public-acervo-active #formBuscaPublica table.subFormulario > tbody > tr > td {
+  padding: 7px 10px !important;
+  border: 0 !important;
+  background: transparent !important;
+  color: var(--sigaa-ux-ink) !important;
+  font-size: var(--sigaa-ux-size-base) !important;
+  vertical-align: middle !important;
+  box-sizing: border-box !important;
+}
+
+body.sigaa-ux-public-acervo-active #formBuscaPublica table.formulario > tbody > tr > th,
+body.sigaa-ux-public-acervo-active #formBuscaPublica table.subFormulario > tbody > tr > th {
+  font-weight: 600 !important;
+  text-align: left !important;
+  white-space: nowrap !important;
+}
+
+body.sigaa-ux-public-acervo-active #formBuscaPublica table.formulario > tbody > tr.sigaa-ux-acervo-subform-row > td {
+  padding: 10px 0 6px !important;
+  border-top: 1px solid var(--sigaa-ux-line) !important;
+}
+
+body.sigaa-ux-public-acervo-active #formBuscaPublica table.subFormulario {
+  width: 100% !important;
+  margin: 0 !important;
+  box-shadow: none !important;
+  border-collapse: collapse !important;
+}
+
+body.sigaa-ux-public-acervo-active #formBuscaPublica td.sigaa-ux-acervo-check-cell {
+  width: 34px !important;
+  padding-left: 16px !important;
+  padding-right: 4px !important;
+  text-align: center !important;
+}
+
+body.sigaa-ux-public-acervo-active #formBuscaPublica input[type="checkbox"],
+body.sigaa-ux-public-acervo-active #formBuscaPublica input[type="radio"] {
+  accent-color: var(--sigaa-ux-brand-950) !important;
+  width: 16px !important;
+  height: 16px !important;
+  margin: 0 5px 0 0 !important;
+  vertical-align: middle !important;
+  cursor: pointer !important;
+}
+
+body.sigaa-ux-public-acervo-active #formBuscaPublica tr.sigaa-ux-acervo-options-row td {
+  padding-top: 10px !important;
+  padding-bottom: 2px !important;
+}
+
+body.sigaa-ux-public-acervo-active #formBuscaPublica table.sigaa-ux-acervo-radio-table {
+  width: auto !important;
+  border: 0 !important;
+  background: transparent !important;
+  box-shadow: none !important;
+  margin: 0 !important;
+}
+
+body.sigaa-ux-public-acervo-active #formBuscaPublica table.sigaa-ux-acervo-radio-table td {
+  padding: 2px 14px 2px 0 !important;
+  border: 0 !important;
+  background: transparent !important;
+  white-space: nowrap !important;
+}
+
+body.sigaa-ux-public-acervo-active #formBuscaPublica table.sigaa-ux-acervo-radio-table label {
+  color: var(--sigaa-ux-muted) !important;
+  font-size: var(--sigaa-ux-size-sm) !important;
+  font-weight: 600 !important;
+  cursor: pointer !important;
+}
+
+body.sigaa-ux-public-acervo-active #formBuscaPublica tr.sigaa-ux-acervo-subcheck-row td {
+  padding-top: 10px !important;
+  padding-bottom: 2px !important;
+  color: var(--sigaa-ux-muted) !important;
+  font-size: var(--sigaa-ux-size-sm) !important;
+  font-weight: 600 !important;
+}
+
+body.sigaa-ux-public-acervo-active #formBuscaPublica input[type="text"],
+body.sigaa-ux-public-acervo-active #formBuscaPublica select {
+  width: 100% !important;
+  max-width: 100% !important;
+  min-height: 38px !important;
+  padding: 7px 11px !important;
+  border: 1px solid var(--sigaa-ux-line) !important;
+  border-radius: var(--sigaa-ux-radius-sm) !important;
+  background: var(--sigaa-ux-surface) !important;
+  color: var(--sigaa-ux-ink) !important;
+  font-size: var(--sigaa-ux-size-base) !important;
+  font-weight: 400 !important;
+  box-shadow: none !important;
+  box-sizing: border-box !important;
+}
+
+body.sigaa-ux-public-acervo-active #formBuscaPublica tr.sigaa-ux-acervo-range-row input[type="text"] {
+  max-width: 130px !important;
+}
+
+body.sigaa-ux-public-acervo-active #formBuscaPublica input[type="text"]:focus-visible,
+body.sigaa-ux-public-acervo-active #formBuscaPublica select:focus-visible {
+  outline: 2px solid var(--sigaa-ux-focus-color) !important;
+  outline-offset: 1px !important;
+  border-color: var(--sigaa-ux-brand-950) !important;
+}
+
+/* Rodapé do formulário (botões) */
+body.sigaa-ux-public-acervo-active #formBuscaPublica table.formulario tfoot td {
+  padding: 12px 16px !important;
+  border: 0 !important;
+  border-top: 1px solid var(--sigaa-ux-line) !important;
+  background: var(--sigaa-ux-surface-soft) !important;
+  text-align: center !important;
+}
+
+body.sigaa-ux-public-acervo-active .sigaa-ux-acervo-btn {
+  display: inline-flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  min-width: 108px !important;
+  min-height: 40px !important;
+  margin: 4px !important;
+  padding: 8px 16px !important;
+  border-radius: var(--sigaa-ux-radius-sm) !important;
+  font-size: var(--sigaa-ux-size-base) !important;
+  font-weight: 600 !important;
+  cursor: pointer !important;
+  box-sizing: border-box !important;
+  transition: background-color 0.15s ease, border-color 0.15s ease !important;
+}
+
+body.sigaa-ux-public-acervo-active .sigaa-ux-acervo-btn-primary {
+  border: 1px solid var(--sigaa-ux-brand-950) !important;
+  background: var(--sigaa-ux-brand-950) !important;
+  color: #ffffff !important;
+}
+
+body.sigaa-ux-public-acervo-active .sigaa-ux-acervo-btn-primary:hover {
+  border-color: var(--sigaa-ux-brand-900) !important;
+  background: var(--sigaa-ux-brand-900) !important;
+}
+
+body.sigaa-ux-public-acervo-active .sigaa-ux-acervo-btn-secondary {
+  border: 1px solid var(--sigaa-ux-line) !important;
+  background: var(--sigaa-ux-surface) !important;
+  color: var(--sigaa-ux-ink) !important;
+}
+
+body.sigaa-ux-public-acervo-active .sigaa-ux-acervo-btn-secondary:hover {
+  border-color: var(--sigaa-ux-brand-200) !important;
+  background: var(--sigaa-ux-surface-soft) !important;
+}
+
+/* ── 6. CTA Perfil de Interesse ──────────────────────────────────────────── */
+body.sigaa-ux-public-acervo-active .sigaa-ux-acervo-profile-cta {
+  display: flex !important;
+  flex-wrap: wrap !important;
+  align-items: center !important;
+  justify-content: center !important;
+  gap: 8px !important;
+  max-width: 980px !important;
+  margin: 0 auto var(--sigaa-ux-space-4) !important;
+  padding: 12px 16px !important;
+  border: 1px solid var(--sigaa-ux-line) !important;
+  border-radius: var(--sigaa-ux-radius-md) !important;
+  background: var(--sigaa-ux-surface) !important;
+  color: var(--sigaa-ux-muted) !important;
+  font-size: var(--sigaa-ux-size-sm) !important;
+  text-align: center !important;
+  box-sizing: border-box !important;
+}
+
+body.sigaa-ux-public-acervo-active .sigaa-ux-acervo-profile-cta br {
+  display: none !important;
+}
+
+body.sigaa-ux-public-acervo-active .sigaa-ux-acervo-profile-icon {
+  display: inline-flex !important;
+  width: 16px !important;
+  height: 16px !important;
+  flex: 0 0 16px !important;
+  color: var(--sigaa-ux-brand-950) !important;
+}
+
+body.sigaa-ux-public-acervo-active .sigaa-ux-acervo-profile-icon svg {
+  width: 16px !important;
+  height: 16px !important;
+  fill: none !important;
+  stroke: currentColor !important;
+  stroke-width: 1.8 !important;
+}
+
+body.sigaa-ux-public-acervo-active .sigaa-ux-acervo-profile-link {
+  color: var(--sigaa-ux-brand-950) !important;
+  font-size: var(--sigaa-ux-size-base) !important;
+  font-weight: 600 !important;
+  text-decoration: none !important;
+}
+
+body.sigaa-ux-public-acervo-active .sigaa-ux-acervo-profile-link:hover {
+  text-decoration: underline !important;
+}
+
+/* ── 7. Paginação ────────────────────────────────────────────────────────── */
+body.sigaa-ux-public-acervo-active .sigaa-ux-acervo-pagination {
+  display: flex !important;
+  flex-wrap: wrap !important;
+  align-items: center !important;
+  justify-content: center !important;
+  gap: 6px !important;
+  margin: 0 0 var(--sigaa-ux-space-4) !important;
+  padding: 0 !important;
+  width: 100% !important;
+  box-sizing: border-box !important;
+}
+
+body.sigaa-ux-public-acervo-active .sigaa-ux-acervo-pagination .button_pagination {
+  display: inline-flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  min-width: 36px !important;
+  height: 36px !important;
+  padding: 0 10px !important;
+  border: 1px solid var(--sigaa-ux-line) !important;
+  border-radius: var(--sigaa-ux-radius-sm) !important;
+  background: var(--sigaa-ux-surface) !important;
+  background-image: none !important;
+  color: var(--sigaa-ux-ink) !important;
+  font-size: var(--sigaa-ux-size-sm) !important;
+  font-weight: 600 !important;
+  text-decoration: none !important;
+  box-sizing: border-box !important;
+}
+
+body.sigaa-ux-public-acervo-active .sigaa-ux-acervo-pagination a.button_pagination:hover {
+  border-color: var(--sigaa-ux-brand-200) !important;
+  background: var(--sigaa-ux-brand-50) !important;
+  color: var(--sigaa-ux-brand-950) !important;
+}
+
+body.sigaa-ux-public-acervo-active .sigaa-ux-acervo-pagination .sigaa-ux-acervo-page-current {
+  border-color: var(--sigaa-ux-brand-950) !important;
+  background: var(--sigaa-ux-brand-950) !important;
+  color: #ffffff !important;
+}
+
+body.sigaa-ux-public-acervo-active .sigaa-ux-acervo-pagination .sigaa-ux-acervo-page-disabled {
+  opacity: 0.45 !important;
+  cursor: default !important;
+}
+
+/* ── 8. Legenda (.infoAltRem) ────────────────────────────────────────────── */
+body.sigaa-ux-public-acervo-active .sigaa-ux-acervo-legend {
+  display: flex !important;
+  flex-wrap: wrap !important;
+  align-items: center !important;
+  justify-content: center !important;
+  gap: 10px 20px !important;
+  margin: 0 0 var(--sigaa-ux-space-3) !important;
+  padding: 10px 14px !important;
+  border: 1px solid var(--sigaa-ux-line) !important;
+  border-radius: var(--sigaa-ux-radius-md) !important;
+  background: var(--sigaa-ux-surface) !important;
+  background-image: none !important;
+  box-sizing: border-box !important;
+}
+
+body.sigaa-ux-public-acervo-active .sigaa-ux-acervo-legend-item {
+  display: inline-flex !important;
+  align-items: center !important;
+  gap: 8px !important;
+  color: var(--sigaa-ux-muted) !important;
+  font-size: var(--sigaa-ux-size-sm) !important;
+  font-weight: 600 !important;
+}
+
+body.sigaa-ux-public-acervo-active .sigaa-ux-acervo-legend-icon {
+  display: inline-flex !important;
+  width: 16px !important;
+  height: 16px !important;
+  color: var(--sigaa-ux-brand-950) !important;
+}
+
+body.sigaa-ux-public-acervo-active .sigaa-ux-acervo-legend-icon svg {
+  width: 16px !important;
+  height: 16px !important;
+  fill: none !important;
+  stroke: currentColor !important;
+  stroke-width: 1.8 !important;
+}
+
+/* ── 9. Tabelas de resultados (Títulos e Artigos) ────────────────────────── */
+body.sigaa-ux-public-acervo-active .sigaa-ux-acervo-results-wrap {
+  width: 100% !important;
+  margin: 0 0 var(--sigaa-ux-space-4) !important;
+  border: 0 !important;
+  background: transparent !important;
+  box-shadow: none !important;
+  overflow-x: auto !important;
+}
+
+body.sigaa-ux-public-acervo-active table.sigaa-ux-acervo-titles-table,
+body.sigaa-ux-public-acervo-active table.sigaa-ux-acervo-articles-table {
+  width: 100% !important;
+  margin: 0 0 var(--sigaa-ux-space-4) !important;
+  border: 1px solid var(--sigaa-ux-line) !important;
+  border-radius: var(--sigaa-ux-radius-md) !important;
+  border-collapse: separate !important;
+  border-spacing: 0 !important;
+  background: var(--sigaa-ux-surface) !important;
+  box-shadow: var(--sigaa-ux-shadow-sm) !important;
+  overflow: hidden !important;
+}
+
+body.sigaa-ux-public-acervo-active table.sigaa-ux-acervo-titles-table > caption,
+body.sigaa-ux-public-acervo-active table.sigaa-ux-acervo-articles-table > caption {
+  display: table-caption !important;
+  padding: 12px 16px !important;
+  border: 0 !important;
+  border-bottom: 1px solid var(--sigaa-ux-line) !important;
+  background: var(--sigaa-ux-brand-950) !important;
+  background-image: none !important;
+  color: #ffffff !important;
+  font-size: var(--sigaa-ux-size-sm) !important;
+  font-weight: 700 !important;
+  letter-spacing: 0.03em !important;
+  text-transform: uppercase !important;
+  text-align: left !important;
+}
+
+body.sigaa-ux-public-acervo-active table.sigaa-ux-acervo-titles-table > thead th,
+body.sigaa-ux-public-acervo-active table.sigaa-ux-acervo-articles-table > thead th {
+  padding: 10px 12px !important;
+  border: 0 !important;
+  border-bottom: 1px solid var(--sigaa-ux-line) !important;
+  background: var(--sigaa-ux-surface-soft) !important;
+  color: var(--sigaa-ux-muted) !important;
+  font-size: var(--sigaa-ux-size-sm) !important;
+  font-weight: 700 !important;
+  text-align: left !important;
+}
+
+body.sigaa-ux-public-acervo-active table.sigaa-ux-acervo-titles-table > tbody > tr.linhaPar,
+body.sigaa-ux-public-acervo-active table.sigaa-ux-acervo-titles-table > tbody > tr.linhaImpar,
+body.sigaa-ux-public-acervo-active table.sigaa-ux-acervo-articles-table > tbody > tr.linhaPar,
+body.sigaa-ux-public-acervo-active table.sigaa-ux-acervo-articles-table > tbody > tr.linhaImpar {
+  background: var(--sigaa-ux-surface) !important;
+  background-color: var(--sigaa-ux-surface) !important;
+}
+
+body.sigaa-ux-public-acervo-active table.sigaa-ux-acervo-titles-table > tbody > tr.sigaa-ux-acervo-result-row:hover,
+body.sigaa-ux-public-acervo-active table.sigaa-ux-acervo-articles-table > tbody > tr.sigaa-ux-acervo-article-row:hover {
+  background: var(--sigaa-ux-surface-soft) !important;
+  background-color: var(--sigaa-ux-surface-soft) !important;
+}
+
+body.sigaa-ux-public-acervo-active table.sigaa-ux-acervo-titles-table > tbody > tr > td,
+body.sigaa-ux-public-acervo-active table.sigaa-ux-acervo-articles-table > tbody > tr > td {
+  padding: 10px 12px !important;
+  border: 0 !important;
+  border-bottom: 1px solid var(--sigaa-ux-line) !important;
+  background: transparent !important;
+  color: var(--sigaa-ux-ink) !important;
+  font-size: var(--sigaa-ux-size-base) !important;
+  line-height: 1.45 !important;
+  vertical-align: middle !important;
+}
+
+body.sigaa-ux-public-acervo-active tr.sigaa-ux-acervo-empty-subrow {
+  display: none !important;
+}
+
+/* Subtabela interna da coluna Ano */
+body.sigaa-ux-public-acervo-active td.sigaa-ux-col-year table,
+body.sigaa-ux-public-acervo-active td.sigaa-ux-col-year tbody,
+body.sigaa-ux-public-acervo-active td.sigaa-ux-col-year tr,
+body.sigaa-ux-public-acervo-active td.sigaa-ux-col-year td {
+  width: auto !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  border: 0 !important;
+  background: transparent !important;
+  box-shadow: none !important;
+  color: inherit !important;
+  font-size: inherit !important;
+}
+
+body.sigaa-ux-public-acervo-active .sigaa-ux-title-link {
+  color: var(--sigaa-ux-brand-950) !important;
+  font-size: var(--sigaa-ux-size-base) !important;
+  font-weight: 600 !important;
+  text-decoration: none !important;
+}
+
+body.sigaa-ux-public-acervo-active .sigaa-ux-title-link:hover {
+  text-decoration: underline !important;
+}
+
+body.sigaa-ux-public-acervo-active .sigaa-ux-view-action,
+body.sigaa-ux-public-acervo-active .sigaa-ux-options-btn {
+  display: inline-flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  width: 36px !important;
+  height: 36px !important;
+  padding: 0 !important;
+  border: 1px solid var(--sigaa-ux-line) !important;
+  border-radius: var(--sigaa-ux-radius-sm) !important;
+  background: var(--sigaa-ux-surface-soft) !important;
+  color: var(--sigaa-ux-brand-950) !important;
+  cursor: pointer !important;
+  text-decoration: none !important;
+  box-sizing: border-box !important;
+}
+
+body.sigaa-ux-public-acervo-active .sigaa-ux-view-action:hover,
+body.sigaa-ux-public-acervo-active .sigaa-ux-options-btn:hover {
+  border-color: var(--sigaa-ux-brand-200) !important;
+  background: var(--sigaa-ux-brand-50) !important;
+}
+
+body.sigaa-ux-public-acervo-active .sigaa-ux-view-icon svg,
+body.sigaa-ux-public-acervo-active .sigaa-ux-options-icon svg {
+  width: 16px !important;
+  height: 16px !important;
+  fill: none !important;
+  stroke: currentColor !important;
+  stroke-width: 1.8 !important;
+}
+
+/* Sublinha Baixar Arquivos Associados */
+body.sigaa-ux-public-acervo-active tr.sigaa-ux-acervo-download-subrow td {
+  padding: 6px 12px 10px !important;
+  text-align: left !important;
+}
+
+body.sigaa-ux-public-acervo-active .sigaa-ux-acervo-download-btn,
+body.sigaa-ux-public-acervo-active .sigaa-ux-acervo-article-detail-btn {
+  display: inline-flex !important;
+  align-items: center !important;
+  gap: 8px !important;
+  min-height: 34px !important;
+  padding: 5px 12px !important;
+  border: 1px solid var(--sigaa-ux-brand-200) !important;
+  border-radius: var(--sigaa-ux-radius-sm) !important;
+  background: var(--sigaa-ux-brand-50) !important;
+  color: var(--sigaa-ux-brand-950) !important;
+  font-size: var(--sigaa-ux-size-sm) !important;
+  font-weight: 600 !important;
+  font-style: normal !important;
+  text-decoration: none !important;
+}
+
+body.sigaa-ux-public-acervo-active .sigaa-ux-acervo-download-btn:hover,
+body.sigaa-ux-public-acervo-active .sigaa-ux-acervo-article-detail-btn:hover {
+  background: var(--sigaa-ux-brand-100) !important;
+  text-decoration: none !important;
+}
+
+body.sigaa-ux-public-acervo-active .sigaa-ux-acervo-download-icon svg,
+body.sigaa-ux-public-acervo-active .sigaa-ux-acervo-article-detail-icon svg {
+  width: 15px !important;
+  height: 15px !important;
+  fill: none !important;
+  stroke: currentColor !important;
+  stroke-width: 1.8 !important;
+}
+
+/* Palavras-chave e ação em Artigos */
+body.sigaa-ux-public-acervo-active .sigaa-ux-col-art-keywords {
+  vertical-align: top !important;
+}
+
+body.sigaa-ux-public-acervo-active .sigaa-ux-col-art-action-th {
+  width: 1% !important;
+  white-space: nowrap !important;
+  text-align: right !important;
+}
+
+body.sigaa-ux-public-acervo-active .sigaa-ux-col-art-action {
+  width: 1% !important;
+  white-space: nowrap !important;
+  text-align: right !important;
+  vertical-align: middle !important;
+}
+
+body.sigaa-ux-public-acervo-active .sigaa-ux-col-art-action .sigaa-ux-acervo-article-detail-btn {
+  white-space: nowrap !important;
+}
+
+body.sigaa-ux-public-acervo-active .sigaa-ux-acervo-kw-chip {
+  display: inline-block !important;
+  margin: 2px 4px 2px 0 !important;
+  padding: 2px 8px !important;
+  border: 1px solid var(--sigaa-ux-line) !important;
+  border-radius: 999px !important;
+  background: var(--sigaa-ux-surface-soft) !important;
+  color: var(--sigaa-ux-muted) !important;
+  font-size: var(--sigaa-ux-size-xs) !important;
+  font-weight: 600 !important;
+  white-space: normal !important;
+}
+
+body.sigaa-ux-public-acervo-active table.sigaa-ux-acervo-titles-table tfoot td,
+body.sigaa-ux-public-acervo-active table.sigaa-ux-acervo-articles-table tfoot td {
+  padding: 10px 14px !important;
+  border: 0 !important;
+  background: var(--sigaa-ux-surface-soft) !important;
+  color: var(--sigaa-ux-muted) !important;
+  font-size: var(--sigaa-ux-size-sm) !important;
+  font-weight: 600 !important;
+  text-align: center !important;
+}
+
+/* Menu de contexto RichFaces */
+body.sigaa-ux-public-acervo-active .rich-menu-list-border {
+  border: 1px solid var(--sigaa-ux-line) !important;
+  border-radius: var(--sigaa-ux-radius-md) !important;
+  background: var(--sigaa-ux-surface) !important;
+  box-shadow: var(--sigaa-ux-shadow-lg) !important;
+  padding: 4px !important;
+}
+
+body.sigaa-ux-public-acervo-active .rich-menu-list-bg,
+body.sigaa-ux-public-acervo-active .rich-menu-list-strut,
+body.sigaa-ux-public-acervo-active .rich-menu-list-strut > div {
+  border: 0 !important;
+  background: transparent !important;
+  background-image: none !important;
+  box-shadow: none !important;
+}
+
+body.sigaa-ux-public-acervo-active .rich-menu-list-strut {
+  display: none !important;
+}
+
+body.sigaa-ux-public-acervo-active .rich-menu-item {
+  display: flex !important;
+  align-items: center !important;
+  gap: 8px !important;
+  padding: 8px 12px !important;
+  border: 0 !important;
+  border-radius: var(--sigaa-ux-radius-sm) !important;
+  color: var(--sigaa-ux-ink) !important;
+  font-family: var(--sigaa-ux-font) !important;
+  font-size: var(--sigaa-ux-size-base) !important;
+  font-weight: 600 !important;
+  cursor: pointer !important;
+}
+
+body.sigaa-ux-public-acervo-active .rich-menu-item-icon {
+  display: inline-flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  margin: 0 !important;
+}
+
+body.sigaa-ux-public-acervo-active .rich-menu-item:hover,
+body.sigaa-ux-public-acervo-active .rich-menu-item-hover {
+  background: var(--sigaa-ux-surface-soft) !important;
+  border: 0 !important;
+}
+
+body.sigaa-ux-public-acervo-active .sigaa-ux-acervo-ctx-icon svg {
+  width: 15px !important;
+  height: 15px !important;
+  fill: none !important;
+  stroke: currentColor !important;
+  stroke-width: 1.8 !important;
+}
+
+/* Modal PrimeFaces (Detalhes do Artigo) */
+body.sigaa-ux-public-acervo-active .ui-widget-overlay {
+  background: rgba(0, 0, 0, 0.55) !important;
+  opacity: 1 !important;
+}
+
+body.sigaa-ux-public-acervo-active .ui-dialog {
+  max-width: calc(100vw - 24px) !important;
+  max-height: calc(100vh - 32px) !important;
+  padding: 0 !important;
+  border: 1px solid var(--sigaa-ux-line) !important;
+  border-radius: var(--sigaa-ux-radius-lg) !important;
+  background: var(--sigaa-ux-surface) !important;
+  background-image: none !important;
+  box-shadow: var(--sigaa-ux-shadow-lg) !important;
+  color: var(--sigaa-ux-ink) !important;
+  font-family: var(--sigaa-ux-font) !important;
+  overflow: hidden !important;
+  box-sizing: border-box !important;
+}
+
+body.sigaa-ux-public-acervo-active .ui-dialog .ui-dialog-titlebar {
+  display: flex !important;
+  align-items: center !important;
+  justify-content: space-between !important;
+  gap: 12px !important;
+  padding: 12px 16px !important;
+  border: 0 !important;
+  border-bottom: 1px solid var(--sigaa-ux-line) !important;
+  border-radius: 0 !important;
+  background: var(--sigaa-ux-brand-950) !important;
+  background-image: none !important;
+  color: #ffffff !important;
+}
+
+body.sigaa-ux-public-acervo-active .ui-dialog .ui-dialog-titlebar::before,
+body.sigaa-ux-public-acervo-active .ui-dialog .ui-dialog-titlebar::after {
+  display: none !important;
+  content: none !important;
+}
+
+body.sigaa-ux-public-acervo-active .ui-dialog .ui-dialog-title {
+  margin: 0 !important;
+  color: #ffffff !important;
+  font-family: var(--sigaa-ux-font) !important;
+  font-size: var(--sigaa-ux-size-md) !important;
+  font-weight: 700 !important;
+  float: none !important;
+}
+
+body.sigaa-ux-public-acervo-active .ui-dialog .ui-dialog-titlebar-close {
+  position: static !important;
+  display: inline-flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  width: 32px !important;
+  height: 32px !important;
+  margin: 0 0 0 auto !important;
+  padding: 0 !important;
+  border: 1px solid rgba(255, 255, 255, 0.28) !important;
+  border-radius: var(--sigaa-ux-radius-sm) !important;
+  background: rgba(255, 255, 255, 0.14) !important;
+  color: #ffffff !important;
+}
+
+body.sigaa-ux-public-acervo-active .ui-dialog .ui-dialog-titlebar-close:hover {
+  background: rgba(255, 255, 255, 0.26) !important;
+}
+
+body.sigaa-ux-public-acervo-active .ui-dialog .ui-dialog-titlebar-close .ui-icon-closethick {
+  filter: brightness(0) invert(1) !important;
+}
+
+body.sigaa-ux-public-acervo-active .ui-dialog .ui-dialog-content {
+  padding: 16px !important;
+  border: 0 !important;
+  background: var(--sigaa-ux-surface) !important;
+  color: var(--sigaa-ux-ink) !important;
+  max-height: calc(100vh - 110px) !important;
+  overflow: auto !important;
+  box-sizing: border-box !important;
+}
+
+body.sigaa-ux-public-acervo-active .ui-dialog table.visualizacao {
+  width: 100% !important;
+  margin: 0 !important;
+  border: 1px solid var(--sigaa-ux-line) !important;
+  border-radius: var(--sigaa-ux-radius-md) !important;
+  border-collapse: separate !important;
+  border-spacing: 0 !important;
+  background: var(--sigaa-ux-surface) !important;
+  overflow: hidden !important;
+}
+
+body.sigaa-ux-public-acervo-active .ui-dialog table.visualizacao th,
+body.sigaa-ux-public-acervo-active .ui-dialog table.visualizacao td {
+  padding: 9px 12px !important;
+  border: 0 !important;
+  border-bottom: 1px solid var(--sigaa-ux-line) !important;
+  background: var(--sigaa-ux-surface) !important;
+  color: var(--sigaa-ux-ink) !important;
+  font-family: var(--sigaa-ux-font) !important;
+  font-size: var(--sigaa-ux-size-base) !important;
+  vertical-align: top !important;
+}
+
+body.sigaa-ux-public-acervo-active .ui-dialog table.visualizacao th {
+  color: var(--sigaa-ux-muted) !important;
+  font-weight: 700 !important;
+  text-align: right !important;
+}
+
+body.sigaa-ux-public-acervo-active .ui-dialog table.visualizacao tr:last-child th,
+body.sigaa-ux-public-acervo-active .ui-dialog table.visualizacao tr:last-child td {
+  border-bottom: 0 !important;
+}
+
+/* ── 10. Botão Voltar ────────────────────────────────────────────────────── */
+body.sigaa-ux-public-acervo-active .sigaa-ux-acervo-back-wrap {
+  display: flex !important;
+  justify-content: center !important;
+  width: 100% !important;
+  margin: var(--sigaa-ux-space-4) 0 0 !important;
+}
+
+body.sigaa-ux-public-acervo-active .sigaa-ux-acervo-back-link {
+  display: inline-flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  gap: 8px !important;
+  min-height: 40px !important;
+  padding: 8px 18px !important;
+  border: 1px solid var(--sigaa-ux-line) !important;
+  border-radius: var(--sigaa-ux-radius-md) !important;
+  background: var(--sigaa-ux-surface) !important;
+  color: var(--sigaa-ux-ink) !important;
+  font-size: var(--sigaa-ux-size-base) !important;
+  font-weight: 600 !important;
+  text-decoration: none !important;
+  box-sizing: border-box !important;
+}
+
+body.sigaa-ux-public-acervo-active .sigaa-ux-acervo-back-link:hover {
+  border-color: var(--sigaa-ux-brand-200) !important;
+  background: var(--sigaa-ux-surface-soft) !important;
+  text-decoration: none !important;
+}
+
+body.sigaa-ux-public-acervo-active .sigaa-ux-acervo-back-icon svg {
+  width: 16px !important;
+  height: 16px !important;
+  fill: none !important;
+  stroke: currentColor !important;
+  stroke-width: 1.8 !important;
+}
+
+/* ── Modo Escuro (dark) ──────────────────────────────────────────────────── */
+html[data-sigaa-ux-theme="dark"] body.sigaa-ux-public-acervo-active .sigaa-ux-acervo-title-icon,
+html[data-sigaa-ux-theme="dark"] body.sigaa-ux-public-acervo-active .sigaa-ux-acervo-notice-title,
+html[data-sigaa-ux-theme="dark"] body.sigaa-ux-public-acervo-active .sigaa-ux-acervo-notice-icon,
+html[data-sigaa-ux-theme="dark"] body.sigaa-ux-public-acervo-active .sigaa-ux-acervo-profile-icon,
+html[data-sigaa-ux-theme="dark"] body.sigaa-ux-public-acervo-active .sigaa-ux-acervo-profile-link,
+html[data-sigaa-ux-theme="dark"] body.sigaa-ux-public-acervo-active .sigaa-ux-acervo-legend-icon,
+html[data-sigaa-ux-theme="dark"] body.sigaa-ux-public-acervo-active .sigaa-ux-title-link,
+html[data-sigaa-ux-theme="dark"] body.sigaa-ux-public-acervo-active .sigaa-ux-view-action,
+html[data-sigaa-ux-theme="dark"] body.sigaa-ux-public-acervo-active .sigaa-ux-options-btn,
+html[data-sigaa-ux-theme="dark"] body.sigaa-ux-public-acervo-active .sigaa-ux-acervo-download-btn,
+html[data-sigaa-ux-theme="dark"] body.sigaa-ux-public-acervo-active .sigaa-ux-acervo-article-detail-btn,
+html[data-sigaa-ux-theme="dark"] body.sigaa-ux-public-acervo-active .sigaa-ux-acervo-back-icon,
+html[data-sigaa-ux-theme="dark"] body.sigaa-ux-public-acervo-active .sigaa-ux-acervo-ctx-icon {
+  color: #ffffff !important;
+}
+
+html[data-sigaa-ux-theme="dark"] body.sigaa-ux-public-acervo-active #corpo .descricaoOperacao.sigaa-ux-acervo-notice,
+html[data-sigaa-ux-theme="dark"] body.sigaa-ux-public-acervo-active .sigaa-ux-acervo-download-btn,
+html[data-sigaa-ux-theme="dark"] body.sigaa-ux-public-acervo-active .sigaa-ux-acervo-article-detail-btn {
+  background: var(--sigaa-ux-surface) !important;
+  border-color: var(--sigaa-ux-line) !important;
+}
+
+html[data-sigaa-ux-theme="dark"] body.sigaa-ux-public-acervo-active .sigaa-ux-acervo-mode-link:hover,
+html[data-sigaa-ux-theme="dark"] body.sigaa-ux-public-acervo-active .sigaa-ux-acervo-pagination a.button_pagination:hover,
+html[data-sigaa-ux-theme="dark"] body.sigaa-ux-public-acervo-active .sigaa-ux-view-action:hover,
+html[data-sigaa-ux-theme="dark"] body.sigaa-ux-public-acervo-active .sigaa-ux-options-btn:hover,
+html[data-sigaa-ux-theme="dark"] body.sigaa-ux-public-acervo-active .sigaa-ux-acervo-back-link:hover {
+  background: var(--sigaa-ux-surface) !important;
+  border-color: var(--sigaa-ux-brand-500) !important;
+  color: #ffffff !important;
+}
+
+/* ── Alto Contraste (high-contrast) ──────────────────────────────────────── */
+html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-public-acervo-active #painel-erros.sigaa-ux-acervo-alert,
+html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-public-acervo-active #corpo .descricaoOperacao.sigaa-ux-acervo-notice,
+html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-public-acervo-active .sigaa-ux-acervo-modes,
+html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-public-acervo-active .sigaa-ux-acervo-mode-link,
+html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-public-acervo-active #formBuscaPublica table.formulario,
+html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-public-acervo-active #container #corpo #formBuscaPublica table.formulario > caption,
+html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-public-acervo-active #formBuscaPublica table.formulario tfoot td,
+html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-public-acervo-active #formBuscaPublica input[type="text"],
+html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-public-acervo-active #formBuscaPublica select,
+html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-public-acervo-active .sigaa-ux-acervo-btn-secondary,
+html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-public-acervo-active .sigaa-ux-acervo-profile-cta,
+html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-public-acervo-active .sigaa-ux-acervo-pagination .button_pagination,
+html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-public-acervo-active .sigaa-ux-acervo-legend,
+html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-public-acervo-active table.sigaa-ux-acervo-titles-table,
+html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-public-acervo-active table.sigaa-ux-acervo-articles-table,
+html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-public-acervo-active table.sigaa-ux-acervo-titles-table > caption,
+html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-public-acervo-active table.sigaa-ux-acervo-articles-table > caption,
+html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-public-acervo-active table.sigaa-ux-acervo-titles-table > thead th,
+html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-public-acervo-active table.sigaa-ux-acervo-articles-table > thead th,
+html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-public-acervo-active .sigaa-ux-view-action,
+html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-public-acervo-active .sigaa-ux-options-btn,
+html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-public-acervo-active .sigaa-ux-acervo-download-btn,
+html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-public-acervo-active .sigaa-ux-acervo-article-detail-btn,
+html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-public-acervo-active .sigaa-ux-acervo-kw-chip,
+html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-public-acervo-active .sigaa-ux-acervo-back-link,
+html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-public-acervo-active .rich-menu-list-border,
+html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-public-acervo-active .ui-dialog,
+html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-public-acervo-active .ui-dialog .ui-dialog-titlebar,
+html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-public-acervo-active .ui-dialog .ui-dialog-content,
+html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-public-acervo-active .ui-dialog table.visualizacao,
+html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-public-acervo-active .ui-dialog table.visualizacao th,
+html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-public-acervo-active .ui-dialog table.visualizacao td {
+  background: #000000 !important;
+  border-color: #ffffff !important;
+  color: #ffffff !important;
+}
+
+html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-public-acervo-active .sigaa-ux-acervo-mode-active,
+html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-public-acervo-active .sigaa-ux-acervo-btn-primary,
+html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-public-acervo-active .sigaa-ux-acervo-pagination .sigaa-ux-acervo-page-current {
+  background: #ffd60a !important;
+  border-color: #ffd60a !important;
+  color: #000000 !important;
+}
+
+html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-public-acervo-active .sigaa-ux-title-link,
+html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-public-acervo-active .sigaa-ux-acervo-profile-link {
+  color: #ffd60a !important;
+}
+
+html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-public-acervo-active .sigaa-ux-acervo-title-icon,
+html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-public-acervo-active .sigaa-ux-acervo-notice-icon,
+html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-public-acervo-active .sigaa-ux-acervo-cap-icon,
+html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-public-acervo-active .sigaa-ux-acervo-profile-icon,
+html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-public-acervo-active .sigaa-ux-acervo-legend-icon,
+html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-public-acervo-active .sigaa-ux-view-icon,
+html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-public-acervo-active .sigaa-ux-options-icon,
+html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-public-acervo-active .sigaa-ux-acervo-download-icon,
+html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-public-acervo-active .sigaa-ux-acervo-article-detail-icon,
+html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-public-acervo-active .sigaa-ux-acervo-back-icon,
+html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-public-acervo-active .sigaa-ux-acervo-ctx-icon {
+  color: #ffffff !important;
+}

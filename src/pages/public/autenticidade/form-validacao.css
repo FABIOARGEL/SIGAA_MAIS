@@ -1,0 +1,260 @@
+/* SIGAA MAIS — Portal Público · Formulário de Validação de Documentos
+   Escopo: body.sigaa-ux-public-auth-form-active */
+
+body.sigaa-ux-public-auth-form-active #corpo {
+  width: 100% !important;
+  max-width: 1200px !important;
+  margin: 0 auto !important;
+  padding: var(--sigaa-ux-space-5) clamp(14px, 3vw, 32px) var(--sigaa-ux-space-6) !important;
+  background: transparent !important;
+  background-image: none !important;
+  box-sizing: border-box !important;
+  overflow-x: clip !important;
+}
+
+/* Título principal */
+body.sigaa-ux-public-auth-form-active #corpo > h2 {
+  display: flex !important;
+  align-items: center !important;
+  gap: 10px !important;
+}
+
+body.sigaa-ux-public-auth-form-active .sigaa-ux-auth-form-title-icon {
+  display: inline-flex !important;
+  width: 20px !important;
+  height: 20px !important;
+  flex: 0 0 20px !important;
+  color: var(--sigaa-ux-brand-700) !important;
+}
+
+body.sigaa-ux-public-auth-form-active .sigaa-ux-auth-form-title-icon svg {
+  width: 20px !important;
+  height: 20px !important;
+  fill: none !important;
+  stroke: currentColor !important;
+  stroke-width: 1.8 !important;
+}
+
+/* Descrição da operação */
+body.sigaa-ux-public-auth-form-active #corpo .descricaoOperacao ul {
+  margin: var(--sigaa-ux-space-2) 0 0 !important;
+  padding-left: 20px !important;
+}
+
+body.sigaa-ux-public-auth-form-active #corpo .descricaoOperacao li {
+  margin: 0 0 4px !important;
+  font-size: var(--sigaa-ux-size-base) !important;
+  line-height: 1.5 !important;
+}
+
+body.sigaa-ux-public-auth-form-active #corpo .descricaoOperacao li:last-child {
+  margin-bottom: 0 !important;
+}
+
+/* Formulário de validação */
+body.sigaa-ux-public-auth-form-active #corpo table.formulario {
+  width: 100% !important;
+  max-width: 100% !important;
+  margin: 0 0 var(--sigaa-ux-space-4) !important;
+  box-sizing: border-box !important;
+}
+
+body.sigaa-ux-public-auth-form-active #corpo table.formulario caption {
+  display: table-caption !important;
+  caption-side: top !important;
+  text-align: left !important;
+}
+
+body.sigaa-ux-public-auth-form-active .sigaa-ux-auth-form-caption-icon {
+  display: inline-flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  width: 16px !important;
+  height: 16px !important;
+  margin-right: 8px !important;
+  vertical-align: -3px !important;
+  color: #ffffff !important;
+}
+
+body.sigaa-ux-public-auth-form-active .sigaa-ux-auth-form-caption-icon svg {
+  width: 16px !important;
+  height: 16px !important;
+  fill: none !important;
+  stroke: currentColor !important;
+  stroke-width: 1.8 !important;
+}
+
+body.sigaa-ux-public-auth-form-active #corpo table.formulario tbody tr.sigaa-ux-auth-form-captcha-row {
+  background: transparent !important;
+  background-color: transparent !important;
+}
+
+body.sigaa-ux-public-auth-form-active #corpo table.formulario input[type="text"],
+body.sigaa-ux-public-auth-form-active #corpo table.formulario select {
+  min-height: 40px !important;
+  font-size: var(--sigaa-ux-size-base) !important;
+  box-sizing: border-box !important;
+}
+
+body.sigaa-ux-public-auth-form-active #corpo table.formulario input#form\:codigo_verificacao,
+body.sigaa-ux-public-auth-form-active #corpo table.formulario input#form\:matricula {
+  min-width: 220px !important;
+}
+
+body.sigaa-ux-public-auth-form-active .sigaa-ux-auth-form-captcha-img {
+  display: block !important;
+  max-width: 100% !important;
+  height: auto !important;
+  padding: 4px !important;
+  border: 1px solid var(--sigaa-ux-line) !important;
+  border-radius: var(--sigaa-ux-radius-sm) !important;
+  background: #ffffff !important;
+  box-sizing: border-box !important;
+}
+
+body.sigaa-ux-public-auth-form-active #corpo table.formulario tfoot input[type="submit"] {
+  min-height: 40px !important;
+  padding: 8px 20px !important;
+  font-size: var(--sigaa-ux-size-base) !important;
+  font-weight: 600 !important;
+}
+
+/* Nota de campos obrigatórios (* Campos de preenchimento obrigatório.) */
+body.sigaa-ux-public-auth-form-active .sigaa-ux-auth-form-req-note {
+  display: flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  gap: 4px !important;
+  margin: 0 0 var(--sigaa-ux-space-4) !important;
+  padding: 0 !important;
+  text-align: center !important;
+  color: var(--sigaa-ux-muted) !important;
+  font-family: var(--sigaa-ux-font) !important;
+  font-size: var(--sigaa-ux-size-sm) !important;
+  font-weight: 400 !important;
+  line-height: 1.4 !important;
+}
+
+body.sigaa-ux-public-auth-form-active .sigaa-ux-auth-form-req-note .fontePequena {
+  font-family: var(--sigaa-ux-font) !important;
+  font-size: var(--sigaa-ux-size-sm) !important;
+  font-weight: 400 !important;
+  color: var(--sigaa-ux-muted) !important;
+}
+
+/* Barra de retorno inferior */
+body.sigaa-ux-public-auth-form-active .sigaa-ux-auth-form-nav-wrap {
+  display: flex !important;
+  flex-wrap: wrap !important;
+  align-items: center !important;
+  justify-content: center !important;
+  gap: 12px !important;
+  width: 100% !important;
+  margin: var(--sigaa-ux-space-2) 0 0 !important;
+  padding: 0 !important;
+  text-align: center !important;
+  box-sizing: border-box !important;
+}
+
+body.sigaa-ux-public-auth-form-active #corpo a.sigaa-ux-auth-form-nav-link {
+  display: inline-flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  gap: 8px !important;
+  min-height: 40px !important;
+  padding: 8px 18px !important;
+  border: 1px solid var(--sigaa-ux-line) !important;
+  border-radius: var(--sigaa-ux-radius-md) !important;
+  background: var(--sigaa-ux-surface) !important;
+  color: var(--sigaa-ux-ink) !important;
+  font-family: var(--sigaa-ux-font) !important;
+  font-size: var(--sigaa-ux-size-base) !important;
+  font-weight: 600 !important;
+  text-decoration: none !important;
+  box-sizing: border-box !important;
+  transition: background-color 140ms ease, border-color 140ms ease !important;
+}
+
+body.sigaa-ux-public-auth-form-active #corpo a.sigaa-ux-auth-form-nav-link:hover {
+  background: var(--sigaa-ux-surface-soft) !important;
+  border-color: var(--sigaa-ux-brand-200) !important;
+  text-decoration: none !important;
+}
+
+body.sigaa-ux-public-auth-form-active .sigaa-ux-auth-form-nav-icon {
+  display: inline-flex !important;
+  width: 16px !important;
+  height: 16px !important;
+  flex: 0 0 16px !important;
+  color: currentColor !important;
+}
+
+body.sigaa-ux-public-auth-form-active .sigaa-ux-auth-form-nav-icon svg {
+  width: 16px !important;
+  height: 16px !important;
+  fill: none !important;
+  stroke: currentColor !important;
+  stroke-width: 1.8 !important;
+}
+
+/* ── Responsivo Mobile ──────────────────────────────────────────────────── */
+@media (max-width: 768px) {
+  body.sigaa-ux-public-auth-form-active #corpo table.formulario input#form\:codigo_verificacao,
+  body.sigaa-ux-public-auth-form-active #corpo table.formulario input#form\:matricula {
+    min-width: 0 !important;
+    width: 100% !important;
+  }
+
+  body.sigaa-ux-public-auth-form-active .sigaa-ux-auth-form-nav-wrap {
+    flex-direction: column !important;
+    align-items: stretch !important;
+    gap: 10px !important;
+  }
+
+  body.sigaa-ux-public-auth-form-active #corpo a.sigaa-ux-auth-form-nav-link {
+    width: 100% !important;
+    min-height: 44px !important;
+  }
+}
+
+/* ── Modo Escuro (dark) ─────────────────────────────────────────────────── */
+html[data-sigaa-ux-theme="dark"] body.sigaa-ux-public-auth-form-active .sigaa-ux-auth-form-title-icon,
+html[data-sigaa-ux-theme="dark"] body.sigaa-ux-public-auth-form-active .sigaa-ux-auth-form-caption-icon,
+html[data-sigaa-ux-theme="dark"] body.sigaa-ux-public-auth-form-active .sigaa-ux-auth-form-nav-icon,
+html[data-sigaa-ux-theme="dark"] body.sigaa-ux-public-auth-form-active #corpo a.sigaa-ux-auth-form-nav-link {
+  color: #ffffff !important;
+}
+
+html[data-sigaa-ux-theme="dark"] body.sigaa-ux-public-auth-form-active #corpo a.sigaa-ux-auth-form-nav-link:hover {
+  background: var(--sigaa-ux-surface) !important;
+  border-color: var(--sigaa-ux-brand-500) !important;
+  color: #ffffff !important;
+}
+
+/* ── Alto Contraste (high-contrast) ─────────────────────────────────────── */
+html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-public-auth-form-active #corpo a.sigaa-ux-auth-form-nav-link {
+  background: #000000 !important;
+  border-color: #ffffff !important;
+  color: #ffffff !important;
+}
+
+html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-public-auth-form-active #corpo a.sigaa-ux-auth-form-nav-link:hover {
+  background: #ffd60a !important;
+  border-color: #ffd60a !important;
+  color: #000000 !important;
+}
+
+html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-public-auth-form-active .sigaa-ux-auth-form-title-icon,
+html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-public-auth-form-active .sigaa-ux-auth-form-caption-icon,
+html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-public-auth-form-active .sigaa-ux-auth-form-nav-icon {
+  color: #ffffff !important;
+}
+
+html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-public-auth-form-active #corpo a.sigaa-ux-auth-form-nav-link:hover .sigaa-ux-auth-form-nav-icon {
+  color: #000000 !important;
+}
+
+html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-public-auth-form-active .sigaa-ux-auth-form-req-note,
+html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-public-auth-form-active .sigaa-ux-auth-form-req-note .fontePequena {
+  color: #ffffff !important;
+}

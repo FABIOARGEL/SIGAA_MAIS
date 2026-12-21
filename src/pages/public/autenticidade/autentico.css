@@ -1,0 +1,275 @@
+/* SIGAA MAIS — Portal Público · Resultado da Autenticação de Documento
+   Escopo: body.sigaa-ux-public-autentico-active */
+
+body.sigaa-ux-public-autentico-active #corpo {
+  width: 100% !important;
+  max-width: 1200px !important;
+  margin: 0 auto !important;
+  padding: var(--sigaa-ux-space-5) clamp(14px, 3vw, 32px) var(--sigaa-ux-space-6) !important;
+  background: transparent !important;
+  background-image: none !important;
+  box-sizing: border-box !important;
+}
+
+body.sigaa-ux-public-autentico-active #corpo > br {
+  display: none !important;
+}
+
+/* Título principal */
+body.sigaa-ux-public-autentico-active #corpo > h2 {
+  display: flex !important;
+  align-items: center !important;
+  gap: 10px !important;
+}
+
+body.sigaa-ux-public-autentico-active .sigaa-ux-auth-res-title-icon {
+  display: inline-flex !important;
+  width: 20px !important;
+  height: 20px !important;
+  flex: 0 0 20px !important;
+  color: var(--sigaa-ux-brand-700) !important;
+}
+
+body.sigaa-ux-public-autentico-active .sigaa-ux-auth-res-title-icon svg {
+  width: 20px !important;
+  height: 20px !important;
+  fill: none !important;
+  stroke: currentColor !important;
+  stroke-width: 1.8 !important;
+}
+
+body.sigaa-ux-public-autentico-active .sigaa-ux-auth-res-legacy-hidden {
+  display: none !important;
+}
+
+/* Card de confirmação */
+body.sigaa-ux-public-autentico-active #corpo .descricaoOperacao {
+  display: flex !important;
+  flex-direction: column !important;
+  align-items: center !important;
+  gap: var(--sigaa-ux-space-4) !important;
+  width: 100% !important;
+  max-width: 680px !important;
+  margin: var(--sigaa-ux-space-4) auto !important;
+  padding: var(--sigaa-ux-space-6) !important;
+  border: 1px solid var(--sigaa-ux-line) !important;
+  border-radius: var(--sigaa-ux-radius-lg) !important;
+  background: var(--sigaa-ux-surface) !important;
+  background-image: none !important;
+  box-shadow: var(--sigaa-ux-shadow-sm) !important;
+  text-align: center !important;
+  box-sizing: border-box !important;
+}
+
+body.sigaa-ux-public-autentico-active #corpo .descricaoOperacao h1 {
+  display: flex !important;
+  flex-direction: column !important;
+  align-items: center !important;
+  gap: var(--sigaa-ux-space-3) !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  border: 0 !important;
+  background: transparent !important;
+  font-family: var(--sigaa-ux-font) !important;
+  font-size: var(--sigaa-ux-size-lg) !important;
+  font-weight: 700 !important;
+  font-style: normal !important;
+  line-height: 1.35 !important;
+  color: var(--sigaa-ux-ink) !important;
+}
+
+body.sigaa-ux-public-autentico-active #corpo .descricaoOperacao h1 i {
+  font-style: normal !important;
+  color: inherit !important;
+}
+
+body.sigaa-ux-public-autentico-active .sigaa-ux-auth-res-badge {
+  display: grid !important;
+  place-items: center !important;
+  width: 56px !important;
+  height: 56px !important;
+  border: 1px solid var(--sigaa-ux-line) !important;
+  border-radius: 50% !important;
+  background: var(--sigaa-ux-surface-soft) !important;
+  box-sizing: border-box !important;
+}
+
+body.sigaa-ux-public-autentico-active .sigaa-ux-auth-res-badge-icon {
+  display: inline-flex !important;
+  width: 28px !important;
+  height: 28px !important;
+  color: var(--sigaa-ux-success) !important;
+}
+
+body.sigaa-ux-public-autentico-active .sigaa-ux-auth-res-badge-icon svg {
+  width: 28px !important;
+  height: 28px !important;
+  fill: none !important;
+  stroke: currentColor !important;
+  stroke-width: 1.8 !important;
+}
+
+body.sigaa-ux-public-autentico-active #corpo .descricaoOperacao form {
+  width: 100% !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  background: transparent !important;
+  border: 0 !important;
+}
+
+/* Botão primário: Visualizar documento */
+body.sigaa-ux-public-autentico-active .sigaa-ux-auth-res-view-btn {
+  display: inline-flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  gap: 8px !important;
+  min-height: 44px !important;
+  padding: 10px 22px !important;
+  border: 1px solid var(--sigaa-ux-brand-950) !important;
+  border-radius: var(--sigaa-ux-radius-md) !important;
+  background: var(--sigaa-ux-brand-950) !important;
+  color: #ffffff !important;
+  font-family: var(--sigaa-ux-font) !important;
+  font-size: var(--sigaa-ux-size-base) !important;
+  font-weight: 700 !important;
+  line-height: 1.3 !important;
+  text-decoration: none !important;
+  box-sizing: border-box !important;
+  transition: background-color 140ms ease, border-color 140ms ease !important;
+}
+
+body.sigaa-ux-public-autentico-active .sigaa-ux-auth-res-view-btn:hover {
+  background: var(--sigaa-ux-brand-900) !important;
+  border-color: var(--sigaa-ux-brand-900) !important;
+  color: #ffffff !important;
+  text-decoration: none !important;
+}
+
+body.sigaa-ux-public-autentico-active .sigaa-ux-auth-res-btn-icon {
+  display: inline-flex !important;
+  width: 16px !important;
+  height: 16px !important;
+  flex: 0 0 16px !important;
+  color: #ffffff !important;
+}
+
+body.sigaa-ux-public-autentico-active .sigaa-ux-auth-res-btn-icon svg {
+  width: 16px !important;
+  height: 16px !important;
+  fill: none !important;
+  stroke: currentColor !important;
+  stroke-width: 1.8 !important;
+}
+
+/* Botão secundário: Voltar ao menu principal */
+body.sigaa-ux-public-autentico-active .sigaa-ux-auth-res-back-wrap {
+  width: 100% !important;
+  margin: var(--sigaa-ux-space-4) 0 0 !important;
+  text-align: center !important;
+}
+
+body.sigaa-ux-public-autentico-active .sigaa-ux-auth-res-back-link {
+  display: inline-flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  gap: 8px !important;
+  min-height: 40px !important;
+  padding: 8px 18px !important;
+  border: 1px solid var(--sigaa-ux-line) !important;
+  border-radius: var(--sigaa-ux-radius-md) !important;
+  background: var(--sigaa-ux-surface) !important;
+  color: var(--sigaa-ux-ink) !important;
+  font-family: var(--sigaa-ux-font) !important;
+  font-size: var(--sigaa-ux-size-base) !important;
+  font-weight: 600 !important;
+  text-decoration: none !important;
+  box-sizing: border-box !important;
+  transition: background-color 140ms ease, border-color 140ms ease !important;
+}
+
+body.sigaa-ux-public-autentico-active .sigaa-ux-auth-res-back-link:hover {
+  background: var(--sigaa-ux-surface-soft) !important;
+  border-color: var(--sigaa-ux-brand-200) !important;
+  text-decoration: none !important;
+}
+
+body.sigaa-ux-public-autentico-active .sigaa-ux-auth-res-back-icon {
+  display: inline-flex !important;
+  width: 16px !important;
+  height: 16px !important;
+  flex: 0 0 16px !important;
+}
+
+body.sigaa-ux-public-autentico-active .sigaa-ux-auth-res-back-icon svg {
+  width: 16px !important;
+  height: 16px !important;
+  fill: none !important;
+  stroke: currentColor !important;
+  stroke-width: 1.8 !important;
+}
+
+/* ── Responsivo Mobile ──────────────────────────────────────────────────── */
+@media (max-width: 768px) {
+  body.sigaa-ux-public-autentico-active #corpo .descricaoOperacao {
+    padding: var(--sigaa-ux-space-5) var(--sigaa-ux-space-4) !important;
+  }
+
+  body.sigaa-ux-public-autentico-active .sigaa-ux-auth-res-view-btn,
+  body.sigaa-ux-public-autentico-active .sigaa-ux-auth-res-back-link {
+    width: 100% !important;
+    min-height: 44px !important;
+  }
+}
+
+/* ── Modo Escuro (dark) ─────────────────────────────────────────────────── */
+html[data-sigaa-ux-theme="dark"] body.sigaa-ux-public-autentico-active .sigaa-ux-auth-res-title-icon,
+html[data-sigaa-ux-theme="dark"] body.sigaa-ux-public-autentico-active .sigaa-ux-auth-res-badge-icon,
+html[data-sigaa-ux-theme="dark"] body.sigaa-ux-public-autentico-active .sigaa-ux-auth-res-btn-icon,
+html[data-sigaa-ux-theme="dark"] body.sigaa-ux-public-autentico-active .sigaa-ux-auth-res-back-icon {
+  color: #ffffff !important;
+}
+
+html[data-sigaa-ux-theme="dark"] body.sigaa-ux-public-autentico-active #corpo .descricaoOperacao h1,
+html[data-sigaa-ux-theme="dark"] body.sigaa-ux-public-autentico-active .sigaa-ux-auth-res-back-link {
+  color: #f2f3f5 !important;
+}
+
+html[data-sigaa-ux-theme="dark"] body.sigaa-ux-public-autentico-active .sigaa-ux-auth-res-back-link:hover {
+  background: var(--sigaa-ux-surface-soft) !important;
+  color: #ffffff !important;
+}
+
+/* ── Alto Contraste (high-contrast) ─────────────────────────────────────── */
+html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-public-autentico-active #corpo .descricaoOperacao,
+html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-public-autentico-active .sigaa-ux-auth-res-badge,
+html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-public-autentico-active .sigaa-ux-auth-res-back-link {
+  background: #000000 !important;
+  border-color: #ffffff !important;
+  color: #ffffff !important;
+}
+
+html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-public-autentico-active .sigaa-ux-auth-res-view-btn {
+  background: #ffd60a !important;
+  border-color: #ffd60a !important;
+  color: #000000 !important;
+}
+
+html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-public-autentico-active .sigaa-ux-auth-res-btn-icon {
+  color: #000000 !important;
+}
+
+html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-public-autentico-active .sigaa-ux-auth-res-title-icon,
+html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-public-autentico-active .sigaa-ux-auth-res-badge-icon,
+html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-public-autentico-active .sigaa-ux-auth-res-back-icon {
+  color: #ffffff !important;
+}
+
+html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-public-autentico-active .sigaa-ux-auth-res-back-link:hover {
+  background: #ffd60a !important;
+  border-color: #ffd60a !important;
+  color: #000000 !important;
+}
+
+html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-public-autentico-active .sigaa-ux-auth-res-back-link:hover .sigaa-ux-auth-res-back-icon {
+  color: #000000 !important;
+}
