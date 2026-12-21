@@ -18,6 +18,7 @@ window.SigaaUX.MobileNav = (() => {
   let drawerEl = null;
   let overlayEl = null;
   let searchInput = null;
+  let searchClearBtn = null;
   let menuToggle = null;
   let lastFocusedEl = null;
   let previousBodyOverflow = "";
@@ -279,8 +280,26 @@ window.SigaaUX.MobileNav = (() => {
     searchInput.placeholder = "Buscar categoria ou item...";
     searchInput.setAttribute("aria-label", "Buscar no menu de navegação");
     searchInput.setAttribute("autocomplete", "off");
-    searchInput.addEventListener("input", debounce(onSearchInput, 120));
-    searchWrap.append(searchIcon, searchInput);
+
+    searchClearBtn = document.createElement("button");
+    searchClearBtn.type = "button";
+    searchClearBtn.className = "sigaa-ux-drawer-search-clear";
+    searchClearBtn.setAttribute("aria-label", "Limpar busca");
+    searchClearBtn.hidden = true;
+    searchClearBtn.appendChild(makeCloseIcon("sigaa-ux-drawer-search-clear-svg"));
+
+    const debouncedSearch = debounce(onSearchInput, 120);
+    searchInput.addEventListener("input", () => {
+      if (searchClearBtn) searchClearBtn.hidden = !searchInput.value.trim();
+      debouncedSearch();
+    });
+    searchClearBtn.addEventListener("click", () => {
+      searchInput.value = "";
+      searchClearBtn.hidden = true;
+      onSearchInput();
+      searchInput.focus();
+    });
+    searchWrap.append(searchIcon, searchInput, searchClearBtn);
 
     const nav = document.createElement("nav");
     nav.className = "sigaa-ux-drawer-nav";
@@ -918,6 +937,7 @@ window.SigaaUX.MobileNav = (() => {
 
   function onSearchInput() {
     if (!drawerEl || !searchInput) return;
+    if (searchClearBtn) searchClearBtn.hidden = !searchInput.value.trim();
     const query = normalize(searchInput.value);
     const nav = drawerEl.querySelector(".sigaa-ux-drawer-nav");
 

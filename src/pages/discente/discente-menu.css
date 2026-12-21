@@ -472,8 +472,20 @@
   outline: none !important;
 }
 
+:is(body.sigaa-ux-discente-active, body.sigaa-ux-active:has(#menu-dropdown.sigaa-ux-academic-nav)) .sigaa-ux-desktop-search-input:focus-visible {
+  outline: none !important;
+  box-shadow: none !important;
+}
+
 :is(body.sigaa-ux-discente-active, body.sigaa-ux-active:has(#menu-dropdown.sigaa-ux-academic-nav)) .sigaa-ux-desktop-search-input::placeholder {
   color: rgba(248, 251, 249, 0.76) !important;
+}
+
+:is(body.sigaa-ux-discente-active, body.sigaa-ux-active:has(#menu-dropdown.sigaa-ux-academic-nav)) .sigaa-ux-desktop-search-input::-webkit-search-cancel-button,
+:is(body.sigaa-ux-discente-active, body.sigaa-ux-active:has(#menu-dropdown.sigaa-ux-academic-nav)) .sigaa-ux-desktop-search-input::-webkit-search-decoration {
+  -webkit-appearance: none !important;
+  appearance: none !important;
+  display: none !important;
 }
 
 :is(body.sigaa-ux-discente-active, body.sigaa-ux-active:has(#menu-dropdown.sigaa-ux-academic-nav)) .sigaa-ux-desktop-search-clear {

@@ -286,7 +286,7 @@
     position: absolute !important;
     top: 50% !important;
     left: 26px !important;
-    z-index: 1 !important;
+    z-index: 5 !important;
     display: flex !important;
     color: var(--sigaa-ux-muted, #66736c) !important;
     transform: translateY(-50%) !important;
@@ -304,7 +304,7 @@
     min-width: 0 !important;
     min-height: 44px !important;
     margin: 0 !important;
-    padding: 10px 12px 10px 38px !important;
+    padding: 10px 42px 10px 38px !important;
     border: 1px solid var(--sigaa-ux-line, #e5eae7) !important;
     border-radius: 10px !important;
     outline: none !important;
@@ -313,6 +313,46 @@
     color: var(--sigaa-ux-ink, #17221d) !important;
     font-family: var(--sigaa-ux-font) !important;
     font-size: var(--sigaa-ux-size-md)!important;
+  }
+
+  :is(body.sigaa-ux-active[data-sigaa-ux-mobile-nav-ready="1"], body.sigaa-ux-discente-active) .sigaa-ux-drawer-search-input::-webkit-search-cancel-button,
+  :is(body.sigaa-ux-active[data-sigaa-ux-mobile-nav-ready="1"], body.sigaa-ux-discente-active) .sigaa-ux-drawer-search-input::-webkit-search-decoration {
+    -webkit-appearance: none !important;
+    appearance: none !important;
+    display: none !important;
+  }
+
+  :is(body.sigaa-ux-active[data-sigaa-ux-mobile-nav-ready="1"], body.sigaa-ux-discente-active) .sigaa-ux-drawer-search-clear {
+    position: absolute !important;
+    top: 50% !important;
+    right: 20px !important;
+    z-index: 5 !important;
+    display: inline-flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    width: 32px !important;
+    height: 32px !important;
+    padding: 0 !important;
+    border: 0 !important;
+    border-radius: var(--sigaa-ux-radius-sm, 6px) !important;
+    background: transparent !important;
+    color: var(--sigaa-ux-muted, #5f6368) !important;
+    transform: translateY(-50%) !important;
+    cursor: pointer !important;
+  }
+
+  :is(body.sigaa-ux-active[data-sigaa-ux-mobile-nav-ready="1"], body.sigaa-ux-discente-active) .sigaa-ux-drawer-search-clear[hidden] {
+    display: none !important;
+  }
+
+  :is(body.sigaa-ux-active[data-sigaa-ux-mobile-nav-ready="1"], body.sigaa-ux-discente-active) .sigaa-ux-drawer-search-clear:hover {
+    background: var(--sigaa-ux-brand-100, #eceeee) !important;
+    color: var(--sigaa-ux-ink, #1c1c1c) !important;
+  }
+
+  :is(body.sigaa-ux-active[data-sigaa-ux-mobile-nav-ready="1"], body.sigaa-ux-discente-active) .sigaa-ux-drawer-search-clear-svg {
+    width: 16px !important;
+    height: 16px !important;
   }
 
   :is(body.sigaa-ux-active[data-sigaa-ux-mobile-nav-ready="1"], body.sigaa-ux-discente-active) .sigaa-ux-drawer-search-input:focus {
@@ -634,7 +674,7 @@
     position: absolute !important;
     top: 50% !important;
     left: 26px !important;
-    z-index: 1 !important;
+    z-index: 5 !important;
     display: flex !important;
     color: var(--sigaa-ux-muted, #66736c) !important;
     transform: translateY(-50%) !important;
@@ -652,7 +692,7 @@
     min-width: 0 !important;
     min-height: 44px !important;
     margin: 0 !important;
-    padding: 10px 12px 10px 38px !important;
+    padding: 10px 42px 10px 38px !important;
     border: 1px solid var(--sigaa-ux-line, #e5eae7) !important;
     border-radius: 10px !important;
     outline: none !important;
@@ -661,6 +701,46 @@
     color: var(--sigaa-ux-ink, #17221d) !important;
     font-family: var(--sigaa-ux-font) !important;
     font-size: var(--sigaa-ux-size-md)!important;
+  }
+
+  :is(body.sigaa-ux-active[data-sigaa-ux-mobile-nav-ready="1"], body.sigaa-ux-discente-active) .sigaa-ux-drawer-search-input::-webkit-search-cancel-button,
+  :is(body.sigaa-ux-active[data-sigaa-ux-mobile-nav-ready="1"], body.sigaa-ux-discente-active) .sigaa-ux-drawer-search-input::-webkit-search-decoration {
+    -webkit-appearance: none !important;
+    appearance: none !important;
+    display: none !important;
+  }
+
+  :is(body.sigaa-ux-active[data-sigaa-ux-mobile-nav-ready="1"], body.sigaa-ux-discente-active) .sigaa-ux-drawer-search-clear {
+    position: absolute !important;
+    top: 50% !important;
+    right: 20px !important;
+    z-index: 5 !important;
+    display: inline-flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    width: 32px !important;
+    height: 32px !important;
+    padding: 0 !important;
+    border: 0 !important;
+    border-radius: var(--sigaa-ux-radius-sm, 6px) !important;
+    background: transparent !important;
+    color: var(--sigaa-ux-muted, #5f6368) !important;
+    transform: translateY(-50%) !important;
+    cursor: pointer !important;
+  }
+
+  :is(body.sigaa-ux-active[data-sigaa-ux-mobile-nav-ready="1"], body.sigaa-ux-discente-active) .sigaa-ux-drawer-search-clear[hidden] {
+    display: none !important;
+  }
+
+  :is(body.sigaa-ux-active[data-sigaa-ux-mobile-nav-ready="1"], body.sigaa-ux-discente-active) .sigaa-ux-drawer-search-clear:hover {
+    background: var(--sigaa-ux-brand-100, #eceeee) !important;
+    color: var(--sigaa-ux-ink, #1c1c1c) !important;
+  }
+
+  :is(body.sigaa-ux-active[data-sigaa-ux-mobile-nav-ready="1"], body.sigaa-ux-discente-active) .sigaa-ux-drawer-search-clear-svg {
+    width: 16px !important;
+    height: 16px !important;
   }
 
   :is(body.sigaa-ux-active[data-sigaa-ux-mobile-nav-ready="1"], body.sigaa-ux-discente-active) .sigaa-ux-drawer-search-input:focus {

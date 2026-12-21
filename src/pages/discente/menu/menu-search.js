@@ -287,28 +287,38 @@ window.SigaaUX.MenuSearch = (() => {
     const normQuery = normalize(query);
     if (!normQuery) return [];
     const tree = getTree();
-    const results = [];
+    const directMatches = [];
+    const ancestorMatches = [];
 
-    function walk(nodes, path) {
+    function walk(nodes, path, ancestorMatched) {
       nodes.forEach((node) => {
         const currentPath = [...path, node.label];
-        if (node.action && node.normalizedLabel.includes(normQuery)) {
-          results.push({
+        const labelNorm = node.normalizedLabel || normalize(node.label);
+        const selfMatched = labelNorm.includes(normQuery);
+        const isMatched = ancestorMatched || selfMatched;
+
+        if (node.action && isMatched) {
+          const entry = {
             label: node.label,
             path: path.join(" › "),
             fullPath: currentPath.join(" › "),
             action: node.action,
             formName: node.formName
-          });
+          };
+          if (selfMatched) {
+            directMatches.push(entry);
+          } else {
+            ancestorMatches.push(entry);
+          }
         }
         if (node.children && node.children.length > 0) {
-          walk(node.children, currentPath);
+          walk(node.children, currentPath, isMatched);
         }
       });
     }
 
-    walk(tree, []);
-    return results;
+    walk(tree, [], false);
+    return [...directMatches, ...ancestorMatches];
   }
 
   function highlightMatch(text, query) {
@@ -430,7 +440,7 @@ window.SigaaUX.MenuSearch = (() => {
         : `Nenhuma opção encontrada para "${trimmed}"`;
       resultsBox.appendChild(header);
 
-      matches.slice(0, 30).forEach((item, idx) => {
+      matches.slice(0, 50).forEach((item, idx) => {
         const option = document.createElement("button");
         option.type = "button";
         option.className = "sigaa-ux-desktop-search-item";
@@ -448,7 +458,7 @@ window.SigaaUX.MenuSearch = (() => {
 
         const pathEl = document.createElement("span");
         pathEl.className = "sigaa-ux-desktop-search-item-path";
-        pathEl.textContent = item.path;
+        pathEl.appendChild(highlightMatch(item.path, trimmed));
 
         textWrap.append(titleEl, pathEl);
         option.append(itemIcon, textWrap);

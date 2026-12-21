@@ -422,8 +422,20 @@
     outline: none !important;
   }
 
+  body.sigaa-ux-ava-active .sigaa-ux-ava-desktop-search .sigaa-ux-desktop-search-input:focus-visible {
+    outline: none !important;
+    box-shadow: none !important;
+  }
+
   body.sigaa-ux-ava-active .sigaa-ux-ava-desktop-search .sigaa-ux-desktop-search-input::placeholder {
     color: rgba(248, 251, 249, 0.76) !important;
+  }
+
+  body.sigaa-ux-ava-active .sigaa-ux-ava-desktop-search .sigaa-ux-desktop-search-input::-webkit-search-cancel-button,
+  body.sigaa-ux-ava-active .sigaa-ux-ava-desktop-search .sigaa-ux-desktop-search-input::-webkit-search-decoration {
+    -webkit-appearance: none !important;
+    appearance: none !important;
+    display: none !important;
   }
 
   body.sigaa-ux-ava-active .sigaa-ux-ava-desktop-search .sigaa-ux-desktop-search-clear {
