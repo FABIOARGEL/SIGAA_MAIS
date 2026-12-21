@@ -1,0 +1,740 @@
+/* SIGAA MAIS — Fallback Visual Universal para Subpáginas Públicas
+   Escopo: body.sigaa-ux-public-fallback-active */
+
+body.sigaa-ux-public-fallback-active #corpo,
+body.sigaa-ux-public-fallback-active #conteudo {
+  position: static !important;
+  float: none !important;
+  clear: both !important;
+  flex: 1 0 auto !important;
+  width: 100% !important;
+  max-width: 1200px !important;
+  min-width: 0 !important;
+  margin: 0 auto !important;
+  padding: var(--sigaa-ux-space-5) clamp(14px, 3vw, 32px) var(--sigaa-ux-space-6) !important;
+  background: transparent !important;
+  background-image: none !important;
+  border: 0 !important;
+  box-shadow: none !important;
+  box-sizing: border-box !important;
+  overflow-x: clip !important;
+}
+
+/* ── Títulos de página ──────────────────────────────────────────────────── */
+body.sigaa-ux-public-fallback-active #corpo > h2,
+body.sigaa-ux-public-fallback-active #conteudo > h2,
+body.sigaa-ux-public-fallback-active #corpo h2.tituloPagina,
+body.sigaa-ux-public-fallback-active #conteudo h2.tituloPagina {
+  display: flex !important;
+  flex-wrap: wrap !important;
+  align-items: center !important;
+  gap: var(--sigaa-ux-space-2) !important;
+  margin: 0 0 var(--sigaa-ux-space-4) !important;
+  padding: 12px 16px !important;
+  border: 1px solid var(--sigaa-ux-line) !important;
+  border-radius: var(--sigaa-ux-radius-md) !important;
+  background: var(--sigaa-ux-surface) !important;
+  background-image: none !important;
+  color: var(--sigaa-ux-ink) !important;
+  font-family: var(--sigaa-ux-font) !important;
+  font-size: var(--sigaa-ux-size-lg) !important;
+  font-weight: 700 !important;
+  font-style: normal !important;
+  font-variant: normal !important;
+  text-transform: none !important;
+  line-height: 1.35 !important;
+  letter-spacing: normal !important;
+  box-shadow: var(--sigaa-ux-shadow-sm) !important;
+}
+
+body.sigaa-ux-public-fallback-active #corpo > h2 a,
+body.sigaa-ux-public-fallback-active #conteudo > h2 a {
+  color: var(--sigaa-ux-brand-700) !important;
+  text-decoration: none !important;
+}
+
+body.sigaa-ux-public-fallback-active #corpo a,
+body.sigaa-ux-public-fallback-active #conteudo a {
+  color: var(--sigaa-ux-brand-700) !important;
+}
+
+/* ── Avisos, instruções e erros ─────────────────────────────────────────── */
+body.sigaa-ux-public-fallback-active .descricaoOperacao {
+  margin: 0 0 var(--sigaa-ux-space-4) !important;
+  padding: 16px 20px !important;
+  border: 1px solid var(--sigaa-ux-line) !important;
+  border-radius: var(--sigaa-ux-radius-md) !important;
+  background: var(--sigaa-ux-surface) !important;
+  background-image: none !important;
+  color: var(--sigaa-ux-ink) !important;
+  font-family: var(--sigaa-ux-font) !important;
+  font-size: var(--sigaa-ux-size-base) !important;
+  font-style: normal !important;
+  font-variant: normal !important;
+  line-height: 1.55 !important;
+  box-shadow: var(--sigaa-ux-shadow-sm) !important;
+  box-sizing: border-box !important;
+}
+
+body.sigaa-ux-public-fallback-active .descricaoOperacao :is(p, span, b, strong, li) {
+  font-family: var(--sigaa-ux-font) !important;
+  font-style: normal !important;
+  font-variant: normal !important;
+}
+
+body.sigaa-ux-public-fallback-active .descricaoOperacao p {
+  margin: 0 0 var(--sigaa-ux-space-2) !important;
+  font-size: var(--sigaa-ux-size-base) !important;
+  color: var(--sigaa-ux-ink) !important;
+}
+
+body.sigaa-ux-public-fallback-active .descricaoOperacao p:last-child {
+  margin-bottom: 0 !important;
+}
+
+body.sigaa-ux-public-fallback-active #painel-erros,
+body.sigaa-ux-public-fallback-active .erros {
+  margin: 0 0 var(--sigaa-ux-space-4) !important;
+  padding: var(--sigaa-ux-space-3) var(--sigaa-ux-space-4) !important;
+  border: 1px solid var(--sigaa-ux-error) !important;
+  border-left: 4px solid var(--sigaa-ux-error) !important;
+  border-radius: var(--sigaa-ux-radius-md) !important;
+  background: var(--sigaa-ux-surface) !important;
+  color: var(--sigaa-ux-ink) !important;
+  font-family: var(--sigaa-ux-font) !important;
+  font-size: var(--sigaa-ux-size-base) !important;
+}
+
+/* ── Legendas (.infoAltRem) e ícones inline ─────────────────────────────── */
+body.sigaa-ux-public-fallback-active .infoAltRem {
+  display: flex !important;
+  flex-wrap: wrap !important;
+  align-items: center !important;
+  justify-content: center !important;
+  gap: 8px 16px !important;
+  margin: 0 0 var(--sigaa-ux-space-3) !important;
+  padding: 10px 14px !important;
+  border: 1px solid var(--sigaa-ux-line) !important;
+  border-radius: var(--sigaa-ux-radius-md) !important;
+  background: var(--sigaa-ux-surface) !important;
+  color: var(--sigaa-ux-muted) !important;
+  font-family: var(--sigaa-ux-font) !important;
+  font-size: var(--sigaa-ux-size-sm) !important;
+  font-weight: 600 !important;
+}
+
+body.sigaa-ux-public-fallback-active .sigaa-ux-public-legacy-img-hidden {
+  display: none !important;
+}
+
+body.sigaa-ux-public-fallback-active .sigaa-ux-public-inline-icon {
+  display: inline-flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  width: 18px !important;
+  height: 18px !important;
+  vertical-align: middle !important;
+  color: var(--sigaa-ux-brand-700) !important;
+  margin-right: 4px !important;
+}
+
+body.sigaa-ux-public-fallback-active .sigaa-ux-public-inline-icon svg {
+  width: 16px !important;
+  height: 16px !important;
+  fill: none !important;
+  stroke: currentColor !important;
+  stroke-width: 1.8 !important;
+}
+
+/* ── Formulários de consulta (table.formulario) ─────────────────────────── */
+body.sigaa-ux-public-fallback-active table.formulario {
+  width: 100% !important;
+  max-width: 100% !important;
+  margin: 0 0 var(--sigaa-ux-space-4) !important;
+  border: 1px solid var(--sigaa-ux-line) !important;
+  border-collapse: separate !important;
+  border-spacing: 0 !important;
+  border-radius: var(--sigaa-ux-radius-md) !important;
+  background: var(--sigaa-ux-surface) !important;
+  background-image: none !important;
+  box-shadow: var(--sigaa-ux-shadow-sm) !important;
+  overflow: hidden !important;
+}
+
+body.sigaa-ux-public-fallback-active table.formulario caption,
+body.sigaa-ux-public-fallback-active table.listagem caption,
+body.sigaa-ux-public-fallback-active table.visualizacao caption {
+  padding: 11px 16px !important;
+  background: var(--sigaa-ux-brand-950) !important;
+  background-image: none !important;
+  color: #ffffff !important;
+  border: 0 !important;
+  font-family: var(--sigaa-ux-font) !important;
+  font-size: var(--sigaa-ux-size-sm) !important;
+  font-weight: 700 !important;
+  font-style: normal !important;
+  font-variant: normal !important;
+  text-transform: uppercase !important;
+  letter-spacing: 0.03em !important;
+  text-align: left !important;
+}
+
+body.sigaa-ux-public-fallback-active table.formulario tbody th,
+body.sigaa-ux-public-fallback-active table.formulario tbody td {
+  padding: 10px 14px !important;
+  background: var(--sigaa-ux-surface) !important;
+  background-image: none !important;
+  color: var(--sigaa-ux-ink) !important;
+  border: 0 !important;
+  font-family: var(--sigaa-ux-font) !important;
+  font-size: var(--sigaa-ux-size-base) !important;
+  vertical-align: middle !important;
+}
+
+body.sigaa-ux-public-fallback-active table.formulario tbody th {
+  font-weight: 600 !important;
+  text-align: right !important;
+  white-space: nowrap !important;
+}
+
+body.sigaa-ux-public-fallback-active table.formulario th span.required,
+body.sigaa-ux-public-fallback-active table.formulario th span.obrigatorio {
+  display: inline !important;
+  width: auto !important;
+  height: auto !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  background: transparent !important;
+  background-image: none !important;
+}
+
+body.sigaa-ux-public-fallback-active table.formulario th.required:not(:has(.required, .obrigatorio))::after,
+body.sigaa-ux-public-fallback-active table.formulario th.obrigatorio:not(:has(.required, .obrigatorio))::after,
+body.sigaa-ux-public-fallback-active table.formulario th span.required::after,
+body.sigaa-ux-public-fallback-active table.formulario th span.obrigatorio::after {
+  content: " *" !important;
+  color: var(--sigaa-ux-error) !important;
+  font-weight: 700 !important;
+}
+
+body.sigaa-ux-public-fallback-active .sigaa-ux-public-required-star {
+  display: inline-block !important;
+  margin-right: 4px !important;
+  color: var(--sigaa-ux-error) !important;
+  font-family: var(--sigaa-ux-font) !important;
+  font-size: var(--sigaa-ux-size-md) !important;
+  font-weight: 700 !important;
+  line-height: 1 !important;
+  vertical-align: middle !important;
+}
+
+body.sigaa-ux-public-fallback-active table.formulario tfoot td {
+  padding: 12px 14px !important;
+  background: var(--sigaa-ux-surface-soft) !important;
+  border-top: 1px solid var(--sigaa-ux-line) !important;
+  text-align: center !important;
+}
+
+body.sigaa-ux-public-fallback-active table.formulario input[type="text"],
+body.sigaa-ux-public-fallback-active table.formulario input[type="search"],
+body.sigaa-ux-public-fallback-active table.formulario input[type="email"],
+body.sigaa-ux-public-fallback-active table.formulario input[type="number"],
+body.sigaa-ux-public-fallback-active table.formulario select,
+body.sigaa-ux-public-fallback-active table.formulario textarea {
+  min-height: 38px !important;
+  max-width: 100% !important;
+  padding: 7px 11px !important;
+  border: 1px solid var(--sigaa-ux-line) !important;
+  border-radius: var(--sigaa-ux-radius-sm) !important;
+  background: var(--sigaa-ux-surface) !important;
+  color: var(--sigaa-ux-ink) !important;
+  font-family: var(--sigaa-ux-font) !important;
+  font-size: var(--sigaa-ux-size-base) !important;
+  box-sizing: border-box !important;
+}
+
+body.sigaa-ux-public-fallback-active table.formulario input[type="submit"],
+body.sigaa-ux-public-fallback-active table.formulario input[type="button"],
+body.sigaa-ux-public-fallback-active table.formulario input[type="reset"],
+body.sigaa-ux-public-fallback-active table.formulario button {
+  min-height: 38px !important;
+  padding: 7px 16px !important;
+  margin: 0 4px !important;
+  border-radius: var(--sigaa-ux-radius-sm) !important;
+  font-family: var(--sigaa-ux-font) !important;
+  font-size: var(--sigaa-ux-size-base) !important;
+  font-weight: 600 !important;
+  cursor: pointer !important;
+  transition: background-color var(--sigaa-ux-transition), border-color var(--sigaa-ux-transition) !important;
+}
+
+body.sigaa-ux-public-fallback-active table.formulario .sigaa-ux-public-btn-primary {
+  border: 1px solid var(--sigaa-ux-brand-950) !important;
+  background: var(--sigaa-ux-brand-950) !important;
+  color: #ffffff !important;
+}
+
+body.sigaa-ux-public-fallback-active table.formulario .sigaa-ux-public-btn-primary:hover {
+  background: var(--sigaa-ux-brand-900) !important;
+}
+
+body.sigaa-ux-public-fallback-active table.formulario .sigaa-ux-public-btn-secondary {
+  border: 1px solid var(--sigaa-ux-line) !important;
+  background: var(--sigaa-ux-surface) !important;
+  color: var(--sigaa-ux-ink) !important;
+}
+
+body.sigaa-ux-public-fallback-active table.formulario .sigaa-ux-public-btn-secondary:hover {
+  background: var(--sigaa-ux-surface-soft) !important;
+}
+
+/* ── Campos de data e ícone SVG de calendário ───────────────────────────── */
+body.sigaa-ux-public-fallback-active .sigaa-ux-public-date-group {
+  display: inline-flex !important;
+  align-items: center !important;
+  gap: 6px !important;
+  vertical-align: middle !important;
+  max-width: 100% !important;
+}
+
+body.sigaa-ux-public-fallback-active .sigaa-ux-public-date-range-cell {
+  line-height: 1.5 !important;
+}
+
+body.sigaa-ux-public-fallback-active .sigaa-ux-public-calendar-btn {
+  display: inline-flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  width: 38px !important;
+  height: 38px !important;
+  flex: 0 0 38px !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  border: 1px solid var(--sigaa-ux-line) !important;
+  border-radius: var(--sigaa-ux-radius-sm) !important;
+  background: var(--sigaa-ux-surface-soft) !important;
+  color: var(--sigaa-ux-brand-700) !important;
+  cursor: pointer !important;
+  box-sizing: border-box !important;
+  transition: border-color var(--sigaa-ux-transition), background-color var(--sigaa-ux-transition), color var(--sigaa-ux-transition) !important;
+}
+
+body.sigaa-ux-public-fallback-active .sigaa-ux-public-calendar-btn:hover {
+  border-color: var(--sigaa-ux-brand-950) !important;
+  background: var(--sigaa-ux-brand-50) !important;
+  color: var(--sigaa-ux-brand-950) !important;
+}
+
+body.sigaa-ux-public-fallback-active .sigaa-ux-public-calendar-icon {
+  display: inline-flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  width: 16px !important;
+  height: 16px !important;
+  color: currentColor !important;
+}
+
+body.sigaa-ux-public-fallback-active .sigaa-ux-public-calendar-icon svg {
+  width: 16px !important;
+  height: 16px !important;
+  fill: none !important;
+  stroke: currentColor !important;
+  stroke-width: 1.8 !important;
+}
+
+/* ── Botão SVG de ajuda e tooltip (.popUp) ──────────────────────────────── */
+body.sigaa-ux-public-fallback-active .sigaa-ux-public-help-btn {
+  display: inline-flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  width: 32px !important;
+  height: 32px !important;
+  min-width: 32px !important;
+  min-height: 32px !important;
+  margin: 0 0 0 6px !important;
+  padding: 0 !important;
+  border: 1px solid var(--sigaa-ux-line) !important;
+  border-radius: var(--sigaa-ux-radius-sm) !important;
+  background: var(--sigaa-ux-surface-soft) !important;
+  color: var(--sigaa-ux-brand-700) !important;
+  vertical-align: middle !important;
+  cursor: pointer !important;
+  box-sizing: border-box !important;
+  transition: border-color var(--sigaa-ux-transition), background-color var(--sigaa-ux-transition), color var(--sigaa-ux-transition) !important;
+}
+
+body.sigaa-ux-public-fallback-active .sigaa-ux-public-help-btn:hover {
+  border-color: var(--sigaa-ux-brand-950) !important;
+  background: var(--sigaa-ux-brand-50) !important;
+  color: var(--sigaa-ux-brand-950) !important;
+}
+
+body.sigaa-ux-public-fallback-active .sigaa-ux-public-help-icon {
+  display: inline-flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  width: 16px !important;
+  height: 16px !important;
+  color: currentColor !important;
+}
+
+body.sigaa-ux-public-fallback-active .sigaa-ux-public-help-icon svg {
+  width: 16px !important;
+  height: 16px !important;
+  fill: none !important;
+  stroke: currentColor !important;
+  stroke-width: 1.8 !important;
+}
+
+body.sigaa-ux-public-fallback-active .popUp {
+  background: var(--sigaa-ux-surface) !important;
+  color: var(--sigaa-ux-ink) !important;
+  border: 1px solid var(--sigaa-ux-line) !important;
+  border-radius: var(--sigaa-ux-radius-md) !important;
+  box-shadow: var(--sigaa-ux-shadow-md) !important;
+  padding: 10px 12px !important;
+  font-family: var(--sigaa-ux-font) !important;
+  font-size: var(--sigaa-ux-size-sm) !important;
+  line-height: 1.45 !important;
+}
+
+/* ── Tabelas de listagem e visualização ─────────────────────────────────── */
+body.sigaa-ux-public-fallback-active .sigaa-ux-table-scroll {
+  width: 100% !important;
+  max-width: 100% !important;
+  margin: 0 0 var(--sigaa-ux-space-4) !important;
+  overflow-x: auto !important;
+  -webkit-overflow-scrolling: touch !important;
+  border: 1px solid var(--sigaa-ux-line) !important;
+  border-radius: var(--sigaa-ux-radius-md) !important;
+  background: var(--sigaa-ux-surface) !important;
+  box-shadow: var(--sigaa-ux-shadow-sm) !important;
+  box-sizing: border-box !important;
+}
+
+body.sigaa-ux-public-fallback-active table.listagem,
+body.sigaa-ux-public-fallback-active table.visualizacao {
+  width: 100% !important;
+  max-width: 100% !important;
+  margin: 0 !important;
+  border: 0 !important;
+  border-collapse: collapse !important;
+  background: var(--sigaa-ux-surface) !important;
+  color: var(--sigaa-ux-ink) !important;
+}
+
+body.sigaa-ux-public-fallback-active table.listagem thead th,
+body.sigaa-ux-public-fallback-active table.listagem thead td {
+  padding: 10px 12px !important;
+  background: var(--sigaa-ux-surface-soft) !important;
+  background-image: none !important;
+  color: var(--sigaa-ux-ink) !important;
+  border-bottom: 1px solid var(--sigaa-ux-line) !important;
+  font-family: var(--sigaa-ux-font) !important;
+  font-size: var(--sigaa-ux-size-sm) !important;
+  font-weight: 700 !important;
+  text-align: left !important;
+}
+
+body.sigaa-ux-public-fallback-active table.listagem tbody tr.linhaPar td,
+body.sigaa-ux-public-fallback-active table.listagem tbody tr.linhaImpar td,
+body.sigaa-ux-public-fallback-active table.listagem tbody tr td,
+body.sigaa-ux-public-fallback-active table.visualizacao tbody th,
+body.sigaa-ux-public-fallback-active table.visualizacao tbody td {
+  padding: 10px 12px !important;
+  background: var(--sigaa-ux-surface) !important;
+  background-image: none !important;
+  color: var(--sigaa-ux-ink) !important;
+  border-bottom: 1px solid var(--sigaa-ux-line) !important;
+  font-family: var(--sigaa-ux-font) !important;
+  font-size: var(--sigaa-ux-size-base) !important;
+}
+
+body.sigaa-ux-public-fallback-active table.listagem tbody tr.agrupador td {
+  background: var(--sigaa-ux-surface-soft) !important;
+  color: var(--sigaa-ux-ink) !important;
+  font-weight: 700 !important;
+}
+
+body.sigaa-ux-public-fallback-active table.listagem tbody tr:last-child td,
+body.sigaa-ux-public-fallback-active table.visualizacao tbody tr:last-child td,
+body.sigaa-ux-public-fallback-active table.visualizacao tbody tr:last-child th {
+  border-bottom: 0 !important;
+}
+
+/* ── Botão de retorno padronizado (Voltar / Voltar ao menu principal) ───── */
+body.sigaa-ux-public-fallback-active .sigaa-ux-public-back-wrap {
+  display: flex !important;
+  justify-content: center !important;
+  width: 100% !important;
+  margin: var(--sigaa-ux-space-4) 0 0 !important;
+  text-align: center !important;
+  box-sizing: border-box !important;
+}
+
+body.sigaa-ux-public-fallback-active #corpo a.sigaa-ux-public-back-link,
+body.sigaa-ux-public-fallback-active #conteudo a.sigaa-ux-public-back-link {
+  display: inline-flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  gap: 8px !important;
+  min-height: 40px !important;
+  padding: 8px 18px !important;
+  border: 1px solid var(--sigaa-ux-line) !important;
+  border-radius: var(--sigaa-ux-radius-md) !important;
+  background: var(--sigaa-ux-surface) !important;
+  color: var(--sigaa-ux-ink) !important;
+  font-family: var(--sigaa-ux-font) !important;
+  font-size: var(--sigaa-ux-size-base) !important;
+  font-weight: 600 !important;
+  text-decoration: none !important;
+  box-sizing: border-box !important;
+  transition: background-color 140ms ease, border-color 140ms ease !important;
+}
+
+body.sigaa-ux-public-fallback-active #corpo a.sigaa-ux-public-back-link:hover,
+body.sigaa-ux-public-fallback-active #conteudo a.sigaa-ux-public-back-link:hover {
+  background: var(--sigaa-ux-surface-soft) !important;
+  border-color: var(--sigaa-ux-brand-200) !important;
+  text-decoration: none !important;
+}
+
+body.sigaa-ux-public-fallback-active .sigaa-ux-public-back-icon {
+  display: inline-flex !important;
+  width: 16px !important;
+  height: 16px !important;
+  flex: 0 0 16px !important;
+  color: currentColor !important;
+}
+
+body.sigaa-ux-public-fallback-active .sigaa-ux-public-back-icon svg {
+  width: 16px !important;
+  height: 16px !important;
+  fill: none !important;
+  stroke: currentColor !important;
+  stroke-width: 1.8 !important;
+}
+
+/* ── Mobile (<= 768px) ──────────────────────────────────────────────────── */
+@media (max-width: 768px) {
+  body.sigaa-ux-public-fallback-active table.formulario tbody,
+  body.sigaa-ux-public-fallback-active table.formulario tbody tr,
+  body.sigaa-ux-public-fallback-active table.formulario tbody th,
+  body.sigaa-ux-public-fallback-active table.formulario tbody td {
+    display: block !important;
+    width: 100% !important;
+    box-sizing: border-box !important;
+    text-align: left !important;
+  }
+
+  body.sigaa-ux-public-fallback-active table.formulario tbody th {
+    padding: 10px 14px 4px !important;
+    white-space: normal !important;
+  }
+
+  body.sigaa-ux-public-fallback-active table.formulario tbody td {
+    padding: 4px 14px 10px !important;
+  }
+
+  body.sigaa-ux-public-fallback-active table.formulario input[type="text"],
+  body.sigaa-ux-public-fallback-active table.formulario input[type="search"],
+  body.sigaa-ux-public-fallback-active table.formulario input[type="email"],
+  body.sigaa-ux-public-fallback-active table.formulario input[type="number"],
+  body.sigaa-ux-public-fallback-active table.formulario select,
+  body.sigaa-ux-public-fallback-active table.formulario textarea {
+    width: 100% !important;
+    min-height: 44px !important;
+  }
+
+  body.sigaa-ux-public-fallback-active table.formulario tfoot td {
+    display: flex !important;
+    flex-direction: column !important;
+    gap: 8px !important;
+  }
+
+  body.sigaa-ux-public-fallback-active table.formulario input[type="submit"],
+  body.sigaa-ux-public-fallback-active table.formulario input[type="button"],
+  body.sigaa-ux-public-fallback-active table.formulario input[type="reset"],
+  body.sigaa-ux-public-fallback-active table.formulario button {
+    width: 100% !important;
+    min-height: 44px !important;
+    margin: 0 !important;
+  }
+
+  body.sigaa-ux-public-fallback-active .sigaa-ux-public-date-group {
+    display: flex !important;
+    width: 100% !important;
+    margin: 4px 0 !important;
+  }
+
+  body.sigaa-ux-public-fallback-active .sigaa-ux-public-date-group input {
+    flex: 1 1 auto !important;
+    min-width: 0 !important;
+  }
+
+  body.sigaa-ux-public-fallback-active table.formulario .sigaa-ux-public-calendar-btn {
+    width: 44px !important;
+    height: 44px !important;
+    flex: 0 0 44px !important;
+    margin: 0 !important;
+  }
+
+  body.sigaa-ux-public-fallback-active table.formulario .sigaa-ux-public-help-btn {
+    width: 38px !important;
+    height: 38px !important;
+    min-width: 38px !important;
+    min-height: 38px !important;
+    flex: 0 0 38px !important;
+    margin: 4px 0 0 6px !important;
+  }
+
+  /* Cards responsivos sem vazar fundo legado atrás ou dentro dos cards */
+  body.sigaa-ux-public-fallback-active .sigaa-ux-public-cards-wrap {
+    background: transparent !important;
+    background-color: transparent !important;
+    border: 0 !important;
+    box-shadow: none !important;
+    overflow: visible !important;
+  }
+
+  body.sigaa-ux-public-fallback-active table.listagem.sigaa-ux-public-cards-eligible,
+  body.sigaa-ux-public-fallback-active table.listagem.sigaa-ux-public-cards-eligible > tbody {
+    display: block !important;
+    background: transparent !important;
+    background-color: transparent !important;
+    border: 0 !important;
+    box-shadow: none !important;
+  }
+
+  body.sigaa-ux-public-fallback-active table.listagem.sigaa-ux-public-cards-eligible > thead {
+    display: none !important;
+  }
+
+  body.sigaa-ux-public-fallback-active table.listagem.sigaa-ux-public-cards-eligible > tbody > tr {
+    display: block !important;
+    margin: 0 0 var(--sigaa-ux-space-3) !important;
+    padding: 12px 14px !important;
+    border: 1px solid var(--sigaa-ux-line) !important;
+    border-radius: var(--sigaa-ux-radius-md) !important;
+    background: var(--sigaa-ux-surface) !important;
+    box-shadow: var(--sigaa-ux-shadow-sm) !important;
+  }
+
+  body.sigaa-ux-public-fallback-active table.listagem.sigaa-ux-public-cards-eligible > tbody > tr.linhaPar td,
+  body.sigaa-ux-public-fallback-active table.listagem.sigaa-ux-public-cards-eligible > tbody > tr.linhaImpar td,
+  body.sigaa-ux-public-fallback-active table.listagem.sigaa-ux-public-cards-eligible > tbody > tr > td {
+    display: flex !important;
+    flex-direction: column !important;
+    gap: 2px !important;
+    padding: 6px 0 !important;
+    background: transparent !important;
+    background-color: transparent !important;
+    border: 0 !important;
+    box-shadow: none !important;
+    text-align: left !important;
+  }
+
+  body.sigaa-ux-public-fallback-active table.listagem.sigaa-ux-public-cards-eligible > tbody > tr > td[data-label]::before {
+    content: attr(data-label);
+    font-family: var(--sigaa-ux-font) !important;
+    font-size: var(--sigaa-ux-size-xs) !important;
+    font-weight: 700 !important;
+    text-transform: uppercase !important;
+    letter-spacing: 0.03em !important;
+    color: var(--sigaa-ux-muted) !important;
+  }
+
+  body.sigaa-ux-public-fallback-active #corpo a.sigaa-ux-public-back-link,
+  body.sigaa-ux-public-fallback-active #conteudo a.sigaa-ux-public-back-link {
+    width: 100% !important;
+    min-height: 44px !important;
+  }
+}
+
+/* ── Modo Escuro e Alto Contraste ───────────────────────────────────────── */
+html[data-sigaa-ux-theme="dark"] body.sigaa-ux-public-fallback-active #corpo a,
+html[data-sigaa-ux-theme="dark"] body.sigaa-ux-public-fallback-active #conteudo a,
+html[data-sigaa-ux-theme="dark"] body.sigaa-ux-public-fallback-active .sigaa-ux-public-inline-icon {
+  color: #ffffff !important;
+}
+
+html[data-sigaa-ux-theme="dark"] body.sigaa-ux-public-fallback-active .sigaa-ux-public-calendar-btn {
+  background: var(--sigaa-ux-surface-soft) !important;
+  border-color: var(--sigaa-ux-line) !important;
+  color: #ffffff !important;
+}
+
+html[data-sigaa-ux-theme="dark"] body.sigaa-ux-public-fallback-active .sigaa-ux-public-calendar-btn:hover,
+html[data-sigaa-ux-theme="dark"] body.sigaa-ux-public-fallback-active .sigaa-ux-public-help-btn:hover {
+  border-color: var(--sigaa-ux-brand-500) !important;
+  background: var(--sigaa-ux-surface) !important;
+  color: #ffffff !important;
+}
+
+html[data-sigaa-ux-theme="dark"] body.sigaa-ux-public-fallback-active .sigaa-ux-public-help-btn {
+  background: var(--sigaa-ux-surface-soft) !important;
+  border-color: var(--sigaa-ux-line) !important;
+  color: #ffffff !important;
+}
+
+html[data-sigaa-ux-theme="dark"] body.sigaa-ux-public-fallback-active #corpo a.sigaa-ux-public-back-link:hover,
+html[data-sigaa-ux-theme="dark"] body.sigaa-ux-public-fallback-active #conteudo a.sigaa-ux-public-back-link:hover {
+  border-color: var(--sigaa-ux-brand-500) !important;
+  background: var(--sigaa-ux-surface) !important;
+  color: #ffffff !important;
+}
+
+html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-public-fallback-active #corpo a.sigaa-ux-public-back-link,
+html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-public-fallback-active #conteudo a.sigaa-ux-public-back-link {
+  background: #000000 !important;
+  border-color: #ffffff !important;
+  color: #ffffff !important;
+}
+
+html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-public-fallback-active #corpo a.sigaa-ux-public-back-link:hover,
+html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-public-fallback-active #conteudo a.sigaa-ux-public-back-link:hover {
+  background: #ffd60a !important;
+  border-color: #ffd60a !important;
+  color: #000000 !important;
+}
+
+html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-public-fallback-active #corpo a.sigaa-ux-public-back-link:hover .sigaa-ux-public-back-icon,
+html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-public-fallback-active #conteudo a.sigaa-ux-public-back-link:hover .sigaa-ux-public-back-icon {
+  color: #000000 !important;
+}
+
+html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-public-fallback-active #corpo a,
+html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-public-fallback-active #conteudo a {
+  color: #ffd60a !important;
+}
+
+html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-public-fallback-active .sigaa-ux-public-inline-icon {
+  color: #ffffff !important;
+}
+
+html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-public-fallback-active .sigaa-ux-public-calendar-btn,
+html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-public-fallback-active .sigaa-ux-public-help-btn {
+  background: #000000 !important;
+  border-color: #ffffff !important;
+  color: #ffffff !important;
+}
+
+html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-public-fallback-active .sigaa-ux-public-calendar-btn:hover,
+html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-public-fallback-active .sigaa-ux-public-help-btn:hover {
+  border-color: #ffd60a !important;
+  color: #ffd60a !important;
+}
+
+html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-public-fallback-active table.formulario .sigaa-ux-public-btn-primary {
+  background: #ffd60a !important;
+  border-color: #ffd60a !important;
+  color: #000000 !important;
+}
+
+html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-public-fallback-active table.formulario caption,
+html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-public-fallback-active table.listagem caption,
+html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-public-fallback-active table.visualizacao caption {
+  background: #000000 !important;
+  border-bottom: 1px solid #ffffff !important;
+  color: #ffd60a !important;
+}

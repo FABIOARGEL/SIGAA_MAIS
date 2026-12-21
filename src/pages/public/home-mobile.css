@@ -1,0 +1,67 @@
+/* SIGAA MAIS — Portal Público Home (Mobile <= 900px e <= 768px)
+   Zero overflow horizontal, módulos em pílulas roláveis e cards de toque confortável. */
+
+@media (max-width: 900px) {
+  body.sigaa-ux-public-home-active #bg-bottom {
+    grid-template-columns: 1fr !important;
+  }
+
+  body.sigaa-ux-public-home-active #modulos {
+    flex-direction: row !important;
+    flex-wrap: nowrap !important;
+    overflow-x: auto !important;
+    overflow-y: hidden !important;
+    -webkit-overflow-scrolling: touch !important;
+    gap: 8px !important;
+    padding: var(--sigaa-ux-space-3) !important;
+    border-right: 0 !important;
+    border-bottom: 1px solid var(--sigaa-ux-line) !important;
+    scrollbar-width: thin !important;
+  }
+
+  body.sigaa-ux-public-home-active #modulos .item.topico {
+    display: none !important;
+  }
+
+  body.sigaa-ux-public-home-active #modulos .item:not(.topico) {
+    width: auto !important;
+    flex: 0 0 auto !important;
+  }
+
+  body.sigaa-ux-public-home-active #modulos .item:not(.topico) a,
+  body.sigaa-ux-public-home-active #modulos .item.sub-item:not(.topico) a {
+    width: auto !important;
+    min-height: 40px !important;
+    padding: 8px 14px !important;
+    border: 1px solid var(--sigaa-ux-line) !important;
+    border-radius: var(--sigaa-ux-radius-xl) !important;
+    white-space: nowrap !important;
+  }
+
+  body.sigaa-ux-public-home-active #modulos .item:not(.topico).sigaa-ux-tab-active a,
+  body.sigaa-ux-public-home-active #modulos .item:not(.topico).item-over a {
+    border-color: var(--sigaa-ux-brand-950) !important;
+  }
+}
+
+@media (max-width: 768px) {
+  body.sigaa-ux-public-home-active #corpo {
+    padding: var(--sigaa-ux-space-4) var(--sigaa-ux-space-3) !important;
+  }
+
+  body.sigaa-ux-public-home-active #opcoes-modulo {
+    padding: var(--sigaa-ux-space-3) !important;
+  }
+
+  body.sigaa-ux-public-home-active #opcoes-modulo .painel dl {
+    grid-template-columns: 1fr !important;
+  }
+
+  body.sigaa-ux-public-home-active #corpo #noticias {
+    padding: var(--sigaa-ux-space-3) !important;
+  }
+
+  body.sigaa-ux-public-home-active #corpo #noticias .noticia {
+    padding: var(--sigaa-ux-space-3) 0 !important;
+  }
+}

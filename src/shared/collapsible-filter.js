@@ -112,7 +112,7 @@ window.SigaaUX.CollapsibleFilter = (() => {
       return;
     }
 
-    const content = document.querySelector("#conteudo");
+    const content = document.querySelector("#conteudo, #corpo");
     if (!content) return;
 
     const searchTables = Array.from(content.querySelectorAll("table.formulario"));
