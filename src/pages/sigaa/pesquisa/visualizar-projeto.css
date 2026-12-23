@@ -124,7 +124,7 @@ body.sigaa-ux-pesquisa-view-active td.sigaa-ux-ods-cell img {
   width: 48px !important;
   height: 48px !important;
   object-fit: contain !important;
-  border-radius: 6px !important;
+  border-radius: var(--sigaa-ux-radius-sm) !important;
 }
 
 body.sigaa-ux-pesquisa-view-active td.sigaa-ux-ods-cell img[src*="ods_.png"] {

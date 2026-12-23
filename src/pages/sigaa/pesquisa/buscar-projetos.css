@@ -443,7 +443,7 @@ body.sigaa-ux-pesquisa-active form[name="projetoPesquisaForm"] table.formulario 
 }
 
 body.sigaa-ux-pesquisa-active form[name="projetoPesquisaForm"] table.formulario > tbody > tr.sigaa-ux-filter-active {
-  background: #f0f7f6 !important;
+  background: var(--sigaa-ux-brand-50) !important;
 }
 
 body.sigaa-ux-pesquisa-active form[name="projetoPesquisaForm"] table.formulario > tbody > tr > td {
@@ -509,9 +509,9 @@ body.sigaa-ux-pesquisa-active form[name="projetoPesquisaForm"] select {
   min-width: 0 !important;
   min-height: 40px !important;
   padding: 8px 12px !important;
-  border: 1px solid #cbd5d1 !important;
+  border: 1px solid var(--sigaa-ux-line) !important;
   border-radius: var(--sigaa-ux-radius-sm) !important;
-  background: #ffffff !important;
+  background: var(--sigaa-ux-surface) !important;
   color: var(--sigaa-ux-ink) !important;
   font-family: var(--sigaa-ux-font) !important;
   font-size: var(--sigaa-ux-size-base)!important;
@@ -653,7 +653,7 @@ body.sigaa-ux-pesquisa-active form[name="projetoPesquisaForm"] table.formulario 
 }
 
 body.sigaa-ux-pesquisa-active form[name="projetoPesquisaForm"] table.formulario > tfoot input[value="Cancelar"] {
-  border: 1px solid #cbd5d1 !important;
+  border: 1px solid var(--sigaa-ux-line) !important;
   background: var(--sigaa-ux-surface) !important;
   color: var(--sigaa-ux-ink) !important;
 }

@@ -43,17 +43,32 @@
   const isLogOffRoute =
     window.location.pathname.includes("/logar.do") &&
     window.location.search.includes("dispatch=logOff");
+  const isSigadminLoginPath = /^\/admin\/(?:login\.jsf)?$/i.test(window.location.pathname || "");
+  const isSigrhLoginPath = /^\/sigrh\/(?:login\.jsf)?$/i.test(window.location.pathname || "");
   if (
     !isMobileTouchLogin &&
-    !document.querySelector('form[name="loginForm"], form[name="usuarioForm"], form[action*="logar.do"] input[name="user.login"]') &&
+    !document.querySelector(
+      'form[name="loginForm"], form[name="usuarioForm"], form[action*="logar.do"] input[name="user.login"], .logon form input[name="login"]'
+    ) &&
     !window.location.pathname.includes("/verTelaLogin.do") &&
+    !isSigadminLoginPath &&
+    !isSigrhLoginPath &&
     !isLogOffRoute
   ) {
     return;
   }
+  const isSigadminLogin =
+    window.location.hostname.includes("sigadmin") ||
+    Boolean(document.querySelector('.logon form[action*="/admin/login.jsf"]'));
+  const isSigrhLogin =
+    !isSigadminLogin &&
+    (window.location.hostname.includes("sigrh") ||
+      Boolean(document.querySelector('.logon form[action*="/sigrh/login.jsf"]')));
   const isSipacLogin =
-    window.location.hostname.includes("sipac") ||
-    Boolean(document.querySelector('form[name="usuarioForm"]'));
+    !isSigadminLogin &&
+    !isSigrhLogin &&
+    (window.location.hostname.includes("sipac") ||
+      Boolean(document.querySelector('form[name="usuarioForm"]')));
   if (!document.body || document.body.classList.contains("sigaa-ux-active")) return;
 
   function buildMobileTouchLoginShell() {
@@ -198,12 +213,21 @@
     systemHeader.prepend(makeIcon("brand", "sigaa-ux-brand-mark"));
     systemHeader.setAttribute(
       "aria-label",
-      isSipacLogin
-        ? "UFOPA — Sistema Integrado de Patrimônio, Administração e Contratos"
-        : "UFOPA — Sistema Integrado de Gestão de Atividades Acadêmicas"
+      isSigrhLogin
+        ? "UFOPA — Sistema Integrado de Gestão de Recursos Humanos"
+        : isSigadminLogin
+          ? "UFOPA — Sistema de Administração dos Sistemas (Técnica e Gestão)"
+          : isSipacLogin
+            ? "UFOPA — Sistema Integrado de Patrimônio, Administração e Contratos"
+            : "UFOPA — Sistema Integrado de Gestão de Atividades Acadêmicas"
     );
 
-    const tools = systemHeader.querySelector(".dir");
+    let tools = systemHeader.querySelector(".dir");
+    if (!tools) {
+      tools = document.createElement("div");
+      tools.className = "dir";
+      systemHeader.appendChild(tools);
+    }
     if (tools) {
       tools.classList.add("sigaa-ux-header-tools");
       tools.setAttribute("aria-label", "Acessibilidade e sessão");
@@ -376,7 +400,7 @@
   // ── 6. Formulário de login ────────────────────────────────────────────────
   // action, method, nomes e campos ocultos não são modificados.
   const loginPanel = safeQuery(".logon", content);
-  const loginForm  = safeQuery('form[name="loginForm"], form[name="usuarioForm"]', content);
+  const loginForm  = safeQuery('form[name="loginForm"], form[name="usuarioForm"], .logon form', content);
   if (loginPanel) loginPanel.classList.add("sigaa-ux-login-panel");
 
   if (loginForm) {
@@ -404,7 +428,8 @@
       const input = loginForm.querySelector(selector);
       if (!input) return;
 
-      input.id = id;
+      const targetId = input.id || id;
+      if (!input.id) input.id = targetId;
       input.setAttribute("autocomplete", autocomplete);
       input.setAttribute("aria-required", "true");
       input.setAttribute("aria-label", label);
@@ -415,7 +440,7 @@
       const heading = row && row.querySelector("th");
       if (heading && !heading.querySelector("label")) {
         const labelElement   = document.createElement("label");
-        labelElement.htmlFor = id;
+        labelElement.htmlFor = targetId;
         labelElement.textContent = label;
         heading.replaceChildren(labelElement);
         heading.setAttribute("scope", "row");
@@ -425,7 +450,13 @@
     const submit = loginForm.querySelector('input[type="submit"]');
     if (submit) {
       submit.classList.add("sigaa-ux-submit");
-      submit.value = isSipacLogin ? "Entrar no SIPAC" : "Entrar no SIGAA";
+      submit.value = isSigrhLogin
+        ? "Entrar no SIGRH"
+        : isSigadminLogin
+          ? "Entrar no SIGAdmin"
+          : isSipacLogin
+            ? "Entrar no SIPAC"
+            : "Entrar no SIGAA";
     }
   }
 
@@ -441,5 +472,11 @@
 
   // ── 8. Rodapé institucional ───────────────────────────────────────────────
   const footer = safeQuery("#rodape");
-  if (footer) footer.classList.add("sigaa-ux-footer");
+  if (footer) {
+    footer.classList.add("sigaa-ux-footer");
+    const container = safeQuery("#container");
+    if (container && footer.parentElement === content) {
+      container.appendChild(footer);
+    }
+  }
 })();

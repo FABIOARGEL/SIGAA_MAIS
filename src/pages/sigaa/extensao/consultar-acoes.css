@@ -126,7 +126,7 @@ body.sigaa-ux-extensao-active #formBuscaAtividade table.formulario > tbody > tr:
 }
 
 body.sigaa-ux-extensao-active #formBuscaAtividade table.formulario > tbody > tr.sigaa-ux-filter-active {
-  background: #f0f7f6 !important;
+  background: var(--sigaa-ux-brand-50) !important;
   box-shadow: inset 3px 0 0 var(--sigaa-ux-brand-700) !important;
 }
 
@@ -186,9 +186,9 @@ body.sigaa-ux-extensao-active #formBuscaAtividade select {
   min-width: 0 !important;
   min-height: 40px !important;
   padding: 8px 12px !important;
-  border: 1px solid #cbd5d1 !important;
+  border: 1px solid var(--sigaa-ux-line) !important;
   border-radius: var(--sigaa-ux-radius-sm) !important;
-  background: #ffffff !important;
+  background: var(--sigaa-ux-surface) !important;
   color: var(--sigaa-ux-ink) !important;
   font-family: var(--sigaa-ux-font) !important;
   font-size: var(--sigaa-ux-size-base)!important;
@@ -275,7 +275,7 @@ body.sigaa-ux-extensao-active .sigaa-ux-icon-trigger {
 body.sigaa-ux-extensao-active .sigaa-ux-calendar-trigger {
   width: 40px !important;
   height: 40px !important;
-  border: 1px solid #cbd5d1 !important;
+  border: 1px solid var(--sigaa-ux-line) !important;
   background: var(--sigaa-ux-brand-50) !important;
   color: var(--sigaa-ux-brand-700) !important;
   cursor: pointer !important;
@@ -432,7 +432,7 @@ body.sigaa-ux-extensao-active #formBuscaAtividade table.formulario > tfoot input
 }
 
 body.sigaa-ux-extensao-active #formBuscaAtividade table.formulario > tfoot input[value="Cancelar"] {
-  border: 1px solid #cbd5d1 !important;
+  border: 1px solid var(--sigaa-ux-line) !important;
   background: var(--sigaa-ux-surface) !important;
   color: var(--sigaa-ux-ink) !important;
 }

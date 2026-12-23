@@ -202,7 +202,7 @@ body.sigaa-ux-extensao-view-active #conteudo table.visualizacao td.sigaa-ux-ods-
   width: 48px !important;
   height: 48px !important;
   object-fit: contain !important;
-  border-radius: 6px !important;
+  border-radius: var(--sigaa-ux-radius-sm) !important;
 }
 
 body.sigaa-ux-extensao-view-active #conteudo table.visualizacao td.sigaa-ux-ods-cell img[src*="ods_.png"] {

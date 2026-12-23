@@ -47,14 +47,63 @@ window.SigaaUX.PublicShell = (() => {
     );
   }
 
+  function inferTabIdFromUrl(pathname, search) {
+    const path = String(pathname || "").toLowerCase();
+    let nivel = "";
+    try {
+      const params = new URLSearchParams(search || "");
+      nivel = String(params.get("nivel") || "").toUpperCase();
+    } catch (_) {
+      nivel = "";
+    }
+
+    if (path.includes("/biblioteca/")) return "biblioteca";
+    if (
+      path.includes("/autenticidade/") ||
+      path.startsWith("/sigaa/documentos/") ||
+      path.includes("/docente/") ||
+      path.includes("/academico/") ||
+      path.includes("/centro/") ||
+      path.includes("/departamento/")
+    ) {
+      return "academico";
+    }
+    if (path.includes("/extensao/")) return "extensao";
+    if (path.includes("/pesquisa/")) return "pesquisa";
+    if (path.includes("/processo_seletivo/")) return "processo";
+    if (path.includes("/diploma")) return "graduacao";
+    if (path.includes("/programa/")) return "stricto";
+    if (path.includes("/turmas/") || path.includes("/cursosabertos")) return "ensino";
+    if (path.includes("/curso/") || path.includes("/componentes/")) {
+      if (nivel === "G") return "graduacao";
+      if (nivel === "S") return "stricto";
+      if (nivel === "L") return "lato";
+      if (nivel === "T" || nivel === "N") return "tecnico";
+      return "ensino";
+    }
+    return "";
+  }
+
   function getActiveTabId() {
     try {
       const params = new URLSearchParams(window.location.search || "");
       const aba = params.get("aba") || "";
-      return aba.startsWith("p-") ? aba.slice(2) : "";
+      if (aba.startsWith("p-")) return aba.slice(2);
     } catch (_) {
-      return "";
+      // ignora erro de URLSearchParams
     }
+
+    const path = window.location.pathname || "";
+    if (isHomePath(path)) return "";
+
+    const inferred = inferTabIdFromUrl(path, window.location.search || "");
+    if (inferred) return inferred;
+
+    const form = document.querySelector("#corpo form[action], #colDir form[action]");
+    if (form) {
+      return inferTabIdFromUrl(form.getAttribute("action") || "", "");
+    }
+    return "";
   }
 
   function shouldSkip() {
@@ -335,16 +384,6 @@ window.SigaaUX.PublicShell = (() => {
       tools.appendChild(prefsBar);
     }
 
-    const accLink = document.createElement("a");
-    accLink.className = "sigaa-ux-public-tool-link";
-    accLink.href = info.accHref;
-    accLink.title = info.accTitle;
-    accLink.setAttribute("aria-label", info.accTitle);
-    accLink.append(
-      makeIcon("accessibility", "sigaa-ux-public-tool-icon"),
-      document.createTextNode("Acessível")
-    );
-
     const loginLink = document.createElement("a");
     loginLink.className = "sigaa-ux-exit-link sigaa-ux-public-login-btn";
     loginLink.href = info.loginHref;
@@ -354,9 +393,43 @@ window.SigaaUX.PublicShell = (() => {
       makeIcon("chevronRight", "sigaa-ux-public-tool-icon")
     );
 
-    tools.append(accLink, loginLink);
+    tools.append(loginLink);
     bar.append(brand, search, tools);
     return bar;
+  }
+
+  function isQuickLinkCurrent(entry, currentPath) {
+    return (
+      (entry.href === HOME_URL && isHomePath(currentPath)) ||
+      (entry.href !== HOME_URL && Boolean(currentPath) && entry.href.startsWith(currentPath))
+    );
+  }
+
+  function buildMobileTabbar() {
+    const nav = document.createElement("nav");
+    nav.className = "sigaa-ux-tabbar sigaa-ux-public-tabbar";
+    nav.setAttribute("aria-label", "Navegação rápida do portal público");
+
+    const currentPath = window.location.pathname || "";
+    QUICK_LINKS.forEach((entry) => {
+      const link = document.createElement("a");
+      link.className = "sigaa-ux-tabbar-item";
+      link.href = entry.href;
+      if (isQuickLinkCurrent(entry, currentPath)) {
+        link.classList.add("is-active");
+        link.setAttribute("aria-current", "page");
+      }
+
+      const iconWrap = makeIcon(entry.icon, "sigaa-ux-tabbar-icon");
+      const label = document.createElement("span");
+      label.className = "sigaa-ux-tabbar-label";
+      label.textContent = entry.label;
+
+      link.append(iconWrap, label);
+      nav.appendChild(link);
+    });
+
+    return nav;
   }
 
   function buildSubbar(info) {
@@ -382,17 +455,10 @@ window.SigaaUX.PublicShell = (() => {
     quick.className = "sigaa-ux-public-quicklinks";
     quick.setAttribute("aria-label", "Atalhos do portal público");
 
-    const currentPath = window.location.pathname || "";
     QUICK_LINKS.forEach((entry) => {
       const a = document.createElement("a");
       a.className = "sigaa-ux-public-quicklink";
       a.href = entry.href;
-      if (
-        (entry.href === HOME_URL && isHomePath(currentPath)) ||
-        (entry.href !== HOME_URL && currentPath && entry.href.startsWith(currentPath))
-      ) {
-        a.classList.add("is-current");
-      }
       a.append(
         makeIcon(entry.icon, "sigaa-ux-public-quicklink-icon"),
         document.createTextNode(entry.label)
@@ -1105,6 +1171,81 @@ window.SigaaUX.PublicShell = (() => {
     return { mobileHeader, overlay, drawer };
   }
 
+  function getModuleLabel(tabId) {
+    if (tabId && Catalog && typeof Catalog.getModules === "function") {
+      const found = Catalog.getModules().find((mod) => mod.id === tabId);
+      if (found && found.label) return found.label;
+    }
+    const fallbackLabels = {
+      academico: "Acadêmico",
+      biblioteca: "Biblioteca",
+      ensino: "Ensino",
+      extensao: "Extensão",
+      graduacao: "Graduação",
+      pesquisa: "Pesquisa",
+      stricto: "Stricto Sensu",
+      lato: "Lato Sensu",
+      processo: "Processos Seletivos",
+      tecnico: "Técnico"
+    };
+    return (tabId && fallbackLabels[tabId]) || "Portal Público";
+  }
+
+  function ensurePublicBreadcrumb() {
+    const path = window.location.pathname || "";
+    if (isHomePath(path)) return;
+
+    const heading = document.querySelector("#corpo > h2, #corpo h2.tituloPagina, #colDir > h2");
+    if (!heading || heading.dataset.sigaaUxBreadcrumbReady === "1") return;
+
+    const rawText = (heading.textContent || "").replace(/\u00a0/g, " ").replace(/\s+/g, " ").trim();
+    if (!rawText) return;
+    if (/[>›»]/.test(rawText)) {
+      heading.dataset.sigaaUxBreadcrumbReady = "1";
+      return;
+    }
+
+    const moduleLabel = getModuleLabel(getActiveTabId());
+    if (!moduleLabel) return;
+
+    const norm =
+      Catalog && typeof Catalog.normalize === "function"
+        ? Catalog.normalize
+        : (s) =>
+            String(s || "")
+              .normalize("NFD")
+              .replace(/[\u0300-\u036f]/g, "")
+              .toLowerCase()
+              .trim();
+
+    if (norm(rawText) === norm(moduleLabel)) {
+      heading.dataset.sigaaUxBreadcrumbReady = "1";
+      return;
+    }
+
+    const prefix = `${moduleLabel} > `;
+    const nonIconElements = Array.from(heading.children).filter((el) => {
+      const cls = String(el.className || "");
+      return !/title-icon|sigaa-ux-icon/i.test(cls) && el.tagName !== "SVG";
+    });
+
+    if (nonIconElements.length === 1 && nonIconElements[0].tagName === "SPAN") {
+      nonIconElements[0].insertBefore(
+        document.createTextNode(prefix),
+        nonIconElements[0].firstChild
+      );
+    } else if (nonIconElements.length > 0) {
+      const prefixEl = document.createElement("span");
+      prefixEl.className = "sigaa-ux-public-breadcrumb-prefix";
+      prefixEl.textContent = `${moduleLabel} >`;
+      heading.insertBefore(prefixEl, nonIconElements[0]);
+    } else {
+      heading.insertBefore(document.createTextNode(prefix), heading.firstChild);
+    }
+
+    heading.dataset.sigaaUxBreadcrumbReady = "1";
+  }
+
   function init() {
     ensureViewport();
     document.documentElement.classList.add("sigaa-ux-document");
@@ -1140,7 +1281,17 @@ window.SigaaUX.PublicShell = (() => {
     } else {
       document.body.prepend(mobileHeader);
     }
-    document.body.append(overlay, drawer);
+    document.body.append(overlay, drawer, buildMobileTabbar());
+    document.body.classList.add("sigaa-ux-tabbar-active");
+
+    const rodape = document.getElementById("rodape");
+    if (rodape && container && rodape !== container.lastElementChild) {
+      container.appendChild(rodape);
+    }
+
+    // Aplica o breadcrumb "Módulo > Título" após os módulos dedicados da página rodarem
+    Promise.resolve().then(ensurePublicBreadcrumb);
+    window.setTimeout(ensurePublicBreadcrumb, 0);
   }
 
   init();

@@ -36,7 +36,7 @@ body.sigaa-ux-discente-active #conteudo {
     flex-direction: column !important;
     gap: 14px !important;
     box-sizing: border-box !important;
-    color: #111827 !important;
+    color: var(--sigaa-ux-ink) !important;
   }
 
   body.sigaa-ux-discente-active #main-docente,
@@ -121,7 +121,7 @@ body.sigaa-ux-discente-active img.sigaa-ux-profile-avatar {
   height: 100px !important;
   border-radius: 8px !important;
   object-fit: cover !important;
-  border: 1px solid #e2e8f0 !important;
+  border: 1px solid var(--sigaa-ux-line) !important;
   box-shadow: 0 1px 3px rgba(0, 0, 0, 0.08) !important;
   display: block !important;
   margin: 0 !important;
@@ -156,7 +156,7 @@ body.sigaa-ux-discente-active a.sigaa-ux-profile-link {
   padding: 5px 8px !important;
   background: var(--sigaa-ux-surface) !important;
   border: 1px solid var(--sigaa-ux-line) !important;
-  border-radius: 6px !important;
+  border-radius: var(--sigaa-ux-radius-sm) !important;
   color: var(--sigaa-ux-ink) !important;
   font-size: var(--sigaa-ux-size-sm) !important;
   font-weight: 600 !important;
@@ -556,7 +556,7 @@ body.sigaa-ux-discente-active a.sigaa-ux-btn-detalhar {
   margin: 8px auto !important;
   background: var(--sigaa-ux-surface) !important;
   border: 1px solid var(--sigaa-ux-line) !important;
-  border-radius: 6px !important;
+  border-radius: var(--sigaa-ux-radius-sm) !important;
   color: var(--sigaa-ux-ink) !important;
   font-size: var(--sigaa-ux-size-sm)!important;
   font-weight: 600 !important;

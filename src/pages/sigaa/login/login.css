@@ -204,7 +204,8 @@ body.sigaa-ux-active .sigaa-ux-exit-link:hover {
   background: rgba(255, 255, 255, .18) !important;
 }
 
-body.sigaa-ux-active #painel-usuario { display: none !important; }
+body.sigaa-ux-active #painel-usuario,
+body.sigaa-ux-active #menu-principal:empty { display: none !important; }
 
 /* ═══════════════════════════════════════════════════════════════
    CONTEÚDO
@@ -223,6 +224,11 @@ body.sigaa-ux-active #conteudo {
   padding: 30px clamp(18px, 5vw, 58px) 38px !important;
   background: var(--sigaa-ux-surface) !important;
   color: var(--sigaa-ux-ink) !important;
+}
+
+body.sigaa-ux-active #conteudo > br,
+body.sigaa-ux-active #conteudo > div.clear {
+  display: none !important;
 }
 
 /* ═══════════════════════════════════════════════════════════════

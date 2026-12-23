@@ -219,10 +219,17 @@
 
   function enhanceNews() {
     const noticias = document.getElementById("noticias");
-    const menu = document.getElementById("menu");
     const corpo = document.getElementById("corpo");
-    if (noticias && menu && menu.contains(noticias) && corpo) {
+    if (noticias && corpo) {
       corpo.appendChild(noticias);
+    }
+
+    const rodape = document.getElementById("rodape");
+    const shellContainer =
+      document.getElementById("container-inner") ||
+      document.getElementById("container");
+    if (rodape && shellContainer && rodape !== shellContainer.lastElementChild) {
+      shellContainer.appendChild(rodape);
     }
 
     const noticiasHeading = document.querySelector("#noticias > h3");

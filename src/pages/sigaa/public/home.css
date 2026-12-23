@@ -6,10 +6,14 @@ body.sigaa-ux-public-home-active #corpo {
   position: static !important;
   float: none !important;
   clear: both !important;
+  display: flex !important;
+  flex-direction: column !important;
+  gap: var(--sigaa-ux-space-5) !important;
   flex: 1 0 auto !important;
   width: 100% !important;
   max-width: 1200px !important;
   height: auto !important;
+  min-height: 0 !important;
   margin: 0 auto !important;
   padding: var(--sigaa-ux-space-5) var(--sigaa-ux-space-4) !important;
   background: transparent !important;
@@ -25,21 +29,10 @@ body.sigaa-ux-public-home-active #corpo > .clear {
   display: none !important;
 }
 
-/* ── Painel de módulos e opções (mantém #menu visível por conter #noticias no HTML legado) ──── */
+/* ── Painel legado de módulos (oculto na UI; #noticias é movido para #corpo) ──── */
 body.sigaa-ux-public-home-active #corpo #menu,
 body.sigaa-ux-public-home-active #menu {
-  display: block !important;
-  position: static !important;
-  float: none !important;
-  width: 100% !important;
-  height: auto !important;
-  min-height: 0 !important;
-  margin: 0 !important;
-  padding: 0 !important;
-  border: 0 !important;
-  background: transparent !important;
-  background-image: none !important;
-  box-shadow: none !important;
+  display: none !important;
 }
 
 body.sigaa-ux-public-home-active #bg-top,
@@ -304,7 +297,7 @@ body.sigaa-ux-public-home-active #opcoes-modulo .opcao:hover a {
   color: var(--sigaa-ux-ink) !important;
 }
 
-/* ── Notícias e Comunicados (sem borda dupla residual) ──────────────────── */
+/* ── Notícias e Comunicados (padrão .sigaa-ux-panel do Portal do Discente) ── */
 body.sigaa-ux-public-home-active #noticias,
 body.sigaa-ux-public-home-active #corpo #noticias {
   display: block !important;
@@ -316,12 +309,13 @@ body.sigaa-ux-public-home-active #corpo #noticias {
   width: 100% !important;
   height: auto !important;
   margin: 0 0 var(--sigaa-ux-space-5) 0 !important;
-  padding: var(--sigaa-ux-space-4) !important;
+  padding: 0 !important;
   background: var(--sigaa-ux-surface) !important;
   background-image: none !important;
   border: 1px solid var(--sigaa-ux-line) !important;
   border-radius: var(--sigaa-ux-radius-lg) !important;
   box-shadow: var(--sigaa-ux-shadow-sm) !important;
+  overflow: hidden !important;
   box-sizing: border-box !important;
 }
 
@@ -329,17 +323,17 @@ body.sigaa-ux-public-home-active #corpo #noticias > h3 {
   display: flex !important;
   align-items: center !important;
   gap: 8px !important;
-  margin: 0 0 var(--sigaa-ux-space-4) 0 !important;
-  padding: 0 0 var(--sigaa-ux-space-3) 0 !important;
+  margin: 0 !important;
+  padding: 12px 16px !important;
   border: 0 !important;
-  border-bottom: 1px solid var(--sigaa-ux-line) !important;
-  background: transparent !important;
+  border-bottom: 1px solid var(--sigaa-ux-brand-900) !important;
+  background: var(--sigaa-ux-brand-950) !important;
   font-family: var(--sigaa-ux-font) !important;
-  font-size: var(--sigaa-ux-size-md) !important;
+  font-size: var(--sigaa-ux-size-base) !important;
   font-weight: 700 !important;
   text-transform: uppercase !important;
   letter-spacing: 0.03em !important;
-  color: var(--sigaa-ux-brand-950) !important;
+  color: #ffffff !important;
 }
 
 body.sigaa-ux-public-home-active #corpo #noticias > h3 .sigaa-ux-public-header-icon {
@@ -347,6 +341,7 @@ body.sigaa-ux-public-home-active #corpo #noticias > h3 .sigaa-ux-public-header-i
   width: 18px !important;
   height: 18px !important;
   flex: 0 0 18px !important;
+  color: #ffffff !important;
 }
 
 body.sigaa-ux-public-home-active #corpo #noticias > h3 .sigaa-ux-public-header-icon svg {
@@ -358,8 +353,8 @@ body.sigaa-ux-public-home-active #corpo #noticias > h3 .sigaa-ux-public-header-i
 }
 
 body.sigaa-ux-public-home-active #corpo #noticias .noticia {
-  margin: 0 0 var(--sigaa-ux-space-3) 0 !important;
-  padding: var(--sigaa-ux-space-4) !important;
+  margin: 0 !important;
+  padding: var(--sigaa-ux-space-4) var(--sigaa-ux-space-5) !important;
   border: 0 !important;
   border-bottom: 1px solid var(--sigaa-ux-line) !important;
   border-radius: 0 !important;
@@ -372,7 +367,6 @@ body.sigaa-ux-public-home-active #corpo #noticias .noticia {
 body.sigaa-ux-public-home-active #corpo #noticias .noticia:last-child {
   margin-bottom: 0 !important;
   border-bottom: 0 !important;
-  padding-bottom: var(--sigaa-ux-space-2) !important;
 }
 
 body.sigaa-ux-public-home-active #corpo #noticias .noticia h4 {
@@ -475,8 +469,13 @@ html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-public-home-active .siga
   color: #ffffff !important;
 }
 
+html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-public-home-active #corpo #noticias > h3 {
+  background: #000000 !important;
+  border-bottom: 1.5px solid #ffffff !important;
+  color: #ffffff !important;
+}
+
 html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-public-home-active #opcoes-modulo .opcao h3,
-html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-public-home-active #corpo #noticias > h3,
 html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-public-home-active #corpo #noticias .noticia a {
   color: #ffd60a !important;
 }

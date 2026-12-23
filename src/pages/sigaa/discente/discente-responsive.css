@@ -121,7 +121,7 @@
   body.sigaa-ux-discente-active .pessoal-docente .foto img {
     width: 68px !important;
     height: 85px !important;
-    border-radius: 6px !important;
+    border-radius: var(--sigaa-ux-radius-sm) !important;
   }
 
   body.sigaa-ux-discente-active .pessoal-docente ul {

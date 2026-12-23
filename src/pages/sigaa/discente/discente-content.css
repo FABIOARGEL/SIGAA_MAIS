@@ -300,7 +300,7 @@ body.sigaa-ux-discente-active .sigaa-ux-comunidades-panel .simple-panel > div,
 body.sigaa-ux-discente-active .sigaa-ux-comunidades-panel > div:not([class*="heading"]):not(h4) {
   padding: 14px 16px !important;
   font-size: var(--sigaa-ux-size-md)!important;
-  color: #374151 !important;
+  color: var(--sigaa-ux-muted) !important;
   font-style: italic !important;
 }
 
@@ -386,7 +386,7 @@ body.sigaa-ux-discente-active .sigaa-ux-btn {
   font-size: var(--sigaa-ux-size-base) !important;
   font-weight: 600 !important;
   line-height: 1.25 !important;
-  border-radius: 6px !important;
+  border-radius: var(--sigaa-ux-radius-sm) !important;
   cursor: pointer !important;
   text-decoration: none !important;
   box-shadow: 0 1px 2px rgba(0,0,0,0.05) !important;
@@ -465,7 +465,7 @@ body.sigaa-ux-discente-active .sigaa-ux-turmas-panel a[class*="rotator-"] {
   margin: 0 2px !important;
   background: var(--sigaa-ux-surface) !important;
   border: 1px solid var(--sigaa-ux-line) !important;
-  border-radius: 6px !important;
+  border-radius: var(--sigaa-ux-radius-sm) !important;
   color: var(--sigaa-ux-brand-950) !important;
   font-family: var(--sigaa-ux-font) !important;
   font-size: var(--sigaa-ux-size-sm) !important;
@@ -779,7 +779,7 @@ body.sigaa-ux-discente-active .sigaa-ux-news-ctrl-btn {
   margin: 0 !important;
   background: var(--sigaa-ux-surface) !important;
   border: 1px solid var(--sigaa-ux-line) !important;
-  border-radius: 6px !important;
+  border-radius: var(--sigaa-ux-radius-sm) !important;
   color: var(--sigaa-ux-brand-950) !important;
   font-family: var(--sigaa-ux-font) !important;
   font-size: var(--sigaa-ux-size-sm) !important;

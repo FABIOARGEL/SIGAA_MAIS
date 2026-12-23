@@ -58,10 +58,10 @@
   }
 
   body.sigaa-ux-public-home-active #corpo #noticias {
-    padding: var(--sigaa-ux-space-3) !important;
+    padding: 0 !important;
   }
 
   body.sigaa-ux-public-home-active #corpo #noticias .noticia {
-    padding: var(--sigaa-ux-space-3) 0 !important;
+    padding: var(--sigaa-ux-space-3) var(--sigaa-ux-space-4) !important;
   }
 }
