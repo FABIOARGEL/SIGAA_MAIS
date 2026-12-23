@@ -1,0 +1,74 @@
+/* SIGAA MAIS — Portal Público do SIGRH · Consulta de Relatórios Quantitativos
+   Escopo: body.sigaa-ux-sigrh-quantitativos-active */
+
+body.sigaa-ux-sigrh-quantitativos-active #quantitativosForm table.formulario {
+  width: 100% !important;
+  max-width: 100% !important;
+}
+
+body.sigaa-ux-sigrh-quantitativos-active #quantitativosForm table.formulario tbody th {
+  width: 150px !important;
+  font-weight: 600 !important;
+  text-align: left !important;
+  vertical-align: middle !important;
+}
+
+body.sigaa-ux-sigrh-quantitativos-active #quantitativosForm table.formulario tbody th label {
+  font-weight: 600 !important;
+  color: var(--sigaa-ux-ink) !important;
+  cursor: pointer !important;
+}
+
+body.sigaa-ux-sigrh-quantitativos-active #quantitativosForm td.sigaa-ux-sigrh-quant-period-cell {
+  display: flex !important;
+  align-items: center !important;
+  flex-wrap: wrap !important;
+  gap: 10px !important;
+}
+
+body.sigaa-ux-sigrh-quantitativos-active #quantitativosForm td.sigaa-ux-sigrh-quant-period-cell select {
+  min-width: 140px !important;
+  min-height: 40px !important;
+}
+
+body.sigaa-ux-sigrh-quantitativos-active .sigaa-ux-sigrh-quant-sep {
+  color: var(--sigaa-ux-muted) !important;
+  font-weight: 700 !important;
+}
+
+@media (max-width: 768px) {
+  body.sigaa-ux-sigrh-quantitativos-active #quantitativosForm table.formulario tbody th {
+    width: 100% !important;
+    padding-bottom: 4px !important;
+  }
+
+  body.sigaa-ux-sigrh-quantitativos-active #quantitativosForm td.sigaa-ux-sigrh-quant-period-cell {
+    display: flex !important;
+    flex-direction: row !important;
+    align-items: center !important;
+    gap: 8px !important;
+    width: 100% !important;
+  }
+
+  body.sigaa-ux-sigrh-quantitativos-active #quantitativosForm td.sigaa-ux-sigrh-quant-period-cell select {
+    flex: 1 1 0 !important;
+    width: auto !important;
+    min-width: 0 !important;
+    min-height: 44px !important;
+  }
+
+  body.sigaa-ux-sigrh-quantitativos-active #quantitativosForm table.formulario tfoot tr,
+  body.sigaa-ux-sigrh-quantitativos-active #quantitativosForm table.formulario tfoot td {
+    display: flex !important;
+    flex-direction: column !important;
+    gap: 8px !important;
+    width: 100% !important;
+    padding: 12px 14px !important;
+  }
+
+  body.sigaa-ux-sigrh-quantitativos-active #quantitativosForm table.formulario tfoot td input[type="submit"] {
+    width: 100% !important;
+    min-height: 44px !important;
+    margin: 0 !important;
+  }
+}

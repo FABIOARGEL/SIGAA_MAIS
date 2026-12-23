@@ -1,0 +1,233 @@
+/* SIGAA MAIS — Portal Público do SIGRH · Formulário de Validação de Documentos
+   Escopo: body.sigaa-ux-sigrh-auth-form-active */
+
+body.sigaa-ux-sigrh-auth-form-active .sigaa-ux-auth-form-title-icon {
+  display: inline-flex !important;
+  width: 20px !important;
+  height: 20px !important;
+  flex: 0 0 20px !important;
+  color: var(--sigaa-ux-brand-700) !important;
+}
+
+body.sigaa-ux-sigrh-auth-form-active .sigaa-ux-auth-form-title-icon svg {
+  width: 20px !important;
+  height: 20px !important;
+  fill: none !important;
+  stroke: currentColor !important;
+  stroke-width: 1.8 !important;
+}
+
+body.sigaa-ux-sigrh-auth-form-active #corpo .descricaoOperacao ul {
+  margin: var(--sigaa-ux-space-2) 0 0 !important;
+  padding-left: 20px !important;
+}
+
+body.sigaa-ux-sigrh-auth-form-active #corpo .descricaoOperacao li {
+  margin: 0 0 4px !important;
+  font-size: var(--sigaa-ux-size-base) !important;
+  line-height: 1.5 !important;
+}
+
+body.sigaa-ux-sigrh-auth-form-active #corpo .descricaoOperacao li:last-child {
+  margin-bottom: 0 !important;
+}
+
+body.sigaa-ux-sigrh-auth-form-active #corpo table.formulario {
+  width: 100% !important;
+  max-width: 100% !important;
+  margin: 0 0 var(--sigaa-ux-space-4) !important;
+  box-sizing: border-box !important;
+}
+
+body.sigaa-ux-sigrh-auth-form-active #corpo table.formulario > caption {
+  display: table-caption !important;
+  caption-side: top !important;
+  text-align: left !important;
+}
+
+body.sigaa-ux-sigrh-auth-form-active .sigaa-ux-auth-form-caption-icon {
+  display: inline-flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  width: 16px !important;
+  height: 16px !important;
+  margin-right: 8px !important;
+  vertical-align: -3px !important;
+  color: #ffffff !important;
+}
+
+body.sigaa-ux-sigrh-auth-form-active .sigaa-ux-auth-form-caption-icon svg {
+  width: 16px !important;
+  height: 16px !important;
+  fill: none !important;
+  stroke: currentColor !important;
+  stroke-width: 1.8 !important;
+}
+
+body.sigaa-ux-sigrh-auth-form-active #corpo table.formulario tbody th {
+  width: 220px !important;
+  font-weight: 600 !important;
+  text-align: left !important;
+}
+
+body.sigaa-ux-sigrh-auth-form-active #corpo table.formulario tbody th label {
+  font-weight: 600 !important;
+  color: var(--sigaa-ux-ink) !important;
+  cursor: pointer !important;
+}
+
+body.sigaa-ux-sigrh-auth-form-active #corpo table.formulario input[id="form:matricula"],
+body.sigaa-ux-sigrh-auth-form-active #corpo table.formulario input[id="form:codigo_verificacao"] {
+  width: min(320px, 100%) !important;
+}
+
+body.sigaa-ux-sigrh-auth-form-active .sigaa-ux-sigrh-date-cell {
+  display: flex !important;
+  align-items: center !important;
+  gap: 8px !important;
+}
+
+body.sigaa-ux-sigrh-auth-form-active .sigaa-ux-sigrh-date-cell input[id="form:data_emissao"] {
+  width: 140px !important;
+}
+
+body.sigaa-ux-sigrh-auth-form-active button.sigaa-ux-sigrh-cal-btn {
+  display: inline-flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  width: 38px !important;
+  height: 38px !important;
+  padding: 0 !important;
+  border: 1px solid var(--sigaa-ux-line) !important;
+  border-radius: var(--sigaa-ux-radius-sm) !important;
+  background: var(--sigaa-ux-surface-soft) !important;
+  color: var(--sigaa-ux-brand-950) !important;
+  cursor: pointer !important;
+  flex: 0 0 auto !important;
+}
+
+body.sigaa-ux-sigrh-auth-form-active button.sigaa-ux-sigrh-cal-btn:hover {
+  border-color: var(--sigaa-ux-brand-200) !important;
+  background: var(--sigaa-ux-brand-50) !important;
+}
+
+body.sigaa-ux-sigrh-auth-form-active button.sigaa-ux-sigrh-cal-btn svg {
+  width: 18px !important;
+  height: 18px !important;
+  fill: none !important;
+  stroke: currentColor !important;
+  stroke-width: 1.8 !important;
+}
+
+body.sigaa-ux-sigrh-auth-form-active #corpo table.formulario .sigaa-ux-auth-form-captcha-cell {
+  padding: 12px 14px !important;
+  background: transparent !important;
+}
+
+body.sigaa-ux-sigrh-auth-form-active .sigaa-ux-sigrh-captcha-table {
+  width: auto !important;
+  margin: 0 auto !important;
+  border-collapse: collapse !important;
+  background: transparent !important;
+}
+
+body.sigaa-ux-sigrh-auth-form-active .sigaa-ux-sigrh-captcha-table td {
+  padding: 6px 10px !important;
+  border: 0 !important;
+  background: transparent !important;
+  vertical-align: middle !important;
+}
+
+body.sigaa-ux-sigrh-auth-form-active .sigaa-ux-sigrh-captcha-table input[id="form:captcha"] {
+  width: 160px !important;
+  font-size: var(--sigaa-ux-size-md) !important;
+  text-align: center !important;
+}
+
+body.sigaa-ux-sigrh-auth-form-active .sigaa-ux-auth-form-captcha-img {
+  display: block !important;
+  max-width: 100% !important;
+  height: auto !important;
+  padding: 4px !important;
+  border: 1px solid var(--sigaa-ux-line) !important;
+  border-radius: var(--sigaa-ux-radius-sm) !important;
+  background: #ffffff !important;
+  box-sizing: border-box !important;
+}
+
+@media (max-width: 768px) {
+  body.sigaa-ux-sigrh-auth-form-active #corpo table.formulario tbody th {
+    width: 100% !important;
+    padding-bottom: 4px !important;
+  }
+
+  body.sigaa-ux-sigrh-auth-form-active #corpo table.formulario input[id="form:matricula"],
+  body.sigaa-ux-sigrh-auth-form-active #corpo table.formulario input[id="form:codigo_verificacao"] {
+    width: 100% !important;
+  }
+
+  body.sigaa-ux-sigrh-auth-form-active #corpo table.formulario td.sigaa-ux-sigrh-date-cell {
+    display: flex !important;
+    flex-direction: row !important;
+    align-items: center !important;
+    gap: 8px !important;
+    width: 100% !important;
+  }
+
+  body.sigaa-ux-sigrh-auth-form-active #corpo table.formulario td.sigaa-ux-sigrh-date-cell input[id="form:data_emissao"] {
+    flex: 1 1 auto !important;
+    width: auto !important;
+    min-width: 0 !important;
+    min-height: 44px !important;
+  }
+
+  body.sigaa-ux-sigrh-auth-form-active #corpo table.formulario td.sigaa-ux-sigrh-date-cell button.sigaa-ux-sigrh-cal-btn {
+    width: 44px !important;
+    height: 44px !important;
+    flex: 0 0 44px !important;
+    margin: 0 !important;
+  }
+
+  body.sigaa-ux-sigrh-auth-form-active #corpo table.formulario .sigaa-ux-sigrh-captcha-table,
+  body.sigaa-ux-sigrh-auth-form-active #corpo table.formulario .sigaa-ux-sigrh-captcha-table tbody,
+  body.sigaa-ux-sigrh-auth-form-active #corpo table.formulario .sigaa-ux-sigrh-captcha-table tr,
+  body.sigaa-ux-sigrh-auth-form-active #corpo table.formulario .sigaa-ux-sigrh-captcha-table td {
+    display: flex !important;
+    flex-direction: column !important;
+    align-items: center !important;
+    gap: 8px !important;
+    width: 100% !important;
+    padding: 4px 0 !important;
+  }
+
+  body.sigaa-ux-sigrh-auth-form-active #corpo table.formulario .sigaa-ux-sigrh-captcha-table td br {
+    display: none !important;
+  }
+
+  body.sigaa-ux-sigrh-auth-form-active #corpo table.formulario .sigaa-ux-sigrh-captcha-table input[id="form:captcha"] {
+    width: 100% !important;
+    min-height: 44px !important;
+  }
+}
+
+html[data-sigaa-ux-theme="dark"] body.sigaa-ux-sigrh-auth-form-active .sigaa-ux-auth-form-title-icon,
+html[data-sigaa-ux-theme="dark"] body.sigaa-ux-sigrh-auth-form-active .sigaa-ux-auth-form-caption-icon,
+html[data-sigaa-ux-theme="dark"] body.sigaa-ux-sigrh-auth-form-active button.sigaa-ux-sigrh-cal-btn {
+  color: #ffffff !important;
+}
+
+html[data-sigaa-ux-theme="dark"] body.sigaa-ux-sigrh-auth-form-active button.sigaa-ux-sigrh-cal-btn {
+  background: var(--sigaa-ux-surface-soft) !important;
+  border-color: var(--sigaa-ux-line) !important;
+}
+
+html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-sigrh-auth-form-active .sigaa-ux-auth-form-title-icon,
+html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-sigrh-auth-form-active .sigaa-ux-auth-form-caption-icon,
+html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-sigrh-auth-form-active button.sigaa-ux-sigrh-cal-btn {
+  color: #ffffff !important;
+}
+
+html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-sigrh-auth-form-active button.sigaa-ux-sigrh-cal-btn {
+  background: #000000 !important;
+  border-color: #ffffff !important;
+}

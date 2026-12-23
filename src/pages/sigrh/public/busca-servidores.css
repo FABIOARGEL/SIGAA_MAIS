@@ -1,0 +1,43 @@
+/* SIGAA MAIS — Busca de Servidores do SIGRH (/sigrh/public/form_busca_servidor.jsf)
+   Escopo: body.sigaa-ux-sigrh-busca-servidores-active */
+
+body.sigaa-ux-sigrh-busca-servidores-active #servidor table.formulario {
+  width: 100% !important;
+  max-width: 100% !important;
+}
+
+body.sigaa-ux-sigrh-busca-servidores-active #servidor table.formulario tbody th {
+  width: 38px !important;
+  padding: 10px 4px 10px 16px !important;
+  text-align: center !important;
+  vertical-align: middle !important;
+}
+
+body.sigaa-ux-sigrh-busca-servidores-active #servidor table.formulario tbody td:nth-child(2) {
+  width: 96px !important;
+  padding: 10px 8px 10px 4px !important;
+  font-weight: 600 !important;
+  white-space: nowrap !important;
+}
+
+body.sigaa-ux-sigrh-busca-servidores-active #servidor table.formulario tbody td:nth-child(2) label {
+  font-weight: 600 !important;
+  color: var(--sigaa-ux-ink) !important;
+  cursor: pointer !important;
+}
+
+body.sigaa-ux-sigrh-busca-servidores-active #servidor table.formulario tbody td:nth-child(3) {
+  width: auto !important;
+  padding: 10px 16px 10px 8px !important;
+}
+
+body.sigaa-ux-sigrh-busca-servidores-active #servidor table.formulario :is(input[type="text"], select) {
+  width: 100% !important;
+  min-width: 0 !important;
+  max-width: 100% !important;
+  box-sizing: border-box !important;
+}
+
+body.sigaa-ux-sigrh-busca-servidores-active #corpo table.listagem :is(th, td)[style*="text-align: center"] {
+  text-align: left !important;
+}

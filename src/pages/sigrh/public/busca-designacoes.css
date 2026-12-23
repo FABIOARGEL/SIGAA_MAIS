@@ -1,0 +1,229 @@
+/* ==========================================================================
+   SIGRH Publico - Consulta de Designacoes de Funcoes por Ano e Unidade
+   Design System: Legra UFOPA (.stitch/DESIGN.md & src/styles/tokens.css)
+   ========================================================================== */
+
+body.sigaa-ux-sigrh-busca-designacoes-active .sigaa-ux-sigrh-designacoes-br-hidden {
+  display: none !important;
+}
+
+body.sigaa-ux-sigrh-busca-designacoes-active #corpo h2 a {
+  color: var(--sigaa-ux-muted) !important;
+  text-decoration: none !important;
+  font-weight: 600 !important;
+}
+
+body.sigaa-ux-sigrh-busca-designacoes-active #corpo h2 a:hover {
+  color: var(--sigaa-ux-brand-950) !important;
+  text-decoration: underline !important;
+}
+
+body.sigaa-ux-sigrh-busca-designacoes-active #corpo table.formulario {
+  width: 100% !important;
+  margin: 0 0 var(--sigaa-ux-space-4) !important;
+}
+
+body.sigaa-ux-sigrh-busca-designacoes-active #corpo table.formulario input[id*="ano"] {
+  max-width: 140px !important;
+}
+
+body.sigaa-ux-sigrh-busca-designacoes-active #corpo table.formulario tfoot .sigaa-ux-btn-primary {
+  background: var(--sigaa-ux-brand-950) !important;
+  border: 1px solid var(--sigaa-ux-brand-950) !important;
+  color: #ffffff !important;
+}
+
+body.sigaa-ux-sigrh-busca-designacoes-active #corpo table.formulario tfoot .sigaa-ux-btn-primary:hover {
+  background: var(--sigaa-ux-brand-900) !important;
+}
+
+body.sigaa-ux-sigrh-busca-designacoes-active #corpo table.formulario tfoot .sigaa-ux-btn-secondary {
+  background: var(--sigaa-ux-surface-soft) !important;
+  border: 1px solid var(--sigaa-ux-line) !important;
+  color: var(--sigaa-ux-ink) !important;
+}
+
+body.sigaa-ux-sigrh-busca-designacoes-active .sigaa-ux-table-scroll {
+  width: 100%;
+  min-width: 0;
+  overflow-x: auto;
+  background: var(--sigaa-ux-surface);
+  border: 1px solid var(--sigaa-ux-line);
+  border-radius: var(--sigaa-ux-radius-lg);
+  box-shadow: var(--sigaa-ux-shadow-sm);
+}
+
+body.sigaa-ux-sigrh-busca-designacoes-active #corpo table.listagem {
+  width: 100% !important;
+  margin: 0 !important;
+  border: 0 !important;
+  box-shadow: none !important;
+}
+
+body.sigaa-ux-sigrh-busca-designacoes-active #corpo table.listagem thead th {
+  text-align: left !important;
+}
+
+body.sigaa-ux-sigrh-busca-designacoes-active #corpo table.listagem tbody tr.linhaPar,
+body.sigaa-ux-sigrh-busca-designacoes-active #corpo table.listagem tbody tr.linhaImpar {
+  background: var(--sigaa-ux-surface) !important;
+}
+
+body.sigaa-ux-sigrh-busca-designacoes-active #corpo table.listagem tbody tr:hover {
+  background: var(--sigaa-ux-surface-soft) !important;
+}
+
+body.sigaa-ux-sigrh-busca-designacoes-active #corpo table.listagem tbody td {
+  text-align: left !important;
+  background: transparent !important;
+}
+
+/* ==========================================================================
+   Modo Escuro e Alto Contraste
+   ========================================================================== */
+html[data-sigaa-ux-theme="dark"] body.sigaa-ux-sigrh-busca-designacoes-active #corpo h2 a {
+  color: var(--sigaa-ux-muted) !important;
+}
+
+html[data-sigaa-ux-theme="dark"] body.sigaa-ux-sigrh-busca-designacoes-active #corpo h2 a:hover {
+  color: #ffffff !important;
+}
+
+html[data-sigaa-ux-theme="dark"] body.sigaa-ux-sigrh-busca-designacoes-active .sigaa-ux-table-scroll,
+html[data-sigaa-ux-theme="dark"] body.sigaa-ux-sigrh-busca-designacoes-active #corpo table.listagem,
+html[data-sigaa-ux-theme="dark"] body.sigaa-ux-sigrh-busca-designacoes-active #corpo table.listagem tbody tr.linhaPar,
+html[data-sigaa-ux-theme="dark"] body.sigaa-ux-sigrh-busca-designacoes-active #corpo table.listagem tbody tr.linhaImpar {
+  background: var(--sigaa-ux-surface) !important;
+  border-color: var(--sigaa-ux-line) !important;
+}
+
+html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-sigrh-busca-designacoes-active #corpo h2 a {
+  color: #ffd60a !important;
+}
+
+html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-sigrh-busca-designacoes-active .sigaa-ux-table-scroll,
+html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-sigrh-busca-designacoes-active #corpo table.listagem,
+html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-sigrh-busca-designacoes-active #corpo table.listagem tbody tr.linhaPar,
+html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-sigrh-busca-designacoes-active #corpo table.listagem tbody tr.linhaImpar {
+  background: #000000 !important;
+  border-color: #ffffff !important;
+  color: #ffffff !important;
+}
+
+/* ==========================================================================
+   Responsividade Mobile (<= 768px)
+   ========================================================================== */
+@media (max-width: 768px) {
+  body.sigaa-ux-sigrh-public-active.sigaa-ux-sigrh-busca-designacoes-active #corpo table.formulario tbody th {
+    text-align: left !important;
+    padding-bottom: var(--sigaa-ux-space-1) !important;
+  }
+
+  body.sigaa-ux-sigrh-public-active.sigaa-ux-sigrh-busca-designacoes-active #corpo table.formulario input[id*="ano"] {
+    max-width: 100% !important;
+  }
+
+  body.sigaa-ux-sigrh-public-active.sigaa-ux-sigrh-busca-designacoes-active #corpo table.formulario tfoot td {
+    display: flex !important;
+    flex-direction: column !important;
+    align-items: stretch !important;
+    gap: var(--sigaa-ux-space-2) !important;
+  }
+
+  body.sigaa-ux-sigrh-public-active.sigaa-ux-sigrh-busca-designacoes-active #corpo table.formulario tfoot input[type="submit"] {
+    display: block !important;
+    width: 100% !important;
+    min-height: 44px !important;
+    margin: 0 !important;
+  }
+
+  /* Espaco invisivel entre cards da listagem */
+  body.sigaa-ux-sigrh-busca-designacoes-active .sigaa-ux-table-scroll,
+  html[data-sigaa-ux-theme] body.sigaa-ux-sigrh-busca-designacoes-active .sigaa-ux-table-scroll,
+  body.sigaa-ux-sigrh-busca-designacoes-active #corpo table.listagem,
+  html[data-sigaa-ux-theme] body.sigaa-ux-sigrh-busca-designacoes-active #corpo table.listagem,
+  body.sigaa-ux-sigrh-busca-designacoes-active #corpo table.listagem tbody,
+  html[data-sigaa-ux-theme] body.sigaa-ux-sigrh-busca-designacoes-active #corpo table.listagem tbody {
+    display: block !important;
+    width: 100% !important;
+    overflow: visible !important;
+    background: transparent !important;
+    background-color: transparent !important;
+    border: 0 !important;
+    box-shadow: none !important;
+    padding: 0 !important;
+  }
+
+  body.sigaa-ux-sigrh-busca-designacoes-active #corpo table.listagem tbody tr.linhaPar,
+  html[data-sigaa-ux-theme] body.sigaa-ux-sigrh-busca-designacoes-active #corpo table.listagem tbody tr.linhaPar,
+  body.sigaa-ux-sigrh-busca-designacoes-active #corpo table.listagem tbody tr.linhaImpar,
+  html[data-sigaa-ux-theme] body.sigaa-ux-sigrh-busca-designacoes-active #corpo table.listagem tbody tr.linhaImpar {
+    display: grid !important;
+    grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+    gap: var(--sigaa-ux-space-2) var(--sigaa-ux-space-3) !important;
+    background: var(--sigaa-ux-surface) !important;
+    border: 1px solid var(--sigaa-ux-line) !important;
+    border-radius: var(--sigaa-ux-radius-lg) !important;
+    box-shadow: var(--sigaa-ux-shadow-sm) !important;
+    padding: var(--sigaa-ux-space-3) var(--sigaa-ux-space-4) !important;
+    margin: 0 0 var(--sigaa-ux-space-3) 0 !important;
+  }
+
+  html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-sigrh-busca-designacoes-active #corpo table.listagem tbody tr.linhaPar,
+  html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-sigrh-busca-designacoes-active #corpo table.listagem tbody tr.linhaImpar {
+    background: #000000 !important;
+    border-color: #ffffff !important;
+  }
+
+  body.sigaa-ux-sigrh-busca-designacoes-active #corpo table.listagem tbody td,
+  html[data-sigaa-ux-theme] body.sigaa-ux-sigrh-busca-designacoes-active #corpo table.listagem tbody td {
+    display: flex !important;
+    flex-direction: column !important;
+    align-items: flex-start !important;
+    justify-content: flex-start !important;
+    gap: 2px !important;
+    padding: 0 !important;
+    border: 0 !important;
+    background: transparent !important;
+    background-color: transparent !important;
+    box-shadow: none !important;
+    text-align: left !important;
+    min-width: 0 !important;
+  }
+
+  body.sigaa-ux-sigrh-busca-designacoes-active #corpo table.listagem tbody td:nth-child(1),
+  html[data-sigaa-ux-theme] body.sigaa-ux-sigrh-busca-designacoes-active #corpo table.listagem tbody td:nth-child(1) {
+    grid-column: 1 / -1 !important;
+    order: 1 !important;
+    padding-bottom: var(--sigaa-ux-space-2) !important;
+    border-bottom: 1px solid var(--sigaa-ux-line) !important;
+    font-weight: 600 !important;
+  }
+
+  body.sigaa-ux-sigrh-busca-designacoes-active #corpo table.listagem tbody td:nth-child(2) {
+    order: 2 !important;
+  }
+
+  body.sigaa-ux-sigrh-busca-designacoes-active #corpo table.listagem tbody td:nth-child(5) {
+    order: 3 !important;
+  }
+
+  body.sigaa-ux-sigrh-busca-designacoes-active #corpo table.listagem tbody td:nth-child(3) {
+    order: 4 !important;
+  }
+
+  body.sigaa-ux-sigrh-busca-designacoes-active #corpo table.listagem tbody td:nth-child(4) {
+    order: 5 !important;
+  }
+
+  body.sigaa-ux-sigrh-busca-designacoes-active #corpo table.listagem tbody td[data-label]::before {
+    content: attr(data-label);
+    font-size: var(--sigaa-ux-size-xs);
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.03em;
+    color: var(--sigaa-ux-muted);
+    text-align: left;
+    flex-shrink: 0;
+  }
+}

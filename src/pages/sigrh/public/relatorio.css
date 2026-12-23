@@ -1,0 +1,615 @@
+/* ==========================================================================
+   SIGRH Publico - Relatorio (Quantitativos e Relatorios Publicos)
+   Design System: Legra UFOPA (.stitch/DESIGN.md & src/styles/tokens.css)
+   Estilos visuais aplicados apenas em @media screen para preservar a
+   impressao original (@media print) do SIGRH.
+   ========================================================================== */
+
+@media screen {
+  body.sigaa-ux-sigrh-relatorio-active {
+    background: var(--sigaa-ux-canvas) !important;
+    color: var(--sigaa-ux-ink) !important;
+    font-family: var(--sigaa-ux-font) !important;
+    font-size: var(--sigaa-ux-size-base) !important;
+    line-height: 1.5;
+    margin: 0 !important;
+    padding: 0 !important;
+    overflow-x: clip !important;
+  }
+
+  body.sigaa-ux-sigrh-relatorio-active * {
+    font-family: var(--sigaa-ux-font) !important;
+    box-sizing: border-box;
+  }
+
+  body.sigaa-ux-sigrh-relatorio-active #relatorio-paisagem-container,
+  body.sigaa-ux-sigrh-relatorio-active #relatorio-container {
+    width: 100% !important;
+    max-width: 1120px !important;
+    min-width: 0 !important;
+    margin: 0 auto !important;
+    padding: var(--sigaa-ux-space-5) var(--sigaa-ux-space-4) var(--sigaa-ux-space-6) !important;
+    background: transparent !important;
+    border: 0 !important;
+    box-shadow: none !important;
+  }
+
+  body.sigaa-ux-sigrh-relatorio-active #relatorio {
+    width: 100% !important;
+    min-width: 0 !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    background: transparent !important;
+    border: 0 !important;
+  }
+
+  body.sigaa-ux-sigrh-relatorio-active #relatorio > br {
+    display: none !important;
+  }
+
+  /* Cabecalho institucional */
+  body.sigaa-ux-sigrh-relatorio-active #relatorio-cabecalho {
+    background: var(--sigaa-ux-brand-950) !important;
+    color: #ffffff !important;
+    border: 0 !important;
+    border-radius: var(--sigaa-ux-radius-xl) !important;
+    padding: var(--sigaa-ux-space-4) var(--sigaa-ux-space-5) !important;
+    margin: 0 0 var(--sigaa-ux-space-4) 0 !important;
+    box-shadow: var(--sigaa-ux-shadow-sm) !important;
+    height: auto !important;
+    min-height: 0 !important;
+    overflow: visible !important;
+  }
+
+  body.sigaa-ux-sigrh-relatorio-active #relatorio-cabecalho #ufrn,
+  body.sigaa-ux-sigrh-relatorio-active #relatorio-cabecalho #sinfo,
+  body.sigaa-ux-sigrh-relatorio-active #relatorio-cabecalho #texto {
+    display: none !important;
+  }
+
+  body.sigaa-ux-sigrh-relatorio-active .sigaa-ux-report-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: var(--sigaa-ux-space-4);
+    flex-wrap: wrap;
+  }
+
+  body.sigaa-ux-sigrh-relatorio-active .sigaa-ux-report-brand {
+    display: flex;
+    align-items: center;
+    gap: var(--sigaa-ux-space-3);
+    min-width: 0;
+  }
+
+  body.sigaa-ux-sigrh-relatorio-active .sigaa-ux-report-brand-mark {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 42px;
+    height: 42px;
+    flex-shrink: 0;
+    overflow: hidden;
+    border-radius: var(--sigaa-ux-radius-md);
+    background: rgba(255, 255, 255, 0.14);
+    border: 1px solid rgba(255, 255, 255, 0.22);
+    color: #ffffff;
+  }
+
+  body.sigaa-ux-sigrh-relatorio-active .sigaa-ux-report-brand-mark img,
+  body.sigaa-ux-sigrh-relatorio-active .sigaa-ux-report-brand-svg {
+    width: 28px !important;
+    height: 28px !important;
+    max-width: 28px !important;
+    max-height: 28px !important;
+    object-fit: contain !important;
+    display: block !important;
+    margin: 0 !important;
+    padding: 0 !important;
+  }
+
+  body.sigaa-ux-sigrh-relatorio-active .sigaa-ux-report-brand-text {
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+    min-width: 0;
+  }
+
+  body.sigaa-ux-sigrh-relatorio-active .sigaa-ux-report-brand-title {
+    font-size: var(--sigaa-ux-size-md);
+    font-weight: 700;
+    color: #ffffff;
+    letter-spacing: normal;
+    line-height: 1.25;
+  }
+
+  body.sigaa-ux-sigrh-relatorio-active .sigaa-ux-report-brand-sub {
+    font-size: var(--sigaa-ux-size-sm);
+    font-weight: 400;
+    color: rgba(255, 255, 255, 0.88);
+    line-height: 1.3;
+  }
+
+  body.sigaa-ux-sigrh-relatorio-active .sigaa-ux-report-actions {
+    display: flex;
+    align-items: center;
+    gap: var(--sigaa-ux-space-2);
+    flex-wrap: wrap;
+  }
+
+  body.sigaa-ux-sigrh-relatorio-active .sigaa-ux-report-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    min-height: 38px;
+    padding: 0 var(--sigaa-ux-space-3);
+    border-radius: var(--sigaa-ux-radius-md);
+    font-size: var(--sigaa-ux-size-sm);
+    font-weight: 600;
+    cursor: pointer;
+    transition: background 0.15s ease, border-color 0.15s ease;
+  }
+
+  body.sigaa-ux-sigrh-relatorio-active .sigaa-ux-report-btn--ghost,
+  html[data-sigaa-ux-theme="dark"] body.sigaa-ux-sigrh-relatorio-active .sigaa-ux-report-btn--ghost {
+    background: rgba(255, 255, 255, 0.12) !important;
+    border: 1px solid rgba(255, 255, 255, 0.24) !important;
+    color: #ffffff !important;
+  }
+
+  body.sigaa-ux-sigrh-relatorio-active .sigaa-ux-report-btn--ghost:hover,
+  html[data-sigaa-ux-theme="dark"] body.sigaa-ux-sigrh-relatorio-active .sigaa-ux-report-btn--ghost:hover {
+    background: rgba(255, 255, 255, 0.22) !important;
+  }
+
+  body.sigaa-ux-sigrh-relatorio-active .sigaa-ux-report-btn--primary,
+  html[data-sigaa-ux-theme="dark"] body.sigaa-ux-sigrh-relatorio-active .sigaa-ux-report-btn--primary {
+    background: rgba(255, 255, 255, 0.16) !important;
+    border: 1px solid rgba(255, 255, 255, 0.3) !important;
+    color: #ffffff !important;
+  }
+
+  body.sigaa-ux-sigrh-relatorio-active .sigaa-ux-report-btn--primary:hover,
+  html[data-sigaa-ux-theme="dark"] body.sigaa-ux-sigrh-relatorio-active .sigaa-ux-report-btn--primary:hover {
+    background: rgba(255, 255, 255, 0.26) !important;
+  }
+
+  body.sigaa-ux-sigrh-relatorio-active .sigaa-ux-report-btn-icon {
+    width: 16px;
+    height: 16px;
+    flex-shrink: 0;
+  }
+
+  /* Titulo do relatorio */
+  body.sigaa-ux-sigrh-relatorio-active #relatorio h2.title {
+    margin: 0 0 var(--sigaa-ux-space-3) 0 !important;
+    padding: var(--sigaa-ux-space-4) var(--sigaa-ux-space-5) !important;
+    background: var(--sigaa-ux-surface) !important;
+    border: 1px solid var(--sigaa-ux-line) !important;
+    border-radius: var(--sigaa-ux-radius-lg) !important;
+    box-shadow: var(--sigaa-ux-shadow-sm) !important;
+    color: var(--sigaa-ux-ink) !important;
+    font-size: var(--sigaa-ux-size-lg) !important;
+    font-weight: 700 !important;
+    text-align: left !important;
+    text-transform: none !important;
+    letter-spacing: normal !important;
+    line-height: 1.35 !important;
+  }
+
+  /* Parametros do relatorio */
+  body.sigaa-ux-sigrh-relatorio-active #parametrosRelatorio {
+    margin: 0 0 var(--sigaa-ux-space-4) 0 !important;
+    padding: var(--sigaa-ux-space-3) var(--sigaa-ux-space-5) !important;
+    background: var(--sigaa-ux-surface) !important;
+    border: 1px solid var(--sigaa-ux-line) !important;
+    border-radius: var(--sigaa-ux-radius-lg) !important;
+    box-shadow: var(--sigaa-ux-shadow-sm) !important;
+  }
+
+  body.sigaa-ux-sigrh-relatorio-active #parametrosRelatorio table {
+    width: auto !important;
+    border-collapse: collapse !important;
+    border: 0 !important;
+    margin: 0 !important;
+  }
+
+  body.sigaa-ux-sigrh-relatorio-active #parametrosRelatorio tbody {
+    display: flex;
+    flex-wrap: wrap;
+    gap: var(--sigaa-ux-space-4);
+  }
+
+  body.sigaa-ux-sigrh-relatorio-active #parametrosRelatorio tr {
+    display: inline-flex;
+    align-items: center;
+    gap: var(--sigaa-ux-space-2);
+    background: transparent !important;
+  }
+
+  body.sigaa-ux-sigrh-relatorio-active #parametrosRelatorio th,
+  body.sigaa-ux-sigrh-relatorio-active #parametrosRelatorio td {
+    padding: var(--sigaa-ux-space-1) 0 !important;
+    border: 0 !important;
+    background: transparent !important;
+    font-size: var(--sigaa-ux-size-base) !important;
+    text-align: left !important;
+  }
+
+  body.sigaa-ux-sigrh-relatorio-active #parametrosRelatorio th,
+  body.sigaa-ux-sigrh-relatorio-active #parametrosRelatorio th b {
+    color: var(--sigaa-ux-muted) !important;
+    font-weight: 600 !important;
+  }
+
+  body.sigaa-ux-sigrh-relatorio-active #parametrosRelatorio td {
+    color: var(--sigaa-ux-ink) !important;
+    font-weight: 600 !important;
+  }
+
+  /* Tabela de resultados */
+  body.sigaa-ux-sigrh-relatorio-active .sigaa-ux-table-scroll {
+    width: 100%;
+    min-width: 0;
+    overflow-x: auto;
+    background: var(--sigaa-ux-surface);
+    border: 1px solid var(--sigaa-ux-line);
+    border-radius: var(--sigaa-ux-radius-lg);
+    box-shadow: var(--sigaa-ux-shadow-sm);
+    margin: 0 0 var(--sigaa-ux-space-4) 0;
+  }
+
+  body.sigaa-ux-sigrh-relatorio-active table.tabelaRelatorioBorda,
+  body.sigaa-ux-sigrh-relatorio-active table.tabelaRelatorio {
+    width: 100% !important;
+    border-collapse: collapse !important;
+    border: 0 !important;
+    margin: 0 !important;
+    background: var(--sigaa-ux-surface) !important;
+  }
+
+  body.sigaa-ux-sigrh-relatorio-active table.tabelaRelatorioBorda thead th,
+  body.sigaa-ux-sigrh-relatorio-active table.tabelaRelatorio thead th {
+    background: var(--sigaa-ux-brand-950) !important;
+    color: #ffffff !important;
+    font-size: var(--sigaa-ux-size-sm) !important;
+    font-weight: 700 !important;
+    text-align: left !important;
+    padding: var(--sigaa-ux-space-3) var(--sigaa-ux-space-4) !important;
+    border: 0 !important;
+    border-bottom: 1px solid var(--sigaa-ux-brand-900) !important;
+    white-space: nowrap;
+  }
+
+  body.sigaa-ux-sigrh-relatorio-active table.tabelaRelatorioBorda thead th:not(:first-child),
+  body.sigaa-ux-sigrh-relatorio-active table.tabelaRelatorio thead th:not(:first-child) {
+    text-align: right !important;
+  }
+
+  body.sigaa-ux-sigrh-relatorio-active table.tabelaRelatorioBorda tbody tr,
+  body.sigaa-ux-sigrh-relatorio-active table.tabelaRelatorio tbody tr {
+    background: var(--sigaa-ux-surface) !important;
+    transition: background 0.12s ease;
+  }
+
+  body.sigaa-ux-sigrh-relatorio-active table.tabelaRelatorioBorda tbody tr:hover,
+  body.sigaa-ux-sigrh-relatorio-active table.tabelaRelatorio tbody tr:hover {
+    background: var(--sigaa-ux-surface-soft) !important;
+  }
+
+  body.sigaa-ux-sigrh-relatorio-active table.tabelaRelatorioBorda tbody tr:first-child {
+    background: var(--sigaa-ux-brand-50) !important;
+  }
+
+  body.sigaa-ux-sigrh-relatorio-active table.tabelaRelatorioBorda tbody td,
+  body.sigaa-ux-sigrh-relatorio-active table.tabelaRelatorio tbody td {
+    padding: var(--sigaa-ux-space-3) var(--sigaa-ux-space-4) !important;
+    border: 0 !important;
+    border-bottom: 1px solid var(--sigaa-ux-line) !important;
+    font-size: var(--sigaa-ux-size-base) !important;
+    color: var(--sigaa-ux-ink) !important;
+    background: transparent !important;
+    vertical-align: middle !important;
+  }
+
+  body.sigaa-ux-sigrh-relatorio-active table.tabelaRelatorioBorda tbody tr:last-child td,
+  body.sigaa-ux-sigrh-relatorio-active table.tabelaRelatorio tbody tr:last-child td {
+    border-bottom: 0 !important;
+  }
+
+  body.sigaa-ux-sigrh-relatorio-active table.tabelaRelatorioBorda tbody td:not(:first-child),
+  body.sigaa-ux-sigrh-relatorio-active table.tabelaRelatorio tbody td:not(:first-child) {
+    text-align: right !important;
+    font-variant-numeric: tabular-nums;
+    white-space: nowrap;
+  }
+
+  body.sigaa-ux-sigrh-relatorio-active table.tabelaRelatorioBorda tbody td[data-sigaa-ux-indented="1"] {
+    padding-left: var(--sigaa-ux-space-5) !important;
+  }
+
+  body.sigaa-ux-sigrh-relatorio-active table.tabelaRelatorioBorda tbody td strong {
+    font-weight: 700 !important;
+    color: var(--sigaa-ux-brand-950) !important;
+  }
+
+  /* Rodape do relatorio */
+  body.sigaa-ux-sigrh-relatorio-active #relatorio-rodape {
+    background: var(--sigaa-ux-surface) !important;
+    border: 1px solid var(--sigaa-ux-line) !important;
+    border-radius: var(--sigaa-ux-radius-lg) !important;
+    padding: var(--sigaa-ux-space-3) var(--sigaa-ux-space-4) !important;
+    margin: 0 !important;
+    box-shadow: var(--sigaa-ux-shadow-sm) !important;
+  }
+
+  body.sigaa-ux-sigrh-relatorio-active #relatorio-rodape table {
+    width: 100% !important;
+    border-collapse: collapse !important;
+    border: 0 !important;
+    margin: 0 !important;
+  }
+
+  body.sigaa-ux-sigrh-relatorio-active #relatorio-rodape td {
+    border: 0 !important;
+    background: transparent !important;
+    color: var(--sigaa-ux-muted) !important;
+    font-size: var(--sigaa-ux-size-sm) !important;
+    padding: var(--sigaa-ux-space-1) var(--sigaa-ux-space-2) !important;
+    vertical-align: middle !important;
+  }
+
+  body.sigaa-ux-sigrh-relatorio-active #relatorio-rodape a {
+    color: var(--sigaa-ux-brand-950) !important;
+    font-weight: 600 !important;
+    text-decoration: none !important;
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+  }
+
+  body.sigaa-ux-sigrh-relatorio-active #relatorio-rodape a:hover {
+    text-decoration: underline !important;
+  }
+
+  body.sigaa-ux-sigrh-relatorio-active .sigaa-ux-report-footer-icon {
+    width: 16px;
+    height: 16px;
+  }
+
+  /* ========================================================================
+     Modo Escuro (Dark)
+     ======================================================================== */
+  html[data-sigaa-ux-theme="dark"] body.sigaa-ux-sigrh-relatorio-active {
+    background: var(--sigaa-ux-canvas) !important;
+    color: var(--sigaa-ux-ink) !important;
+  }
+
+  html[data-sigaa-ux-theme="dark"] body.sigaa-ux-sigrh-relatorio-active #relatorio-cabecalho {
+    background: var(--sigaa-ux-brand-950) !important;
+    color: #ffffff !important;
+  }
+
+  html[data-sigaa-ux-theme="dark"] body.sigaa-ux-sigrh-relatorio-active #relatorio h2.title,
+  html[data-sigaa-ux-theme="dark"] body.sigaa-ux-sigrh-relatorio-active #parametrosRelatorio,
+  html[data-sigaa-ux-theme="dark"] body.sigaa-ux-sigrh-relatorio-active .sigaa-ux-table-scroll,
+  html[data-sigaa-ux-theme="dark"] body.sigaa-ux-sigrh-relatorio-active table.tabelaRelatorioBorda,
+  html[data-sigaa-ux-theme="dark"] body.sigaa-ux-sigrh-relatorio-active table.tabelaRelatorio,
+  html[data-sigaa-ux-theme="dark"] body.sigaa-ux-sigrh-relatorio-active #relatorio-rodape {
+    background: var(--sigaa-ux-surface) !important;
+    border-color: var(--sigaa-ux-line) !important;
+    color: var(--sigaa-ux-ink) !important;
+  }
+
+  html[data-sigaa-ux-theme="dark"] body.sigaa-ux-sigrh-relatorio-active table.tabelaRelatorioBorda tbody tr:first-child {
+    background: var(--sigaa-ux-surface-soft) !important;
+  }
+
+  html[data-sigaa-ux-theme="dark"] body.sigaa-ux-sigrh-relatorio-active table.tabelaRelatorioBorda tbody td strong,
+  html[data-sigaa-ux-theme="dark"] body.sigaa-ux-sigrh-relatorio-active #relatorio-rodape a {
+    color: #ffffff !important;
+  }
+
+  html[data-sigaa-ux-theme="dark"] body.sigaa-ux-sigrh-relatorio-active .sigaa-ux-report-brand-mark,
+  html[data-sigaa-ux-theme="dark"] body.sigaa-ux-sigrh-relatorio-active .sigaa-ux-report-btn--ghost,
+  html[data-sigaa-ux-theme="dark"] body.sigaa-ux-sigrh-relatorio-active .sigaa-ux-report-footer-icon {
+    color: #ffffff !important;
+  }
+
+  /* ========================================================================
+     Alto Contraste (High Contrast)
+     ======================================================================== */
+  html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-sigrh-relatorio-active {
+    background: #000000 !important;
+    color: #ffffff !important;
+  }
+
+  html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-sigrh-relatorio-active #relatorio-cabecalho,
+  html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-sigrh-relatorio-active #relatorio h2.title,
+  html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-sigrh-relatorio-active #parametrosRelatorio,
+  html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-sigrh-relatorio-active .sigaa-ux-table-scroll,
+  html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-sigrh-relatorio-active table.tabelaRelatorioBorda,
+  html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-sigrh-relatorio-active table.tabelaRelatorio,
+  html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-sigrh-relatorio-active table.tabelaRelatorioBorda thead th,
+  html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-sigrh-relatorio-active table.tabelaRelatorio thead th,
+  html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-sigrh-relatorio-active #relatorio-rodape {
+    background: #000000 !important;
+    border: 1px solid #ffffff !important;
+    color: #ffffff !important;
+  }
+
+  html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-sigrh-relatorio-active table.tabelaRelatorioBorda tbody tr:first-child {
+    background: #000000 !important;
+  }
+
+  html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-sigrh-relatorio-active table.tabelaRelatorioBorda tbody td strong,
+  html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-sigrh-relatorio-active #relatorio-rodape a {
+    color: #ffd60a !important;
+  }
+
+  html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-sigrh-relatorio-active .sigaa-ux-report-btn--primary {
+    background: #ffd60a !important;
+    border-color: #ffd60a !important;
+    color: #000000 !important;
+  }
+
+  html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-sigrh-relatorio-active .sigaa-ux-report-btn--ghost {
+    background: #000000 !important;
+    border-color: #ffffff !important;
+    color: #ffffff !important;
+  }
+
+  html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-sigrh-relatorio-active .sigaa-ux-report-brand-mark,
+  html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-sigrh-relatorio-active .sigaa-ux-report-footer-icon {
+    color: #ffffff !important;
+  }
+}
+
+/* ==========================================================================
+   Responsividade Mobile (<= 768px)
+   ========================================================================== */
+@media screen and (max-width: 768px) {
+  body.sigaa-ux-sigrh-relatorio-active #relatorio-paisagem-container,
+  body.sigaa-ux-sigrh-relatorio-active #relatorio-container {
+    padding: var(--sigaa-ux-space-3) var(--sigaa-ux-space-3) var(--sigaa-ux-space-5) !important;
+  }
+
+  body.sigaa-ux-sigrh-relatorio-active #relatorio-cabecalho {
+    padding: var(--sigaa-ux-space-3) var(--sigaa-ux-space-4) !important;
+  }
+
+  body.sigaa-ux-sigrh-relatorio-active .sigaa-ux-report-header {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  body.sigaa-ux-sigrh-relatorio-active .sigaa-ux-report-actions {
+    width: 100%;
+    justify-content: stretch;
+  }
+
+  body.sigaa-ux-sigrh-relatorio-active .sigaa-ux-report-btn {
+    flex: 1 1 auto;
+    min-height: 44px;
+  }
+
+  body.sigaa-ux-sigrh-relatorio-active #relatorio h2.title,
+  body.sigaa-ux-sigrh-relatorio-active #parametrosRelatorio {
+    padding: var(--sigaa-ux-space-3) var(--sigaa-ux-space-4) !important;
+  }
+
+  /* Converte tabela em cards empilhados com espaco invisivel entre cards */
+  body.sigaa-ux-sigrh-relatorio-active .sigaa-ux-table-scroll,
+  html[data-sigaa-ux-theme] body.sigaa-ux-sigrh-relatorio-active .sigaa-ux-table-scroll,
+  body.sigaa-ux-sigrh-relatorio-active table.tabelaRelatorioBorda,
+  html[data-sigaa-ux-theme] body.sigaa-ux-sigrh-relatorio-active table.tabelaRelatorioBorda,
+  body.sigaa-ux-sigrh-relatorio-active table.tabelaRelatorio,
+  html[data-sigaa-ux-theme] body.sigaa-ux-sigrh-relatorio-active table.tabelaRelatorio,
+  body.sigaa-ux-sigrh-relatorio-active table.tabelaRelatorioBorda tbody,
+  html[data-sigaa-ux-theme] body.sigaa-ux-sigrh-relatorio-active table.tabelaRelatorioBorda tbody,
+  body.sigaa-ux-sigrh-relatorio-active table.tabelaRelatorio tbody,
+  html[data-sigaa-ux-theme] body.sigaa-ux-sigrh-relatorio-active table.tabelaRelatorio tbody {
+    display: block !important;
+    width: 100% !important;
+    overflow: visible !important;
+    background: transparent !important;
+    background-color: transparent !important;
+    border: 0 !important;
+    box-shadow: none !important;
+    padding: 0 !important;
+  }
+
+  body.sigaa-ux-sigrh-relatorio-active table.tabelaRelatorioBorda thead,
+  body.sigaa-ux-sigrh-relatorio-active table.tabelaRelatorio thead {
+    display: none !important;
+  }
+
+  body.sigaa-ux-sigrh-relatorio-active table.tabelaRelatorioBorda tbody tr,
+  html[data-sigaa-ux-theme] body.sigaa-ux-sigrh-relatorio-active table.tabelaRelatorioBorda tbody tr,
+  body.sigaa-ux-sigrh-relatorio-active table.tabelaRelatorio tbody tr,
+  html[data-sigaa-ux-theme] body.sigaa-ux-sigrh-relatorio-active table.tabelaRelatorio tbody tr {
+    display: block !important;
+    background: var(--sigaa-ux-surface) !important;
+    border: 1px solid var(--sigaa-ux-line) !important;
+    border-radius: var(--sigaa-ux-radius-lg) !important;
+    box-shadow: var(--sigaa-ux-shadow-sm) !important;
+    padding: var(--sigaa-ux-space-3) var(--sigaa-ux-space-4) !important;
+    margin: 0 0 var(--sigaa-ux-space-3) 0 !important;
+  }
+
+  html[data-sigaa-ux-theme="dark"] body.sigaa-ux-sigrh-relatorio-active table.tabelaRelatorioBorda tbody tr:first-child {
+    background: var(--sigaa-ux-surface-soft) !important;
+  }
+
+  html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-sigrh-relatorio-active table.tabelaRelatorioBorda tbody tr,
+  html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-sigrh-relatorio-active table.tabelaRelatorio tbody tr {
+    background: #000000 !important;
+    border: 1px solid #ffffff !important;
+  }
+
+  body.sigaa-ux-sigrh-relatorio-active table.tabelaRelatorioBorda tbody td,
+  html[data-sigaa-ux-theme] body.sigaa-ux-sigrh-relatorio-active table.tabelaRelatorioBorda tbody td,
+  body.sigaa-ux-sigrh-relatorio-active table.tabelaRelatorio tbody td,
+  html[data-sigaa-ux-theme] body.sigaa-ux-sigrh-relatorio-active table.tabelaRelatorio tbody td {
+    display: flex !important;
+    align-items: baseline !important;
+    justify-content: space-between !important;
+    gap: var(--sigaa-ux-space-3) !important;
+    padding: var(--sigaa-ux-space-1) 0 !important;
+    border: 0 !important;
+    background: transparent !important;
+    background-color: transparent !important;
+    box-shadow: none !important;
+    text-align: right !important;
+    white-space: normal !important;
+  }
+
+  body.sigaa-ux-sigrh-relatorio-active table.tabelaRelatorioBorda tbody td[data-sigaa-ux-indented="1"] {
+    padding-left: 0 !important;
+  }
+
+  body.sigaa-ux-sigrh-relatorio-active table.tabelaRelatorioBorda tbody td:first-child,
+  body.sigaa-ux-sigrh-relatorio-active table.tabelaRelatorio tbody td:first-child {
+    flex-direction: column;
+    align-items: flex-start !important;
+    text-align: left !important;
+    padding-bottom: var(--sigaa-ux-space-2) !important;
+    margin-bottom: var(--sigaa-ux-space-1) !important;
+    border-bottom: 1px solid var(--sigaa-ux-line) !important;
+    font-weight: 600;
+  }
+
+  body.sigaa-ux-sigrh-relatorio-active table.tabelaRelatorioBorda tbody td[data-label]::before,
+  body.sigaa-ux-sigrh-relatorio-active table.tabelaRelatorio tbody td[data-label]::before {
+    content: attr(data-label);
+    font-size: var(--sigaa-ux-size-xs);
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.03em;
+    color: var(--sigaa-ux-muted);
+    text-align: left;
+  }
+
+  body.sigaa-ux-sigrh-relatorio-active #relatorio-rodape tr {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: var(--sigaa-ux-space-2);
+    text-align: center;
+  }
+
+  body.sigaa-ux-sigrh-relatorio-active #relatorio-rodape a {
+    min-height: 44px;
+    padding: 0 var(--sigaa-ux-space-3);
+  }
+}
+
+/* ==========================================================================
+   Impressao (@media print) - Preserva 100% o layout original do SIGRH
+   ========================================================================== */
+@media print {
+  .sigaa-ux-report-header {
+    display: none !important;
+  }
+}

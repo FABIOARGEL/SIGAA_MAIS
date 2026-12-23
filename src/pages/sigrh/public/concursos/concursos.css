@@ -1,0 +1,586 @@
+/* ==========================================================================
+   SIGRH Publico - Concursos (Lista de Concursos e Area do Candidato)
+   Design System: Legra UFOPA (.stitch/DESIGN.md & src/styles/tokens.css)
+   ========================================================================== */
+
+body.sigaa-ux-sigrh-concursos-active .sigaa-ux-sigrh-concursos-br-hidden {
+  display: none !important;
+}
+
+body.sigaa-ux-sigrh-concursos-active #corpo form {
+  display: flex;
+  flex-direction: column;
+  gap: var(--sigaa-ux-space-4);
+}
+
+body.sigaa-ux-sigrh-concursos-active #corpo h2 a {
+  color: var(--sigaa-ux-muted) !important;
+  text-decoration: none !important;
+  font-weight: 600 !important;
+}
+
+body.sigaa-ux-sigrh-concursos-active #corpo h2 a:hover {
+  color: var(--sigaa-ux-brand-950) !important;
+  text-decoration: underline !important;
+}
+
+html[data-sigaa-ux-theme="dark"] body.sigaa-ux-sigrh-concursos-active #corpo h2 a {
+  color: var(--sigaa-ux-muted) !important;
+}
+
+html[data-sigaa-ux-theme="dark"] body.sigaa-ux-sigrh-concursos-active #corpo h2 a:hover {
+  color: #ffffff !important;
+}
+
+html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-sigrh-concursos-active #corpo h2 a {
+  color: #ffd60a !important;
+}
+
+/* Estado vazio (Nao ha concursos cadastrados) */
+body.sigaa-ux-sigrh-concursos-active .sigaa-ux-sigrh-concursos-empty {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: var(--sigaa-ux-space-3);
+  padding: var(--sigaa-ux-space-6) var(--sigaa-ux-space-4);
+  background: var(--sigaa-ux-surface);
+  border: 1px solid var(--sigaa-ux-line);
+  border-radius: var(--sigaa-ux-radius-lg);
+  box-shadow: var(--sigaa-ux-shadow-sm);
+  text-align: center;
+}
+
+body.sigaa-ux-sigrh-concursos-active .sigaa-ux-sigrh-concursos-empty-icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 48px;
+  height: 48px;
+  border-radius: var(--sigaa-ux-radius-xl);
+  background: var(--sigaa-ux-brand-50);
+  color: var(--sigaa-ux-brand-950);
+}
+
+body.sigaa-ux-sigrh-concursos-active .sigaa-ux-sigrh-concursos-empty-svg {
+  width: 24px;
+  height: 24px;
+}
+
+body.sigaa-ux-sigrh-concursos-active .sigaa-ux-sigrh-concursos-empty-text {
+  font-size: var(--sigaa-ux-size-md);
+  font-weight: 600;
+  color: var(--sigaa-ux-muted);
+}
+
+/* Botao Voltar */
+body.sigaa-ux-sigrh-concursos-active .sigaa-ux-sigrh-concursos-back-table {
+  width: auto !important;
+  border: 0 !important;
+  margin: 0 !important;
+  background: transparent !important;
+}
+
+body.sigaa-ux-sigrh-concursos-active .sigaa-ux-sigrh-concursos-back-table td {
+  padding: 0 !important;
+  border: 0 !important;
+  background: transparent !important;
+}
+
+body.sigaa-ux-sigrh-concursos-active .sigaa-ux-sigrh-concursos-back-btn {
+  display: inline-flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  gap: 8px !important;
+  min-height: 40px !important;
+  padding: 0 var(--sigaa-ux-space-4) !important;
+  background: var(--sigaa-ux-surface) !important;
+  border: 1px solid var(--sigaa-ux-line) !important;
+  border-radius: var(--sigaa-ux-radius-md) !important;
+  color: var(--sigaa-ux-ink) !important;
+  font-size: var(--sigaa-ux-size-base) !important;
+  font-weight: 600 !important;
+  text-decoration: none !important;
+  box-shadow: var(--sigaa-ux-shadow-sm) !important;
+  transition: background 0.15s ease, border-color 0.15s ease !important;
+}
+
+body.sigaa-ux-sigrh-concursos-active .sigaa-ux-sigrh-concursos-back-btn:hover {
+  background: var(--sigaa-ux-surface-soft) !important;
+  border-color: var(--sigaa-ux-brand-950) !important;
+  color: var(--sigaa-ux-brand-950) !important;
+}
+
+body.sigaa-ux-sigrh-concursos-active .sigaa-ux-sigrh-concursos-back-icon {
+  width: 16px;
+  height: 16px;
+  flex-shrink: 0;
+}
+
+/* Formulario Area do Candidato */
+body.sigaa-ux-sigrh-concursos-active table.formulario {
+  width: 100% !important;
+  max-width: 640px !important;
+  margin: 0 auto !important;
+  border-collapse: separate !important;
+  border-spacing: 0 !important;
+  background: var(--sigaa-ux-surface) !important;
+  border: 1px solid var(--sigaa-ux-line) !important;
+  border-radius: var(--sigaa-ux-radius-lg) !important;
+  box-shadow: var(--sigaa-ux-shadow-sm) !important;
+  overflow: hidden;
+}
+
+body.sigaa-ux-sigrh-concursos-active table.formulario caption {
+  background: var(--sigaa-ux-brand-950) !important;
+  color: #ffffff !important;
+  font-size: var(--sigaa-ux-size-sm) !important;
+  font-weight: 700 !important;
+  text-transform: uppercase !important;
+  letter-spacing: 0.03em !important;
+  text-align: left !important;
+  padding: var(--sigaa-ux-space-3) var(--sigaa-ux-space-4) !important;
+}
+
+body.sigaa-ux-sigrh-concursos-active table.formulario tbody tr {
+  background: var(--sigaa-ux-surface) !important;
+}
+
+body.sigaa-ux-sigrh-concursos-active table.formulario tbody th {
+  width: 160px !important;
+  padding: var(--sigaa-ux-space-3) var(--sigaa-ux-space-4) !important;
+  border: 0 !important;
+  background: transparent !important;
+  color: var(--sigaa-ux-ink) !important;
+  font-size: var(--sigaa-ux-size-base) !important;
+  font-weight: 600 !important;
+  text-align: right !important;
+  vertical-align: middle !important;
+}
+
+body.sigaa-ux-sigrh-concursos-active table.formulario tbody td {
+  padding: var(--sigaa-ux-space-3) var(--sigaa-ux-space-4) var(--sigaa-ux-space-3) 0 !important;
+  border: 0 !important;
+  background: transparent !important;
+  vertical-align: middle !important;
+}
+
+body.sigaa-ux-sigrh-concursos-active table.formulario input[type="text"],
+body.sigaa-ux-sigrh-concursos-active table.formulario input[type="password"],
+body.sigaa-ux-sigrh-concursos-active table.formulario select,
+body.sigaa-ux-sigrh-concursos-active table.formulario input[type="file"] {
+  width: 100% !important;
+  min-height: 40px !important;
+  padding: var(--sigaa-ux-space-2) var(--sigaa-ux-space-3) !important;
+  border: 1px solid var(--sigaa-ux-line) !important;
+  border-radius: var(--sigaa-ux-radius-md) !important;
+  background: var(--sigaa-ux-surface) !important;
+  color: var(--sigaa-ux-ink) !important;
+  font-size: var(--sigaa-ux-size-base) !important;
+  box-sizing: border-box !important;
+}
+
+/* Cadastro de Candidato (subFormularios e controles especificos) */
+body.sigaa-ux-sigrh-concursos-cadastro-active table.formulario {
+  max-width: 960px !important;
+}
+
+body.sigaa-ux-sigrh-concursos-cadastro-active .infoAltRem {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: var(--sigaa-ux-space-2) var(--sigaa-ux-space-3);
+  background: var(--sigaa-ux-surface);
+  border: 1px solid var(--sigaa-ux-line);
+  border-radius: var(--sigaa-ux-radius-md);
+  color: var(--sigaa-ux-muted);
+  font-size: var(--sigaa-ux-size-sm);
+}
+
+body.sigaa-ux-sigrh-concursos-cadastro-active .sigaa-ux-sigrh-concursos-legend-icon {
+  width: 16px;
+  height: 16px;
+  color: var(--sigaa-ux-error);
+  flex-shrink: 0;
+}
+
+body.sigaa-ux-sigrh-concursos-cadastro-active table.formulario > tbody > tr > td {
+  padding: 0 !important;
+}
+
+body.sigaa-ux-sigrh-public-active.sigaa-ux-sigrh-concursos-cadastro-active #corpo table.subFormulario,
+body.sigaa-ux-sigrh-concursos-cadastro-active table.subFormulario {
+  width: 100% !important;
+  border-collapse: collapse !important;
+  border: 0 !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  background: transparent !important;
+  box-shadow: none !important;
+}
+
+body.sigaa-ux-sigrh-public-active.sigaa-ux-sigrh-concursos-cadastro-active #corpo table.subFormulario > caption,
+body.sigaa-ux-sigrh-concursos-cadastro-active table.subFormulario > caption {
+  display: block !important;
+  width: 100% !important;
+  margin: var(--sigaa-ux-space-3) 0 var(--sigaa-ux-space-2) !important;
+  background: var(--sigaa-ux-surface-soft) !important;
+  color: var(--sigaa-ux-brand-950) !important;
+  border: 1px solid var(--sigaa-ux-line) !important;
+  border-radius: var(--sigaa-ux-radius-md) !important;
+  font-size: var(--sigaa-ux-size-sm) !important;
+  font-weight: 700 !important;
+  padding: var(--sigaa-ux-space-2) var(--sigaa-ux-space-4) !important;
+  box-sizing: border-box !important;
+}
+
+body.sigaa-ux-sigrh-concursos-cadastro-active .sigaa-ux-sigrh-concursos-inline-field {
+  display: flex !important;
+  align-items: center !important;
+  gap: var(--sigaa-ux-space-2) !important;
+  width: 100% !important;
+  min-width: 0 !important;
+}
+
+body.sigaa-ux-sigrh-concursos-cadastro-active .sigaa-ux-sigrh-concursos-inline-field > input {
+  flex: 1 1 auto !important;
+  min-width: 0 !important;
+  width: auto !important;
+}
+
+body.sigaa-ux-sigrh-concursos-cadastro-active table.subFormulario tbody th {
+  width: 170px !important;
+  white-space: normal !important;
+}
+
+body.sigaa-ux-sigrh-concursos-cadastro-active table.subFormulario tbody td {
+  padding: var(--sigaa-ux-space-2) var(--sigaa-ux-space-4) var(--sigaa-ux-space-2) 0 !important;
+}
+
+body.sigaa-ux-sigrh-concursos-cadastro-active .sigaa-ux-sigrh-concursos-help-icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 32px;
+  height: 32px;
+  flex-shrink: 0;
+  border-radius: var(--sigaa-ux-radius-sm);
+  color: var(--sigaa-ux-brand-950);
+  cursor: help;
+}
+
+body.sigaa-ux-sigrh-concursos-cadastro-active .sigaa-ux-sigrh-concursos-help-svg,
+body.sigaa-ux-sigrh-concursos-cadastro-active .sigaa-ux-sigrh-concursos-cep-svg,
+body.sigaa-ux-sigrh-concursos-cadastro-active .sigaa-ux-sigrh-concursos-cal-svg {
+  width: 16px;
+  height: 16px;
+}
+
+body.sigaa-ux-sigrh-concursos-cadastro-active .sigaa-ux-sigrh-concursos-cep-btn,
+body.sigaa-ux-sigrh-concursos-cadastro-active .sigaa-ux-sigrh-concursos-cal-btn {
+  display: inline-flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  width: 40px !important;
+  height: 40px !important;
+  flex-shrink: 0 !important;
+  margin: 0 !important;
+  border: 1px solid var(--sigaa-ux-line) !important;
+  border-radius: var(--sigaa-ux-radius-md) !important;
+  background: var(--sigaa-ux-surface-soft) !important;
+  color: var(--sigaa-ux-brand-950) !important;
+  cursor: pointer !important;
+}
+
+body.sigaa-ux-sigrh-concursos-cadastro-active .sigaa-ux-sigrh-concursos-cep-btn:hover,
+body.sigaa-ux-sigrh-concursos-cadastro-active .sigaa-ux-sigrh-concursos-cal-btn:hover {
+  background: var(--sigaa-ux-brand-50) !important;
+  border-color: var(--sigaa-ux-brand-950) !important;
+}
+
+body.sigaa-ux-sigrh-concursos-cadastro-active input[id="cep"],
+body.sigaa-ux-sigrh-concursos-cadastro-active input[id="form:dataNascimento"],
+body.sigaa-ux-sigrh-concursos-cadastro-active input[id="form:dataExpedicao"] {
+  width: calc(100% - 50px) !important;
+  display: inline-block !important;
+}
+
+body.sigaa-ux-sigrh-concursos-cadastro-active .sigaa-ux-sigrh-concursos-phone-cell input[maxlength="2"] {
+  width: 56px !important;
+  display: inline-block !important;
+  text-align: center;
+}
+
+body.sigaa-ux-sigrh-concursos-cadastro-active .sigaa-ux-sigrh-concursos-phone-cell input:not([maxlength="2"]) {
+  width: calc(100% - 76px) !important;
+  display: inline-block !important;
+}
+
+body.sigaa-ux-sigrh-concursos-cadastro-active .info {
+  display: block;
+  margin-top: var(--sigaa-ux-space-1);
+  font-size: var(--sigaa-ux-size-xs);
+  color: var(--sigaa-ux-muted);
+}
+
+body.sigaa-ux-sigrh-concursos-active table.formulario tfoot td {
+  padding: var(--sigaa-ux-space-3) var(--sigaa-ux-space-4) var(--sigaa-ux-space-4) !important;
+  border: 0 !important;
+  background: transparent !important;
+  text-align: center !important;
+}
+
+body.sigaa-ux-sigrh-concursos-active table.formulario tfoot input[type="submit"] {
+  min-height: 40px !important;
+  padding: 0 var(--sigaa-ux-space-5) !important;
+  margin: 0 var(--sigaa-ux-space-2) !important;
+  border-radius: var(--sigaa-ux-radius-md) !important;
+  font-size: var(--sigaa-ux-size-base) !important;
+  font-weight: 600 !important;
+  cursor: pointer !important;
+}
+
+body.sigaa-ux-sigrh-concursos-active table.formulario tfoot .sigaa-ux-btn-primary {
+  background: var(--sigaa-ux-brand-950) !important;
+  border: 1px solid var(--sigaa-ux-brand-950) !important;
+  color: #ffffff !important;
+}
+
+body.sigaa-ux-sigrh-concursos-active table.formulario tfoot .sigaa-ux-btn-primary:hover {
+  background: var(--sigaa-ux-brand-900) !important;
+}
+
+body.sigaa-ux-sigrh-concursos-active table.formulario tfoot .sigaa-ux-btn-secondary {
+  background: var(--sigaa-ux-surface-soft) !important;
+  border: 1px solid var(--sigaa-ux-line) !important;
+  color: var(--sigaa-ux-ink) !important;
+}
+
+body.sigaa-ux-sigrh-concursos-active table.formulario tfoot .sigaa-ux-btn-secondary:hover {
+  background: var(--sigaa-ux-line) !important;
+}
+
+/* Links auxiliares (Cadastro / Recuperar senha) */
+body.sigaa-ux-sigrh-concursos-active .sigaa-ux-sigrh-concursos-links-table {
+  width: 100% !important;
+  max-width: 640px !important;
+  margin: 0 auto !important;
+  border: 0 !important;
+  background: transparent !important;
+}
+
+body.sigaa-ux-sigrh-concursos-active .sigaa-ux-sigrh-concursos-links-table tr {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: var(--sigaa-ux-space-3);
+}
+
+body.sigaa-ux-sigrh-concursos-active .sigaa-ux-sigrh-concursos-links-table td {
+  padding: 0 !important;
+  border: 0 !important;
+  background: transparent !important;
+}
+
+body.sigaa-ux-sigrh-concursos-active .sigaa-ux-sigrh-concursos-aux-link {
+  display: flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  gap: 8px !important;
+  min-height: 42px !important;
+  padding: var(--sigaa-ux-space-2) var(--sigaa-ux-space-3) !important;
+  background: var(--sigaa-ux-surface) !important;
+  border: 1px solid var(--sigaa-ux-line) !important;
+  border-radius: var(--sigaa-ux-radius-md) !important;
+  color: var(--sigaa-ux-brand-950) !important;
+  font-size: var(--sigaa-ux-size-sm) !important;
+  font-weight: 600 !important;
+  text-decoration: none !important;
+  box-shadow: var(--sigaa-ux-shadow-sm) !important;
+  transition: background 0.15s ease, border-color 0.15s ease !important;
+}
+
+body.sigaa-ux-sigrh-concursos-active .sigaa-ux-sigrh-concursos-aux-link:hover {
+  background: var(--sigaa-ux-brand-50) !important;
+  border-color: var(--sigaa-ux-brand-950) !important;
+}
+
+body.sigaa-ux-sigrh-concursos-active .sigaa-ux-sigrh-concursos-aux-icon {
+  width: 16px;
+  height: 16px;
+  flex-shrink: 0;
+}
+
+body.sigaa-ux-sigrh-concursos-active .obrigatorio {
+  background-image: none !important;
+  padding-right: 0 !important;
+}
+
+body.sigaa-ux-sigrh-concursos-active table.formulario tbody th.obrigatorio::after {
+  content: " *";
+  color: var(--sigaa-ux-error);
+  font-weight: 700;
+}
+
+body.sigaa-ux-sigrh-concursos-active .sigaa-ux-sigrh-concursos-required-note {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  text-align: center;
+  font-size: var(--sigaa-ux-size-sm);
+  color: var(--sigaa-ux-muted);
+}
+
+body.sigaa-ux-sigrh-concursos-active .sigaa-ux-sigrh-concursos-required-note .obrigatorio {
+  display: inline-block;
+  width: auto !important;
+  height: auto !important;
+  background: none !important;
+}
+
+body.sigaa-ux-sigrh-concursos-active .sigaa-ux-sigrh-concursos-required-note .obrigatorio::before {
+  content: "*";
+  color: var(--sigaa-ux-error);
+  font-weight: 700;
+  font-size: var(--sigaa-ux-size-md);
+  line-height: 1;
+}
+
+/* ==========================================================================
+   Modo Escuro (Dark)
+   ========================================================================== */
+html[data-sigaa-ux-theme="dark"] body.sigaa-ux-sigrh-concursos-active .sigaa-ux-sigrh-concursos-empty,
+html[data-sigaa-ux-theme="dark"] body.sigaa-ux-sigrh-concursos-active .sigaa-ux-sigrh-concursos-back-btn,
+html[data-sigaa-ux-theme="dark"] body.sigaa-ux-sigrh-concursos-active table.formulario,
+html[data-sigaa-ux-theme="dark"] body.sigaa-ux-sigrh-concursos-active table.formulario tbody tr,
+html[data-sigaa-ux-theme="dark"] body.sigaa-ux-sigrh-concursos-active .sigaa-ux-sigrh-concursos-aux-link {
+  background: var(--sigaa-ux-surface) !important;
+  border-color: var(--sigaa-ux-line) !important;
+  color: var(--sigaa-ux-ink) !important;
+}
+
+html[data-sigaa-ux-theme="dark"] body.sigaa-ux-sigrh-concursos-active .sigaa-ux-sigrh-concursos-empty-icon {
+  background: var(--sigaa-ux-surface-soft) !important;
+  color: #ffffff !important;
+}
+
+html[data-sigaa-ux-theme="dark"] body.sigaa-ux-sigrh-concursos-active .sigaa-ux-sigrh-concursos-back-btn:hover,
+html[data-sigaa-ux-theme="dark"] body.sigaa-ux-sigrh-concursos-active .sigaa-ux-sigrh-concursos-aux-link:hover {
+  background: var(--sigaa-ux-surface-soft) !important;
+  border-color: var(--sigaa-ux-brand-500) !important;
+  color: #ffffff !important;
+}
+
+html[data-sigaa-ux-theme="dark"] body.sigaa-ux-sigrh-concursos-active .sigaa-ux-sigrh-concursos-aux-icon,
+html[data-sigaa-ux-theme="dark"] body.sigaa-ux-sigrh-concursos-active .sigaa-ux-sigrh-concursos-back-icon,
+html[data-sigaa-ux-theme="dark"] body.sigaa-ux-sigrh-concursos-cadastro-active .sigaa-ux-sigrh-concursos-help-icon,
+html[data-sigaa-ux-theme="dark"] body.sigaa-ux-sigrh-concursos-cadastro-active .sigaa-ux-sigrh-concursos-cep-btn,
+html[data-sigaa-ux-theme="dark"] body.sigaa-ux-sigrh-concursos-cadastro-active .sigaa-ux-sigrh-concursos-cal-btn {
+  color: #ffffff !important;
+}
+
+html[data-sigaa-ux-theme="dark"] body.sigaa-ux-sigrh-concursos-cadastro-active .infoAltRem,
+html[data-sigaa-ux-theme="dark"] body.sigaa-ux-sigrh-public-active.sigaa-ux-sigrh-concursos-cadastro-active #corpo table.subFormulario > caption,
+html[data-sigaa-ux-theme="dark"] body.sigaa-ux-sigrh-concursos-cadastro-active table.subFormulario > caption,
+html[data-sigaa-ux-theme="dark"] body.sigaa-ux-sigrh-concursos-cadastro-active .sigaa-ux-sigrh-concursos-cep-btn,
+html[data-sigaa-ux-theme="dark"] body.sigaa-ux-sigrh-concursos-cadastro-active .sigaa-ux-sigrh-concursos-cal-btn {
+  background: var(--sigaa-ux-surface-soft) !important;
+  border-color: var(--sigaa-ux-line) !important;
+  color: #ffffff !important;
+}
+
+/* ==========================================================================
+   Alto Contraste (High Contrast)
+   ========================================================================== */
+html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-sigrh-concursos-active .sigaa-ux-sigrh-concursos-empty,
+html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-sigrh-concursos-active .sigaa-ux-sigrh-concursos-back-btn,
+html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-sigrh-concursos-active table.formulario,
+html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-sigrh-concursos-active table.formulario caption,
+html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-sigrh-concursos-active table.formulario tbody tr,
+html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-sigrh-concursos-active .sigaa-ux-sigrh-concursos-aux-link {
+  background: #000000 !important;
+  border: 1px solid #ffffff !important;
+  color: #ffffff !important;
+}
+
+html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-sigrh-concursos-active .sigaa-ux-sigrh-concursos-aux-link {
+  color: #ffd60a !important;
+}
+
+html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-sigrh-concursos-active .sigaa-ux-sigrh-concursos-empty-icon,
+html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-sigrh-concursos-active .sigaa-ux-sigrh-concursos-aux-icon,
+html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-sigrh-concursos-active .sigaa-ux-sigrh-concursos-back-icon,
+html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-sigrh-concursos-cadastro-active .infoAltRem,
+html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-sigrh-concursos-cadastro-active table.subFormulario caption,
+html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-sigrh-concursos-cadastro-active .sigaa-ux-sigrh-concursos-help-icon,
+html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-sigrh-concursos-cadastro-active .sigaa-ux-sigrh-concursos-cep-btn,
+html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-sigrh-concursos-cadastro-active .sigaa-ux-sigrh-concursos-cal-btn {
+  background: #000000 !important;
+  border-color: #ffffff !important;
+  color: #ffffff !important;
+}
+
+html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-sigrh-concursos-active table.formulario tfoot .sigaa-ux-btn-primary {
+  background: #ffd60a !important;
+  border-color: #ffd60a !important;
+  color: #000000 !important;
+}
+
+/* ==========================================================================
+   Responsividade Mobile (<= 768px)
+   ========================================================================== */
+@media (max-width: 768px) {
+  body.sigaa-ux-sigrh-public-active.sigaa-ux-sigrh-concursos-active #corpo .sigaa-ux-sigrh-concursos-back-btn,
+  body.sigaa-ux-sigrh-concursos-active .sigaa-ux-sigrh-concursos-back-btn {
+    width: 100% !important;
+    min-height: 44px !important;
+  }
+
+  body.sigaa-ux-sigrh-public-active.sigaa-ux-sigrh-concursos-active #corpo table.formulario tbody tr,
+  body.sigaa-ux-sigrh-concursos-active table.formulario tbody tr {
+    display: flex !important;
+    flex-direction: column !important;
+    padding: 0 var(--sigaa-ux-space-4) !important;
+  }
+
+  body.sigaa-ux-sigrh-public-active.sigaa-ux-sigrh-concursos-active #corpo table.formulario tbody th,
+  body.sigaa-ux-sigrh-concursos-active table.formulario tbody th {
+    width: 100% !important;
+    text-align: left !important;
+    padding: var(--sigaa-ux-space-3) 0 var(--sigaa-ux-space-1) !important;
+  }
+
+  body.sigaa-ux-sigrh-public-active.sigaa-ux-sigrh-concursos-active #corpo table.formulario tbody td,
+  body.sigaa-ux-sigrh-concursos-active table.formulario tbody td {
+    width: 100% !important;
+    padding: 0 0 var(--sigaa-ux-space-2) !important;
+  }
+
+  body.sigaa-ux-sigrh-public-active.sigaa-ux-sigrh-concursos-active #corpo table.formulario tfoot td,
+  body.sigaa-ux-sigrh-concursos-active table.formulario tfoot td {
+    display: flex !important;
+    flex-direction: column !important;
+    align-items: stretch !important;
+    gap: var(--sigaa-ux-space-2) !important;
+    padding: var(--sigaa-ux-space-3) var(--sigaa-ux-space-4) var(--sigaa-ux-space-4) !important;
+  }
+
+  body.sigaa-ux-sigrh-public-active.sigaa-ux-sigrh-concursos-active #corpo table.formulario tfoot input[type="submit"],
+  body.sigaa-ux-sigrh-concursos-active table.formulario tfoot input[type="submit"] {
+    display: block !important;
+    width: 100% !important;
+    min-height: 44px !important;
+    margin: 0 !important;
+    box-sizing: border-box !important;
+  }
+
+  body.sigaa-ux-sigrh-public-active.sigaa-ux-sigrh-concursos-active #corpo .sigaa-ux-sigrh-concursos-links-table tr,
+  body.sigaa-ux-sigrh-concursos-active .sigaa-ux-sigrh-concursos-links-table tr {
+    grid-template-columns: 1fr !important;
+  }
+
+  body.sigaa-ux-sigrh-public-active.sigaa-ux-sigrh-concursos-active #corpo .sigaa-ux-sigrh-concursos-aux-link,
+  body.sigaa-ux-sigrh-concursos-active .sigaa-ux-sigrh-concursos-aux-link {
+    min-height: 44px !important;
+  }
+}
