@@ -1,0 +1,92 @@
+/* SIGAA MAIS — SIPAC Público · Menu Licitações (#p-comunicados) */
+
+body.sigaa-ux-sipac-public-active #opcoes-modulo #p-comunicados > form {
+  display: grid !important;
+  grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+  gap: var(--sigaa-ux-space-5) !important;
+  align-items: start !important;
+}
+
+body.sigaa-ux-sipac-public-active #opcoes-modulo #p-comunicados > form.sigaa-ux-sipac-pub-single-col {
+  grid-template-columns: minmax(0, 1fr) !important;
+}
+
+body.sigaa-ux-sipac-public-active #corpo #opcoes-modulo #p-comunicados dl.editais,
+body.sigaa-ux-sipac-public-active #corpo #opcoes-modulo #p-comunicados dl.comunicados {
+  margin: 0 !important;
+  padding: 0 !important;
+  overflow: visible !important;
+}
+
+body.sigaa-ux-sipac-public-active #corpo #opcoes-modulo #p-comunicados dl.editais {
+  padding-right: var(--sigaa-ux-space-5) !important;
+  border-right: 1px solid var(--sigaa-ux-line) !important;
+}
+
+body.sigaa-ux-sipac-public-active #corpo #opcoes-modulo #p-comunicados > form.sigaa-ux-sipac-pub-single-col dl.editais {
+  padding-right: 0 !important;
+  border-right: 0 !important;
+}
+
+body.sigaa-ux-sipac-public-active #corpo #opcoes-modulo #p-comunicados > form.sigaa-ux-sipac-pub-single-col dl.comunicados {
+  display: none !important;
+}
+
+body.sigaa-ux-sipac-public-active #corpo #opcoes-modulo #p-comunicados div.editais,
+body.sigaa-ux-sipac-public-active #corpo #opcoes-modulo #p-comunicados div.comunicados {
+  padding: 0 !important;
+  border-bottom: 0 !important;
+  overflow: visible !important;
+}
+
+body.sigaa-ux-sipac-public-active #opcoes-modulo .painel a.sigaa-ux-sipac-pub-action-btn {
+  display: inline-flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  gap: 8px !important;
+  min-height: 38px !important;
+  padding: 8px 16px !important;
+  border: 1px solid var(--sigaa-ux-brand-950) !important;
+  border-radius: var(--sigaa-ux-radius-md) !important;
+  background: var(--sigaa-ux-brand-950) !important;
+  color: #ffffff !important;
+  font-family: var(--sigaa-ux-font) !important;
+  font-size: var(--sigaa-ux-size-base) !important;
+  font-weight: 600 !important;
+  line-height: 1.25 !important;
+  text-decoration: none !important;
+  box-sizing: border-box !important;
+  transition: background-color 0.15s ease, border-color 0.15s ease !important;
+}
+
+body.sigaa-ux-sipac-public-active #opcoes-modulo .painel a.sigaa-ux-sipac-pub-action-btn:hover {
+  background: var(--sigaa-ux-brand-900) !important;
+  border-color: var(--sigaa-ux-brand-900) !important;
+  color: #ffffff !important;
+  text-decoration: none !important;
+}
+
+html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-sipac-public-active #opcoes-modulo .painel a.sigaa-ux-sipac-pub-action-btn {
+  background: #ffd60a !important;
+  border-color: #ffd60a !important;
+  color: #000000 !important;
+}
+
+html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-sipac-public-active #opcoes-modulo .painel a.sigaa-ux-sipac-pub-action-btn:hover {
+  background: #ffffff !important;
+  border-color: #ffffff !important;
+  color: #000000 !important;
+}
+
+@media (max-width: 768px) {
+  body.sigaa-ux-sipac-public-active #opcoes-modulo #p-comunicados > form {
+    grid-template-columns: minmax(0, 1fr) !important;
+  }
+
+  body.sigaa-ux-sipac-public-active #corpo #opcoes-modulo #p-comunicados dl.editais {
+    padding-right: 0 !important;
+    padding-bottom: var(--sigaa-ux-space-4) !important;
+    border-right: 0 !important;
+    border-bottom: 1px solid var(--sigaa-ux-line) !important;
+  }
+}

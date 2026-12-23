@@ -1,0 +1,52 @@
+/* SIGAA MAIS — SIPAC Público · Menu Certidões (#p-certidoes e subpágina de Certidões) */
+
+body.sigaa-ux-sipac-public-active #opcoes-modulo #p-certidoes .opcao {
+  padding-top: 0 !important;
+  border-bottom: 0 !important;
+}
+
+body.sigaa-ux-sipac-public-active #corpo .sigaa-ux-sipac-pub-cert-empty {
+  display: flex !important;
+  flex-direction: column !important;
+  align-items: center !important;
+  justify-content: center !important;
+  gap: 10px !important;
+  width: 100% !important;
+  margin: var(--sigaa-ux-space-4) 0 0 !important;
+  padding: var(--sigaa-ux-space-6) var(--sigaa-ux-space-4) !important;
+  border: 1px solid var(--sigaa-ux-line) !important;
+  border-radius: var(--sigaa-ux-radius-lg) !important;
+  background: var(--sigaa-ux-surface) !important;
+  color: var(--sigaa-ux-muted) !important;
+  font-size: var(--sigaa-ux-size-base) !important;
+  font-weight: 600 !important;
+  text-align: center !important;
+  box-shadow: var(--sigaa-ux-shadow-sm) !important;
+  box-sizing: border-box !important;
+}
+
+body.sigaa-ux-sipac-public-active #corpo .sigaa-ux-sipac-pub-cert-empty svg {
+  width: 28px !important;
+  height: 28px !important;
+  color: var(--sigaa-ux-brand-950) !important;
+}
+
+html[data-sigaa-ux-theme="dark"] body.sigaa-ux-sipac-public-active #corpo .sigaa-ux-sipac-pub-cert-empty {
+  background: var(--sigaa-ux-surface) !important;
+  border-color: var(--sigaa-ux-line) !important;
+  color: #f2f3f5 !important;
+}
+
+html[data-sigaa-ux-theme="dark"] body.sigaa-ux-sipac-public-active #corpo .sigaa-ux-sipac-pub-cert-empty svg {
+  color: #ffffff !important;
+}
+
+html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-sipac-public-active #corpo .sigaa-ux-sipac-pub-cert-empty {
+  background: #000000 !important;
+  border-color: #ffffff !important;
+  color: #ffffff !important;
+}
+
+html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-sipac-public-active #corpo .sigaa-ux-sipac-pub-cert-empty svg {
+  color: #ffffff !important;
+}

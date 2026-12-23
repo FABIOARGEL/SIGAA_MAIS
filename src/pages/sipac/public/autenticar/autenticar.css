@@ -1,0 +1,319 @@
+/* SIGAA MAIS — SIPAC Público · Menu Autenticar Documentos (#p-documentos e /autenticidade/) */
+
+body.sigaa-ux-sipac-public-active #opcoes-modulo #p-documentos .opcao {
+  padding-top: 0 !important;
+  border-bottom: 0 !important;
+}
+
+body.sigaa-ux-sipac-public-active #corpo #operacoes-subsistema.sigaa-ux-sipac-pub-auth-ops {
+  margin: 0 !important;
+  padding: 0 !important;
+}
+
+body.sigaa-ux-sipac-public-active #corpo #operacoes-subsistema.sigaa-ux-sipac-pub-auth-ops > ul {
+  display: grid !important;
+  grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+  gap: var(--sigaa-ux-space-4) !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  list-style: none !important;
+}
+
+body.sigaa-ux-sipac-public-active #corpo #operacoes-subsistema.sigaa-ux-sipac-pub-auth-ops > ul > li {
+  float: none !important;
+  width: 100% !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  list-style: none !important;
+  border: 1px solid var(--sigaa-ux-line) !important;
+  border-radius: var(--sigaa-ux-radius-lg) !important;
+  background: var(--sigaa-ux-surface) !important;
+  box-shadow: var(--sigaa-ux-shadow-sm) !important;
+  overflow: hidden !important;
+  box-sizing: border-box !important;
+}
+
+body.sigaa-ux-sipac-public-active #corpo #operacoes-subsistema.sigaa-ux-sipac-pub-auth-ops > ul > li > h2 {
+  margin: 0 !important;
+  padding: 12px 16px !important;
+  border: 0 !important;
+  background: var(--sigaa-ux-brand-950) !important;
+  color: #ffffff !important;
+  font-size: var(--sigaa-ux-size-base) !important;
+  font-weight: 700 !important;
+  line-height: 1.3 !important;
+  text-transform: uppercase !important;
+  letter-spacing: 0.03em !important;
+}
+
+body.sigaa-ux-sipac-public-active #corpo #operacoes-subsistema.sigaa-ux-sipac-pub-auth-ops ul ul {
+  display: flex !important;
+  flex-direction: column !important;
+  gap: 8px !important;
+  margin: 0 !important;
+  padding: var(--sigaa-ux-space-4) !important;
+  border: 0 !important;
+  background: transparent !important;
+  background-image: none !important;
+  box-shadow: none !important;
+  list-style: none !important;
+}
+
+body.sigaa-ux-sipac-public-active #corpo #operacoes-subsistema.sigaa-ux-sipac-pub-auth-ops ul ul li {
+  float: none !important;
+  width: 100% !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  border: 0 !important;
+  background: transparent !important;
+  background-image: none !important;
+  box-shadow: none !important;
+  list-style: none !important;
+}
+
+body.sigaa-ux-sipac-public-active #corpo #operacoes-subsistema.sigaa-ux-sipac-pub-auth-ops li::before,
+body.sigaa-ux-sipac-public-active #corpo #operacoes-subsistema.sigaa-ux-sipac-pub-auth-ops li::after,
+body.sigaa-ux-sipac-public-active #corpo #operacoes-subsistema.sigaa-ux-sipac-pub-auth-ops a.sigaa-ux-sipac-pub-auth-btn::before,
+body.sigaa-ux-sipac-public-active #corpo #operacoes-subsistema.sigaa-ux-sipac-pub-auth-ops a.sigaa-ux-sipac-pub-auth-btn::after {
+  content: none !important;
+  display: none !important;
+}
+
+body.sigaa-ux-sipac-public-active #corpo #operacoes-subsistema.sigaa-ux-sipac-pub-auth-ops a.sigaa-ux-sipac-pub-auth-btn {
+  display: inline-flex !important;
+  align-items: center !important;
+  justify-content: flex-start !important;
+  gap: 8px !important;
+  width: 100% !important;
+  min-height: 40px !important;
+  padding: 8px 14px !important;
+  border: 1px solid var(--sigaa-ux-line) !important;
+  border-radius: var(--sigaa-ux-radius-md) !important;
+  background: var(--sigaa-ux-surface-soft) !important;
+  background-image: none !important;
+  color: var(--sigaa-ux-ink) !important;
+  font-size: var(--sigaa-ux-size-base) !important;
+  font-weight: 600 !important;
+  line-height: 1.25 !important;
+  text-decoration: none !important;
+  overflow: hidden !important;
+  box-sizing: border-box !important;
+  transition: background-color 0.15s ease, border-color 0.15s ease !important;
+}
+
+body.sigaa-ux-sipac-public-active #corpo #operacoes-subsistema.sigaa-ux-sipac-pub-auth-ops a.sigaa-ux-sipac-pub-auth-btn:hover {
+  background: var(--sigaa-ux-brand-50) !important;
+  border-color: var(--sigaa-ux-brand-950) !important;
+  color: var(--sigaa-ux-brand-950) !important;
+  text-decoration: none !important;
+}
+
+body.sigaa-ux-sipac-public-active #corpo #operacoes-subsistema.sigaa-ux-sipac-pub-auth-ops a.sigaa-ux-sipac-pub-auth-btn svg {
+  width: 16px !important;
+  height: 16px !important;
+  flex-shrink: 0 !important;
+  color: var(--sigaa-ux-brand-950) !important;
+}
+
+html[data-sigaa-ux-theme="dark"] body.sigaa-ux-sipac-public-active #corpo #operacoes-subsistema.sigaa-ux-sipac-pub-auth-ops > ul > li {
+  background: var(--sigaa-ux-surface) !important;
+  border-color: var(--sigaa-ux-line) !important;
+}
+
+html[data-sigaa-ux-theme="dark"] body.sigaa-ux-sipac-public-active #corpo #operacoes-subsistema.sigaa-ux-sipac-pub-auth-ops a.sigaa-ux-sipac-pub-auth-btn {
+  background: var(--sigaa-ux-surface-soft) !important;
+  border-color: var(--sigaa-ux-line) !important;
+  color: #ffffff !important;
+  text-decoration: none !important;
+}
+
+html[data-sigaa-ux-theme="dark"] body.sigaa-ux-sipac-public-active #corpo #operacoes-subsistema.sigaa-ux-sipac-pub-auth-ops a.sigaa-ux-sipac-pub-auth-btn:hover {
+  background: #383a40 !important;
+  border-color: var(--sigaa-ux-brand-500) !important;
+  color: #ffffff !important;
+  text-decoration: none !important;
+}
+
+html[data-sigaa-ux-theme="dark"] body.sigaa-ux-sipac-public-active #corpo #operacoes-subsistema.sigaa-ux-sipac-pub-auth-ops a.sigaa-ux-sipac-pub-auth-btn svg {
+  color: #ffffff !important;
+}
+
+html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-sipac-public-active #corpo #operacoes-subsistema.sigaa-ux-sipac-pub-auth-ops > ul > li,
+html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-sipac-public-active #corpo #operacoes-subsistema.sigaa-ux-sipac-pub-auth-ops > ul > li > h2,
+html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-sipac-public-active #corpo #operacoes-subsistema.sigaa-ux-sipac-pub-auth-ops a.sigaa-ux-sipac-pub-auth-btn {
+  background: #000000 !important;
+  border-color: #ffffff !important;
+  color: #ffffff !important;
+  text-decoration: none !important;
+}
+
+html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-sipac-public-active #corpo #operacoes-subsistema.sigaa-ux-sipac-pub-auth-ops a.sigaa-ux-sipac-pub-auth-btn:hover {
+  background: #ffd60a !important;
+  border-color: #ffd60a !important;
+  color: #000000 !important;
+}
+
+html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-sipac-public-active #corpo #operacoes-subsistema.sigaa-ux-sipac-pub-auth-ops a.sigaa-ux-sipac-pub-auth-btn svg {
+  color: #ffffff !important;
+}
+
+html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-sipac-public-active #corpo #operacoes-subsistema.sigaa-ux-sipac-pub-auth-ops a.sigaa-ux-sipac-pub-auth-btn:hover svg {
+  color: #000000 !important;
+}
+
+/* Formulários de Validação (form.jsf e form_autentica_declaracao_pagamento.jsf) */
+body.sigaa-ux-sipac-public-active #corpo table.sigaa-ux-sipac-pub-auth-form tbody th {
+  width: 250px !important;
+  padding: 10px 12px 10px 18px !important;
+  background-image: none !important;
+}
+
+body.sigaa-ux-sipac-public-active #corpo table.sigaa-ux-sipac-pub-auth-form tbody td {
+  min-width: 0 !important;
+  padding: 10px 18px 10px 12px !important;
+}
+
+body.sigaa-ux-sipac-public-active #corpo table.sigaa-ux-sipac-pub-auth-form tbody tr:first-child :is(th, td) {
+  padding-top: 16px !important;
+}
+
+body.sigaa-ux-sipac-public-active #corpo table.sigaa-ux-sipac-pub-auth-form tbody tr:last-child :is(th, td) {
+  padding-bottom: 16px !important;
+}
+
+body.sigaa-ux-sipac-public-active #corpo table.sigaa-ux-sipac-pub-auth-form tbody th:is(.required, .obrigatorio)::after {
+  content: " *" !important;
+  color: var(--sigaa-ux-error) !important;
+  font-weight: 700 !important;
+}
+
+body.sigaa-ux-sipac-public-active #corpo table.sigaa-ux-sipac-pub-auth-form select {
+  width: auto !important;
+  min-width: 120px !important;
+  max-width: 100% !important;
+}
+
+body.sigaa-ux-sipac-public-active #corpo table.sigaa-ux-sipac-pub-auth-form select[id$=":tipo_documento"] {
+  width: 100% !important;
+  max-width: 560px !important;
+}
+
+body.sigaa-ux-sipac-public-active #corpo table.sigaa-ux-sipac-pub-auth-form input[type="text"]:not(.sigaa-ux-sipac-pub-date-text):not([id$=":ano_documento"]):not([id$=":captcha"]) {
+  min-width: 240px !important;
+}
+
+body.sigaa-ux-sipac-public-active #corpo table.sigaa-ux-sipac-pub-auth-form .sigaa-ux-sipac-pub-field-hint {
+  margin: 6px 0 0 !important;
+  color: var(--sigaa-ux-muted) !important;
+  font-size: var(--sigaa-ux-size-sm) !important;
+  font-weight: 400 !important;
+  line-height: 1.4 !important;
+}
+
+body.sigaa-ux-sipac-public-active #corpo table.sigaa-ux-sipac-pub-auth-form .sigaa-ux-sipac-pub-captcha-wrap {
+  display: flex !important;
+  flex-wrap: wrap !important;
+  align-items: center !important;
+  gap: 12px !important;
+}
+
+body.sigaa-ux-sipac-public-active #corpo table.sigaa-ux-sipac-pub-auth-form .sigaa-ux-sipac-pub-captcha-wrap input {
+  width: 150px !important;
+}
+
+body.sigaa-ux-sipac-public-active #corpo table.sigaa-ux-sipac-pub-auth-form #imagem {
+  display: inline-block !important;
+  max-width: 100% !important;
+  height: auto !important;
+  padding: 4px !important;
+  border: 1px solid var(--sigaa-ux-line) !important;
+  border-radius: var(--sigaa-ux-radius-md) !important;
+  background: #ffffff !important;
+  vertical-align: middle !important;
+}
+
+body.sigaa-ux-sipac-public-active #corpo .sigaa-ux-sipac-pub-required-note {
+  display: flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  gap: 6px !important;
+  margin: var(--sigaa-ux-space-3) 0 0 !important;
+  color: var(--sigaa-ux-muted) !important;
+  font-size: var(--sigaa-ux-size-sm) !important;
+  font-weight: 600 !important;
+  text-align: center !important;
+}
+
+body.sigaa-ux-sipac-public-active #corpo .sigaa-ux-sipac-pub-required-mark {
+  color: var(--sigaa-ux-error) !important;
+  font-size: var(--sigaa-ux-size-md) !important;
+  font-weight: 700 !important;
+  line-height: 1 !important;
+}
+
+html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-sipac-public-active #corpo table.sigaa-ux-sipac-pub-auth-form tbody th:is(.required, .obrigatorio)::after,
+html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-sipac-public-active #corpo .sigaa-ux-sipac-pub-required-mark {
+  color: #ffd60a !important;
+}
+
+html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-sipac-public-active #corpo .sigaa-ux-sipac-pub-required-note,
+html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-sipac-public-active #corpo table.sigaa-ux-sipac-pub-auth-form .sigaa-ux-sipac-pub-field-hint {
+  color: #ffffff !important;
+}
+
+@media (max-width: 768px) {
+  body.sigaa-ux-sipac-public-active #corpo #operacoes-subsistema.sigaa-ux-sipac-pub-auth-ops > ul {
+    grid-template-columns: minmax(0, 1fr) !important;
+  }
+
+  body.sigaa-ux-sipac-public-active #corpo #operacoes-subsistema.sigaa-ux-sipac-pub-auth-ops a.sigaa-ux-sipac-pub-auth-btn {
+    min-height: 44px !important;
+  }
+
+  body.sigaa-ux-sipac-public-active #corpo form table.formulario.sigaa-ux-sipac-pub-auth-form tbody th {
+    width: 100% !important;
+    padding: 10px 16px 4px !important;
+  }
+
+  body.sigaa-ux-sipac-public-active #corpo form table.formulario.sigaa-ux-sipac-pub-auth-form tbody td {
+    width: 100% !important;
+    padding: 0 16px 12px !important;
+  }
+
+  body.sigaa-ux-sipac-public-active #corpo form table.formulario.sigaa-ux-sipac-pub-auth-form tbody tr:first-child th {
+    padding-top: 16px !important;
+  }
+
+  body.sigaa-ux-sipac-public-active #corpo form table.formulario.sigaa-ux-sipac-pub-auth-form tbody tr:first-child td {
+    padding-top: 0 !important;
+  }
+
+  body.sigaa-ux-sipac-public-active #corpo form table.formulario.sigaa-ux-sipac-pub-auth-form tbody tr:last-child td {
+    padding-bottom: 16px !important;
+  }
+
+  body.sigaa-ux-sipac-public-active #corpo form table.formulario.sigaa-ux-sipac-pub-auth-form select,
+  body.sigaa-ux-sipac-public-active #corpo form table.formulario.sigaa-ux-sipac-pub-auth-form select[id$=":tipo_documento"],
+  body.sigaa-ux-sipac-public-active #corpo form table.formulario.sigaa-ux-sipac-pub-auth-form input[type="text"]:not(.sigaa-ux-sipac-pub-date-text) {
+    width: 100% !important;
+    min-width: 0 !important;
+    max-width: 100% !important;
+  }
+
+  body.sigaa-ux-sipac-public-active #corpo form table.formulario.sigaa-ux-sipac-pub-auth-form input.sigaa-ux-sipac-pub-date-text {
+    width: calc(100% - 54px) !important;
+  }
+
+  body.sigaa-ux-sipac-public-active #corpo form table.formulario.sigaa-ux-sipac-pub-auth-form button.sigaa-ux-sipac-pub-cal-btn {
+    margin: 0 0 0 8px !important;
+  }
+
+  body.sigaa-ux-sipac-public-active #corpo form table.formulario.sigaa-ux-sipac-pub-auth-form .sigaa-ux-sipac-pub-captcha-wrap input {
+    width: 100% !important;
+  }
+
+  body.sigaa-ux-sipac-public-active #corpo form table.formulario.sigaa-ux-sipac-pub-auth-form tr.sigaa-ux-sipac-pub-captcha-row td:nth-child(2),
+  body.sigaa-ux-sipac-public-active #corpo form table.formulario.sigaa-ux-sipac-pub-auth-form tr.sigaa-ux-sipac-pub-captcha-row td {
+    width: 100% !important;
+  }
+}
