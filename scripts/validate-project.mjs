@@ -16,9 +16,12 @@ const root = path.resolve(path.dirname(scriptPath), '..');
 const errors = [];
 const warnings = [];
 
+const IGNORED_DIRS = new Set(['node_modules', '.git', 'videos']);
+
 function listFiles(directory) {
   const result = [];
   for (const entry of readdirSync(directory, { withFileTypes: true })) {
+    if (entry.isDirectory() && IGNORED_DIRS.has(entry.name)) continue;
     const absolute = path.join(directory, entry.name);
     if (entry.isDirectory()) result.push(...listFiles(absolute));
     else if (entry.isFile()) result.push(absolute);
@@ -201,10 +204,38 @@ function checkIcons() {
   console.log(`Ícones SVG: ${totalKeys} chaves verificadas em src/shared/icons.js.`);
 }
 
+function checkDesignSystem(references) {
+  const designMdPath = path.join(root, '.stitch/DESIGN.md');
+  if (!statSafe(designMdPath)) {
+    warnings.push('Especificação .stitch/DESIGN.md não encontrada.');
+  }
+
+  const cssFiles = [...new Set(references.filter((item) => item.kind === 'css').map((item) => item.path))];
+  const offTokenHex = /#(?:15803d|166534|173b32|cbd5d1|e2e8f0|f0f7f6|111827|374151)\b/gi;
+  const rawRadius = /border-radius\s*:\s*(6px|10px|14px|20px)\b/gi;
+  let checked = 0;
+
+  for (const filePath of cssFiles) {
+    const rel = relativeToRoot(filePath);
+    if (rel === 'src/styles/tokens.css' || rel === 'src/styles/themes.css') continue;
+    checked += 1;
+    const content = readFileSync(filePath, 'utf8');
+    for (const match of content.matchAll(offTokenHex)) {
+      errors.push(`Cor legada fora dos tokens (ver .stitch/DESIGN.md) em ${rel}: ${match[0]}`);
+    }
+    for (const match of content.matchAll(rawRadius)) {
+      errors.push(`border-radius sem token (--sigaa-ux-radius-*) em ${rel}: ${match[0]}`);
+    }
+  }
+
+  console.log(`Design System: ${checked} arquivos CSS verificados contra tokens de .stitch/DESIGN.md.`);
+}
+
 const manifestReferences = checkManifest();
 if (manifestReferences.length > 0) {
   checkJavaScript(manifestReferences);
   checkTypography(manifestReferences);
+  checkDesignSystem(manifestReferences);
 }
 checkIcons();
 checkMarkdownLinks();

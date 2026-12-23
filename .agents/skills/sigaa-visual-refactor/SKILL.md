@@ -54,7 +54,7 @@ Para templates prontos de JS/CSS e checklist detalhado, consulte
    - Se a página puder ser aberta via forward no Portal do Discente
      (`/portais/discente/discente.jsf`), inclua os arquivos também no bloco do
      Portal do Discente em `manifest.json` e adicione a detecção em
-     `isInternalSubpage` de `src/pages/discente/discente.js`.
+     `isInternalSubpage` de `src/pages/sigaa/discente/discente.js`.
    - Lembre-se de que páginas não mapeadas já recebem o Fallback Universal
      (`src/shared/fallback.js`); ao criar um módulo dedicado, ative as classes
      `sigaa-ux-active` e `sigaa-ux-<pagina>-active` para assumir o controle da
@@ -98,8 +98,8 @@ raios ou espaçamentos soltos:
 - **Tipografia estrita (`tokens.css`)**: use `var(--sigaa-ux-font)` (`system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif`) em 100% dos elementos e **exclusivamente** `--sigaa-ux-size-xs` (`10px`), `--sigaa-ux-size-sm` (`12px`), `--sigaa-ux-size-base` (`13px`), `--sigaa-ux-size-md` (`14px`) e `--sigaa-ux-size-lg` (`17px`) — **proibido** `rem`, `em`/`%` legado ou `px` soltos. Pesos permitidos: `400` (texto comum), `600` (botões/links/rótulos) e `700` (títulos/`th`); `letter-spacing: normal` (`0.03em` só em títulos `uppercase`).
 - **Raios e sombras**: `--sigaa-ux-space-*`, `--sigaa-ux-radius-*`, `--sigaa-ux-shadow-*`.
 
-Siga o padrão visual das páginas já refatoradas (ex.: `src/pages/pesquisa/buscar-projetos.css`,
-`src/pages/extensao/consultar-acoes.css` e `src/pages/projetos/planos-discente.js`):
+Siga o padrão visual das páginas já refatoradas (ex.: `src/pages/sigaa/pesquisa/buscar-projetos.css`,
+`src/pages/sigaa/extensao/consultar-acoes.css` e `src/pages/sigaa/projetos/planos-discente.js`):
 cabeçalho institucional `#info-sistema`, faixa de usuário `#painel-usuario`, cards
 limpos com borda `--sigaa-ux-line` apenas no contorno externo, espaçamento
 consistente com `--sigaa-ux-space-*` e botões com contraste claro.
@@ -112,7 +112,11 @@ consistente com `--sigaa-ux-space-*` e botões com contraste claro.
   `.infoAltRem`, ações de tabela (`view.gif`, `delete_old.gif`, `report`,
   `businessman_view`, etc.) e estados vazios por SVGs de `SigaaUX.Icons.makeIcon(...)`,
   com `gap: 8px` entre ícone e texto, preservando o clique e a semântica
-  (`aria-label`/`title`) dos links originais.
+  (`aria-label`/`title`) dos links originais. Não adicione ícones SVG extras em
+  títulos de página / breadcrumbs (`#conteudo > h2`, `#corpo > h2`). Em campos
+  de busca/filtro com ícone à esquerda, use especificidade CSS suficiente
+  (`#corpo input.<classe>[type="text"]`) ou layout flexível para evitar que o
+  `padding-left` seja sobrescrito e a lupa sobreponha o placeholder.
 - **Listas em cards (`.descricaoOperacao`)**: ao estilizar `<li>` como cards,
   defina `display: block !important; list-style: none !important;` para evitar
   marcadores (`•`) fora das caixas.
@@ -131,10 +135,12 @@ consistente com `--sigaa-ux-space-*` e botões com contraste claro.
    - Nunca deixe larguras fixas em `px` ou atributos `width="..."` (`width="600"`,
      `width="10%"`, `style="width: 800px"`) estourarem a tela ou comprimirem cards.
    - Ao transformar `table.listagem` (ou subtabelas) em cards no mobile, **sempre**
-     force `background: transparent !important; background-color: transparent !important; border: 0 !important; box-shadow: none !important;`
+     deixe o espaço entre os cards invisível forçando
+     `background: transparent !important; background-color: transparent !important; border: 0 !important; box-shadow: none !important;`
      em `.sigaa-ux-table-scroll`, `table.listagem`, `tbody` e em
-     `tr.linhaPar td` / `tr.linhaImpar td` internos, evitando caixas ou cantos
-     brancos/legados atrás ou dentro dos cards (especialmente no Modo Escuro).
+     `tr.linhaPar td` / `tr.linhaImpar td` internos (incluindo seletores com
+     `html[data-sigaa-ux-theme]` para vencer `themes.css`), evitando caixas ou
+     fundos vazando atrás ou entre os cards (especialmente no Modo Escuro).
 3. **Link no título e alvos de toque**:
    - Em tabelas de listagem que possuam ação principal de visualização (`view.gif`
      ou similar), transforme também o texto da coluna de **Título** em link
@@ -145,12 +151,16 @@ consistente com `--sigaa-ux-space-*` e botões com contraste claro.
      controles no mobile.
    - Campos `input`, `select` e `textarea` devem ocupar até `100%` da largura
      disponível no mobile, com espaçamento confortável entre ações.
+   - Em campos de data legados (`calendar.gif` / `_popUpCalendar`), substitua o
+     disparador por um botão SVG com `SigaaUX.DOM.attachNativeDatePicker(...)`
+     para abrir o seletor nativo (`<input type="date">`) no mobile em vez do
+     popup legado.
 4. **Header mobile com menu hambúrguer (`---`) obrigatório**:
    - Em toda página que possuir o cabeçalho institucional (`#cabecalho` /
      `#info-sistema`) e menu acadêmico (`#menu-dropdown`), **sempre** garanta a
      exibição do `.sigaa-ux-mobile-header` com o botão de menu (`---`) e drawer
      lateral (`mobile-nav.js` + `mobile-nav.css`).
-   - O `src/pages/discente/mobile-nav.css` já aplica estilos automaticamente via
+   - O `src/pages/sigaa/discente/mobile-nav.css` já aplica estilos automaticamente via
      `body.sigaa-ux-active[data-sigaa-ux-mobile-nav-ready="1"]` (não é mais
      necessário listar manualmente novas páginas em `:is(...)`). Apenas garanta
      que `mobile-nav.js` inicialize na página e não sobrescreva `#info-sistema` /
