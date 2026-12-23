@@ -65,6 +65,7 @@
   function findMainContent() {
     return (
       document.querySelector("#conteudo") ||
+      document.querySelector("#corpo") ||
       document.querySelector("#portal-docente") ||
       document.querySelector("#formAva") ||
       document.querySelector("main, [role='main']") ||
@@ -76,32 +77,44 @@
     const candidates = [
       "#menu-dropdown .sigaa-ux-menu-control",
       ".sigaa-ux-global-menu .sigaa-ux-menu-control",
+      ".sigaa-ux-public-nav .sigaa-ux-menu-control",
+      ".sigaa-ux-sigrh-pub-nav .sigaa-ux-menu-control",
+      ".sigaa-ux-sipac-pub-nav .sigaa-ux-menu-control",
       "#sigaa-ux-ava-desktop-menu a, #sigaa-ux-ava-desktop-menu button",
       "#barraEsquerda a, #barraEsquerda button",
       ".sigaa-ux-sipac-menu a, .sigaa-ux-sipac-menu button",
-      ".sigaa-ux-mobile-menu-toggle"
+      ".sigaa-ux-mobile-menu-toggle",
+      ".sigaa-ux-public-mobile-toggle",
+      ".sigaa-ux-sigrh-pub-mobile-toggle",
+      ".sigaa-ux-sipac-pub-mobile-toggle"
     ];
     for (const sel of candidates) {
       const el = document.querySelector(sel);
       if (isVisible(el)) return el;
     }
-    return document.querySelector("#menu-dropdown, .sigaa-ux-global-menu, #barraEsquerda");
+    return document.querySelector("#menu-dropdown, .sigaa-ux-global-menu, .sigaa-ux-public-nav, .sigaa-ux-sigrh-pub-nav, .sigaa-ux-sipac-pub-nav, #barraEsquerda");
   }
 
   function findSearchTarget() {
     const candidates = [
       ".sigaa-ux-desktop-search-input",
+      ".sigaa-ux-public-search-input",
+      ".sigaa-ux-sigrh-pub-search-input",
+      ".sigaa-ux-sipac-pub-search-input",
       ".sigaa-ux-drawer-search input",
+      ".sigaa-ux-public-drawer-search-input",
       ".sigaa-ux-menu-search-input",
       "#sigaa-ux-menu-search",
       '#conteudo input[type="search"]',
-      '#conteudo input[type="text"]'
+      '#corpo input[type="search"]',
+      '#conteudo input[type="text"]',
+      '#corpo input[type="text"]'
     ];
     for (const sel of candidates) {
       const el = document.querySelector(sel);
       if (isVisible(el)) return el;
     }
-    const mobileToggle = document.querySelector(".sigaa-ux-mobile-menu-toggle");
+    const mobileToggle = document.querySelector(".sigaa-ux-mobile-menu-toggle, .sigaa-ux-public-mobile-toggle, .sigaa-ux-sigrh-pub-mobile-toggle, .sigaa-ux-sipac-pub-mobile-toggle");
     if (isVisible(mobileToggle)) return mobileToggle;
     return null;
   }
@@ -112,7 +125,19 @@
     if (path.includes("verTelaLogin.do") || path.includes("logar.do") || path.includes("logon.do")) {
       return "";
     }
-    if (host === "sipac.ufopa.edu.br") return "/sipac/portal_aluno/index.jsf";
+    if (
+      path.startsWith("/sigaa/public/") ||
+      path.startsWith("/sigaa/documentos/") ||
+      path.startsWith("/sigaa/link/public/")
+    ) {
+      return "/sigaa/public/home.jsf";
+    }
+    if (host === "sigrh.ufopa.edu.br") {
+      return path.startsWith("/sigrh/public/") ? "/sigrh/public/home.jsf" : "/sigrh/";
+    }
+    if (host === "sipac.ufopa.edu.br") {
+      return path.startsWith("/public/") ? "/public/jsp/portal.jsf?modo=classico" : "/sipac/portal_aluno/index.jsf";
+    }
     if (host === "sigadmin.ufopa.edu.br") return "https://sigaa.ufopa.edu.br/sigaa/portais/discente/discente.jsf";
     return "/sigaa/portais/discente/discente.jsf";
   }
@@ -159,10 +184,15 @@
   function triggerSearch() {
     const target = findSearchTarget();
     if (!target) return;
-    if (target.classList.contains("sigaa-ux-mobile-menu-toggle")) {
+    if (
+      target.classList.contains("sigaa-ux-mobile-menu-toggle") ||
+      target.classList.contains("sigaa-ux-public-mobile-toggle") ||
+      target.classList.contains("sigaa-ux-sigrh-pub-mobile-toggle") ||
+      target.classList.contains("sigaa-ux-sipac-pub-mobile-toggle")
+    ) {
       target.click();
       window.setTimeout(() => {
-        const drawerInput = document.querySelector(".sigaa-ux-drawer-search input");
+        const drawerInput = document.querySelector(".sigaa-ux-drawer-search input, .sigaa-ux-public-drawer-search-input");
         if (drawerInput) focusTarget(drawerInput, "Busca do menu aberta");
       }, 120);
     } else {

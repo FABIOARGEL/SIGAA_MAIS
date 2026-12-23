@@ -125,10 +125,10 @@
   .sigaa-ux-sipac-drawer-close {
     display: grid !important;
     place-items: center !important;
-    width: 42px !important;
-    height: 42px !important;
+    width: 44px !important;
+    height: 44px !important;
     border: 1px solid var(--sigaa-ux-line) !important;
-    border-radius: 10px !important;
+    border-radius: var(--sigaa-ux-radius-md) !important;
     background: var(--sigaa-ux-surface-soft) !important;
     color: var(--sigaa-ux-ink) !important;
     cursor: pointer !important;
