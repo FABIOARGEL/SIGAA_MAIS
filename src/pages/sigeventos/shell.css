@@ -1,0 +1,866 @@
+/* SIGAA MAIS — SIGEventos · Shell Compartilhado (CSS)
+   Estilos específicos do SIGEventos complementando global-menu.css,
+   mobile-nav.css e mobile-tabbar.css do @discente. */
+
+/* ═══════════════════════════════════════════════════════════════
+   FUNDAÇÃO E CONTÊINER
+   ═══════════════════════════════════════════════════════════════ */
+
+body.sigaa-ux-sigeventos-shell-active {
+  background: var(--sigaa-ux-canvas) !important;
+  background-image: none !important;
+  color: var(--sigaa-ux-ink) !important;
+  font-family: var(--sigaa-ux-font) !important;
+  overflow-x: clip !important;
+}
+
+body.sigaa-ux-sigeventos-shell-active #container {
+  position: static !important;
+  z-index: auto !important;
+  transform: none !important;
+  filter: none !important;
+  width: 100% !important;
+  max-width: none !important;
+  min-width: 0 !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  background: transparent !important;
+  border: 0 !important;
+  box-shadow: none !important;
+  box-sizing: border-box !important;
+}
+
+body.sigaa-ux-sigeventos-shell-active #formModulos {
+  position: static !important;
+  z-index: auto !important;
+}
+
+body.sigaa-ux-sigeventos-shell-active #container > br,
+body.sigaa-ux-sigeventos-shell-active #conteudo > br,
+body.sigaa-ux-sigeventos-shell-active .sigaa-ux-legacy-hidden {
+  display: none !important;
+}
+
+body.sigaa-ux-sigeventos-shell-active #conteudo {
+  width: 100% !important;
+  max-width: 1200px !important;
+  min-width: 0 !important;
+  margin: 0 auto !important;
+  padding: 22px clamp(14px, 3vw, 32px) 32px !important;
+  box-sizing: border-box !important;
+}
+
+body.sigaa-ux-sigeventos-shell-active #conteudo h2,
+body.sigaa-ux-sigeventos-shell-active #conteudo > h2.sigaa-ux-sigeventos-page-title {
+  font-style: normal !important;
+  font-variant: normal !important;
+  text-transform: none !important;
+  letter-spacing: normal !important;
+}
+
+body.sigaa-ux-sigeventos-shell-active #conteudo > h2.sigaa-ux-sigeventos-page-title {
+  margin: 0 0 var(--sigaa-ux-space-4) !important;
+  padding: 12px 16px !important;
+  background: var(--sigaa-ux-surface) !important;
+  border: 1px solid var(--sigaa-ux-line) !important;
+  border-radius: var(--sigaa-ux-radius-md) !important;
+  box-shadow: var(--sigaa-ux-shadow-sm) !important;
+  color: var(--sigaa-ux-ink) !important;
+  font-family: var(--sigaa-ux-font) !important;
+  font-size: var(--sigaa-ux-size-lg) !important;
+  font-weight: 700 !important;
+  font-style: normal !important;
+  font-variant: normal !important;
+  line-height: 1.3 !important;
+  text-align: left !important;
+}
+
+body.sigaa-ux-sigeventos-shell-active #conteudo > h2.sigaa-ux-sigeventos-page-title a {
+  color: var(--sigaa-ux-brand-700) !important;
+  text-decoration: none !important;
+}
+
+body.sigaa-ux-sigeventos-shell-active #conteudo > h2.sigaa-ux-sigeventos-page-title a:hover {
+  text-decoration: underline !important;
+}
+
+body.sigaa-ux-sigeventos-shell-active .sigaa-ux-sigeventos-back-form,
+body.sigaa-ux-sigeventos-shell-active #conteudo > .sigaa-ux-back-bar {
+  margin-top: var(--sigaa-ux-space-4) !important;
+}
+
+body.sigaa-ux-sigeventos-shell-active .sigaa-ux-back-bar {
+  display: flex !important;
+  justify-content: center !important;
+}
+
+body.sigaa-ux-sigeventos-shell-active .sigaa-ux-back-link {
+  display: inline-flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  gap: 8px !important;
+  min-height: 40px !important;
+  padding: 8px 18px !important;
+  background: var(--sigaa-ux-surface) !important;
+  border: 1px solid var(--sigaa-ux-line) !important;
+  border-radius: var(--sigaa-ux-radius-md) !important;
+  box-shadow: var(--sigaa-ux-shadow-sm) !important;
+  color: var(--sigaa-ux-brand-700) !important;
+  font-family: var(--sigaa-ux-font) !important;
+  font-size: var(--sigaa-ux-size-sm) !important;
+  font-weight: 600 !important;
+  text-decoration: none !important;
+}
+
+body.sigaa-ux-sigeventos-shell-active .sigaa-ux-back-icon {
+  display: inline-flex !important;
+  width: 16px !important;
+  height: 16px !important;
+}
+
+body.sigaa-ux-sigeventos-shell-active .sigaa-ux-back-icon svg {
+  width: 16px !important;
+  height: 16px !important;
+}
+
+/* ═══════════════════════════════════════════════════════════════
+   CABEÇALHO E IDIOMA
+   ═══════════════════════════════════════════════════════════════ */
+
+body.sigaa-ux-sigeventos-shell-active .sigaa-ux-locale-form {
+  display: inline-flex !important;
+  align-items: center !important;
+  gap: 4px !important;
+  margin: 0 !important;
+  padding: 4px 6px !important;
+  background: rgba(255, 255, 255, 0.08) !important;
+  border: 1px solid rgba(255, 255, 255, 0.18) !important;
+  border-radius: var(--sigaa-ux-radius-md) !important;
+}
+
+body.sigaa-ux-sigeventos-shell-active .sigaa-ux-locale-form .ui-g {
+  display: flex !important;
+  align-items: center !important;
+  gap: 4px !important;
+  margin: 0 !important;
+  padding: 0 !important;
+}
+
+body.sigaa-ux-sigeventos-shell-active .sigaa-ux-locale-form .ui-g > div {
+  width: auto !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  float: none !important;
+}
+
+body.sigaa-ux-sigeventos-shell-active .sigaa-ux-locale-btn {
+  display: inline-flex !important;
+  align-items: center !important;
+  gap: 4px !important;
+  min-height: 26px !important;
+  padding: 2px 6px !important;
+  border-radius: var(--sigaa-ux-radius-sm) !important;
+  color: #f8fbf9 !important;
+  font-family: var(--sigaa-ux-font) !important;
+  font-size: var(--sigaa-ux-size-xs) !important;
+  font-weight: 700 !important;
+  text-decoration: none !important;
+}
+
+body.sigaa-ux-sigeventos-shell-active .sigaa-ux-locale-btn:hover {
+  background: rgba(255, 255, 255, 0.16) !important;
+  color: #ffffff !important;
+  text-decoration: none !important;
+}
+
+body.sigaa-ux-sigeventos-shell-active .sigaa-ux-locale-btn img {
+  display: block !important;
+  width: 14px !important;
+  height: auto !important;
+  padding: 0 !important;
+  border-radius: 2px !important;
+}
+
+body.sigaa-ux-sigeventos-shell-active #tempoSessao,
+body.sigaa-ux-sigeventos-shell-active .sair-sistema {
+  position: static !important;
+  inset: auto !important;
+  float: none !important;
+  margin: 0 !important;
+}
+
+body.sigaa-ux-sigeventos-shell-active #info-sistema .sair-sistema a.sigaa-ux-exit-link {
+  white-space: nowrap !important;
+  width: auto !important;
+  min-width: max-content !important;
+}
+
+body.sigaa-ux-sigeventos-shell-active #menu-dropdown.sigaa-ux-global-menu .sigaa-ux-global-menu-bar {
+  justify-content: flex-start !important;
+  gap: 10px !important;
+}
+
+body.sigaa-ux-sigeventos-shell-active #menu-dropdown.sigaa-ux-global-menu .sigaa-ux-global-menu-btn.is-active {
+  background: var(--sigaa-ux-brand-50) !important;
+  border-color: var(--sigaa-ux-brand-950) !important;
+  color: var(--sigaa-ux-brand-950) !important;
+}
+
+/* ═══════════════════════════════════════════════════════════════
+   PESQUISA RÁPIDA NO CABEÇALHO DESKTOP (.sigaa-ux-desktop-search)
+   ═══════════════════════════════════════════════════════════════ */
+
+body.sigaa-ux-sigeventos-shell-active #info-sistema .sigaa-ux-brand-copy {
+  flex: 0 1 auto !important;
+}
+
+body.sigaa-ux-sigeventos-shell-active .sigaa-ux-desktop-search {
+  position: relative !important;
+  flex: 1 1 280px !important;
+  max-width: 440px !important;
+  min-width: 180px !important;
+  margin: 0 auto !important;
+}
+
+@media (min-width: 1320px) {
+  body.sigaa-ux-sigeventos-shell-active .sigaa-ux-desktop-search {
+    position: absolute !important;
+    top: 50% !important;
+    left: 50% !important;
+    transform: translate(-50%, -50%) !important;
+    width: min(420px, 32vw) !important;
+    max-width: 420px !important;
+    margin: 0 !important;
+    z-index: 5 !important;
+  }
+}
+
+body.sigaa-ux-sigeventos-shell-active .sigaa-ux-desktop-search-icon {
+  position: absolute !important;
+  top: 50% !important;
+  left: 12px !important;
+  display: inline-flex !important;
+  align-items: center !important;
+  color: rgba(255, 255, 255, 0.78) !important;
+  transform: translateY(-50%) !important;
+  pointer-events: none !important;
+}
+
+body.sigaa-ux-sigeventos-shell-active .sigaa-ux-desktop-search-icon svg {
+  width: 16px !important;
+  height: 16px !important;
+}
+
+body.sigaa-ux-sigeventos-shell-active #info-sistema input.sigaa-ux-desktop-search-input[type="search"] {
+  display: block !important;
+  width: 100% !important;
+  min-height: 38px !important;
+  padding: 8px 34px 8px 36px !important;
+  background: rgba(255, 255, 255, 0.12) !important;
+  border: 1px solid rgba(255, 255, 255, 0.2) !important;
+  border-radius: var(--sigaa-ux-radius-md) !important;
+  color: #ffffff !important;
+  font-family: var(--sigaa-ux-font) !important;
+  font-size: var(--sigaa-ux-size-sm) !important;
+  font-weight: 400 !important;
+  box-sizing: border-box !important;
+}
+
+body.sigaa-ux-sigeventos-shell-active #info-sistema input.sigaa-ux-desktop-search-input[type="search"]::placeholder {
+  color: rgba(255, 255, 255, 0.72) !important;
+}
+
+body.sigaa-ux-sigeventos-shell-active .sigaa-ux-desktop-search-clear {
+  position: absolute !important;
+  top: 50% !important;
+  right: 6px !important;
+  display: inline-flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  width: 26px !important;
+  height: 26px !important;
+  padding: 0 !important;
+  background: transparent !important;
+  border: 0 !important;
+  border-radius: var(--sigaa-ux-radius-sm) !important;
+  color: rgba(255, 255, 255, 0.85) !important;
+  transform: translateY(-50%) !important;
+  cursor: pointer !important;
+}
+
+body.sigaa-ux-sigeventos-shell-active .sigaa-ux-desktop-search-clear[hidden],
+body.sigaa-ux-sigeventos-shell-active .sigaa-ux-desktop-search-results[hidden] {
+  display: none !important;
+}
+
+body.sigaa-ux-sigeventos-shell-active .sigaa-ux-desktop-search-results {
+  position: absolute !important;
+  top: calc(100% + 6px) !important;
+  left: 0 !important;
+  right: 0 !important;
+  z-index: 1200 !important;
+  max-height: 360px !important;
+  overflow-y: auto !important;
+  padding: 6px !important;
+  background: var(--sigaa-ux-surface) !important;
+  border: 1px solid var(--sigaa-ux-line) !important;
+  border-radius: var(--sigaa-ux-radius-lg) !important;
+  box-shadow: var(--sigaa-ux-shadow-lg) !important;
+}
+
+body.sigaa-ux-sigeventos-shell-active .sigaa-ux-desktop-search-count {
+  padding: 6px 10px !important;
+  color: var(--sigaa-ux-muted) !important;
+  font-family: var(--sigaa-ux-font) !important;
+  font-size: var(--sigaa-ux-size-xs) !important;
+  font-weight: 700 !important;
+  text-transform: uppercase !important;
+  letter-spacing: 0.03em !important;
+}
+
+body.sigaa-ux-sigeventos-shell-active .sigaa-ux-desktop-search-item {
+  display: flex !important;
+  align-items: center !important;
+  gap: 10px !important;
+  width: 100% !important;
+  padding: 8px 10px !important;
+  background: transparent !important;
+  border: 0 !important;
+  border-radius: var(--sigaa-ux-radius-md) !important;
+  color: var(--sigaa-ux-ink) !important;
+  font-family: var(--sigaa-ux-font) !important;
+  text-align: left !important;
+  cursor: pointer !important;
+}
+
+body.sigaa-ux-sigeventos-shell-active .sigaa-ux-desktop-search-item:hover,
+body.sigaa-ux-sigeventos-shell-active .sigaa-ux-desktop-search-item.is-active {
+  background: var(--sigaa-ux-brand-100) !important;
+  color: var(--sigaa-ux-brand-900) !important;
+}
+
+body.sigaa-ux-sigeventos-shell-active .sigaa-ux-desktop-search-item-icon {
+  display: inline-flex !important;
+  flex: 0 0 18px !important;
+  width: 18px !important;
+  height: 18px !important;
+  color: var(--sigaa-ux-brand-700) !important;
+}
+
+body.sigaa-ux-sigeventos-shell-active .sigaa-ux-desktop-search-item-icon svg {
+  width: 18px !important;
+  height: 18px !important;
+}
+
+body.sigaa-ux-sigeventos-shell-active .sigaa-ux-desktop-search-item-text {
+  display: flex !important;
+  flex-direction: column !important;
+  min-width: 0 !important;
+}
+
+body.sigaa-ux-sigeventos-shell-active .sigaa-ux-desktop-search-item-title {
+  font-size: var(--sigaa-ux-size-sm) !important;
+  font-weight: 600 !important;
+  color: inherit !important;
+}
+
+body.sigaa-ux-sigeventos-shell-active .sigaa-ux-desktop-search-item-path {
+  font-size: var(--sigaa-ux-size-xs) !important;
+  font-weight: 400 !important;
+  color: var(--sigaa-ux-muted) !important;
+}
+
+/* ═══════════════════════════════════════════════════════════════
+   PAINEL DO USUÁRIO (#painel-usuario / #menu-usuario)
+   ═══════════════════════════════════════════════════════════════ */
+
+body.sigaa-ux-sigeventos-shell-active #painel-usuario.sigaa-ux-user-panel {
+  display: block !important;
+}
+
+body.sigaa-ux-sigeventos-shell-active #formCabecalho {
+  display: flex !important;
+  flex-wrap: wrap !important;
+  align-items: center !important;
+  justify-content: space-between !important;
+  gap: var(--sigaa-ux-space-3) !important;
+  width: 100% !important;
+  margin: 0 !important;
+}
+
+body.sigaa-ux-sigeventos-shell-active #info-usuario.sigaa-ux-user-info {
+  order: 1 !important;
+  flex: 1 1 260px !important;
+  min-width: 0 !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  border: 0 !important;
+}
+
+body.sigaa-ux-sigeventos-shell-active #menu-usuario.sigaa-ux-user-actions {
+  order: 2 !important;
+  flex: 0 1 auto !important;
+  width: auto !important;
+  max-width: 100% !important;
+  margin: 0 0 0 auto !important;
+  padding: 0 !important;
+}
+
+body.sigaa-ux-sigeventos-shell-active .sigaa-ux-sigeventos-user-grid {
+  display: flex !important;
+  flex-wrap: wrap !important;
+  align-items: center !important;
+  justify-content: flex-end !important;
+  gap: var(--sigaa-ux-space-2) !important;
+  margin: 0 !important;
+  padding: 0 !important;
+}
+
+body.sigaa-ux-sigeventos-shell-active .sigaa-ux-sigeventos-user-grid > div {
+  width: auto !important;
+  padding: 0 !important;
+  margin: 0 !important;
+  float: none !important;
+}
+
+body.sigaa-ux-sigeventos-shell-active .sigaa-ux-sigeventos-user-grid ul {
+  margin: 0 !important;
+  padding: 0 !important;
+  list-style: none !important;
+}
+
+body.sigaa-ux-sigeventos-shell-active .sigaa-ux-user-action-link {
+  display: inline-flex !important;
+  align-items: center !important;
+  gap: 8px !important;
+  min-height: 36px !important;
+  padding: 8px 12px !important;
+  background: var(--sigaa-ux-surface) !important;
+  border: 1px solid var(--sigaa-ux-line) !important;
+  border-radius: var(--sigaa-ux-radius-md) !important;
+  box-shadow: var(--sigaa-ux-shadow-sm) !important;
+  color: var(--sigaa-ux-ink) !important;
+  font-family: var(--sigaa-ux-font) !important;
+  font-size: var(--sigaa-ux-size-sm) !important;
+  font-weight: 600 !important;
+  text-decoration: none !important;
+  transition: background var(--sigaa-ux-transition), border-color var(--sigaa-ux-transition) !important;
+}
+
+body.sigaa-ux-sigeventos-shell-active .sigaa-ux-user-action-link:hover {
+  background: var(--sigaa-ux-brand-100) !important;
+  border-color: var(--sigaa-ux-brand-200) !important;
+  color: var(--sigaa-ux-brand-900) !important;
+  text-decoration: none !important;
+}
+
+body.sigaa-ux-sigeventos-shell-active .sigaa-ux-user-action-icon {
+  display: inline-flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  width: 16px !important;
+  height: 16px !important;
+  color: var(--sigaa-ux-brand-700) !important;
+}
+
+body.sigaa-ux-sigeventos-shell-active .sigaa-ux-user-action-icon svg {
+  width: 16px !important;
+  height: 16px !important;
+}
+
+/* ═══════════════════════════════════════════════════════════════
+   DIÁLOGO PRIMEFACES (#formModulos / .ui-dialog)
+   ═══════════════════════════════════════════════════════════════ */
+
+body.sigaa-ux-sigeventos-shell-active .ui-widget-overlay {
+  background: rgba(0, 0, 0, 0.55) !important;
+  background-image: none !important;
+  opacity: 1 !important;
+  z-index: 10000 !important;
+}
+
+body.sigaa-ux-sigeventos-shell-active .ui-dialog {
+  height: auto !important;
+  max-width: calc(100vw - 24px) !important;
+  background: var(--sigaa-ux-surface) !important;
+  border: 1px solid var(--sigaa-ux-line) !important;
+  border-radius: var(--sigaa-ux-radius-lg) !important;
+  box-shadow: var(--sigaa-ux-shadow-lg) !important;
+  font-family: var(--sigaa-ux-font) !important;
+  overflow: hidden !important;
+  z-index: 10010 !important;
+}
+
+body.sigaa-ux-sigeventos-shell-active .ui-dialog.sigaa-ux-sigeventos-modulos-dialog {
+  width: min(460px, calc(100vw - 24px)) !important;
+}
+
+body.sigaa-ux-sigeventos-shell-active .ui-dialog .ui-dialog-titlebar {
+  display: flex !important;
+  align-items: center !important;
+  justify-content: space-between !important;
+  gap: 12px !important;
+  padding: 14px 18px !important;
+  background: var(--sigaa-ux-brand-950) !important;
+  background-image: none !important;
+  border: 0 !important;
+  border-radius: 0 !important;
+  color: #ffffff !important;
+  font-size: var(--sigaa-ux-size-md) !important;
+  font-weight: 700 !important;
+}
+
+body.sigaa-ux-sigeventos-shell-active .ui-dialog .ui-dialog-titlebar::before,
+body.sigaa-ux-sigeventos-shell-active .ui-dialog .ui-dialog-titlebar::after {
+  display: none !important;
+  content: none !important;
+}
+
+body.sigaa-ux-sigeventos-shell-active .ui-dialog .ui-dialog-titlebar-close {
+  position: static !important;
+  inset: auto !important;
+  right: auto !important;
+  top: auto !important;
+  display: inline-flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  float: none !important;
+  width: 32px !important;
+  height: 32px !important;
+  margin: 0 0 0 auto !important;
+  padding: 0 !important;
+  background: transparent !important;
+  background-image: none !important;
+  border: 0 !important;
+  border-radius: var(--sigaa-ux-radius-sm) !important;
+  color: #ffffff !important;
+  cursor: pointer !important;
+}
+
+body.sigaa-ux-sigeventos-shell-active .ui-dialog .ui-resizable-handle {
+  display: none !important;
+}
+
+body.sigaa-ux-sigeventos-shell-active .ui-dialog .ui-dialog-titlebar-close:hover {
+  background: rgba(255, 255, 255, 0.16) !important;
+}
+
+body.sigaa-ux-sigeventos-shell-active .ui-dialog .sigaa-ux-sigeventos-dialog-close-svg {
+  display: block !important;
+  width: 16px !important;
+  height: 16px !important;
+  color: #ffffff !important;
+  stroke: currentColor !important;
+}
+
+body.sigaa-ux-sigeventos-shell-active .ui-dialog .ui-dialog-content {
+  height: auto !important;
+  max-height: 75vh !important;
+  padding: 18px !important;
+  background: var(--sigaa-ux-surface) !important;
+  color: var(--sigaa-ux-ink) !important;
+  font-size: var(--sigaa-ux-size-base) !important;
+}
+
+body.sigaa-ux-sigeventos-shell-active .sigaa-ux-sigeventos-modulos-grid {
+  display: flex !important;
+  flex-wrap: wrap !important;
+  justify-content: center !important;
+  gap: 14px !important;
+}
+
+body.sigaa-ux-sigeventos-shell-active .sigaa-ux-sigeventos-modulos-grid::before,
+body.sigaa-ux-sigeventos-shell-active .sigaa-ux-sigeventos-modulos-grid::after {
+  display: none !important;
+  content: none !important;
+}
+
+body.sigaa-ux-sigeventos-shell-active .sigaa-ux-sigeventos-modulos-grid > :is(.ui-g-12, .ui-md-6, .ui-lg-6):not(.sigaa-ux-sigeventos-modulos-footer) {
+  flex: 1 1 200px !important;
+  max-width: 260px !important;
+  width: 100% !important;
+  float: none !important;
+  padding: 0 !important;
+  box-sizing: border-box !important;
+}
+
+body.sigaa-ux-sigeventos-shell-active .sigaa-ux-sigeventos-modulo-card {
+  display: flex !important;
+  flex-direction: column !important;
+  align-items: center !important;
+  justify-content: center !important;
+  padding: 20px 16px !important;
+  background: var(--sigaa-ux-surface-soft) !important;
+  border: 1px solid var(--sigaa-ux-line) !important;
+  border-radius: var(--sigaa-ux-radius-md) !important;
+  color: var(--sigaa-ux-ink) !important;
+  text-decoration: none !important;
+  box-sizing: border-box !important;
+  transition: background var(--sigaa-ux-transition), border-color var(--sigaa-ux-transition) !important;
+}
+
+body.sigaa-ux-sigeventos-shell-active .sigaa-ux-sigeventos-modulo-card:hover {
+  background: var(--sigaa-ux-brand-100) !important;
+  border-color: var(--sigaa-ux-brand-200) !important;
+  color: var(--sigaa-ux-brand-900) !important;
+  text-decoration: none !important;
+}
+
+body.sigaa-ux-sigeventos-shell-active .sigaa-ux-sigeventos-modulo-card figure {
+  margin: 0 !important;
+  display: flex !important;
+  flex-direction: column !important;
+  align-items: center !important;
+  gap: 10px !important;
+}
+
+body.sigaa-ux-sigeventos-shell-active .sigaa-ux-sigeventos-modulo-card figcaption {
+  color: inherit !important;
+  font-family: var(--sigaa-ux-font) !important;
+  font-size: var(--sigaa-ux-size-base) !important;
+  font-weight: 700 !important;
+  text-align: center !important;
+}
+
+body.sigaa-ux-sigeventos-shell-active .sigaa-ux-sigeventos-modulo-icon {
+  display: grid !important;
+  place-items: center !important;
+  width: 52px !important;
+  height: 52px !important;
+  background: var(--sigaa-ux-surface) !important;
+  border: 1px solid var(--sigaa-ux-line) !important;
+  border-radius: var(--sigaa-ux-radius-md) !important;
+  color: var(--sigaa-ux-brand-950) !important;
+}
+
+body.sigaa-ux-sigeventos-shell-active .sigaa-ux-sigeventos-modulo-icon svg {
+  width: 26px !important;
+  height: 26px !important;
+}
+
+body.sigaa-ux-sigeventos-shell-active .sigaa-ux-sigeventos-modulos-footer {
+  flex: 1 0 100% !important;
+  width: 100% !important;
+  float: none !important;
+  display: flex !important;
+  justify-content: flex-end !important;
+  padding: 14px 0 0 !important;
+  margin: 6px 0 0 !important;
+  border-top: 1px solid var(--sigaa-ux-line) !important;
+  box-sizing: border-box !important;
+}
+
+body.sigaa-ux-sigeventos-shell-active .sigaa-ux-sigeventos-dialog-close-btn {
+  display: inline-flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  min-height: 38px !important;
+  padding: 8px 20px !important;
+  background: var(--sigaa-ux-surface) !important;
+  border: 1px solid var(--sigaa-ux-line) !important;
+  border-radius: var(--sigaa-ux-radius-md) !important;
+  color: var(--sigaa-ux-ink) !important;
+  font-family: var(--sigaa-ux-font) !important;
+  font-size: var(--sigaa-ux-size-sm) !important;
+  font-weight: 600 !important;
+  text-decoration: none !important;
+  cursor: pointer !important;
+}
+
+body.sigaa-ux-sigeventos-shell-active .sigaa-ux-sigeventos-dialog-close-btn:hover {
+  background: var(--sigaa-ux-brand-100) !important;
+  border-color: var(--sigaa-ux-brand-200) !important;
+  color: var(--sigaa-ux-brand-900) !important;
+  text-decoration: none !important;
+}
+
+/* ═══════════════════════════════════════════════════════════════
+   RODAPÉ
+   ═══════════════════════════════════════════════════════════════ */
+
+body.sigaa-ux-sigeventos-shell-active #rodape.sigaa-ux-sigeventos-footer {
+  max-width: 1200px !important;
+  margin: 0 auto 24px !important;
+  padding: 14px 18px !important;
+  background: var(--sigaa-ux-surface) !important;
+  border: 1px solid var(--sigaa-ux-line) !important;
+  border-radius: var(--sigaa-ux-radius-md) !important;
+  color: var(--sigaa-ux-muted) !important;
+  font-family: var(--sigaa-ux-font) !important;
+  font-size: var(--sigaa-ux-size-xs) !important;
+  text-align: center !important;
+  box-sizing: border-box !important;
+}
+
+body.sigaa-ux-sigeventos-shell-active #rodape.sigaa-ux-sigeventos-footer p {
+  margin: 0 !important;
+  color: inherit !important;
+  font-size: inherit !important;
+  line-height: 1.5 !important;
+}
+
+body.sigaa-ux-sigeventos-shell-active #rodape .sigaa-ux-sigeventos-version-link {
+  color: var(--sigaa-ux-brand-700) !important;
+  font-weight: 700 !important;
+  margin-left: 6px !important;
+  cursor: pointer !important;
+}
+
+/* ═══════════════════════════════════════════════════════════════
+   MOBILE (<= 768px) — Complemento ao mobile-nav.css e mobile-tabbar.css
+   ═══════════════════════════════════════════════════════════════ */
+
+@media (max-width: 768px) {
+  body.sigaa-ux-sigeventos-shell-active #menu-dropdown.sigaa-ux-global-menu {
+    display: none !important;
+  }
+
+  body.sigaa-ux-sigeventos-shell-active #conteudo {
+    padding: 16px 12px 24px !important;
+  }
+
+  body.sigaa-ux-sigeventos-shell-active #rodape.sigaa-ux-sigeventos-footer {
+    margin: 0 12px 20px !important;
+  }
+
+  body.sigaa-ux-sigeventos-shell-active .sigaa-ux-sigeventos-dialog-close-btn {
+    width: 100% !important;
+    min-height: 44px !important;
+    box-sizing: border-box !important;
+  }
+
+  html.sigaa-ux-document body.sigaa-ux-sigeventos-shell-active .sigaa-ux-drawer-category:not(:hover):not([aria-expanded="true"]) {
+    background: transparent !important;
+    background-color: transparent !important;
+    border: 0 !important;
+    box-shadow: none !important;
+  }
+}
+
+/* ═══════════════════════════════════════════════════════════════
+   MODO ESCURO E ALTO CONTRASTE
+   ═══════════════════════════════════════════════════════════════ */
+
+html[data-sigaa-ux-theme="dark"] body.sigaa-ux-sigeventos-shell-active :is(
+  .sigaa-ux-user-action-link,
+  .sigaa-ux-desktop-search-results,
+  .ui-dialog,
+  .ui-dialog .ui-dialog-content,
+  .sigaa-ux-sigeventos-modulo-icon,
+  .sigaa-ux-sigeventos-dialog-close-btn,
+  #rodape.sigaa-ux-sigeventos-footer
+) {
+  background: var(--sigaa-ux-surface) !important;
+  border-color: var(--sigaa-ux-line) !important;
+  color: #f2f3f5 !important;
+}
+
+html[data-sigaa-ux-theme="dark"] body.sigaa-ux-sigeventos-shell-active .sigaa-ux-sigeventos-modulo-card {
+  background: var(--sigaa-ux-surface-soft) !important;
+  border-color: var(--sigaa-ux-line) !important;
+  color: #f2f3f5 !important;
+}
+
+html[data-sigaa-ux-theme="dark"] body.sigaa-ux-sigeventos-shell-active .sigaa-ux-sigeventos-modulo-card:hover,
+html[data-sigaa-ux-theme="dark"] body.sigaa-ux-sigeventos-shell-active .sigaa-ux-sigeventos-dialog-close-btn:hover {
+  background: var(--sigaa-ux-brand-950) !important;
+  border-color: var(--sigaa-ux-brand-200) !important;
+  color: #ffffff !important;
+}
+
+html[data-sigaa-ux-theme="dark"] body.sigaa-ux-sigeventos-shell-active :is(
+  .sigaa-ux-sigeventos-modulo-icon,
+  .sigaa-ux-sigeventos-modulo-icon svg
+) {
+  color: #ffffff !important;
+}
+
+html[data-sigaa-ux-theme="dark"] body.sigaa-ux-sigeventos-shell-active .sigaa-ux-desktop-search-item {
+  color: #f2f3f5 !important;
+}
+
+html[data-sigaa-ux-theme="dark"] body.sigaa-ux-sigeventos-shell-active .sigaa-ux-desktop-search-item:hover,
+html[data-sigaa-ux-theme="dark"] body.sigaa-ux-sigeventos-shell-active .sigaa-ux-desktop-search-item.is-active {
+  background: var(--sigaa-ux-surface-soft) !important;
+  color: #ffffff !important;
+}
+
+html[data-sigaa-ux-theme="dark"] body.sigaa-ux-sigeventos-shell-active .sigaa-ux-desktop-search-item-icon {
+  color: var(--sigaa-ux-brand-500) !important;
+}
+
+html[data-sigaa-ux-theme="dark"] body.sigaa-ux-sigeventos-shell-active :is(
+  .sigaa-ux-user-action-icon,
+  .sigaa-ux-user-action-icon svg,
+  #rodape .sigaa-ux-sigeventos-version-link
+) {
+  color: #ffffff !important;
+}
+
+html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-sigeventos-shell-active .ui-widget-overlay {
+  background: rgba(0, 0, 0, 0.8) !important;
+}
+
+html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-sigeventos-shell-active :is(
+  .sigaa-ux-user-action-link,
+  .sigaa-ux-desktop-search-results,
+  #info-sistema input.sigaa-ux-desktop-search-input[type="search"],
+  .ui-dialog,
+  .ui-dialog .ui-dialog-titlebar,
+  .ui-dialog .ui-dialog-content,
+  .sigaa-ux-sigeventos-modulo-card,
+  .sigaa-ux-sigeventos-modulo-icon,
+  .sigaa-ux-sigeventos-dialog-close-btn,
+  #rodape.sigaa-ux-sigeventos-footer
+) {
+  background: #000000 !important;
+  border: 1.5px solid #ffffff !important;
+  color: #ffffff !important;
+  box-shadow: none !important;
+}
+
+html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-sigeventos-shell-active :is(
+  .sigaa-ux-sigeventos-modulo-card:hover,
+  .sigaa-ux-sigeventos-dialog-close-btn:hover
+) {
+  border-color: #ffd60a !important;
+  color: #ffd60a !important;
+}
+
+html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-sigeventos-shell-active :is(
+  .sigaa-ux-sigeventos-modulo-icon,
+  .sigaa-ux-sigeventos-modulo-icon svg
+) {
+  color: #ffffff !important;
+}
+
+html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-sigeventos-shell-active .sigaa-ux-desktop-search-item {
+  color: #ffffff !important;
+}
+
+html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-sigeventos-shell-active .sigaa-ux-desktop-search-item-icon {
+  color: #ffd60a !important;
+}
+
+html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-sigeventos-shell-active :is(
+  .sigaa-ux-user-action-icon,
+  .sigaa-ux-user-action-icon svg
+) {
+  color: #ffffff !important;
+}
+
+html[data-sigaa-ux-theme="dark"] body.sigaa-ux-sigeventos-shell-active #menu-dropdown.sigaa-ux-global-menu .sigaa-ux-global-menu-btn.is-active {
+  background: #383a40 !important;
+  border-color: #52555d !important;
+  color: #ffffff !important;
+}
+
+html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-sigeventos-shell-active #menu-dropdown.sigaa-ux-global-menu .sigaa-ux-global-menu-btn.is-active {
+  background: #1a1a1a !important;
+  border-color: #ffd60a !important;
+  color: #ffd60a !important;
+}
+
+html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-sigeventos-shell-active #rodape .sigaa-ux-sigeventos-version-link {
+  color: #ffd60a !important;
+}

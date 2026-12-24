@@ -1,0 +1,584 @@
+/* SIGAA MAIS — SIGEventos · Adição de Informações de Endereço (CSS)
+   Estilos escopados para formulário de endereço, busca de CEP, selects PrimeFaces,
+   responsividade mobile e temas Escuro / Alto Contraste. */
+
+/* ═══════════════════════════════════════════════════════════════
+   DESCRIÇÃO DA OPERAÇÃO (.descricaoOperacao)
+   ═══════════════════════════════════════════════════════════════ */
+
+body.sigaa-ux-sigeventos-cadastro-endereco-active .descricaoOperacao {
+  width: 100% !important;
+  max-width: 100% !important;
+  box-sizing: border-box !important;
+  margin: 0 0 var(--sigaa-ux-space-4) !important;
+  padding: 16px 20px !important;
+  background: var(--sigaa-ux-surface) !important;
+  border: 1px solid var(--sigaa-ux-line) !important;
+  border-radius: var(--sigaa-ux-radius-md) !important;
+  box-shadow: var(--sigaa-ux-shadow-sm) !important;
+  color: var(--sigaa-ux-ink) !important;
+  font-family: var(--sigaa-ux-font) !important;
+  font-size: var(--sigaa-ux-size-base) !important;
+  line-height: 1.55 !important;
+}
+
+body.sigaa-ux-sigeventos-cadastro-endereco-active .descricaoOperacao p {
+  margin: 0 !important;
+  color: inherit !important;
+  font-family: var(--sigaa-ux-font) !important;
+  font-size: var(--sigaa-ux-size-base) !important;
+}
+
+/* ═══════════════════════════════════════════════════════════════
+   FORMULÁRIO DE ENDEREÇO (table#tableFormCadastro)
+   ═══════════════════════════════════════════════════════════════ */
+
+body.sigaa-ux-sigeventos-cadastro-endereco-active table#tableFormCadastro.sigaa-ux-sigeventos-endereco-table {
+  width: 100% !important;
+  max-width: 100% !important;
+  margin: 0 0 var(--sigaa-ux-space-4) !important;
+  box-sizing: border-box !important;
+  background: var(--sigaa-ux-surface) !important;
+  border: 1px solid var(--sigaa-ux-line) !important;
+  border-radius: var(--sigaa-ux-radius-lg) !important;
+  box-shadow: var(--sigaa-ux-shadow-sm) !important;
+  border-collapse: separate !important;
+  border-spacing: 0 !important;
+  overflow: hidden !important;
+}
+
+body.sigaa-ux-sigeventos-cadastro-endereco-active table#tableFormCadastro.sigaa-ux-sigeventos-endereco-table > caption {
+  padding: 12px 16px !important;
+  background: var(--sigaa-ux-brand-950) !important;
+  color: #ffffff !important;
+  font-family: var(--sigaa-ux-font) !important;
+  font-size: var(--sigaa-ux-size-md) !important;
+  font-weight: 700 !important;
+  text-align: left !important;
+  letter-spacing: normal !important;
+}
+
+body.sigaa-ux-sigeventos-cadastro-endereco-active table#tableFormCadastro.sigaa-ux-sigeventos-endereco-table th {
+  width: 170px !important;
+  padding: 10px 14px !important;
+  background: var(--sigaa-ux-surface) !important;
+  background-image: none !important;
+  border: 0 !important;
+  color: var(--sigaa-ux-ink) !important;
+  font-family: var(--sigaa-ux-font) !important;
+  font-size: var(--sigaa-ux-size-sm) !important;
+  font-weight: 700 !important;
+  text-align: right !important;
+  vertical-align: middle !important;
+  white-space: nowrap !important;
+}
+
+body.sigaa-ux-sigeventos-cadastro-endereco-active table#tableFormCadastro.sigaa-ux-sigeventos-endereco-table td {
+  padding: 10px 14px !important;
+  background: var(--sigaa-ux-surface) !important;
+  border: 0 !important;
+  color: var(--sigaa-ux-ink) !important;
+  font-family: var(--sigaa-ux-font) !important;
+  font-size: var(--sigaa-ux-size-base) !important;
+  vertical-align: middle !important;
+}
+
+body.sigaa-ux-sigeventos-cadastro-endereco-active table#tableFormCadastro.sigaa-ux-sigeventos-endereco-table th label,
+body.sigaa-ux-sigeventos-cadastro-endereco-active .sigaa-ux-sigeventos-inline-label {
+  color: inherit !important;
+  font-family: var(--sigaa-ux-font) !important;
+  font-size: var(--sigaa-ux-size-sm) !important;
+  font-weight: 700 !important;
+  cursor: pointer !important;
+}
+
+body.sigaa-ux-sigeventos-cadastro-endereco-active table#tableFormCadastro.sigaa-ux-sigeventos-endereco-table th.required,
+body.sigaa-ux-sigeventos-cadastro-endereco-active .sigaa-ux-sigeventos-inline-label.required {
+  background-image: none !important;
+  padding-right: 14px !important;
+}
+
+body.sigaa-ux-sigeventos-cadastro-endereco-active table#tableFormCadastro.sigaa-ux-sigeventos-endereco-table th.required::after,
+body.sigaa-ux-sigeventos-cadastro-endereco-active .sigaa-ux-sigeventos-inline-label.required::after {
+  content: " *";
+  color: var(--sigaa-ux-error) !important;
+  font-weight: 700 !important;
+}
+
+/* ── Campos de texto (.ui-inputtext) ──────────────────────────────────────── */
+
+body.sigaa-ux-sigeventos-cadastro-endereco-active table#tableFormCadastro.sigaa-ux-sigeventos-endereco-table input.ui-inputtext {
+  width: 100% !important;
+  max-width: 460px !important;
+  min-height: 38px !important;
+  padding: 8px 12px !important;
+  box-sizing: border-box !important;
+  background: var(--sigaa-ux-surface) !important;
+  background-image: none !important;
+  border: 1px solid var(--sigaa-ux-line) !important;
+  border-radius: var(--sigaa-ux-radius-sm) !important;
+  box-shadow: none !important;
+  color: var(--sigaa-ux-ink) !important;
+  font-family: var(--sigaa-ux-font) !important;
+  font-size: var(--sigaa-ux-size-base) !important;
+  font-weight: 400 !important;
+}
+
+body.sigaa-ux-sigeventos-cadastro-endereco-active table#tableFormCadastro.sigaa-ux-sigeventos-endereco-table input.ui-inputtext:focus,
+body.sigaa-ux-sigeventos-cadastro-endereco-active table#tableFormCadastro.sigaa-ux-sigeventos-endereco-table input.ui-inputtext:focus-visible {
+  outline: none !important;
+  border-color: var(--sigaa-ux-brand-950) !important;
+  box-shadow: var(--sigaa-ux-focus-ring) !important;
+}
+
+body.sigaa-ux-sigeventos-cadastro-endereco-active table#tableFormCadastro.sigaa-ux-sigeventos-endereco-table input[id$=":inputTextCEP"],
+body.sigaa-ux-sigeventos-cadastro-endereco-active table#tableFormCadastro.sigaa-ux-sigeventos-endereco-table input[id$=":inputTextNumero"] {
+  max-width: 180px !important;
+}
+
+/* ── Grupo de CEP + botão de busca SVG ────────────────────────────────────── */
+
+body.sigaa-ux-sigeventos-cadastro-endereco-active .sigaa-ux-sigeventos-cep-group {
+  display: inline-flex !important;
+  align-items: center !important;
+  gap: 8px !important;
+  max-width: 100% !important;
+}
+
+body.sigaa-ux-sigeventos-cadastro-endereco-active .sigaa-ux-sigeventos-cep-btn {
+  position: relative !important;
+  display: inline-flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  width: 38px !important;
+  min-width: 38px !important;
+  height: 38px !important;
+  min-height: 38px !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  box-sizing: border-box !important;
+  background: var(--sigaa-ux-surface) !important;
+  background-image: none !important;
+  border: 1px solid var(--sigaa-ux-line) !important;
+  border-radius: var(--sigaa-ux-radius-sm) !important;
+  box-shadow: none !important;
+  color: var(--sigaa-ux-brand-950) !important;
+  cursor: pointer !important;
+  flex-shrink: 0 !important;
+}
+
+body.sigaa-ux-sigeventos-cadastro-endereco-active .sigaa-ux-sigeventos-cep-btn:hover {
+  background: var(--sigaa-ux-brand-100) !important;
+  border-color: var(--sigaa-ux-brand-200) !important;
+  color: var(--sigaa-ux-brand-900) !important;
+}
+
+body.sigaa-ux-sigeventos-cadastro-endereco-active .sigaa-ux-sigeventos-cep-btn .ui-icon-search,
+body.sigaa-ux-sigeventos-cadastro-endereco-active .sigaa-ux-sigeventos-cep-btn .ui-button-text {
+  display: none !important;
+}
+
+body.sigaa-ux-sigeventos-cadastro-endereco-active .sigaa-ux-sigeventos-cep-icon {
+  display: inline-flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  width: 18px !important;
+  height: 18px !important;
+  pointer-events: none !important;
+}
+
+body.sigaa-ux-sigeventos-cadastro-endereco-active .sigaa-ux-sigeventos-cep-icon svg {
+  width: 18px !important;
+  height: 18px !important;
+}
+
+/* ── UF e Município (PrimeFaces SelectOneMenu) ────────────────────────────── */
+
+body.sigaa-ux-sigeventos-cadastro-endereco-active .sigaa-ux-sigeventos-municipio-cell {
+  display: table-cell !important;
+  vertical-align: middle !important;
+}
+
+body.sigaa-ux-sigeventos-cadastro-endereco-active .sigaa-ux-sigeventos-inline-label {
+  display: inline-block !important;
+  margin: 0 10px 0 0 !important;
+  padding-right: 0 !important;
+  vertical-align: middle !important;
+}
+
+body.sigaa-ux-sigeventos-cadastro-endereco-active .ui-selectonemenu.sigaa-ux-sigeventos-select {
+  position: relative !important;
+  display: inline-flex !important;
+  align-items: center !important;
+  width: 100% !important;
+  max-width: 260px !important;
+  min-height: 38px !important;
+  padding: 0 !important;
+  box-sizing: border-box !important;
+  vertical-align: middle !important;
+  background: var(--sigaa-ux-surface) !important;
+  background-image: none !important;
+  border: 1px solid var(--sigaa-ux-line) !important;
+  border-radius: var(--sigaa-ux-radius-sm) !important;
+  box-shadow: none !important;
+  color: var(--sigaa-ux-ink) !important;
+}
+
+body.sigaa-ux-sigeventos-cadastro-endereco-active .ui-selectonemenu.sigaa-ux-sigeventos-select.ui-state-focus,
+body.sigaa-ux-sigeventos-cadastro-endereco-active .ui-selectonemenu.sigaa-ux-sigeventos-select:focus-within {
+  border-color: var(--sigaa-ux-brand-950) !important;
+  box-shadow: var(--sigaa-ux-focus-ring) !important;
+}
+
+body.sigaa-ux-sigeventos-cadastro-endereco-active .ui-selectonemenu.sigaa-ux-sigeventos-select .ui-selectonemenu-label {
+  flex: 1 1 auto !important;
+  width: 100% !important;
+  min-width: 0 !important;
+  min-height: 36px !important;
+  padding: 8px 36px 8px 12px !important;
+  box-sizing: border-box !important;
+  display: flex !important;
+  align-items: center !important;
+  background: transparent !important;
+  background-image: none !important;
+  border: 0 !important;
+  box-shadow: none !important;
+  color: var(--sigaa-ux-ink) !important;
+  font-family: var(--sigaa-ux-font) !important;
+  font-size: var(--sigaa-ux-size-base) !important;
+  font-weight: 400 !important;
+  line-height: 1.3 !important;
+  overflow: hidden !important;
+  text-overflow: ellipsis !important;
+  white-space: nowrap !important;
+}
+
+body.sigaa-ux-sigeventos-cadastro-endereco-active .ui-selectonemenu.sigaa-ux-sigeventos-select .ui-selectonemenu-trigger {
+  position: absolute !important;
+  top: 0 !important;
+  right: 0 !important;
+  bottom: 0 !important;
+  width: 34px !important;
+  display: flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  padding: 0 !important;
+  background: transparent !important;
+  background-image: none !important;
+  border: 0 !important;
+  box-shadow: none !important;
+  color: var(--sigaa-ux-muted) !important;
+}
+
+body.sigaa-ux-sigeventos-cadastro-endereco-active .ui-selectonemenu.sigaa-ux-sigeventos-select .ui-selectonemenu-trigger .ui-icon-triangle-1-s {
+  display: none !important;
+}
+
+body.sigaa-ux-sigeventos-cadastro-endereco-active .sigaa-ux-sigeventos-select-caret {
+  display: inline-flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  width: 16px !important;
+  height: 16px !important;
+  pointer-events: none !important;
+}
+
+body.sigaa-ux-sigeventos-cadastro-endereco-active .sigaa-ux-sigeventos-select-caret svg {
+  width: 16px !important;
+  height: 16px !important;
+}
+
+/* Painel dropdown do PrimeFaces (anexado ao <body>) */
+body.sigaa-ux-sigeventos-cadastro-endereco-active .ui-selectonemenu-panel {
+  background: var(--sigaa-ux-surface) !important;
+  background-image: none !important;
+  border: 1px solid var(--sigaa-ux-line) !important;
+  border-radius: var(--sigaa-ux-radius-md) !important;
+  box-shadow: var(--sigaa-ux-shadow-md) !important;
+  color: var(--sigaa-ux-ink) !important;
+  font-family: var(--sigaa-ux-font) !important;
+  overflow: hidden !important;
+}
+
+body.sigaa-ux-sigeventos-cadastro-endereco-active .ui-selectonemenu-panel .ui-selectonemenu-items {
+  padding: 4px !important;
+  background: var(--sigaa-ux-surface) !important;
+}
+
+body.sigaa-ux-sigeventos-cadastro-endereco-active .ui-selectonemenu-panel .ui-selectonemenu-item {
+  padding: 8px 10px !important;
+  border: 0 !important;
+  border-radius: var(--sigaa-ux-radius-sm) !important;
+  background: transparent !important;
+  background-image: none !important;
+  color: var(--sigaa-ux-ink) !important;
+  font-family: var(--sigaa-ux-font) !important;
+  font-size: var(--sigaa-ux-size-base) !important;
+  font-weight: 400 !important;
+  cursor: pointer !important;
+}
+
+body.sigaa-ux-sigeventos-cadastro-endereco-active .ui-selectonemenu-panel .ui-selectonemenu-item.ui-state-hover {
+  background: var(--sigaa-ux-brand-50) !important;
+  color: var(--sigaa-ux-brand-950) !important;
+}
+
+body.sigaa-ux-sigeventos-cadastro-endereco-active .ui-selectonemenu-panel .ui-selectonemenu-item.ui-state-highlight {
+  background: var(--sigaa-ux-brand-950) !important;
+  color: #ffffff !important;
+  font-weight: 600 !important;
+}
+
+/* ── Rodapé com botões de ação (Alterar / Cancelar) ───────────────────────── */
+
+body.sigaa-ux-sigeventos-cadastro-endereco-active table#tableFormCadastro.sigaa-ux-sigeventos-endereco-table > tfoot td.sigaa-ux-sigeventos-actions-cell {
+  padding: 14px 16px !important;
+  background: var(--sigaa-ux-surface-soft) !important;
+  border-top: 1px solid var(--sigaa-ux-line) !important;
+  text-align: center !important;
+}
+
+body.sigaa-ux-sigeventos-cadastro-endereco-active .sigaa-ux-sigeventos-btn-primary {
+  display: inline-flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  min-height: 40px !important;
+  margin: 0 5px !important;
+  padding: 8px 22px !important;
+  background: var(--sigaa-ux-brand-950) !important;
+  background-image: none !important;
+  border: 0 !important;
+  border-radius: var(--sigaa-ux-radius-md) !important;
+  box-shadow: var(--sigaa-ux-shadow-sm) !important;
+  color: #ffffff !important;
+  font-family: var(--sigaa-ux-font) !important;
+  font-size: var(--sigaa-ux-size-base) !important;
+  font-weight: 700 !important;
+  text-shadow: none !important;
+  cursor: pointer !important;
+}
+
+body.sigaa-ux-sigeventos-cadastro-endereco-active .sigaa-ux-sigeventos-btn-primary:hover {
+  background: var(--sigaa-ux-brand-900) !important;
+}
+
+body.sigaa-ux-sigeventos-cadastro-endereco-active .sigaa-ux-sigeventos-btn-secondary {
+  display: inline-flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  min-height: 40px !important;
+  margin: 0 5px !important;
+  padding: 8px 20px !important;
+  background: var(--sigaa-ux-surface) !important;
+  background-image: none !important;
+  border: 1px solid var(--sigaa-ux-line) !important;
+  border-radius: var(--sigaa-ux-radius-md) !important;
+  box-shadow: var(--sigaa-ux-shadow-sm) !important;
+  color: var(--sigaa-ux-ink) !important;
+  font-family: var(--sigaa-ux-font) !important;
+  font-size: var(--sigaa-ux-size-base) !important;
+  font-weight: 600 !important;
+  text-shadow: none !important;
+  cursor: pointer !important;
+}
+
+body.sigaa-ux-sigeventos-cadastro-endereco-active .sigaa-ux-sigeventos-btn-secondary:hover {
+  background: var(--sigaa-ux-brand-100) !important;
+  border-color: var(--sigaa-ux-brand-200) !important;
+  color: var(--sigaa-ux-brand-900) !important;
+}
+
+body.sigaa-ux-sigeventos-cadastro-endereco-active :is(.sigaa-ux-sigeventos-btn-primary, .sigaa-ux-sigeventos-btn-secondary) .ui-button-text {
+  padding: 0 !important;
+  color: inherit !important;
+  font-family: inherit !important;
+  font-size: inherit !important;
+  font-weight: inherit !important;
+}
+
+/* ═══════════════════════════════════════════════════════════════
+   RESPONSIVIDADE MOBILE
+   ═══════════════════════════════════════════════════════════════ */
+
+@media (max-width: 768px) {
+  body.sigaa-ux-sigeventos-cadastro-endereco-active table#tableFormCadastro.sigaa-ux-sigeventos-endereco-table,
+  body.sigaa-ux-sigeventos-cadastro-endereco-active table#tableFormCadastro.sigaa-ux-sigeventos-endereco-table tbody,
+  body.sigaa-ux-sigeventos-cadastro-endereco-active table#tableFormCadastro.sigaa-ux-sigeventos-endereco-table tfoot,
+  body.sigaa-ux-sigeventos-cadastro-endereco-active table#tableFormCadastro.sigaa-ux-sigeventos-endereco-table tr,
+  body.sigaa-ux-sigeventos-cadastro-endereco-active table#tableFormCadastro.sigaa-ux-sigeventos-endereco-table th,
+  body.sigaa-ux-sigeventos-cadastro-endereco-active table#tableFormCadastro.sigaa-ux-sigeventos-endereco-table td,
+  body.sigaa-ux-sigeventos-cadastro-endereco-active .sigaa-ux-sigeventos-municipio-cell {
+    display: block !important;
+    width: 100% !important;
+    box-sizing: border-box !important;
+  }
+
+  body.sigaa-ux-sigeventos-cadastro-endereco-active table#tableFormCadastro.sigaa-ux-sigeventos-endereco-table th {
+    padding: 10px 14px 4px !important;
+    text-align: left !important;
+    white-space: normal !important;
+  }
+
+  body.sigaa-ux-sigeventos-cadastro-endereco-active table#tableFormCadastro.sigaa-ux-sigeventos-endereco-table td {
+    padding: 4px 14px 10px !important;
+  }
+
+  body.sigaa-ux-sigeventos-cadastro-endereco-active table#tableFormCadastro.sigaa-ux-sigeventos-endereco-table input.ui-inputtext,
+  body.sigaa-ux-sigeventos-cadastro-endereco-active table#tableFormCadastro.sigaa-ux-sigeventos-endereco-table input[id$=":inputTextCEP"],
+  body.sigaa-ux-sigeventos-cadastro-endereco-active table#tableFormCadastro.sigaa-ux-sigeventos-endereco-table input[id$=":inputTextNumero"],
+  body.sigaa-ux-sigeventos-cadastro-endereco-active .ui-selectonemenu.sigaa-ux-sigeventos-select {
+    width: 100% !important;
+    max-width: 100% !important;
+    min-height: 44px !important;
+    font-size: var(--sigaa-ux-size-md) !important;
+  }
+
+  body.sigaa-ux-sigeventos-cadastro-endereco-active .ui-selectonemenu.sigaa-ux-sigeventos-select .ui-selectonemenu-label {
+    min-height: 42px !important;
+    font-size: var(--sigaa-ux-size-md) !important;
+  }
+
+  body.sigaa-ux-sigeventos-cadastro-endereco-active .sigaa-ux-sigeventos-cep-group {
+    display: flex !important;
+    width: 100% !important;
+  }
+
+  body.sigaa-ux-sigeventos-cadastro-endereco-active .sigaa-ux-sigeventos-cep-group input.ui-inputtext {
+    flex: 1 1 auto !important;
+    min-width: 0 !important;
+  }
+
+  body.sigaa-ux-sigeventos-cadastro-endereco-active .sigaa-ux-sigeventos-cep-btn {
+    width: 44px !important;
+    min-width: 44px !important;
+    height: 44px !important;
+    min-height: 44px !important;
+  }
+
+  body.sigaa-ux-sigeventos-cadastro-endereco-active .sigaa-ux-sigeventos-inline-label {
+    display: block !important;
+    margin: 0 0 6px !important;
+  }
+
+  body.sigaa-ux-sigeventos-cadastro-endereco-active table#tableFormCadastro.sigaa-ux-sigeventos-endereco-table > tfoot td.sigaa-ux-sigeventos-actions-cell {
+    display: flex !important;
+    flex-direction: column !important;
+    gap: 10px !important;
+    padding: 14px !important;
+  }
+
+  body.sigaa-ux-sigeventos-cadastro-endereco-active .sigaa-ux-sigeventos-btn-primary,
+  body.sigaa-ux-sigeventos-cadastro-endereco-active .sigaa-ux-sigeventos-btn-secondary {
+    width: 100% !important;
+    min-height: 44px !important;
+    margin: 0 !important;
+    box-sizing: border-box !important;
+  }
+}
+
+/* ═══════════════════════════════════════════════════════════════
+   MODO ESCURO E ALTO CONTRASTE
+   ═══════════════════════════════════════════════════════════════ */
+
+html[data-sigaa-ux-theme="dark"] body.sigaa-ux-sigeventos-cadastro-endereco-active :is(
+  .descricaoOperacao,
+  table#tableFormCadastro.sigaa-ux-sigeventos-endereco-table,
+  table#tableFormCadastro.sigaa-ux-sigeventos-endereco-table th,
+  table#tableFormCadastro.sigaa-ux-sigeventos-endereco-table td,
+  .sigaa-ux-sigeventos-btn-secondary,
+  .ui-selectonemenu-panel,
+  .ui-selectonemenu-panel .ui-selectonemenu-items
+) {
+  background: var(--sigaa-ux-surface) !important;
+  border-color: var(--sigaa-ux-line) !important;
+  color: #f2f3f5 !important;
+}
+
+html[data-sigaa-ux-theme="dark"] body.sigaa-ux-sigeventos-cadastro-endereco-active :is(
+  table#tableFormCadastro.sigaa-ux-sigeventos-endereco-table > tfoot td.sigaa-ux-sigeventos-actions-cell,
+  table#tableFormCadastro.sigaa-ux-sigeventos-endereco-table input.ui-inputtext,
+  .sigaa-ux-sigeventos-cep-btn,
+  .ui-selectonemenu.sigaa-ux-sigeventos-select
+) {
+  background: var(--sigaa-ux-surface-soft) !important;
+  border-color: var(--sigaa-ux-line) !important;
+  color: #f2f3f5 !important;
+}
+
+html[data-sigaa-ux-theme="dark"] body.sigaa-ux-sigeventos-cadastro-endereco-active :is(
+  .ui-selectonemenu.sigaa-ux-sigeventos-select .ui-selectonemenu-label,
+  .ui-selectonemenu-panel .ui-selectonemenu-item
+) {
+  color: #f2f3f5 !important;
+}
+
+html[data-sigaa-ux-theme="dark"] body.sigaa-ux-sigeventos-cadastro-endereco-active .ui-selectonemenu-panel .ui-selectonemenu-item.ui-state-hover {
+  background: var(--sigaa-ux-surface-soft) !important;
+  color: #ffffff !important;
+}
+
+html[data-sigaa-ux-theme="dark"] body.sigaa-ux-sigeventos-cadastro-endereco-active .ui-selectonemenu-panel .ui-selectonemenu-item.ui-state-highlight {
+  background: var(--sigaa-ux-brand-950) !important;
+  color: #ffffff !important;
+}
+
+html[data-sigaa-ux-theme="dark"] body.sigaa-ux-sigeventos-cadastro-endereco-active :is(
+  .sigaa-ux-sigeventos-cep-icon,
+  .sigaa-ux-sigeventos-cep-icon svg,
+  .sigaa-ux-sigeventos-select-caret,
+  .sigaa-ux-sigeventos-select-caret svg
+) {
+  color: #ffffff !important;
+}
+
+html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-sigeventos-cadastro-endereco-active :is(
+  .descricaoOperacao,
+  table#tableFormCadastro.sigaa-ux-sigeventos-endereco-table,
+  table#tableFormCadastro.sigaa-ux-sigeventos-endereco-table > caption,
+  table#tableFormCadastro.sigaa-ux-sigeventos-endereco-table th,
+  table#tableFormCadastro.sigaa-ux-sigeventos-endereco-table td,
+  table#tableFormCadastro.sigaa-ux-sigeventos-endereco-table > tfoot td.sigaa-ux-sigeventos-actions-cell,
+  table#tableFormCadastro.sigaa-ux-sigeventos-endereco-table input.ui-inputtext,
+  .sigaa-ux-sigeventos-cep-btn,
+  .ui-selectonemenu.sigaa-ux-sigeventos-select,
+  .ui-selectonemenu.sigaa-ux-sigeventos-select .ui-selectonemenu-label,
+  .sigaa-ux-sigeventos-btn-secondary,
+  .ui-selectonemenu-panel,
+  .ui-selectonemenu-panel .ui-selectonemenu-items,
+  .ui-selectonemenu-panel .ui-selectonemenu-item
+) {
+  background: #000000 !important;
+  border-color: #ffffff !important;
+  color: #ffffff !important;
+  box-shadow: none !important;
+}
+
+html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-sigeventos-cadastro-endereco-active :is(
+  table#tableFormCadastro.sigaa-ux-sigeventos-endereco-table th.required::after,
+  .sigaa-ux-sigeventos-inline-label.required::after
+) {
+  color: #ffd60a !important;
+}
+
+html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-sigeventos-cadastro-endereco-active .sigaa-ux-sigeventos-btn-primary {
+  background: #ffd60a !important;
+  border: 1.5px solid #ffffff !important;
+  color: #000000 !important;
+}
+
+html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-sigeventos-cadastro-endereco-active :is(
+  .ui-selectonemenu-panel .ui-selectonemenu-item.ui-state-hover,
+  .ui-selectonemenu-panel .ui-selectonemenu-item.ui-state-highlight
+) {
+  background: #ffd60a !important;
+  color: #000000 !important;
+}
+
+html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-sigeventos-cadastro-endereco-active :is(
+  .sigaa-ux-sigeventos-cep-icon,
+  .sigaa-ux-sigeventos-cep-icon svg,
+  .sigaa-ux-sigeventos-select-caret,
+  .sigaa-ux-sigeventos-select-caret svg
+) {
+  color: #ffffff !important;
+}

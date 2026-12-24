@@ -1,0 +1,579 @@
+/* SIGAA MAIS — SIGEventos · Tela de Login
+   Estilos escopados para a tela PrimeFaces/JSF do SIGEventos,
+   seguindo os tokens de design e diretrizes de acessibilidade. */
+
+/* ═══════════════════════════════════════════════════════════════
+   CABEÇALHO — Seletor de idioma (#formLocale)
+   ═══════════════════════════════════════════════════════════════ */
+
+body.sigaa-ux-sigeventos-login-active .sigaa-ux-locale-form {
+  display: inline-flex !important;
+  align-items: center !important;
+  gap: 4px !important;
+  margin: 0 !important;
+  padding: 4px 6px !important;
+  background: rgba(255, 255, 255, 0.08) !important;
+  border: 1px solid rgba(255, 255, 255, 0.18) !important;
+  border-radius: var(--sigaa-ux-radius-md) !important;
+}
+
+body.sigaa-ux-sigeventos-login-active .sigaa-ux-locale-form .ui-g {
+  display: flex !important;
+  align-items: center !important;
+  gap: 4px !important;
+  margin: 0 !important;
+  padding: 0 !important;
+}
+
+body.sigaa-ux-sigeventos-login-active .sigaa-ux-locale-form .ui-g > div {
+  width: auto !important;
+  padding: 0 !important;
+  margin: 0 !important;
+  float: none !important;
+}
+
+body.sigaa-ux-sigeventos-login-active .sigaa-ux-locale-btn {
+  display: inline-flex !important;
+  align-items: center !important;
+  gap: 4px !important;
+  min-height: 26px !important;
+  padding: 2px 6px !important;
+  border-radius: var(--sigaa-ux-radius-sm) !important;
+  color: #f8fbf9 !important;
+  font-family: var(--sigaa-ux-font) !important;
+  font-size: var(--sigaa-ux-size-xs) !important;
+  font-weight: 700 !important;
+  text-decoration: none !important;
+  transition: background var(--sigaa-ux-transition) !important;
+}
+
+body.sigaa-ux-sigeventos-login-active .sigaa-ux-locale-btn:hover {
+  background: rgba(255, 255, 255, 0.16) !important;
+  color: #ffffff !important;
+  text-decoration: none !important;
+}
+
+body.sigaa-ux-sigeventos-login-active .sigaa-ux-locale-btn img {
+  display: block !important;
+  width: 14px !important;
+  height: auto !important;
+  padding: 0 !important;
+  border-radius: 2px !important;
+}
+
+/* ═══════════════════════════════════════════════════════════════
+   MENSAGENS PRIMEFACES (#mensagem)
+   ═══════════════════════════════════════════════════════════════ */
+
+body.sigaa-ux-sigeventos-login-active .sigaa-ux-sigeventos-messages:empty,
+body.sigaa-ux-sigeventos-login-active .sigaa-ux-sigeventos-messages .ui-messages:empty {
+  display: none !important;
+}
+
+body.sigaa-ux-sigeventos-login-active .sigaa-ux-sigeventos-messages .ui-messages-error,
+body.sigaa-ux-sigeventos-login-active .sigaa-ux-sigeventos-messages .ui-messages-warn,
+body.sigaa-ux-sigeventos-login-active .sigaa-ux-sigeventos-messages .ui-messages-info {
+  margin: 0 0 var(--sigaa-ux-space-4) !important;
+  padding: var(--sigaa-ux-space-3) var(--sigaa-ux-space-4) !important;
+  border-radius: var(--sigaa-ux-radius-md) !important;
+  font-family: var(--sigaa-ux-font) !important;
+  font-size: var(--sigaa-ux-size-sm) !important;
+  font-weight: 600 !important;
+  background-image: none !important;
+}
+
+/* ═══════════════════════════════════════════════════════════════
+   PAINEL DE LOGIN PRIMEFACES (#formLogin / #pnlLogin)
+   ═══════════════════════════════════════════════════════════════ */
+
+body.sigaa-ux-sigeventos-login-active .sigaa-ux-sigeventos-login-form {
+  width: 100% !important;
+  margin: 0 !important;
+  padding: 0 !important;
+}
+
+body.sigaa-ux-sigeventos-login-active .sigaa-ux-sigeventos-login-wrap {
+  display: flex !important;
+  justify-content: center !important;
+  margin: 0 !important;
+  padding: 0 !important;
+}
+
+body.sigaa-ux-sigeventos-login-active .sigaa-ux-sigeventos-spacer {
+  display: none !important;
+}
+
+body.sigaa-ux-sigeventos-login-active .sigaa-ux-sigeventos-login-col {
+  width: min(540px, 100%) !important;
+  max-width: 100% !important;
+  min-width: 0 !important;
+  padding: 0 !important;
+  float: none !important;
+}
+
+body.sigaa-ux-sigeventos-login-active #pnlLogin.sigaa-ux-login-panel {
+  width: 100% !important;
+  min-width: 0 !important;
+  margin: var(--sigaa-ux-space-4) auto var(--sigaa-ux-space-5) !important;
+  padding: 0 !important;
+  background: var(--sigaa-ux-surface) !important;
+  border: 1px solid var(--sigaa-ux-line) !important;
+  border-radius: var(--sigaa-ux-radius-lg) !important;
+  box-shadow: var(--sigaa-ux-shadow-md) !important;
+  overflow: hidden !important;
+  box-sizing: border-box !important;
+}
+
+body.sigaa-ux-sigeventos-login-active #pnlLogin_header.sigaa-ux-sigeventos-panel-header {
+  display: block !important;
+  margin: 0 !important;
+  padding: 17px 27px !important;
+  background: var(--sigaa-ux-surface-soft) !important;
+  background-image: none !important;
+  border: 0 !important;
+  border-bottom: 1px solid var(--sigaa-ux-line) !important;
+  border-radius: 0 !important;
+  color: var(--sigaa-ux-ink) !important;
+  font-family: var(--sigaa-ux-font) !important;
+  font-size: var(--sigaa-ux-size-lg) !important;
+  font-weight: 700 !important;
+  line-height: 1.35 !important;
+  text-align: left !important;
+}
+
+body.sigaa-ux-sigeventos-login-active #pnlLogin_header .ui-panel-title {
+  color: inherit !important;
+  font-family: var(--sigaa-ux-font) !important;
+  font-size: var(--sigaa-ux-size-lg) !important;
+  font-weight: 700 !important;
+}
+
+body.sigaa-ux-sigeventos-login-active #pnlLogin_content.sigaa-ux-sigeventos-panel-body {
+  padding: 22px 27px 26px !important;
+  background: var(--sigaa-ux-surface) !important;
+  border: 0 !important;
+  color: var(--sigaa-ux-ink) !important;
+}
+
+body.sigaa-ux-sigeventos-login-active .sigaa-ux-sigeventos-field-row {
+  display: grid !important;
+  grid-template-columns: 120px minmax(0, 1fr) !important;
+  align-items: center !important;
+  gap: var(--sigaa-ux-space-3) !important;
+  margin: 0 0 var(--sigaa-ux-space-3) !important;
+  padding: 0 !important;
+}
+
+body.sigaa-ux-sigeventos-login-active .sigaa-ux-sigeventos-field-label,
+body.sigaa-ux-sigeventos-login-active .sigaa-ux-sigeventos-field-control {
+  width: auto !important;
+  max-width: 100% !important;
+  min-width: 0 !important;
+  padding: 0 !important;
+  float: none !important;
+  box-sizing: border-box !important;
+}
+
+body.sigaa-ux-sigeventos-login-active .sigaa-ux-sigeventos-field-label,
+body.sigaa-ux-sigeventos-login-active .sigaa-ux-sigeventos-field-label label {
+  color: var(--sigaa-ux-ink) !important;
+  font-family: var(--sigaa-ux-font) !important;
+  font-size: var(--sigaa-ux-size-base) !important;
+  font-weight: 700 !important;
+  line-height: 1.4 !important;
+}
+
+body.sigaa-ux-sigeventos-login-active .sigaa-ux-sigeventos-field-control input[type="text"],
+body.sigaa-ux-sigeventos-login-active .sigaa-ux-sigeventos-field-control input[type="password"] {
+  display: block !important;
+  width: 100% !important;
+  max-width: 100% !important;
+  min-height: 44px !important;
+  padding: 10px 14px !important;
+  box-sizing: border-box !important;
+  background: var(--sigaa-ux-surface) !important;
+  border: 1px solid var(--sigaa-ux-line) !important;
+  border-radius: var(--sigaa-ux-radius-md) !important;
+  color: var(--sigaa-ux-ink) !important;
+  font-family: var(--sigaa-ux-font) !important;
+  font-size: var(--sigaa-ux-size-base) !important;
+  font-weight: 400 !important;
+  transition: border-color var(--sigaa-ux-transition), box-shadow var(--sigaa-ux-transition) !important;
+}
+
+body.sigaa-ux-sigeventos-login-active .sigaa-ux-sigeventos-field-control input[type="text"]:focus-visible,
+body.sigaa-ux-sigeventos-login-active .sigaa-ux-sigeventos-field-control input[type="password"]:focus-visible {
+  outline: none !important;
+  border-color: var(--sigaa-ux-brand-700) !important;
+  box-shadow: var(--sigaa-ux-focus-ring) !important;
+}
+
+/* Rádio de Vínculo (#selectTipoUsuario) */
+body.sigaa-ux-sigeventos-login-active #selectTipoUsuario.sigaa-ux-sigeventos-radio-table,
+body.sigaa-ux-sigeventos-login-active #selectTipoUsuario.sigaa-ux-sigeventos-radio-table tbody {
+  display: block !important;
+  width: 100% !important;
+  margin: 0 !important;
+  border: 0 !important;
+  background: transparent !important;
+}
+
+body.sigaa-ux-sigeventos-login-active #selectTipoUsuario.sigaa-ux-sigeventos-radio-table tr {
+  display: flex !important;
+  flex-wrap: wrap !important;
+  gap: var(--sigaa-ux-space-2) !important;
+  background: transparent !important;
+}
+
+body.sigaa-ux-sigeventos-login-active .sigaa-ux-sigeventos-radio-option {
+  display: inline-flex !important;
+  align-items: center !important;
+  gap: 8px !important;
+  min-height: 38px !important;
+  padding: 6px 12px !important;
+  background: var(--sigaa-ux-surface-soft) !important;
+  border: 1px solid var(--sigaa-ux-line) !important;
+  border-radius: var(--sigaa-ux-radius-md) !important;
+  cursor: pointer !important;
+}
+
+body.sigaa-ux-sigeventos-login-active .sigaa-ux-sigeventos-radio-option input[type="radio"] {
+  margin: 0 !important;
+  accent-color: var(--sigaa-ux-brand-950) !important;
+  cursor: pointer !important;
+}
+
+body.sigaa-ux-sigeventos-login-active .sigaa-ux-sigeventos-radio-option label {
+  margin: 0 !important;
+  color: var(--sigaa-ux-ink) !important;
+  font-family: var(--sigaa-ux-font) !important;
+  font-size: var(--sigaa-ux-size-sm) !important;
+  font-weight: 600 !important;
+  cursor: pointer !important;
+}
+
+/* Checkbox "Mostrar a Senha" */
+body.sigaa-ux-sigeventos-login-active .sigaa-ux-sigeventos-checkbox-row input[type="checkbox"] {
+  width: 18px !important;
+  height: 18px !important;
+  margin: 0 !important;
+  accent-color: var(--sigaa-ux-brand-950) !important;
+  cursor: pointer !important;
+}
+
+/* Botão Entrar (#logar3) */
+body.sigaa-ux-sigeventos-login-active .sigaa-ux-sigeventos-submit-row {
+  display: block !important;
+  margin: var(--sigaa-ux-space-4) 0 0 !important;
+  padding: 0 !important;
+}
+
+body.sigaa-ux-sigeventos-login-active .sigaa-ux-sigeventos-submit-row > div {
+  width: 100% !important;
+  padding: 0 !important;
+  float: none !important;
+}
+
+body.sigaa-ux-sigeventos-login-active #logar3.sigaa-ux-sigeventos-submit {
+  display: inline-flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  width: 100% !important;
+  min-height: 45px !important;
+  padding: 10px 20px !important;
+  background: var(--sigaa-ux-brand-950) !important;
+  background-image: none !important;
+  border: 0 !important;
+  border-radius: var(--sigaa-ux-radius-md) !important;
+  box-shadow: var(--sigaa-ux-shadow-sm) !important;
+  color: #ffffff !important;
+  font-family: var(--sigaa-ux-font) !important;
+  font-size: var(--sigaa-ux-size-base) !important;
+  font-weight: 700 !important;
+  text-shadow: none !important;
+  cursor: pointer !important;
+  transition: background var(--sigaa-ux-transition) !important;
+}
+
+body.sigaa-ux-sigeventos-login-active #logar3.sigaa-ux-sigeventos-submit:hover {
+  background: var(--sigaa-ux-brand-900) !important;
+}
+
+body.sigaa-ux-sigeventos-login-active #logar3.sigaa-ux-sigeventos-submit .ui-button-text {
+  padding: 0 !important;
+  color: inherit !important;
+  font-family: inherit !important;
+  font-size: inherit !important;
+  font-weight: inherit !important;
+}
+
+/* ═══════════════════════════════════════════════════════════════
+   AÇÕES DE CADASTRO, RECUPERAÇÃO E AJUDA
+   ═══════════════════════════════════════════════════════════════ */
+
+body.sigaa-ux-sigeventos-login-active .sigaa-ux-sigeventos-actions-form {
+  width: min(820px, 100%) !important;
+  margin: 0 auto var(--sigaa-ux-space-6) !important;
+}
+
+body.sigaa-ux-sigeventos-login-active .sigaa-ux-sigeventos-actions-grid {
+  display: grid !important;
+  grid-template-columns: repeat(3, minmax(0, 1fr)) !important;
+  gap: var(--sigaa-ux-space-3) !important;
+  width: 100% !important;
+}
+
+body.sigaa-ux-sigeventos-login-active .sigaa-ux-sigeventos-action-card {
+  display: flex !important;
+  flex-direction: column !important;
+  align-items: center !important;
+  justify-content: center !important;
+  gap: 6px !important;
+  min-height: 96px !important;
+  padding: var(--sigaa-ux-space-3) var(--sigaa-ux-space-4) !important;
+  background: var(--sigaa-ux-surface-soft) !important;
+  border: 1px solid var(--sigaa-ux-line) !important;
+  border-radius: var(--sigaa-ux-radius-md) !important;
+  text-align: center !important;
+  box-sizing: border-box !important;
+  transition: border-color var(--sigaa-ux-transition), background var(--sigaa-ux-transition), box-shadow var(--sigaa-ux-transition) !important;
+}
+
+body.sigaa-ux-sigeventos-login-active .sigaa-ux-sigeventos-action-card:hover {
+  background: var(--sigaa-ux-surface) !important;
+  border-color: var(--sigaa-ux-brand-700) !important;
+  box-shadow: var(--sigaa-ux-shadow-sm) !important;
+}
+
+body.sigaa-ux-sigeventos-login-active .sigaa-ux-sigeventos-action-link {
+  display: inline-flex !important;
+  flex-direction: column !important;
+  align-items: center !important;
+  gap: 8px !important;
+  color: var(--sigaa-ux-brand-700) !important;
+  font-family: var(--sigaa-ux-font) !important;
+  font-size: var(--sigaa-ux-size-sm) !important;
+  font-weight: 700 !important;
+  line-height: 1.35 !important;
+  text-decoration: none !important;
+}
+
+body.sigaa-ux-sigeventos-login-active .sigaa-ux-sigeventos-action-link:hover {
+  color: var(--sigaa-ux-brand-900) !important;
+  text-decoration: underline !important;
+}
+
+body.sigaa-ux-sigeventos-login-active .sigaa-ux-sigeventos-action-icon {
+  display: grid !important;
+  place-items: center !important;
+  width: 24px !important;
+  height: 24px !important;
+  color: var(--sigaa-ux-brand-700) !important;
+}
+
+body.sigaa-ux-sigeventos-login-active .sigaa-ux-sigeventos-action-icon svg {
+  width: 21px !important;
+  height: 21px !important;
+  fill: none !important;
+  stroke: currentColor !important;
+  stroke-width: 1.75 !important;
+  stroke-linecap: round !important;
+  stroke-linejoin: round !important;
+}
+
+body.sigaa-ux-sigeventos-login-active .sigaa-ux-sigeventos-action-note {
+  color: var(--sigaa-ux-muted) !important;
+  font-family: var(--sigaa-ux-font) !important;
+  font-size: var(--sigaa-ux-size-xs) !important;
+  font-weight: 400 !important;
+  line-height: 1.35 !important;
+}
+
+/* ═══════════════════════════════════════════════════════════════
+   CARTÕES DE SISTEMAS (.sigaa-ux-systems-grid)
+   ═══════════════════════════════════════════════════════════════ */
+
+body.sigaa-ux-sigeventos-login-active .sigaa-ux-systems-grid {
+  display: grid !important;
+  grid-template-columns: repeat(4, minmax(0, 1fr)) !important;
+  gap: 14px !important;
+  width: 100% !important;
+  margin: var(--sigaa-ux-space-2) auto var(--sigaa-ux-space-5) !important;
+  padding: 0 !important;
+}
+
+body.sigaa-ux-sigeventos-login-active .sigaa-ux-systems-grid-item {
+  width: auto !important;
+  max-width: none !important;
+  min-width: 0 !important;
+  padding: 0 !important;
+  margin: 0 !important;
+  float: none !important;
+  display: flex !important;
+}
+
+body.sigaa-ux-sigeventos-login-active .sigaa-ux-systems-grid .sigaa-ux-system-card {
+  flex: 1 1 auto !important;
+  width: 100% !important;
+  min-height: 104px !important;
+}
+
+/* ═══════════════════════════════════════════════════════════════
+   RODAPÉ
+   ═══════════════════════════════════════════════════════════════ */
+
+body.sigaa-ux-sigeventos-login-active #rodape .sigaa-ux-sigeventos-version-link {
+  color: var(--sigaa-ux-brand-700) !important;
+  font-weight: 600 !important;
+  cursor: pointer !important;
+  margin-left: 6px !important;
+}
+
+/* ═══════════════════════════════════════════════════════════════
+   RESPONSIVIDADE MOBILE
+   ═══════════════════════════════════════════════════════════════ */
+
+@media (max-width: 768px) {
+  body.sigaa-ux-sigeventos-login-active .sigaa-ux-locale-form {
+    display: none !important;
+  }
+
+  body.sigaa-ux-sigeventos-login-active #pnlLogin_header.sigaa-ux-sigeventos-panel-header {
+    padding: 14px 16px !important;
+  }
+
+  body.sigaa-ux-sigeventos-login-active #pnlLogin_content.sigaa-ux-sigeventos-panel-body {
+    padding: 16px !important;
+  }
+
+  body.sigaa-ux-sigeventos-login-active .sigaa-ux-sigeventos-field-row {
+    grid-template-columns: 1fr !important;
+    gap: 6px !important;
+  }
+
+  body.sigaa-ux-sigeventos-login-active .sigaa-ux-sigeventos-checkbox-row {
+    grid-template-columns: auto minmax(0, 1fr) !important;
+    align-items: center !important;
+  }
+
+  body.sigaa-ux-sigeventos-login-active .sigaa-ux-sigeventos-radio-option {
+    flex: 1 1 100% !important;
+    min-height: 44px !important;
+  }
+
+  body.sigaa-ux-sigeventos-login-active .sigaa-ux-sigeventos-field-control input[type="text"],
+  body.sigaa-ux-sigeventos-login-active .sigaa-ux-sigeventos-field-control input[type="password"] {
+    min-height: 46px !important;
+    font-size: var(--sigaa-ux-size-md) !important;
+  }
+
+  body.sigaa-ux-sigeventos-login-active #logar3.sigaa-ux-sigeventos-submit {
+    min-height: 46px !important;
+  }
+
+  body.sigaa-ux-sigeventos-login-active .sigaa-ux-sigeventos-actions-grid {
+    grid-template-columns: 1fr !important;
+  }
+
+  body.sigaa-ux-sigeventos-login-active .sigaa-ux-sigeventos-action-card {
+    min-height: 0 !important;
+    padding: 14px !important;
+  }
+
+  body.sigaa-ux-sigeventos-login-active .sigaa-ux-sigeventos-systems-grid,
+  body.sigaa-ux-sigeventos-login-active .sigaa-ux-systems-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+    gap: 9px !important;
+  }
+
+  body.sigaa-ux-sigeventos-login-active .sigaa-ux-systems-grid .sigaa-ux-system-card {
+    min-height: 92px !important;
+  }
+}
+
+@media (max-width: 360px) {
+  body.sigaa-ux-sigeventos-login-active .sigaa-ux-systems-grid {
+    grid-template-columns: 1fr !important;
+    gap: 8px !important;
+  }
+
+  body.sigaa-ux-sigeventos-login-active .sigaa-ux-systems-grid .sigaa-ux-system-card {
+    min-height: 70px !important;
+  }
+}
+
+/* ═══════════════════════════════════════════════════════════════
+   MODO ESCURO (dark) E ALTO CONTRASTE (high-contrast)
+   ═══════════════════════════════════════════════════════════════ */
+
+html[data-sigaa-ux-theme="dark"] body.sigaa-ux-sigeventos-login-active :is(
+  #pnlLogin.sigaa-ux-login-panel,
+  #pnlLogin_content.sigaa-ux-sigeventos-panel-body,
+  .sigaa-ux-sigeventos-action-card,
+  .sigaa-ux-sigeventos-radio-option
+) {
+  background: var(--sigaa-ux-surface) !important;
+  border-color: var(--sigaa-ux-line) !important;
+  color: #f2f3f5 !important;
+}
+
+html[data-sigaa-ux-theme="dark"] body.sigaa-ux-sigeventos-login-active #pnlLogin_header.sigaa-ux-sigeventos-panel-header {
+  background: var(--sigaa-ux-surface-soft) !important;
+  border-color: var(--sigaa-ux-line) !important;
+  color: #ffffff !important;
+}
+
+html[data-sigaa-ux-theme="dark"] body.sigaa-ux-sigeventos-login-active :is(
+  .sigaa-ux-sigeventos-action-link,
+  .sigaa-ux-sigeventos-action-icon,
+  .sigaa-ux-sigeventos-action-icon svg,
+  .sigaa-ux-system-icon,
+  .sigaa-ux-system-icon svg,
+  #rodape .sigaa-ux-sigeventos-version-link
+) {
+  color: #ffffff !important;
+}
+
+html[data-sigaa-ux-theme="dark"] body.sigaa-ux-sigeventos-login-active .sigaa-ux-sigeventos-field-control input[type="text"],
+html[data-sigaa-ux-theme="dark"] body.sigaa-ux-sigeventos-login-active .sigaa-ux-sigeventos-field-control input[type="password"] {
+  background: var(--sigaa-ux-surface-soft) !important;
+  border-color: var(--sigaa-ux-line) !important;
+  color: #f2f3f5 !important;
+}
+
+html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-sigeventos-login-active :is(
+  #pnlLogin.sigaa-ux-login-panel,
+  #pnlLogin_header.sigaa-ux-sigeventos-panel-header,
+  #pnlLogin_content.sigaa-ux-sigeventos-panel-body,
+  .sigaa-ux-sigeventos-action-card,
+  .sigaa-ux-sigeventos-radio-option,
+  .sigaa-ux-sigeventos-field-control input[type="text"],
+  .sigaa-ux-sigeventos-field-control input[type="password"]
+) {
+  background: #000000 !important;
+  border: 1.5px solid #ffffff !important;
+  color: #ffffff !important;
+  box-shadow: none !important;
+}
+
+html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-sigeventos-login-active :is(
+  .sigaa-ux-sigeventos-action-link,
+  #rodape .sigaa-ux-sigeventos-version-link
+) {
+  color: #ffd60a !important;
+}
+
+html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-sigeventos-login-active :is(
+  .sigaa-ux-sigeventos-action-icon,
+  .sigaa-ux-sigeventos-action-icon svg,
+  .sigaa-ux-system-icon,
+  .sigaa-ux-system-icon svg
+) {
+  color: #ffffff !important;
+}
+
+html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-sigeventos-login-active #logar3.sigaa-ux-sigeventos-submit {
+  background: #ffd60a !important;
+  color: #000000 !important;
+  border: 1.5px solid #ffffff !important;
+}

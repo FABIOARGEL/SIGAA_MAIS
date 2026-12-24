@@ -1,0 +1,565 @@
+/* SIGAA MAIS — SIGEventos · Gerenciar Minhas Submissões (CSS)
+   Estilos escopados para filtros, toolbar, listagem, estado vazio e responsividade. */
+
+/* ═══════════════════════════════════════════════════════════════
+   DESCRIÇÃO DA OPERAÇÃO (.descricaoOperacao)
+   ═══════════════════════════════════════════════════════════════ */
+
+body.sigaa-ux-sigeventos-submissoes-active .descricaoOperacao {
+  margin: 0 0 var(--sigaa-ux-space-4) !important;
+  padding: 16px 20px !important;
+  background: var(--sigaa-ux-surface) !important;
+  border: 1px solid var(--sigaa-ux-line) !important;
+  border-radius: var(--sigaa-ux-radius-md) !important;
+  box-shadow: var(--sigaa-ux-shadow-sm) !important;
+  color: var(--sigaa-ux-ink) !important;
+  font-family: var(--sigaa-ux-font) !important;
+  font-size: var(--sigaa-ux-size-base) !important;
+  line-height: 1.55 !important;
+}
+
+body.sigaa-ux-sigeventos-submissoes-active .descricaoOperacao p {
+  margin: 0 0 8px !important;
+  color: inherit !important;
+}
+
+body.sigaa-ux-sigeventos-submissoes-active .descricaoOperacao ul {
+  margin: 8px 0 12px !important;
+  padding-left: 20px !important;
+}
+
+body.sigaa-ux-sigeventos-submissoes-active .descricaoOperacao li {
+  margin-bottom: 4px !important;
+  color: inherit !important;
+}
+
+body.sigaa-ux-sigeventos-submissoes-active .sigaa-ux-sigeventos-notice-subheading {
+  display: block !important;
+  margin-top: 12px !important;
+  padding-bottom: 4px !important;
+  border-bottom: 1px solid var(--sigaa-ux-line) !important;
+  color: var(--sigaa-ux-brand-700) !important;
+  font-size: var(--sigaa-ux-size-sm) !important;
+  font-weight: 700 !important;
+  text-transform: uppercase !important;
+  letter-spacing: 0.03em !important;
+}
+
+/* ═══════════════════════════════════════════════════════════════
+   FILTROS (table.formulario)
+   ═══════════════════════════════════════════════════════════════ */
+
+body.sigaa-ux-sigeventos-submissoes-active table.formulario.sigaa-ux-sigeventos-filter-table {
+  width: 100% !important;
+  max-width: 100% !important;
+  margin: 0 0 var(--sigaa-ux-space-4) !important;
+  background: var(--sigaa-ux-surface) !important;
+  border: 1px solid var(--sigaa-ux-line) !important;
+  border-radius: var(--sigaa-ux-radius-lg) !important;
+  box-shadow: var(--sigaa-ux-shadow-sm) !important;
+  border-collapse: separate !important;
+  border-spacing: 0 !important;
+  overflow: hidden !important;
+}
+
+body.sigaa-ux-sigeventos-submissoes-active table.formulario.sigaa-ux-sigeventos-filter-table > caption {
+  padding: 12px 16px !important;
+  background: var(--sigaa-ux-brand-950) !important;
+  color: #ffffff !important;
+  font-family: var(--sigaa-ux-font) !important;
+  font-size: var(--sigaa-ux-size-md) !important;
+  font-weight: 700 !important;
+  text-align: left !important;
+}
+
+body.sigaa-ux-sigeventos-submissoes-active table.formulario.sigaa-ux-sigeventos-filter-table th {
+  padding: 10px 14px !important;
+  background: var(--sigaa-ux-surface) !important;
+  border: 0 !important;
+  color: var(--sigaa-ux-ink) !important;
+  font-family: var(--sigaa-ux-font) !important;
+  font-size: var(--sigaa-ux-size-sm) !important;
+  font-weight: 700 !important;
+  text-align: right !important;
+  vertical-align: middle !important;
+}
+
+body.sigaa-ux-sigeventos-submissoes-active table.formulario.sigaa-ux-sigeventos-filter-table td {
+  padding: 10px 14px !important;
+  background: var(--sigaa-ux-surface) !important;
+  border: 0 !important;
+  color: var(--sigaa-ux-ink) !important;
+  font-family: var(--sigaa-ux-font) !important;
+  font-size: var(--sigaa-ux-size-base) !important;
+  vertical-align: middle !important;
+}
+
+body.sigaa-ux-sigeventos-submissoes-active table.formulario.sigaa-ux-sigeventos-filter-table input[type="text"] {
+  width: 100% !important;
+  max-width: 420px !important;
+  min-height: 38px !important;
+  padding: 8px 12px !important;
+  box-sizing: border-box !important;
+  background: var(--sigaa-ux-surface) !important;
+  border: 1px solid var(--sigaa-ux-line) !important;
+  border-radius: var(--sigaa-ux-radius-sm) !important;
+  box-shadow: none !important;
+  color: var(--sigaa-ux-ink) !important;
+  font-family: var(--sigaa-ux-font) !important;
+  font-size: var(--sigaa-ux-size-base) !important;
+}
+
+body.sigaa-ux-sigeventos-submissoes-active table.formulario.sigaa-ux-sigeventos-filter-table input[type="checkbox"] {
+  width: 18px !important;
+  height: 18px !important;
+  margin: 0 !important;
+  accent-color: var(--sigaa-ux-brand-950) !important;
+  cursor: pointer !important;
+}
+
+body.sigaa-ux-sigeventos-submissoes-active table.formulario.sigaa-ux-sigeventos-filter-table .ui-calendar {
+  display: inline-flex !important;
+  align-items: center !important;
+  gap: 6px !important;
+  max-width: 100% !important;
+}
+
+body.sigaa-ux-sigeventos-submissoes-active table.formulario.sigaa-ux-sigeventos-filter-table .ui-calendar input[type="text"] {
+  max-width: 180px !important;
+}
+
+body.sigaa-ux-sigeventos-submissoes-active table.formulario.sigaa-ux-sigeventos-filter-table .ui-calendar > .ui-datepicker-trigger {
+  display: none !important;
+}
+
+body.sigaa-ux-sigeventos-submissoes-active .sigaa-ux-sigeventos-date-btn {
+  position: relative !important;
+  display: inline-flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  width: 38px !important;
+  min-width: 38px !important;
+  height: 38px !important;
+  min-height: 38px !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  background: var(--sigaa-ux-surface) !important;
+  border: 1px solid var(--sigaa-ux-line) !important;
+  border-radius: var(--sigaa-ux-radius-sm) !important;
+  color: var(--sigaa-ux-brand-700) !important;
+  cursor: pointer !important;
+  overflow: hidden !important;
+}
+
+body.sigaa-ux-sigeventos-submissoes-active .sigaa-ux-sigeventos-date-btn:hover {
+  background: var(--sigaa-ux-brand-100) !important;
+  border-color: var(--sigaa-ux-brand-200) !important;
+}
+
+body.sigaa-ux-sigeventos-submissoes-active .sigaa-ux-sigeventos-date-icon {
+  display: inline-flex !important;
+  width: 18px !important;
+  height: 18px !important;
+  pointer-events: none !important;
+}
+
+body.sigaa-ux-sigeventos-submissoes-active .sigaa-ux-sigeventos-date-icon svg {
+  width: 18px !important;
+  height: 18px !important;
+}
+
+body.sigaa-ux-sigeventos-submissoes-active .sigaa-ux-sigeventos-date-btn .sigaa-ux-date-proxy {
+  position: absolute !important;
+  inset: 0 !important;
+  width: 100% !important;
+  height: 100% !important;
+  opacity: 0 !important;
+  cursor: pointer !important;
+}
+
+body.sigaa-ux-sigeventos-submissoes-active table.formulario.sigaa-ux-sigeventos-filter-table > tfoot td {
+  padding: 12px 16px !important;
+  background: var(--sigaa-ux-surface-soft) !important;
+  border-top: 1px solid var(--sigaa-ux-line) !important;
+  text-align: center !important;
+}
+
+/* Botões Primário e Secundário */
+body.sigaa-ux-sigeventos-submissoes-active .sigaa-ux-sigeventos-btn-primary {
+  display: inline-flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  min-height: 40px !important;
+  padding: 8px 22px !important;
+  background: var(--sigaa-ux-brand-950) !important;
+  background-image: none !important;
+  border: 0 !important;
+  border-radius: var(--sigaa-ux-radius-md) !important;
+  box-shadow: var(--sigaa-ux-shadow-sm) !important;
+  color: #ffffff !important;
+  font-family: var(--sigaa-ux-font) !important;
+  font-size: var(--sigaa-ux-size-base) !important;
+  font-weight: 700 !important;
+  text-shadow: none !important;
+  cursor: pointer !important;
+}
+
+body.sigaa-ux-sigeventos-submissoes-active .sigaa-ux-sigeventos-btn-primary:hover {
+  background: var(--sigaa-ux-brand-900) !important;
+}
+
+body.sigaa-ux-sigeventos-submissoes-active .sigaa-ux-sigeventos-btn-secondary {
+  display: inline-flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  min-height: 38px !important;
+  padding: 8px 18px !important;
+  background: var(--sigaa-ux-surface) !important;
+  background-image: none !important;
+  border: 1px solid var(--sigaa-ux-line) !important;
+  border-radius: var(--sigaa-ux-radius-md) !important;
+  box-shadow: var(--sigaa-ux-shadow-sm) !important;
+  color: var(--sigaa-ux-ink) !important;
+  font-family: var(--sigaa-ux-font) !important;
+  font-size: var(--sigaa-ux-size-sm) !important;
+  font-weight: 600 !important;
+  text-shadow: none !important;
+  cursor: pointer !important;
+}
+
+body.sigaa-ux-sigeventos-submissoes-active .sigaa-ux-sigeventos-btn-secondary:hover {
+  background: var(--sigaa-ux-brand-100) !important;
+  border-color: var(--sigaa-ux-brand-200) !important;
+  color: var(--sigaa-ux-brand-900) !important;
+}
+
+body.sigaa-ux-sigeventos-submissoes-active :is(.sigaa-ux-sigeventos-btn-primary, .sigaa-ux-sigeventos-btn-secondary) .ui-button-text {
+  padding: 0 !important;
+  color: inherit !important;
+  font-family: inherit !important;
+  font-size: inherit !important;
+  font-weight: inherit !important;
+}
+
+/* ═══════════════════════════════════════════════════════════════
+   BARRA DE AÇÕES (.infoAltRem)
+   ═══════════════════════════════════════════════════════════════ */
+
+body.sigaa-ux-sigeventos-submissoes-active .sigaa-ux-sigeventos-toolbar {
+  display: flex !important;
+  flex-wrap: wrap !important;
+  align-items: center !important;
+  justify-content: flex-start !important;
+  gap: 10px 18px !important;
+  margin: 0 0 var(--sigaa-ux-space-4) !important;
+  padding: 0 !important;
+  background: transparent !important;
+  border: 0 !important;
+  box-shadow: none !important;
+}
+
+body.sigaa-ux-sigeventos-submissoes-active .sigaa-ux-sigeventos-toolbar-btn {
+  display: inline-flex !important;
+  align-items: center !important;
+  gap: 8px !important;
+  min-height: 36px !important;
+  padding: 6px 12px !important;
+  background: var(--sigaa-ux-brand-950) !important;
+  border-radius: var(--sigaa-ux-radius-md) !important;
+  color: #ffffff !important;
+  font-family: var(--sigaa-ux-font) !important;
+  font-size: var(--sigaa-ux-size-sm) !important;
+  font-weight: 700 !important;
+  text-decoration: none !important;
+}
+
+body.sigaa-ux-sigeventos-submissoes-active .sigaa-ux-sigeventos-toolbar-btn:hover {
+  background: var(--sigaa-ux-brand-900) !important;
+  color: #ffffff !important;
+  text-decoration: none !important;
+}
+
+body.sigaa-ux-sigeventos-submissoes-active .sigaa-ux-sigeventos-toolbar-icon {
+  display: inline-flex !important;
+  width: 16px !important;
+  height: 16px !important;
+}
+
+body.sigaa-ux-sigeventos-submissoes-active .sigaa-ux-sigeventos-toolbar-icon svg {
+  width: 16px !important;
+  height: 16px !important;
+}
+
+body.sigaa-ux-sigeventos-submissoes-active .sigaa-ux-sigeventos-legend {
+  display: flex !important;
+  flex-wrap: wrap !important;
+  align-items: center !important;
+  justify-content: center !important;
+  gap: 10px 18px !important;
+  margin: 0 0 var(--sigaa-ux-space-4) !important;
+  padding: 10px 14px !important;
+  background: var(--sigaa-ux-surface) !important;
+  border: 1px solid var(--sigaa-ux-line) !important;
+  border-radius: var(--sigaa-ux-radius-md) !important;
+  box-shadow: var(--sigaa-ux-shadow-sm) !important;
+}
+
+body.sigaa-ux-sigeventos-submissoes-active .sigaa-ux-sigeventos-legend-item {
+  display: inline-flex !important;
+  align-items: center !important;
+  gap: 8px !important;
+  color: var(--sigaa-ux-muted) !important;
+  font-family: var(--sigaa-ux-font) !important;
+  font-size: var(--sigaa-ux-size-sm) !important;
+  font-weight: 600 !important;
+}
+
+body.sigaa-ux-sigeventos-submissoes-active .sigaa-ux-sigeventos-legend-icon {
+  display: inline-flex !important;
+  width: 16px !important;
+  height: 16px !important;
+  color: var(--sigaa-ux-brand-700) !important;
+}
+
+body.sigaa-ux-sigeventos-submissoes-active .sigaa-ux-sigeventos-legend-icon svg {
+  width: 16px !important;
+  height: 16px !important;
+}
+
+/* ═══════════════════════════════════════════════════════════════
+   LISTAGEM E ESTADO VAZIO (table.listagem)
+   ═══════════════════════════════════════════════════════════════ */
+
+body.sigaa-ux-sigeventos-submissoes-active table.listagem.sigaa-ux-sigeventos-listagem {
+  width: 100% !important;
+  max-width: 100% !important;
+  margin: 0 !important;
+  background: var(--sigaa-ux-surface) !important;
+  border: 1px solid var(--sigaa-ux-line) !important;
+  border-radius: var(--sigaa-ux-radius-lg) !important;
+  box-shadow: var(--sigaa-ux-shadow-sm) !important;
+  border-collapse: separate !important;
+  border-spacing: 0 !important;
+  overflow: hidden !important;
+}
+
+body.sigaa-ux-sigeventos-submissoes-active table.listagem.sigaa-ux-sigeventos-listagem > caption {
+  padding: 12px 16px !important;
+  background: var(--sigaa-ux-brand-950) !important;
+  color: #ffffff !important;
+  font-family: var(--sigaa-ux-font) !important;
+  font-size: var(--sigaa-ux-size-md) !important;
+  font-weight: 700 !important;
+  text-align: left !important;
+}
+
+body.sigaa-ux-sigeventos-submissoes-active table.listagem.sigaa-ux-sigeventos-listagem th {
+  padding: 10px 14px !important;
+  background: var(--sigaa-ux-surface-soft) !important;
+  border-bottom: 1px solid var(--sigaa-ux-line) !important;
+  color: var(--sigaa-ux-ink) !important;
+  font-family: var(--sigaa-ux-font) !important;
+  font-size: var(--sigaa-ux-size-sm) !important;
+  font-weight: 700 !important;
+  text-align: left !important;
+}
+
+body.sigaa-ux-sigeventos-submissoes-active table.listagem.sigaa-ux-sigeventos-listagem td {
+  padding: 12px 14px !important;
+  background: var(--sigaa-ux-surface) !important;
+  border-bottom: 1px solid var(--sigaa-ux-line) !important;
+  color: var(--sigaa-ux-ink) !important;
+  font-family: var(--sigaa-ux-font) !important;
+  font-size: var(--sigaa-ux-size-base) !important;
+}
+
+body.sigaa-ux-sigeventos-submissoes-active table.listagem.sigaa-ux-sigeventos-listagem tr.evento td {
+  background: var(--sigaa-ux-brand-50) !important;
+  color: var(--sigaa-ux-brand-950) !important;
+  font-weight: 700 !important;
+}
+
+body.sigaa-ux-sigeventos-submissoes-active table.listagem.sigaa-ux-sigeventos-listagem > tfoot td {
+  padding: 12px 16px !important;
+  background: var(--sigaa-ux-surface-soft) !important;
+  border-bottom: 0 !important;
+  text-align: center !important;
+}
+
+body.sigaa-ux-sigeventos-submissoes-active .sigaa-ux-sigeventos-empty-state {
+  display: flex !important;
+  flex-direction: column !important;
+  align-items: center !important;
+  justify-content: center !important;
+  gap: 10px !important;
+  padding: var(--sigaa-ux-space-5) var(--sigaa-ux-space-4) !important;
+  color: var(--sigaa-ux-muted) !important;
+  font-family: var(--sigaa-ux-font) !important;
+  font-size: var(--sigaa-ux-size-md) !important;
+  font-weight: 600 !important;
+  text-align: center !important;
+}
+
+body.sigaa-ux-sigeventos-submissoes-active .sigaa-ux-sigeventos-empty-icon {
+  display: grid !important;
+  place-items: center !important;
+  width: 44px !important;
+  height: 44px !important;
+  background: var(--sigaa-ux-surface-soft) !important;
+  border: 1px solid var(--sigaa-ux-line) !important;
+  border-radius: var(--sigaa-ux-radius-md) !important;
+  color: var(--sigaa-ux-brand-700) !important;
+}
+
+body.sigaa-ux-sigeventos-submissoes-active .sigaa-ux-sigeventos-empty-icon svg {
+  width: 24px !important;
+  height: 24px !important;
+}
+
+body.sigaa-ux-sigeventos-submissoes-active table.visualizacao td.subFormulario {
+  background: var(--sigaa-ux-brand-50) !important;
+  color: var(--sigaa-ux-brand-950) !important;
+  font-weight: 700 !important;
+}
+
+body.sigaa-ux-sigeventos-submissoes-active .sigaa-ux-sigeventos-empty-inline {
+  padding: 16px !important;
+  text-align: center !important;
+  color: var(--sigaa-ux-muted) !important;
+  font-weight: 600 !important;
+}
+
+/* ═══════════════════════════════════════════════════════════════
+   RESPONSIVIDADE MOBILE
+   ═══════════════════════════════════════════════════════════════ */
+
+@media (max-width: 768px) {
+  body.sigaa-ux-sigeventos-submissoes-active table.formulario.sigaa-ux-sigeventos-filter-table tbody,
+  body.sigaa-ux-sigeventos-submissoes-active table.formulario.sigaa-ux-sigeventos-filter-table tr,
+  body.sigaa-ux-sigeventos-submissoes-active table.formulario.sigaa-ux-sigeventos-filter-table th,
+  body.sigaa-ux-sigeventos-submissoes-active table.formulario.sigaa-ux-sigeventos-filter-table td {
+    display: block !important;
+    width: 100% !important;
+    box-sizing: border-box !important;
+  }
+
+  body.sigaa-ux-sigeventos-submissoes-active table.formulario.sigaa-ux-sigeventos-filter-table th {
+    padding: 10px 14px 4px !important;
+    text-align: left !important;
+  }
+
+  body.sigaa-ux-sigeventos-submissoes-active table.formulario.sigaa-ux-sigeventos-filter-table td {
+    padding: 4px 14px 10px !important;
+  }
+
+  body.sigaa-ux-sigeventos-submissoes-active table.formulario.sigaa-ux-sigeventos-filter-table input[type="text"],
+  body.sigaa-ux-sigeventos-submissoes-active table.formulario.sigaa-ux-sigeventos-filter-table .ui-calendar input[type="text"] {
+    max-width: 100% !important;
+    min-height: 44px !important;
+    font-size: var(--sigaa-ux-size-md) !important;
+  }
+
+  body.sigaa-ux-sigeventos-submissoes-active .sigaa-ux-sigeventos-btn-primary,
+  body.sigaa-ux-sigeventos-submissoes-active .sigaa-ux-sigeventos-btn-secondary,
+  body.sigaa-ux-sigeventos-submissoes-active .sigaa-ux-sigeventos-toolbar-btn {
+    width: 100% !important;
+    min-height: 44px !important;
+    justify-content: center !important;
+    box-sizing: border-box !important;
+  }
+}
+
+/* ═══════════════════════════════════════════════════════════════
+   MODO ESCURO E ALTO CONTRASTE
+   ═══════════════════════════════════════════════════════════════ */
+
+html[data-sigaa-ux-theme="dark"] body.sigaa-ux-sigeventos-submissoes-active :is(
+  .descricaoOperacao,
+  table.formulario.sigaa-ux-sigeventos-filter-table,
+  table.formulario.sigaa-ux-sigeventos-filter-table th,
+  table.formulario.sigaa-ux-sigeventos-filter-table td,
+  table.listagem.sigaa-ux-sigeventos-listagem,
+  table.listagem.sigaa-ux-sigeventos-listagem td,
+  .sigaa-ux-sigeventos-legend,
+  .sigaa-ux-sigeventos-btn-secondary,
+  .sigaa-ux-sigeventos-empty-icon
+) {
+  background: var(--sigaa-ux-surface) !important;
+  border-color: var(--sigaa-ux-line) !important;
+  color: #f2f3f5 !important;
+}
+
+html[data-sigaa-ux-theme="dark"] body.sigaa-ux-sigeventos-submissoes-active .sigaa-ux-sigeventos-notice-subheading {
+  color: #ffffff !important;
+  border-color: var(--sigaa-ux-line) !important;
+}
+
+html[data-sigaa-ux-theme="dark"] body.sigaa-ux-sigeventos-submissoes-active :is(
+  table.formulario.sigaa-ux-sigeventos-filter-table > tfoot td,
+  table.listagem.sigaa-ux-sigeventos-listagem th,
+  table.listagem.sigaa-ux-sigeventos-listagem > tfoot td,
+  table.formulario.sigaa-ux-sigeventos-filter-table input[type="text"],
+  .sigaa-ux-sigeventos-date-btn
+) {
+  background: var(--sigaa-ux-surface-soft) !important;
+  border-color: var(--sigaa-ux-line) !important;
+  color: #f2f3f5 !important;
+}
+
+html[data-sigaa-ux-theme="dark"] body.sigaa-ux-sigeventos-submissoes-active :is(
+  .sigaa-ux-sigeventos-date-icon,
+  .sigaa-ux-sigeventos-date-icon svg,
+  .sigaa-ux-sigeventos-legend-icon,
+  .sigaa-ux-sigeventos-legend-icon svg
+) {
+  color: #ffffff !important;
+}
+
+html[data-sigaa-ux-theme="dark"] body.sigaa-ux-sigeventos-submissoes-active .sigaa-ux-sigeventos-empty-icon,
+html[data-sigaa-ux-theme="dark"] body.sigaa-ux-sigeventos-submissoes-active .sigaa-ux-sigeventos-empty-icon svg {
+  color: #ffffff !important;
+}
+
+html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-sigeventos-submissoes-active :is(
+  .descricaoOperacao,
+  table.formulario.sigaa-ux-sigeventos-filter-table,
+  table.formulario.sigaa-ux-sigeventos-filter-table > caption,
+  table.formulario.sigaa-ux-sigeventos-filter-table th,
+  table.formulario.sigaa-ux-sigeventos-filter-table td,
+  table.formulario.sigaa-ux-sigeventos-filter-table > tfoot td,
+  table.formulario.sigaa-ux-sigeventos-filter-table input[type="text"],
+  .sigaa-ux-sigeventos-date-btn,
+  table.listagem.sigaa-ux-sigeventos-listagem,
+  table.listagem.sigaa-ux-sigeventos-listagem > caption,
+  table.listagem.sigaa-ux-sigeventos-listagem th,
+  table.listagem.sigaa-ux-sigeventos-listagem td,
+  table.listagem.sigaa-ux-sigeventos-listagem > tfoot td,
+  .sigaa-ux-sigeventos-legend,
+  .sigaa-ux-sigeventos-btn-secondary,
+  .sigaa-ux-sigeventos-empty-icon
+) {
+  background: #000000 !important;
+  border-color: #ffffff !important;
+  color: #ffffff !important;
+  box-shadow: none !important;
+}
+
+html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-sigeventos-submissoes-active :is(
+  .sigaa-ux-sigeventos-btn-primary,
+  .sigaa-ux-sigeventos-toolbar-btn
+) {
+  background: #ffd60a !important;
+  border: 1.5px solid #ffffff !important;
+  color: #000000 !important;
+}
+
+html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-sigeventos-submissoes-active :is(
+  .sigaa-ux-sigeventos-empty-icon,
+  .sigaa-ux-sigeventos-empty-icon svg,
+  .sigaa-ux-sigeventos-date-icon,
+  .sigaa-ux-sigeventos-date-icon svg,
+  .sigaa-ux-sigeventos-legend-icon,
+  .sigaa-ux-sigeventos-legend-icon svg
+) {
+  color: #ffffff !important;
+}
