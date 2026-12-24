@@ -43,16 +43,22 @@
   const isLogOffRoute =
     window.location.pathname.includes("/logar.do") &&
     window.location.search.includes("dispatch=logOff");
-  const isSigadminLoginPath = /^\/admin\/(?:login\.jsf)?$/i.test(window.location.pathname || "");
-  const isSigrhLoginPath = /^\/sigrh\/(?:login\.jsf)?$/i.test(window.location.pathname || "");
+  const isSigadminLoginPath = /^\/admin\/(?:login\.jsf(?:;.*)?)?$/i.test(window.location.pathname || "");
+  const isSigrhLoginPath = /^\/sigrh\/(?:login\.jsf(?:;.*)?)?$/i.test(window.location.pathname || "");
+  const isSigedLoginPath = /^\/siged\/(?:login\.jsf(?:;.*)?)?$/i.test(window.location.pathname || "");
+  const isSigeleicaoLoginPath = /^\/sigeleicao\/(?:login\.jsf(?:;.*)?)?$/i.test(window.location.pathname || "");
+  const isSigeventosLoginPath = /^\/sigeventos\/(?:login\.xhtml(?:;.*)?)?$/i.test(window.location.pathname || "");
   if (
     !isMobileTouchLogin &&
     !document.querySelector(
-      'form[name="loginForm"], form[name="usuarioForm"], form[action*="logar.do"] input[name="user.login"], .logon form input[name="login"]'
+      'form[name="loginForm"], form[name="usuarioForm"], form[name="loginSigEleicao"], form#formLogin[action*="/sigeventos/login.xhtml"], form[action*="logar.do"] input[name="user.login"], .logon form input[name="login"]'
     ) &&
     !window.location.pathname.includes("/verTelaLogin.do") &&
     !isSigadminLoginPath &&
     !isSigrhLoginPath &&
+    !isSigedLoginPath &&
+    !isSigeleicaoLoginPath &&
+    !isSigeventosLoginPath &&
     !isLogOffRoute
   ) {
     return;
@@ -64,9 +70,30 @@
     !isSigadminLogin &&
     (window.location.hostname.includes("sigrh") ||
       Boolean(document.querySelector('.logon form[action*="/sigrh/login.jsf"]')));
+  const isSigedLogin =
+    !isSigadminLogin &&
+    !isSigrhLogin &&
+    (window.location.hostname.includes("siged") ||
+      Boolean(document.querySelector('.logon form[action*="/siged/login.jsf"]')));
+  const isSigeleicaoLogin =
+    !isSigadminLogin &&
+    !isSigrhLogin &&
+    !isSigedLogin &&
+    (window.location.hostname.includes("sigeleicao") ||
+      Boolean(document.querySelector('form#loginSigEleicao, form[action*="/sigeleicao/login.jsf"]')));
+  const isSigeventosLogin =
+    !isSigadminLogin &&
+    !isSigrhLogin &&
+    !isSigedLogin &&
+    !isSigeleicaoLogin &&
+    (window.location.hostname.includes("sigeventos") ||
+      Boolean(document.querySelector('form#formLogin[action*="/sigeventos/login.xhtml"]')));
   const isSipacLogin =
     !isSigadminLogin &&
     !isSigrhLogin &&
+    !isSigedLogin &&
+    !isSigeleicaoLogin &&
+    !isSigeventosLogin &&
     (window.location.hostname.includes("sipac") ||
       Boolean(document.querySelector('form[name="usuarioForm"]')));
   if (!document.body || document.body.classList.contains("sigaa-ux-active")) return;
@@ -204,6 +231,11 @@
   if (systemHeader && !systemHeader.querySelector(".sigaa-ux-brand-mark")) {
     const title = systemHeader.querySelector("h1");
     const subtitle = systemHeader.querySelector("h3");
+    if (isSigeventosLogin && title && subtitle && !subtitle.textContent.trim()) {
+      const originalTitle = title.textContent.trim();
+      title.textContent = "UFOPA - SIGEventos -";
+      subtitle.textContent = originalTitle || "Sistema Integrado de Gestão de Eventos";
+    }
     if (title && subtitle && !systemHeader.querySelector(".sigaa-ux-brand-copy")) {
       const brandCopy = document.createElement("div");
       brandCopy.className = "sigaa-ux-brand-copy";
@@ -213,13 +245,19 @@
     systemHeader.prepend(makeIcon("brand", "sigaa-ux-brand-mark"));
     systemHeader.setAttribute(
       "aria-label",
-      isSigrhLogin
-        ? "UFOPA — Sistema Integrado de Gestão de Recursos Humanos"
-        : isSigadminLogin
-          ? "UFOPA — Sistema de Administração dos Sistemas (Técnica e Gestão)"
-          : isSipacLogin
-            ? "UFOPA — Sistema Integrado de Patrimônio, Administração e Contratos"
-            : "UFOPA — Sistema Integrado de Gestão de Atividades Acadêmicas"
+      isSigeventosLogin
+        ? "UFOPA — Sistema Integrado de Gestão de Eventos"
+        : isSigeleicaoLogin
+          ? "UFOPA — Sistema Integrado de Gestão de Eleições"
+          : isSigedLogin
+            ? "UFOPA — Sistema Integrado de Gestão Eletrônica de Documentos"
+            : isSigrhLogin
+              ? "UFOPA — Sistema Integrado de Gestão de Recursos Humanos"
+              : isSigadminLogin
+                ? "UFOPA — Sistema de Administração dos Sistemas (Técnica e Gestão)"
+                : isSipacLogin
+                  ? "UFOPA — Sistema Integrado de Patrimônio, Administração e Contratos"
+                  : "UFOPA — Sistema Integrado de Gestão de Atividades Acadêmicas"
     );
 
     let tools = systemHeader.querySelector(".dir");
@@ -450,13 +488,17 @@
     const submit = loginForm.querySelector('input[type="submit"]');
     if (submit) {
       submit.classList.add("sigaa-ux-submit");
-      submit.value = isSigrhLogin
-        ? "Entrar no SIGRH"
-        : isSigadminLogin
-          ? "Entrar no SIGAdmin"
-          : isSipacLogin
-            ? "Entrar no SIPAC"
-            : "Entrar no SIGAA";
+      submit.value = isSigeleicaoLogin
+        ? "Entrar no SIGEleição"
+        : isSigedLogin
+          ? "Entrar no SIGED"
+          : isSigrhLogin
+            ? "Entrar no SIGRH"
+            : isSigadminLogin
+              ? "Entrar no SIGAdmin"
+              : isSipacLogin
+                ? "Entrar no SIPAC"
+                : "Entrar no SIGAA";
     }
   }
 
@@ -468,6 +510,41 @@
     loginPanel.parentElement === content
   ) {
     warning.after(loginPanel);
+  }
+
+  // ── 7b. Oculta aviso legado "melhor visualizado no Mozilla Firefox" ─────────
+  content.querySelectorAll("table").forEach((table) => {
+    const hasFirefoxImg = Boolean(table.querySelector('img[src*="firefox"]'));
+    const hasFirefoxText = /melhor visualizado utilizando o\s+mozilla firefox/i.test(
+      table.textContent || ""
+    );
+    if (hasFirefoxImg || hasFirefoxText) {
+      table.classList.add("sigaa-ux-firefox-notice");
+      table.setAttribute("hidden", "hidden");
+    }
+  });
+
+  // ── 7c. Ajustes específicos do SIGEleição (banner legado + hash) ─────────
+  if (isSigeleicaoLogin) {
+    document.body.classList.add("sigaa-ux-sigeleicao-login");
+    const legacyBanner = document.querySelector('#painel-usuario img[src*="banner"]');
+    if (legacyBanner) {
+      const painelUsuario = legacyBanner.closest("#painel-usuario");
+      if (painelUsuario) painelUsuario.classList.add("sigaa-ux-sigeleicao-legacy-banner");
+    }
+    Array.from(content.querySelectorAll("div")).forEach((div) => {
+      if (/autentica[cç][aã]o do c[oó]digo fonte/i.test(div.textContent || "")) {
+        div.removeAttribute("style");
+        div.classList.add("sigaa-ux-sigeleicao-auth");
+      }
+    });
+    if (loginForm) {
+      loginForm.querySelectorAll("td[rowspan], tfoot td:last-child").forEach((td) => {
+        if (!td.textContent.trim() && !td.querySelector("input, button, a, img")) {
+          td.classList.add("sigaa-ux-sigeleicao-empty-cell");
+        }
+      });
+    }
   }
 
   // ── 8. Rodapé institucional ───────────────────────────────────────────────

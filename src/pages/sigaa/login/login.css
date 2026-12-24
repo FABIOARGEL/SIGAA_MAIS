@@ -976,3 +976,36 @@ body.sigaa-ux-active #info-sistema h1 { font-size: var(--sigaa-ux-size-base)!imp
 body.sigaa-ux-active .sigaa-ux-mobile-touch-legacy-hidden {
   display: none !important;
 }
+
+body.sigaa-ux-active .sigaa-ux-firefox-notice,
+body.sigaa-ux-active .sigaa-ux-sigeleicao-legacy-banner,
+body.sigaa-ux-active .sigaa-ux-sigeleicao-empty-cell {
+  display: none !important;
+}
+
+body.sigaa-ux-sigeleicao-login .sigaa-ux-login-form th,
+body.sigaa-ux-sigeleicao-login .sigaa-ux-login-form td {
+  width: auto !important;
+}
+
+body.sigaa-ux-sigeleicao-login .sigaa-ux-login-form th {
+  width: 110px !important;
+  text-align: left !important;
+}
+
+body.sigaa-ux-active .sigaa-ux-sigeleicao-auth {
+  width: min(560px, 100%) !important;
+  margin: var(--sigaa-ux-space-4) auto 0 !important;
+  padding: 12px 16px !important;
+  border: 1px solid var(--sigaa-ux-line) !important;
+  border-radius: var(--sigaa-ux-radius-md) !important;
+  background: var(--sigaa-ux-surface-soft) !important;
+  color: var(--sigaa-ux-muted) !important;
+  font-family: var(--sigaa-ux-font) !important;
+  font-size: var(--sigaa-ux-size-xs) !important;
+  font-weight: 600 !important;
+  line-height: 1.5 !important;
+  text-align: center !important;
+  word-break: break-all !important;
+  box-sizing: border-box !important;
+}

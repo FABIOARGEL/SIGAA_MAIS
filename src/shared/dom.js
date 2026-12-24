@@ -162,17 +162,18 @@ window.SigaaUX.DOM = (() => {
     });
   }
 
-  /** Anexa seletor nativo <input type="date"> sincronizado (dd/MM/yyyy) sobre o botão de calendário. */
-  function attachNativeDatePicker(host, textInput, legacyTrigger) {
+  /** Anexa seletor nativo <input type="date"> sincronizado (dd/MM/yyyy ou separador customizado) sobre o botão de calendário. */
+  function attachNativeDatePicker(host, textInput, legacyTrigger, separator = "/") {
     if (!host || !textInput || host.querySelector(".sigaa-ux-date-proxy")) return null;
 
+    const sep = separator || "/";
     const toIso = (br) => {
-      const m = /^(\d{2})\/(\d{2})\/(\d{4})$/.exec((br || "").trim());
+      const m = /^(\d{2})[-/](\d{2})[-/](\d{4})$/.exec((br || "").trim());
       return m ? `${m[3]}-${m[2]}-${m[1]}` : "";
     };
     const toBr = (iso) => {
       const m = /^(\d{4})-(\d{2})-(\d{2})$/.exec((iso || "").trim());
-      return m ? `${m[3]}/${m[2]}/${m[1]}` : "";
+      return m ? `${m[3]}${sep}${m[2]}${sep}${m[1]}` : "";
     };
 
     host.classList.add("sigaa-ux-date-picker-host");
