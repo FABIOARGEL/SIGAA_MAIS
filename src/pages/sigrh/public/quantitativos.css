@@ -36,6 +36,24 @@ body.sigaa-ux-sigrh-quantitativos-active .sigaa-ux-sigrh-quant-sep {
   font-weight: 700 !important;
 }
 
+body.sigaa-ux-sigrh-quantitativos-active #quantitativosForm table.formulario tfoot,
+body.sigaa-ux-sigrh-quantitativos-active #quantitativosForm table.formulario tfoot tr,
+body.sigaa-ux-sigrh-quantitativos-active #quantitativosForm table.formulario tfoot td,
+html[data-sigaa-ux-theme] body.sigaa-ux-sigrh-quantitativos-active #quantitativosForm table.formulario tfoot,
+html[data-sigaa-ux-theme] body.sigaa-ux-sigrh-quantitativos-active #quantitativosForm table.formulario tfoot tr,
+html[data-sigaa-ux-theme] body.sigaa-ux-sigrh-quantitativos-active #quantitativosForm table.formulario tfoot td {
+  margin: 0 !important;
+  border: 0 !important;
+  background: transparent !important;
+  background-color: transparent !important;
+  box-shadow: none !important;
+}
+
+body.sigaa-ux-sigrh-quantitativos-active #quantitativosForm table.formulario tfoot td {
+  padding: 12px 14px 16px !important;
+  border-top: 1px solid var(--sigaa-ux-line) !important;
+}
+
 @media (max-width: 768px) {
   body.sigaa-ux-sigrh-quantitativos-active #quantitativosForm table.formulario tbody th {
     width: 100% !important;
@@ -57,13 +75,23 @@ body.sigaa-ux-sigrh-quantitativos-active .sigaa-ux-sigrh-quant-sep {
     min-height: 44px !important;
   }
 
+  body.sigaa-ux-sigrh-quantitativos-active #quantitativosForm table.formulario tfoot {
+    padding: 0 !important;
+  }
+
   body.sigaa-ux-sigrh-quantitativos-active #quantitativosForm table.formulario tfoot tr,
   body.sigaa-ux-sigrh-quantitativos-active #quantitativosForm table.formulario tfoot td {
     display: flex !important;
     flex-direction: column !important;
     gap: 8px !important;
     width: 100% !important;
-    padding: 12px 14px !important;
+    padding: 0 !important;
+    box-sizing: border-box !important;
+  }
+
+  body.sigaa-ux-sigrh-quantitativos-active #quantitativosForm table.formulario tfoot td {
+    padding: 12px 14px 16px !important;
+    border-top: 1px solid var(--sigaa-ux-line) !important;
   }
 
   body.sigaa-ux-sigrh-quantitativos-active #quantitativosForm table.formulario tfoot td input[type="submit"] {

@@ -264,9 +264,29 @@ body.sigaa-ux-sigrh-public-active #opcoes-modulo .painel > dl > dt > a {
   max-height: none !important;
   margin: 0 !important;
   padding: 0 !important;
+  border-radius: var(--sigaa-ux-radius-md) !important;
   overflow: visible !important;
   text-decoration: none !important;
   color: inherit !important;
+}
+
+body.sigaa-ux-sigrh-public-active #opcoes-modulo .painel > dl > dt > a:focus:not(:focus-visible),
+body.sigaa-ux-sigrh-public-active #p-consultas-sigrh > ul > li > a:focus:not(:focus-visible),
+body.sigaa-ux-sigrh-public-active #p-quantitativos ul.quantitativos > li > a:focus:not(:focus-visible),
+body.sigaa-ux-sigrh-public-active #p-documentos .sigaa-ux-sigrh-pub-doc-single-link:focus:not(:focus-visible),
+body.sigaa-ux-sigrh-public-active #p-documentos a.sigaa-ux-sigrh-pub-doc-file-link:focus:not(:focus-visible) {
+  outline: none !important;
+  box-shadow: none !important;
+}
+
+body.sigaa-ux-sigrh-public-active #opcoes-modulo .painel > dl > dt > a:focus-visible,
+body.sigaa-ux-sigrh-public-active #p-consultas-sigrh > ul > li > a:focus-visible,
+body.sigaa-ux-sigrh-public-active #p-quantitativos ul.quantitativos > li > a:focus-visible,
+body.sigaa-ux-sigrh-public-active #p-documentos .sigaa-ux-sigrh-pub-doc-single-link:focus-visible,
+body.sigaa-ux-sigrh-public-active #p-documentos a.sigaa-ux-sigrh-pub-doc-file-link:focus-visible {
+  outline: 2px solid var(--sigaa-ux-focus-color) !important;
+  outline-offset: 2px !important;
+  border-radius: var(--sigaa-ux-radius-md) !important;
 }
 
 body.sigaa-ux-sigrh-public-active #opcoes-modulo .painel .sigaa-ux-sigrh-pub-card {
@@ -419,6 +439,7 @@ body.sigaa-ux-sigrh-public-active #p-consultas-sigrh > ul > li > a {
   max-height: none !important;
   margin: 0 !important;
   padding: 0 !important;
+  border-radius: var(--sigaa-ux-radius-md) !important;
   line-height: 1.35 !important;
   overflow: visible !important;
   text-decoration: none !important;
@@ -771,6 +792,7 @@ body.sigaa-ux-sigrh-public-active #p-quantitativos ul.quantitativos > li > a {
   min-width: 0 !important;
   margin: 0 !important;
   padding: 0 !important;
+  border-radius: var(--sigaa-ux-radius-md) !important;
   text-decoration: none !important;
 }
 

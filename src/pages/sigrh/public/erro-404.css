@@ -1,0 +1,257 @@
+/* ==========================================================================
+   SIGRH Publico - Pagina de Erro / 404
+   Design System: Legra UFOPA (.stitch/DESIGN.md & src/styles/tokens.css)
+   Mantem o cabecalho institucional do portal-publico-shell.css intacto.
+   ========================================================================== */
+
+body.sigaa-ux-sigrh-erro-active #conteudo {
+  width: 100% !important;
+  max-width: 960px !important;
+  min-width: 0 !important;
+  margin: var(--sigaa-ux-space-5) auto !important;
+  padding: 0 var(--sigaa-ux-space-4) !important;
+  background: transparent !important;
+  border: 0 !important;
+  box-sizing: border-box !important;
+}
+
+body.sigaa-ux-sigrh-erro-active #conteudo .principal {
+  display: flex !important;
+  align-items: center !important;
+  gap: var(--sigaa-ux-space-5) !important;
+  width: 100% !important;
+  height: auto !important;
+  min-height: 0 !important;
+  max-height: none !important;
+  overflow: visible !important;
+  padding: var(--sigaa-ux-space-6) !important;
+  background: var(--sigaa-ux-surface) !important;
+  border: 1px solid var(--sigaa-ux-line) !important;
+  border-radius: var(--sigaa-ux-radius-xl) !important;
+  box-shadow: var(--sigaa-ux-shadow-sm) !important;
+  margin: 0 !important;
+  box-sizing: border-box !important;
+}
+
+body.sigaa-ux-sigrh-erro-active #conteudo .colEsq {
+  width: auto !important;
+  float: none !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  background: transparent !important;
+  flex-shrink: 0;
+}
+
+body.sigaa-ux-sigrh-erro-active #conteudo .bgEsqTop,
+body.sigaa-ux-sigrh-erro-active #conteudo .colDivisor,
+body.sigaa-ux-sigrh-erro-active #conteudo .bgDirTop {
+  display: none !important;
+}
+
+body.sigaa-ux-sigrh-erro-active #conteudo .colEsq p.icon {
+  margin: 0 !important;
+  padding: 0 !important;
+}
+
+body.sigaa-ux-sigrh-erro-active .sigaa-ux-sigrh-err-illustration {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: var(--sigaa-ux-space-2);
+  width: 112px;
+  height: 112px;
+  border-radius: var(--sigaa-ux-radius-xl);
+  background: var(--sigaa-ux-brand-50);
+  border: 1px solid var(--sigaa-ux-brand-200);
+  color: var(--sigaa-ux-brand-950);
+}
+
+body.sigaa-ux-sigrh-erro-active .sigaa-ux-sigrh-err-icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 36px;
+  height: 36px;
+}
+
+body.sigaa-ux-sigrh-erro-active .sigaa-ux-sigrh-err-svg {
+  width: 36px !important;
+  height: 36px !important;
+  fill: none !important;
+  stroke: currentColor !important;
+  stroke-width: 1.8 !important;
+  display: block !important;
+}
+
+body.sigaa-ux-sigrh-erro-active .sigaa-ux-sigrh-err-code {
+  font-size: var(--sigaa-ux-size-lg);
+  font-weight: 700;
+  letter-spacing: 0.03em;
+}
+
+body.sigaa-ux-sigrh-erro-active #conteudo .colDir {
+  width: 100% !important;
+  min-width: 0 !important;
+  height: auto !important;
+  min-height: 0 !important;
+  max-height: none !important;
+  overflow: visible !important;
+  float: none !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  background: transparent !important;
+}
+
+body.sigaa-ux-sigrh-erro-active #conteudo .colDir .titDir {
+  margin: 0 0 var(--sigaa-ux-space-2) 0 !important;
+  padding: 0 !important;
+  font-size: var(--sigaa-ux-size-lg) !important;
+  font-weight: 700 !important;
+  color: var(--sigaa-ux-ink) !important;
+  background: transparent !important;
+}
+
+body.sigaa-ux-sigrh-erro-active #conteudo .colDir .bgDir {
+  margin: 0 0 var(--sigaa-ux-space-4) 0 !important;
+  padding: 0 !important;
+  font-size: var(--sigaa-ux-size-base) !important;
+  color: var(--sigaa-ux-muted) !important;
+  background: transparent !important;
+  line-height: 1.55 !important;
+}
+
+body.sigaa-ux-sigrh-erro-active .sigaa-ux-sigrh-err-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--sigaa-ux-space-3);
+  margin-top: var(--sigaa-ux-space-4);
+}
+
+body.sigaa-ux-sigrh-erro-active #conteudo .btn {
+  display: inline-flex !important;
+  width: auto !important;
+  height: auto !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  background: transparent !important;
+  background-image: none !important;
+  float: none !important;
+}
+
+body.sigaa-ux-sigrh-erro-active #conteudo .btn a {
+  display: inline-flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  gap: 8px !important;
+  min-height: 40px !important;
+  padding: 0 var(--sigaa-ux-space-4) !important;
+  border-radius: var(--sigaa-ux-radius-md) !important;
+  font-size: var(--sigaa-ux-size-base) !important;
+  font-weight: 600 !important;
+  text-decoration: none !important;
+  background-image: none !important;
+  transition: background 0.15s ease, border-color 0.15s ease !important;
+}
+
+body.sigaa-ux-sigrh-erro-active #conteudo .btn.volta a {
+  background: var(--sigaa-ux-surface-soft) !important;
+  border: 1px solid var(--sigaa-ux-line) !important;
+  color: var(--sigaa-ux-ink) !important;
+}
+
+body.sigaa-ux-sigrh-erro-active #conteudo .btn.volta a:hover {
+  background: var(--sigaa-ux-line) !important;
+}
+
+body.sigaa-ux-sigrh-erro-active #conteudo .btn.inicial a {
+  background: var(--sigaa-ux-brand-950) !important;
+  border: 1px solid var(--sigaa-ux-brand-950) !important;
+  color: #ffffff !important;
+}
+
+body.sigaa-ux-sigrh-erro-active #conteudo .btn.inicial a:hover {
+  background: var(--sigaa-ux-brand-900) !important;
+}
+
+body.sigaa-ux-sigrh-erro-active #conteudo .btn a span,
+body.sigaa-ux-sigrh-erro-active .sigaa-ux-sigrh-err-btn-icon {
+  display: inline-flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  width: 16px !important;
+  height: 16px !important;
+  flex-shrink: 0 !important;
+  padding: 0 !important;
+  margin: 0 !important;
+  float: none !important;
+  text-indent: 0 !important;
+  background: transparent !important;
+  background-image: none !important;
+}
+
+body.sigaa-ux-sigrh-erro-active .sigaa-ux-sigrh-err-btn-icon svg {
+  width: 16px !important;
+  height: 16px !important;
+  fill: none !important;
+  stroke: currentColor !important;
+  stroke-width: 1.8 !important;
+  display: block !important;
+}
+
+/* Modo Escuro e Alto Contraste */
+html[data-sigaa-ux-theme="dark"] body.sigaa-ux-sigrh-erro-active #conteudo .principal {
+  background: var(--sigaa-ux-surface) !important;
+  border-color: var(--sigaa-ux-line) !important;
+}
+
+html[data-sigaa-ux-theme="dark"] body.sigaa-ux-sigrh-erro-active .sigaa-ux-sigrh-err-illustration {
+  background: var(--sigaa-ux-surface-soft) !important;
+  border-color: var(--sigaa-ux-line) !important;
+  color: #ffffff !important;
+}
+
+html[data-sigaa-ux-theme="dark"] body.sigaa-ux-sigrh-erro-active #conteudo .btn.volta a {
+  background: var(--sigaa-ux-surface-soft) !important;
+  border-color: var(--sigaa-ux-line) !important;
+  color: #ffffff !important;
+}
+
+html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-sigrh-erro-active #conteudo .principal,
+html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-sigrh-erro-active .sigaa-ux-sigrh-err-illustration,
+html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-sigrh-erro-active #conteudo .btn.volta a {
+  background: #000000 !important;
+  border-color: #ffffff !important;
+  color: #ffffff !important;
+}
+
+html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-sigrh-erro-active #conteudo .btn.inicial a {
+  background: #ffd60a !important;
+  border-color: #ffd60a !important;
+  color: #000000 !important;
+}
+
+/* Mobile */
+@media (max-width: 768px) {
+  body.sigaa-ux-sigrh-erro-active #conteudo {
+    margin: var(--sigaa-ux-space-3) auto !important;
+    padding: 0 var(--sigaa-ux-space-3) !important;
+  }
+
+  body.sigaa-ux-sigrh-erro-active #conteudo .principal {
+    flex-direction: column !important;
+    text-align: center !important;
+    padding: var(--sigaa-ux-space-5) var(--sigaa-ux-space-4) !important;
+  }
+
+  body.sigaa-ux-sigrh-erro-active .sigaa-ux-sigrh-err-actions {
+    flex-direction: column;
+    width: 100%;
+  }
+
+  body.sigaa-ux-sigrh-erro-active #conteudo .btn,
+  body.sigaa-ux-sigrh-erro-active #conteudo .btn a {
+    width: 100% !important;
+    min-height: 44px !important;
+  }
+}

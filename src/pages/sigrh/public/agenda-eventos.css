@@ -1,0 +1,224 @@
+/* ==========================================================================
+   SIGRH Publico - Agendar Evento / Busca de Agendas
+   Design System: Legra UFOPA (.stitch/DESIGN.md & src/styles/tokens.css)
+   ========================================================================== */
+
+body.sigaa-ux-sigrh-agenda-active .sigaa-ux-sigrh-agenda-br-hidden {
+  display: none !important;
+}
+
+body.sigaa-ux-sigrh-agenda-active #corpo form h2 {
+  margin: 0 0 var(--sigaa-ux-space-4) !important;
+  padding: var(--sigaa-ux-space-3) var(--sigaa-ux-space-4) !important;
+  background: var(--sigaa-ux-surface) !important;
+  border: 1px solid var(--sigaa-ux-line) !important;
+  border-radius: var(--sigaa-ux-radius-lg) !important;
+  box-shadow: var(--sigaa-ux-shadow-sm) !important;
+  color: var(--sigaa-ux-ink) !important;
+  font-size: var(--sigaa-ux-size-md) !important;
+  font-weight: 700 !important;
+  text-transform: none !important;
+  letter-spacing: normal !important;
+}
+
+body.sigaa-ux-sigrh-agenda-active #corpo form h2 a#linkPortalPublico {
+  color: var(--sigaa-ux-muted) !important;
+  text-decoration: none !important;
+  font-weight: 600 !important;
+}
+
+body.sigaa-ux-sigrh-agenda-active #corpo form h2 a#linkPortalPublico:hover {
+  color: var(--sigaa-ux-brand-950) !important;
+  text-decoration: underline !important;
+}
+
+body.sigaa-ux-sigrh-agenda-active #corpo table.formulario {
+  width: 100% !important;
+  max-width: 100% !important;
+  margin: 0 !important;
+}
+
+body.sigaa-ux-sigrh-agenda-active #corpo table.formulario tbody tr td.sigaa-ux-sigrh-agenda-check-cell {
+  width: 36px !important;
+  padding-right: 0 !important;
+  text-align: center !important;
+  vertical-align: middle !important;
+}
+
+body.sigaa-ux-sigrh-agenda-active #corpo table.formulario tbody tr td.sigaa-ux-sigrh-agenda-label-cell {
+  width: 165px !important;
+  padding-left: var(--sigaa-ux-space-2) !important;
+  padding-right: var(--sigaa-ux-space-3) !important;
+  text-align: left !important;
+  vertical-align: middle !important;
+  white-space: nowrap !important;
+}
+
+body.sigaa-ux-sigrh-agenda-active #corpo table.formulario tbody tr td.sigaa-ux-sigrh-agenda-label-cell label {
+  color: var(--sigaa-ux-ink) !important;
+  font-size: var(--sigaa-ux-size-base) !important;
+  font-weight: 600 !important;
+  cursor: pointer !important;
+}
+
+body.sigaa-ux-sigrh-agenda-active #corpo table.formulario tbody tr td.sigaa-ux-sigrh-agenda-input-cell {
+  position: relative !important;
+  width: auto !important;
+  vertical-align: middle !important;
+}
+
+body.sigaa-ux-sigrh-agenda-active #corpo table.formulario tbody tr td.sigaa-ux-sigrh-agenda-input-cell input[type="text"] {
+  width: 100% !important;
+  max-width: 100% !important;
+  min-height: 40px !important;
+  box-sizing: border-box !important;
+}
+
+/* Rodape limpo sem caixa cinza interna */
+body.sigaa-ux-sigrh-agenda-active #corpo table.formulario tfoot,
+body.sigaa-ux-sigrh-agenda-active #corpo table.formulario tfoot tr,
+body.sigaa-ux-sigrh-agenda-active #corpo table.formulario tfoot td,
+html[data-sigaa-ux-theme] body.sigaa-ux-sigrh-agenda-active #corpo table.formulario tfoot,
+html[data-sigaa-ux-theme] body.sigaa-ux-sigrh-agenda-active #corpo table.formulario tfoot tr,
+html[data-sigaa-ux-theme] body.sigaa-ux-sigrh-agenda-active #corpo table.formulario tfoot td {
+  background: transparent !important;
+  background-color: transparent !important;
+  box-shadow: none !important;
+}
+
+body.sigaa-ux-sigrh-agenda-active #corpo table.formulario tfoot td {
+  border: 0 !important;
+  border-top: 1px solid var(--sigaa-ux-line) !important;
+  padding: 12px 16px 14px !important;
+}
+
+body.sigaa-ux-sigrh-agenda-active #corpo table.formulario tfoot .sigaa-ux-btn-primary {
+  background: var(--sigaa-ux-brand-950) !important;
+  border: 1px solid var(--sigaa-ux-brand-950) !important;
+  color: #ffffff !important;
+}
+
+body.sigaa-ux-sigrh-agenda-active #corpo table.formulario tfoot .sigaa-ux-btn-primary:hover {
+  background: var(--sigaa-ux-brand-900) !important;
+}
+
+body.sigaa-ux-sigrh-agenda-active #corpo table.formulario tfoot .sigaa-ux-btn-secondary {
+  background: var(--sigaa-ux-surface-soft) !important;
+  border: 1px solid var(--sigaa-ux-line) !important;
+  color: var(--sigaa-ux-ink) !important;
+}
+
+/* SuggestionBox RichFaces */
+body.sigaa-ux-sigrh-agenda-active .rich-sb-common-container {
+  max-width: 100% !important;
+  border: 1px solid var(--sigaa-ux-line) !important;
+  border-radius: var(--sigaa-ux-radius-md) !important;
+  background: var(--sigaa-ux-surface) !important;
+  box-shadow: var(--sigaa-ux-shadow-md) !important;
+  overflow: hidden !important;
+}
+
+body.sigaa-ux-sigrh-agenda-active .rich-sb-ext-decor-1,
+body.sigaa-ux-sigrh-agenda-active .rich-sb-ext-decor-2,
+body.sigaa-ux-sigrh-agenda-active .rich-sb-ext-decor-3,
+body.sigaa-ux-sigrh-agenda-active .rich-sb-overflow {
+  background: var(--sigaa-ux-surface) !important;
+  border: 0 !important;
+  color: var(--sigaa-ux-ink) !important;
+  max-width: 100% !important;
+}
+
+body.sigaa-ux-sigrh-agenda-active .rich-sb-shadow {
+  display: none !important;
+}
+
+/* ==========================================================================
+   Modo Escuro e Alto Contraste
+   ========================================================================== */
+html[data-sigaa-ux-theme="dark"] body.sigaa-ux-sigrh-agenda-active #corpo form h2 {
+  background: var(--sigaa-ux-surface) !important;
+  border-color: var(--sigaa-ux-line) !important;
+  color: #ffffff !important;
+}
+
+html[data-sigaa-ux-theme="dark"] body.sigaa-ux-sigrh-agenda-active #corpo form h2 a#linkPortalPublico {
+  color: var(--sigaa-ux-muted) !important;
+}
+
+html[data-sigaa-ux-theme="dark"] body.sigaa-ux-sigrh-agenda-active #corpo form h2 a#linkPortalPublico:hover {
+  color: #ffffff !important;
+}
+
+html[data-sigaa-ux-theme="dark"] body.sigaa-ux-sigrh-agenda-active #corpo table.formulario tbody tr td.sigaa-ux-sigrh-agenda-label-cell label {
+  color: #f2f3f5 !important;
+}
+
+html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-sigrh-agenda-active #corpo form h2 {
+  background: #000000 !important;
+  border-color: #ffffff !important;
+  color: #ffffff !important;
+}
+
+html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-sigrh-agenda-active #corpo form h2 a#linkPortalPublico {
+  color: #ffd60a !important;
+}
+
+/* ==========================================================================
+   Responsividade Mobile (<= 768px)
+   ========================================================================== */
+@media (max-width: 768px) {
+  html[data-sigaa-ux-theme] body.sigaa-ux-sigrh-public-active.sigaa-ux-sigrh-agenda-active #corpo table.formulario tbody tr,
+  body.sigaa-ux-sigrh-public-active.sigaa-ux-sigrh-agenda-active #corpo table.formulario tbody tr {
+    display: grid !important;
+    grid-template-columns: auto minmax(0, 1fr) !important;
+    align-items: center !important;
+    gap: 6px 10px !important;
+    padding: var(--sigaa-ux-space-3) var(--sigaa-ux-space-4) !important;
+  }
+
+  body.sigaa-ux-sigrh-public-active.sigaa-ux-sigrh-agenda-active #corpo table.formulario tbody tr td.sigaa-ux-sigrh-agenda-check-cell {
+    grid-column: 1 !important;
+    grid-row: 1 !important;
+    width: auto !important;
+    padding: 0 !important;
+  }
+
+  body.sigaa-ux-sigrh-public-active.sigaa-ux-sigrh-agenda-active #corpo table.formulario tbody tr td.sigaa-ux-sigrh-agenda-label-cell {
+    grid-column: 2 !important;
+    grid-row: 1 !important;
+    width: auto !important;
+    padding: 0 !important;
+    white-space: normal !important;
+  }
+
+  body.sigaa-ux-sigrh-public-active.sigaa-ux-sigrh-agenda-active #corpo table.formulario tbody tr td.sigaa-ux-sigrh-agenda-input-cell {
+    grid-column: 1 / -1 !important;
+    grid-row: 2 !important;
+    width: 100% !important;
+    padding: 0 !important;
+  }
+
+  body.sigaa-ux-sigrh-public-active.sigaa-ux-sigrh-agenda-active #corpo table.formulario tbody tr td.sigaa-ux-sigrh-agenda-input-cell input[type="text"] {
+    min-height: 44px !important;
+  }
+
+  body.sigaa-ux-sigrh-public-active.sigaa-ux-sigrh-agenda-active #corpo table.formulario tfoot,
+  body.sigaa-ux-sigrh-public-active.sigaa-ux-sigrh-agenda-active #corpo table.formulario tfoot tr {
+    padding: 0 !important;
+  }
+
+  body.sigaa-ux-sigrh-public-active.sigaa-ux-sigrh-agenda-active #corpo table.formulario tfoot td {
+    display: flex !important;
+    flex-direction: column !important;
+    align-items: stretch !important;
+    gap: var(--sigaa-ux-space-2) !important;
+    padding: 12px 14px 16px !important;
+  }
+
+  body.sigaa-ux-sigrh-public-active.sigaa-ux-sigrh-agenda-active #corpo table.formulario tfoot input[type="submit"] {
+    display: block !important;
+    width: 100% !important;
+    min-height: 44px !important;
+    margin: 0 !important;
+  }
+}

@@ -1,0 +1,895 @@
+/* ==========================================================================
+   SIGRH Publico - Colegiados Superiores / Resolucoes
+   Design System: Legra UFOPA (.stitch/DESIGN.md & src/styles/tokens.css)
+   ========================================================================== */
+
+body.sigaa-ux-sigrh-colegiados-active .sigaa-ux-sigrh-colegiados-br-hidden {
+  display: none !important;
+}
+
+body.sigaa-ux-sigrh-colegiados-active .sigaa-ux-sigrh-colegiados-wrap {
+  display: flex;
+  flex-direction: column;
+  gap: var(--sigaa-ux-space-3);
+  margin: 0 !important;
+  padding: 0 !important;
+}
+
+body.sigaa-ux-sigrh-colegiados-active #corpo form + form {
+  display: block !important;
+  margin-top: var(--sigaa-ux-space-4) !important;
+}
+
+body.sigaa-ux-sigrh-colegiados-active #corpo h2.sigaa-ux-sigrh-colegiados-title {
+  margin: 0 !important;
+  padding: var(--sigaa-ux-space-3) var(--sigaa-ux-space-4) !important;
+  background: var(--sigaa-ux-surface) !important;
+  border: 1px solid var(--sigaa-ux-line) !important;
+  border-radius: var(--sigaa-ux-radius-lg) !important;
+  box-shadow: var(--sigaa-ux-shadow-sm) !important;
+  color: var(--sigaa-ux-ink) !important;
+  font-size: var(--sigaa-ux-size-md) !important;
+  font-weight: 700 !important;
+  text-transform: none !important;
+  letter-spacing: normal !important;
+}
+
+body.sigaa-ux-sigrh-colegiados-active #corpo h2 a {
+  color: var(--sigaa-ux-muted) !important;
+  text-decoration: none !important;
+  font-weight: 600 !important;
+}
+
+body.sigaa-ux-sigrh-colegiados-active #corpo h2 a:hover {
+  color: var(--sigaa-ux-brand-950) !important;
+  text-decoration: underline !important;
+}
+
+body.sigaa-ux-sigrh-colegiados-active #corpo table.formulario {
+  width: 100% !important;
+  margin: 0 !important;
+}
+
+body.sigaa-ux-sigrh-colegiados-active #corpo table.formulario tbody th.obrigatorio {
+  background-image: none !important;
+  padding-right: var(--sigaa-ux-space-4) !important;
+}
+
+body.sigaa-ux-sigrh-colegiados-active #corpo table.formulario tbody th.obrigatorio::after {
+  content: " *";
+  color: var(--sigaa-ux-error);
+  font-weight: 700;
+}
+
+body.sigaa-ux-sigrh-colegiados-active #corpo table.formulario input[maxlength="4"],
+body.sigaa-ux-sigrh-colegiados-active #corpo table.formulario input[maxlength="8"] {
+  max-width: 160px !important;
+}
+
+body.sigaa-ux-sigrh-colegiados-active #corpo table.formulario tfoot,
+body.sigaa-ux-sigrh-colegiados-active #corpo table.formulario tfoot tr,
+body.sigaa-ux-sigrh-colegiados-active #corpo table.formulario tfoot td,
+html[data-sigaa-ux-theme] body.sigaa-ux-sigrh-colegiados-active #corpo table.formulario tfoot,
+html[data-sigaa-ux-theme] body.sigaa-ux-sigrh-colegiados-active #corpo table.formulario tfoot tr,
+html[data-sigaa-ux-theme] body.sigaa-ux-sigrh-colegiados-active #corpo table.formulario tfoot td {
+  background: transparent !important;
+  background-color: transparent !important;
+  box-shadow: none !important;
+}
+
+body.sigaa-ux-sigrh-colegiados-active #corpo table.formulario tfoot td {
+  border: 0 !important;
+  border-top: 1px solid var(--sigaa-ux-line) !important;
+  padding: 12px 16px 14px !important;
+}
+
+body.sigaa-ux-sigrh-colegiados-active #corpo table.formulario tfoot .sigaa-ux-btn-primary {
+  background: var(--sigaa-ux-brand-950) !important;
+  border: 1px solid var(--sigaa-ux-brand-950) !important;
+  color: #ffffff !important;
+}
+
+body.sigaa-ux-sigrh-colegiados-active #corpo table.formulario tfoot .sigaa-ux-btn-primary:hover {
+  background: var(--sigaa-ux-brand-900) !important;
+}
+
+body.sigaa-ux-sigrh-colegiados-active #corpo table.formulario tfoot .sigaa-ux-btn-secondary {
+  background: var(--sigaa-ux-surface-soft) !important;
+  border: 1px solid var(--sigaa-ux-line) !important;
+  color: var(--sigaa-ux-ink) !important;
+}
+
+/* Painel de erros e legenda de obrigatorios (Governanca / Colegiados) */
+body.sigaa-ux-sigrh-colegiados-active #painel-erros.sigaa-ux-sigrh-colegiados-errors {
+  display: flex !important;
+  align-items: center !important;
+  justify-content: space-between !important;
+  gap: var(--sigaa-ux-space-3) !important;
+  width: 100% !important;
+  max-width: 100% !important;
+  margin: 0 0 var(--sigaa-ux-space-3) !important;
+  padding: 12px 16px !important;
+  background: var(--sigaa-ux-surface) !important;
+  background-image: none !important;
+  border: 1px solid var(--sigaa-ux-error) !important;
+  border-left: 4px solid var(--sigaa-ux-error) !important;
+  border-radius: var(--sigaa-ux-radius-md) !important;
+  color: var(--sigaa-ux-error) !important;
+  font-size: var(--sigaa-ux-size-base) !important;
+  font-weight: 600 !important;
+  box-sizing: border-box !important;
+}
+
+body.sigaa-ux-sigrh-colegiados-active #painel-erros.sigaa-ux-sigrh-colegiados-errors ul.erros {
+  margin: 0 !important;
+  padding: 0 0 0 18px !important;
+  background: transparent !important;
+  background-image: none !important;
+  border: 0 !important;
+  color: inherit !important;
+}
+
+body.sigaa-ux-sigrh-colegiados-active #painel-erros.sigaa-ux-sigrh-colegiados-errors #fechar-painel-erros {
+  position: static !important;
+  flex: 0 0 auto !important;
+}
+
+body.sigaa-ux-sigrh-colegiados-active a.sigaa-ux-sigrh-colegiados-error-close {
+  display: inline-flex !important;
+  align-items: center !important;
+  min-height: 32px !important;
+  padding: 0 10px !important;
+  border: 1px solid var(--sigaa-ux-line) !important;
+  border-radius: var(--sigaa-ux-radius-sm) !important;
+  background: var(--sigaa-ux-surface-soft) !important;
+  color: var(--sigaa-ux-ink) !important;
+  font-size: var(--sigaa-ux-size-sm) !important;
+  font-weight: 600 !important;
+  text-decoration: none !important;
+}
+
+body.sigaa-ux-sigrh-colegiados-active .sigaa-ux-sigrh-colegiados-required-note {
+  display: flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  gap: 6px !important;
+  width: 100% !important;
+  margin: var(--sigaa-ux-space-3) 0 0 !important;
+  color: var(--sigaa-ux-muted) !important;
+  font-size: var(--sigaa-ux-size-sm) !important;
+  font-weight: 400 !important;
+}
+
+body.sigaa-ux-sigrh-colegiados-active .sigaa-ux-sigrh-colegiados-required-note span.obrigatorio {
+  display: inline !important;
+  width: auto !important;
+  height: auto !important;
+  padding: 0 !important;
+  background: none !important;
+  background-image: none !important;
+}
+
+body.sigaa-ux-sigrh-colegiados-active .sigaa-ux-sigrh-colegiados-required-note span.obrigatorio::after {
+  content: "*";
+  color: var(--sigaa-ux-error);
+  font-weight: 700;
+}
+
+/* Card do Conselho */
+body.sigaa-ux-sigrh-colegiados-active .sigaa-ux-sigrh-colegiados-council-card {
+  width: 100% !important;
+  margin: var(--sigaa-ux-space-2) 0 0 !important;
+  padding: var(--sigaa-ux-space-4) var(--sigaa-ux-space-5) !important;
+  background: var(--sigaa-ux-surface);
+  border: 1px solid var(--sigaa-ux-line);
+  border-radius: var(--sigaa-ux-radius-lg);
+  box-shadow: var(--sigaa-ux-shadow-sm);
+  color: var(--sigaa-ux-muted);
+  font-size: var(--sigaa-ux-size-base);
+  line-height: 1.55;
+  text-align: left !important;
+  box-sizing: border-box !important;
+}
+
+body.sigaa-ux-sigrh-colegiados-active .sigaa-ux-sigrh-colegiados-council-card h1 {
+  margin: 0 0 var(--sigaa-ux-space-2) 0 !important;
+  padding: 0 !important;
+  border: 0 !important;
+  background: transparent !important;
+  color: var(--sigaa-ux-ink) !important;
+  font-size: var(--sigaa-ux-size-lg) !important;
+  font-weight: 700 !important;
+}
+
+body.sigaa-ux-sigrh-colegiados-active .sigaa-ux-sigrh-colegiados-comp-bar {
+  display: inline-flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: var(--sigaa-ux-space-2);
+  font-weight: 600;
+  color: var(--sigaa-ux-muted);
+  font-size: var(--sigaa-ux-size-sm);
+}
+
+body.sigaa-ux-sigrh-colegiados-active .sigaa-ux-sigrh-colegiados-comp-link {
+  display: inline-flex !important;
+  align-items: center !important;
+  gap: 8px !important;
+  min-height: 36px !important;
+  padding: 0 var(--sigaa-ux-space-3) !important;
+  background: var(--sigaa-ux-surface) !important;
+  border: 1px solid var(--sigaa-ux-line) !important;
+  border-radius: var(--sigaa-ux-radius-md) !important;
+  color: var(--sigaa-ux-brand-950) !important;
+  font-size: var(--sigaa-ux-size-sm) !important;
+  font-weight: 600 !important;
+  text-decoration: none !important;
+}
+
+body.sigaa-ux-sigrh-colegiados-active .sigaa-ux-sigrh-colegiados-comp-link:hover {
+  background: var(--sigaa-ux-brand-50) !important;
+  border-color: var(--sigaa-ux-brand-950) !important;
+}
+
+body.sigaa-ux-sigrh-colegiados-active .sigaa-ux-sigrh-colegiados-comp-icon,
+body.sigaa-ux-sigrh-colegiados-active .sigaa-ux-sigrh-colegiados-legend-icon,
+body.sigaa-ux-sigrh-colegiados-active .sigaa-ux-sigrh-colegiados-dl-icon,
+body.sigaa-ux-sigrh-colegiados-active .sigaa-ux-sigrh-colegiados-page-icon {
+  width: 16px;
+  height: 16px;
+  flex-shrink: 0;
+}
+
+/* Legenda e tabela de resolucoes */
+body.sigaa-ux-sigrh-colegiados-active .infoAltRem {
+  display: inline-flex !important;
+  align-items: center !important;
+  gap: 8px !important;
+  align-self: flex-start !important;
+  width: auto !important;
+  max-width: 100% !important;
+  margin: 0 !important;
+  padding: var(--sigaa-ux-space-2) var(--sigaa-ux-space-3) !important;
+  background: var(--sigaa-ux-surface) !important;
+  border: 1px solid var(--sigaa-ux-line) !important;
+  border-radius: var(--sigaa-ux-radius-md) !important;
+  color: var(--sigaa-ux-muted) !important;
+  font-size: var(--sigaa-ux-size-sm) !important;
+}
+
+body.sigaa-ux-sigrh-colegiados-active .sigaa-ux-table-scroll {
+  width: 100%;
+  min-width: 0;
+  overflow-x: auto;
+  background: var(--sigaa-ux-surface);
+  border: 1px solid var(--sigaa-ux-line);
+  border-radius: var(--sigaa-ux-radius-lg);
+  box-shadow: var(--sigaa-ux-shadow-sm);
+}
+
+body.sigaa-ux-sigrh-colegiados-active #corpo table.listagem {
+  width: 100% !important;
+  margin: 0 !important;
+  border: 0 !important;
+  box-shadow: none !important;
+}
+
+body.sigaa-ux-sigrh-colegiados-active #corpo table.listagem thead td,
+body.sigaa-ux-sigrh-colegiados-active #corpo table.listagem thead th {
+  background: var(--sigaa-ux-surface-soft) !important;
+  color: var(--sigaa-ux-ink) !important;
+  font-size: var(--sigaa-ux-size-sm) !important;
+  font-weight: 700 !important;
+  text-align: left !important;
+  padding: var(--sigaa-ux-space-3) var(--sigaa-ux-space-4) !important;
+  border-bottom: 1px solid var(--sigaa-ux-line) !important;
+}
+
+body.sigaa-ux-sigrh-colegiados-active #corpo table.listagem tbody tr.linhaPar,
+body.sigaa-ux-sigrh-colegiados-active #corpo table.listagem tbody tr.linhaImpar {
+  background: var(--sigaa-ux-surface) !important;
+}
+
+body.sigaa-ux-sigrh-colegiados-active #corpo table.listagem tbody tr:hover {
+  background: var(--sigaa-ux-surface-soft) !important;
+}
+
+body.sigaa-ux-sigrh-colegiados-active #corpo table.listagem tbody td {
+  background: transparent !important;
+  padding: var(--sigaa-ux-space-3) var(--sigaa-ux-space-4) !important;
+  border-bottom: 1px solid var(--sigaa-ux-line) !important;
+  font-size: var(--sigaa-ux-size-base) !important;
+  color: var(--sigaa-ux-ink) !important;
+  vertical-align: top !important;
+}
+
+body.sigaa-ux-sigrh-colegiados-active #corpo table.listagem tbody td a {
+  color: var(--sigaa-ux-brand-950) !important;
+  font-weight: 600 !important;
+  text-decoration: none !important;
+}
+
+body.sigaa-ux-sigrh-colegiados-active #corpo table.listagem tbody td a:hover {
+  text-decoration: underline !important;
+}
+
+body.sigaa-ux-sigrh-colegiados-active #corpo table.listagem tbody td a b {
+  color: inherit !important;
+}
+
+body.sigaa-ux-sigrh-colegiados-active .sigaa-ux-sigrh-colegiados-obs {
+  color: var(--sigaa-ux-warning-text) !important;
+  font-weight: 700 !important;
+}
+
+body.sigaa-ux-sigrh-colegiados-active .sigaa-ux-sigrh-colegiados-dl-btn {
+  display: inline-flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  width: 36px !important;
+  height: 36px !important;
+  border-radius: var(--sigaa-ux-radius-md) !important;
+  background: var(--sigaa-ux-surface-soft) !important;
+  border: 1px solid var(--sigaa-ux-line) !important;
+  color: var(--sigaa-ux-brand-950) !important;
+}
+
+body.sigaa-ux-sigrh-colegiados-active .sigaa-ux-sigrh-colegiados-dl-btn:hover {
+  background: var(--sigaa-ux-brand-50) !important;
+  border-color: var(--sigaa-ux-brand-950) !important;
+}
+
+/* Paginacao */
+body.sigaa-ux-sigrh-colegiados-active #corpo table.listagem tfoot td {
+  padding: var(--sigaa-ux-space-3) var(--sigaa-ux-space-4) !important;
+  background: var(--sigaa-ux-surface) !important;
+  border: 0 !important;
+}
+
+body.sigaa-ux-sigrh-colegiados-active .sigaa-ux-sigrh-colegiados-pagination {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--sigaa-ux-space-2);
+}
+
+body.sigaa-ux-sigrh-colegiados-active .sigaa-ux-sigrh-colegiados-pagination select {
+  min-height: 36px !important;
+  padding: 0 var(--sigaa-ux-space-3) !important;
+  border: 1px solid var(--sigaa-ux-line) !important;
+  border-radius: var(--sigaa-ux-radius-md) !important;
+  background: var(--sigaa-ux-surface) !important;
+  color: var(--sigaa-ux-ink) !important;
+  font-size: var(--sigaa-ux-size-sm) !important;
+}
+
+body.sigaa-ux-sigrh-colegiados-active .sigaa-ux-sigrh-colegiados-page-btn {
+  display: inline-flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  width: 36px !important;
+  height: 36px !important;
+  border: 1px solid var(--sigaa-ux-line) !important;
+  border-radius: var(--sigaa-ux-radius-md) !important;
+  background: var(--sigaa-ux-surface-soft) !important;
+  color: var(--sigaa-ux-ink) !important;
+}
+
+/* Botao Voltar */
+body.sigaa-ux-sigrh-colegiados-active .sigaa-ux-sigrh-colegiados-back-wrap {
+  display: flex;
+  justify-content: flex-start;
+  margin-top: var(--sigaa-ux-space-3);
+  text-align: left;
+}
+
+body.sigaa-ux-sigrh-colegiados-active .sigaa-ux-sigrh-colegiados-back-btn {
+  display: inline-flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  gap: 8px !important;
+  min-height: 40px !important;
+  padding: 0 var(--sigaa-ux-space-4) !important;
+  background: var(--sigaa-ux-surface) !important;
+  border: 1px solid var(--sigaa-ux-line) !important;
+  border-radius: var(--sigaa-ux-radius-md) !important;
+  color: var(--sigaa-ux-ink) !important;
+  font-size: var(--sigaa-ux-size-base) !important;
+  font-weight: 600 !important;
+  text-decoration: none !important;
+  box-shadow: var(--sigaa-ux-shadow-sm) !important;
+}
+
+body.sigaa-ux-sigrh-colegiados-active .sigaa-ux-sigrh-colegiados-back-btn:hover {
+  background: var(--sigaa-ux-surface-soft) !important;
+  border-color: var(--sigaa-ux-brand-950) !important;
+  color: var(--sigaa-ux-brand-950) !important;
+}
+
+body.sigaa-ux-sigrh-colegiados-active .sigaa-ux-sigrh-colegiados-back-icon {
+  width: 16px;
+  height: 16px;
+  flex-shrink: 0;
+}
+
+/* ==========================================================================
+   Modo Escuro e Alto Contraste
+   ========================================================================== */
+html[data-sigaa-ux-theme="dark"] body.sigaa-ux-sigrh-colegiados-active #corpo h2.sigaa-ux-sigrh-colegiados-title {
+  background: var(--sigaa-ux-surface) !important;
+  border-color: var(--sigaa-ux-line) !important;
+  color: #ffffff !important;
+}
+
+html[data-sigaa-ux-theme="dark"] body.sigaa-ux-sigrh-colegiados-active #corpo h2 a {
+  color: var(--sigaa-ux-muted) !important;
+}
+
+html[data-sigaa-ux-theme="dark"] body.sigaa-ux-sigrh-colegiados-active #corpo h2 a:hover {
+  color: #ffffff !important;
+}
+
+html[data-sigaa-ux-theme="dark"] body.sigaa-ux-sigrh-colegiados-active .sigaa-ux-sigrh-colegiados-council-card,
+html[data-sigaa-ux-theme="dark"] body.sigaa-ux-sigrh-colegiados-active .sigaa-ux-sigrh-colegiados-comp-link,
+html[data-sigaa-ux-theme="dark"] body.sigaa-ux-sigrh-colegiados-active .infoAltRem,
+html[data-sigaa-ux-theme="dark"] body.sigaa-ux-sigrh-colegiados-active .sigaa-ux-table-scroll,
+html[data-sigaa-ux-theme="dark"] body.sigaa-ux-sigrh-colegiados-active #corpo table.listagem,
+html[data-sigaa-ux-theme="dark"] body.sigaa-ux-sigrh-colegiados-active #corpo table.listagem tbody tr.linhaPar,
+html[data-sigaa-ux-theme="dark"] body.sigaa-ux-sigrh-colegiados-active #corpo table.listagem tbody tr.linhaImpar,
+html[data-sigaa-ux-theme="dark"] body.sigaa-ux-sigrh-colegiados-active #corpo table.listagem tfoot td,
+html[data-sigaa-ux-theme="dark"] body.sigaa-ux-sigrh-colegiados-active .sigaa-ux-sigrh-colegiados-back-btn {
+  background: var(--sigaa-ux-surface) !important;
+  border-color: var(--sigaa-ux-line) !important;
+  color: var(--sigaa-ux-ink) !important;
+}
+
+html[data-sigaa-ux-theme="dark"] body.sigaa-ux-sigrh-colegiados-active #corpo table.listagem thead td,
+html[data-sigaa-ux-theme="dark"] body.sigaa-ux-sigrh-colegiados-active #corpo table.listagem thead th,
+html[data-sigaa-ux-theme="dark"] body.sigaa-ux-sigrh-colegiados-active .sigaa-ux-sigrh-colegiados-dl-btn,
+html[data-sigaa-ux-theme="dark"] body.sigaa-ux-sigrh-colegiados-active .sigaa-ux-sigrh-colegiados-page-btn {
+  background: var(--sigaa-ux-surface-soft) !important;
+  border-color: var(--sigaa-ux-line) !important;
+  color: #ffffff !important;
+}
+
+html[data-sigaa-ux-theme="dark"] body.sigaa-ux-sigrh-colegiados-active #corpo table.listagem tbody td a,
+html[data-sigaa-ux-theme="dark"] body.sigaa-ux-sigrh-colegiados-active .sigaa-ux-sigrh-colegiados-comp-link,
+html[data-sigaa-ux-theme="dark"] body.sigaa-ux-sigrh-colegiados-active .sigaa-ux-sigrh-colegiados-back-btn {
+  color: #ffffff !important;
+}
+
+html[data-sigaa-ux-theme="dark"] body.sigaa-ux-sigrh-colegiados-active .sigaa-ux-sigrh-colegiados-comp-icon,
+html[data-sigaa-ux-theme="dark"] body.sigaa-ux-sigrh-colegiados-active .sigaa-ux-sigrh-colegiados-legend-icon,
+html[data-sigaa-ux-theme="dark"] body.sigaa-ux-sigrh-colegiados-active .sigaa-ux-sigrh-colegiados-dl-icon,
+html[data-sigaa-ux-theme="dark"] body.sigaa-ux-sigrh-colegiados-active .sigaa-ux-sigrh-colegiados-page-icon,
+html[data-sigaa-ux-theme="dark"] body.sigaa-ux-sigrh-colegiados-active .sigaa-ux-sigrh-colegiados-back-icon {
+  color: #ffffff !important;
+}
+
+html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-sigrh-colegiados-active #corpo h2 a,
+html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-sigrh-colegiados-active #corpo table.listagem tbody td a,
+html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-sigrh-colegiados-active .sigaa-ux-sigrh-colegiados-comp-link {
+  color: #ffd60a !important;
+}
+
+html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-sigrh-colegiados-active #corpo h2.sigaa-ux-sigrh-colegiados-title,
+html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-sigrh-colegiados-active .sigaa-ux-sigrh-colegiados-council-card,
+html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-sigrh-colegiados-active .sigaa-ux-sigrh-colegiados-comp-link,
+html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-sigrh-colegiados-active .infoAltRem,
+html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-sigrh-colegiados-active .sigaa-ux-table-scroll,
+html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-sigrh-colegiados-active #corpo table.listagem,
+html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-sigrh-colegiados-active #corpo table.listagem thead td,
+html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-sigrh-colegiados-active #corpo table.listagem thead th,
+html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-sigrh-colegiados-active #corpo table.listagem tbody tr.linhaPar,
+html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-sigrh-colegiados-active #corpo table.listagem tbody tr.linhaImpar,
+html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-sigrh-colegiados-active #corpo table.listagem tfoot td,
+html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-sigrh-colegiados-active .sigaa-ux-sigrh-colegiados-dl-btn,
+html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-sigrh-colegiados-active .sigaa-ux-sigrh-colegiados-page-btn,
+html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-sigrh-colegiados-active .sigaa-ux-sigrh-colegiados-back-btn {
+  background: #000000 !important;
+  border-color: #ffffff !important;
+  color: #ffffff !important;
+}
+
+/* ==========================================================================
+   Responsividade Mobile (<= 768px)
+   ========================================================================== */
+@media (max-width: 768px) {
+  body.sigaa-ux-sigrh-public-active.sigaa-ux-sigrh-colegiados-active #corpo table.formulario tbody th {
+    text-align: left !important;
+    padding-bottom: var(--sigaa-ux-space-1) !important;
+  }
+
+  body.sigaa-ux-sigrh-public-active.sigaa-ux-sigrh-colegiados-active #corpo table.formulario input[maxlength="4"],
+  body.sigaa-ux-sigrh-public-active.sigaa-ux-sigrh-colegiados-active #corpo table.formulario input[maxlength="8"] {
+    max-width: 100% !important;
+  }
+
+  body.sigaa-ux-sigrh-public-active.sigaa-ux-sigrh-colegiados-active #corpo table.formulario tfoot td {
+    display: flex !important;
+    flex-direction: column !important;
+    align-items: stretch !important;
+    gap: var(--sigaa-ux-space-2) !important;
+  }
+
+  body.sigaa-ux-sigrh-public-active.sigaa-ux-sigrh-colegiados-active #corpo table.formulario tfoot input[type="submit"] {
+    display: block !important;
+    width: 100% !important;
+    min-height: 44px !important;
+    margin: 0 !important;
+  }
+
+  body.sigaa-ux-sigrh-colegiados-active .sigaa-ux-sigrh-colegiados-comp-link,
+  body.sigaa-ux-sigrh-colegiados-active .sigaa-ux-sigrh-colegiados-back-btn {
+    width: 100% !important;
+    min-height: 44px !important;
+  }
+
+  /* Tabela de resolucoes em cards com espaco invisivel entre cards */
+  html[data-sigaa-ux-theme] body.sigaa-ux-sigrh-public-active.sigaa-ux-sigrh-colegiados-active #corpo .sigaa-ux-table-scroll,
+  body.sigaa-ux-sigrh-colegiados-active #corpo .sigaa-ux-table-scroll,
+  html[data-sigaa-ux-theme] body.sigaa-ux-sigrh-public-active.sigaa-ux-sigrh-colegiados-active #corpo table.listagem,
+  body.sigaa-ux-sigrh-colegiados-active #corpo table.listagem,
+  html[data-sigaa-ux-theme] body.sigaa-ux-sigrh-public-active.sigaa-ux-sigrh-colegiados-active #corpo table.listagem tbody,
+  body.sigaa-ux-sigrh-colegiados-active #corpo table.listagem tbody {
+    display: block !important;
+    width: 100% !important;
+    overflow: visible !important;
+    background: transparent !important;
+    background-color: transparent !important;
+    border: 0 !important;
+    box-shadow: none !important;
+    padding: 0 !important;
+  }
+
+  html[data-sigaa-ux-theme] body.sigaa-ux-sigrh-public-active.sigaa-ux-sigrh-colegiados-active #corpo table.listagem tbody tr.linhaPar,
+  html[data-sigaa-ux-theme] body.sigaa-ux-sigrh-public-active.sigaa-ux-sigrh-colegiados-active #corpo table.listagem tbody tr.linhaImpar,
+  body.sigaa-ux-sigrh-colegiados-active #corpo table.listagem tbody tr.linhaPar,
+  body.sigaa-ux-sigrh-colegiados-active #corpo table.listagem tbody tr.linhaImpar {
+    display: grid !important;
+    grid-template-columns: auto minmax(0, 1fr) auto !important;
+    align-items: center !important;
+    gap: var(--sigaa-ux-space-2) var(--sigaa-ux-space-3) !important;
+    background: var(--sigaa-ux-surface) !important;
+    border: 1px solid var(--sigaa-ux-line) !important;
+    border-radius: var(--sigaa-ux-radius-lg) !important;
+    box-shadow: var(--sigaa-ux-shadow-sm) !important;
+    padding: var(--sigaa-ux-space-3) var(--sigaa-ux-space-4) !important;
+    margin: 0 0 var(--sigaa-ux-space-3) 0 !important;
+  }
+
+  html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-sigrh-public-active.sigaa-ux-sigrh-colegiados-active #corpo table.listagem tbody tr.linhaPar,
+  html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-sigrh-public-active.sigaa-ux-sigrh-colegiados-active #corpo table.listagem tbody tr.linhaImpar {
+    background: #000000 !important;
+    border-color: #ffffff !important;
+  }
+
+  html[data-sigaa-ux-theme] body.sigaa-ux-sigrh-public-active.sigaa-ux-sigrh-colegiados-active #corpo table.listagem tbody tr td,
+  html[data-sigaa-ux-theme] body.sigaa-ux-sigrh-public-active.sigaa-ux-sigrh-colegiados-active #corpo table.listagem tbody tr.linhaPar td,
+  html[data-sigaa-ux-theme] body.sigaa-ux-sigrh-public-active.sigaa-ux-sigrh-colegiados-active #corpo table.listagem tbody tr.linhaImpar td,
+  body.sigaa-ux-sigrh-public-active.sigaa-ux-sigrh-colegiados-active #corpo table.listagem tbody tr td {
+    display: block !important;
+    width: auto !important;
+    padding: 0 !important;
+    border: 0 !important;
+    background: transparent !important;
+    background-color: transparent !important;
+    box-shadow: none !important;
+    text-align: left !important;
+    min-width: 0 !important;
+  }
+
+  html[data-sigaa-ux-theme] body.sigaa-ux-sigrh-public-active.sigaa-ux-sigrh-colegiados-active #corpo table.listagem tbody tr td:nth-child(1),
+  body.sigaa-ux-sigrh-public-active.sigaa-ux-sigrh-colegiados-active #corpo table.listagem tbody tr td:nth-child(1) {
+    grid-column: 1 !important;
+    grid-row: 1 !important;
+    font-size: var(--sigaa-ux-size-md) !important;
+    font-weight: 700 !important;
+    white-space: nowrap !important;
+  }
+
+  html[data-sigaa-ux-theme] body.sigaa-ux-sigrh-public-active.sigaa-ux-sigrh-colegiados-active #corpo table.listagem tbody tr td:nth-child(2),
+  body.sigaa-ux-sigrh-public-active.sigaa-ux-sigrh-colegiados-active #corpo table.listagem tbody tr td:nth-child(2) {
+    grid-column: 2 !important;
+    grid-row: 1 !important;
+    justify-self: start !important;
+    width: auto !important;
+    padding: 2px 10px !important;
+    border: 1px solid var(--sigaa-ux-line) !important;
+    border-radius: var(--sigaa-ux-radius-md) !important;
+    background: var(--sigaa-ux-surface-soft) !important;
+    font-size: var(--sigaa-ux-size-xs) !important;
+    font-weight: 600 !important;
+    color: var(--sigaa-ux-ink) !important;
+  }
+
+  html[data-sigaa-ux-theme] body.sigaa-ux-sigrh-public-active.sigaa-ux-sigrh-colegiados-active #corpo table.listagem tbody tr td:nth-child(2):empty,
+  body.sigaa-ux-sigrh-public-active.sigaa-ux-sigrh-colegiados-active #corpo table.listagem tbody tr td:nth-child(2):empty {
+    display: none !important;
+  }
+
+  html[data-sigaa-ux-theme] body.sigaa-ux-sigrh-public-active.sigaa-ux-sigrh-colegiados-active #corpo table.listagem tbody tr td:nth-child(4),
+  body.sigaa-ux-sigrh-public-active.sigaa-ux-sigrh-colegiados-active #corpo table.listagem tbody tr td:nth-child(4) {
+    grid-column: 3 !important;
+    grid-row: 1 !important;
+    justify-self: end !important;
+  }
+
+  html[data-sigaa-ux-theme] body.sigaa-ux-sigrh-public-active.sigaa-ux-sigrh-colegiados-active #corpo table.listagem tbody tr td:nth-child(3),
+  body.sigaa-ux-sigrh-public-active.sigaa-ux-sigrh-colegiados-active #corpo table.listagem tbody tr td:nth-child(3) {
+    grid-column: 1 / -1 !important;
+    grid-row: 2 !important;
+    width: 100% !important;
+    padding-top: var(--sigaa-ux-space-1) !important;
+    color: var(--sigaa-ux-muted) !important;
+    line-height: 1.45 !important;
+  }
+
+  html[data-sigaa-ux-theme] body.sigaa-ux-sigrh-public-active.sigaa-ux-sigrh-colegiados-active #corpo table.listagem tbody tr td[data-label]::before,
+  body.sigaa-ux-sigrh-public-active.sigaa-ux-sigrh-colegiados-active #corpo table.listagem tbody tr td[data-label]::before {
+    content: none !important;
+    display: none !important;
+  }
+
+  body.sigaa-ux-sigrh-public-active.sigaa-ux-sigrh-colegiados-active #corpo .sigaa-ux-sigrh-colegiados-pagination select {
+    width: auto !important;
+    min-height: 44px !important;
+  }
+
+  body.sigaa-ux-sigrh-colegiados-active .sigaa-ux-sigrh-colegiados-dl-btn,
+  body.sigaa-ux-sigrh-colegiados-active .sigaa-ux-sigrh-colegiados-page-btn {
+    width: 44px !important;
+    height: 44px !important;
+  }
+}
+
+/* ==========================================================================
+   Hub de Colegiados Superiores (/sigrh/public/colegiados/resolucoes.jsf)
+   ========================================================================== */
+body.sigaa-ux-sigrh-colegiados-hub-active #corpo .sigaa-ux-sigrh-colegiados-hub {
+  margin: var(--sigaa-ux-space-4) 0 0 !important;
+  padding: 0 !important;
+}
+
+body.sigaa-ux-sigrh-colegiados-hub-active .sigaa-ux-sigrh-colegiados-hub-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: var(--sigaa-ux-space-4);
+  align-items: start;
+}
+
+body.sigaa-ux-sigrh-colegiados-hub-active .sigaa-ux-sigrh-colegiados-hub-card {
+  background: var(--sigaa-ux-surface);
+  border: 1px solid var(--sigaa-ux-line);
+  border-radius: var(--sigaa-ux-radius-lg);
+  box-shadow: var(--sigaa-ux-shadow-sm);
+  overflow: hidden;
+  min-width: 0;
+}
+
+body.sigaa-ux-sigrh-colegiados-hub-active .sigaa-ux-sigrh-colegiados-hub-card-head {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 12px 16px;
+  background: var(--sigaa-ux-brand-950);
+  border-bottom: 1px solid var(--sigaa-ux-brand-900);
+  color: #ffffff;
+}
+
+body.sigaa-ux-sigrh-colegiados-hub-active .sigaa-ux-sigrh-colegiados-hub-head-icon {
+  display: inline-flex;
+  width: 17px;
+  height: 17px;
+  flex: 0 0 17px;
+  color: #ffffff;
+}
+
+body.sigaa-ux-sigrh-colegiados-hub-active .sigaa-ux-sigrh-colegiados-hub-head-icon svg {
+  width: 17px;
+  height: 17px;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.8;
+}
+
+body.sigaa-ux-sigrh-colegiados-hub-active #corpo h3.sigaa-ux-sigrh-colegiados-hub-heading {
+  margin: 0 !important;
+  padding: 0 !important;
+  border: 0 !important;
+  background: transparent !important;
+  color: #ffffff !important;
+  font-size: var(--sigaa-ux-size-base) !important;
+  font-weight: 700 !important;
+  text-transform: uppercase !important;
+  letter-spacing: 0.03em !important;
+  text-indent: 0 !important;
+  line-height: 1.3 !important;
+}
+
+body.sigaa-ux-sigrh-colegiados-hub-active .sigaa-ux-sigrh-colegiados-hub-card-body {
+  padding: var(--sigaa-ux-space-3);
+}
+
+body.sigaa-ux-sigrh-colegiados-hub-active .sigaa-ux-sigrh-colegiados-hub-card-body form {
+  margin: 0 !important;
+  padding: 0 !important;
+}
+
+body.sigaa-ux-sigrh-colegiados-hub-active ul.sigaa-ux-sigrh-colegiados-hub-list {
+  display: flex !important;
+  flex-direction: column !important;
+  gap: var(--sigaa-ux-space-2) !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  list-style: none !important;
+}
+
+body.sigaa-ux-sigrh-colegiados-hub-active li.sigaa-ux-sigrh-colegiados-hub-item {
+  display: block !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  list-style: none !important;
+}
+
+body.sigaa-ux-sigrh-colegiados-hub-active a.sigaa-ux-sigrh-colegiados-hub-link {
+  display: flex !important;
+  align-items: center !important;
+  gap: 10px !important;
+  min-height: 44px !important;
+  padding: 10px 12px !important;
+  background: var(--sigaa-ux-surface) !important;
+  border: 1px solid var(--sigaa-ux-line) !important;
+  border-radius: var(--sigaa-ux-radius-md) !important;
+  color: var(--sigaa-ux-ink) !important;
+  font-size: var(--sigaa-ux-size-base) !important;
+  font-weight: 600 !important;
+  text-decoration: none !important;
+  box-sizing: border-box !important;
+  transition: border-color var(--sigaa-ux-transition), background-color var(--sigaa-ux-transition) !important;
+}
+
+body.sigaa-ux-sigrh-colegiados-hub-active a.sigaa-ux-sigrh-colegiados-hub-link:hover {
+  background: var(--sigaa-ux-brand-50) !important;
+  border-color: var(--sigaa-ux-brand-950) !important;
+  color: var(--sigaa-ux-brand-950) !important;
+}
+
+body.sigaa-ux-sigrh-colegiados-hub-active a.sigaa-ux-sigrh-colegiados-hub-link:focus:not(:focus-visible) {
+  outline: none !important;
+  box-shadow: none !important;
+}
+
+body.sigaa-ux-sigrh-colegiados-hub-active a.sigaa-ux-sigrh-colegiados-hub-link:focus-visible {
+  outline: 2px solid var(--sigaa-ux-focus-color) !important;
+  outline-offset: 2px !important;
+  border-radius: var(--sigaa-ux-radius-md) !important;
+}
+
+body.sigaa-ux-sigrh-colegiados-hub-active li.sigaa-ux-sigrh-colegiados-hub-item.is-search a.sigaa-ux-sigrh-colegiados-hub-link {
+  background: var(--sigaa-ux-surface-soft) !important;
+  color: var(--sigaa-ux-brand-950) !important;
+}
+
+body.sigaa-ux-sigrh-colegiados-hub-active .sigaa-ux-sigrh-colegiados-hub-item-label {
+  flex: 1 1 auto;
+  min-width: 0;
+  line-height: 1.35;
+}
+
+body.sigaa-ux-sigrh-colegiados-hub-active .sigaa-ux-sigrh-colegiados-hub-item-icon,
+body.sigaa-ux-sigrh-colegiados-hub-active .sigaa-ux-sigrh-colegiados-hub-item-arrow,
+body.sigaa-ux-sigrh-colegiados-hub-active .sigaa-ux-sigrh-colegiados-hub-note-icon {
+  display: inline-flex;
+  width: 16px;
+  height: 16px;
+  flex: 0 0 16px;
+  color: var(--sigaa-ux-muted);
+}
+
+body.sigaa-ux-sigrh-colegiados-hub-active .sigaa-ux-sigrh-colegiados-hub-item-icon {
+  color: var(--sigaa-ux-brand-950);
+}
+
+body.sigaa-ux-sigrh-colegiados-hub-active .sigaa-ux-sigrh-colegiados-hub-item-icon svg,
+body.sigaa-ux-sigrh-colegiados-hub-active .sigaa-ux-sigrh-colegiados-hub-item-arrow svg,
+body.sigaa-ux-sigrh-colegiados-hub-active .sigaa-ux-sigrh-colegiados-hub-note-icon svg {
+  width: 16px;
+  height: 16px;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.8;
+}
+
+body.sigaa-ux-sigrh-colegiados-hub-active .sigaa-ux-sigrh-colegiados-member-badge {
+  display: inline-flex;
+  align-items: center;
+  flex-shrink: 0;
+  padding: 2px 8px;
+  border: 1px solid var(--sigaa-ux-line);
+  border-radius: var(--sigaa-ux-radius-sm);
+  background: var(--sigaa-ux-surface-soft);
+  color: var(--sigaa-ux-muted);
+  font-size: var(--sigaa-ux-size-xs);
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+body.sigaa-ux-sigrh-colegiados-hub-active p.sigaa-ux-sigrh-colegiados-hub-note {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin: var(--sigaa-ux-space-3) 0 0 !important;
+  padding: 8px 10px !important;
+  border-radius: var(--sigaa-ux-radius-sm);
+  background: var(--sigaa-ux-surface-soft);
+  color: var(--sigaa-ux-muted);
+  font-size: var(--sigaa-ux-size-sm);
+  font-style: normal !important;
+  line-height: 1.4;
+}
+
+/* Dark mode e Alto Contraste - Hub */
+html[data-sigaa-ux-theme="dark"] body.sigaa-ux-sigrh-colegiados-hub-active .sigaa-ux-sigrh-colegiados-hub-card,
+html[data-sigaa-ux-theme="dark"] body.sigaa-ux-sigrh-colegiados-hub-active a.sigaa-ux-sigrh-colegiados-hub-link {
+  background: var(--sigaa-ux-surface) !important;
+  border-color: var(--sigaa-ux-line) !important;
+  color: #f2f3f5 !important;
+}
+
+html[data-sigaa-ux-theme="dark"] body.sigaa-ux-sigrh-colegiados-hub-active a.sigaa-ux-sigrh-colegiados-hub-link:hover,
+html[data-sigaa-ux-theme="dark"] body.sigaa-ux-sigrh-colegiados-hub-active li.sigaa-ux-sigrh-colegiados-hub-item.is-search a.sigaa-ux-sigrh-colegiados-hub-link {
+  background: #383a40 !important;
+  border-color: #52555d !important;
+  color: #ffffff !important;
+}
+
+html[data-sigaa-ux-theme="dark"] body.sigaa-ux-sigrh-colegiados-hub-active .sigaa-ux-sigrh-colegiados-hub-item-icon,
+html[data-sigaa-ux-theme="dark"] body.sigaa-ux-sigrh-colegiados-hub-active .sigaa-ux-sigrh-colegiados-hub-item-arrow,
+html[data-sigaa-ux-theme="dark"] body.sigaa-ux-sigrh-colegiados-hub-active .sigaa-ux-sigrh-colegiados-hub-note-icon,
+html[data-sigaa-ux-theme="dark"] body.sigaa-ux-sigrh-colegiados-hub-active .sigaa-ux-sigrh-colegiados-hub-head-icon {
+  color: #ffffff !important;
+}
+
+html[data-sigaa-ux-theme="dark"] body.sigaa-ux-sigrh-colegiados-hub-active .sigaa-ux-sigrh-colegiados-member-badge,
+html[data-sigaa-ux-theme="dark"] body.sigaa-ux-sigrh-colegiados-hub-active p.sigaa-ux-sigrh-colegiados-hub-note {
+  background: var(--sigaa-ux-surface-soft) !important;
+  border-color: var(--sigaa-ux-line) !important;
+  color: #f2f3f5 !important;
+}
+
+html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-sigrh-colegiados-hub-active .sigaa-ux-sigrh-colegiados-hub-card,
+html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-sigrh-colegiados-hub-active .sigaa-ux-sigrh-colegiados-hub-card-head,
+html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-sigrh-colegiados-hub-active a.sigaa-ux-sigrh-colegiados-hub-link,
+html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-sigrh-colegiados-hub-active .sigaa-ux-sigrh-colegiados-member-badge,
+html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-sigrh-colegiados-hub-active p.sigaa-ux-sigrh-colegiados-hub-note {
+  background: #000000 !important;
+  border-color: #ffffff !important;
+  color: #ffffff !important;
+  box-shadow: none !important;
+}
+
+html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-sigrh-colegiados-hub-active a.sigaa-ux-sigrh-colegiados-hub-link:hover {
+  background: #1a1a1a !important;
+  border-color: #ffd60a !important;
+  color: #ffd60a !important;
+}
+
+html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-sigrh-colegiados-hub-active .sigaa-ux-sigrh-colegiados-hub-item-icon,
+html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-sigrh-colegiados-hub-active .sigaa-ux-sigrh-colegiados-hub-item-arrow,
+html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-sigrh-colegiados-hub-active .sigaa-ux-sigrh-colegiados-hub-note-icon,
+html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-sigrh-colegiados-hub-active .sigaa-ux-sigrh-colegiados-hub-head-icon {
+  color: #ffffff !important;
+}
+
+@media (max-width: 768px) {
+  body.sigaa-ux-sigrh-colegiados-hub-active .sigaa-ux-sigrh-colegiados-hub-grid {
+    grid-template-columns: minmax(0, 1fr);
+    gap: var(--sigaa-ux-space-3);
+  }
+
+  body.sigaa-ux-sigrh-colegiados-hub-active a.sigaa-ux-sigrh-colegiados-hub-link {
+    flex-wrap: wrap;
+    min-height: 44px !important;
+  }
+}
