@@ -1,0 +1,149 @@
+/* ==========================================================================
+   SIGEleicao - Codigos Fonte Auditados
+   Design System: Legra UFOPA (.stitch/DESIGN.md & src/styles/tokens.css)
+   ========================================================================== */
+
+body.sigaa-ux-sigeleicao-audit-active #conteudo h2.sigaa-ux-sigeleicao-audit-title {
+  margin: 0 0 var(--sigaa-ux-space-4) !important;
+  padding: var(--sigaa-ux-space-3) var(--sigaa-ux-space-4) !important;
+  background: var(--sigaa-ux-surface) !important;
+  border: 1px solid var(--sigaa-ux-line) !important;
+  border-radius: var(--sigaa-ux-radius-lg) !important;
+  box-shadow: var(--sigaa-ux-shadow-sm) !important;
+  color: var(--sigaa-ux-ink) !important;
+  font-family: var(--sigaa-ux-font) !important;
+  font-size: var(--sigaa-ux-size-md) !important;
+  font-weight: 700 !important;
+  text-transform: none !important;
+  letter-spacing: normal !important;
+}
+
+body.sigaa-ux-sigeleicao-audit-active #conteudo h2.sigaa-ux-sigeleicao-audit-title a {
+  color: var(--sigaa-ux-muted) !important;
+  text-decoration: none !important;
+  font-weight: 600 !important;
+}
+
+body.sigaa-ux-sigeleicao-audit-active #conteudo h2.sigaa-ux-sigeleicao-audit-title a:hover {
+  color: var(--sigaa-ux-brand-950) !important;
+  text-decoration: underline !important;
+}
+
+body.sigaa-ux-sigeleicao-audit-active #conteudo .descricaoOperacao {
+  width: 100% !important;
+  max-width: 100% !important;
+  margin: 0 0 var(--sigaa-ux-space-4) !important;
+  padding: var(--sigaa-ux-space-4) var(--sigaa-ux-space-5) !important;
+  background: var(--sigaa-ux-surface) !important;
+  background-image: none !important;
+  border: 1px solid var(--sigaa-ux-line) !important;
+  border-radius: var(--sigaa-ux-radius-lg) !important;
+  box-shadow: var(--sigaa-ux-shadow-sm) !important;
+  color: var(--sigaa-ux-ink) !important;
+  font-size: var(--sigaa-ux-size-base) !important;
+  line-height: 1.55 !important;
+  box-sizing: border-box !important;
+}
+
+body.sigaa-ux-sigeleicao-audit-active .sigaa-ux-sigeleicao-audit-table-wrap {
+  width: 100% !important;
+  max-width: 100% !important;
+  min-width: 0 !important;
+  overflow-x: auto !important;
+  background: var(--sigaa-ux-surface) !important;
+  border: 1px solid var(--sigaa-ux-line) !important;
+  border-radius: var(--sigaa-ux-radius-lg) !important;
+  box-shadow: var(--sigaa-ux-shadow-sm) !important;
+  box-sizing: border-box !important;
+}
+
+body.sigaa-ux-sigeleicao-audit-active .sigaa-ux-sigeleicao-audit-table-wrap table {
+  width: 100% !important;
+  max-width: 100% !important;
+  margin: 0 !important;
+  border: 0 !important;
+  border-collapse: separate !important;
+  border-spacing: 0 !important;
+  background: transparent !important;
+  box-shadow: none !important;
+}
+
+body.sigaa-ux-sigeleicao-audit-active .sigaa-ux-sigeleicao-audit-table-wrap table > caption {
+  padding: 12px 16px !important;
+  background: var(--sigaa-ux-brand-950) !important;
+  color: #ffffff !important;
+  font-family: var(--sigaa-ux-font) !important;
+  font-size: var(--sigaa-ux-size-base) !important;
+  font-weight: 700 !important;
+  text-transform: uppercase !important;
+  letter-spacing: 0.03em !important;
+  text-align: left !important;
+}
+
+body.sigaa-ux-sigeleicao-audit-active .sigaa-ux-sigeleicao-audit-table-wrap tbody td,
+body.sigaa-ux-sigeleicao-audit-active .sigaa-ux-sigeleicao-audit-table-wrap tbody th {
+  padding: var(--sigaa-ux-space-3) var(--sigaa-ux-space-4) !important;
+  border-bottom: 1px solid var(--sigaa-ux-line) !important;
+  background: var(--sigaa-ux-surface) !important;
+  color: var(--sigaa-ux-ink) !important;
+  font-size: var(--sigaa-ux-size-sm) !important;
+  text-align: left !important;
+  word-break: break-word !important;
+}
+
+body.sigaa-ux-sigeleicao-audit-active .sigaa-ux-sigeleicao-audit-table-wrap tbody tr:last-child td {
+  border-bottom: 0 !important;
+}
+
+body.sigaa-ux-sigeleicao-audit-active .sigaa-ux-sigeleicao-audit-table-wrap pre {
+  margin: 0 !important;
+  white-space: pre-wrap !important;
+  word-break: break-word !important;
+  font-size: var(--sigaa-ux-size-sm) !important;
+  line-height: 1.5 !important;
+}
+
+html[data-sigaa-ux-theme="dark"] body.sigaa-ux-sigeleicao-audit-active #conteudo h2.sigaa-ux-sigeleicao-audit-title,
+html[data-sigaa-ux-theme="dark"] body.sigaa-ux-sigeleicao-audit-active #conteudo .descricaoOperacao,
+html[data-sigaa-ux-theme="dark"] body.sigaa-ux-sigeleicao-audit-active .sigaa-ux-sigeleicao-audit-table-wrap,
+html[data-sigaa-ux-theme="dark"] body.sigaa-ux-sigeleicao-audit-active .sigaa-ux-sigeleicao-audit-table-wrap tbody td,
+html[data-sigaa-ux-theme="dark"] body.sigaa-ux-sigeleicao-audit-active .sigaa-ux-sigeleicao-audit-table-wrap tbody th {
+  background: var(--sigaa-ux-surface) !important;
+  border-color: var(--sigaa-ux-line) !important;
+  color: #f2f3f5 !important;
+}
+
+html[data-sigaa-ux-theme="dark"] body.sigaa-ux-sigeleicao-audit-active #conteudo h2.sigaa-ux-sigeleicao-audit-title a {
+  color: var(--sigaa-ux-muted) !important;
+}
+
+html[data-sigaa-ux-theme="dark"] body.sigaa-ux-sigeleicao-audit-active #conteudo h2.sigaa-ux-sigeleicao-audit-title a:hover {
+  color: #ffffff !important;
+}
+
+html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-sigeleicao-audit-active #conteudo h2.sigaa-ux-sigeleicao-audit-title,
+html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-sigeleicao-audit-active #conteudo .descricaoOperacao,
+html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-sigeleicao-audit-active .sigaa-ux-sigeleicao-audit-table-wrap,
+html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-sigeleicao-audit-active .sigaa-ux-sigeleicao-audit-table-wrap table > caption,
+html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-sigeleicao-audit-active .sigaa-ux-sigeleicao-audit-table-wrap tbody td,
+html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-sigeleicao-audit-active .sigaa-ux-sigeleicao-audit-table-wrap tbody th {
+  background: #000000 !important;
+  border-color: #ffffff !important;
+  color: #ffffff !important;
+  box-shadow: none !important;
+}
+
+html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-sigeleicao-audit-active #conteudo h2.sigaa-ux-sigeleicao-audit-title a {
+  color: #ffd60a !important;
+}
+
+@media (max-width: 768px) {
+  body.sigaa-ux-sigeleicao-audit-active #conteudo .descricaoOperacao {
+    padding: var(--sigaa-ux-space-3) var(--sigaa-ux-space-4) !important;
+  }
+
+  body.sigaa-ux-sigeleicao-audit-active .sigaa-ux-sigeleicao-audit-table-wrap tbody td,
+  body.sigaa-ux-sigeleicao-audit-active .sigaa-ux-sigeleicao-audit-table-wrap tbody th {
+    padding: var(--sigaa-ux-space-3) !important;
+  }
+}

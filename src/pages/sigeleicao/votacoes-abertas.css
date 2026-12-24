@@ -1,0 +1,448 @@
+/* ==========================================================================
+   SIGEleicao - Eleicoes Abertas (/sigeleicao/votacao/votacoes_abertas.jsf)
+   Design System: Legra UFOPA (.stitch/DESIGN.md & src/styles/tokens.css)
+   ========================================================================== */
+
+body.sigaa-ux-sigeleicao-votacoes-active #conteudo h2.sigaa-ux-sigeleicao-votacoes-title {
+  margin: 0 0 var(--sigaa-ux-space-4) !important;
+  padding: var(--sigaa-ux-space-3) var(--sigaa-ux-space-4) !important;
+  background: var(--sigaa-ux-surface) !important;
+  border: 1px solid var(--sigaa-ux-line) !important;
+  border-radius: var(--sigaa-ux-radius-lg) !important;
+  box-shadow: var(--sigaa-ux-shadow-sm) !important;
+  color: var(--sigaa-ux-ink) !important;
+  font-family: var(--sigaa-ux-font) !important;
+  font-size: var(--sigaa-ux-size-md) !important;
+  font-weight: 700 !important;
+  text-transform: none !important;
+  letter-spacing: normal !important;
+}
+
+body.sigaa-ux-sigeleicao-votacoes-active #conteudo h2.sigaa-ux-sigeleicao-votacoes-title a {
+  color: var(--sigaa-ux-muted) !important;
+  text-decoration: none !important;
+  font-weight: 600 !important;
+}
+
+body.sigaa-ux-sigeleicao-votacoes-active #conteudo h2.sigaa-ux-sigeleicao-votacoes-title a:hover {
+  color: var(--sigaa-ux-brand-950) !important;
+  text-decoration: underline !important;
+}
+
+body.sigaa-ux-sigeleicao-votacoes-active #conteudo .descricaoOperacao {
+  width: 100% !important;
+  max-width: 100% !important;
+  margin: 0 0 var(--sigaa-ux-space-4) !important;
+  padding: var(--sigaa-ux-space-4) var(--sigaa-ux-space-5) !important;
+  background: var(--sigaa-ux-surface) !important;
+  background-image: none !important;
+  border: 1px solid var(--sigaa-ux-line) !important;
+  border-radius: var(--sigaa-ux-radius-lg) !important;
+  box-shadow: var(--sigaa-ux-shadow-sm) !important;
+  color: var(--sigaa-ux-ink) !important;
+  font-size: var(--sigaa-ux-size-base) !important;
+  line-height: 1.55 !important;
+  box-sizing: border-box !important;
+}
+
+body.sigaa-ux-sigeleicao-votacoes-active #conteudo .descricaoOperacao p {
+  margin: 0 0 var(--sigaa-ux-space-2) !important;
+  line-height: 1.5 !important;
+}
+
+body.sigaa-ux-sigeleicao-votacoes-active #conteudo .descricaoOperacao p:last-child {
+  margin-bottom: 0 !important;
+}
+
+/* Legenda */
+body.sigaa-ux-sigeleicao-votacoes-active #conteudo .infoAltRem {
+  display: flex !important;
+  flex-wrap: wrap !important;
+  align-items: center !important;
+  gap: var(--sigaa-ux-space-2) var(--sigaa-ux-space-4) !important;
+  width: fit-content !important;
+  max-width: 100% !important;
+  margin: 0 0 var(--sigaa-ux-space-3) !important;
+  padding: var(--sigaa-ux-space-2) var(--sigaa-ux-space-3) !important;
+  background: var(--sigaa-ux-surface) !important;
+  border: 1px solid var(--sigaa-ux-line) !important;
+  border-radius: var(--sigaa-ux-radius-md) !important;
+  color: var(--sigaa-ux-muted) !important;
+  font-size: var(--sigaa-ux-size-sm) !important;
+  font-weight: 600 !important;
+}
+
+body.sigaa-ux-sigeleicao-votacoes-active .sigaa-ux-sigeleicao-legend-item {
+  display: inline-flex !important;
+  align-items: center !important;
+  gap: 8px !important;
+}
+
+body.sigaa-ux-sigeleicao-votacoes-active .sigaa-ux-sigeleicao-legend-item.is-primary {
+  color: var(--sigaa-ux-brand-950) !important;
+}
+
+body.sigaa-ux-sigeleicao-votacoes-active .sigaa-ux-sigeleicao-legend-icon {
+  display: inline-flex !important;
+  width: 16px !important;
+  height: 16px !important;
+  flex: 0 0 16px !important;
+}
+
+body.sigaa-ux-sigeleicao-votacoes-active .sigaa-ux-sigeleicao-legend-icon svg {
+  width: 16px !important;
+  height: 16px !important;
+  fill: none !important;
+  stroke: currentColor !important;
+  stroke-width: 1.8 !important;
+}
+
+/* Tabela Lista de Eleicoes Abertas */
+body.sigaa-ux-sigeleicao-votacoes-active .sigaa-ux-table-scroll {
+  width: 100%;
+  min-width: 0;
+  overflow-x: auto;
+  background: var(--sigaa-ux-surface);
+  border: 1px solid var(--sigaa-ux-line);
+  border-radius: var(--sigaa-ux-radius-lg);
+  box-shadow: var(--sigaa-ux-shadow-sm);
+}
+
+body.sigaa-ux-sigeleicao-votacoes-active #conteudo table.formulario {
+  width: 100% !important;
+  max-width: 100% !important;
+  margin: 0 !important;
+  border: 0 !important;
+  border-collapse: separate !important;
+  border-spacing: 0 !important;
+  background: var(--sigaa-ux-surface) !important;
+  box-shadow: none !important;
+}
+
+body.sigaa-ux-sigeleicao-votacoes-active #conteudo table.formulario > caption {
+  padding: 12px 16px !important;
+  background: var(--sigaa-ux-brand-950) !important;
+  color: #ffffff !important;
+  font-family: var(--sigaa-ux-font) !important;
+  font-size: var(--sigaa-ux-size-base) !important;
+  font-weight: 700 !important;
+  text-transform: uppercase !important;
+  letter-spacing: 0.03em !important;
+  text-align: left !important;
+}
+
+body.sigaa-ux-sigeleicao-votacoes-active #conteudo table.formulario thead th {
+  padding: var(--sigaa-ux-space-3) var(--sigaa-ux-space-4) !important;
+  border-bottom: 1px solid var(--sigaa-ux-line) !important;
+  background: var(--sigaa-ux-surface-soft) !important;
+  color: var(--sigaa-ux-ink) !important;
+  font-size: var(--sigaa-ux-size-sm) !important;
+  font-weight: 700 !important;
+  text-align: left !important;
+}
+
+body.sigaa-ux-sigeleicao-votacoes-active #conteudo table.formulario thead th:nth-child(2),
+body.sigaa-ux-sigeleicao-votacoes-active #conteudo table.formulario thead th:nth-child(3) {
+  text-align: center !important;
+  white-space: nowrap !important;
+}
+
+body.sigaa-ux-sigeleicao-votacoes-active #conteudo table.formulario tbody tr.linhaPar,
+body.sigaa-ux-sigeleicao-votacoes-active #conteudo table.formulario tbody tr.linhaImpar {
+  background: var(--sigaa-ux-surface) !important;
+}
+
+body.sigaa-ux-sigeleicao-votacoes-active #conteudo table.formulario tbody tr:hover {
+  background: var(--sigaa-ux-surface-soft) !important;
+}
+
+body.sigaa-ux-sigeleicao-votacoes-active #conteudo table.formulario tbody td {
+  background: transparent !important;
+  padding: var(--sigaa-ux-space-3) var(--sigaa-ux-space-4) !important;
+  border-bottom: 1px solid var(--sigaa-ux-line) !important;
+  color: var(--sigaa-ux-ink) !important;
+  font-size: var(--sigaa-ux-size-base) !important;
+  vertical-align: middle !important;
+  line-height: 1.45 !important;
+}
+
+body.sigaa-ux-sigeleicao-votacoes-active #conteudo table.formulario tbody tr:last-child td {
+  border-bottom: 0 !important;
+}
+
+body.sigaa-ux-sigeleicao-votacoes-active #conteudo table.formulario tbody td.sigaa-ux-sigeleicao-date-cell {
+  text-align: center !important;
+  white-space: nowrap !important;
+  color: var(--sigaa-ux-muted) !important;
+  font-size: var(--sigaa-ux-size-sm) !important;
+  font-weight: 600 !important;
+}
+
+body.sigaa-ux-sigeleicao-votacoes-active a.sigaa-ux-sigeleicao-result-btn,
+body.sigaa-ux-sigeleicao-votacoes-active a.sigaa-ux-sigeleicao-vote-action {
+  display: inline-flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  gap: 8px !important;
+  min-height: 36px !important;
+  padding: 0 12px !important;
+  border-radius: var(--sigaa-ux-radius-md) !important;
+  font-size: var(--sigaa-ux-size-sm) !important;
+  font-weight: 600 !important;
+  text-decoration: none !important;
+  white-space: nowrap !important;
+  box-sizing: border-box !important;
+}
+
+body.sigaa-ux-sigeleicao-votacoes-active a.sigaa-ux-sigeleicao-result-btn {
+  background: var(--sigaa-ux-surface-soft) !important;
+  border: 1px solid var(--sigaa-ux-line) !important;
+  color: var(--sigaa-ux-ink) !important;
+}
+
+body.sigaa-ux-sigeleicao-votacoes-active a.sigaa-ux-sigeleicao-result-btn:hover {
+  background: var(--sigaa-ux-brand-50) !important;
+  border-color: var(--sigaa-ux-brand-950) !important;
+  color: var(--sigaa-ux-brand-950) !important;
+}
+
+body.sigaa-ux-sigeleicao-votacoes-active a.sigaa-ux-sigeleicao-vote-action {
+  background: var(--sigaa-ux-brand-950) !important;
+  border: 1px solid var(--sigaa-ux-brand-950) !important;
+  color: #ffffff !important;
+}
+
+body.sigaa-ux-sigeleicao-votacoes-active a.sigaa-ux-sigeleicao-vote-action:hover {
+  background: var(--sigaa-ux-brand-900) !important;
+}
+
+body.sigaa-ux-sigeleicao-votacoes-active .sigaa-ux-sigeleicao-action-icon,
+body.sigaa-ux-sigeleicao-votacoes-active .sigaa-ux-sigeleicao-action-arrow {
+  display: inline-flex !important;
+  width: 16px !important;
+  height: 16px !important;
+  flex: 0 0 16px !important;
+}
+
+body.sigaa-ux-sigeleicao-votacoes-active .sigaa-ux-sigeleicao-action-icon svg,
+body.sigaa-ux-sigeleicao-votacoes-active .sigaa-ux-sigeleicao-action-arrow svg {
+  width: 16px !important;
+  height: 16px !important;
+  fill: none !important;
+  stroke: currentColor !important;
+  stroke-width: 1.8 !important;
+}
+
+body.sigaa-ux-sigeleicao-votacoes-active a.sigaa-ux-sigeleicao-result-btn .sigaa-ux-sigeleicao-action-text,
+body.sigaa-ux-sigeleicao-votacoes-active a.sigaa-ux-sigeleicao-vote-action .sigaa-ux-sigeleicao-action-arrow {
+  display: none !important;
+}
+
+/* ==========================================================================
+   Modo Escuro e Alto Contraste
+   ========================================================================== */
+html[data-sigaa-ux-theme="dark"] body.sigaa-ux-sigeleicao-votacoes-active #conteudo h2.sigaa-ux-sigeleicao-votacoes-title,
+html[data-sigaa-ux-theme="dark"] body.sigaa-ux-sigeleicao-votacoes-active #conteudo .descricaoOperacao,
+html[data-sigaa-ux-theme="dark"] body.sigaa-ux-sigeleicao-votacoes-active #conteudo .infoAltRem,
+html[data-sigaa-ux-theme="dark"] body.sigaa-ux-sigeleicao-votacoes-active .sigaa-ux-table-scroll,
+html[data-sigaa-ux-theme="dark"] body.sigaa-ux-sigeleicao-votacoes-active #conteudo table.formulario,
+html[data-sigaa-ux-theme="dark"] body.sigaa-ux-sigeleicao-votacoes-active #conteudo table.formulario tbody tr.linhaPar,
+html[data-sigaa-ux-theme="dark"] body.sigaa-ux-sigeleicao-votacoes-active #conteudo table.formulario tbody tr.linhaImpar {
+  background: var(--sigaa-ux-surface) !important;
+  border-color: var(--sigaa-ux-line) !important;
+  color: #f2f3f5 !important;
+}
+
+html[data-sigaa-ux-theme="dark"] body.sigaa-ux-sigeleicao-votacoes-active #conteudo h2.sigaa-ux-sigeleicao-votacoes-title a {
+  color: var(--sigaa-ux-muted) !important;
+}
+
+html[data-sigaa-ux-theme="dark"] body.sigaa-ux-sigeleicao-votacoes-active #conteudo h2.sigaa-ux-sigeleicao-votacoes-title a:hover {
+  color: #ffffff !important;
+}
+
+html[data-sigaa-ux-theme="dark"] body.sigaa-ux-sigeleicao-votacoes-active .sigaa-ux-sigeleicao-legend-item.is-primary {
+  color: #ffffff !important;
+}
+
+html[data-sigaa-ux-theme="dark"] body.sigaa-ux-sigeleicao-votacoes-active .sigaa-ux-sigeleicao-legend-icon,
+html[data-sigaa-ux-theme="dark"] body.sigaa-ux-sigeleicao-votacoes-active .sigaa-ux-sigeleicao-action-icon,
+html[data-sigaa-ux-theme="dark"] body.sigaa-ux-sigeleicao-votacoes-active .sigaa-ux-sigeleicao-action-arrow {
+  color: #ffffff !important;
+}
+
+html[data-sigaa-ux-theme="dark"] body.sigaa-ux-sigeleicao-votacoes-active a.sigaa-ux-sigeleicao-result-btn {
+  background: var(--sigaa-ux-surface-soft) !important;
+  border-color: var(--sigaa-ux-line) !important;
+  color: #ffffff !important;
+}
+
+html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-sigeleicao-votacoes-active #conteudo h2.sigaa-ux-sigeleicao-votacoes-title,
+html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-sigeleicao-votacoes-active #conteudo .descricaoOperacao,
+html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-sigeleicao-votacoes-active #conteudo .infoAltRem,
+html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-sigeleicao-votacoes-active .sigaa-ux-table-scroll,
+html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-sigeleicao-votacoes-active #conteudo table.formulario,
+html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-sigeleicao-votacoes-active #conteudo table.formulario > caption,
+html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-sigeleicao-votacoes-active #conteudo table.formulario thead th,
+html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-sigeleicao-votacoes-active #conteudo table.formulario tbody tr.linhaPar,
+html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-sigeleicao-votacoes-active #conteudo table.formulario tbody tr.linhaImpar,
+html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-sigeleicao-votacoes-active a.sigaa-ux-sigeleicao-result-btn {
+  background: #000000 !important;
+  border-color: #ffffff !important;
+  color: #ffffff !important;
+  box-shadow: none !important;
+}
+
+html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-sigeleicao-votacoes-active #conteudo h2.sigaa-ux-sigeleicao-votacoes-title a,
+html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-sigeleicao-votacoes-active .sigaa-ux-sigeleicao-legend-item.is-primary {
+  color: #ffd60a !important;
+}
+
+html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-sigeleicao-votacoes-active .sigaa-ux-sigeleicao-legend-icon,
+html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-sigeleicao-votacoes-active a.sigaa-ux-sigeleicao-result-btn .sigaa-ux-sigeleicao-action-icon {
+  color: #ffffff !important;
+}
+
+html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-sigeleicao-votacoes-active a.sigaa-ux-sigeleicao-vote-action {
+  background: #ffd60a !important;
+  border-color: #ffd60a !important;
+  color: #000000 !important;
+}
+
+html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-sigeleicao-votacoes-active a.sigaa-ux-sigeleicao-vote-action .sigaa-ux-sigeleicao-action-icon,
+html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-sigeleicao-votacoes-active a.sigaa-ux-sigeleicao-vote-action .sigaa-ux-sigeleicao-action-arrow {
+  color: #000000 !important;
+}
+
+/* ==========================================================================
+   Responsividade Mobile (<= 768px) — Cards com espaco invisivel entre cards
+   ========================================================================== */
+@media (max-width: 768px) {
+  body.sigaa-ux-sigeleicao-votacoes-active #conteudo .descricaoOperacao {
+    padding: var(--sigaa-ux-space-3) var(--sigaa-ux-space-4) !important;
+  }
+
+  html[data-sigaa-ux-theme] body.sigaa-ux-sigeleicao-votacoes-active #conteudo .sigaa-ux-table-scroll,
+  body.sigaa-ux-sigeleicao-votacoes-active #conteudo .sigaa-ux-table-scroll,
+  html[data-sigaa-ux-theme] body.sigaa-ux-sigeleicao-votacoes-active #conteudo table.formulario,
+  body.sigaa-ux-sigeleicao-votacoes-active #conteudo table.formulario,
+  html[data-sigaa-ux-theme] body.sigaa-ux-sigeleicao-votacoes-active #conteudo table.formulario tbody,
+  body.sigaa-ux-sigeleicao-votacoes-active #conteudo table.formulario tbody {
+    display: block !important;
+    width: 100% !important;
+    overflow: visible !important;
+    background: transparent !important;
+    background-color: transparent !important;
+    border: 0 !important;
+    box-shadow: none !important;
+    padding: 0 !important;
+  }
+
+  body.sigaa-ux-sigeleicao-votacoes-active #conteudo table.formulario > caption {
+    display: block !important;
+    width: 100% !important;
+    margin: 0 0 var(--sigaa-ux-space-3) !important;
+    border-radius: var(--sigaa-ux-radius-md) !important;
+    box-sizing: border-box !important;
+  }
+
+  body.sigaa-ux-sigeleicao-votacoes-active #conteudo table.formulario thead {
+    display: none !important;
+  }
+
+  html[data-sigaa-ux-theme] body.sigaa-ux-sigeleicao-votacoes-active #conteudo table.formulario tbody tr.linhaPar,
+  html[data-sigaa-ux-theme] body.sigaa-ux-sigeleicao-votacoes-active #conteudo table.formulario tbody tr.linhaImpar,
+  body.sigaa-ux-sigeleicao-votacoes-active #conteudo table.formulario tbody tr.linhaPar,
+  body.sigaa-ux-sigeleicao-votacoes-active #conteudo table.formulario tbody tr.linhaImpar {
+    display: grid !important;
+    grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+    gap: var(--sigaa-ux-space-2) var(--sigaa-ux-space-3) !important;
+    background: var(--sigaa-ux-surface) !important;
+    border: 1px solid var(--sigaa-ux-line) !important;
+    border-radius: var(--sigaa-ux-radius-lg) !important;
+    box-shadow: var(--sigaa-ux-shadow-sm) !important;
+    padding: var(--sigaa-ux-space-3) var(--sigaa-ux-space-4) !important;
+    margin: 0 0 var(--sigaa-ux-space-3) 0 !important;
+  }
+
+  html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-sigeleicao-votacoes-active #conteudo table.formulario tbody tr.linhaPar,
+  html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-sigeleicao-votacoes-active #conteudo table.formulario tbody tr.linhaImpar {
+    background: #000000 !important;
+    border-color: #ffffff !important;
+  }
+
+  html[data-sigaa-ux-theme] body.sigaa-ux-sigeleicao-votacoes-active #conteudo table.formulario tbody tr td,
+  html[data-sigaa-ux-theme] body.sigaa-ux-sigeleicao-votacoes-active #conteudo table.formulario tbody tr.linhaPar td,
+  html[data-sigaa-ux-theme] body.sigaa-ux-sigeleicao-votacoes-active #conteudo table.formulario tbody tr.linhaImpar td,
+  body.sigaa-ux-sigeleicao-votacoes-active #conteudo table.formulario tbody tr td {
+    display: flex !important;
+    flex-direction: column !important;
+    gap: 2px !important;
+    width: 100% !important;
+    padding: 0 !important;
+    border: 0 !important;
+    background: transparent !important;
+    background-color: transparent !important;
+    box-shadow: none !important;
+    text-align: left !important;
+    min-width: 0 !important;
+  }
+
+  /* Row 1: Denominacao */
+  body.sigaa-ux-sigeleicao-votacoes-active #conteudo table.formulario tbody tr td:nth-child(1) {
+    grid-column: 1 / -1 !important;
+    font-size: var(--sigaa-ux-size-md) !important;
+    font-weight: 700 !important;
+    padding-bottom: var(--sigaa-ux-space-1) !important;
+  }
+
+  /* Row 2: Inicio (col 1) e Fim (col 2) lado a lado */
+  body.sigaa-ux-sigeleicao-votacoes-active #conteudo table.formulario tbody tr td:nth-child(2) {
+    grid-column: 1 !important;
+  }
+
+  body.sigaa-ux-sigeleicao-votacoes-active #conteudo table.formulario tbody tr td:nth-child(3) {
+    grid-column: 2 !important;
+  }
+
+  body.sigaa-ux-sigeleicao-votacoes-active #conteudo table.formulario tbody tr td[data-label]::before {
+    content: attr(data-label) !important;
+    color: var(--sigaa-ux-muted) !important;
+    font-size: var(--sigaa-ux-size-xs) !important;
+    font-weight: 700 !important;
+    text-transform: uppercase !important;
+    letter-spacing: 0.03em !important;
+  }
+
+  body.sigaa-ux-sigeleicao-votacoes-active #conteudo table.formulario tbody tr td:nth-child(1)::before,
+  body.sigaa-ux-sigeleicao-votacoes-active #conteudo table.formulario tbody tr td:nth-child(4)::before,
+  body.sigaa-ux-sigeleicao-votacoes-active #conteudo table.formulario tbody tr td:nth-child(5)::before {
+    content: none !important;
+    display: none !important;
+  }
+
+  body.sigaa-ux-sigeleicao-votacoes-active #conteudo table.formulario tbody tr td.is-empty-cell {
+    display: none !important;
+  }
+
+  /* Row 3: Botoes Resultado + Votar */
+  body.sigaa-ux-sigeleicao-votacoes-active #conteudo table.formulario tbody tr td:nth-child(4),
+  body.sigaa-ux-sigeleicao-votacoes-active #conteudo table.formulario tbody tr td:nth-child(5) {
+    padding-top: var(--sigaa-ux-space-2) !important;
+  }
+
+  body.sigaa-ux-sigeleicao-votacoes-active #conteudo table.formulario tbody tr:has(td.is-empty-cell) td:nth-child(5) {
+    grid-column: 1 / -1 !important;
+  }
+
+  body.sigaa-ux-sigeleicao-votacoes-active a.sigaa-ux-sigeleicao-result-btn,
+  body.sigaa-ux-sigeleicao-votacoes-active a.sigaa-ux-sigeleicao-vote-action {
+    width: 100% !important;
+    min-height: 44px !important;
+  }
+
+  body.sigaa-ux-sigeleicao-votacoes-active a.sigaa-ux-sigeleicao-result-btn .sigaa-ux-sigeleicao-action-text,
+  body.sigaa-ux-sigeleicao-votacoes-active a.sigaa-ux-sigeleicao-vote-action .sigaa-ux-sigeleicao-action-arrow {
+    display: inline-flex !important;
+  }
+}
