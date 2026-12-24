@@ -155,16 +155,10 @@ consistente com `--sigaa-ux-space-*` e botões com contraste claro.
      disparador por um botão SVG com `SigaaUX.DOM.attachNativeDatePicker(...)`
      para abrir o seletor nativo (`<input type="date">`) no mobile em vez do
      popup legado.
-4. **Header mobile com menu hambúrguer (`---`) obrigatório**:
-   - Em toda página que possuir o cabeçalho institucional (`#cabecalho` /
-     `#info-sistema`) e menu acadêmico (`#menu-dropdown`), **sempre** garanta a
-     exibição do `.sigaa-ux-mobile-header` com o botão de menu (`---`) e drawer
-     lateral (`mobile-nav.js` + `mobile-nav.css`).
-   - O `src/pages/sigaa/discente/mobile-nav.css` já aplica estilos automaticamente via
-     `body.sigaa-ux-active[data-sigaa-ux-mobile-nav-ready="1"]` (não é mais
-     necessário listar manualmente novas páginas em `:is(...)`). Apenas garanta
-     que `mobile-nav.js` inicialize na página e não sobrescreva `#info-sistema` /
-     `#painel-usuario` com `display: flex/grid` dentro de `@media (max-width: 768px)`.
+4. **Navegação unificada padrão `@discente` (Desktop + Mobile) obrigatória em portais/módulos internos**:
+   - **Pesquisa rápida no cabeçalho desktop**: inclua `.sigaa-ux-desktop-search` no `#info-sistema` com resultados filtráveis em tempo real e navegação por teclado (`ArrowDown`/`ArrowUp`/`Enter`/`Escape`).
+   - **Barra horizontal fixa (`#menu-dropdown.sigaa-ux-global-menu.sigaa-ux-academic-nav`)**: reutilize `src/pages/sigaa/discente/menu/global-menu.css`, mantenha a barra fixa em todas as subpáginas e forwards JSF (via cache em `sessionStorage`), **sem ícone `"v"` (caret)** nos botões principais, com ícones semânticos nos submenus, abertura por hover/clique e **navegação por teclado com `Tab`/`Shift+Tab`, setas, `Enter`/`Space` e `Escape`**.
+   - **Header mobile, Drawer e Tabbar inferior**: reutilize `src/pages/sigaa/discente/mobile-nav.css` e `src/pages/sigaa/discente/mobile-tabbar.css` com `data-sigaa-ux-mobile-nav-ready="1"` e `sigaa-ux-tabbar-active` no `<body>`, exibindo `.sigaa-ux-mobile-header` (botão `---`), drawer `.sigaa-ux-nav-drawer` (com busca `#sigaa-ux-drawer-search`, `Preferences.buildDrawerBar()`, categorias expansíveis e `.sigaa-ux-drawer-account-item--exit`) e tabbar inferior `.sigaa-ux-tabbar` de 5 botões com busca central. Não sobrescreva `#info-sistema` / `#painel-usuario` com `display: flex/grid` dentro de `@media (max-width: 768px)`.
 
 ## 6. Acessibilidade
 
