@@ -26,6 +26,8 @@
         "https://sipac.ufopa.edu.br/sipac/*",
         "https://sipac.ufopa.edu.br/public/*",
         "https://sigrh.ufopa.edu.br/sigrh/*",
+        "https://sigeleicao.ufopa.edu.br/sigeleicao/*",
+        "https://sigeventos.ufopa.edu.br/sigeventos/*",
         "https://sigadmin.ufopa.edu.br/cxpostal/*",
         "https://sigadmin.ufopa.edu.br/admin/*"
       ],
@@ -73,7 +75,16 @@
         "https://sigrh.ufopa.edu.br/sigrh/login.jsf*",
         "https://sigrh.ufopa.edu.br/sigrh/mobile/touch/login.jsf*",
         "https://sigrh.ufopa.edu.br/sigrh/?*",
-        "https://sigrh.ufopa.edu.br/sigrh/"
+        "https://sigrh.ufopa.edu.br/sigrh/",
+        "https://siged.ufopa.edu.br/siged/login.jsf*",
+        "https://siged.ufopa.edu.br/siged/?*",
+        "https://siged.ufopa.edu.br/siged/",
+        "https://sigeleicao.ufopa.edu.br/sigeleicao/login.jsf*",
+        "https://sigeleicao.ufopa.edu.br/sigeleicao/?*",
+        "https://sigeleicao.ufopa.edu.br/sigeleicao/",
+        "https://sigeventos.ufopa.edu.br/sigeventos/login.xhtml*",
+        "https://sigeventos.ufopa.edu.br/sigeventos/?*",
+        "https://sigeventos.ufopa.edu.br/sigeventos/"
       ],
       "css": [
         "src/styles/tokens.css",
@@ -81,6 +92,7 @@
         "src/styles/accessibility.css",
         "src/pages/sigaa/login/login.css",
         "src/pages/sigaa/login/login-mobile-nav.css",
+        "src/pages/sigeventos/login.css",
         "src/styles/themes.css"
       ],
       "js": [
@@ -89,6 +101,7 @@
         "src/shared/collapsible-filter.js",
         "src/shared/preferences.js",
         "src/pages/sigaa/login/login.js",
+        "src/pages/sigeventos/login.js",
         "src/pages/sigaa/login/login-mobile-nav.js",
         "src/shared/skip-links.js"
       ],
@@ -985,6 +998,58 @@
     },
     {
       "matches": [
+        "https://sigadmin.ufopa.edu.br/admin/ufopa/auto_cadastro/*"
+      ],
+      "css": [
+        "src/styles/tokens.css",
+        "src/styles/base.css",
+        "src/styles/accessibility.css",
+        "src/styles/page-shell.css",
+        "src/styles/page-shell-mobile.css",
+        "src/styles/page-components.css",
+        "src/pages/admin/auto-cadastro.css",
+        "src/pages/admin/auto-cadastro-mobile.css",
+        "src/styles/themes.css"
+      ],
+      "js": [
+        "src/shared/dom.js",
+        "src/shared/icons.js",
+        "src/shared/preferences.js",
+        "src/shared/page-shell.js",
+        "src/pages/admin/auto-cadastro.js",
+        "src/shared/skip-links.js"
+      ],
+      "run_at": "document_idle"
+    },
+    {
+      "matches": [
+        "https://sigadmin.ufopa.edu.br/admin/public/recuperar_codigo.jsf*",
+        "https://sigadmin.ufopa.edu.br/admin/public/recuperar_login.jsf*",
+        "https://sigadmin.ufopa.edu.br/admin/public/recuperar_senha.jsf*"
+      ],
+      "css": [
+        "src/styles/tokens.css",
+        "src/styles/base.css",
+        "src/styles/accessibility.css",
+        "src/styles/page-shell.css",
+        "src/styles/page-shell-mobile.css",
+        "src/styles/page-components.css",
+        "src/pages/admin/recuperar-codigo.css",
+        "src/pages/admin/recuperar-codigo-mobile.css",
+        "src/styles/themes.css"
+      ],
+      "js": [
+        "src/shared/dom.js",
+        "src/shared/icons.js",
+        "src/shared/preferences.js",
+        "src/shared/page-shell.js",
+        "src/pages/admin/recuperar-codigo.js",
+        "src/shared/skip-links.js"
+      ],
+      "run_at": "document_idle"
+    },
+    {
+      "matches": [
         "https://sipac.ufopa.edu.br/public/*"
       ],
       "css": [
@@ -1034,8 +1099,11 @@
         "src/pages/sigrh/public/autenticidade/tipo-documento.css",
         "src/pages/sigrh/public/autenticidade/form-validacao.css",
         "src/pages/sigrh/public/quantitativos.css",
+        "src/pages/sigrh/public/colegiados.css",
+        "src/pages/sigrh/public/agenda-eventos.css",
         "src/pages/sigrh/public/concursos/concursos.css",
         "src/pages/sigrh/public/relatorio.css",
+        "src/pages/sigrh/public/erro-404.css",
         "src/pages/sigrh/public/portal-publico-mobile.css",
         "src/pages/sigaa/discente/mobile-tabbar.css",
         "src/styles/themes.css"
@@ -1052,8 +1120,82 @@
         "src/pages/sigrh/public/autenticidade/tipo-documento.js",
         "src/pages/sigrh/public/autenticidade/form-validacao.js",
         "src/pages/sigrh/public/quantitativos.js",
+        "src/pages/sigrh/public/colegiados.js",
+        "src/pages/sigrh/public/agenda-eventos.js",
         "src/pages/sigrh/public/concursos/concursos.js",
         "src/pages/sigrh/public/relatorio.js",
+        "src/pages/sigrh/public/erro-404.js",
+        "src/shared/skip-links.js"
+      ],
+      "run_at": "document_idle"
+    },
+    {
+      "matches": [
+        "https://sigeleicao.ufopa.edu.br/sigeleicao/admineleicao/*",
+        "https://sigeleicao.ufopa.edu.br/sigeleicao/votacao/*"
+      ],
+      "css": [
+        "src/styles/tokens.css",
+        "src/styles/base.css",
+        "src/styles/accessibility.css",
+        "src/styles/page-shell.css",
+        "src/styles/page-shell-mobile.css",
+        "src/styles/page-components.css",
+        "src/pages/sigeleicao/shell.css",
+        "src/pages/sigeleicao/menu.css",
+        "src/pages/sigeleicao/votacoes-abertas.css",
+        "src/pages/sigeleicao/codigo-fonte.css",
+        "src/pages/sigaa/discente/mobile-tabbar.css",
+        "src/styles/themes.css"
+      ],
+      "js": [
+        "src/shared/dom.js",
+        "src/shared/icons.js",
+        "src/shared/preferences.js",
+        "src/shared/page-shell.js",
+        "src/pages/sigeleicao/shell.js",
+        "src/pages/sigeleicao/menu.js",
+        "src/pages/sigeleicao/votacoes-abertas.js",
+        "src/pages/sigeleicao/codigo-fonte.js",
+        "src/shared/skip-links.js"
+      ],
+      "run_at": "document_idle"
+    },
+    {
+      "matches": [
+        "https://sigeventos.ufopa.edu.br/sigeventos/interno/*",
+        "https://sigeventos.ufopa.edu.br/sigeventos/public/*",
+        "https://sigeventos.ufopa.edu.br/sigeventos/public",
+        "https://sigeventos.ufopa.edu.br/sigeventos/documentos*"
+      ],
+      "css": [
+        "src/styles/tokens.css",
+        "src/styles/base.css",
+        "src/styles/accessibility.css",
+        "src/styles/page-shell.css",
+        "src/styles/page-shell-mobile.css",
+        "src/styles/page-components.css",
+        "src/pages/sigaa/discente/menu/global-menu.css",
+        "src/pages/sigaa/discente/mobile-nav.css",
+        "src/pages/sigaa/discente/mobile-tabbar.css",
+        "src/pages/sigeventos/shell.css",
+        "src/pages/sigeventos/menu-participante.css",
+        "src/pages/sigeventos/submissoes.css",
+        "src/pages/sigeventos/cadastro-endereco.css",
+        "src/pages/sigeventos/gerencia-contas.css",
+        "src/pages/sigeventos/public-pages.css",
+        "src/styles/themes.css"
+      ],
+      "js": [
+        "src/shared/dom.js",
+        "src/shared/icons.js",
+        "src/shared/preferences.js",
+        "src/pages/sigeventos/shell.js",
+        "src/pages/sigeventos/menu-participante.js",
+        "src/pages/sigeventos/submissoes.js",
+        "src/pages/sigeventos/cadastro-endereco.js",
+        "src/pages/sigeventos/gerencia-contas.js",
+        "src/pages/sigeventos/public-pages.js",
         "src/shared/skip-links.js"
       ],
       "run_at": "document_idle"
@@ -1068,6 +1210,9 @@
         "https://sigaa.ufopa.edu.br/*",
         "https://sipac.ufopa.edu.br/*",
         "https://sigrh.ufopa.edu.br/*",
+        "https://siged.ufopa.edu.br/*",
+        "https://sigeventos.ufopa.edu.br/*",
+        "https://sigeleicao.ufopa.edu.br/*",
         "https://sigadmin.ufopa.edu.br/*"
       ]
     }

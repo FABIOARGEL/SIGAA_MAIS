@@ -1604,6 +1604,103 @@ html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-admin-alterar-dados-acti
   color: #ffffff !important;
 }
 
+/* SIGAdmin Auto Cadastro (/admin/ufopa/auto_cadastro/form.jsf): Modo Escuro e Alto Contraste */
+html[data-sigaa-ux-theme="dark"] body.sigaa-ux-admin-auto-cadastro-active table.sigaa-ux-form-card > caption.listagem {
+  background: var(--sigaa-ux-brand-50) !important;
+  color: #f2f3f5 !important;
+  border-color: var(--sigaa-ux-line) !important;
+}
+
+html[data-sigaa-ux-theme="dark"] body.sigaa-ux-admin-auto-cadastro-active #conteudo :is(table.sigaa-ux-form-card, table.sigaa-ux-inner-table, table.sigaa-ux-radio-group) :is(tbody, tr, th, td) {
+  background: transparent !important;
+  background-color: transparent !important;
+}
+
+html[data-sigaa-ux-theme="dark"] body.sigaa-ux-admin-auto-cadastro-active table.sigaa-ux-form-card > tfoot > tr.sigaa-ux-submit-row > td {
+  background: var(--sigaa-ux-surface-soft) !important;
+}
+
+html[data-sigaa-ux-theme="dark"] body.sigaa-ux-admin-auto-cadastro-active :is(.sigaa-ux-help-btn, .sigaa-ux-date-btn, .sigaa-ux-help-icon, .sigaa-ux-date-icon, .sigaa-ux-header-back-link, .sigaa-ux-header-btn-icon, #rodape a) {
+  color: #f2f3f5 !important;
+}
+
+html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-admin-auto-cadastro-active :is(#info-sistema.sigaa-ux-system-header, #conteudo > h2, .sigaa-ux-operation-notice, table.sigaa-ux-form-card, table.sigaa-ux-form-card > caption.listagem, table.sigaa-ux-form-card > tfoot > tr.sigaa-ux-submit-row > td, .sigaa-ux-text-input, .popUp, #rodape) {
+  background: #000000 !important;
+  color: #ffffff !important;
+  border-color: #ffffff !important;
+}
+
+html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-admin-auto-cadastro-active :is(.sigaa-ux-header-back-link, .sigaa-ux-help-btn, .sigaa-ux-date-btn, .sigaa-ux-btn-secondary, #rodape a) {
+  background: #000000 !important;
+  color: #ffd60a !important;
+  border-color: #ffffff !important;
+}
+
+html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-admin-auto-cadastro-active .sigaa-ux-btn-primary {
+  background: #ffd60a !important;
+  color: #000000 !important;
+  border-color: #ffffff !important;
+}
+
+html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-admin-auto-cadastro-active span.required::after {
+  color: #ffd60a !important;
+}
+
+html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-admin-auto-cadastro-active :is(.sigaa-ux-header-btn-icon, .sigaa-ux-help-icon, .sigaa-ux-date-icon) {
+  color: #ffffff !important;
+}
+
+/* SIGAdmin Recuperar Código (/admin/public/recuperar_codigo.jsf): Modo Escuro e Alto Contraste */
+html[data-sigaa-ux-theme="dark"] body.sigaa-ux-admin-recuperar-codigo-active table.sigaa-ux-form-card > caption {
+  background: var(--sigaa-ux-brand-50) !important;
+  color: #f2f3f5 !important;
+  border-color: var(--sigaa-ux-line) !important;
+}
+
+html[data-sigaa-ux-theme="dark"] body.sigaa-ux-admin-recuperar-codigo-active #conteudo :is(table.sigaa-ux-form-card, table.sigaa-ux-captcha-table) :is(tbody, tr, th, td) {
+  background: transparent !important;
+  background-color: transparent !important;
+}
+
+html[data-sigaa-ux-theme="dark"] body.sigaa-ux-admin-recuperar-codigo-active table.sigaa-ux-form-card > tfoot > tr.sigaa-ux-submit-row > td {
+  background: var(--sigaa-ux-surface-soft) !important;
+}
+
+html[data-sigaa-ux-theme="dark"] body.sigaa-ux-admin-recuperar-codigo-active .sigaa-ux-captcha-img {
+  background: #ffffff !important;
+}
+
+html[data-sigaa-ux-theme="dark"] body.sigaa-ux-admin-recuperar-codigo-active :is(.sigaa-ux-header-back-link, .sigaa-ux-header-btn-icon, #rodape a) {
+  color: #f2f3f5 !important;
+}
+
+html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-admin-recuperar-codigo-active :is(#info-sistema.sigaa-ux-system-header, .sigaa-ux-operation-notice, table.sigaa-ux-form-card, table.sigaa-ux-form-card > caption, table.sigaa-ux-form-card > tfoot > tr.sigaa-ux-submit-row > td, .sigaa-ux-text-input, #rodape) {
+  background: #000000 !important;
+  color: #ffffff !important;
+  border-color: #ffffff !important;
+}
+
+html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-admin-recuperar-codigo-active .sigaa-ux-captcha-img {
+  background: #ffffff !important;
+  border-color: #ffffff !important;
+}
+
+html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-admin-recuperar-codigo-active :is(.sigaa-ux-header-back-link, .sigaa-ux-btn-secondary, #rodape a) {
+  background: #000000 !important;
+  color: #ffd60a !important;
+  border-color: #ffffff !important;
+}
+
+html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-admin-recuperar-codigo-active .sigaa-ux-btn-primary {
+  background: #ffd60a !important;
+  color: #000000 !important;
+  border-color: #ffffff !important;
+}
+
+html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-admin-recuperar-codigo-active .sigaa-ux-header-btn-icon {
+  color: #ffffff !important;
+}
+
 html[data-sigaa-ux-theme="high-contrast"] body.sigaa-ux-cxpostal-active :is(#painel-usuario.sigaa-ux-user-panel, form.sigaa-ux-cxpostal-form h2.title, h2.title.sigaa-ux-page-title, .descricaoOperacao.sigaa-ux-compose-instructions, table.sigaa-ux-cxpostal-notice, #mailbox.mailbox, #pastas.sigaa-ux-toolbar, .sigaa-ux-search-wrap, table.subFormulario.sigaa-ux-search-form, table.subFormulario.sigaa-ux-search-form > caption.formulario, table.subFormulario.sigaa-ux-search-form > tbody > tr > th, table.subFormulario.sigaa-ux-search-form > tbody > tr > td, table.subFormulario.sigaa-ux-search-form > tfoot td, .sigaa-ux-search-input, .sigaa-ux-help-popup.popUp, #mensagens.sigaa-ux-messages-card, #mensagens.sigaa-ux-messages-card > table > caption, table[id="form:itens"] thead th.rich-table-subheadercell, table[id="form:itens"] tbody tr.rich-table-row, .sigaa-ux-pagination-wrap, .sigaa-ux-page-select, .sigaa-ux-record-count, .corpo.sigaa-ux-message-view, table.lerMsg, table.lerMsg > caption, td.sigaa-ux-msg-meta-label, td.sigaa-ux-msg-meta-value, table.opcoesMensagem, tr.sigaa-ux-msg-auto-row td, tr.sigaa-ux-msg-body-row td, tr.sigaa-ux-msg-attachment-row td, #mensagem, form.sigaa-ux-compose-form table.sigaa-ux-compose-table, form.sigaa-ux-compose-form table.sigaa-ux-compose-table > caption, form.sigaa-ux-compose-form table.sigaa-ux-compose-table > tbody > tr > td, form.sigaa-ux-compose-form table.sigaa-ux-compose-table > tfoot td, table.subFormulario.sigaa-ux-attach-box, table.subFormulario.sigaa-ux-attach-box > caption, table.subFormulario.sigaa-ux-attach-box > tbody > tr > th, table.subFormulario.sigaa-ux-attach-box > tbody > tr > td, table.subFormulario.sigaa-ux-attach-box > tfoot td, table[id="form:listaAnexos"].sigaa-ux-attach-list, table[id="form:listaAnexos"].sigaa-ux-attach-list > caption, table[id="form:listaAnexos"].sigaa-ux-attach-list th, table[id="form:listaAnexos"].sigaa-ux-attach-list td, .sigaa-ux-compose-input, #rodape.sigaa-ux-cxpostal-footer) {
   background: #000000 !important;
   color: #ffffff !important;
