@@ -1,0 +1,68 @@
+/* SIGAA MAIS — SIGAdmin · Recuperar Código (Mobile)
+   Escopo: body.sigaa-ux-admin-recuperar-codigo-active */
+
+@media (max-width: 768px) {
+  body.sigaa-ux-admin-recuperar-codigo-active #info-sistema.sigaa-ux-system-header {
+    padding: 12px 14px !important;
+  }
+
+  body.sigaa-ux-admin-recuperar-codigo-active #info-sistema .dir.sigaa-ux-header-tools {
+    width: 100% !important;
+    margin-left: 0 !important;
+    justify-content: space-between !important;
+  }
+
+  body.sigaa-ux-admin-recuperar-codigo-active #info-sistema .dir.sigaa-ux-header-tools .sigaa-ux-theme-control {
+    margin-left: auto !important;
+  }
+
+  body.sigaa-ux-admin-recuperar-codigo-active #info-sistema .dir.sigaa-ux-header-tools .sigaa-ux-theme-menu {
+    left: auto !important;
+    right: 0 !important;
+  }
+
+  body.sigaa-ux-admin-recuperar-codigo-active table.sigaa-ux-form-card > caption {
+    padding: 12px 14px !important;
+  }
+
+  body.sigaa-ux-admin-recuperar-codigo-active table.sigaa-ux-form-card > tbody > tr {
+    grid-template-columns: 1fr !important;
+    gap: 6px !important;
+    padding: 10px 14px !important;
+  }
+
+  body.sigaa-ux-admin-recuperar-codigo-active table.sigaa-ux-form-card > tbody > tr > th,
+  body.sigaa-ux-admin-recuperar-codigo-active table.sigaa-ux-form-card > tbody > tr > td.sigaa-ux-field-label {
+    padding: 0 !important;
+    text-align: left !important;
+  }
+
+  body.sigaa-ux-admin-recuperar-codigo-active .sigaa-ux-text-input,
+  body.sigaa-ux-admin-recuperar-codigo-active .sigaa-ux-email-input,
+  body.sigaa-ux-admin-recuperar-codigo-active .sigaa-ux-captcha-input {
+    width: 100% !important;
+    max-width: 100% !important;
+    min-height: 44px !important;
+  }
+
+  body.sigaa-ux-admin-recuperar-codigo-active table.sigaa-ux-captcha-table > tbody > tr {
+    flex-direction: column !important;
+    align-items: stretch !important;
+    gap: 10px !important;
+  }
+
+  body.sigaa-ux-admin-recuperar-codigo-active table.sigaa-ux-captcha-table td {
+    width: 100% !important;
+    align-items: flex-start !important;
+  }
+
+  body.sigaa-ux-admin-recuperar-codigo-active table.sigaa-ux-form-card > tfoot > tr.sigaa-ux-submit-row > td {
+    padding: 12px 14px !important;
+  }
+
+  body.sigaa-ux-admin-recuperar-codigo-active .sigaa-ux-submit-btn,
+  body.sigaa-ux-admin-recuperar-codigo-active .sigaa-ux-cancel-btn {
+    width: 100% !important;
+    min-height: 44px !important;
+  }
+}

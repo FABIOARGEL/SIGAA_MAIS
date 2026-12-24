@@ -1,0 +1,380 @@
+/* SIGAA MAIS — SIGAdmin · Auto Cadastro (/admin/ufopa/auto_cadastro/form.jsf)
+   Escopo: body.sigaa-ux-admin-auto-cadastro-active
+   Reutiliza PageShell e page-components; estiliza apenas o formulário e elementos próprios. */
+
+body.sigaa-ux-admin-auto-cadastro-active #painel-usuario.sigaa-ux-empty-user-panel {
+  display: none !important;
+}
+
+body.sigaa-ux-admin-auto-cadastro-active #info-sistema .sigaa-ux-header-back-link {
+  display: inline-flex !important;
+  align-items: center !important;
+  gap: 8px !important;
+  text-decoration: none !important;
+}
+
+body.sigaa-ux-admin-auto-cadastro-active #info-sistema .sigaa-ux-header-btn-icon {
+  display: inline-flex !important;
+  align-items: center !important;
+}
+
+body.sigaa-ux-admin-auto-cadastro-active #info-sistema .sigaa-ux-header-btn-icon svg {
+  display: block !important;
+  width: 16px !important;
+  height: 16px !important;
+}
+
+body.sigaa-ux-admin-auto-cadastro-active .topico {
+  width: 100% !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  border: 0 !important;
+  background: transparent !important;
+  box-shadow: none !important;
+}
+
+body.sigaa-ux-admin-auto-cadastro-active .sigaa-ux-auto-cadastro-form {
+  width: 100% !important;
+  min-width: 0 !important;
+  margin: 0 !important;
+}
+
+/* Cartão principal do formulário (padrão buscar-projetos.css) */
+body.sigaa-ux-admin-auto-cadastro-active table.sigaa-ux-form-card {
+  display: block !important;
+  width: 100% !important;
+  max-width: 100% !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  border: 1px solid var(--sigaa-ux-line) !important;
+  border-radius: var(--sigaa-ux-radius-lg) !important;
+  background: var(--sigaa-ux-surface) !important;
+  box-shadow: var(--sigaa-ux-shadow-sm) !important;
+  overflow: visible !important;
+  box-sizing: border-box !important;
+}
+
+body.sigaa-ux-admin-auto-cadastro-active table.sigaa-ux-form-card > caption.listagem {
+  display: block !important;
+  width: 100% !important;
+  margin: 0 !important;
+  padding: 14px 20px !important;
+  border: 0 !important;
+  border-bottom: 1px solid var(--sigaa-ux-line) !important;
+  border-top-left-radius: var(--sigaa-ux-radius-lg) !important;
+  border-top-right-radius: var(--sigaa-ux-radius-lg) !important;
+  background: var(--sigaa-ux-brand-50) !important;
+  background-image: none !important;
+  color: var(--sigaa-ux-ink) !important;
+  font-family: var(--sigaa-ux-font) !important;
+  font-size: var(--sigaa-ux-size-md) !important;
+  font-weight: 700 !important;
+  line-height: 1.35 !important;
+  letter-spacing: normal !important;
+  text-align: left !important;
+  box-sizing: border-box !important;
+}
+
+body.sigaa-ux-admin-auto-cadastro-active table.sigaa-ux-form-card > tbody,
+body.sigaa-ux-admin-auto-cadastro-active table.sigaa-ux-form-card > tfoot,
+body.sigaa-ux-admin-auto-cadastro-active table.sigaa-ux-inner-table,
+body.sigaa-ux-admin-auto-cadastro-active table.sigaa-ux-inner-table > tbody {
+  display: block !important;
+  width: 100% !important;
+  box-sizing: border-box !important;
+}
+
+body.sigaa-ux-admin-auto-cadastro-active table.sigaa-ux-form-card > tbody {
+  padding: 6px 0 !important;
+}
+
+body.sigaa-ux-admin-auto-cadastro-active table.sigaa-ux-form-card > tbody > tr,
+body.sigaa-ux-admin-auto-cadastro-active table.sigaa-ux-inner-table > tbody > tr {
+  display: grid !important;
+  grid-template-columns: 200px minmax(0, 1fr) !important;
+  align-items: center !important;
+  gap: 8px 16px !important;
+  width: 100% !important;
+  padding: 10px 20px !important;
+  border: 0 !important;
+  background: transparent !important;
+  background-color: transparent !important;
+  box-sizing: border-box !important;
+}
+
+body.sigaa-ux-admin-auto-cadastro-active table.sigaa-ux-form-card > tbody > tr.sigaa-ux-split-row {
+  grid-template-columns: 200px minmax(0, 210px) auto minmax(0, 1fr) !important;
+}
+
+body.sigaa-ux-admin-auto-cadastro-active table.sigaa-ux-form-card > tbody > tr.sigaa-ux-inner-panel-row {
+  display: block !important;
+  padding: 0 !important;
+}
+
+body.sigaa-ux-admin-auto-cadastro-active table.sigaa-ux-form-card > tbody > tr > th,
+body.sigaa-ux-admin-auto-cadastro-active table.sigaa-ux-form-card > tbody > tr > td,
+body.sigaa-ux-admin-auto-cadastro-active table.sigaa-ux-inner-table > tbody > tr > th,
+body.sigaa-ux-admin-auto-cadastro-active table.sigaa-ux-inner-table > tbody > tr > td {
+  display: block !important;
+  min-width: 0 !important;
+  width: auto !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  border: 0 !important;
+  background: transparent !important;
+  background-color: transparent !important;
+  color: var(--sigaa-ux-ink) !important;
+  font-family: var(--sigaa-ux-font) !important;
+  font-size: var(--sigaa-ux-size-base) !important;
+  line-height: 1.4 !important;
+  box-sizing: border-box !important;
+}
+
+body.sigaa-ux-admin-auto-cadastro-active table.sigaa-ux-form-card > tbody > tr > th,
+body.sigaa-ux-admin-auto-cadastro-active table.sigaa-ux-inner-table > tbody > tr > th {
+  font-weight: 600 !important;
+  text-align: right !important;
+}
+
+body.sigaa-ux-admin-auto-cadastro-active table.sigaa-ux-form-card > tbody > tr.sigaa-ux-split-row > th:not(:first-child) {
+  padding-left: 12px !important;
+  white-space: nowrap !important;
+}
+
+body.sigaa-ux-admin-auto-cadastro-active .sigaa-ux-inner-panel {
+  display: block !important;
+  width: 100% !important;
+}
+
+/* Indicador de obrigatoriedade */
+body.sigaa-ux-admin-auto-cadastro-active span.required {
+  display: inline !important;
+  width: auto !important;
+  height: auto !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  background: none !important;
+  background-image: none !important;
+}
+
+body.sigaa-ux-admin-auto-cadastro-active span.required::after {
+  content: " *" !important;
+  color: var(--sigaa-ux-error) !important;
+  font-weight: 700 !important;
+}
+
+/* Controles e inputs */
+body.sigaa-ux-admin-auto-cadastro-active .sigaa-ux-field-inline {
+  position: relative !important;
+  display: flex !important;
+  align-items: center !important;
+  gap: 8px !important;
+  width: 100% !important;
+  max-width: 520px !important;
+  min-width: 0 !important;
+  box-sizing: border-box !important;
+}
+
+body.sigaa-ux-admin-auto-cadastro-active .sigaa-ux-field-inline .sigaa-ux-text-input {
+  flex: 1 1 auto !important;
+  min-width: 0 !important;
+}
+
+body.sigaa-ux-admin-auto-cadastro-active .sigaa-ux-text-input {
+  display: block !important;
+  width: 100% !important;
+  max-width: 520px !important;
+  min-width: 0 !important;
+  min-height: 38px !important;
+  padding: 7px 12px !important;
+  border: 1px solid var(--sigaa-ux-line) !important;
+  border-radius: var(--sigaa-ux-radius-md) !important;
+  background: var(--sigaa-ux-surface) !important;
+  color: var(--sigaa-ux-ink) !important;
+  font-family: var(--sigaa-ux-font) !important;
+  font-size: var(--sigaa-ux-size-base) !important;
+  font-weight: 400 !important;
+  box-sizing: border-box !important;
+}
+
+body.sigaa-ux-admin-auto-cadastro-active .sigaa-ux-text-input:focus-visible {
+  outline: none !important;
+  border-color: var(--sigaa-ux-brand-950) !important;
+  box-shadow: var(--sigaa-ux-focus-ring) !important;
+}
+
+body.sigaa-ux-admin-auto-cadastro-active #form\:matricula,
+body.sigaa-ux-admin-auto-cadastro-active #form\:ramal {
+  max-width: 240px !important;
+}
+
+body.sigaa-ux-admin-auto-cadastro-active #form\:cpf {
+  max-width: 240px !important;
+}
+
+body.sigaa-ux-admin-auto-cadastro-active #form\:nascimento {
+  max-width: 150px !important;
+}
+
+body.sigaa-ux-admin-auto-cadastro-active .sigaa-ux-field-inline:has(#form\:cpf) {
+  max-width: 288px !important;
+}
+
+body.sigaa-ux-admin-auto-cadastro-active .sigaa-ux-field-inline:has(#form\:nascimento) {
+  max-width: 198px !important;
+}
+
+body.sigaa-ux-admin-auto-cadastro-active .sigaa-ux-field-hint {
+  display: block !important;
+  margin-top: 4px !important;
+  color: var(--sigaa-ux-muted) !important;
+  font-family: var(--sigaa-ux-font) !important;
+  font-size: var(--sigaa-ux-size-sm) !important;
+  font-weight: 400 !important;
+  line-height: 1.4 !important;
+}
+
+/* Botões de ajuda e calendário nativo */
+body.sigaa-ux-admin-auto-cadastro-active .sigaa-ux-help-btn,
+body.sigaa-ux-admin-auto-cadastro-active .sigaa-ux-date-btn {
+  position: relative !important;
+  display: inline-flex !important;
+  flex: 0 0 38px !important;
+  align-items: center !important;
+  justify-content: center !important;
+  width: 38px !important;
+  height: 38px !important;
+  padding: 0 !important;
+  border: 1px solid var(--sigaa-ux-line) !important;
+  border-radius: var(--sigaa-ux-radius-md) !important;
+  background: var(--sigaa-ux-surface-soft) !important;
+  color: var(--sigaa-ux-brand-950) !important;
+  cursor: pointer !important;
+  box-sizing: border-box !important;
+}
+
+body.sigaa-ux-admin-auto-cadastro-active .sigaa-ux-help-btn:hover,
+body.sigaa-ux-admin-auto-cadastro-active .sigaa-ux-date-btn:hover,
+body.sigaa-ux-admin-auto-cadastro-active .sigaa-ux-help-btn:focus-visible,
+body.sigaa-ux-admin-auto-cadastro-active .sigaa-ux-date-btn:focus-visible {
+  border-color: var(--sigaa-ux-brand-200) !important;
+  background: var(--sigaa-ux-brand-100) !important;
+}
+
+body.sigaa-ux-admin-auto-cadastro-active .sigaa-ux-help-btn svg,
+body.sigaa-ux-admin-auto-cadastro-active .sigaa-ux-date-btn svg {
+  display: block !important;
+  width: 16px !important;
+  height: 16px !important;
+}
+
+body.sigaa-ux-admin-auto-cadastro-active .sigaa-ux-legacy-cal-hidden {
+  display: none !important;
+}
+
+body.sigaa-ux-admin-auto-cadastro-active .sigaa-ux-help-popup-anchor {
+  position: static !important;
+  display: inline !important;
+}
+
+body.sigaa-ux-admin-auto-cadastro-active .popUp {
+  position: absolute !important;
+  top: calc(100% + 6px) !important;
+  left: 0 !important;
+  width: auto !important;
+  max-width: min(300px, calc(100vw - 48px)) !important;
+  padding: 10px 12px !important;
+  border: 1px solid var(--sigaa-ux-line) !important;
+  border-radius: var(--sigaa-ux-radius-md) !important;
+  background: var(--sigaa-ux-surface) !important;
+  color: var(--sigaa-ux-ink) !important;
+  font-family: var(--sigaa-ux-font) !important;
+  font-size: var(--sigaa-ux-size-sm) !important;
+  font-weight: 400 !important;
+  line-height: 1.45 !important;
+  box-shadow: var(--sigaa-ux-shadow-md) !important;
+  z-index: 60 !important;
+}
+
+/* Grupo de rádio (Sexo) */
+body.sigaa-ux-admin-auto-cadastro-active table.sigaa-ux-radio-group {
+  display: inline-block !important;
+  width: auto !important;
+  margin: 0 !important;
+  border: 0 !important;
+  background: transparent !important;
+}
+
+body.sigaa-ux-admin-auto-cadastro-active table.sigaa-ux-radio-group tr {
+  display: flex !important;
+  flex-wrap: wrap !important;
+  align-items: center !important;
+  gap: 8px 18px !important;
+}
+
+body.sigaa-ux-admin-auto-cadastro-active table.sigaa-ux-radio-group td {
+  display: inline-flex !important;
+  align-items: center !important;
+  gap: 6px !important;
+  width: auto !important;
+  padding: 0 !important;
+  border: 0 !important;
+  background: transparent !important;
+}
+
+body.sigaa-ux-admin-auto-cadastro-active table.sigaa-ux-radio-group label {
+  margin: 0 !important;
+  color: var(--sigaa-ux-ink) !important;
+  font-family: var(--sigaa-ux-font) !important;
+  font-size: var(--sigaa-ux-size-base) !important;
+  font-weight: 400 !important;
+  cursor: pointer !important;
+}
+
+/* Rodapé de ações do formulário */
+body.sigaa-ux-admin-auto-cadastro-active table.sigaa-ux-form-card > tfoot > tr.sigaa-ux-submit-row {
+  display: block !important;
+  width: 100% !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  border: 0 !important;
+  background: transparent !important;
+}
+
+body.sigaa-ux-admin-auto-cadastro-active table.sigaa-ux-form-card > tfoot > tr.sigaa-ux-submit-row > td {
+  display: flex !important;
+  flex-wrap: wrap !important;
+  align-items: center !important;
+  justify-content: center !important;
+  gap: 10px !important;
+  width: 100% !important;
+  padding: 14px 20px !important;
+  border: 0 !important;
+  border-top: 1px solid var(--sigaa-ux-line) !important;
+  border-bottom-left-radius: var(--sigaa-ux-radius-lg) !important;
+  border-bottom-right-radius: var(--sigaa-ux-radius-lg) !important;
+  background: var(--sigaa-ux-surface-soft) !important;
+  box-sizing: border-box !important;
+}
+
+/* Legenda de campos obrigatórios */
+body.sigaa-ux-admin-auto-cadastro-active table.sigaa-ux-required-legend {
+  width: 100% !important;
+  margin: 12px 0 0 !important;
+  border: 0 !important;
+  background: transparent !important;
+}
+
+body.sigaa-ux-admin-auto-cadastro-active table.sigaa-ux-required-legend td {
+  padding: 4px 0 !important;
+  border: 0 !important;
+  background: transparent !important;
+  text-align: center !important;
+}
+
+body.sigaa-ux-admin-auto-cadastro-active .fontePequena {
+  color: var(--sigaa-ux-muted) !important;
+  font-family: var(--sigaa-ux-font) !important;
+  font-size: var(--sigaa-ux-size-sm) !important;
+  font-weight: 400 !important;
+}

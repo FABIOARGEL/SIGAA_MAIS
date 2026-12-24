@@ -1,0 +1,90 @@
+/* SIGAA MAIS — SIGAdmin · Auto Cadastro (Mobile)
+   Escopo: body.sigaa-ux-admin-auto-cadastro-active */
+
+@media (max-width: 768px) {
+  body.sigaa-ux-admin-auto-cadastro-active #info-sistema.sigaa-ux-system-header {
+    padding: 12px 14px !important;
+  }
+
+  body.sigaa-ux-admin-auto-cadastro-active #info-sistema .dir.sigaa-ux-header-tools {
+    width: 100% !important;
+    margin-left: 0 !important;
+    justify-content: space-between !important;
+  }
+
+  body.sigaa-ux-admin-auto-cadastro-active #info-sistema .dir.sigaa-ux-header-tools .sigaa-ux-theme-control {
+    margin-left: auto !important;
+  }
+
+  body.sigaa-ux-admin-auto-cadastro-active #info-sistema .dir.sigaa-ux-header-tools .sigaa-ux-theme-menu {
+    left: auto !important;
+    right: 0 !important;
+  }
+
+  body.sigaa-ux-admin-auto-cadastro-active table.sigaa-ux-form-card > caption.listagem {
+    padding: 12px 14px !important;
+  }
+
+  body.sigaa-ux-admin-auto-cadastro-active table.sigaa-ux-form-card > tbody > tr,
+  body.sigaa-ux-admin-auto-cadastro-active table.sigaa-ux-form-card > tbody > tr.sigaa-ux-split-row,
+  body.sigaa-ux-admin-auto-cadastro-active table.sigaa-ux-inner-table > tbody > tr {
+    grid-template-columns: 1fr !important;
+    gap: 6px !important;
+    padding: 10px 14px !important;
+  }
+
+  body.sigaa-ux-admin-auto-cadastro-active table.sigaa-ux-form-card > tbody > tr.sigaa-ux-inner-panel-row {
+    padding: 0 !important;
+  }
+
+  body.sigaa-ux-admin-auto-cadastro-active table.sigaa-ux-form-card > tbody > tr > th,
+  body.sigaa-ux-admin-auto-cadastro-active table.sigaa-ux-form-card > tbody > tr.sigaa-ux-split-row > th:not(:first-child),
+  body.sigaa-ux-admin-auto-cadastro-active table.sigaa-ux-inner-table > tbody > tr > th {
+    padding: 0 !important;
+    text-align: left !important;
+    white-space: normal !important;
+  }
+
+  body.sigaa-ux-admin-auto-cadastro-active table.sigaa-ux-form-card > tbody > tr.sigaa-ux-split-row > th:not(:first-child) {
+    margin-top: 8px !important;
+  }
+
+  body.sigaa-ux-admin-auto-cadastro-active .sigaa-ux-text-input,
+  body.sigaa-ux-admin-auto-cadastro-active .sigaa-ux-field-inline,
+  body.sigaa-ux-admin-auto-cadastro-active .sigaa-ux-field-inline:has(#form\:cpf),
+  body.sigaa-ux-admin-auto-cadastro-active .sigaa-ux-field-inline:has(#form\:nascimento),
+  body.sigaa-ux-admin-auto-cadastro-active #form\:matricula,
+  body.sigaa-ux-admin-auto-cadastro-active #form\:cpf,
+  body.sigaa-ux-admin-auto-cadastro-active #form\:ramal,
+  body.sigaa-ux-admin-auto-cadastro-active #form\:nascimento {
+    width: 100% !important;
+    max-width: 100% !important;
+  }
+
+  body.sigaa-ux-admin-auto-cadastro-active .sigaa-ux-text-input {
+    min-height: 44px !important;
+  }
+
+  body.sigaa-ux-admin-auto-cadastro-active .sigaa-ux-help-btn,
+  body.sigaa-ux-admin-auto-cadastro-active .sigaa-ux-date-btn {
+    flex: 0 0 44px !important;
+    width: 44px !important;
+    height: 44px !important;
+  }
+
+  body.sigaa-ux-admin-auto-cadastro-active .popUp {
+    left: 0 !important;
+    right: 0 !important;
+    max-width: calc(100vw - 56px) !important;
+  }
+
+  body.sigaa-ux-admin-auto-cadastro-active table.sigaa-ux-form-card > tfoot > tr.sigaa-ux-submit-row > td {
+    padding: 12px 14px !important;
+  }
+
+  body.sigaa-ux-admin-auto-cadastro-active .sigaa-ux-submit-btn,
+  body.sigaa-ux-admin-auto-cadastro-active .sigaa-ux-cancel-btn {
+    width: 100% !important;
+    min-height: 44px !important;
+  }
+}
