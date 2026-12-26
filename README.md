@@ -4,9 +4,9 @@
 
 # Legra UFOPA
 
-**Interface moderna, responsiva e acessível para o SIGAA, SIPAC e SIGAdmin da UFOPA.**
+**Interface moderna, responsiva e acessível para o SIGAA, SIPAC, SIGRH, SIGAdmin, SIGEventos e SIGEleição da UFOPA.**
 
-[![Versão](https://img.shields.io/badge/versão-0.0.8-0f6460?style=for-the-badge)](manifest.json)
+[![Versão](https://img.shields.io/badge/versão-0.0.9-0f6460?style=for-the-badge)](CHANGELOG.md)
 [![Manifest V3](https://img.shields.io/badge/Manifest-V3-0b4c49?style=for-the-badge&logo=googlechrome&logoColor=white)](manifest.json)
 [![UFOPA](https://img.shields.io/badge/Escopo-UFOPA-1f7a74?style=for-the-badge)](https://sigaa.ufopa.edu.br)
 [![Licença](https://img.shields.io/badge/Licença-MIT-0f6460?style=for-the-badge)](#licença)
@@ -17,9 +17,7 @@
 
 [![Disponível na Chrome Web Store](https://img.shields.io/badge/Chrome_Web_Store-Instalar-4285F4?style=for-the-badge&logo=googlechrome&logoColor=white)](https://chromewebstore.google.com/detail/lndmfcpljnbpmlegfaedableblpcheio?utm_source=item-share-cb)
 [![Complementos do Microsoft Edge](https://img.shields.io/badge/Microsoft_Edge-Instalar-0078D7?style=for-the-badge&logo=microsoftedge&logoColor=white)](https://microsoftedge.microsoft.com/addons/detail/legra-ufopa/eapapppclmbeghpjehmhhgfdhkoeongi?hl=pt-BR)
-[![Firefox Add-ons (Em análise)](https://img.shields.io/badge/Firefox_Add--ons-Em_análise-FF7139?style=for-the-badge&logo=firefoxbrowser&logoColor=white)](https://addons.mozilla.org/pt-BR/firefox/addon/legra-ufopa/)
-
-> **Status Firefox:** a versão para Mozilla Firefox já foi enviada e está **aguardando aprovação** na loja oficial (`addons.mozilla.org`).
+[![Firefox Add-ons](https://img.shields.io/badge/Firefox_Add--ons-Instalar-0060DF?style=for-the-badge&logo=firefoxbrowser&logoColor=white)](https://addons.mozilla.org/pt-BR/firefox/addon/legra-ufopa/)
 
 </div>
 
@@ -39,16 +37,16 @@
 - [Contribuição](#contribuição)
 - [Histórico de versões](CHANGELOG.md)
 - [Privacidade](PRIVACY.md)
-- [Reportar erros e contato](#reportar-erros-e-contato)
+- [Reportar erros, solicitar páginas e contato](#reportar-erros-solicitar-páginas-e-contato)
 - [Licença](#licença)
 
 ---
 
 ## Sobre o projeto
 
-O **Legra UFOPA** (repositório `SIGAA-MAIS`) é uma extensão de navegador que moderniza a experiência de uso do **SIGAA**, **SIPAC** e **SIGAdmin / Caixa Postal** da **Universidade Federal do Oeste do Pará (UFOPA)** — sem quebrar os fluxos legados do sistema.
+O **Legra UFOPA** (repositório `SIGAA-MAIS`) é uma extensão de navegador que moderniza a experiência de uso do **SIGAA**, **SIPAC**, **SIGRH**, **SIGAdmin / Caixa Postal**, **SIGEventos** e **SIGEleição** da **Universidade Federal do Oeste do Pará (UFOPA)** — sem quebrar os fluxos legados do sistema.
 
-> **Escopo:** feito especificamente para a **UFOPA** (`*.ufopa.edu.br`). Veja a seção [Outras instituições](#outras-instituições) se quiser adaptar o projeto para a sua universidade.
+> **Escopo e privacidade:** feito especificamente para a **UFOPA** (`*.ufopa.edu.br`). A extensão **não coleta dados pessoais**, não usa rastreadores e salva apenas preferências visuais localmente no navegador (veja [PRIVACY.md](PRIVACY.md)). Veja [Outras instituições](#outras-instituições) se quiser adaptar o projeto para a sua universidade.
 
 ---
 
@@ -114,21 +112,33 @@ O **Legra UFOPA** (repositório `SIGAA-MAIS`) é uma extensão de navegador que 
 ## Sistemas e módulos atendidos
 
 ### SIGAA (`sigaa.ufopa.edu.br`)
-- **Login & Menu Principal** (`src/pages/login/`, `src/pages/menu_principal/`)
-- **Portal do Discente** (`src/pages/discente/`): página inicial, perfil, turmas, notas, índices e atestado de matrícula
-- **Turma Virtual / AVA** (`src/pages/ava/`): cronograma, tópicos de aula, arquivos, tarefas e participantes
-- **Pesquisa, Extensão, Monitoria & Projetos** (`src/pages/pesquisa/`, `src/pages/extensao/`, `src/pages/monitoria/`, `src/pages/projetos/`)
-- **Biblioteca** (`src/pages/biblioteca/`): busca no acervo, artigos, empréstimos, renovações, agendamentos e ficha MARC
-- **Ensino & Graduação** (`src/pages/ensino/`, `src/pages/graduacao/`): busca de turmas, componentes, plano de matrícula e fórum do curso
-- **Bolsas, Estágio, SAE & Relações Internacionais** (`src/pages/sae/`, `src/pages/estagio/`, `src/pages/relacoes_internacionais/`)
-- **Outros módulos:** Comunidades Virtuais (`cv`), Avaliação Institucional (`avaliacao`), Diplomas (`diplomas`), NEE (`nee`), Stricto Sensu (`stricto`), Prodocente (`prodocente`), Administração/Calendário (`administracao`) e consultas gerais (`geral`, `extrator`)
+- **Login & Menu Principal** (`src/pages/sigaa/login/`, `src/pages/sigaa/menu_principal/`)
+- **Portal do Discente** (`src/pages/sigaa/discente/`): página inicial, perfil, turmas, notas, índices e atestado de matrícula
+- **Turma Virtual / AVA** (`src/pages/sigaa/ava/`): cronograma, tópicos de aula, arquivos, tarefas e participantes
+- **Pesquisa, Extensão, Monitoria & Projetos** (`src/pages/sigaa/pesquisa/`, `src/pages/sigaa/extensao/`, `src/pages/sigaa/monitoria/`, `src/pages/sigaa/projetos/`)
+- **Biblioteca** (`src/pages/sigaa/biblioteca/`): busca no acervo, artigos, empréstimos, renovações, agendamentos e ficha MARC
+- **Ensino & Graduação** (`src/pages/sigaa/ensino/`, `src/pages/sigaa/graduacao/`): busca de turmas, componentes, plano de matrícula e fórum do curso
+- **Bolsas, Estágio, SAE & Relações Internacionais** (`src/pages/sigaa/sae/`, `src/pages/sigaa/estagio/`, `src/pages/sigaa/relacoes_internacionais/`)
+- **Outros módulos:** Comunidades Virtuais (`cv`), Avaliação Institucional (`avaliacao`), Diplomas (`diplomas`), NEE (`nee`), Stricto Sensu (`stricto`), Prodocente (`prodocente`), Administração/Calendário (`administracao`) e consultas gerais (`geral`, `extrator`), todos em `src/pages/sigaa/`
 
 ### SIPAC (`sipac.ufopa.edu.br`)
 - **Portal do Aluno**, **Saldo do Cartão (RU)**, **Requisições de Biblioteca**, **Catálogo Telefônico**, **Mesa Virtual**, **Perfil** e **Alterar Unidade** (`src/pages/sipac/`)
+- **Portal Público** (`src/pages/sipac/public/`): licitações, atas, boletins, certidões, consultas e autenticação de documentos
+
+### SIGRH (`sigrh.ufopa.edu.br`)
+- **Portal Público** (`src/pages/sigrh/public/`): busca de servidores e designações, colegiados, agenda de eventos, quantitativos, relatórios, autenticidade, concursos e página de erro 404
 
 ### SIGAdmin (`sigadmin.ufopa.edu.br`)
 - **Caixa Postal** (`src/pages/cxpostal/`): lista, leitura e envio de mensagens
-- **Alterar Dados** (`src/pages/admin/`)
+- **Dados Cadastrais, Auto Cadastro e Recuperação de código, login e senha** (`src/pages/admin/`)
+
+### SIGEventos (`sigeventos.ufopa.edu.br`)
+- **Login, menu do participante, submissões, gerência de contas, cadastro de endereço e páginas públicas** (`src/pages/sigeventos/`)
+
+### SIGEleição (`sigeleicao.ufopa.edu.br`)
+- **Menu, votações abertas e código-fonte** (`src/pages/sigeleicao/`)
+
+> Há também diretórios reservados para **SIGED** (`src/pages/siged/`) e **SAAD** (`src/pages/saad/`), que seguirão o mesmo padrão visual.
 
 ---
 
@@ -138,15 +148,14 @@ O **Legra UFOPA** (repositório `SIGAA-MAIS`) é uma extensão de navegador que 
 
 - **Google Chrome / Brave / Opera / Vivaldi:** [Instalar na Chrome Web Store](https://chromewebstore.google.com/detail/lndmfcpljnbpmlegfaedableblpcheio?utm_source=item-share-cb)
 - **Microsoft Edge:** [Instalar nos Complementos do Microsoft Edge](https://microsoftedge.microsoft.com/addons/detail/legra-ufopa/eapapppclmbeghpjehmhhgfdhkoeongi?hl=pt-BR)
-- **Mozilla Firefox:** [Página no Firefox Add-ons](https://addons.mozilla.org/pt-BR/firefox/addon/legra-ufopa/) *(em análise — ainda não aprovada)*
+- **Mozilla Firefox:** [Instalar no Firefox Add-ons](https://addons.mozilla.org/pt-BR/firefox/addon/legra-ufopa/)
 
 ### Instalação local (desenvolvimento)
 
 1. Baixe ou clone este repositório.
-2. Abra `chrome://extensions` (Chrome) ou `edge://extensions` (Edge).
-3. Ative o **Modo do desenvolvedor**.
-4. Clique em **Carregar sem compactação** e selecione a pasta raiz do projeto.
-5. Acesse o SIGAA, SIPAC ou SIGAdmin da UFOPA.
+2. **Chrome / Edge:** abra `chrome://extensions` (Chrome) ou `edge://extensions` (Edge), ative o **Modo do desenvolvedor**, clique em **Carregar sem compactação** e selecione a pasta raiz do projeto.
+3. **Firefox:** abra `about:debugging#/runtime/this-firefox`, clique em **Carregar extensão temporária...** e selecione o arquivo `manifest.json` (ou gere o `.zip` instalável rodando `node scripts/build-firefox-zip.mjs`, que requer **Node.js**).
+4. Acesse o SIGAA, SIPAC, SIGRH, SIGAdmin, SIGEventos ou SIGEleição da UFOPA.
 
 ---
 
@@ -176,7 +185,11 @@ SIGAA-MAIS/
 │   ├── assets/                   # Brasão da UFOPA e recursos visuais
 │   ├── shared/                   # Utilitários DOM, ícones SVG, preferências e viewport
 │   ├── styles/                   # Tokens, base, acessibilidade e temas
-│   └── pages/                    # Estilos e scripts isolados por página/módulo
+│   ├── popup/                    # Popup da extensão (tema, fonte e atalhos)
+│   └── pages/                    # Estilos e scripts isolados por sistema/módulo
+│       ├── sigaa/  sipac/  sigrh/    # Módulos por sistema (inclui portais públicos)
+│       ├── admin/  cxpostal/         # SIGAdmin e Caixa Postal
+│       └── sigeventos/ sigeleicao/ siged/ saad/
 └── tests/                        # Fixtures e testes de regressão (Playwright)
 ```
 
@@ -200,7 +213,7 @@ SIGAA-MAIS/
 
 ## Contribuição
 
-Contribuições são muito bem-vindas! Seja reportando bugs, sugerindo melhorias visuais ou refatorando novas páginas do SIGAA/SIPAC/SIGAdmin:
+Contribuições são muito bem-vindas! Seja reportando bugs, sugerindo melhorias visuais ou refatorando novas páginas do SIGAA/SIPAC/SIGRH/SIGAdmin/SIGEventos/SIGEleição:
 
 1. Faça um **fork** do repositório.
 2. Crie uma **branch** para sua alteração (`git checkout -b feat/minha-melhoria`).
@@ -210,13 +223,16 @@ Contribuições são muito bem-vindas! Seja reportando bugs, sugerindo melhorias
 
 ---
 
-## Reportar erros e contato
+## Reportar erros, solicitar páginas e contato
 
-Encontrou algum erro, quebra de layout ou problema de compatibilidade? Envie um e-mail para:
+Encontrou algum erro, quebra de layout ou quer solicitar suporte visual para uma página que ainda não foi adaptada? Abra uma *issue* no repositório ou envie um e-mail para:
 
 - **E-mail:** [fabioargel3@gmail.com](mailto:fabioargel3@gmail.com)
 
-Se possível, informe a **página/URL** onde o erro ocorreu, o **navegador** (Chrome, Edge ou Firefox), o **tema** em uso (Claro, Escuro ou Alto Contraste) e, se ajudar, uma **captura de tela**.
+Para agilizar o atendimento, inclua:
+- **Página / URL** exata onde o erro ocorreu (ou da nova página solicitada);
+- **Navegador** (Chrome, Edge ou Firefox) e **tema** em uso (Claro, Escuro ou Alto Contraste);
+- **Captura de tela** (se for erro visual) ou o **código-fonte HTML** da página (para adaptação de novas telas).
 
 ---
 

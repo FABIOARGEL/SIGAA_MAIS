@@ -12,6 +12,10 @@ A extensão atua exclusivamente nos domínios oficiais da UFOPA declarados em [m
 - `https://sigaa.ufopa.edu.br/*`
 - `https://sipac.ufopa.edu.br/*`
 - `https://sigadmin.ufopa.edu.br/*`
+- `https://sigrh.ufopa.edu.br/*`
+- `https://siged.ufopa.edu.br/*`
+- `https://sigeventos.ufopa.edu.br/*`
+- `https://sigeleicao.ufopa.edu.br/*`
 
 As únicas requisições feitas pelos scripts ocorrem com política `same-origin` para o próprio domínio da UFOPA (ex.: carregar a estrutura do menu do Portal do Discente ou do SIPAC).
 

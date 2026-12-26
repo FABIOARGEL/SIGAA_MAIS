@@ -2,6 +2,19 @@
 
 Todas as mudanças relevantes deste projeto são documentadas neste arquivo.
 
+## [0.0.9] — 2026-12-26
+
+### Adicionado
+- **Novos sistemas da UFOPA**: suporte visual (tokens, temas, mobile e acessibilidade) para **SIGRH** (portal público: busca de servidores e designações, colegiados, agenda de eventos, quantitativos, relatórios, autenticidade, concursos e erro 404), **SIGEventos** (login, menu do participante, submissões, gerência de contas, cadastro de endereço e páginas públicas) e **SIGEleição** (menu, votações abertas e código-fonte). Diretórios reservados para **SIGED** e **SAAD**.
+- **Portal público do SIPAC** (`src/pages/sipac/public/`): licitações, atas, boletins, certidões, consultas e autenticação de documentos.
+- **SIGAdmin**: Auto Cadastro e recuperação pública de código, login e senha (`src/pages/admin/`), usando `PageShell` e botão de tema alinhado à direita no mobile.
+- Domínios `sigrh`, `siged`, `sigeventos` e `sigeleicao` declarados em [PRIVACY.md](PRIVACY.md).
+
+### Melhorado
+- **Reorganização do código por sistema**: módulos do SIGAA movidos para `src/pages/sigaa/`, ao lado de `sipac`, `sigrh`, `sigeventos`, `sigeleicao`, `admin` e `cxpostal`.
+- Temas Dark e Alto Contraste ampliados para as novas páginas, helpers de DOM (`attachNativeDatePicker`) e diretrizes de design (`AGENTS.md`, `.stitch/DESIGN.md`, skill de refatoração visual).
+- README atualizado com os novos sistemas, estrutura de pastas e **extensão aprovada na Firefox Add-ons**.
+
 ## [0.0.8] — 2026-12-13
 
 ### Adicionado
